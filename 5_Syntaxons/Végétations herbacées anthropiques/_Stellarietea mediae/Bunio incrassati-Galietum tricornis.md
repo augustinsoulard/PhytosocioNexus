@@ -8,7 +8,7 @@ date_maj: 2026-06-16
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Ass. à Galium tricorne et Bunium incrassatum Br.-Bl. 1931
 

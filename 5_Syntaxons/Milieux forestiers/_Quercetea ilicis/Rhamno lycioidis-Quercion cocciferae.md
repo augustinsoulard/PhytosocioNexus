@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation arbustive xérophile, dominée par des espèces sclérophylles, sur substrats basiques, des étages méso- à supraméditerranéen de la Méditerranée nord-occidentale.
 

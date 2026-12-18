@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation annuelle, d'expression vernale, plutôt dense, formant un ourlet linéaire dominé généralement par Geranium purpureum et Torilis nodosa sur lesquels s'enchevêtrent Fumaria capreolata et Galium aparine subsp. aparine.
 

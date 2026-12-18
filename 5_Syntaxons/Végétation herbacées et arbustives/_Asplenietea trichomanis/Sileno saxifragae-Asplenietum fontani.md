@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation herbacée vivace, au recouvrement faible, des fentes étroites des parois rocheuses, à la physionomie marquée par les touffes de Silene saxifraga et par la présence, dans les plus étroites fissures, de diverses fougères et surtout d'Asplenium fontanum.
 

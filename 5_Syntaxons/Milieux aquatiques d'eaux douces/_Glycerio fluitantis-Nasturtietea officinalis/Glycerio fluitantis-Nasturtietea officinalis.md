@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace, dominée par des hélophytes bas, amphibie, de la bordure des eaux douces, calmes ou courantes de l'Europe tempérée et de la Méditerranée.
 

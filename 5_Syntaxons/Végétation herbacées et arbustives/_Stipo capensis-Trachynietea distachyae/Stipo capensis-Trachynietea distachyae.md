@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation annuelle neutrophile et xérophile des sols calciques oligotrophes et des lithosols sur rochers calcaires. (souvent en mélange avec les Alysso alyssoidis-Sedetalia albi)
 

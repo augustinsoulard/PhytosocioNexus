@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : ass. à Holoschoenus vulgaris Molin. & Tallon 1950 nom. inval. (art. 3b) ; Holoschoenetum sensu Molin. p.p.
 

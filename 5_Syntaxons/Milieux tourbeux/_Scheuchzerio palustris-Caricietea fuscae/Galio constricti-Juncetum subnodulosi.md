@@ -8,7 +8,7 @@ Écologie : Végétation hygrophile des substrats alcalins régulièrement inon
 
 Chorologie BdR (13) : Crau humide d’après un relevé de Molinier & Tallon 1950 à la Volpelière (Arles). Bibliographie : Molinier & Tallon 1950.
 
-[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]
+[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]
 
 ## Répartition potentielle
 

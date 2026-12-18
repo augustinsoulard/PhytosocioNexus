@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 Arènes signale en Provence cristalline une forme méditerranéenne du Cicendietum filiformis (atlantique) sur sol sableux pauvre en calcaire, avec une liste globale : [[Cyperus fuscus]], [[Cyperus flavescens]], [[Juncus bufonius]], [[Juncus capitatus]], [[Juncus tenageia]], [[Lythrum portula]], [[Radiola linoides]], [[Cicendia filiformis]], [[Lysimachia minima]], [[Cicendia pusilla]], [[Mentha pulegium]], [[Pulicaria vulgaris]].
 

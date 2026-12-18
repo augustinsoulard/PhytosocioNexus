@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Chênaies supraméditerranéennes, médioeuropéennes à subatlantiques (Massif central oriental et méridional, Cévennes, Pyrénées centrales et orientales, Maures et Estérel, Alpes-Maritimes)
 

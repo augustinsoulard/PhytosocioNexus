@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation annuelle vernale, subnitrophile, thermophile, des sols perturbés, des secteurs sublittoraux (hivers doux et précipitations relativement conséquentes) de la Méditerranée nord-occidentale.
 

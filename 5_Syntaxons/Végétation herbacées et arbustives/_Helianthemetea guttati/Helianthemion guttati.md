@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation annuelle pionnière, xérophile et thermophile, d'expression vernale, des substrats superficiels acides, oligotrophes, des étages thermo- à mésoméditerranéen de la Méditerranée.
 

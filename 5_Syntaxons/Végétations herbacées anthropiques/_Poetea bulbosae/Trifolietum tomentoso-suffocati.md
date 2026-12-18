@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation herbacée rase très diversifiée, riche en petites espèces annuelles de la famille des Fabaceae autour de quelques espèces vivaces résistantes au pâturage (Poa bulbosa, Carex divisa, Cynodon dactylon).
 

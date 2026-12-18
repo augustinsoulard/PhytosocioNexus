@@ -8,8 +8,8 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description** : Végétation annuelle amphibie glycophile, d'expression estivo-automnale, des bas niveaux topographiques temporairement inondés sur substrats mésotrophes à légèrement eutrophes de l'Europe atlantique et méditerranéenne.
 

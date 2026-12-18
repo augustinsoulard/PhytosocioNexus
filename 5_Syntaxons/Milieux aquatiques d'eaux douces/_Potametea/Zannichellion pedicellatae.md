@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 Végétation herbacée vivace aquatique, enracinée, immergée ou flottante, des eaux stagnantes à faiblement courantes, oligomésotrophes à mésotrophes, parfois soumises à émersion estivale. 
 

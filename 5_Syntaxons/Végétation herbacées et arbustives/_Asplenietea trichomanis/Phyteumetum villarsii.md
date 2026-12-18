@@ -8,7 +8,7 @@ date_maj: 2026-11-04
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Formation de lithophytes des replats et encorbellements de falaises calcaires, à l'abri du soleil une grande partie de la journée (parois ombragées), orophiles et ligures
 

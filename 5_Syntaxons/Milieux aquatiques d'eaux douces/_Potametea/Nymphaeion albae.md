@@ -8,7 +8,7 @@ date_maj: 2026-10-09
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace aquatique, enracinée, plutôt submergée ou à grandes feuilles flottantes (nymphaeides), des eaux douces calmes, stagnantes à faiblement courantes, oligomésotrophes à eutrophes, des étages inférieurs de l'Eurasie.
 

@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation arbustive haute de 1-2 m, peu diversifiée, au recouvrement variable, caractérisée par la forte dominance de Rhus coriaria, espèce caducifoliée, qui laisse s'exprimer une strate herbacée caractéristique (Pimpinello tragium - Gouffeion arenarioidis).
 

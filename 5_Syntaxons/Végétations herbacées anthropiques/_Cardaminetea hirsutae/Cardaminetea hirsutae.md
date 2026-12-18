@@ -8,7 +8,7 @@ date_maj: 2026-06-14
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation annuelle pionnière d'expression vernale, hémisciaphile, mésophile à mésoxérophile, nitrophile, thermophile, formant des ourlets internes ou externes éphémères en Méditerranée, Macaronésie et Europe tempérée atlantique et subméditerranéenne.
 

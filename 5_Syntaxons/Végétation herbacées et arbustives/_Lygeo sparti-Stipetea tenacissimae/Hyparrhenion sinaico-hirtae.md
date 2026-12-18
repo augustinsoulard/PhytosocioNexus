@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace thermophile, xérophile, des sols filtrants ou rocailleux des étages thermo- et mésoméditerranéen inférieur de la Méditerranée occidentale et centrale. Steppes ouest méditerranéennes
 

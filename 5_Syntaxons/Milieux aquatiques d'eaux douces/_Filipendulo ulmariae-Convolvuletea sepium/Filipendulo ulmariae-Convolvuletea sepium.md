@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace exubérante, de grandes herbes (mégaphorbiaie), mésophile à mésohygrophile, des sols mésotrophes à eutrophes humides ou régulièrement inondés de l'Europe tempérée et méditerranéenne.(Végétations luxuriantes de hautes herbes non graminoïdes)
 

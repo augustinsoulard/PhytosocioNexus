@@ -8,7 +8,7 @@ date_maj: 2026-06-25
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Physionomie : Végétation annuelle vernale à tardi-vernale, marquée au début du printemps par la floraison massive de [[Senecio leucanthemifolius subsp. crassifolius]] puis par celle d’[[Anthemis secundiramea]]. 
 

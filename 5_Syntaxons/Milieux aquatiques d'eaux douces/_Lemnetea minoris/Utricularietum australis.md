@@ -8,7 +8,7 @@ date_maj: 2026-10-07
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : incl. Potamo-Utricularietum australis Braun-Blanq. in Braun-Blanq et al. 1952.
 

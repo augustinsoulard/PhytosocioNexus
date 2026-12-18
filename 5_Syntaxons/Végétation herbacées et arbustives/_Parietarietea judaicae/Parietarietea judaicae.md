@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace, chasmophytique, nitrophile, thermophile, des murs et parois rocheuses perturbés de l'Europe atlantique à subcontinentale, de la Méditerranée et du Moyen-Orient.
 

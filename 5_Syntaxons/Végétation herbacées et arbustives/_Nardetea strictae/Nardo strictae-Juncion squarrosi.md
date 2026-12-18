@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Pelouses plutôt atlantiques, mésohygrophiles (comprend un groupe d'associations à affinités atlantiques marquées et un groupe d'associations à affinités subatlantiques à subcontinentales)
 

@@ -8,8 +8,8 @@ date_maj: 2026-10-27
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 
 ## D'après Choisnet (2019)

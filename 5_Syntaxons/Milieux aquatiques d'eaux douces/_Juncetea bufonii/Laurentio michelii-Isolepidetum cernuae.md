@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation annuelle d'expression tardi-vernale, au recouvrement discontinu, dominée par de petites espèces héliophiles : [[Isolepis cernua]], [[Solenopsis laurentia]], [[Ranunculus sardous]], [[Ranunculus ophioglossifolius]]. Elle couvre de très petites surfaces au sein des marais de l'alliance du [[Molinio arundinaceae-Holoschoenion vulgaris]].
 

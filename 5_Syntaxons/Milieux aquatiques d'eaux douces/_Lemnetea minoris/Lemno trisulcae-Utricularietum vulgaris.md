@@ -8,7 +8,7 @@ date_maj: 2026-10-07
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation annuelle aquatique flottant sous la surface de l'eau, dominée par [[Utricularia vulgaris]], parfois surmontée de quelques lentilles d'eau et accompagnée de [[Ceratophyllum demersum]] en strate inférieure.
 

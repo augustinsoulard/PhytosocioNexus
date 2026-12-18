@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation arborescente, généralement dominée par des espèces caducifoliées, xérocline à xérophile, plutôt thermophile, des régions chaudes de l'Europe tempérée et méditerranéenne, de l'Asie Mineur et du Moyen-Orient.
 

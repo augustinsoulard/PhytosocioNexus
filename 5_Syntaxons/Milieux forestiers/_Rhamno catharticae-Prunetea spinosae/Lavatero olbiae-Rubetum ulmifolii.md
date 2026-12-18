@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 **Description :** Ronciers des fossés des plaines alluviales ou des parties aval de petits cours d'eau temporaires, hébergeant quelques arbustes de la classe des [[Rhamno catharticae-Prunetea spinosae]] dans des conditions mésophiles à méso-hygrophiles. Végétation ponctuelle ou linéaire, au contact direct des maquis méditerranéens des Pistacio lentisci-Rhamnetalia alaterni ([[Quercetea ilicis]]).
 

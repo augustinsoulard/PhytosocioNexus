@@ -8,7 +8,7 @@ date_maj: 2026-06-25
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation annuelle aquatique flottant en surface, formant des tapis plutôt denses dominés par [[Spirodela polyrhiza]] ou [[Lemna minor]]. 
 

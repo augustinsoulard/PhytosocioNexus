@@ -8,8 +8,8 @@ date_maj: 2026-10-27
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
 
 Physionomie : Végétation herbacée vivace, clairsemée et peu couvrante, rarement bien exprimée, marquée par la présence de touffes diffuses de Centranthus lecoqii. 

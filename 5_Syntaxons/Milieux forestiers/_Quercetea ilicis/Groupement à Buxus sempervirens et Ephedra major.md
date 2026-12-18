@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation arbustive haute de 1.5-2.5 m, souvent ouverte et peu diversifiée, formant des fourrés dominés par Ephedra major souvent accompagné de Buxus sempervirens et Juniperus phoenicea. Les plages ouvertes laissent s'exprimer un cortège herbacé riche en espèces des Ononidetalia striatae (Festuco - Brometea).
 

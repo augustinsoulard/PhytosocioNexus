@@ -8,8 +8,8 @@ date_maj: 2026-11-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 ## D'après Braun-Blanquet (1952)
 Syn : Fageto-Scilletum

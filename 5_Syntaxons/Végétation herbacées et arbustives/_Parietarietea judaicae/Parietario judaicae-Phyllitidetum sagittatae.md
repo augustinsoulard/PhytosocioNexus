@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Peuplements à Scolopendrium hemionitis Knoerr 1960 ; Pallenido maritimae - Asplenietum sagittati Knoerr ex B. Foucault 2016 syn. syntax.
 

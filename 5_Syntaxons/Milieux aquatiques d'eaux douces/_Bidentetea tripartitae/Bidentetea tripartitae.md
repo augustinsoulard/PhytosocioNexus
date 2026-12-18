@@ -8,7 +8,7 @@ date_maj: 2026-06-14
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 
 **Description** : Végétation annuelle pionnière, hygrophile, plus ou moins nitrophile, d'expression estivo-automnale, des milieux continentaux humides, naturels ou anthropiques, s'exondant l'été, de l'Europe et de la Méditerranée.

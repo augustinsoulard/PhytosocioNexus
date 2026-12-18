@@ -11,7 +11,7 @@ date_maj: 2026-06-23
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace prairiale, plus rarement de pelouses, mésohygrophile à mésophile des sols profonds, mésotrophes à eutrophes, de l'Europe.
 

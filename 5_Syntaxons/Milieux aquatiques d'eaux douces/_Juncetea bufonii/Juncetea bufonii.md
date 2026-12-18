@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée pionnière riche en annuelles éphémères, hygrophile à mésohygrophile, des substrats oligotrophes à mésotrophes temporairement inondés ou humides, s'exondant une grande partie de l'année en Eurasie et en Méditerranée.
 

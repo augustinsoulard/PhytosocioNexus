@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 **Description :** Végétation arbustive thermophile méditerranéenne de l'alliance de l'Arundo plinii-Rubion ulmifolii Biondi, Blasi, Casavecchia & Gasparri in Biondi et al. 2014 (sub Arundino plinii-Rubion... art. 41b), qui relaie, aux étages inférieurs strictement méditerranéens, l'alliance du [[Pruno spinosae-Rubion ulmifolii]] de l'Europe tempérée. Identifiée formellement pour la première fois en France méditerranéenne continentale (Offerhaus et al., 2026).
 

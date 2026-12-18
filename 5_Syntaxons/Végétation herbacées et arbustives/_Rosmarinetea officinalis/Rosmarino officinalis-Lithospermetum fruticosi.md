@@ -8,8 +8,8 @@ date_maj: 2026-06-16
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 Syn. : Ass. à [[Rosmarinus officinalis]] et [[Lithospermum fruticosum]] Braun-Blanq. 1931. 
 
@@ -35,7 +35,7 @@ date_maj: 2026-11-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 
 Syn. : Ass. à Rosmarinus officinalis et Lithospermum fruticosum Br.-Bl. 1924

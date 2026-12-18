@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation arbustive au recouvrement variable généralement co-dominée par Amelanchier ovalis, Acer monspessulanum, Sorbus aria ou Juniperus communis. Des faciès dominés par Buxus sempervirens peuvent également s'observer. La présence de diverses espèces de Cotoneaster en populations plus ou moins conséquentes est fréquente. Les espèces plus méditerranéennes des Pistacio lentisci - Rhamnetalia alaterni sont encore bien représentées. 6 : Vauvenargue, montagne Sainte-Victoire, pic des Mouches : J. Baret, 15/06/2017 ; N ; rec=70% ; 100 m². 7 : Gémenos, Dents de Roque Forcade : J. Baret, 26/05/2017 ; N ; rec=50% ; 100 m². 8 : Vauvenargue, montagne Sainte-Victoire, Les Lesques : J. Baret, 15/06/2017 ; N ; rec=40% ; 100 m². 9 : Vauvenargue, montagne Sainte-Victoire, Les Lesques : J. Baret, 15/06/2017 ; N ; rec=70% ; 100 m². 10 : Vauvenargue, montagne Sainte-Victoire, Les Lesques : J. Baret, 15/06/2017 ; N ; rec=10% ; 100 m². 11 : Vauvenargue, montagne Sainte-Victoire, Les Lesques : J. Baret, 15/06/2017 ; N ; rec=60% ; 150 m². 1: Spartio juncei - Clematidetum vitalbae; 9 relevés : Loisel 1976 (4), V. Noble inédit (3), J. Givord inédit (1), J. Baret inédit (1). 2: Cotoneastro nebrodensis - Amelanchieretum ovalis; 30 relevés : Charles 2016 (18), V. Noble inédit (1), J. Baret inédit (11).
 

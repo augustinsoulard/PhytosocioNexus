@@ -8,8 +8,8 @@ date_maj: 2026-06-16
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 Physionomie : Végétation basse, peu dense, dominée par des espèces annuelles d'expression estivoautomnale ([[Polygonum]] spp., [[Kickxia]] spp.) se développant après la moisson des céréales ou durant la première année de jachère de la parcelle. 
 

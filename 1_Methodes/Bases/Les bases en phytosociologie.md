@@ -6,7 +6,7 @@ sources:
 # Initiation à la phytosociologie
 
 > [!important]
-> Ce texte est une reprise du cours, sous forme de diaporama, réalisé par le CBNFC en 2009 et intitulé *Initiation à la phytosociologie* : [[formationphy2009_ecran.pdf]]. Il a été complété par diverses sources citées à la fin de ce document.
+> Ce texte est une reprise du cours, sous forme de diaporama, réalisé par le CBNFC en 2009 et intitulé *Initiation à la phytosociologie* : [[formationphy2009_ecran]]. Il a été complété par diverses sources citées à la fin de ce document.
 
 **Sommaire**
 - [[#1. Notion de groupement végétal]]
@@ -152,7 +152,7 @@ La phytosociologie naît avec les travaux du Zurichois **Josias Braun-Blanquet (
 - en phytosociologie synusiale, les phytocénoses sont décrites **par intégration des synusies** ;
 - les niveaux supérieurs (**tesela**, **catena**) sont également décrits par intégrations successives des niveaux inférieurs.
 
-Pour avoir plus de détail sur l'histoire de la phytosociologie, se référer à l'article de [[GÉHU - 2010 - À l’occasion de son centenaire, rappel de l’origine et du développement de la Phytosociologie modern.pdf|Géhu à l'occasion de centenaire de la botanique (2010)]].
+Pour avoir plus de détail sur l'histoire de la phytosociologie, se référer à l'article de [[GÉHU - 2010 - À l’occasion de son centenaire, rappel de l’origine et du développement de la Phytosociologie modern|Géhu à l'occasion de centenaire de la botanique (2010)]].
 
 ---
 
@@ -213,7 +213,7 @@ Origine du concept : **Kopecky & Hejny (1974)**. La distinction (notée dans les
 - La mise en évidence des associations végétales s'appuie **essentiellement sur leur composition floristique** ;
 - la première étape consiste donc à réaliser des **relevés** selon un plan d'échantillonnage, sur une **surface homogène et représentative** de l'individu d'association.
 
-[[Delassus - 2015 - Guide de terrain.pdf|Delassus (2015)]] propose 5 étapes pour la saisie d'un relevé :
+[[Delassus - 2015 - Guide de terrain|Delassus (2015)]] propose 5 étapes pour la saisie d'un relevé :
 
 | Étape                                 | Contenu                                                                                                                                                                                                                                                                        |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -801,8 +801,8 @@ Ce tableau ne **se suffit pas à lui-même** et il doit être accompagné d'un c
 | Sous-association | *-etosum*     | *Senecio aquatici-Oenanthetum mediae caricetosum distichae* |
 ### 7.2. Les référentiels
 
-- Le référentiel actuellement proposé pour la France est **CatVeg (2024)**. Il référence **tous les syntaxons de France avec la chorologie départementale des alliances**. ➡️ [[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]
-- Il existe également un **Prodrome des végétations de France** allant jusqu'au alliance et encore en cours de déclinaison au niveau des associations via le **Prodrome des végétations de France 2**. Comme CatVeg, le Prodrome référence les syntaxons de France, mais il accompagne également ces derniers d'une description contenant la synécologie et les espèces caractéristiques. ➡️ [[Bardat et al. - 2001 - PRODROME DES VÉGÉTATIONS DE FRANCE.pdf]] et [[Roux et al. - 2024 - Prodrome des végétations de France 2.pdf]]
+- Le référentiel actuellement proposé pour la France est **CatVeg (2024)**. Il référence **tous les syntaxons de France avec la chorologie départementale des alliances**. ➡️ [[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]
+- Il existe également un **Prodrome des végétations de France** allant jusqu'au alliance et encore en cours de déclinaison au niveau des associations via le **Prodrome des végétations de France 2**. Comme CatVeg, le Prodrome référence les syntaxons de France, mais il accompagne également ces derniers d'une description contenant la synécologie et les espèces caractéristiques. ➡️ [[Bardat et al. - 2001 - PRODROME DES VÉGÉTATIONS DE FRANCE]] et [[Roux et al. - 2024 - Prodrome des végétations de France 2]]
 
 ### 7.3. Rôle des synsystèmes (De Foucault, 1984)
 
@@ -835,7 +835,7 @@ Pour pouvoir nommer les syntaxons, il est indispensable de se référer aux **r�
 - si c'est le cas, et si les conceptions sont compatibles, il suffit de **reprendre les noms préalablement créés**, qui précisent s'il s'agit d'associations ou de subdivisions de celles-ci ;
 - dans le cas contraire, on **propose un nouveau nom** de syntaxon de rang déterminé (association, sous-association ou variante) pour chaque syntaxon élémentaire nouvellement créé.
 
-La nomenclature suit des règles précises regroupées dans le **Code International de Nomenclature Phytosociologique (CINP)**, dont la version la plus récente est celle de **Teurillat et al. (2021)** - [[Theurillat et al. - 2021 - International Code of Phytosociological Nomenclature. 4th edition.pdf]]
+La nomenclature suit des règles précises regroupées dans le **Code International de Nomenclature Phytosociologique (CINP)**, dont la version la plus récente est celle de **Teurillat et al. (2021)** - [[Theurillat et al. - 2021 - International Code of Phytosociological Nomenclature. 4th edition]]
 
 **La création d'un syntaxon et/ou la validation d'un syntaxon existant impliquent :**
 
@@ -954,7 +954,7 @@ les objets (lignes) sont communs aux trois matrices (même dimension, même ordr
 - Brockmann-Jerosch H. & Rübel E. (1910) ; Diels L. (1912) ; Ellenberg H. & Mueller-Dombois D. (1967) - Typologies des formations végétales
 - De Foucault B. (1984) - Cadre conceptuel, loi phytosociologique, citation
 - De Foucault B. (1986) - Définition du syntaxon élémentaire
-- **Delassus, L. (2015). _Guide de terrain pour la réalisation des relevés phytosociologiques_. [[Delassus - 2015 - Guide de terrain.pdf]]**
+- **Delassus, L. (2015). _Guide de terrain pour la réalisation des relevés phytosociologiques_. [[Delassus - 2015 - Guide de terrain]]**
 - Dufour, S., et H. Piégay (2004). _Guide de gestion des forêt riveraine de cours d’eau_.
 - Duvigneaud P. (1946) ; Emberger L. (1897-1969) ; Daget P. (1964) ; Godron M. (1967) ; Gounot M. (1969) - Phytoécologie
 - Ellenberg H. et al. (1977) ; Landolt E. (1991) - Valeurs écologiques des espèces
@@ -962,7 +962,7 @@ les objets (lignes) sont communs aux trois matrices (même dimension, même ordr
 - Gillet F. - _« Analyse des données phytosociologiques »_, laboratoire des systèmes écologiques (ECOS), École polytechnique fédérale de Lausanne
 - Gillet F., de Foucault B. & Julve Ph. (1991) ; Lippmaa T. (1892-1943) - École synusiale intégrée
 - Gillet F., de Foucault B. & Julve Ph. (1991) ; Gillet F. (1998) - Définition de l’association, aire minimale, homotonité
-- Gillet, François. (2000) - _La Phytosociologie synusiale intégrée. Guide méthodologique_ - [[La_Phytosociologie_synusiale_integree_Guide_method.pdf]]
+- Gillet, François. (2000) - _La Phytosociologie synusiale intégrée. Guide méthodologique_ - [[La_Phytosociologie_synusiale_integree_Guide_method]]
 - Grisebach A. (1814-1879) - Concept de formation végétale
 - Guinochet M. (1909-1997) ; Tüxen R. (1899-1980) - École sigmatiste
 - Guinochet M. (1973) - Définition de l’association
@@ -970,7 +970,7 @@ les objets (lignes) sont communs aux trois matrices (même dimension, même ordr
 - Kuhnholtz-Lordat G. - École « ethnophytosociologique »
 - Lecoq H. (1802-1871) ; Flahaut C. (1852-1935) - Précurseurs
 - Marage D., Gégout J.-P. - Modélisation de l’évolution de la végétation
-- [[Meddour - 2011 - La méthode phytosociologique sigmatiste ou Braun-Blanqueto-Tüxenienne.pdf|Meddour R. (2011) - La méthode phytosociologique sigmatiste ou Braun-blanqueto-tüxenienne]]
+- [[Meddour - 2011 - La méthode phytosociologique sigmatiste ou Braun-Blanqueto-Tüxenienne|Meddour R. (2011) - La méthode phytosociologique sigmatiste ou Braun-blanqueto-tüxenienne]]
 - Oksanen (package _vegan_), Chessel (package _ade4_) - R ; Ter Braak - CANOCO ; Legendre - Progiciel R 4.0d6
 - Paczoski J. (1864-1942) - Création du terme _« phytosociologie »_
 - Pavillard J. (1927) - Définition de l’association
@@ -978,6 +978,6 @@ les objets (lignes) sont communs aux trois matrices (même dimension, même ordr
 - Rivas Goday S. (1905-1981) ; Géhu J.-M. ; Rivas-Martinez S. ; Hegg O. ; Béguin C. (1975) - Symphytosociologie
 - Rivas-Martinez S. (1996) - Définition de la formation végétale
 - Royer J.-M. et al. (2006) - _Synopsis commenté des groupements végétaux de la Bourgogne et de la Champagne-Ardenne_
-- Theurillat, Jean-Paul, Wolfgang Willner, Federico Fernández-González, Helga Bültmann, Andraž Čarni, Daniela Gigante, Ladislav Mucina & Heinrich Weber (2021) - _« International Code of Phytosociological Nomenclature. 4th Edition »_, _Applied Vegetation Science_ 24(1):e12491. doi: [10.1111/avsc.12491](10.1111/avsc.12491) - [[Theurillat et al. - 2021 - International Code of Phytosociological Nomenclature. 4th edition.pdf]]
+- Theurillat, Jean-Paul, Wolfgang Willner, Federico Fernández-González, Helga Bültmann, Andraž Čarni, Daniela Gigante, Ladislav Mucina & Heinrich Weber (2021) - _« International Code of Phytosociological Nomenclature. 4th Edition »_, _Applied Vegetation Science_ 24(1):e12491. doi: [10.1111/avsc.12491](10.1111/avsc.12491) - [[Theurillat et al. - 2021 - International Code of Phytosociological Nomenclature. 4th edition]]
 - Tüxen R. et al. (1977) ; Klement (1941) - Quotient de saturation ; indice d’hétérogénéité
 - Weber H. E., Moravec J. & Theurillat J.-P. (2000) - _Code International de Nomenclature Phytosociologique (CINP)_

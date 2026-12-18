@@ -8,9 +8,9 @@ date_maj: 2026-10-27
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
 
 **Description** : Végétation herbacée vivace dominée par des hélophytes (Poaceae et Cyperaceae), hygrophile, des substrats mésotrophes à eutrophes, parfois tourbeux, des bords d'étangs, lacs, rivières et marais d'eau douce ou saumâtre, de l'Eurasie.

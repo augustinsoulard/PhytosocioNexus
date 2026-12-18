@@ -8,7 +8,7 @@ date_maj: 2026-06-25
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation vivace au recouvrement généralement très faible (autour de 20 %) dominée soit par [[Limonium pseudominutum]] qui forme des touffes espacées dans les contextes strictement rocheux, soit par [[Crithmum maritimum]] en présence de grosses fissures accumulant du substrat. Quelques thérophytes pionnières des [[Saginetea maritimae]] sont généralement présentes. 
 

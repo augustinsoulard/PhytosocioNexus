@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Espèces indicatrices** : [[Achnatherum calamagrostis]] (2.3), [[Centranthus angustifolius]] (2.2), [[Laserpitium gallicum]] (1.2), [[Ptychotis saxifraga]] (1.1), [[Scrophularia canina subsp. hoppii]] (+) *(caractéristiques territoriales)*.
 

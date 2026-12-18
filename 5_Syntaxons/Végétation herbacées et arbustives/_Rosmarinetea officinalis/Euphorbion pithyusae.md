@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 **Description** : Végétation herbacée vivace chaméphytique, halotolérante, des garrigues primaires sur substrats rocheux du littoral tyrrhénien de la Méditerranée nord-occidentale. Falaises des Alpes-maritimes et de Corse
 

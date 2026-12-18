@@ -8,8 +8,8 @@ date_maj: 2026-06-14
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description** : Végétation herbacée vivace, chasmophytique, non nitrophile, des fissures, des corniches et de la surface des parois rocheuses ou des murs d'Europe, de la Méditerranée, du Moyen-Orient, des archipels arctiques et du Groenland.
 

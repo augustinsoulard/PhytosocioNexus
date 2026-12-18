@@ -8,7 +8,7 @@ date_maj: 2026-06-23
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée pionnière, dominée par des graminées à phénologie tardi-estivale, des sols limoneux riches en nutriments, longuement inondés, exondés mais restant humides en période estivale, des berges des cours d'eau de la Méditerranée
 

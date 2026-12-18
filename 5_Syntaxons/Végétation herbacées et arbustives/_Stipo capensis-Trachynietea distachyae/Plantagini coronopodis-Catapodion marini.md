@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée annuelle, riche en petits géophytes, thermophile, xérophile, d'expression hivernale, vernale et automnale des sols superficiels argilo-sableux acides à basiques, parfois légèrement salés, des zones littorales sous climat doux de la Méditerranée nord-occidentale.
 

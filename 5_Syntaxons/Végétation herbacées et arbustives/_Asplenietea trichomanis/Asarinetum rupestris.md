@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Espèces indicatrices** : *[[Asplenium obovatum subsp. billotii]] (III¹), *[[Asarina procumbens]] (III¹), [[Dianthus graniticus]] (III), [[Saxifraga fragosoi]] (III), [[Micranthes clusii]] (I¹), [[Cheilanthes fragrans]] (I), [[Leucanthemum monspeliense]] (I).
 

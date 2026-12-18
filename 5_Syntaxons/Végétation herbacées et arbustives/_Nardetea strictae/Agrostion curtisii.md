@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Pelouses thermo- à eu-atlantiques, acidiphiles (comprend un groupe d'associations thermo-atlantiques, un groupe d'associations eu-atlantiques, et un groupe d'associations de pointements rocheux à Glaïeul et Agrostis curtisii)
 

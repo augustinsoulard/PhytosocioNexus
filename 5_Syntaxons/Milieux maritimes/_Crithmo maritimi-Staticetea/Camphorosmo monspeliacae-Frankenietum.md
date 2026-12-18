@@ -8,7 +8,7 @@ date_maj: 2026-06-25
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation vivace rase, au recouvrement variable, se développant en plaques, caractérisée par les taches grisâtres de [[Frankenia hirsuta]] et les touffes de [[Camphorosma monspeliaca]] entre lesquelles peut se développer une communauté thérophytique subnitrophile conséquente. 
 

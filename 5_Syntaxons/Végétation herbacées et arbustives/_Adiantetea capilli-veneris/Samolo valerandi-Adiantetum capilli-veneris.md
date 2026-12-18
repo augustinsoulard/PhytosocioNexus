@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : ass. à. Adiantum capillus-veneris et Eucladium Braun-Blanq. ; Eucladio verticillati - Adiantetum capilli-veneris Braun-Blanq. ex Horvatić 1934.
 

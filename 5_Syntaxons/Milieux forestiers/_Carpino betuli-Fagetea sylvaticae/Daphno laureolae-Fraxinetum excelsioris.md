@@ -8,8 +8,8 @@ date_maj: 2026-11-10
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Renaux et al. - 2015 - Contribution à la déclinaison de nouvelles associations forestières du Massif central.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Renaux et al. - 2015 - Contribution à la déclinaison de nouvelles associations forestières du Massif central]]"
 ---
 Syn. : Alno glutinosae-Fraxinetum calciense Vanden Berghen 1963 nom illeg. (art. 34a : …calciense) pro parte — correspond aux relevés 11 à 18 du tableau de Vanden Berghen (1963).
 

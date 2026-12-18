@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Ass. à Scirpus maritimus et Scirpus littoralis Braun-Blanq. 1931 ; Scirpetum maritimo-littoralis Braun-Blanq. & O.Bolòs 1957 ; Scirpetum compacto-littoralis Braun-Blanq. ex Rivas Mart. et al. 1980
 

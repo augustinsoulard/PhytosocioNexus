@@ -7,7 +7,7 @@ date_maj: 2026-09-20
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 Espèces indicatrices : [[Euphorbia serrata]], [[Urospermum dalechampii]], [[Koeleria macrantha]], [[Festuca occitanica]], [[Serapias vomeracea]]
 

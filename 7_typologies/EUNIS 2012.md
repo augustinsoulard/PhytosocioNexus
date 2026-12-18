@@ -14,4 +14,4 @@
 - [[X|X - Complexes d'habitats]]
 
 
-[[GAYET et al - 2025 - Guide de détermination des habitats EUNIS.pdf]]
+[[GAYET et al - 2025 - Guide de détermination des habitats EUNIS]]

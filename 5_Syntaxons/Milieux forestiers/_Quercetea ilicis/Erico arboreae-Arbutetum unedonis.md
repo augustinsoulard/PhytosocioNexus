@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation arbustive à arborescente, haute de 2-5 m, très dense, dominée par Erica arborea et Arbutus unedo qui constituent une strate arbustive très dense et souvent impénétrable ne laissant guère de lumière pour la strate herbacée qui montre un recouvrement très faible.
 

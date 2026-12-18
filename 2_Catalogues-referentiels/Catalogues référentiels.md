@@ -1,0 +1,19 @@
+---
+title: Catalogues référentiels
+type: index-bibliographie
+categorie: Catalogues référentiels
+date_maj: 2026-12-11
+---
+
+Documents de la famille **Catalogues référentiels** — PDF hébergés hors du coffre dans `phytosocionexus-files/pdf/3_Catalogues_referentiels/` :
+
+- [[Base de données ORSAY_INFORMATIONS]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Base%20de%20donn%C3%A9es%20ORSAY_INFORMATIONS.pdf)
+- [[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Braun-Blanquet%20-%201952%20-%20Les%20groupements%20v%C3%A9g%C3%A9taux%20de%20la%20France%20m%C3%A9diterran%C3%A9enne.pdf)
+- [[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Choisnet%20-%202019%20-%20Approche%20phytosociologique%20et%20symphytosociologique%20des%20v%C3%A9g%C3%A9tations%20et%20des%20paysages%20du%20Bas-Vivarais.pdf)
+- [[Choisnet et Mulot - 2008 - Catalogue des végétations du Parc naturel régional des Monts d’Ardèche]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Choisnet%20et%20Mulot%20-%202008%20-%20Catalogue%20des%20v%C3%A9g%C3%A9tations%20du%20Parc%20naturel%20r%C3%A9gional%20des%20Monts%20d%E2%80%99Ard%C3%A8che.pdf)
+- [[Conservatoire botanique national du Massif central - 2023 - Végétations forestières du Massif central catalogue phytosociologique, 2023]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Conservatoire%20botanique%20national%20du%20Massif%20central%20-%202023%20-%20V%C3%A9g%C3%A9tations%20foresti%C3%A8res%20du%20Massif%20central%20catalogue%20phytosociologique%2C%202023.pdf)
+- [[Hermann - 2019 - Catalogue préliminaire des groupements végétaux de Loire-Atlantique Version 1.0]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Hermann%20-%202019%20-%20Catalogue%20pr%C3%A9liminaire%20des%20groupements%20v%C3%A9g%C3%A9taux%20de%20Loire-Atlantique%20Version%201.0.pdf)
+- [[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Lafon%20et%20al.%20-%202024%20-%20CatVeg%20-%20Catalogue%20de%20la%20v%C3%A9g%C3%A9tation%20de%20France%20m%C3%A9tropolitaine.pdf)
+- [[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Noble%20et%20Baret%20-%202019%20-%20Catalogue%20des%20v%C3%A9g%C3%A9tations%20du%20d%C3%A9partement%20des%20Bouches-du-Rh%C3%B4ne.pdf)
+- [[Renaux et al. - 2015 - Contribution à la déclinaison de nouvelles associations forestières du Massif central]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Renaux%20et%20al.%20-%202015%20-%20Contribution%20%C3%A0%20la%20d%C3%A9clinaison%20de%20nouvelles%20associations%20foresti%C3%A8res%20du%20Massif%20central.pdf)
+- [[Villejoubert et al. - 2021 - Catalogue des séries de végétations et des cellules paysagères du nord de la France 2021]] — [Télécharger le PDF](https://nextcloud.synetea.fr/s/Z2mTztZsyt5YRGM/download?path=/pdf/3_Catalogues_referentiels&files=Villejoubert%20et%20al.%20-%202021%20-%20Catalogue%20des%20s%C3%A9ries%20de%20v%C3%A9g%C3%A9tations%20et%20des%20cellules%20paysag%C3%A8res%20du%20nord%20de%20la%20France%202021.pdf)

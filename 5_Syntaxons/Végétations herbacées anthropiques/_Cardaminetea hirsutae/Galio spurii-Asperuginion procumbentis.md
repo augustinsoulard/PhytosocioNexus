@@ -8,7 +8,7 @@ date_maj: 2026-06-14
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Misset - 2019 - Cardaminetea hirsutae dans le Sud de la France - Observations nouvelles.pdf]]"
 ---
 Végétation assez nitrophile d'affinités continentales et collinéennes-montagnardes, voire subalpines, installée en balme thermophile sous falaise servant d'abri aux ongulés sauvages ou domestiques. 

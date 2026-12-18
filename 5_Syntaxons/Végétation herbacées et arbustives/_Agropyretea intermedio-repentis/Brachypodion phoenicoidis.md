@@ -8,8 +8,8 @@ date_maj: 2026-06-23
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 **Description** : Végétation herbacée vivace, mésoxérophile, calcicole, structurée par des hémicryptophytes, des substrats argileux profonds, anciennement remaniés, des étages méso- et supraméditerranéen du nord de la Méditerranée centrale et occidentale.
 

@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Asphodeletum fistulosi Molin. & Tallon 1949 in La végétation de la Crau (Basse Provence). Rev. Gen. Bot. 56, p. 531 ; gr. à Euphorbia seguieriana - Stipa capillata B. Foucault 1999.
 

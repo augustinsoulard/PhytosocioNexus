@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation annuelle au recouvrement variable mais souvent moyen, assez diversifiée, formant de petits ourlets éphémères où dominent Geranium lucidum ou G. purpureum, accompagnés de Sedum album, Arabis verna et Centranthus calcitrapae.
 

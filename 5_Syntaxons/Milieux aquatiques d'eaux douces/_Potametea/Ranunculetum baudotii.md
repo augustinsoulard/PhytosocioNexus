@@ -8,7 +8,7 @@ date_maj: 2026-10-08
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Callitricho occidentalis-Ranunculetum baudotii Braun-Blanq., Roussine & Nègre ex Molin. & Tallon 1970 ; Callitricho-Ranunculetum baudotii O. Bolòs et al. 1970 corr. Rivas Mart. et al. 2002.
 

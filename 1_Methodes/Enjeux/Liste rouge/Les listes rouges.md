@@ -4,7 +4,7 @@
 
 # Listes rouges nationales
 
-Les [[Carré et Annet - 2018 - La liste rouge des écosystèmes en France - Forêts méditerranéennes de France métropolitaine.pdf|Forêts méditerranéennes de France métropolitaine]] :
+Les [[Carré et Annet - 2018 - La liste rouge des écosystèmes en France - Forêts méditerranéennes de France métropolitaine|Forêts méditerranéennes de France métropolitaine]] :
 
 | Habitats                                                                                                                             | **Catégorie** |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ------------- |

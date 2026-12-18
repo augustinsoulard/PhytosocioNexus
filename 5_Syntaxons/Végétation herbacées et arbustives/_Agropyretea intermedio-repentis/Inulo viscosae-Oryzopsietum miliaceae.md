@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation herbacée vivace assez haute (env. 1 m), plus ou moins dense, structurée par des hémicryptophytes et des chaméphytes et riche en théophytes. Elle est généralement dominée par les grandes touffes d'Oloptum miliaceum qui marque la physionomie au printemps tandis que Dittrichia viscosa s'exprime plutôt à la fin de l'été, marquant par sa floraison jaune la communauté.
 

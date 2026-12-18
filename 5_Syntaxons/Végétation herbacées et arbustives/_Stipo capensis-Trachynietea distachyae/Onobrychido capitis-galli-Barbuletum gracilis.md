@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : ass. à Helianthemum hirtum et Onobrychis caput-galli Braun-Blanq. 1924 ; ass. à Barbula gracilis et Onobrychis caput-galli Braun-Blanq. 1931 ; ass. à Barbula gracilis et Onobrychis caput-galli Bharucha 1933 ; ass. à Onobrychis caput-galli et Astragalus sesameus Molin. 1934 ; Barbuletum gracilis Soroceanu 1936 ; Barbuletum gracilis Braun-Blanq. et al. 1947.
 

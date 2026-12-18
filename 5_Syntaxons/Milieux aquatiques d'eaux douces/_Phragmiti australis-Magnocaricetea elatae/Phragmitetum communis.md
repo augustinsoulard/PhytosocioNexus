@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Scirpo-Phragmitetum phragmitosum W. Koch 1926 ; Phragmitetum vulgaris Soó 1927 ; Phragmitetum communis Nowiński 1930 ; Scirpo-Phragmitetum mediterraneum Tüxen & Preising 1942 typicum Braun-Blanq. in Braun-Blanq. et al. 1952
 

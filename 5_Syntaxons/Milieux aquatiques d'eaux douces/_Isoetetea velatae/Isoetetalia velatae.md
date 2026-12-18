@@ -8,13 +8,13 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 Syn : Isoeto-Nanojuncetea
 
 **Description** : Pelouses vivaces amphibies
 
-**Espèces caractéristiques** : [[Isoetetea velatae]], [[Marsilea strigosa]]
+**Espèces caractéristiques** : [[Isoetes velata]], [[Marsilea strigosa]]
 
 ZH : oui
 

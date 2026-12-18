@@ -8,8 +8,8 @@ date_maj: 2026-11-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 **Description :** Végétation arborescente forestière, postpionnière, haute et fermée, à bois mixtes (tendres et durs), dominée par Populus alba qui forme des peuplements d'extension linéaire le long des cours d'eau, plutôt homogènes, abritant une sous-strate arborescente composée le plus souvent de Fraxinus angustifolia et Ulmus campestris. La strate arbustive peut être dense et, associée aux nombreuses lianes, rend le milieu souvent impénétrable.
 

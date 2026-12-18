@@ -6,7 +6,7 @@ date_maj: 2026-06-14
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace chasmophytique, thermophile, calcicole, des fissures des parois rocheuses, des murs d'origine anthropique ou des dépôts de tufs (suintements humides), dominée par [[Adiantum capillus-veneris]] et riche en bryophytes, de la Méditerranée, de la Macaronésie et du Moyen-Orient.
 

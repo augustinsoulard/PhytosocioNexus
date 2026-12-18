@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 
 **Description :** Forêt pionnière dont la strate arborescente (recouvrement 40 à 70 % ) est largement dominée par [[Pinus pinaster]]. Les autres arbres adultes ([[Quercus suber]], [[Quercus ilex]]) sont rares et disséminés. La strate arbustive (recouvrement 50 à 85 % ) est codominée par les bruyères [[Erica scoparia]] et [[Erica arborea]], accompagnées de [[Phillyrea angustifolia]], [[Arbutus unedo]], [[Viburnum tinus]], [[Rhamnus alaternus]], [[Smilax aspera]]. La strate herbacée (recouvrement 5 à 30 % ) comprend [[Brachypodium rupestre]], [[Calluna vulgaris]], [[Serratula tinctoria]], [[Betonica officinalis]], [[Solidago virgaurea]] subsp. virgaurea, [[Genista pilosa subsp. pilosa]], [[Pteridium aquilinum]], [[Viola riviniana]]...

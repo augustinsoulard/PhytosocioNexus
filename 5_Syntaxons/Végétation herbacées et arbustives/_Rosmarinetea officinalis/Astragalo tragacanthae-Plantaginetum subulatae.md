@@ -8,7 +8,7 @@ date_maj: 2026-06-25
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Ass. à [[Plantago subulata]] et [[Astragalus tragacantha]] Molin. 1934. 
 

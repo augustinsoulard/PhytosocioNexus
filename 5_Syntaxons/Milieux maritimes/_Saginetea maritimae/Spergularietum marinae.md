@@ -8,7 +8,7 @@ date_maj: 2026-06-25
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description** : Végétation annuelle éphémère, d’extension souvent réduite, formant une pelouse rase généralement dominée par [[Sphenopus divaricatus]] au printemps et [[Spergularia marina]] en été. 
 

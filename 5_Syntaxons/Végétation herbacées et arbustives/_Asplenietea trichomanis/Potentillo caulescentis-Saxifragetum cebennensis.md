@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 Syn. : Ass. à Potentilla caulescens et Saxifraga cebennensis Br.-Bl. 1915 ; Potentilleto-Saxifragetum cebennensis
 

@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 
 **Description :** Pelouse rase haute de quelques centimètres, riche en petits géophytes vernaux (Romulea rollii, [[Allium chamaemoly]], [[Ranunculus paludosus]]), d'expression phénologique en fin d'hiver et au début du printemps (janvier à mars) ; les petites espèces bulbeuses se dessèchent dès les premières chaleurs, laissant place à des communautés d'annuelles plus xérophiles. La constance et le fort recouvrement de [[Ranunculus paludosus]] sont un bon indicateur de conditions favorables. [[Allium chamaemoly]] privilégie les secteurs pâturés.

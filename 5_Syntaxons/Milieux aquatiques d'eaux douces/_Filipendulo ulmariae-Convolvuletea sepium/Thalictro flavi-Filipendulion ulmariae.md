@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace exubérante (mégaphorbiaie), mésohygrophile, des substrats neutres à basiques saturés d'eau une grande partie de l'année, des plaines de l'Europe tempérée et méditerranéenne.
 

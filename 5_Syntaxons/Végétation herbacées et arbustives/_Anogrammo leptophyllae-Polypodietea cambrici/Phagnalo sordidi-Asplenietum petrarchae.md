@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation herbacée vivace, très clairsemée, des fissures des parois rocheuses calcaires, physionomiquement marquée par les touffes de Phagnalon sordidum et Melica spp. et par la présence, dans les plus étroites fissures, de petites fougères, en particulier d'Asplenium petrarchae.
 

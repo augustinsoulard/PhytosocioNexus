@@ -8,11 +8,11 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Communautés continentales-montagnardes
 
-**Espèces caractéristiques** : [[Alisma lanceolatum]], [[Alisma gramineum]], [[Marsilea quadrifolia]], [[Isoëtes velata subsp. tenuissima]]
+**Espèces caractéristiques** : [[Alisma lanceolatum]], [[Alisma gramineum]], [[Marsilea quadrifolia]], [[Isoetes velata subsp. tenuissima]]
 
 - **Correspondances typologiques** :
 	- EUNIS : [[C3.4113]]

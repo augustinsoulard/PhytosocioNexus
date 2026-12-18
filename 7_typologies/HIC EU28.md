@@ -1,6 +1,6 @@
 ### Habitats d'intérêt communautaire (HIC) — directive Habitats, annexe I (EU28)
 
-Fiches extraites des Cahiers d'habitats : [[Bensettiti et al. - 2001 - Habitats forestiers.pdf]], [[Bensettiti et al. - 2004 - Habitats rocheux.pdf]], [[Bensettiti et al. - 2005 - Habitats agropastoraux Tome 4-1.pdf]], [[Bensettiti et al. - 2005 - Habitats agropastoraux Tome 4-2.pdf]], [[Bioret et al. - 2004 - Habitats côtiers.pdf]], [[Gaudillat et al. - 2002 - Habitats humides.pdf]].
+Fiches extraites des Cahiers d'habitats : [[Bensettiti et al. - 2001 - Habitats forestiers]], [[Bensettiti et al. - 2004 - Habitats rocheux]], [[Bensettiti et al. - 2005 - Habitats agropastoraux Tome 4-1]], [[Bensettiti et al. - 2005 - Habitats agropastoraux Tome 4-2]], [[Bioret et al. - 2004 - Habitats côtiers]], [[Gaudillat et al. - 2002 - Habitats humides]].
 Une fiche par habitat : générique (ex. [[9110]]) et élémentaires (ex. [[9110-1]]).
 Toutes les fiches HIC (tous cahiers) sont dans `HIC_EU28/` ; traces par cahier (`HIC_EU28_humides*.csv`) dans ce dossier ; images dans `4_Photos/img_hic/`.
 

@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation arborescente forestière pionnière, mésophile à hygrophile, structurée par des espèces à bois tendre, du genre Salix en particulier, des berges des cours d'eau permanents de la Méditerranée occidentale.
 

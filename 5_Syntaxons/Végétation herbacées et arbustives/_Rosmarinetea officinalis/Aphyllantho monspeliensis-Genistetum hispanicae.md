@@ -8,7 +8,7 @@ date_maj: 2026-06-16
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : ass. à [[Genista hispanica]] et [[Euphorbia nicaeensis]] Archiloque et al. 1970. 
 

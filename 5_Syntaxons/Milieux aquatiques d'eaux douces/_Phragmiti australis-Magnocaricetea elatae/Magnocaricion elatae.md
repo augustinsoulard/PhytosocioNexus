@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace, hygrophile, dominée par de grands Carex (magnocariçaie), des marais sur substrats organogènes mésotrophes à dystrophes, souvent tourbeux, longuement inondés, de l'Europe tempérée.
 

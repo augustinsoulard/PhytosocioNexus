@@ -8,7 +8,7 @@ date_maj: 2026-06-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Physionomie : Végétation herbacée vivace assez haute, au recouvrement presque total, dominée par de grands joncs ([[Juncus gerardi]], [[Juncus maritimus]]). La physionomie varie fortement entre le printemps et l’automne. 
 

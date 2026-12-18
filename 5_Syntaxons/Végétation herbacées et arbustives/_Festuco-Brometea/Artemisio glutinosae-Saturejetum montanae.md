@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 
 **Description :** Pelouse ou garrigue basse à recouvrement moyen (40 à 70 % ), dominée par de nombreuses plantes sous-ligneuses ([[Satureja montana]], [[Artemisia campestris subsp. glutinosa]], [[Genista cinerea]], [[Lotus dorycnium]], [[Euphorbia spinosa]], [[Thymus vulgaris]], [[Fumana procumbens]], [[Helianthemum oelandicum]] var. italicum...) et herbacées ([[Bothriochloa ischaemum]], Cleistogenes serotina, [[Globularia bisnagarica]], [[Festuca cinerea]], [[Potentilla verna]]). L'association se caractérise par la présence de [[Artemisia campestris subsp. glutinosa]], [[Satureja montana]], [[Bothriochloa ischaemum]], [[Fumana procumbens]] et [[Cleistogenes serotina]].

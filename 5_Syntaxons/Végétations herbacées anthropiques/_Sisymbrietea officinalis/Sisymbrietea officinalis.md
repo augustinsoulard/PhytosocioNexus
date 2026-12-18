@@ -8,7 +8,7 @@ date_maj: 2026-06-14
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée à dominance d'espèces annuelles ou bisannuelles, zoo-anthropogène et plus ou moins nitrophile, des terres rudéralisées et irrégulièrement perturbées de l'Eurasie tempérée et de la Méditerranée.
 

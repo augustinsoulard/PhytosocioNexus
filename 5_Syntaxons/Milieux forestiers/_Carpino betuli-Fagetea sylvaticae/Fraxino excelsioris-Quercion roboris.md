@@ -8,8 +8,8 @@ date_maj: 2026-06-14
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description** : Communautés neutrophiles des dépressions, terrasses hautes peu inondables, vallons. Végétation arborescente riveraine des plaines alluviales des grands cours d'eau, à Ulmus spp. et Quercus spp., sur sols bruns, riches en éléments nutritifs, de l'Europe tempérée.
 

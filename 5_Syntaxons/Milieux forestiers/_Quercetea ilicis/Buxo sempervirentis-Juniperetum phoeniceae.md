@@ -8,8 +8,8 @@ date_maj: 2026-10-27
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
 Syn. : Rosmarino - Lithospermetum subass. à Juniperus phoenicea et Stipa juncea Molin. 1934 ; Stipo - Juniperetum phoeniceae (Molin. 1934) O. Bolòs & Vigo 1984 ; Juniperetum oxycedro - phoeniceae Molin. 1958 phoeniceetosum Molin. 1958 ; Junipero phoeniceae - Quercetum ilicis Loisel 1976 nom. ined. et inval. (art. 1).
 

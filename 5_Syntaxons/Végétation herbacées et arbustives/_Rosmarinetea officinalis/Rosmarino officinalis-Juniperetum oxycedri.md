@@ -8,7 +8,7 @@ date_maj: 2026-06-16
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Juniperetum oxycedro-phoeniceae oxycedretosum Molin. 1958 (Le massif de la Sainte-Baume. Considération d'ensemble d'après la nouvelle carte de 1/20.000eme. Bull. Mus. Hist. Nat. Marseille 18 : 45-104.) 
 

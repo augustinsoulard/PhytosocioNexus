@@ -8,7 +8,7 @@ date_maj: 2026-11-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Syn**. : ass. à Gouffeia arenarioides et Linaria supina Molin. 1934 ; Gouffeietum arenarioidis Molin. 1934. 
 

@@ -8,8 +8,8 @@ date_maj: 2026-10-19
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 
 Espèces indicatrices : [[Potentilla saxifraga]] (V⁺/IV⁺), [[Saxifraga cochlearis]] (V⁻/IV⁻), [[Euphorbia spinosa]] (IV⁺/V⁺), [[Thymelaea dioica]] (V⁻), [[Jacobaea maritima]] (III⁻), [[Acanthoprasium frutescens]] (II⁻), [[Saxifraga lantoscana]] (I⁻).

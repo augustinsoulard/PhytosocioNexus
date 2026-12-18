@@ -8,9 +8,9 @@ date_maj: 2026-06-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 Syn. : Cypero mucronati - Agropyretum juncei Kühnholtz-Lordat ex Braun-Blanq. 1933 ; Agropyretum mediterraneum Braun-Blanq. 1933 ; incl. Sporobolo pungentis - Elymetum farcti (Braun-Blanq. 1933) Géhu et al. 1984. 
 

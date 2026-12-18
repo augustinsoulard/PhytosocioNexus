@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Typhetum angustifoliae Soó 1927 ; Typho angustifoliae-Phragmitetum australis (Tüxen & Preising 1942) Rivas Mart. et al. 1991
 

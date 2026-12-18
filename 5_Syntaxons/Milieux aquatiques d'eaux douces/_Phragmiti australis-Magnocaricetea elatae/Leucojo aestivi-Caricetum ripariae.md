@@ -8,8 +8,8 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 **Syn**. : Ass. à Carex riparia et Leucojum aestivum Braun-Blanq. 1936 ; Leucojo aestivi-Caricetum ripariae Braun-Blanq. 1936 caricetosum ripariae Braun-Blanq. in Braun-Blanq. et al. 1952
 

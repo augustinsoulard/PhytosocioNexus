@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - Stéphane Thévenin. Chênaie pubescente Quercion pubescenti-sessiliflorae Br.-Bl. 1932 de Champagne et de l’Est de l’Île-de-France. Revue forestière française, 2010
 ---
 **Description :** Chênaies pubescentes sur des pentes crayeuses peu accusées ou des hauts de versant et des rebords de plateau, en Champagne crayeuse et dans l'Est de l'Île-de-France. Forêts associant dans la strate arborée le Chêne pubescent et le Chêne sessile et leurs hybrides (population introgressive). Contexte dynamique bien défini : l'association s'intègre dans une succession végétale déterminée, notamment en Champagne crayeuse, où elle représente la phase forestière la plus évoluée des zones les plus sèches — climax stationnel en situation édaphoclimatique critique.

@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation arbustive à arborescente, hygrophile et subhalophile à dominance de Tamarix, des berges des cours d'eau douce ou saumâtre des étages inférieurs de la Méditerranée occidentale et des secteurs thermo-atlantiques.
 

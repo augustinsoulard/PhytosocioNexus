@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation herbacée vivace assez ouverte, structurée par des chaméphytes et des hémicryptophytes et dominée par Teucrium pseudochamaepithys et Brachypodium retusum. La composante théophytique riche en espèces des Stipo capensis - Trachynietea distachyae et des Brometalia rubenti-tectorum est assez développée.
 

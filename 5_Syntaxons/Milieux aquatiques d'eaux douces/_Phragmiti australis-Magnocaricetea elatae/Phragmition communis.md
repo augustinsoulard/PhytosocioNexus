@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée vivace dominée par de grands hélophytes (roselières et cariçaies), hygrophile, des substrats longuement inondés d'eau douce ou saumâtre (nappe d'eau à faible variation de niveau) de l'Eurasie.
 

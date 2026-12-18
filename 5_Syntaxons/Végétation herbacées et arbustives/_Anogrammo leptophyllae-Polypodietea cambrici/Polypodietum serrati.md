@@ -8,8 +8,8 @@ date_maj: 2026-10-27
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
-  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
+  - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
 **Description :** Végétation peu diversifiée (en moyenne une dizaine de plantes vasculaires) assez dense, largement dominée par Polypodium cambricum accompagné d'autres espèces de fougères du genre Asplenium et se développant sur une importante couverture de bryophytes et de lichens. Les espèces compagnes sont souvent des espèces transgressives des Cardaminetea hirsutae (Geranium purpureum en particulier).
 

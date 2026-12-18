@@ -8,7 +8,7 @@ date_maj: 2026-06-14
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** :Végétation arborescente mésohygrophile, riveraine des cours d'eau, sur basses à moyennes terrasses avec sols alluvionnaires riches en éléments minéraux, à nappe phréatique élevée, de la Méditerranée nord-occidentale.
 

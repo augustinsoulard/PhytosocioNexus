@@ -8,8 +8,8 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 Syn. : Ass. à Iberis pinnata Br.-Bl. 1915 ; Ass. à Iberis pinnata et Asperula arvensis Liou Tchen-Ngo 1929 ; Ass. à Iberis pinnata et Androsace maxima Br.-Bl. (1915) 1936
 

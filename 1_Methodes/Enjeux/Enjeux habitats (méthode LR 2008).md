@@ -51,6 +51,6 @@ Sommer la responsabiltié régionale avec la réprésentativité sur le site.
 ![[enjeu_local_Rufray&Klesczewski2008.png]]
 ## Bibliographie
 
-[[Cherrier et Rouveyrol - 2023 - Hiérarchisation des enjeux de conservation terrestres du réseau Natura 2000 français.pdf]]
+[[Cherrier et Rouveyrol - 2023 - Hiérarchisation des enjeux de conservation terrestres du réseau Natura 2000 français]]
 
-[[Rufray et Klesczewski - 2008 - Elaboration d'une méthode de hiérarchisation des enjeux écologiques Natura 2000 en Languedoc-Roussil.pdf]]
+[[Rufray et Klesczewski - 2008 - Elaboration d'une méthode de hiérarchisation des enjeux écologiques Natura 2000 en Languedoc-Roussil]]

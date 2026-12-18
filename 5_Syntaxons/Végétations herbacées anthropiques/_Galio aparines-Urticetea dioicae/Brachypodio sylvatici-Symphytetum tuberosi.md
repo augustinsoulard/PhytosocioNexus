@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation herbacée vivace, d'expression tardi-vernale, au recouvrement total, marquée par un recouvrement fort de l'espèce rhizomateuse Symphytum tuberosum et la fréquence de Brachypodium sylvaticum, formant un ourlet assez élevé au cortège diversifié au printemps. La composante théophytique prend une importance non négligeable au printemps.
 

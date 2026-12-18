@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation herbacée d'espèces vivaces à courte durée de vie, riche en théophytes, thermophile, sciaphile, des substrats profonds riches en nutriments de l'Europe tempérée et méditerranéenne.
 

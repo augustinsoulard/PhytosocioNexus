@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Ass. à Holoschoenus et Cirsium monspessulanum Braun-Blanq. 1931, Molinia caeruleae - Holoschoenetum vulgaris Molin. & Nègre 1947 ; Holoschoenetum vulgaris Braun-Blanq. in Braun-Blanq. et al. 1952.
 

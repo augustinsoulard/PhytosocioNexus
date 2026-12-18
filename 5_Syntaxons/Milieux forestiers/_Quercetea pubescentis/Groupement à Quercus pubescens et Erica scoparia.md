@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description :** Végétation arborescente dominée par Quercus pubescens associant généralement Pinus pinaster et P. halepensis et intégrant un cortège d'espèces acidiclines en strates arbustive (Erica scoparia, Arbutus unedo) et herbacée (Genista pilosa subsp. pilosa).
 

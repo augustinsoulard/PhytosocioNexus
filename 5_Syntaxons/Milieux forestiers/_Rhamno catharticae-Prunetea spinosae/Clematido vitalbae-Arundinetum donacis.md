@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 
 **Description :** Canniers souvent denses et impénétrables, d'apparence monospécifique dominés par [[Arundo donax]] (archéophyte d'origine asiatique), accompagnés de divers arbustes et plantes herbacées permettant de reconnaître l'association, notamment [[Clematis vitalba]].

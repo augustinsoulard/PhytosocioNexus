@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : ass. à Elatine macropoda - Herniaria glabra Braun-Blanq. 1931 ; association à Lythrum tribracteatum et Teucrium cravense Loisel nom. ined. p.p.
 

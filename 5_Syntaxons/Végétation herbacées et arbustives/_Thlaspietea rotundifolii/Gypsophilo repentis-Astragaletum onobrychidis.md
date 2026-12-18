@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 
 **Description :** Communauté herbacée très ouverte (recouvrement entre 5 et 30 % ), dominée par Gypsophila repens, Astragalus onobrychis, [[Ononis natrix]], Chamaenerion dodonaei, [[Achnatherum calamagrostis]], [[Melilotus albus]] et [[Anthyllis vulneraria]], avec généralement de nombreuses plantules ou jeunes individus d'arbustes et arbres ripicoles ([[Salix eleagnos]], [[Populus nigra subsp. neapolitana]], [[Robinia pseudoacacia]]) et de nombreuses espèces des éboulis calcaires apportées par les crues torrentielles.

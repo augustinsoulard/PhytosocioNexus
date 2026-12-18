@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description :** Végétation herbacée vivace rase, au recouvrement moyen, dominée par des espèces vivaces résistantes ou favorisées par le pâturage ovin (Poa bulbosa, Trifolium subterraneum, ...) entre lesquelles se développe un cortège de thérophytes conséquent.
 

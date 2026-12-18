@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation pionnière de schorres, annuelle, halophile à subhalophile (parfois subnitrophile), des substrats sablo-limoneux ou graveleux, secs en été, des littoraux atlantiques, méditerranéens et macaronésiens. 
 

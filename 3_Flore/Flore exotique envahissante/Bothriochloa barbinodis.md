@@ -6,7 +6,7 @@ date_maj: "2026-11-24"
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - invmed.fr
 syntaxon_superieur:
 syntaxon_inferieur:

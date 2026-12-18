@@ -8,7 +8,7 @@ date_maj: 2026-06-16
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Peuplements à Agropyrum pycnanthum sensu Molin. & Tallon 1965 ; Juncetum maritimi agropyretosum sensu Molin & Tallon 1968 ; prairie à Agropyrum glaucum et Dorycnium jordani Tallon 1930a. 
 

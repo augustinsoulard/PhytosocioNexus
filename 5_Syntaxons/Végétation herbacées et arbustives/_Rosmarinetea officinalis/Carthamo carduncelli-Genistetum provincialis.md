@@ -8,7 +8,7 @@ date_maj: 2026-06-16
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Type nomenclatural : rel 2, typus nominis du tab. I (non paginé) in Lavagne & Rebuffel 1997 (Contribution à l'étude du Genistetum villarsii dans le centre et le nord du département du Var - Fr. Documents Phytosociologiques 18, 97-117). 
 

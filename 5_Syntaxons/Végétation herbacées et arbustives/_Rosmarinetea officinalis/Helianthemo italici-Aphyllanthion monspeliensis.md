@@ -8,9 +8,9 @@ date_maj: 2026-06-16
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - Foucault, Bruno de. 2020. Sur la synsystématique des Rosmarinetea officinalis ouest-méditerranéens.
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 **Description** : Végétation vivace herbacée à sous-arbustive, riche en chaméphytes, mésoxérophile, calcicole, sur substrats marneux ou calcaro-marneux, des étages mésoméditerranéen à supraméditerranéen de la Méditerranée nordoccidentale. 
 

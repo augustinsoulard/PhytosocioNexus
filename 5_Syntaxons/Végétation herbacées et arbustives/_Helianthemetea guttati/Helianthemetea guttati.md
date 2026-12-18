@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation annuelle, xérophile et thermophile, des substrats superficiels acides, oligotrophes, de la Méditerranée et de l'Europe tempérée subméditerranéenne.  Sur sables et lithosols acides (souvent en mélange avec les [[Sedo albi-Scleranthetalia biennis]])
 

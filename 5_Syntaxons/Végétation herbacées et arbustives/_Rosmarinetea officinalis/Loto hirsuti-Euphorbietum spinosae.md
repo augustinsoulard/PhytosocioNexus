@@ -8,8 +8,8 @@ date_maj: 2026-11-11
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
-  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
+  - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 
 **Description :** Garrigue littorale dominée par les chaméphytes [[Euphorbia spinosa]], [[Artemisia caerulescens subsp. gallica]], [[Helichrysum italicum]] subsp. italicum, [[Lotus hirsutus]] et [[Jacobaea maritima]], de surface réduite, au recouvrement moyen à fort.

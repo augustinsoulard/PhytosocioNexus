@@ -8,7 +8,7 @@ date_maj: 2026-10-17
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône.pdf]]"
+  - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
 Syn. : Phlomido lychinitidis - Brachypodietum ramosi sedetosum micranthi Molin. 1934 ; Onobrychido capitis-galii - Barbuletum gracilis sedetosum micranthi Molin. ex Braun-Blanq. et al. 1952.
 

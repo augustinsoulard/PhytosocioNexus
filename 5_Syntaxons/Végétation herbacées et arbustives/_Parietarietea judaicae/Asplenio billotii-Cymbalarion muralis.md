@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** : Végétation nitrophile des murs (Note : PVF-1 et CatVeg situent ici une alliance du Brassicion oleraceae, mais ces communautés se développent sur des falaises subhalophiles et nous paraissent mieux situées en A-III-1, p. 9).
 

@@ -8,7 +8,7 @@ date_maj: 2026-06-15
 auteurs:
   - Augustin Soulard
 sources:
-  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine.pdf]]"
+  - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
 **Description** :  Végétation arborescente forestière fermée, mésoxérophile, dominée par des chênes sclérophylles ou marcescents, de la Méditerranée centrale et occidentale et de l'Europe atlantique thermo-tempérée.
 
