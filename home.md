@@ -8,12 +8,12 @@ sources:
 ---
 # **Bienvenue sur PhytosocioNexus**
 
-Ce site est un dépôt communautaire centralisant les ressources, outils et sites web liés à la phytosociologie, avec un focus particulier sur la France. Via cet interface web ou via l'outil Obsidian PhytosocioNexus permet une **visualisation interactive** des relations entre syntaxons, espèces associées et données phytosociologiques.
+Ce site est un dépôt communautaire centralisant les ressources, outils et sites web liés à la phytosociologie, avec un focus particulier sur la France. Via cette interface web ou via l'outil Obsidian PhytosocioNexus permet une **visualisation interactive** des relations entre syntaxons, espèces associées et données phytosociologiques.
 
 Vous pouvez consulter ce site web ou télécharger cet outil sur [github](https://github.com/augustinsoulard/PhytosocioNexus) et l'ouvrir via [Obsidian](https://obsidian.md/)
 
 > [!todo] Participer
-> Si vous souhaitez participez à ce projet, rendez-vous sur la [[Prendre part à PhytosocioNexus|page dédiée]] ou [contactez moi](https://www.synetea.fr/contact/) :)
+> Si vous souhaitez participer à ce projet, rendez-vous sur la [[Prendre part à PhytosocioNexus|page dédiée]] ou [contactez-moi](https://www.synetea.fr/contact/) :)
 
 > *Chaque groupement végétale est hautement improbable, il existe alors un ordre caché proportionnel à l’improbabilité du groupement.* - Jean-Jacques Lazare
 # **Syntaxonomie**
@@ -68,7 +68,7 @@ Vous pouvez consulter ce site web ou télécharger cet outil sur [github](https:
 ### Milieux tourbeux
 - [[Oxycocco palustris-Sphagnetea magellanici]]
 - [[Scheuchzerio palustris-Caricetea fuscae]]
-### Végétation herbacées et arbustives
+### Végétations herbacées et arbustives
 - [[Adiantetea capilli-veneris]]
 - [[Agropyretea intermedio-repentis]]
 - [[Anogrammo leptophyllae-Polypodietea cambrici]]
@@ -143,7 +143,7 @@ Vous pouvez consulter ce site web ou télécharger cet outil sur [github](https:
 ### 🛠️ Outils de saisie et d'analyses
 
 *  **[QBiome](https://ageona-cartographie.fr/qbiome-telechargement/)** : Outil de saisie de données et de relevés phytosociologiques.
-* **[PhytoCohortis]([https://ageona-cartographie.fr/qbiome-telechargement/](https://synetea.shinyapps.io/PhytoCohortis/))**: Outils d'analyse de relevés phytosociologiques via un R shiny
+* **[PhytoCohortis](https://synetea.shinyapps.io/PhytoCohortis/)**: Outils d'analyse de relevés phytosociologiques via un R shiny
 * **[JUICE.NET](https://www.sci.muni.cz/botany/juice/NET/index.htm)** : Successeur direct du programme JUICE, offrant des outils pour l'analyse des données de végétation.
 
 # **A propos**
