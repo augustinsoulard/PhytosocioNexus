@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Myosotis alpestris var. corsicana Fiori, 1926 (cd_nom 148809)
+- Myosotis alpina var. corsicana (Fiori) Gamisans, 1971 (cd_nom 148810)

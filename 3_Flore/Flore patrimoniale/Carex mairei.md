@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex loscosii Lange, 1878 (cd_nom 88648)
+- Carex mairiana St.-Lag., 1884 (cd_nom 88657)
+- Carex rodriguezii Merino, 1909 (cd_nom 88837)
+- Carex winkleri Lange, 1878 (cd_nom 88959)

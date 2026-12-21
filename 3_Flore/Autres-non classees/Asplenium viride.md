@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium intermedium C.Presl, 1822 (cd_nom 84493)
+- Asplenium ramosum L., 1753 (cd_nom 614149)
+- Asplenium trichomanes-ramosum L., 1753 (cd_nom 161314)
+- Asplenium umbrosum Vill., 1786 (cd_nom 1042768)
+- Asplenium viride var. incisum Bernoulli, 1857 (cd_nom 618839)
+- Asplenium viride var. oblongum Christ, 1900 (cd_nom 144019)
+- Asplenium vogesiacum F.Schultz, 1866 (cd_nom 1042767)
+- Trichomanes viride (Huds.) Bubani, 1902 (cd_nom 127180)

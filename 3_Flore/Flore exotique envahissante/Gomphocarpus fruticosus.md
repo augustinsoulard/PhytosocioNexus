@@ -51,3 +51,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Asclepias cornuta (Decne.) Cordem., 1895 (cd_nom 710957)
+- Asclepias fruticosa L., 1753 (cd_nom 84244)
+- Asclepias salicifolia Salisb., 1796 (cd_nom 84250)
+- Gomphocarpus cornutus Decne., 1844 (cd_nom 710887)
+- Gomphocarpus fruticosus (L.) R. Br., 1809 (cd_nom 100542)

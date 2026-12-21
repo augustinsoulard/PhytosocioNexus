@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cistus aegyptiacus L., 1753 (cd_nom 91627)
+- Helianthemum inflatum Moench, 1794 (cd_nom 100934)

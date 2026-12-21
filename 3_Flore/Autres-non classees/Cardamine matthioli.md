@@ -20,3 +20,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Cardamine hayneana (Rchb.) Fritsch, 1897 (cd_nom 87923)
+- Cardamine hayneana Rchb., 1832 (cd_nom 618989)
+- Cardamine pratensis proles hayneana (Rchb.) Rouy & Foucaud, 1893 (cd_nom 152895)
+- Cardamine pratensis subsp. hayneana (Rchb.) P.Fourn., 1936 (cd_nom 132562)
+- Cardamine pratensis subsp. matthioli (Moretti) Nyman, 1878 (cd_nom 132563)

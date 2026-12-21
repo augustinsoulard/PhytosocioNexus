@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Myosotis arenaria Schrad. ex Schultz, 1819 (cd_nom 108994)
+- Myosotis micrantha auct. non Pall. ex Lehm., 1817 (cd_nom 109054)
+- Myosotis rigida Pomel, 1874 (cd_nom 109088)
+- Myosotis vestita Velen., 1902 (cd_nom 109111)

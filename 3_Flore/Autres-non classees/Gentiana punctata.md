@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Coilantha punctata (L.) G.Don, 1838 (cd_nom 92103)
+- Gentiana campanulata Jacq., 1778 (cd_nom 1010847)
+- Lexipyretum punctatum (L.) Dulac, 1867 (cd_nom 105865)
+- Pneumonanthe campanulata (Jacq.) F.W.Schmidt, 1796 (cd_nom 114090)
+- Pneumonanthe campestris F.W. Schmidt ex Steud., 1841 (cd_nom 114091)
+- Pneumonanthe punctata (L.) F.W.Schmidt, 1793 (cd_nom 114095)

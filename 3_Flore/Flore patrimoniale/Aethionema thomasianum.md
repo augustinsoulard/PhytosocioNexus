@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Aethionema saxatile subsp. thomasianum (J.Gay) P.Fourn., 1936 (cd_nom 130870)
+- Aethionema saxatile var. thomasianum (J.Gay) Thell. (cd_nom 142655)

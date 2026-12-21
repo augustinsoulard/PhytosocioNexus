@@ -49,3 +49,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Piptochaetium trichotomum (Nees) Griseb., 1879 (cd_nom 113732)
+- Stipa tenella Godr., 1853 (cd_nom 125189)
+- Stipa trichotoma Nees, 1829 (cd_nom 125194)
+- Urachne trichotoma (Nees) Trin., 1830 (cd_nom 128243)

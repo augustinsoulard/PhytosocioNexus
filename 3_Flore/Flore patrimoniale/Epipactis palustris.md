@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Arthrochilium palustre (L.) Beck , 1890 (cd_nom 84084)
+- Calliphyllon palustre (L.) Bubani, 1902 (cd_nom 87457)
+- Cymbidium palustre (L.) Sw., 1799 (cd_nom 93769)
+- Epipactis longifolia All., 1785 (cd_nom 96450)
+- Epipactis palustris f. ochroleuca (Barla) Verm., 1958 (cd_nom 1052672)
+- Epipactis palustris var. ochroleuca Barla, 1868 (cd_nom 619328)
+- Helleborine palustris (L.) Schrank, 1814 (cd_nom 619327)
+- Limodorum palustre (L.) Kuntze, 1891 (cd_nom 106031)
+- Serapias helleborine var. palustris L., 1753 (cd_nom 151527)
+- Serapias longiflora Asso, 1779 (cd_nom 122813)

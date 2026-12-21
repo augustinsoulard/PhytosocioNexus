@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Sinapis procumbens Poir., 1816 (cd_nom 618901)

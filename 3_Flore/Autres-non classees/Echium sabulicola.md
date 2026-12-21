@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Echium maritimum auct. non Willd., 1798 (cd_nom 95766)

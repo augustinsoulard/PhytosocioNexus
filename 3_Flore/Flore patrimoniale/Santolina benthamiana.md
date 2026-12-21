@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Santolina chamaecyparissus subsp. pecten Rouy, 1903 (cd_nom 140562)
+- Santolina chamaecyparissus subsp. pectinata auct. non (Lag.) Bonnier & Layens, 1894, sensu Bonnier & Layens, 1894 (cd_nom 140563)
+- Santolina chamaecyparissus var. hispanica Rouy, 1903 (cd_nom 1020216)
+- Santolina chamaecyparissus var. pectinata Fiori, 1903 (cd_nom 1020208)
+- Santolina chamaecyparissus var. ruscinonensis Rouy, 1903 (cd_nom 1020215)
+- Santolina pectinata Benth., 1826 (cd_nom 120798)

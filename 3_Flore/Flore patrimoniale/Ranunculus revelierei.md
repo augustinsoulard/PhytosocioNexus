@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ranunculus ophioglossifolius subsp. revelierei (Boreau) P.Fourn., 1936 (cd_nom 139759)
+- Ranunculus pedunculatus subsp. revelierei (Boreau) Nyman, 1878 (cd_nom 155030)
+- Ranunculus revelierei subsp. rodiei (Litard.) Tutin, 1964 (cd_nom 139790)
+- Ranunculus revelierei var. revelierei Boreau, 1857 (cd_nom 139789)
+- Ranunculus revelierei var. rodiei Litard., 1936 (cd_nom 150521)

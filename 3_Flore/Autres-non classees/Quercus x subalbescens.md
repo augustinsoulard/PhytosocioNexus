@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Quercus x albescens Rouy ex A.Camus, 1948 (cd_nom 964638)
+- Quercus x albescens Rouy, 1910 (cd_nom 1010291)
+- Quercus x albescens Rouy ex A. Camus, 1939 (cd_nom 1010292)

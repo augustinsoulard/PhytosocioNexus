@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Halimium halimifolium (L.) Willk., 1878 (cd_nom 100722)
+- Helianthemum halimifolium (L.) Pers., 1806 (cd_nom 100927)
+- Strobon halimifolium (L.) Raf., 1838 (cd_nom 125229)

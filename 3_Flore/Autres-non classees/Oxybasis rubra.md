@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Agathophytum rubrum (L.) Rchb., 1842 (cd_nom 80378)
+- Atriplex rubra (L.) Crantz, 1766 (cd_nom 85115)
+- Blitum polymorphum C.A. Mey., 1829 (cd_nom 86117)
+- Blitum polymorphum var. rubrum (L.) Beck, 1890 (cd_nom 773526)
+- Blitum rubrum (L.) C.A. Mey., 1829 (cd_nom 86119)
+- Botrys rubra (L.) Lunell, 1916 (cd_nom 86211)
+- Chenopodium rubrum L., 1753 (cd_nom 90801)
+- Chenopodium rubrum subsp. rubrum L., 1753 (cd_nom 133244)
+- Orthospermum rubrum (L.) Opiz, 1852 (cd_nom 111781)
+- Orthosporum rubrum (L.) T.Nees, 1835 (cd_nom 111785)

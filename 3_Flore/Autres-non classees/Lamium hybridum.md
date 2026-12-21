@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lamium dissectum With., 1796 (cd_nom 104867)
+- Lamium hybridum subsp. dissectum (With.) Gams, 1927 (cd_nom 137082)
+- Lamium hybridum var. dissectum (With.) Mutel, 1836 (cd_nom 1036657)
+- Lamium incisum Willd., 1800 (cd_nom 104880)
+- Lamium purpureum subsp. hybridum (Vill.) Nyman, 1881 (cd_nom 137084)
+- Lamium purpureum var. hybridum (Vill.) Vill., 1787 (cd_nom 619807)
+- Lamium purpureum var. incisum (Willd.) Pers., 1806 (cd_nom 619808)
+- Lamium purpureum var. moluccellifolium Schumach., 1801 (cd_nom 619809)

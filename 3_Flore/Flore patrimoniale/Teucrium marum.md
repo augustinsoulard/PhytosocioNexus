@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Chamaedrys marum (L.) Moench, 1794 (cd_nom 90429)
+- Teucrium maritimum Lam., 1779 (cd_nom 126005)
+- Teucrium marum subsp. marum L., 1753 (cd_nom 141570)
+- Teucrium odorum Salisb., 1796 (cd_nom 126013)

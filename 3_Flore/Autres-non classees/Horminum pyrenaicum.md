@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Melissa horminum Clairv., 1811 (cd_nom 107987)
+- Melissa pyrenaica (L.) Scop., 1769 (cd_nom 107995)
+- Pasina pyrenaea Bubani, 1897 (cd_nom 112473)
+- Thymus horminum E.H.L. Krause, 1903 (cd_nom 126529)

@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Lythrum bibracteatum Salzm. ex DC., 1828 (cd_nom 968325)
+- Lythrum dibracteatum Salzm. ex Guss., 1843 (cd_nom 107099)
+- Lythrum salzmannii Jord., 1847 (cd_nom 107118)
+- Lythrum sophiae Klokov, 1946 (cd_nom 107119)
+- Lythrum thymifolia var. majus DC., 1828 (cd_nom 1015039)

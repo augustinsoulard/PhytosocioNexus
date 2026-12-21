@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Parietarietum lusitanicae Sutter 1973 nom. inval. (art. 3b).
 
 **Description :** Végétation annuelle rase, au recouvrement très variable selon le substrat, formant un petit ourlet éphémère dominé par Parietaria lusitanica.
 
@@ -25,3 +24,6 @@ Association décrite du sud de la péninsule Ibérique et placée par de Foucaul
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Parietario%20lusitanicae-Geranietum%20purpurei.png)
+
+## Synonymes
+- Parietarietum lusitanicae Sutter 1973 nom. inval. (art. 3b)

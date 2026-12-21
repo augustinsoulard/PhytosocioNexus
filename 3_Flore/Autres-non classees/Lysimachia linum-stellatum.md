@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asterolinon linum-stellatum (L.) Duby, 1844 (cd_nom 84768)
+- Asterolinon lysimachioideum St.-Lag., 1880 (cd_nom 84769)
+- Asterolinon pusillum Bubani, 1897 (cd_nom 84770)
+- Asterolinon serpyllifolium Ball, 1884 (cd_nom 84771)
+- Asterolinon stellatum Hoffmanns. & Link, 1820 (cd_nom 84772)
+- Borissa linum-stellatum Raf. ex Steud., 1840 (cd_nom 86166)
+- Lysimachia linifolia Salisb., 1796 (cd_nom 107065)
+- Lysimachia serpyllifolia Poir., 1814 (cd_nom 107082)
+- Lysimachia stellata St.-Lag., 1880 (cd_nom 107083)

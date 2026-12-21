@@ -38,3 +38,27 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Aster minutus (L.) Kuntze, 1891 (cd_nom 84680)
+- Solidago alpestris Waldst. & Kit. ex Willd., 1803 (cd_nom 124155)
+- Solidago alpina Salisb., 1796 (cd_nom 124157)
+- Solidago armena Kem.-Nath., 1938 (cd_nom 124161)
+- Solidago cambrica Huds., 1762 (cd_nom 124163)
+- Solidago caucasica Kem.-Nath., 1938 (cd_nom 124166)
+- Solidago hartmanniana (Rouy) A.W.Hill, 1926 (cd_nom 124172)
+- Solidago minuta L., 1763 (cd_nom 124181)
+- Solidago monticola Jord. ex Boreau, 1857 (cd_nom 124183)
+- Solidago parvula Jeanb. & Timb.-Lagr., 1876 (cd_nom 124189)
+- Solidago virgaurea proles alpestris (Waldst. & Kit.) Rouy, 1903 (cd_nom 154030)
+- Solidago virgaurea proles alpicola Rouy, 1903 (cd_nom 154031)
+- Solidago virgaurea proles cambrica (Huds.) Rouy, 1903 (cd_nom 154032)
+- Solidago virgaurea proles hartmanniana Rouy, 1903 (cd_nom 154034)
+- Solidago virgaurea proles minuta (L.) Rouy, 1903 (cd_nom 154037)
+- Solidago virgaurea subsp. alpestris (Waldst. & Kit. ex Willd.) Gremli, 1878 (cd_nom 611925)
+- Solidago virgaurea var. alpina Murith, 1810 (cd_nom 151912)
+- Solidago virgaurea var. bertiana De Not., 1848 (cd_nom 151913)
+- Solidago virgaurea var. cambrica (Huds.) DC., 1836 (cd_nom 151914)
+- Solidago virgaurea var. humillima Wahlenb., 1814 (cd_nom 151917)
+- Solidago virgaurea var. minuta (L.) DC., 1836 (cd_nom 151918)
+- Solidago virgaurea var. pumila Gaudin, 1829 (cd_nom 151920)

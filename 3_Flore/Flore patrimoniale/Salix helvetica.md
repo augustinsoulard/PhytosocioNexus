@@ -38,3 +38,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Salix lapponum subsp. helvetica (Vill.) Nyman, 1881 (cd_nom 140459)
+- Salix velutina Schleich., 1809 (cd_nom 120253)

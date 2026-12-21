@@ -51,3 +51,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cryptostachys vaginatus Steud., 1854 (cd_nom 93473)
+- Sporobolus filiculmis L.H.Dewey, 1894 (cd_nom 124717)
+- Sporobolus minor Vasey ex A.Gray, 1890 (cd_nom 124723)
+- Vilfa vaginiflora Torr. ex A.Gray, 1834 (cd_nom 620861)

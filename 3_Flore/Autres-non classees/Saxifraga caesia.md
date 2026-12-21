@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Chondrosea caesia (L.) Haw., 1821 (cd_nom 90975)
+- Evaiezoa caesia (L.) Raf., 1837 (cd_nom 97876)
+- Saxifraga diapensioides subsp. caesia (L.) Bonnier & Layens, 1894 (cd_nom 140621)
+- Saxifraga recurvifolia Lapeyr., 1801 (cd_nom 121171)

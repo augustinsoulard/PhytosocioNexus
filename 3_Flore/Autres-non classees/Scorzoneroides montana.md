@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Leontodon montanus Lam., 1779 (cd_nom 105509)
+- Leontodon montanus subsp. montanus Lam., 1779 (cd_nom 137194)
+- Leontodon taraxaci auct. non (L.) Loisel., 1807 (cd_nom 105524)

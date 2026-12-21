@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Artemisia chamaemelifolia subsp. chamaemelifolia Vill., 1779 (cd_nom 131723)
+- Artemisia iberica Boiss. ex Boiss. & Buhse, 1860 (cd_nom 83986)
+- Artemisia stechmanniana Besser, 1834 (cd_nom 84047)

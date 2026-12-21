@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Peltactila aurea (Desf.) Raf., 1838 (cd_nom 112642)
+- Platyspermum aureum (Desf.) Pomel, 1874 (cd_nom 114041)

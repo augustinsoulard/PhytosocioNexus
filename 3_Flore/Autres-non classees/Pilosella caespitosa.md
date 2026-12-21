@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Hieracium auricula subsp. pratense (Tausch) Bonnier & Layens, 1894 (cd_nom 154801)
+- Hieracium besserianum Spreng., 1826 (cd_nom 101707)
+- Hieracium caespitosum Dumort., 1827 (cd_nom 101759)
+- Hieracium collinum sensu H.J.Coste, 1903 (cd_nom 101833)
+- Hieracium collinum subsp. dissolutum Nägeli & Peter (cd_nom 619623)
+- Hieracium collinum subsp. leptocaulon Nägeli & Peter (cd_nom 619624)
+- Hieracium dissolutum (Nägeli & Peter) Üksip, 1960 (cd_nom 101910)
+- Hieracium leptocaulon (Nägeli & Peter) Üksip, 1960 (cd_nom 102151)
+- Hieracium pratense Tausch, 1828 (cd_nom 102391)
+- Hieracium pratense subsp. caespitosum (Dumort.) Zahn, 1929 (cd_nom 136235)
+- Hieracium pratense subsp. sudetorum Nägeli & Peter (cd_nom 619625)
+- Hieracium sudetorum (Nägeli & Peter) Üksip (cd_nom 102621)
+- Pilosella pratensis (Tausch) F.W.Schultz & Sch.Bip., 1862 (cd_nom 113531)

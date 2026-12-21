@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Crocus lacteus Sabine, 1830 (cd_nom 93233)

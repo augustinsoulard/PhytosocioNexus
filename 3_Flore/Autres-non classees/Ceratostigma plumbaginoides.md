@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Plumbago larpentae Lindl., 1847 (cd_nom 114082)
+- Plumbago larpentiae Lindl., 1847 (cd_nom 614969)
+- Valoradia plumbaginoides (Bunge) Boiss., 1848 (cd_nom 128505)

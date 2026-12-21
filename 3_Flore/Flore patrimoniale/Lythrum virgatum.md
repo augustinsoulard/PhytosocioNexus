@@ -25,3 +25,7 @@ auteurs:
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Indicatrice zone humide** : Oui
 * **Intérêt patrimonial PACA** : MAJEUR
+
+## Synonymes
+- Lythrum austriacum Jacq., 1762 (cd_nom 107094)
+- Salicaria virgata (L.) Moench, 1794 (cd_nom 119872)

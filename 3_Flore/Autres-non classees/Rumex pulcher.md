@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Lapathum pulchrum (L.) Moench, 1802 (cd_nom 104965)
+- Rumex pulcher subsp. suffocatus (Moris ex Bertol.) Nyman, 1881 (cd_nom 140384)
+- Rumex suffocatus Moris ex Bertol., 1840 (cd_nom 119592)

@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Geranium eugeniae (Sennen) Sennen, 1929 (cd_nom 1012876)
+- Geranium freyeri Griseb., 1843 (cd_nom 100064)
+- Geranium nodosum subsp. eugeniae Sennen, 1928 (cd_nom 135059)

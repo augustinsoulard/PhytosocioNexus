@@ -33,3 +33,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Delphinium pictum subsp. pictum Willd., 1809 (cd_nom 133782)

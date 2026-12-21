@@ -41,3 +41,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Cyperus colchicus K.Koch, 1848 (cd_nom 93909)
+- Cyperus japonicus Miq., 1866 (cd_nom 93955)
+- Cyperus makinoi Nakai, 1912 (cd_nom 93970)
+- Cyperus monti L.f., 1782 (cd_nom 93976)
+- Cyperus robustior Gand., 1876 (cd_nom 94010)
+- Duvaljouvea serotina (Rottb.) Palla, 1905 (cd_nom 95638)
+- Juncellus serotinus (Rottb.) C.B.Clarke, 1893 (cd_nom 104085)
+- Pycreus monti P. Beauv. ex Rchb., 1830 (cd_nom 1006527)
+- Pycreus serotinus (Rottb.) Hayek, 1932 (cd_nom 116484)

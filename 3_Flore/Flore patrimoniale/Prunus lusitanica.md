@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cerasus lusitanica (L.) Loisel., 1812 (cd_nom 90158)
+- Cerasus lusitanica (L.) Dum.Cours., 1802 (cd_nom 934305)
+- Laurocerasus lusitanica (L.) M.Roem., 1847 (cd_nom 105292)
+- Prunus sempervirens Salisb., 1796 (cd_nom 116135)

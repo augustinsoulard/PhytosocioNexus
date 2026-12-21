@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Linarieto - Galietum pusilli Molin. 1934.
 
 **Description :** Végétation vivace, au recouvrement très faible du fait d'une érosion rapide du substrat, se développant dans les fentes étroites des parois rocheuses. Galium pusillum marque la physionomie par ses petites touffes accrochées à la roche accompagnées de quelques petites fougères du genre Asplenium.
 
@@ -30,3 +29,6 @@ Molinier (1934) cite plusieurs autres espèces comme caractéristiques de son as
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Chaenorrhino%20origanifolii-Galietum%20pusilli.png)
+
+## Synonymes
+- Linarieto - Galietum pusilli Molin. 1934

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Abacosa onobrychioides (L.) Alef., 1861 (cd_nom 79314)
+- Vicia elegans auct. non Guss., 1828, sensu Godr., 1849 (cd_nom 129164)
+- Vicia onobrychioides var. angustissima Ser., 1825 (cd_nom 152460)
+- Vicia violacea Dulac, 1867 (cd_nom 129342)

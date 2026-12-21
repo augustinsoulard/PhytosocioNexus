@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Astragalus massiliensis (Mill.) Lam., 1783 (cd_nom 84865)
+- Astragalus massiliensis var. salvatoris Willk. (cd_nom 618847)
+- Tragacantha massiliensis Mill., 1768 (cd_nom 618846)

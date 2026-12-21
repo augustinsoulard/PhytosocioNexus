@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Laterifissum minus (C.C.Gmel.) Dulac, 1867 (cd_nom 105142)
+- Montia arvensis Wallr., 1840 (cd_nom 108780)
+- Montia chabertii Gand., 1875 (cd_nom 108782)
+- Montia fontana subsp. chondrosperma (Fenzl) Walters, 1953 (cd_nom 137878)
+- Montia fontana subsp. minor (C.C. Gmel.) W.R. Hayw., 1872 (cd_nom 137882)
+- Montia fontana subsp. verna (Neck.) Dostál, 1948 (cd_nom 137886)
+- Montia fontana var. chondrosperma Fenzl, 1843 (cd_nom 148794)
+- Montia minor C.C.Gmel., 1805 (cd_nom 108792)
+- Montia minor var. latifolia Cariot & St.-Lag., 1889 (cd_nom 148797)
+- Montia verna Neck., 1768 (cd_nom 108798)

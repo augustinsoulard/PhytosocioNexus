@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cineraria collina Salisb., 1796 (cd_nom 91233)
+- Cineraria korabensis Kümmerle & Jáv., 1921 (cd_nom 91243)
+- Senecio aucheri DC., 1838 (cd_nom 122551)
+- Senecio heldreichii Boiss., 1846 (cd_nom 122623)
+- Senecio jailicola Juz., 1953 (cd_nom 122639)
+- Senecio korabensis Kümmerle & Jáv., 1921 (cd_nom 122641)
+- Senecio parnassi Boiss. & Heldr., 1875 (cd_nom 122682)

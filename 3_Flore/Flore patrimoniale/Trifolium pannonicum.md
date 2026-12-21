@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium nemorosum Gaterau, 1789 (cd_nom 127400)
+- Trifolium pannonicum subsp. pannonicum Jacq., 1767 (cd_nom 141881)

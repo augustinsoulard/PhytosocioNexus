@@ -34,3 +34,11 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Artemisia maritima proles pseudogallica Rouy, 1903 (cd_nom 152781)
+- Artemisia maritima var. maritima L., 1753 (cd_nom 143892)
+- Artemisia maritima var. pseudogallica (Rouy) J.Duvign. & Lambinon, 1967 (cd_nom 143893)
+- Artemisia pseudogallica (Rouy) A.W.Hill, 1926 (cd_nom 84024)
+- Artemisia x mixta Foucaud, 1900 (cd_nom 84073)
+- Artemisia x tortuosa Foucaud, 1900 (cd_nom 84081)

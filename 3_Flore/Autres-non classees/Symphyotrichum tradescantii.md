@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Aster tradescantii L., 1763 (cd_nom 621747)

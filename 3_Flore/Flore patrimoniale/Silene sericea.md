@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Silene pubescens Loisel., 1807 (cd_nom 123605)

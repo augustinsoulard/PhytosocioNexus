@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Asplenium x suevicum Bertsch ex D.E.Mey., 1963 (cd_nom 84606)

@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Agathryon filiforme (L.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052381)
+- Juncus brachyspathus Maxim., 1859 (cd_nom 104139)
+- Juncus curvatus Buchenau, 1906 (cd_nom 104162)
+- Juncus transsilvanicus Schur, 1853 (cd_nom 104357)
+- Juncus trichodes Steud., 1855 (cd_nom 104361)

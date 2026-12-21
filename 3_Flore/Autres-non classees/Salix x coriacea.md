@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x conformis Schleich. ex Wimm. (cd_nom 120329)

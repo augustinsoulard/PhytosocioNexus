@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Calycomorphum subterraneum (L.) C.Presl, 1832 (cd_nom 87549)
+- Triphylloides comosa Moench, 1794 (cd_nom 127608)

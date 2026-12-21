@@ -44,14 +44,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **Local : **En région PACA : Dans la plaine des Maures, cette espèce tend à envahir les prairies humides bordant les mares temporaires à isoètes *Isoetes* spp., menaçant des espèces et des milieux à haute valeur patrimoniale. Elle forme des populations denses sur les gazons, les pelouses, dans les fossés et préfère les sols humides bien que résistante à la sécheresse, à l’inverse du paspale à deux épis.
+**Impacts écologiques** : **Local:** En région PACA : Dans la plaine des Maures, cette espèce tend à envahir les prairies humides bordant les mares temporaires à isoètes *Isoetes* spp., menaçant des espèces et des milieux à haute valeur patrimoniale. Elle forme des populations denses sur les gazons, les pelouses, dans les fossés et préfère les sols humides bien que résistante à la sécheresse, à l’inverse du paspale à deux épis.
 
-**D'après la bibliographie : **Le paspale dilaté exclut les peuplements de flore indigène là où il s'établit en peuplement monospécifique.
-**Impacts sanitaires** : **D'après la bibliographie : **L'espèce elle même n'est pas toxique mais peut être porteuse du champignon *Claviceps paspali*, lui toxique pour la faune herbivore.
-**Impacts sur les activités humaines** : **Local : **En région PACA : Adventice des cultures, elle se trouve aujourd'hui dans les près humides où l'on fauche le foin de Crau et en bordure des rizières en Camargue (Molinier & Tallon, 1950).
+**D'après la bibliographie:** Le paspale dilaté exclut les peuplements de flore indigène là où il s'établit en peuplement monospécifique.
+**Impacts sanitaires** : **D'après la bibliographie:** L'espèce elle même n'est pas toxique mais peut être porteuse du champignon *Claviceps paspali*, lui toxique pour la faune herbivore.
+**Impacts sur les activités humaines** : **Local:** En région PACA : Adventice des cultures, elle se trouve aujourd'hui dans les près humides où l'on fauche le foin de Crau et en bordure des rizières en Camargue (Molinier & Tallon, 1950).
 
-**D'après la bibliographie : **Adventice des cultures pérennes et vergers en Australie, des rizières en Asie du sud-ouest, et des plantations de canne à sucre à la réunion (Marita *et al.*, 1999).
-**Aspects positifs** : **D'après la bibliographie : **Le paspale dilaté est une excellente protection contre l'érosion grâce à son réseau de stolons. Il est utilisé comme plante fourragère et pâturée dans plusieurs régions du monde (États-Unis, Australie, Nouvelle-Zélande).
+**D'après la bibliographie:** Adventice des cultures pérennes et vergers en Australie, des rizières en Asie du sud-ouest, et des plantations de canne à sucre à la réunion (Marita *et al.*, 1999).
+**Aspects positifs** : **D'après la bibliographie:** Le paspale dilaté est une excellente protection contre l'érosion grâce à son réseau de stolons. Il est utilisé comme plante fourragère et pâturée dans plusieurs régions du monde (États-Unis, Australie, Nouvelle-Zélande).
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion du paspale dilaté** : ne pas accepter de recevoir de la terre dont on ignore la provenance. Ne pas laisser les sols à nu à proximité des sites envahis par cette espèce.
@@ -80,9 +80,9 @@ Si les rémanents ne contiennent pas de graines (mûres), ceux-ci peuvent être 
 - **Molinier R. & Tallon G., 1950**. La végétation de la Crau. *Revue Générale de Botanique,* 675: 300-315.
 - **Muller S. (coord)., 2004**. Plantes invasives en France: état des connaissances et propositions d'actions. Collections Patrimoines Naturels (Vol. 62), Publications Scientifiques du Muséum national d'histoire naturelle, Paris, France. 168 p.
 
-**Citation recommandée** : **CBNMed, 2021.** Paspalum dilatatum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021.** *Paspalum dilatatum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, MR, MLB, AC, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=112482)
 
@@ -104,3 +104,18 @@ Si les rémanents ne contiennent pas de graines (mûres), ceux-ci peuvent être 
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Digitaria dilatata (Poir.) H.J.Coste, 1906 (cd_nom 94978)
+- Panicum platense (Spreng.) Kuntze, 1898 (cd_nom 112216)
+- Paspalum dilatatum var. decumbens Vasey, 1886 (cd_nom 149265)
+- Paspalum dilatatum var. eriophorum (Schult.) Steud., 1841 (cd_nom 149266)
+- Paspalum dilatatum var. pauciciliatum Parodi, 1937 (cd_nom 149267)
+- Paspalum dilatatum var. sacchariferum Arechav., 1894 (cd_nom 149268)
+- Paspalum eriophorum Schult. & Schult.f., 1827 (cd_nom 112486)
+- Paspalum lanatum auct. non Kunth, 1816, sensu Spreng., 1827 (cd_nom 112497)
+- Paspalum ovatum Nees ex Trin., 1826 (cd_nom 112501)
+- Paspalum ovatum var. grandiflorum Nees, 1829 (cd_nom 149272)
+- Paspalum pauciciliatum (Parodi) Herter, 1940 (cd_nom 112503)
+- Paspalum pedunculare J.Presl, 1830 (cd_nom 112504)
+- Paspalum platense Spreng., 1825 (cd_nom 112505)

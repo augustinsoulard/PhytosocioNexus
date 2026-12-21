@@ -41,3 +41,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Dactylorhiza cruenta (O.F.Müll.) Soó, 1962 (cd_nom 94249)
+- Dactylorhiza incarnata subsp. haematodes (Rchb.) Soó, 1962 (cd_nom 159486)
+- Dactylorhiza incarnata var. cruenta (O.F.Müll.) Hyl., 1966 (cd_nom 146002)
+- Orchis cruenta O.F.Müll., 1782 (cd_nom 110837)
+- Orchis cruenta var. haematodes (Rchb.) Neuman, 1909 (cd_nom 1054638)
+- Orchis cruenta var. subelliptica Neuman, 1909 (cd_nom 619222)
+- Orchis haematodes Rchb., 1830 (cd_nom 110872)
+- Orchis incarnata subsp. cruenta (O.F.Müll.) Nyman, 1882 (cd_nom 1054637)

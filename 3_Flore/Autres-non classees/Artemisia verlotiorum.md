@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Artemisia selengensis auct. non Turcz. ex Besser, 1834, sensu H.J.Coste, 1906 (cd_nom 84039)
+- Artemisia vestita Wall., 1831 (cd_nom 84058)
+- Artemisia vulgaris subsp. verlotiorum (Lamotte) Bonnier, 1922 (cd_nom 131740)

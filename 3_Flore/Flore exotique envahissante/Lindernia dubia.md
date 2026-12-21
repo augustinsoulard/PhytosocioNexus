@@ -33,7 +33,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Majeure ; Pyrénées : Non envahissante ; Méd. Occ. : Alerte ; Méd. PACA : Alerte ; Massif Central : Emergente ; Alpine : Absente
 
 **Description** :
-- **Port : **plante annuelle herbacée couchée ou dressée, entièrement glabre**.**
+- **Port:** plante annuelle herbacée couchée ou dressée, entièrement glabre**.**
 - **Tige** : quadrangulaire, couchée-étalée ou parfois dressée.
 - **Fleurs** : solitaires de 5 à 8 mm de long, aux pédoncules de dépassant pas les feuilles. Elles sont blanches à violet clair, elles se trouvent à la base des feuilles. Floraison de juin à octobre.
 - **Fruits : capsule ovoïde-oblongue.**
@@ -48,9 +48,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La lindernie fausse-gratiole forme des populations denses sur les vases exondées, où elle concurrence la flore indigène comme par exemple *Limosella aquatica*, *Cyperus michelianus* ou *Lindernia palustris*, espèce protégée au niveau national et citée à l'annexe IV de la directive Habitats-Faune-Flore et dans la Convention de Berne.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La lindernie fausse-gratiole fait partie des espèces majeures responsables de l'enherbement des rizières. Le CIRAD (Centre de coopération internationale en recherche agronomique pour le développement) précise que l'espèce pousse dans un tiers des parcelles de riz camarguaises.
+**Impacts écologiques** : **D'après la bibliographie:** La lindernie fausse-gratiole forme des populations denses sur les vases exondées, où elle concurrence la flore indigène comme par exemple *Limosella aquatica*, *Cyperus michelianus* ou *Lindernia palustris*, espèce protégée au niveau national et citée à l'annexe IV de la directive Habitats-Faune-Flore et dans la Convention de Berne.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La lindernie fausse-gratiole fait partie des espèces majeures responsables de l'enherbement des rizières. Le CIRAD (Centre de coopération internationale en recherche agronomique pour le développement) précise que l'espèce pousse dans un tiers des parcelles de riz camarguaises.
 
 **Gestion** :
 - **Prévention** : Une des mesures préventives à son installation durable pourrait être de réduire le niveau trophique des cours d'eau et des étangs colonisés, afin d'éviter de favoriser cette espèce. Limiter le transport de terre et de matériaux, pouvant être contaminés par les graines de cette espèce.
@@ -70,9 +70,9 @@ sources:
 - **Marnotte P., Carrara A., Dominati E., Girardot F., 2006**. Plantes des rizières de Camargue. Paris : Centre de coopération internationale en recherche agronomique pour le développement / Arles : Centre français du riz, Parc naturel régional de Camargue, éditions Quae, coll. Guide pratique. 262 p.
 - **Val'hor, 2020**. *Lindernia dubia *[en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Lindernia dubia [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Lindernia dubia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, PS, MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=106252)
 
@@ -95,3 +95,30 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Capraria gratioloides L., 1759 (cd_nom 87816)
+- Gratiola anagallidea Michx., 1803 (cd_nom 621351)
+- Gratiola dubia L., 1753 (cd_nom 100575)
+- Gratiola inaequalis Walter, 1788 (cd_nom 1014991)
+- Ilysanthes anagallidea (Michx.) Raf., 1840 (cd_nom 1014990)
+- Ilysanthes attenuata (Muhl. ex Elliott) Small, 1896 (cd_nom 103538)
+- Ilysanthes brevipes Raf., 1840 (cd_nom 103539)
+- Ilysanthes dubia (L.) Barnhart, 1899 (cd_nom 103540)
+- Ilysanthes gratioloides Benth., 1846 (cd_nom 103541)
+- Ilysanthes riparia Raf., 1820 (cd_nom 103542)
+- Limnophila dubia (L.) M.R. Almeida, 2001 (cd_nom 851749)
+- Lindernia anagallidea (Michx.) Pennell, 1935 (cd_nom 611065)
+- Lindernia attenuata Muhl. ex Elliott, 1816 (cd_nom 106251)
+- Lindernia dilatata Muhl. ex Elliott, 1816 (cd_nom 851751)
+- Lindernia dubia subsp. major (Pursh) Pennell, 1935 (cd_nom 137354)
+- Lindernia dubia var. dubia (L.) Pennell, 1935 (cd_nom 137353)
+- Lindernia dubia var. major (Pursh) Pennell ex Deam, 1940 (cd_nom 718710)
+- Lindernia dubia var. riparia (Raf.) Fernald, 1942 (cd_nom 851750)
+- Lindernia gratioloides Poir. ex Steud., 1821 (cd_nom 106254)
+- Lindernia gratioloides J. Lloyd, 1876 (cd_nom 106256)
+- Lindernia neocaledonica S.Moore, 1921 (cd_nom 671587)
+- Lindernia pyxidaria L., 1771 (cd_nom 106259)
+- Lindernia pyxidaria [rang non précisé] gratioloides Bonnier & Layens, 1894 (cd_nom 137355)
+- Lindernia pyxidaria var. major Pursh, 1814 (cd_nom 148243)
+- Vandellia pyxidaria Maxim., 1875 (cd_nom 128509)

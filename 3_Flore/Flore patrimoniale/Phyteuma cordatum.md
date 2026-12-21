@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Phyteuma balbisii A.DC., 1830 (cd_nom 113360)
+- Phyteuma michelii subsp. alpini Ces. ex Arcang., 1882 (cd_nom 138755)

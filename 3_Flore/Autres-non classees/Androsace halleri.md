@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Androsace carnea subsp. halleri (L.) P.Fourn., 1937 (cd_nom 131366)
+- Androsace carnea subsp. lachenalii (C.C.Gmel.) Rouy, 1908 (cd_nom 131367)
+- Androsace carnea subsp. rosea (Jord. & Fourr.) Gremli, 1890 (cd_nom 131370)
+- Androsace carnea var. elongata Cadevall, 1910 (cd_nom 143509)
+- Androsace carnea var. halleri (L.) L., 1762 (cd_nom 143510)
+- Androsace lachenalii C.C.Gmel., 1805 (cd_nom 162124)
+- Androsace rosea Jord. & Fourr., 1868 (cd_nom 82533)

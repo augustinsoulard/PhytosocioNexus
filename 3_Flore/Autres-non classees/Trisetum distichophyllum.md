@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Aira halleri Honck., 1782 (cd_nom 80880)
+- Avena disticha Lam., 1783 (cd_nom 85242)
+- Avena distichophylla Vill., 1779 (cd_nom 85243)
+- Trisetum albanicum Jáv., 1920 (cd_nom 127643)
+- Trisetum distichophyllum subsp. albanicum (Jáv.) Hayek, 1932 (cd_nom 141941)
+- Trisetum distichophyllum subsp. delphinense Beauverd, 1934 (cd_nom 141943)

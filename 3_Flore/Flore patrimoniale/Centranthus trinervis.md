@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Centranthus nervosus Moris, 1828 (cd_nom 89886)
+- Ocymastrum trinerve (Viv.) Kuntze, 1891 (cd_nom 109815)
+- Valeriana trinervis Viv., 1824 (cd_nom 128444)

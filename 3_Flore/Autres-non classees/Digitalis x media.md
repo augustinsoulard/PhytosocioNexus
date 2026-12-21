@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Digitalis x media Roth ex P.Fourn., 1937 (cd_nom 94964)

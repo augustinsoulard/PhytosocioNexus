@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Chondrosea calyciflora (Lapeyr.) Haw., 1821 (cd_nom 90977)
+- Saxifraga calyciflora Lapeyr., 1801 (cd_nom 120996)

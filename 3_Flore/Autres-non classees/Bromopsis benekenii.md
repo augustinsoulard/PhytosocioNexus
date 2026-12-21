@@ -35,3 +35,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bromopsis ramosa subsp. benekenii (Lange) Tzvelev, 1973 (cd_nom 132231)
+- Bromus asper Beneken (cd_nom 618904)
+- Bromus asper subsp. benekenii (Lange) Halácsy & Heinr.Braun (cd_nom 132239)
+- Bromus asper var. benekenii (Lange) Syme, 1873 (cd_nom 144461)
+- Bromus benekenii (Lange) Trimen, 1872 (cd_nom 86546)
+- Bromus benekenii var. dalmaticus Degen & Lengyel, 1936 (cd_nom 144464)
+- Bromus benekenii var. villosus Podp., 1922 (cd_nom 144465)
+- Bromus ramosus subsp. benekenii (Lange) Schinz & Thell., 1923 (cd_nom 132289)
+- Bromus ramosus var. benekenii (Lange) Asch. & Graebn., 1901 (cd_nom 144680)
+- Schedonorus benekenii Lange, 1871 (cd_nom 121466)
+- Zerna benekenii (Lange) Lindm., 1918 (cd_nom 130638)
+- Zerna ramosa subsp. benekenii (Lange) Tzvelev, 1971 (cd_nom 142513)

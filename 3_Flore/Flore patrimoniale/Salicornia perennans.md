@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Salicornia prostrata Pall., 1803 (cd_nom 1021675)

@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphorbia characias subsp. veneta auct. non (Willd.) Litard., 1936 (cd_nom 134358)
+- Euphorbia lycia Boiss., 1862 (cd_nom 97570)
+- Euphorbia melapetala Gasp. ex Guss., 1830 (cd_nom 1009314)
+- Euphorbia sibthorpii Boiss., 1860 (cd_nom 97670)
+- Euphorbia veneta auct. non Willd., 1809 (cd_nom 97698)
+- Euphorbia wulfenii Hoppe ex W.D.J.Koch, 1837 (cd_nom 97710)
+- Tithymalus wulfenii (Hoppe ex W.D.J.Koch) Soják, 1972 (cd_nom 126787)

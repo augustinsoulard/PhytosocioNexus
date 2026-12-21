@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche fraasii F.W.Schultz, 1843 (cd_nom 111541)
+- Orobanche lavandulacea Rchb., 1831 (cd_nom 111587)
+- Phelipanche lavandulacea subsp. lavandulacea (F.W.Schultz) Pomel, 1874 (cd_nom 612540)
+- Phelypaea lavandulacea (Rchb.) Reut., 1847 (cd_nom 113118)
+- Phelypaea lavandulacea F.W.Schultz, 1846 (cd_nom 161944)
+- Phelypaea psoraleae-bituminosae Sennen (cd_nom 113127)

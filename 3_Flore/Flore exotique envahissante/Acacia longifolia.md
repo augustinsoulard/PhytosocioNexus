@@ -49,13 +49,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J **F** **M** **A** M J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : les peuplements denses affectent la végétation indigène dans le Var et les Alpes-Maritimes.
+**Impacts écologiques** : **Local:** En région PACA : les peuplements denses affectent la végétation indigène dans le Var et les Alpes-Maritimes.
 
-**D'après la bibliographie : **Les peuplements de cette espèce appauvrissent la flore locale et modifient les propriétés du sol, favorisant ainsi son développement.
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les mesures de contrôle de l'espèce engendre des coûts élevés (Invasoras, 2020).
+**D'après la bibliographie:** Les peuplements de cette espèce appauvrissent la flore locale et modifient les propriétés du sol, favorisant ainsi son développement.
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les mesures de contrôle de l'espèce engendre des coûts élevés (Invasoras, 2020).
 La présence d'*A. longifolia* augmente aussi le risque et l'intensité des incendies (CAL-IPC, 2020).
-**Aspects positifs** : **D'après la bibliographie : **Aucun aspect positif connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Aucun aspect positif connu actuellement.
 
 **Gestion** :
 - **Prévention** : La plantation de l'espèce doit être évitée.
@@ -69,8 +69,8 @@ Le **bâchage** (après débroussaillemet et coupe des gros sujets) peut éviter
 La **fauche (ou le débroussaillement)** permet d'épuiser les réserves du mimosa par une coupe systématique des rejets. 3 ou 4 passages par an sont nécessaires pour épuiser les réserves. C'est une méthode longue, qui nécessite des fauches régulières pendant plusieurs années. Il est nécessaire de prévoir un passage sur la zone 4 fois par an (2 au printemps et 2 à l'automne) pour pister l'apparition de semis et les arracher de manière systématique (Cabasse, 2015).
 - **Méthodes de contrôle ou d’éradication chimiques** : Il n'y a actuellement aucun retour d'expérience connu sur l'efficacité de l'utilisation de techniques chimiques sur cette espèce. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Des essais de **contrôle biologique** ont été menés avec comme agent de contrôle l’hyménoptère d’origine australienne *Trichilogaster acaciaelongifoliae* et le charançon *Melanterius ventralis*. Ces deux insectes s’attaquent aux graines d’*A. longifolia* et *Trichilogaster acaciaelongifoliae* consomme également les bourgeons floraux et végétatifs. Ensemble, ces deux agents biologiques ont diminué le potentiel de reproduction d’*A. longifolia* de plus de 90 % en Afrique du Sud où ils ont été relâchés (Dennill *et al.,* 1999).  Les résultats se sont révélés positifs à l’échelle locale (Denill & Donnelly, 1991), mais l’agent s’est ensuite déplacé sur d'autres populations d’*Acacia* spp.
-- **Autres méthodes de contrôle ou d’éradication** : D'après la bibliographie, le **déclenchement de feux contrôlés** est souvent pratiqué en complément d'une gestion mécanique. Le feu favorise la germination des semences en dormance dans le sol (caractère pyrophyle d'*Acacia longifolia*) qu'un arrachage manuel permettra d'éliminer par la suite. La prise en charge des arbres adultes est néanmoins préalable à l'usage du feu afin d'éviter les rejets de souche. Cette méthode de gestion ne s'applique que dans le cas d'une station quasi-monospécifique où la végétation indigène a quasiment disparue. **Attention! le brûlage dirigé est un outil de gestion qui doit être utilisé avec précaution dans un cadre réglementaire précis.****
-**
+- **Autres méthodes de contrôle ou d’éradication** : D'après la bibliographie, le **déclenchement de feux contrôlés** est souvent pratiqué en complément d'une gestion mécanique. Le feu favorise la germination des semences en dormance dans le sol (caractère pyrophyle d'*Acacia longifolia*) qu'un arrachage manuel permettra d'éliminer par la suite. La prise en charge des arbres adultes est néanmoins préalable à l'usage du feu afin d'éviter les rejets de souche. Cette méthode de gestion ne s'applique que dans le cas d'une station quasi-monospécifique où la végétation indigène a quasiment disparue. **Attention! le brûlage dirigé est un outil de gestion qui doit être utilisé avec précaution dans un cadre réglementaire précis.**
+
 - **Méthodes inefficaces ou inappropriées** : Ne pas entreprendre une action sans suivi régulier.
 
 Ne pas permettre aux nouveaux plants de grainer sur les foyers connus, sinon le processus de gestion nécessite de repartir à zéro avec un risque d’envahissement irréversible.
@@ -95,9 +95,9 @@ Remuer la terre une zone infestée favorise le retour de l'espèce.
 - **Queensland Government, 2016.** Fact sheet: *Acacia longifolia*. Weeds of Australia, Biosecurity Queensland Edition [en ligne]. Disponible sur : https://keyserver.lucidcentral.org/weeds/data/media/Html/acacia_longifolia_subsp._longifolia.htm (page consultée le 14/02/2018)
 - **Tison J., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen de Porquerolles, Naturalia publications (ed.), Turriers, 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Acacia longifolia [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Acacia longifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, PB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=79698)
 
@@ -119,3 +119,11 @@ Remuer la terre une zone infestée favorise le retour de l'espèce.
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Mimosa floribunda Vent., 1803 (cd_nom 108570)
+- Mimosa intertexta DC. (cd_nom 108571)
+- Mimosa longifolia Andrews, 1802 (cd_nom 108573)
+- Mimosa macrostachya Poir., 1810 (cd_nom 108574)
+- Phyllodoce floribunda Link, 1831 (cd_nom 113306)
+- Phyllodoce longifolia (Andrews) Link, 1831 (cd_nom 113307)

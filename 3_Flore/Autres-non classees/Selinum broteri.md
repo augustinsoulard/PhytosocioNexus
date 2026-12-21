@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Selinum carvifolia subsp. broteri (Hoffmanns. & Link) Laínz, 1968 (cd_nom 140906)

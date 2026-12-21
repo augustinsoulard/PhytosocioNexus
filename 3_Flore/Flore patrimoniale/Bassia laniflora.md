@@ -41,3 +41,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Camphorosma acuta auct. non L., 1753, sensu Pollich, 1777 (cd_nom 87763)
+- Chenopodium arenarium (Maerkl.) G.Gaertn., B.Mey. & Scherb., 1799 (cd_nom 90687)
+- Kochia arenaria (Maerkl.) Roth, 1801 (cd_nom 104583)
+- Kochia dasyantha (Pall.) Schrad., 1809 (cd_nom 104584)
+- Kochia laniflora (S.G.Gmel.) Borbás, 1900 (cd_nom 104588)
+- Polycnemum acutum Schrank, 1798 (cd_nom 114518)
+- Salsola arenaria Waldst. & Kit., 1802 (cd_nom 120586)
+- Salsola arenaria Maerkl., 1792 (cd_nom 994940)
+- Salsola dasyantha Pall., 1803 (cd_nom 120591)
+- Salsola laniflora S.G.Gmel., 1774 (cd_nom 120595)
+- Salsola tenuifolia M. Bieb., 1808 (cd_nom 120614)
+- Willemetia arenaria (Maerkl.) Maerkl., 1801 (cd_nom 130106)

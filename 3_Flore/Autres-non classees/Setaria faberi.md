@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Setaria macrocarpa Luchnik, 1937 (cd_nom 123128)

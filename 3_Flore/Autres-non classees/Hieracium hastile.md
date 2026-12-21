@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium adenodontum Arv.-Touv. & Gaut., 1904 (cd_nom 101592)
+- Hieracium briziflorum Arv.-Touv., 1913 (cd_nom 101740)
+- Hieracium phlomoides subsp. hastile (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136105)
+- Hieracium subsericeum subsp. adenodontum (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136407)

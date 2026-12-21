@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Geum atlanticum Desf., 1798 (cd_nom 100191)
+- Geum biflorum Brot., 1804 (cd_nom 100192)
+- Geum pyrenaeum Ramond, 1800 (cd_nom 100211)
+- Sieversia atlantica (Desf.) G.Don, 1832 (cd_nom 123354)

@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Thymus serpyllum subsp. alpestris (Tausch ex A. Kern.) Lyka, 1925 (cd_nom 141721)

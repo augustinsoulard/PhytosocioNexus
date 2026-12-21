@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Claudia ciliata (L.) Opiz, 1808 (cd_nom 91835)
+- Dalucum ciliatum (L.) Bubani, 1902 (cd_nom 94384)
+- Melica ciliata var. linnaei Hack., 1882 (cd_nom 989565)

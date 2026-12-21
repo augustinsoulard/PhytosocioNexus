@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Silene notarisii Ces., 1838 (cd_nom 123567)

@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Achnodon arenarium (L.) Link, 1827 (cd_nom 79976)
+- Crypsis arenaria (L.) Lam., 1791 (cd_nom 93457)
+- Phalaris arenaria (L.) Huds., 1762 (cd_nom 112974)
+- Phalaris phleoides var. arenaria (L.) Aiton, 1789 (cd_nom 149354)
+- Phleum arenarium subsp. arenarium L., 1753 (cd_nom 138710)
+- Phleum arenarium subsp. caesium H.Scholz, 1990 (cd_nom 138711)
+- Phleum ramosum Gilib., 1792 (cd_nom 113222)
+- Plantinia arenaria (L.) Bubani, 1902 (cd_nom 114002)

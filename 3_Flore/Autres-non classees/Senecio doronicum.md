@@ -35,3 +35,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crociseris doronicum (L.) Fourr., 1868 (cd_nom 93194)
+- Doronicum helveticum Mill., 1768 (cd_nom 95227)
+- Doronicum incanum L., 1753 (cd_nom 95229)
+- Lepicaune tomentosa Lapeyr., 1813 (cd_nom 993889)
+- Senecio barrelieri Gouan, 1773 (cd_nom 122557)
+- Senecio doronicum subsp. doronicum (L.) L., 1759 (cd_nom 140941)
+- Senecio doronicum var. contractus Rouy, 1903 (cd_nom 151486)
+- Senecio doronicum var. glabratus Hegetschw. & Heer, 1839 (cd_nom 151487)
+- Senecio doronicum var. laricetorum Briq. & Cavill., 1916 (cd_nom 151488)
+- Senecio doronicum var. microcephalus Briq. & Cavill., 1916 (cd_nom 151489)
+- Senecio doronicum var. polycephalus DC., 1838 (cd_nom 151490)
+- Senecio longipetalus Sennen, 1929 (cd_nom 122660)
+- Senecio montanus Lam., 1779 (cd_nom 122665)
+- Senecio obovatus Arv.-Touv., 1871 (cd_nom 122674)
+- Senecio tomentosus Dulac, 1867 (cd_nom 122732)
+- Solidago doronicum L., 1753 (cd_nom 124167)

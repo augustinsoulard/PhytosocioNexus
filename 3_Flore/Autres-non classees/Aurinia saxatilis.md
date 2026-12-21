@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Aduseton saxatile (L.) Sweet, 1827 (cd_nom 80254)
+- Alyssum arduinii Fritsch, 1897 (cd_nom 81880)
+- Alyssum saxatile L., 1753 (cd_nom 81941)
+- Crucifera saxatilis (L.) E.H.L.Krause, 1902 (cd_nom 93412)

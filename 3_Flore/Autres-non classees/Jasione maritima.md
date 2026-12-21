@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Jasione crispa subsp. maritima (Duby) Tutin, 1973 (cd_nom 136885)
+- Jasione maritima Dufour ex A. DC., 1839 (cd_nom 997404)
+- Jasione montana proles maritima (Duby) Rouy, 1908 (cd_nom 153388)
+- Jasione montana var. maritima Duby, 1828 (cd_nom 147876)

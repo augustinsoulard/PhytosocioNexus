@@ -42,9 +42,9 @@ sources:
 Le Cytise strié se reproduit principalement de manière sexuée par graines (auto-incompatible, pollinisation croisée obligatoire), mais aussi parfois de manière asexuée par bouturage des tiges. Les graines ont une durée de vie longue, et une partie reste en dormance dans le sol. Elles sont dispersées par autochorie (dehiscence explosive) ainsi que par les activités humaines, les animaux et l'eau.
 **Type(s) biologique** : Nanophanérophyte
 
-**Impacts écologiques** : **D'après la bibliographie : **Le Cytise strié peut former des peuplements denses en milieu naturel, éliminant les espèces herbacées et ligneuses. C'est une espèce très compétitive, qui est capable de coloniser les milieux rapidement et de fixer l'azote.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le Cytise strié peut envahir des milieux agricoles, notamment des pâturages, et des bords de route. Ses graines sont toxiques.
-**Aspects positifs** : **D'après la bibliographie : **Le Cytise strié est une plante médicinale, ornementale, utilisée en phytoremédiation, et autrefois pour la fabrication de balais. Il est consommé par les certains animaux domestiques (chèvres).
+**Impacts écologiques** : **D'après la bibliographie:** Le Cytise strié peut former des peuplements denses en milieu naturel, éliminant les espèces herbacées et ligneuses. C'est une espèce très compétitive, qui est capable de coloniser les milieux rapidement et de fixer l'azote.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le Cytise strié peut envahir des milieux agricoles, notamment des pâturages, et des bords de route. Ses graines sont toxiques.
+**Aspects positifs** : **D'après la bibliographie:** Le Cytise strié est une plante médicinale, ornementale, utilisée en phytoremédiation, et autrefois pour la fabrication de balais. Il est consommé par les certains animaux domestiques (chèvres).
 
 **Gestion** :
 - **Prévention** : **Ne pas planter** le Cytise strié, **ne pas le rejeter** dans la nature. La **prévention** et la **détection précoce** sont les moyens de lutte les plus efficaces.
@@ -69,9 +69,9 @@ Des **herbicides** sont parfois utilisés pour lutter contre le Cytise strié, m
 - Ketchum J.S., Rose R. 2003. Preventing establishment of exotic shrubs (*Cytisus scoparius* (L.) Link. and *Cytisus striatus* (Hill)) with soil active herbicides (hexazinone, sulfometuron, and metsulfuron). *New Forests*, 25: 83-92.
 - Rodríguez-Echeverría S., Pérez-Fernández M.A. 2003. The seasonal impact of C*ytisus striatus* on soil fertility and the herbaceous understory. *Journal of Mediterranean Ecology*, 4: 35-43.
 
-**Citation recommandée** : **CBNMed, 2024**. **Cytisus striatus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr
+**Citation recommandée** : **CBNMed, 2024**. *Cytisus striatus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr
 **Auteurs CBNMed** : MLB, LT
-**Révision** : 2024 *
+**Révision** : 2024
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=94168)
 
@@ -93,3 +93,33 @@ Des **herbicides** sont parfois utilisés pour lutter contre le Cytise strié, m
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cytisogenista eriocarpa (Boiss. & Reut.) Rothm., 1940 (cd_nom 94088)
+- Cytisogenista patens (L.) Rothm., 1940 (cd_nom 94089)
+- Cytisogenista welwitschii (Boiss. & Reut.) Rothm., 1940 (cd_nom 94091)
+- Cytisus boissieri Briq., 1894 (cd_nom 94103)
+- Cytisus eriocarpus (Boiss. & Reut.) Rchb. & Beck, 1903 (cd_nom 94115)
+- Cytisus patens L. (cd_nom 94148)
+- Cytisus pendulinus L.f., 1782 (cd_nom 94150)
+- Cytisus pendulinus var. eriocarpus (Boiss. & Reut.) Cout., 1913 (cd_nom 145895)
+- Cytisus pendulinus var. welwitschii (Boiss. & Reut.) Cout., 1913 (cd_nom 145896)
+- Cytisus striatus subsp. eriocarpus (Boiss. & Reut.) Rivas Mart., 1974 (cd_nom 133647)
+- Cytisus striatus subsp. welwitschii (Boiss. & Reut.) Rivas Mart., 1988 (cd_nom 133649)
+- Cytisus striatus var. eriocarpus (Boiss. & Reut.) Heywood, 1956 (cd_nom 145902)
+- Cytisus striatus var. welwitschii (Boiss. & Reut.) Heywood, 1956 (cd_nom 145903)
+- Cytisus welwitschii (Boiss. & Reut.) Rchb. & Beck, 1903 (cd_nom 94179)
+- Cytisus welwitschii var. gallecicus (Willk.) Briq., 1894 (cd_nom 145907)
+- Cytisus x canescens A.Terrisse, 1989 (cd_nom 94181)
+- Genista pendulina Lam., 1788 (cd_nom 99796)
+- Genista striata Hill, 1768 (cd_nom 99821)
+- Genista tomentosa Poir., 1812 (cd_nom 99829)
+- Sarothamnus eriocarpus Boiss. & Reut., 1842 (cd_nom 120859)
+- Sarothamnus patens (L.) Webb, 1838 (cd_nom 120864)
+- Sarothamnus striatus (Hill) Samp., 1934 (cd_nom 120868)
+- Sarothamnus striatus subsp. eriocarpus (Boiss. & Reut.) Laínz, 1968 (cd_nom 140576)
+- Sarothamnus striatus var. procerus (Willd.) C.Vicioso, 1946 (cd_nom 151195)
+- Sarothamnus welwitschii Boiss. & Reut., 1852 (cd_nom 120870)
+- Sarothamnus welwitschii var. gallecicus Willk., 1877 (cd_nom 151198)
+- Spartium patens L., 1774 (cd_nom 124460)
+- Spartium procerum Willd., 1809 (cd_nom 124462)

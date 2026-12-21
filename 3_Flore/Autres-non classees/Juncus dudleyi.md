@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Agathryon dudleyi (Wiegand) Záv.Drábk. & Proćków, 2023 (cd_nom 1052345)
+- Juncus coarctatus Willd. ex Spreng., 1825 (cd_nom 634268)
+- Juncus platycaulos Kunth, 1816 (cd_nom 1052036)
+- Juncus tenuis subsp. dudleyi (Wiegand) P.Fourn., 1935 (cd_nom 136961)
+- Juncus tenuis var. dudleyi (Wiegand) F.J.Herm., 1964 (cd_nom 147930)
+- Juncus tenuis var. uniflorus Farw., 1925 (cd_nom 147933)

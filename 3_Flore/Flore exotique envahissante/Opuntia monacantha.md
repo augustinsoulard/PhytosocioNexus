@@ -51,3 +51,12 @@ sources:
 * **Salinité** : 1
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Cactus chinensis Roxb., 1820 (cd_nom 87166)
+- Cactus indicus Roxb., 1820 (cd_nom 87174)
+- Cactus monacanthos Willd., 1813 (cd_nom 87176)
+- Cactus urumbeba Vell., 1829 (cd_nom 87180)
+- Opuntia lemaireana Console, 1898 (cd_nom 110768)
+- Opuntia roxburghiana Voigt, 1845 (cd_nom 110780)
+- Opuntia umbrella Steud., 1841 (cd_nom 110783)

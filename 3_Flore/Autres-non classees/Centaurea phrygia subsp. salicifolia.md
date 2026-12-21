@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Centaurea salicifolia M.Bieb. ex Willd., 1803 (cd_nom 89694)

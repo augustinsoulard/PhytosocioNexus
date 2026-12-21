@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Epipactis helleborine subsp. distans (Arv.-Touv.) R.Engel & Quentin, 1996 (cd_nom 719235)
+- Epipactis helleborine subsp. orbicularis (K.Richt.) E.Klein, 1997 (cd_nom 612464)

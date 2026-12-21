@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Galium barrelieri Salzm., 1821 (cd_nom 99384)
+- Galium ellipticum Willd. ex Hornem., 1819 (cd_nom 99417)
+- Galium ovalifolium Schott, 1818 (cd_nom 619516)
+- Galium rotundifolium subsp. ellipticum (Willd. ex Hornem.) Bonnier & Layens, 1894 (cd_nom 134929)
+- Galium rotundifolium subsp. ovalifolium (Schott) Rouy, 1903 (cd_nom 134930)

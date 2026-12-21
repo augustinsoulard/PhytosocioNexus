@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Heracleum stenophyllum Jord., 1849 (cd_nom 101301)
+- Heracleum stenophyllum subsp. angustatum (Jord. ex Boreau) Berher, 1887 (cd_nom 135308)

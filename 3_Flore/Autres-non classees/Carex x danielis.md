@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carex x bouchardii Genty (cd_nom 88982)

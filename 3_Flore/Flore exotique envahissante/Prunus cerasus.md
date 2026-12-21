@@ -49,3 +49,21 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cerasus austera (L.) Borkh., 1797 (cd_nom 90141)
+- Cerasus caproniana var. griotta Ser. ex DC., 1825 (cd_nom 145432)
+- Cerasus caproniana var. montmenrocyana Ser. ex DC., 1825 (cd_nom 145433)
+- Cerasus caproniana var. sativa Delastre, 1842 (cd_nom 145434)
+- Cerasus collina Lej. & Courtois, 1831 (cd_nom 90145)
+- Cerasus ebroliensis Lamotte, 1877 (cd_nom 90151)
+- Cerasus marasca Host, 1831 (cd_nom 90161)
+- Cerasus vulgaris Mill., 1768 (cd_nom 90176)
+- Cerasus vulgaris var. austera (L.) Janch., 1959 (cd_nom 145435)
+- Druparia cerasus Clairv., 1811 (cd_nom 95449)
+- Prunus aestiva Salisb., 1796 (cd_nom 116029)
+- Prunus cerasus proles austera (L.) Rouy & E.G.Camus, 1900 (cd_nom 153712)
+- Prunus cerasus subsp. austera (L.) Ehrh., 1789 (cd_nom 139423)
+- Prunus cerasus subsp. cerasus L., 1753 (cd_nom 139424)
+- Prunus cerasus var. austera L., 1753 (cd_nom 150263)
+- Prunus semperflorens Ehrh., 1792 (cd_nom 116134)

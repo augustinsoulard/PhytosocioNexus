@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Diplotaxis humilis subsp. repanda (Willd.) P.Fourn., 1936 (cd_nom 133908)
+- Diplotaxis repanda (Willd.) Gren. & Godr., 1847 (cd_nom 95130)
+- Diplotaxis saxatilis subsp. repanda (Willd.) Braun-Blanq., 1919 (cd_nom 133912)
+- Erucastrum repandum (Willd.) Bonnier & Layens, 1894 (cd_nom 97077)
+- Erucastrum repandum (Willd.) Calest., 1908 (cd_nom 97078)
+- Sisymbrium repandum Willd., 1800 (cd_nom 123883)

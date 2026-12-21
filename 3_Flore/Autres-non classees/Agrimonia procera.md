@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Agrimonia acutifolia Dumort., 1827 (cd_nom 80407)
+- Agrimonia eupatoria proles odorata sensu Rouy, 1900 (cd_nom 152653)
+- Agrimonia eupatoria subsp. odorata Bonnier & Layens, 1894 (cd_nom 130878)
+- Agrimonia eupatoria subsp. procera (Wallr.) Arrh. ex Fr., 1842 (cd_nom 130880)
+- Agrimonia leroyi Sennen, 1928 (cd_nom 80412)
+- Agrimonia odorata auct. non Mill., 1768 (cd_nom 80414)
+- Agrimonia odorata Mill., 1768 (cd_nom 618680)
+- Agrimonia repens auct. non L., 1759 (cd_nom 80418)
+- Agrimonia suaveolens Wallr., 1842 (cd_nom 80421)

@@ -45,12 +45,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Cette espèce forme des peuplements denses (tapis, buissons) qui peuvent étouffer, voire exclure (par compétition), des populations d'espèces végétales indigènes (Manceau, 2015, Arduini & Alessandrini, 2024).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire pour l'humain n'a été recensé actuellement.
-**Impacts sur les activités humaines** : **Local : **En région PACA et Occitanie : aucun incident sur du bétail n’a été recensé actuellement.
+**Impacts écologiques** : **D'après la bibliographie:** Cette espèce forme des peuplements denses (tapis, buissons) qui peuvent étouffer, voire exclure (par compétition), des populations d'espèces végétales indigènes (Manceau, 2015, Arduini & Alessandrini, 2024).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire pour l'humain n'a été recensé actuellement.
+**Impacts sur les activités humaines** : **Local:** En région PACA et Occitanie : aucun incident sur du bétail n’a été recensé actuellement.
 
-**D'après la bibliographie : **Cette espèce n'est pas à proprement parlé une "mauvaise herbe agricole" (VRO, 2020) mais elle peut s'avérer toxique pour le bétail lorsqu'elle est ingérée (CAL-IPC, 2016).
-**Aspects positifs** : **D'après la bibliographie : **Certains composés chimiques présents dans les fruits du muguet des pampas sont étudiés notamment pour leurs propriétés anti-microbienne et anti-inflammatoire (Diaz *et al.*, 2018 ; Boeris *et al.*, 2004). Ses fleurs nectarifères sont visitées par les abeilles pour assurer la pollinisation (Val'hor, 2020).
+**D'après la bibliographie:** Cette espèce n'est pas à proprement parlé une "mauvaise herbe agricole" (VRO, 2020) mais elle peut s'avérer toxique pour le bétail lorsqu'elle est ingérée (CAL-IPC, 2016).
+**Aspects positifs** : **D'après la bibliographie:** Certains composés chimiques présents dans les fruits du muguet des pampas sont étudiés notamment pour leurs propriétés anti-microbienne et anti-inflammatoire (Diaz *et al.*, 2018 ; Boeris *et al.*, 2004). Ses fleurs nectarifères sont visitées par les abeilles pour assurer la pollinisation (Val'hor, 2020).
 
 **Gestion** :
 - **Prévention** : Même si la plante est très peu utilisée dans la filière de l'horticulture ornementale, il n'est **pas recommandé de la planter** dans les milieux naturels et semi-naturels. Cette espèce est à surveiller dans les jardins afin de limiter et maîtriser sa prolifération (cela nécesite d'avoir une gestion appropriée des déchets de jardin).
@@ -81,9 +81,9 @@ En Italie, une étude menée sur la régénération de la flore après l’écla
 - **Val'hor, 2020**. *Salpichroa origanifolia *[en ligne]. Code de conduite plantes envahissantes.  Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **VRO, 2020**. *Salpichroa origanifolia *[en ligne]. Agriculture Victoria. Victorian Ressources Online. Disponible sur : http://vro.agriculture.vic.gov.au/dpi/vro/vrosite.nsf/pages/impact_pampas_lily (page consultée le 08/03/2021)
 
-**Citation recommandée** : **CBNMed, 2021**. Salpichroa origanifolia [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MR, PB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MR, PB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Salpichroa origanifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, PB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=120582)
 
@@ -105,3 +105,9 @@ En Italie, une étude menée sur la régénération de la flore après l’écla
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Atropa rhomboidea Gillies & Hook., 1830 (cd_nom 85156)
+- Busbequia radicans Mart., 1829 (cd_nom 87129)
+- Physalis origanifolia Lam., 1794 (cd_nom 113328)
+- Salpichroa rhomboidea (Gillies & Hook.) Miers, 1845 (cd_nom 120583)

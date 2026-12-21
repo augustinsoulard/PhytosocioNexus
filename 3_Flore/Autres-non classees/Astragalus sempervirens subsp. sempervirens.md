@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus aristatus L'Hér., 1791 (cd_nom 84798)
+- Astragalus sempervirens subsp. alpinus Pignatti, 1973 (cd_nom 131925)
+- Phaca aristata (L'Hér.) Clairv., 1811 (cd_nom 112900)
+- Phaca tragacantha All., 1785 (cd_nom 112913)

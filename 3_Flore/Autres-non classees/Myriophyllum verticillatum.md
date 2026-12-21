@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Myriophyllum pectinatum DC., 1815 (cd_nom 109147)
+- Myriophyllum siculum Guss., 1844 (cd_nom 109149)
+- Myriophyllum verticillatum subsp. pectinatum (DC.) Arcang., 1882 (cd_nom 137959)
+- Myriophyllum verticillatum subsp. pectinatum (Wallr.) Piper & Beattie, 1915 (cd_nom 773770)
+- Myriophyllum verticillatum var. cheneyi Fassett, 1939 (cd_nom 773473)
+- Myriophyllum verticillatum var. intermedium W.D.J. Koch, 1835 (cd_nom 773474)
+- Myriophyllum verticillatum var. limosum Hectot ex DC., 1815 (cd_nom 772293)
+- Myriophyllum verticillatum var. pectinatum Wallr., 1822 (cd_nom 773475)

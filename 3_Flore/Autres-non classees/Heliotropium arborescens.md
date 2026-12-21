@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Heliotropium corymbosum Ruiz & Pav., 1799 (cd_nom 633941)
+- Heliotropium peruvianum L., 1762 (cd_nom 101151)

@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga giziana Genty & Bouchard, 1947 (cd_nom 121062)

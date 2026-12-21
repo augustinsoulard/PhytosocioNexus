@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Lathyrus albus auct. non (L.f.) Kitt., 1844, sensu H.J.Coste, 1901 (cd_nom 105152)
+- Lathyrus pannonicus subsp. pannonicus (Jacq.) Garcke, 1863 (cd_nom 137143)
+- Oroba pannonica (Jacq.) Medik., 1787 (cd_nom 111445)
+- Orobus albus auct. non L.f., 1782 (cd_nom 161877)
+- Orobus pannonicus Jacq., 1762 (cd_nom 111743)

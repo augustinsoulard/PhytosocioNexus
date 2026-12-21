@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla montana Jacq., 1762 (cd_nom 92528)
+- Coronilla montana Scop., 1772 (cd_nom 619162)
+- Coronilla valentina Lam., 1779 (cd_nom 92545)
+- Ornithopus coronatus (L.) Hornem., 1815 (cd_nom 111407)

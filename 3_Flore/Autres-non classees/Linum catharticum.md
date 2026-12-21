@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cathartolinum catharticum (L.) Small, 1907 (cd_nom 89354)
+- Cathartolinum pratense Rchb., 1837 (cd_nom 89356)
+- Linum diversifolium Gilib., 1782 (cd_nom 161742)

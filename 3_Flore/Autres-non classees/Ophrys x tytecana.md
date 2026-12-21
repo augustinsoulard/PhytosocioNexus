@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ophrys insectifera subsp. tytecana P.Delforge, 1983 (cd_nom 138311)
+- Ophrys x tytecaeana (P.Delforge) P.Delforge, 1989 (cd_nom 608182)

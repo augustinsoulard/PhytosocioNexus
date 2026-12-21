@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Aster alpinus subsp. cebennensis (Braun-Blanq.) Braun-Blanq., 1952 (cd_nom 131884)
+- Aster alpinus var. cebennensis Braun-Blanq., 1933 (cd_nom 144023)
+- Aster alpinus var. oxyceramis Briq. & Cavill., 1915 (cd_nom 144024)
+- Aster alpinus var. subscaposus Briq. & Cavill., 1915 (cd_nom 144025)
+- Aster hirsutus Host, 1831 (cd_nom 84663)
+- Aster hispanicus Coincy, 1899 (cd_nom 84665)
+- Aster scaber Mill., 1768 (cd_nom 84708)
+- Diplactis alpina (L.) Raf., 1837 (cd_nom 95081)

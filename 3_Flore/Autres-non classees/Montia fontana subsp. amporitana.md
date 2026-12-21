@@ -35,3 +35,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Claytonia hallii A.Gray, 1887 (cd_nom 91847)
+- Montia fontana subsp. intermedia (Beeby) Walters, 1953 (cd_nom 137880)
+- Montia fontana subsp. limosa (Decker) Dostál, 1948 (cd_nom 137881)
+- Montia fontana subsp. variabilis Walters, 1953 (cd_nom 137885)
+- Montia fontana var. intermedia Beeby, 1909 (cd_nom 1016111)
+- Montia fontana var. variabilis (Walters) Kozhevn., 1979 (cd_nom 148795)
+- Montia hallii (A.Gray) Greene, 1891 (cd_nom 108787)
+- Montia hallii var. variabilis (Walters) Holub, 1965 (cd_nom 148796)
+- Montia limosa Decker, 1927 (cd_nom 108789)
+- Montia lusitanica Samp., 1912 (cd_nom 108790)

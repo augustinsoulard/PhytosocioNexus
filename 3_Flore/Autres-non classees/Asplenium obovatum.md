@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium lanceolatum proles obovatum (Viv.) Rouy, 1913 (cd_nom 152789)
+- Asplenium lanceolatum subsp. obovatum (Viv.) Christ, 1900 (cd_nom 131824)
+- Asplenium lanceolatum subsp. obovatum (Viv.) Nyman, 1884 (cd_nom 131825)
+- Asplenium lanceolatum var. obovatum (Viv.) Gren., 1856 (cd_nom 143992)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaeiris reichenbachiana (Klatt) M.B.Crespo, 2011 (cd_nom 789219)
+- Iris maritima Lam., 1779 (cd_nom 103751)
+- Iris spuria auct. non L., 1753 (cd_nom 103782)
+- Iris spuria subsp. maritima (Lam.) P.Fourn., 1935 (cd_nom 136863)
+- Iris spuria var. maritima (Lam.) Guin. & R.Vilm., 1978 (cd_nom 147857)

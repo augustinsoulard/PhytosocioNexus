@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Hieracium lachenalii subsp. festinum (Jord. ex Boreau) Zahn (cd_nom 154816)
+- Hieracium vulgatum subsp. festinum (Jord. ex Boreau) Zahn, 1921 (cd_nom 136531)

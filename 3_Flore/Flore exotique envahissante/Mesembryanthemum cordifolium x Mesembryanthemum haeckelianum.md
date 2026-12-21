@@ -27,3 +27,9 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Aptenia 'Red Apple' (cd_nom 994572)
+- Aptenia cordifolia x Aptenia haeckeliana (cd_nom 610741)
+- Aptenia x vascosilvae Gideon F.Sm., E.Laguna, Verloove & P.P.Ferrer, 2020 (cd_nom 994570)
+- Mesembryanthemum 'Red Apple' (cd_nom 994573)

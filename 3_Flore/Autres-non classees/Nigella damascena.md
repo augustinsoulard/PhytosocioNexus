@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Erobatos damascenum (L.) Spach, 1839 (cd_nom 96875)
+- Melanthium damascenum (L.) Medik., 1789 (cd_nom 107834)
+- Nigella bourgaei Jord., 1852 (cd_nom 109621)
+- Nigella coerulea Lam., 1779 (cd_nom 109622)
+- Nigella damascena subsp. minor (Boiss.) A.Terracc., 1897 (cd_nom 138072)
+- Nigella damascena var. coarctata W.T.Aiton, 1811 (cd_nom 148916)
+- Nigella damascena var. minor Boiss., 1839 (cd_nom 1055494)
+- Nigella elegans Salisb., 1796 (cd_nom 109627)
+- Nigella involucrata Moench, 1794 (cd_nom 109633)
+- Nigella multifida Gaterau, 1789 (cd_nom 109635)
+- Nigella taurica Steven, 1856 (cd_nom 109639)

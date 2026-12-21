@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Leucojum aestivum subsp. pulchellum (Salisb.) Briq., 1910 (cd_nom 137272)
+- Leucojum hernandezianum Schult. & Schult.f., 1829 (cd_nom 105831)
+- Leucojum hernandezii Cambess., 1827 (cd_nom 105832)

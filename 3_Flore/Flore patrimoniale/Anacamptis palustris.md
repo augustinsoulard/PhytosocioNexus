@@ -41,3 +41,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Herorchis palustris (Jacq.) D.Tyteca & E.Klein, 2008 (cd_nom 718994)
+- Orchis laxiflora subsp. palustris (Jacq.) Bonnier & Layens, 1894 (cd_nom 138383)
+- Orchis laxiflora subsp. palustris (Jacq.) Corb., 1894 (cd_nom 138384)
+- Orchis palustris Jacq., 1787 (cd_nom 110948)
+- Paludorchis palustris (Jacq.) P.Delforge, 2009 (cd_nom 719093)

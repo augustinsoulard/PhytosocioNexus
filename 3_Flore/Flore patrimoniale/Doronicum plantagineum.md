@@ -40,3 +40,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Doronicum emarginatum Le Grand ex H.J.Coste, 1903 (cd_nom 95222)
+- Doronicum gallicum (Rouy) A.W.Hill, 1926 (cd_nom 95224)
+- Doronicum plantagineum proles gallicum Rouy, 1903 (cd_nom 153083)
+- Doronicum plantagineum proles willdenowii Rouy, 1903 (cd_nom 153084)
+- Doronicum plantagineum subsp. emarginatum (Le Grand ex H.J.Coste) P.Fourn., 1939 (cd_nom 133922)
+- Doronicum plantagineum subsp. plantagineum L., 1753 (cd_nom 159947)
+- Doronicum plantagineum var. willdenowii (Rouy) A.B.Jacks. (cd_nom 619283)
+- Doronicum plantaginifolium Stokes, 1812 (cd_nom 95241)
+- Doronicum tournefortii Rouy, 1893 (cd_nom 976334)
+- Doronicum willdenowii (Rouy) A.W.Hill, 1926 (cd_nom 95249)
+- Senecio plantagineus (L.) E.H.L.Krause, 1905 (cd_nom 122690)

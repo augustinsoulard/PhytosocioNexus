@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Andromeda caerulea L., 1753 (cd_nom 82418)
+- Andromeda taxifolia Pall., 1788 (cd_nom 82421)
+- Bryanthus taxifolius A.Gray, 1868 (cd_nom 86824)
+- Erica caerulea (L.) Willd., 1799 (cd_nom 96669)
+- Menziesia caerulea (L.) Sw., 1811 (cd_nom 108348)
+- Phyllodoce taxifolia Salisb., 1806 (cd_nom 113308)

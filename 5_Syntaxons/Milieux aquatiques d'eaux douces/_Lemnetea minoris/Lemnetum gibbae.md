@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Lemno-Spirodeletum polyrrhizae Koch 1954 lemnetosum gibbae Koch 1954 ; Lemno-Azolletum Braun-Blanq. in Braun-Blanq et al. 1952 lemnetosum gibbae O. Bolòs & Masclans 1955. 
 
 **Description :** Végétation annuelle aquatique flottant en surface, formant des tapis denses dominés largement par [[Lemna gibba]]. 
 
@@ -24,3 +23,7 @@ Chorologie BdR (13) : Petit Rhône, çà et là dans le bassin du Rhône au sens
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Lemnetum%20gibbae.png)
+
+## Synonymes
+- Lemno-Spirodeletum polyrrhizae Koch 1954 lemnetosum gibbae Koch 1954
+- Lemno-Azolletum Braun-Blanq. in Braun-Blanq et al. 1952 lemnetosum gibbae O. Bolòs & Masclans 1955

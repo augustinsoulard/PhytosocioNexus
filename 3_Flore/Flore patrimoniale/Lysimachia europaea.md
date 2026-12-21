@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Alsinanthemum europaeum (L.) Greene, 1894 (cd_nom 81689)
+- Lysimachia trientalis Klatt, 1871 (cd_nom 107088)
+- Trientalis americana (Pers.) Pursh (cd_nom 771742)
+- Trientalis borealis Raf., 1808 (cd_nom 127207)
+- Trientalis borealis subsp. borealis Raf., 1808 (cd_nom 773747)
+- Trientalis borealis var. borealis Raf., 1808 (cd_nom 773316)
+- Trientalis borealis var. tenuifolia House, 1924 (cd_nom 773080)
+- Trientalis europaea L., 1753 (cd_nom 127208)

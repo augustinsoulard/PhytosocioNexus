@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Carex ambigua Link, 1799 (cd_nom 88337)
+- Carex linkii subsp. ambigua (Link) Nyman, 1882 (cd_nom 132743)
+- Carex oedipostyla var. ambigua Rouy, 1912 (cd_nom 145210)

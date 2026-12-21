@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Potamogeton gramineus subsp. variifolius (Thore) Nyman, 1882 (cd_nom 139191)
+- Potamogeton javanicus subsp. variifolius (Thore) P.Fourn., 1935 (cd_nom 155019)

@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Noccaea sylvium (Gaudin) F.K.Mey., 1973 (cd_nom 109681)
+- Pterotropis gaudiniana Fourr., 1868 (cd_nom 116318)
+- Thlaspi alpestre subsp. sylvium (Gaudin) Kerguélen, 1987 (cd_nom 141652)
+- Thlaspi alpinum sensu H.J.Coste, 1900 (cd_nom 126327)
+- Thlaspi alpinum proles sylvium (Gaudin) Rouy & Foucaud, 1895 (cd_nom 154120)
+- Thlaspi alpinum subsp. sylvium (Gaudin) P.Fourn., 1936 (cd_nom 141658)
+- Thlaspi minimum subsp. sylvium (Gaudin) H.P.Fuchs, 1980 (cd_nom 141665)
+- Thlaspi montanum subsp. alpinum Bonnier & Layens, 1894 (cd_nom 154853)
+- Thlaspi sylvium Gaudin, 1829 (cd_nom 126401)

@@ -35,3 +35,7 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Datura innoxia auct. non Mill., 1768 (cd_nom 621539)
+- Datura metel auct. non L., 1753 (cd_nom 621540)

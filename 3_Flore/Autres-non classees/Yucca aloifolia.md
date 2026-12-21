@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Yucca crenulata Haw., 1819 (cd_nom 637385)
+- Yucca serrulata Haw., 1819 (cd_nom 637391)

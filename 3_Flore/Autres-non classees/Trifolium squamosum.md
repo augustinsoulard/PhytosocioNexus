@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Trifolium albidum Ten. (cd_nom 127212)
+- Trifolium commutatum Ledeb., 1843 (cd_nom 127276)
+- Trifolium glabellum C.Presl, 1826 (cd_nom 127318)
+- Trifolium irregulare Pourr., 1788 (cd_nom 127347)
+- Trifolium maritimum Huds., 1762 (cd_nom 127379)
+- Trifolium maritimum subsp. maritimum Huds., 1762 (cd_nom 141867)
+- Trifolium maritimum subsp. nigrocinctum (Boiss. & Orph.) Nyman, 1878 (cd_nom 141868)
+- Trifolium maritimum subsp. xatartii (DC.) Asch. & Graebn., 1907 (cd_nom 141870)
+- Trifolium nigrocinctum Boiss. & Orph., 1859 (cd_nom 127403)
+- Trifolium rigidum Savi, 1798 (cd_nom 127460)
+- Trifolium squamosum subsp. xatartii (DC.) O.Bolòs & Vigo, 1974 (cd_nom 141914)
+- Trifolium squamosum var. squamosum L., 1759 (cd_nom 616765)
+- Trifolium squamosum var. xatartii (DC.) Guin., 1984 (cd_nom 152236)
+- Trifolium squarrosum L., 1759 (cd_nom 127489)
+- Trifolium xatartii DC., 1815 (cd_nom 127533)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Abies baborensis (Coss.) Coss., 1866 (cd_nom 1040813)
+- Abies pinsapo subsp. numidica (de Lannoy ex Carrière) A.E.Murray, 1982 (cd_nom 1040812)
+- Abies pinsapo var. baborensis Coss., 1866 (cd_nom 1040814)

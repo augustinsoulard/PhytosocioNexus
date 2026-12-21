@@ -12,3 +12,6 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Sphagnum magellanii (cd_nom 6761)

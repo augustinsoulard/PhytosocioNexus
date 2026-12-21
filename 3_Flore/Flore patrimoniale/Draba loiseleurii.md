@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Draba corsica Jord., 1864 (cd_nom 95311)
+- Draba incana subsp. loiseleurii (Boiss.) Bonnier, 1912 (cd_nom 133942)
+- Draba olympica Gren. & Godr., 1848 (cd_nom 161973)
+- Draba rigida auct. non Willd., 1800, sensu Loisel., 1828 (cd_nom 95352)

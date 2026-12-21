@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Tilia acuminata Opiz, 1852 (cd_nom 126666)
+- Tilia intermedia DC., 1824 (cd_nom 126670)
+- Tilia sylvestris subsp. intermedia (DC.) Bonnier, 1912 (cd_nom 141770)
+- Tilia ulmifolia subsp. vulgaris (Hayne) H.Marcailhou & Marcailhou, 1901 (cd_nom 141771)
+- Tilia vulgaris Hayne, 1813 (cd_nom 126676)

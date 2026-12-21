@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crucifera thaspi E.H.L.Krause, 1902 (cd_nom 93427)
+- Lepidium thlaspi Roxb., 1814 (cd_nom 105684)
+- Teruncius arvensis (L.) Lunell, 1916 (cd_nom 125920)
+- Thlaspi collinum M.Bieb., 1808 (cd_nom 126343)
+- Thlaspidea arvensis (L.) Opiz, 1852 (cd_nom 126413)
+- Thlaspidium arvense (L.) Bubani, 1901 (cd_nom 126414)

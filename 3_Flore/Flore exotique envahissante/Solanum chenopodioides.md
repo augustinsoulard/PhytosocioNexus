@@ -51,3 +51,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Solanum chenopodifolium Dunal, 1852 (cd_nom 124024)
+- Solanum gracile Moric. ex Dunal, 1852 (cd_nom 124043)
+- Solanum gracile Otto ex Baxter (cd_nom 620742)
+- Solanum gracilius Herter, 1943 (cd_nom 124044)
+- Solanum ottonis Hyl., 1945 (cd_nom 124086)
+- Solanum sublobatum Willd. ex Roem. & Schult., 1819 (cd_nom 124116)

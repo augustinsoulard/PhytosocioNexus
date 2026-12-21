@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Endogona ramosa (L.) Raf., 1837 (cd_nom 96075)
+- Liliago ramosa (L.) C.Presl, 1845 (cd_nom 105973)
+- Pessularia ramosa (L.) Salisb., 1866 (cd_nom 112777)
+- Phalangites ramosus (L.) Bubani, 1902 (cd_nom 112956)
+- Phalangium ramosum (L.) Poir., 1804 (cd_nom 112963)
+- Phalangium ramosum (L.) Burm.f., 1768 (cd_nom 1048701)

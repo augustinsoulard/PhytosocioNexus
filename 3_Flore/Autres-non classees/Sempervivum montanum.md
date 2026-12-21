@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Sedum montanum (L.) E.H.L.Krause, 1902 (cd_nom 122210)
+- Sempervivum candollei proles frigidum (Lamotte) Rouy & E.G.Camus, 1901 (cd_nom 153974)
+- Sempervivum frigidum Lamotte, 1864 (cd_nom 122445)
+- Sempervivum montanum subsp. frigidum (Lamotte) H.Marcailhou & Marcailhou, 1902 (cd_nom 140917)
+- Sempervivum montanum var. frigidum (Lamotte) P.Fourn., 1936 (cd_nom 151453)
+- Sempervivum tectorum subsp. montanum (L.) Bonnier & Layens, 1894 (cd_nom 140927)

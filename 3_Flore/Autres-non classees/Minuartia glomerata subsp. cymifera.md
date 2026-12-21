@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine cymifera Rouy & Foucaud, 1896 (cd_nom 81722)
+- Alsine fasciculata subsp. cymifera (Rouy & Foucaud) Cadevall, 1915 (cd_nom 131246)
+- Arenaria fasciculata subsp. cymifera (Rouy & Foucaud) Bonnier, 1913 (cd_nom 154705)
+- Minuartia cymifera (Rouy & Foucaud) Graebn., 1918 (cd_nom 108590)
+- Minuartia mutabilis subsp. cymifera (Rouy & Foucaud) P.Monts., 1982 (cd_nom 137830)
+- Minuartia rubra subsp. cymifera (Rouy & Foucaud) P.Monts., 1979 (cd_nom 137840)

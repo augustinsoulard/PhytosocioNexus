@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Halimium halimifolium subsp. halimifolium (L.) Willk., 1878 (cd_nom 135138)
+- Halimium halimifolium subsp. lepidotum (Spach) Maire, 1932 (cd_nom 135139)
+- Halimium lepidotum Spach, 1836 (cd_nom 100724)

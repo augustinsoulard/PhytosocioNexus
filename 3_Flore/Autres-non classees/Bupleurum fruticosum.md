@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Bupleurum frutescens Hill, 1764 (cd_nom 87048)
+- Bupleurum fruticosum subsp. insulare Rouy & E.G.Camus, 1901 (cd_nom 132343)
+- Bupleurum fruticosum var. insulare (Rouy & E.G.Camus) P.Fourn., 1937 (cd_nom 144839)
+- Bupleurum terminale Salisb., 1796 (cd_nom 87107)
+- Buprestis fruticosa (L.) Spreng., 1813 (cd_nom 87113)
+- Tenoria fruticosa (L.) Spreng., 1813 (cd_nom 125882)

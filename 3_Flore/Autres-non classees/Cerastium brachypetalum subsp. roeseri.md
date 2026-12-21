@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cerastium luridum subsp. mediterraneum Lonsing, 1939 (cd_nom 133122)
+- Cerastium roeseri Boiss. & Heldr., 1854 (cd_nom 90085)

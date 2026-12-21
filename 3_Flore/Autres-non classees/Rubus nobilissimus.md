@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus opacus subsp. nobilissimus W.C.R.Watson, 1933 (cd_nom 621502)

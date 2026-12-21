@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 3
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hibiscus virginicus L., 1753 (cd_nom 1015685)
+- Kosteletzkya pentacarpos (L.) Ledeb., 1842 (cd_nom 104707)
+- Kosteletzkya virginica (L.) C.Presl ex A.Gray, 1849 (cd_nom 1015680)
+- Pentagonocarpus pentacarpos (L.) Kuntze, 1891 (cd_nom 112673)
+- Pentagonocarpus pentacarpos (L.) Rchb. ex Nyman, 1878 (cd_nom 1015679)
+- Pentagonocarpus zannichellii Parl., 1873 (cd_nom 112674)

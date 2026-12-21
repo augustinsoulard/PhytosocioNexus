@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Achillea millefolium subsp. magna Fiori (cd_nom 621608)
+- Achillea stricta Schleich. ex W.D.J.Koch, 1838 (cd_nom 79930)

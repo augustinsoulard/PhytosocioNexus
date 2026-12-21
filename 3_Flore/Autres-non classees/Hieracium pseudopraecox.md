@@ -30,3 +30,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium bifidum subsp. prasinescens Zahn (cd_nom 135460)
+- Hieracium bifidum subsp. subprasinescens Zahn, 1916 (cd_nom 135470)
+- Hieracium bifidum subsp. sychnopolium Romieux & Zahn (cd_nom 135471)

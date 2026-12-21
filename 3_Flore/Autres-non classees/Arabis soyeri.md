@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Arabis bellidifolia Jacq., 1764 (cd_nom 83287)
+- Arabis bellidifolia subsp. soyeri (Reut. & A.L.P.Huet) Nyman, 1878 (cd_nom 131536)

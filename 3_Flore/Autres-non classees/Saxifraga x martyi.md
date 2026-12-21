@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga x llaurentiana Engl. & Irmsch., 1916 (cd_nom 121257)

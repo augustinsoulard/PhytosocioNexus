@@ -51,3 +51,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Commelina polygama Roth, 1790 (cd_nom 92224)
+- Commelina vulgaris DC., 1808 (cd_nom 92225)
+- Disecocarpus polygamus (Roth) Hassk., 1866 (cd_nom 95165)

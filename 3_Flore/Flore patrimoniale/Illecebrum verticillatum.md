@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Bergeretia uliginosa Bubani, 1901 (cd_nom 85780)
+- Corrigiola verticillata (L.) Kuntze, 1891 (cd_nom 92568)
+- Paronychia verticillata (L.) Lam., 1779 (cd_nom 112460)

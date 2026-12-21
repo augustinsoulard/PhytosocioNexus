@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Juncus intermedius Host, 1805 (cd_nom 104216)
+- Luzula glabrata auct. non (Hoppe ex Rostk.) Desv., 1808 (cd_nom 106830)
+- Luzula glabrata proles desvauxii (Kunth) P.Fourn., 1935 (cd_nom 153457)
+- Luzula glabrata subsp. desvauxii K.Richt., 1890 (cd_nom 137497)
+- Luzula glabrata subsp. desvauxii (Kunth) Buchenau, 1890 (cd_nom 137498)
+- Luzula intermedia Kit., 1864 (cd_nom 106836)
+- Luzula spadicea var. desvauxii (Kunth) E.Mey., 1822 (cd_nom 148456)

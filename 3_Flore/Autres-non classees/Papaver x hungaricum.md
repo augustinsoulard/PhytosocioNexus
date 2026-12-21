@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Papaver x exspectatum Fedde, 1909 (cd_nom 112381)

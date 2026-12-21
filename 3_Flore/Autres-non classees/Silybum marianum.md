@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus lactifolius Stokes, 1812 (cd_nom 88135)
+- Carduus mariae Crantz, 1766 (cd_nom 88150)
+- Carduus marianus L., 1753 (cd_nom 88151)
+- Carduus versicolor Salisb., 1796 (cd_nom 88218)
+- Carthamus maculatus (Scop.) Lam., 1785 (cd_nom 89234)
+- Cirsium maculatum Scop., 1772 (cd_nom 620731)
+- Mariacantha maculosa Bubani, 1899 (cd_nom 107361)
+- Mariana lactea Hill, 1762 (cd_nom 107362)
+- Mariana maculata Samp., 1913 (cd_nom 107363)
+- Silybum maculatum Moench, 1794 (cd_nom 123703)
+- Silybum mariae (Crantz) Gray, 1821 (cd_nom 123704)
+- Silybum marianum var. longispinum Lamotte, 1881 (cd_nom 151838)

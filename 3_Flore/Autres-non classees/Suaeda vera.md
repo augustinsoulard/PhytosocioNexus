@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chenopodium fruticosum auct. non L., 1753 (cd_nom 90728)
+- Suaeda fruticosa auct. non Forssk. ex J.F.Gmel., 1776 (cd_nom 125256)
+- Suaeda vera Forssk. ex J.F. Gmel., 1791 (cd_nom 125263)
+- Suaeda vera Forssk., 1775 (cd_nom 1021691)
+- Suaeda vera subsp. vera Forssk. ex J.F.Gmel., 1776 (cd_nom 141494)

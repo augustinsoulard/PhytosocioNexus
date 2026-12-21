@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Erigeron atticus subsp. gaudinii (Brügger) Briq. & Cavill., 1915 (cd_nom 134215)
+- Erigeron breunius Murr, 1899 (cd_nom 96747)
+- Erigeron gaudinii Brügger, 1886 (cd_nom 96760)
+- Erigeron glandulosus Hegetschw., 1839 (cd_nom 96762)
+- Erigeron glandulosus Schinz & Thell. (cd_nom 619406)
+- Erigeron glandulosus var. mixtus (Arv.-Touv.) Cariot & St.-Lag., 1889 (cd_nom 146484)
+- Erigeron khekkii Murr, 1899 (cd_nom 96777)
+- Erigeron mixtus Arv.-Touv., 1879 (cd_nom 96784)
+- Erigeron villarsii subsp. schleicheri Nyman, 1889 (cd_nom 134223)
+- Trimorpha alba (Gaudin) Vierh., 1906 (cd_nom 127580)

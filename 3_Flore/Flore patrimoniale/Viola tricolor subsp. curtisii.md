@@ -36,3 +36,17 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Viola curtisii E.Forst., 1831 (cd_nom 129546)
+- Viola littoralis Spreng., 1819 (cd_nom 129607)
+- Viola lutea var. curtisii (E.Forst.) Nyman, 1878 (cd_nom 152539)
+- Viola pesnaui J.Lloyd & Foucaud, 1876 (cd_nom 129645)
+- Viola pesneaui J.Lloyd & Foucaud, 1876 (cd_nom 621038)
+- Viola sabulosa Boreau, 1857 (cd_nom 129678)
+- Viola saxatilis subsp. curtisii (E.Forst.) Kirschner & Skalický, 1989 (cd_nom 142378)
+- Viola tricolor subsp. maritima (Schweigg. ex K.G.Hagen) Hyl., 1945 (cd_nom 142417)
+- Viola tricolor subsp. sabulosa (Boreau) Bonnier, 1913 (cd_nom 142430)
+- Viola tricolor var. maritima (Schweigg. ex K.G.Hagen) T.Marsson, 1869 (cd_nom 152577)
+- Viola tricolor var. maritima Schweigg. ex K.G.Hagen, 1819 (cd_nom 152598)
+- Viola tricolor var. pesneaui (J.Lloyd & Foucaud) Rouy & Foucaud, 1896 (cd_nom 152586)

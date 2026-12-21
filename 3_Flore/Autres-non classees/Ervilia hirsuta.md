@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cracca minor Godr., 1849 (cd_nom 92763)
+- Endiusa hirsuta (L.) Alef., 1859 (cd_nom 96072)
+- Ervilia vulgaris Godr., 1843 (cd_nom 97090)
+- Ervum hirsutum L., 1753 (cd_nom 97102)
+- Vicia hirsuta (L.) Gray, 1822 (cd_nom 129191)
+- Vicia hirsuta subsp. leiocarpa (Moris) Arcang., 1882 (cd_nom 142204)
+- Vicia hirsuta var. leiocarpa (Moris) Rouy, 1899 (cd_nom 152449)
+- Vicia leiocarpa Moris, 1837 (cd_nom 621018)
+- Vicia mitchellii Raf., 1814 (cd_nom 129240)
+- Vicia parviflora Lapeyr., 1813 (cd_nom 129267)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Nardus stricta var. elatior Gaudin, 1828 (cd_nom 148890)
+- Nardus stricta var. elongata Peterm., 1846 (cd_nom 148891)
+- Nardus stricta var. elongata Gonod-d'Artemare ex Legendre, 1922 (cd_nom 148892)
+- Nardus stricta var. minor Guffroy, 1927 (cd_nom 148893)
+- Natschia stricta (L.) Bubani, 1902 (cd_nom 109454)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Chaenomeles lagenaria (Loisel.) Koidz., 1909 (cd_nom 90308)
+- Cydonia lagenaria Loisel., 1825 (cd_nom 93729)
+- Cydonia speciosa Sweet, 1818 (cd_nom 93736)

@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium aurantiacum subsp. aurantiacum L., 1753 (cd_nom 135404)

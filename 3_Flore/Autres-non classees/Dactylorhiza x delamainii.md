@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x delamainii G.Keller, 1962 (cd_nom 111067)

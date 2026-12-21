@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla depressa Kit. ex Jáv. (cd_nom 92516)
+- Hippocrepis alpestris Arv.-Touv., 1871 (cd_nom 102836)
+- Hippocrepis ambigua (Rouy) Bellot, 1948 (cd_nom 102837)
+- Hippocrepis comosa proles prostrata (Boiss.) Rouy, 1899 (cd_nom 153339)
+- Hippocrepis comosa subsp. macedonica (Degen & Urum.) Kožuharov, 1976 (cd_nom 136642)
+- Hippocrepis comosa var. alpestris (Arv.-Touv.) Rouy, 1899 (cd_nom 147694)
+- Hippocrepis comosa var. alpina Rouy, 1899 (cd_nom 147695)
+- Hippocrepis comosa var. major Rouy, 1899 (cd_nom 147696)
+- Hippocrepis comosa var. prostrata Boiss., 1840 (cd_nom 147697)
+- Hippocrepis montgronyana Sennen, 1917 (cd_nom 102849)
+- Hippocrepis perennis Lam., 1779 (cd_nom 102854)
+- Hippocrepis rolandii Sennen, 1928 (cd_nom 102855)

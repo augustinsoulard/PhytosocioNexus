@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Scabiosa pulsatilloides Boiss., 1838 (cd_nom 121391)

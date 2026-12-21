@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Peucedanum narbonense Bubani, 1899 (cd_nom 112866)
+- Peucedanum parisiense DC., 1805 (cd_nom 112875)
+- Peucedanum refractum Vill. ex Spreng., 1813 (cd_nom 112881)

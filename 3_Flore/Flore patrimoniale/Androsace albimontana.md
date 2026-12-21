@@ -18,3 +18,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : nationale
+
+## Synonymes
+- Androsace saussurei Dentant, Lavergne, F.C.Boucher & S.Ibanez, 2021 (cd_nom 1017919)

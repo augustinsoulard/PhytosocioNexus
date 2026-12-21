@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Nelumbium speciosum Willd., 1799 (cd_nom 453282)
+- Nymphaea nelumbo L., 1753 (cd_nom 635113)

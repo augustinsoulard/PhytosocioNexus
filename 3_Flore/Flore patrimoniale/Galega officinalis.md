@@ -52,3 +52,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Callotropis tricolor (Hook.) G.Don, 1832 (cd_nom 87489)
+- Galega africana Mill., 1768 (cd_nom 99257)
+- Galega bicolor Regel, 1868 (cd_nom 99258)
+- Galega coronilloides Freyn & Sint., 1893 (cd_nom 99259)
+- Galega patula Steven, 1856 (cd_nom 99262)
+- Galega persica Pers., 1807 (cd_nom 99263)
+- Galega tricolor Hook., 1825 (cd_nom 619506)

@@ -33,3 +33,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Alsine rupicola (Lebel ex Le Jol.) Hiern, 1899 (cd_nom 81779)
+- Buda rupestris (Kindb.) F.Hanb., 1895 (cd_nom 86865)
+- Corion rupestre (Kindb.) N.E.Br., 1892 (cd_nom 92476)
+- Corion rupicola (Lebel ex Le Jol.) Merino, 1905 (cd_nom 92477)
+- Lepigonum rupestre Kindb., 1856 (cd_nom 105710)
+- Lepigonum rupicola Lebel ex Kindb., 1856 (cd_nom 161726)
+- Spergula rupicola (Lebel ex Le Jol.) G.López, 2010 (cd_nom 717562)
+- Spergularia australis Samp. (cd_nom 620853)
+- Spergularia lebeliana Rouy, 1895 (cd_nom 124563)
+- Spergularia marina subsp. rupestris (Kindb.) Lebel ex Hook.f., 1870 (cd_nom 141368)
+- Spergularia rubra subsp. rupicola (Lebel ex Le Jol.) Bonnier, 1913 (cd_nom 141383)
+- Spergularia rupestris Lebel, 1848 (cd_nom 124579)
+- Spergularia rupicola var. australis (Samp.) P.Fourn. (cd_nom 620852)

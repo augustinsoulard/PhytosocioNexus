@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aristolochia insularis E.Nardi & Arrigoni, 1983 (cd_nom 83782)

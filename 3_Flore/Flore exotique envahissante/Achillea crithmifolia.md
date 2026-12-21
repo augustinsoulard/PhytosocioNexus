@@ -46,10 +46,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : *Achillea crithmifolia* forme des peuplements denses surtout dans les milieux rudéraux. Plante allélopathique et à reproduction végétative très dynamique, elle peut former des colonies importantes excluant les autres espèces végétales sur plusieurs mètres carrés. Les impacts sont cependant localisés et limités.
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Pas d'impacts socio-économiques connus actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Plante d'ornement préconisée comme couvre-sol en terrain très sec, en alternative au gazons (supportant bien un piétinement modéré) et pour limiter l'utilisation de l'eau en région méditerranéenne.
+**Impacts écologiques** : **Local:** En région PACA : *Achillea crithmifolia* forme des peuplements denses surtout dans les milieux rudéraux. Plante allélopathique et à reproduction végétative très dynamique, elle peut former des colonies importantes excluant les autres espèces végétales sur plusieurs mètres carrés. Les impacts sont cependant localisés et limités.
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Pas d'impacts socio-économiques connus actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Plante d'ornement préconisée comme couvre-sol en terrain très sec, en alternative au gazons (supportant bien un piétinement modéré) et pour limiter l'utilisation de l'eau en région méditerranéenne.
 
 **Gestion** :
 - **Prévention** : Éviter de le planter. Éviter les mouvements de terres contaminées par la plante.
@@ -65,9 +65,9 @@ sources:
 - **Fried G., 2012.** Guide des plantes invasives. Belin, Paris. 272 p.
 - **Tison J., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen de Porquerolles, Naturalia publications (ed.), Turriers, 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Achillea crithmifolia [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Achillea crithmifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : PS, PB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=79877)
 
@@ -89,3 +89,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Achillea biebersteinii auct. non Hub.-Mor., 1975 (cd_nom 933772)
+- Achillea crithmifolia var. alsatica Issler & Prodan, 1938 (cd_nom 618648)
+- Achillea micrantha auct. non Willd., 1803 (cd_nom 933776)
+- Achillea versecensis Kit. ex Kanitz, 1868 (cd_nom 79940)
+- Chamaemelum crithmifolia (Waldst. & Kit.) E.H.L.Krause, 1905 (cd_nom 90458)

@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pedicularis cenisia proles hugueninii (Rchb.f.) Rouy, 1909 (cd_nom 153606)
+- Pedicularis fasciculata Gren., 1853 (cd_nom 112576)
+- Pedicularis gyroflexa Vill., 1785 (cd_nom 112579)
+- Pedicularis gyroflexa subsp. gyroflexa Vill., 1787 (cd_nom 138632)
+- Pedicularis gyroflexa subsp. hugueninii (Rchb.f.) Nyman, 1881 (cd_nom 138633)
+- Pedicularis hugueninii Rchb.f., 1862 (cd_nom 112580)

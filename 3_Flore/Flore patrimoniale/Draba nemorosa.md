@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Draba nemoralis Ehrh., 1792 (cd_nom 95339)
+- Draba nemorosa var. brevipes DC., 1821 (cd_nom 146234)
+- Draba nemorosa var. longipes DC., 1821 (cd_nom 146235)
+- Draba nemorosa var. nemoralis (Ehrh.) Rouy & Foucaud, 1895 (cd_nom 146236)
+- Drabella nemoralis (Ehrh.) Bubani, 1901 (cd_nom 95391)

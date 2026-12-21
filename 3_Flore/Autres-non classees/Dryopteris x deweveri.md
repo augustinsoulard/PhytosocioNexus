@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Aspidium x deweveri J.T.Jansen, 1932 (cd_nom 84450)
+- Dryopteris x neglecta Domin, 1942 (cd_nom 95618)
+- Lastrea glandulosa Newman, 1851 (cd_nom 105140)
+- Lophodium glandulosum (Newman) Newman, 1851 (cd_nom 106610)
+- Nephrodium glandulosum (Newman) Purchas & Ley, 1889 (cd_nom 109570)

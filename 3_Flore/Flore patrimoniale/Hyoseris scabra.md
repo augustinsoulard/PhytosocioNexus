@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Hedypnois scabra (L.) Less. (cd_nom 100814)
+- Hyoseris adspersa Moench, 1794 (cd_nom 103195)
+- Hyoseris aspera L. ex Desf., 1804 (cd_nom 103196)
+- Hyoseris microcephala Cass., 1821 (cd_nom 103203)
+- Rhagadiolus scaber (L.) All., 1785 (cd_nom 117520)

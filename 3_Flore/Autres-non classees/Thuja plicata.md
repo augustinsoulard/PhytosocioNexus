@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Thuja gigantea Nutt., 1834 (cd_nom 126445)
+- Thuja lobbii hort. ex Gordon & Glend., 1858 (cd_nom 126446)
+- Thuja menziesii Douglas ex Carrière, 1855 (cd_nom 126447)
+- Thuja menziesii Douglas ex Endl., 1847 (cd_nom 1046971)
+- Thuja menziesii Douglas ex Gordon & Glend., 1858 (cd_nom 1046972)
+- Thuja plicata Donn, 1811 (cd_nom 1046968)

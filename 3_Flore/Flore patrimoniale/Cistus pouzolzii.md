@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Cistus ambiguus Rouy & Foucaud, 1895 (cd_nom 91633)
+- Cistus varius auct. non Pourr., 1788 (cd_nom 91729)

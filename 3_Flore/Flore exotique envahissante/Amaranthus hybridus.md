@@ -51,3 +51,25 @@ sources:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus bouchonii var. cacciatoi Aellen ex Cacciato, 1966 (cd_nom 994906)
+- Amaranthus cacciatoi (Aellen ex Cacciato) Iamonico, 2013 (cd_nom 994904)
+- Amaranthus chlorostachys Willd., 1790 (cd_nom 81972)
+- Amaranthus edouardii Sennen, 1936 (cd_nom 81981)
+- Amaranthus eugenii Sennen, 1932 (cd_nom 81983)
+- Amaranthus filicaulis Sennen, 1929 (cd_nom 81985)
+- Amaranthus hybridus subsp. hybridus L., 1753 (cd_nom 131296)
+- Amaranthus hybridus subsp. incurvatus (Timeroy ex Gren. & Godr.) Brenan, 1961 (cd_nom 131298)
+- Amaranthus hybridus subsp. patulus (Bertol.) Carretero, 1979 (cd_nom 131300)
+- Amaranthus hybridus var. chlorostachys (Willd.) Thell., 1912 (cd_nom 143442)
+- Amaranthus hybridus var. hybridus L., 1753 (cd_nom 143448)
+- Amaranthus hybridus var. patulus (Bertol.) Fiori, 1898 (cd_nom 143445)
+- Amaranthus hybridus var. patulus (Bertol.) Thell., 1912 (cd_nom 613632)
+- Amaranthus hypochondriacus auct. non L., 1753, sensu Greuter & Burdet, 1981 (cd_nom 81995)
+- Amaranthus incurvatus Timeroy ex Gren. & Godr., 1846 (cd_nom 81996)
+- Amaranthus laetus Willd., 1790 (cd_nom 707347)
+- Amaranthus patulus Bertol., 1837 (cd_nom 82013)
+- Amaranthus patulus subsp. incurvatus (Timeroy ex Gren. & Godr.) Arcang., 1882 (cd_nom 131303)
+- Amaranthus retroflexus subsp. patulus (Bertol.) Bonnier & Layens, 1894 (cd_nom 131304)
+- Galliaria patula (Bertol.) Bubani, 1897 (cd_nom 99628)

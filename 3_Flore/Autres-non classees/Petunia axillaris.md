@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Nicotiana axillaris Lam., 1794 (cd_nom 620116)
+- Petunia nyctaginiflora Juss., 1803 (cd_nom 950648)
+- Stimoryne axillaris (Lam.) Wijsman, 1985 (cd_nom 950692)

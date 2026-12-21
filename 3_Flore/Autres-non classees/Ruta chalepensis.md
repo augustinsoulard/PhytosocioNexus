@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Ruta angustifolia subsp. bracteosa (DC.) Bonnier & Layens, 1894 (cd_nom 140402)
+- Ruta bracteosa DC., 1824 (cd_nom 119708)
+- Ruta chalepensis Mill., 1768 (cd_nom 119711)
+- Ruta chalepensis subsp. bracteosa (DC.) Batt., 1889 (cd_nom 140404)
+- Ruta chalepensis var. bracteosa (DC.) Boiss., 1867 (cd_nom 151037)
+- Ruta latifolia Salisb., 1796 (cd_nom 119718)
+- Ruta macrophylla Sol., 1818 (cd_nom 119721)
+- Ruta tenuifolia Bubani, 1901 (cd_nom 119725)

@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Vicia fagonii Lapeyr., 1813 (cd_nom 129172)
+- Vicia pyrenaica var. angustifolia Rouy, 1899 (cd_nom 152464)
+- Vicia pyrenaica var. girodii Thér., 1899 (cd_nom 152465)
+- Vicia pyrenaica var. pyrenaica Pourr., 1788 (cd_nom 152466)

@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus barrelieri Bertol. (cd_nom 88081)
+- Carduus carlinifolius Lam., 1785 (cd_nom 88089)
+- Carduus carlinifolius proles petrophilus (Timb.-Lagr.) Rouy, 1905 (cd_nom 152897)
+- Carduus carlinifolius proles zetterstedtianus Rouy, 1905 (cd_nom 152898)
+- Carduus carlinifolius subsp. carlinifolius Lam., 1785 (cd_nom 132584)
+- Carduus carlinifolius subsp. timbalii Franco (cd_nom 132585)
+- Carduus defloratus var. carlinifolius (Lam.) Fiori, 1904 (cd_nom 145090)
+- Carduus defloratus var. zetterstedtianus (Rouy) Arènes, 1949 (cd_nom 145099)
+- Carduus intricatus Timb.-Lagr., 1868 (cd_nom 88132)
+- Carduus medius subsp. carlinifolius (Lam.) Kazmi, 1964 (cd_nom 132600)
+- Carduus zetterstedtianus (Rouy) A.W.Hill, 1926 (cd_nom 88311)
+- Onopyxus carlinifolius (Lam.) Bubani, 1899 (cd_nom 110284)

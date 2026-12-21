@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium lachenalii subsp. aviicola (Jord. ex Boreau) Zahn, 1921 (cd_nom 154810)
+- Hieracium vulgatum subsp. aviicola (Jord. ex Boreau) Zahn, 1921 (cd_nom 136522)

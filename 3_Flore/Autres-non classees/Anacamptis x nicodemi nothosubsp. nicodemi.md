@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Anacamptis x gennarii (Rchb.f.) H.Kretzschmar, Eccarius & H.Dietr., 2007 (cd_nom 162252)
+- Orchis x debeauxii E.G.Camus, 1892 (cd_nom 111065)
+- Orchis x gennarii Rchb.f., 1851 (cd_nom 111098)

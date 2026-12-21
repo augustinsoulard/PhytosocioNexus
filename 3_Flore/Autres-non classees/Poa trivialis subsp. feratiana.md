@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Poa biflora Férat ex Gillet & Magne, 1873 (cd_nom 114129)
+- Poa feratiana Boiss. & Reut., 1852 (cd_nom 114202)
+- Poa nemoralis subsp. feratiana (Boiss. & Reut.) Nyman, 1882 (cd_nom 138991)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium bifidum subsp. longilaminatum Zahn, 1916 (cd_nom 135449)
+- Hieracium bifidum subsp. pseudosaxigenum Zahn (cd_nom 135462)
+- Hieracium murorum subsp. pinicoliforme Zahn, 1916 (cd_nom 135987)
+- Hieracium murorum subsp. semisilvaticum Zahn, 1905 (cd_nom 135992)
+- Hieracium murorum subsp. subcoriifolium Zahn, 1921 (cd_nom 136001)

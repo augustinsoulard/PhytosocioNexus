@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carduus x nutantiformis subsp. lesurinus (Rouy) Arènes, 1949 (cd_nom 132629)

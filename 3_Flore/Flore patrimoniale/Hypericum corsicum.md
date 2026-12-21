@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Hypericum acutum subsp. corsicum (Steud. ex Godr.) Rouy & Foucaud, 1896 (cd_nom 136732)
+- Hypericum acutum var. insulare (Foucaud & Mand.) Briq., 1901 (cd_nom 1014113)
+- Hypericum corsicum Steud., 1840 (cd_nom 980502)
+- Hypericum insulare Foucaud & E.Mandon, 1900 (cd_nom 980522)
+- Hypericum quadrangulum subsp. corsicum (Steud. ex Godr.) Gamisans, 1985 (cd_nom 136763)
+- Hypericum tenellum Tausch, 1831 (cd_nom 103328)
+- Hypericum tetrapterum subsp. corsicum (Steud. ex Godr.) Arcang., 1882 (cd_nom 136773)
+- Hypericum tetrapterum subsp. tenellum Nyman, 1878 (cd_nom 136774)

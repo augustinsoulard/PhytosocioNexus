@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amoria caespitosa (Reyn.) C.Presl, 1831 (cd_nom 82149)
+- Amoria thalii (Vill.) Fourr., 1868 (cd_nom 82160)
+- Trifolium caespitosum Reyn., 1788 (cd_nom 127256)
+- Trifolium humile Ball, 1873 (cd_nom 127336)

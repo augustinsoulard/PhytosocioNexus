@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium adiantum-nigrum subsp. cuneifolium (Viv.) Asch., 1896 (cd_nom 131805)
+- Asplenium adiantum-nigrum var. cuneifolium (Viv.) Pollini, 1824 (cd_nom 1050383)

@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium fontanum subsp. jahandiezii Litard., 1911 (cd_nom 131817)
+- Asplenium viride subsp. jahandiezii (Litard.) R.C.V.Douin, 1934 (cd_nom 131864)

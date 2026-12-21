@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chrysanthemum graminifolium L., 1753 (cd_nom 91042)
+- Chrysanthemum graminifolium var. controversum Loret & Barrandon, 1876 (cd_nom 145505)
+- Chrysanthemum leucanthemum subsp. controversum (Loret & Barrandon) Braun-Blanq., 1924 (cd_nom 133269)
+- Chrysanthemum montanum L., 1753 (cd_nom 159605)
+- Leucanthemum fissum Timb.-Lagr. ex Galissier, 1890 (cd_nom 105788)
+- Leucanthemum graminifolium var. controversum (Loret & Barrandon) Kerguélen, 1998 (cd_nom 148167)
+- Leucanthemum graminifolium var. dentatum Timb.-Lagr., 1885 (cd_nom 148168)
+- Leucanthemum graminifolium var. graminifolium (L.) Lam., 1779 (cd_nom 148169)
+- Leucanthemum montanum (L.) DC., 1838 (cd_nom 105804)
+- Leucanthemum vulgare subsp. montanum (L.) Bonnier, 1922 (cd_nom 137265)
+- Matricaria graminiformis Desr., 1792 (cd_nom 107449)
+- Phalacrodiscus graminifolius (L.) Less., 1832 (cd_nom 112947)
+- Phalacrodiscus montanus (L.) Sch.Bip., 1844 (cd_nom 112949)
+- Pontia heterophylla Bubani, 1899 (cd_nom 115103)
+- Pontia montana (L.) Bubani, 1899 (cd_nom 115105)

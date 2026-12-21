@@ -21,3 +21,6 @@ sources:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium wiesbaurianum subsp. wiesbaurianum Uechtr., 1879 (cd_nom 162632)

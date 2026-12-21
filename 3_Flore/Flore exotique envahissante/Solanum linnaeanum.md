@@ -50,3 +50,7 @@ sources:
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Solanum hermannii Dunal, 1813 (cd_nom 124046)
+- Solanum sodomaeum auct. non L., 1753 (cd_nom 124114)

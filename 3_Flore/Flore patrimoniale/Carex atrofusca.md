@@ -42,3 +42,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex ustulata Wahlenb., 1803 (cd_nom 88931)
+- Trasus ustulatus (Wahlenb.) Gray, 1821 (cd_nom 127115)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acosta paniculata (L.) Holub, 1972 (cd_nom 80098)
+- Acrolophus paniculatus (L.) Cass., 1827 (cd_nom 967958)
+- Centaurea gnaphalioides Gand., 1875 (cd_nom 89606)
+- Cyanus paniculatus (L.) Moench, 1794 (cd_nom 93677)
+- Jacea paniculata (L.) Lam., 1779 (cd_nom 103971)
+- Rhaponticum paniculatum (L.) Scop., 1772 (cd_nom 117575)
+- Staebe paniculata (L.) Hill, 1761 (cd_nom 124840)

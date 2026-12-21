@@ -32,3 +32,11 @@ sources:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Erigeron purpureus Aiton, 1789 (cd_nom 96798)
+- Erigeron purpureus var. attenuatus Nutt., 1840 (cd_nom 146486)
+- Erigeron quercifolius Pursh, 1814 (cd_nom 96801)
+- Erigeron quercifolius Lam., 1823 (cd_nom 162416)
+- Stenactis philadelphica (L.) Hayek (cd_nom 125097)
+- Tessenia philadelphica (L.) Lunell, 1917 (cd_nom 125926)

@@ -37,3 +37,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Calamaria echinospora (Durieu) Kuntze, 1891 (cd_nom 87325)
+- Isoetes lacustris subsp. echinospora (Durieu) Moore & More, 1866 (cd_nom 136873)

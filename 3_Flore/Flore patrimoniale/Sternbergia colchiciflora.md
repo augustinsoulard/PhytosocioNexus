@@ -46,3 +46,12 @@ Illustration par Juliette Vallin - [@naturalist-drawings](https://www.instagram.
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amaryllis citrina Sm., 1823 (cd_nom 82061)
+- Oporanthus colchiciflorus (Waldst. & Kit.) Herb., 1821 (cd_nom 110737)
+- Sternbergia aetnensis Guss., 1827 (cd_nom 620869)
+- Sternbergia colchiciflora subsp. aetnensis (Guss.) P.Fourn., 1935 (cd_nom 141469)
+- Sternbergia colchiciflora subsp. dalmatica (Herb.) Cif. & Giacom., 1950 (cd_nom 141470)
+- Sternbergia dalmatica (Herb.) Herb., 1837 (cd_nom 125121)
+- Sternbergia schubertii Schenk, 1840 (cd_nom 125124)

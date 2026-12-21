@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Sinapis assurgens Delile, 1847 (cd_nom 123714)

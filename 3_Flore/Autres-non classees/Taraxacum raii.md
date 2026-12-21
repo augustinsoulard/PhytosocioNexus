@@ -21,3 +21,7 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Taraxacum brachysquameum Soest, 1965 (cd_nom 125525)
+- Taraxacum ruborum Soest, 1961 (cd_nom 125737)

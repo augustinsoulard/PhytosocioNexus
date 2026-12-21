@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Chaetochloa verticillata (L.) Scribn., 1897 (cd_nom 90379)
+- Chamaeraphis italica var. verticillata (L.) Kuntze, 1891 (cd_nom 145473)
+- Cynosurus paniceus auct. non L., 1753, sensu L., 1755 (cd_nom 93877)
+- Ixophorus verticillatus (L.) Nash, 1895 (cd_nom 634208)
+- Panicum asperum Lam., 1779 (cd_nom 112097)
+- Panicum verticillatum L., 1762 (cd_nom 112257)
+- Pennisetum verticillatum (L.) R.Br., 1810 (cd_nom 112666)
+- Setaria adhaerens subsp. verticillata (L.) Belo-Corr., 1989 (cd_nom 141054)
+- Setaria verticillata subsp. verticillata (L.) P.Beauv., 1812 (cd_nom 141063)
+- Setariopsis verticillata (L.) Samp., 1914 (cd_nom 123159)

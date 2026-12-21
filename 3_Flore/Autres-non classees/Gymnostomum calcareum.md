@@ -15,3 +15,7 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Gymnostomum calcareum var. lanceolatum (M.J.Cano, Ros & J.Guerra) Sérgio, 2006 (cd_nom 786539)
+- Gymnostomum lanceolatum M.J.Cano, Ros & J.Guerra, 1994 (cd_nom 434150)

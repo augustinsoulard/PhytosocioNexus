@@ -37,3 +37,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cassida galericulata (L.) Scop., 1771 (cd_nom 89294)
+- Cassida major Gilib., 1782 (cd_nom 89296)
+- Scutellaria epilobiifolia A.Ham., 1832 (cd_nom 122068)
+- Scutellaria galericulata var. epilobiifolia (A.Ham.) Jordal, 1951 (cd_nom 772790)
+- Scutellaria galericulata var. glaberrima Benth., 1834 (cd_nom 151355)
+- Scutellaria galericulata var. pauciflora (Pant.) Nyman, 1881 (cd_nom 1027625)
+- Scutellaria galericulata var. pubescens Mutel, 1836 (cd_nom 151356)
+- Scutellaria galericulata var. vulgaris Benth., 1834 (cd_nom 151358)
+- Scutellaria pauciflora Pant., 1873 (cd_nom 122075)

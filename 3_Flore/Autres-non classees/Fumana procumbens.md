@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cistus fumana L., 1753 (cd_nom 91659)
+- Cistus nudifolius Lam., 1779 (cd_nom 91695)
+- Fumana nudifolia Janch., 1908 (cd_nom 99026)
+- Fumana pinifolia Wallr., 1840 (cd_nom 99027)
+- Fumana vulgaris Spach, 1836 (cd_nom 99035)
+- Fumana vulgaris subsp. procumbens (Dunal) Braun-Blanq. (cd_nom 134746)
+- Helianthemum fumana (L.) Mill., 1768 (cd_nom 100918)
+- Helianthemum procumbens Dunal, 1824 (cd_nom 100975)
+- Helianthemum tenuifolium Delarbre, 1800 (cd_nom 100993)

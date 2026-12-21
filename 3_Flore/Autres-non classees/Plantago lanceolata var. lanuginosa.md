@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Plantago eriophora Hoffmanns. & Link, 1820 (cd_nom 113852)
+- Plantago lanceolata subsp. eriophora (Hoffmanns. & Link) Soó, 1972 (cd_nom 138891)

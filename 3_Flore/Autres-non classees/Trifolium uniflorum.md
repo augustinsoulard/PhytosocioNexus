@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lupinaster buxbaumii (Sternb. & Hoppe) J.Presl, 1831 (cd_nom 106763)
+- Lupinaster uniflorus (L.) C.Presl, 1831 (cd_nom 106764)
+- Trifolium buxbaumii Sternb. & Hoppe, 1818 (cd_nom 127253)
+- Trifolium cryptoscias Griseb., 1843 (cd_nom 127283)
+- Trifolium savianum Guss., 1828 (cd_nom 127468)
+- Trifolium uniflorum subsp. savianum (Guss.) Nyman, 1878 (cd_nom 141927)

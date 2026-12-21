@@ -18,3 +18,12 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Eragrostis capillacea Jedwabn., 1924 (cd_nom 160894)
+- Eragrostis grandiflora Sm. & Buch, 1895 (cd_nom 160895)
+- Eragrostis pilifera Scheele, 1849 (cd_nom 160896)
+- Eragrostis tenuis A.Gray, 1856 (cd_nom 160897)
+- Eragrostis tenuis var. texensis Vasey, 1890 (cd_nom 160898)
+- Eragrostis trichodes Nash, 1895 (cd_nom 619395)
+- Poa trichodes Nutt., 1837 (cd_nom 114411)

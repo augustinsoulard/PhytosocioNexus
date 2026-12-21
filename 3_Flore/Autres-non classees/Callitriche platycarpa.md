@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Callitriche aquatica subsp. platycarpa (Kütz.) Bonnier & Layens, 1894 (cd_nom 132430)
+- Callitriche stagnalis subsp. platycarpa (Kütz.) Nyman, 1879 (cd_nom 132441)
+- Stellina platycarpa (Kütz.) Bubani, 1897 (cd_nom 125084)
+- Stellina platycarpa f. elongata Kütz., 1831 (cd_nom 618962)
+- Stellina platycarpa f. latifolia Kütz., 1831 (cd_nom 618961)

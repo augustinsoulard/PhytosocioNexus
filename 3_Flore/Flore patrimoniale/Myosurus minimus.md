@@ -38,3 +38,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Myosurus breviscapus Huth, 1892 (cd_nom 109122)
+- Myosurus europaeus Gray, 1821 (cd_nom 109123)
+- Myosurus heldreichii auct. non H.Lév., 1902 (cd_nom 930367)
+- Myosurus major Greene, 1898 (cd_nom 109125)
+- Myosurus sessilis auct. non S.Watson, 1882 (cd_nom 109127)
+- Myosurus shortii Raf., 1819 (cd_nom 109128)

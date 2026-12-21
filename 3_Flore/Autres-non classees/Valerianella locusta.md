@@ -35,3 +35,26 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Fedia canaliculata Fresen. (cd_nom 97986)
+- Fedia carinata (Loisel.) Steven, 1817 (cd_nom 97987)
+- Fedia olitoria (L.) Gaertn., 1790 (cd_nom 97998)
+- Fedia paniculata Colla, 1826 (cd_nom 97999)
+- Locusta communis Delarbre, 1800 (cd_nom 106441)
+- Masema carinatum (Loisel.) Dulac, 1867 (cd_nom 107427)
+- Masema olitorium (L.) Dulac, 1867 (cd_nom 107429)
+- Valeriana locusta L., 1753 (cd_nom 128412)
+- Valeriana locusta var. olitoria L., 1753 (cd_nom 152333)
+- Valerianella carinata Loisel., 1810 (cd_nom 128460)
+- Valerianella columnae Bubani, 1899 (cd_nom 128461)
+- Valerianella corymbifera Boiss., 1875 (cd_nom 128463)
+- Valerianella locusta f. carinata (Loisel.) Devesa, J.López & R.Gonzalo, 2005 (cd_nom 718832)
+- Valerianella locusta f. locusta (L.) Laterr., 1821 (cd_nom 718833)
+- Valerianella locusta subsp. dunensis (D.E.Allen) P.D.Sell, 1967 (cd_nom 142082)
+- Valerianella locusta var. dunensis D.E.Allen, 1961 (cd_nom 152345)
+- Valerianella locusta var. locusta (L.) Laterr., 1821 (cd_nom 152346)
+- Valerianella locusta var. oleracea (Schltdl.) Breistr. (cd_nom 152347)
+- Valerianella olitoria (L.) Pollich, 1776 (cd_nom 128484)
+- Valerianella praecox Willk., 1859 (cd_nom 128486)
+- Valerianella pusilla Miégev., 1863 (cd_nom 128490)

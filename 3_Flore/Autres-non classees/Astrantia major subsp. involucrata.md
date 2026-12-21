@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Astrantia carinthiaca (Arcang.) Dalla Torre & Sarnth. (cd_nom 84929)
+- Astrantia gracilis Bartl. sensu Gaut. (cd_nom 621545)
+- Astrantia major auct. non L., 1753, sensu H.J.Coste, 1902 (cd_nom 84935)
+- Astrantia major subsp. carinthiaca Arcang., 1882 (cd_nom 131931)
+- Astrantia major subsp. pyrenaica Wörz, 2001 (cd_nom 621546)
+- Astrantia major var. intermedia Boiss., 1872 (cd_nom 613460)
+- Astrantia major var. involucrata W.D.J.Koch, 1836 (cd_nom 144044)
+- Astrantia major var. pyrenaica (Wörz) Reduron, 2007 (cd_nom 613461)
+- Astrantia pallida J.Presl & C.Presl, 1819 (cd_nom 84940)

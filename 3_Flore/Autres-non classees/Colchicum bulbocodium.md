@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bulbocodium vernum L., 1753 (cd_nom 86948)
+- Celsia verna (L.) Kuntze, 1891 (cd_nom 89466)
+- Colchicum vernum (L.) Stef., 1926 (cd_nom 974492)
+- Merendera verna (L.) Bubani, 1902 (cd_nom 108378)

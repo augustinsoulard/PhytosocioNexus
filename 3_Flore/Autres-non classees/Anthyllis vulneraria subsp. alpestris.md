@@ -38,3 +38,25 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis alpestris Hegetschw., 1839 (cd_nom 82960)
+- Anthyllis alpestris subsp. baldensis (A.Kern. ex Sagorski) W.Becker, 1910 (cd_nom 131462)
+- Anthyllis alpicola Brügger, 1886 (cd_nom 82961)
+- Anthyllis baldensis (A.Kern. ex Sagorski) Dalla Torre & Sarnth., 1909 (cd_nom 82964)
+- Anthyllis baldensis A.Kern. ex Sagorski, 1908 (cd_nom 618773)
+- Anthyllis calcicola Schur, 1858 (cd_nom 82967)
+- Anthyllis cherleri Brügger, 1886 (cd_nom 82969)
+- Anthyllis coccinea f. pyrenaica Beck, 1896 (cd_nom 152740)
+- Anthyllis hegetschweileri Brügger, 1889 (cd_nom 82978)
+- Anthyllis pallidiflora Jord. ex Dalla Torre & Sarnth., 1909 (cd_nom 82986)
+- Anthyllis pallidiflora Jord. ex Sagorski, 1908 (cd_nom 951926)
+- Anthyllis valesiaca Beck, 1896 (cd_nom 82997)
+- Anthyllis vulneraria proles alpestris (Kit. ex Schult.) Rouy, 1897 (cd_nom 152741)
+- Anthyllis vulneraria subsp. baldensis (A.Kern. ex Sagorski) Pignatti ex Kerguélen, 1994 (cd_nom 131469)
+- Anthyllis vulneraria subsp. boscii Kerguélen, 1987 (cd_nom 131471)
+- Anthyllis vulneraria subsp. cherleri (Brügger) Braun-Blanq. (cd_nom 618776)
+- Anthyllis vulneraria subsp. pyrenaica (Beck) Cullen, 1968 (cd_nom 131487)
+- Anthyllis vulneraria subsp. valesiaca (Beck) Guyot, 1921 (cd_nom 131491)
+- Anthyllis vulneraria var. alpestris Kit. ex Schult., 1814 (cd_nom 143641)
+- Anthyllis vulneraria var. pyrenaica Rouy, 1897 (cd_nom 143648)

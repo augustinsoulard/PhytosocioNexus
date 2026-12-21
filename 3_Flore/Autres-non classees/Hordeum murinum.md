@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Critesion murinum (L.) Á.Löve, 1980 (cd_nom 93187)
+- Hordeum boreale Gand., 1881 (cd_nom 102940)
+- Hordeum ciliatum Gilib., 1792 (cd_nom 102945)
+- Hordeum depilatum Gand., 1881 (cd_nom 102951)
+- Hordeum flexicaule Gand., 1881 (cd_nom 102957)
+- Hordeum murale Salisb., 1796 (cd_nom 102973)
+- Triticum murale Salisb., 1796 (cd_nom 127772)
+- Zeocriton murinum (L.) P.Beauv., 1812 (cd_nom 130633)

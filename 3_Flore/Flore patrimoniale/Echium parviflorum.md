@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Echium calycinum Viv., 1804 (cd_nom 95745)
+- Echium parviflorum var. vivianii Rouy, 1908 (cd_nom 146317)
+- Echium prostratum Ten., 1815 (cd_nom 95777)

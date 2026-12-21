@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Geranium dissectum var. minimum Picard, 1837 (cd_nom 1012784)
+- Geranium dissectum var. palmatum Picard, 1837 (cd_nom 100113)
+- Geranium laxum Hanks ex Hanks & Small, 1907 (cd_nom 100078)

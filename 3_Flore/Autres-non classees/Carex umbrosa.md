@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Carex longifolia Host, 1809 (cd_nom 88645)
+- Carex polyrrhiza Wallr., 1822 (cd_nom 88783)
+- Carex praecox subsp. polyrrhiza (Wallr.) R.C.V.Douin, 1931 (cd_nom 132795)

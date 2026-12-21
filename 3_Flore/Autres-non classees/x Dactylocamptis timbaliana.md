@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x neustriaca Asch. & Graebn., 1907 (cd_nom 111163)
+- Orchis x timbaliana E.G.Camus, 1888 (cd_nom 111211)
+- x Orchidactyla timbaliana (E.G. Camus) Borsos & Soó, 1966 (cd_nom 130388)

@@ -11,7 +11,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
-Syn. : Ass. à Quercus pubescens et Buxus sempervirens Braun-Blanq. 1933 ; Buxo sempervirentis - Quercetum humilis Braun-Blanq. ex Bannes-Puygiron 1933 nom. mut. Rivas Mart. et al. 2001.
 
 
 **Description :** Végétation arborescente dominée par Quercus pubescens accompagné d'arbres caducifoliés (Sorbus spp., Acer spp.) intégrant une strate arbustive assez diversifiée marquée le plus souvent par la présence de Buxus sempervirens.
@@ -54,3 +53,7 @@ Ce groupement hétérogène sur le plan synécologique, présente toutefois une 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Buxo%20sempervirentis-Quercetum%20pubescentis.png)
+
+## Synonymes
+- Ass. à Quercus pubescens et Buxus sempervirens Braun-Blanq. 1933
+- Buxo sempervirentis - Quercetum humilis Braun-Blanq. ex Bannes-Puygiron 1933 nom. mut. Rivas Mart. et al. 2001

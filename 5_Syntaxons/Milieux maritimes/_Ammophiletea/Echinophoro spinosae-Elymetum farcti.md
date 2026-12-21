@@ -12,7 +12,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
-Syn. : Cypero mucronati - Agropyretum juncei Kühnholtz-Lordat ex Braun-Blanq. 1933 ; Agropyretum mediterraneum Braun-Blanq. 1933 ; incl. Sporobolo pungentis - Elymetum farcti (Braun-Blanq. 1933) Géhu et al. 1984. 
 
 Physionomie : Végétation herbacée vivace, souvent dense, dominée et structurée par des graminées stolonifères colonisatrices et en particulier par [[Elytrigia juncea subsp. juncea]]. 
 
@@ -26,8 +25,6 @@ Précision dynamique : Végétation pionnière sans évolution potentielle dans 
 
 ## D'après Braun-Blanquer (1952) : Agropyretum mediterraneum
 
-**Syn.** : Agropyretum Kühnh. 1921 ; Sporoboletum Arènes 1929 pro parte ; Ass. à Agropyrum junceum et Cyperus capitatus Br.-Bl. 1931
-
 **Espèces indicatrices** : [[Elytrigia juncea]] ssp. mediterranea (V¹), [[Sporobolus pungens]] (IV²), *[[Matthiola sinuata]] (IV⁻), [[Cyperus capitatus]] (III¹), *[[Diplotaxis muralis]] (III¹), [[Polygonum maritimum]] (III¹), [[Euphorbia peplis]] (II⁻), [[Stachys maritima]] (I⁻).
 
 **Écologie** : premier groupement pionnier, souvent discontinu, occupant les plages basses à proximité de la mer et atteintes par les vagues de la houle. Support calcaire ou sableux tassé, avec amas de galets, coquilles, débris d'algues et de Posidonie rejetés par la mer pendant les tempêtes ; sable basique et riche en carbonates. De petites dunes embryonnaires formées par [[Elytrigia juncea]] permettent l'installation de quelques espèces de l'association suivante. Les espèces qui s'avancent le plus près du rivage sont [[Sporobolus pungens]], [[Elytrigia juncea]] et [[Cakile maritima]].
@@ -39,3 +36,11 @@ Précision dynamique : Végétation pionnière sans évolution potentielle dans 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Echinophoro%20spinosae-Elymetum%20farcti.png)
+
+## Synonymes
+- Cypero mucronati - Agropyretum juncei Kühnholtz-Lordat ex Braun-Blanq. 1933
+- Agropyretum mediterraneum Braun-Blanq. 1933
+- incl. Sporobolo pungentis - Elymetum farcti (Braun-Blanq. 1933) Géhu et al. 1984
+- Agropyretum Kühnh. 1921 (d'après Braun-Blanquer (1952) : Agropyretum mediterraneum)
+- Sporoboletum Arènes 1929 pro parte (d'après Braun-Blanquer (1952) : Agropyretum mediterraneum)
+- Ass. à Agropyrum junceum et Cyperus capitatus Br.-Bl. 1931 (d'après Braun-Blanquer (1952) : Agropyretum mediterraneum)

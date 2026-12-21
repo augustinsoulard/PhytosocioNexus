@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Erica corsica DC., 1805 (cd_nom 96670)
+- Erica multicaulis Salisb., 1802 (cd_nom 96682)
+- Erica ramulosa Viv., 1804 (cd_nom 96689)
+- Erica stricta Donn ex Willd., 1799 (cd_nom 938650)

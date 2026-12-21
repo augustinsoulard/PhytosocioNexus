@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex dematranea Lagger, 1855 (cd_nom 971936)
+- Carex stricta subsp. turfosa (Fr.) K.Richt., 1890 (cd_nom 132817)
+- Carex x krausei P. Fourn., 1928 (cd_nom 972493)
+- Carex x pseudoturfosa Dalla Torre & Sarnth., 1906 (cd_nom 89086)
+- Carex x torfacea Fr., 1846 (cd_nom 89109)

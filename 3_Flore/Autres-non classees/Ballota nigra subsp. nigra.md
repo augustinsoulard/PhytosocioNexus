@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Ballota nigra subsp. meridionalis (Bég.) Bég., 1909 (cd_nom 1036826)
+- Ballota nigra var. meridionalis Bég., 1903 (cd_nom 1036825)

@@ -28,3 +28,7 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Jarava caudata (Trin.) Peñail., 2002 (cd_nom 717777)
+- Stipa caudata Trin., 1831 (cd_nom 719162)

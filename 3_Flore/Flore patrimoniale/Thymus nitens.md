@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Thymus serpyllum proles nitens (Lamotte) Rouy, 1909 (cd_nom 154137)

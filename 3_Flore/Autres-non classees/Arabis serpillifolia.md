@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arabis ciliata subsp. serpyllifolia (Vill.) Bonnier, 1912 (cd_nom 131540)
+- Arabis flexuosa Dulac, 1867 (cd_nom 83324)
+- Arabis serpillifolia subsp. serpillifolia Vill., 1779 (cd_nom 621902)
+- Arabis serpyllifolia Vill. (cd_nom 83406)
+- Arabis serpyllifolia subsp. serpyllifolia Vill. (cd_nom 131557)
+- Turrita serpyllifolia (Vill.) Bubani, 1901 (cd_nom 127997)
+- Turritis serpyllifolia (Vill.) Fourr., 1868 (cd_nom 128032)

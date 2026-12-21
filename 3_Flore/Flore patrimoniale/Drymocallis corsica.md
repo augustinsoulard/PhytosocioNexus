@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Drymocallis rupestris subsp. corsica (Soleirol ex Lehm.) Soják, 1989 (cd_nom 133965)
+- Potentilla corsica Soleirol ex Lehm., 1849 (cd_nom 115446)
+- Potentilla pygmaea Jord., 1850 (cd_nom 115618)
+- Potentilla rupestris subsp. corsica P.Fourn., 1936 (cd_nom 139319)
+- Potentilla rupestris subsp. corsica (Soleirol ex Lehm.) Rouy & E.G.Camus, 1900 (cd_nom 139320)
+- Potentilla rupestris var. pygmaea Duby, 1828 (cd_nom 150156)
+- Potentilla rupestris var. pygmaea (Jord.) Nyman, 1865 (cd_nom 150157)

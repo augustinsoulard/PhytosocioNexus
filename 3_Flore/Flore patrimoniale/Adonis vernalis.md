@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Adonanthe vernalis (L.) Spach, 1838 (cd_nom 80208)
+- Adoniastrum vernale (L.) Schur, 1877 (cd_nom 80209)
+- Chrysocyathus vernalis (L.) Holub, 1998 (cd_nom 1078532)

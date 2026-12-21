@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium x hybridum Arv.-Touv., 1871 (cd_nom 96356)
+- Epilobium x palustriiflorum F.W.Schultz, 1859 (cd_nom 96387)
+- Epilobium x sarmentosum Čelak., 1881 (cd_nom 96407)
+- Epilobium x spongiosum Borbás, 1893 (cd_nom 96415)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Calathiana bavarica (L.) Holub, 1973 (cd_nom 87372)
+- Ericala bavarica (L.) Gray, 1821 (cd_nom 96712)
+- Ericoila bavarica (L.) Borkh., 1796 (cd_nom 96728)
+- Hippion bavaricum (L.) F.W.Schmidt, 1793 (cd_nom 102808)
+- Ricoila bavarica (L.) Raf., 1837 (cd_nom 117817)

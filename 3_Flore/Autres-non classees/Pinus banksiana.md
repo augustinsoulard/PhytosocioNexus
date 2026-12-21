@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Pinus divaricata (Aiton) Dum. Cours., 1811 (cd_nom 621346)
+- Pinus hudsonica Poir., 1804 (cd_nom 621343)
+- Pinus rupestris F.Michx., 1810 (cd_nom 621345)
+- Pinus sylvestris var. divaricata Aiton, 1789 (cd_nom 621344)

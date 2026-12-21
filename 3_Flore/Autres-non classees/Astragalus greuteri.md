@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Astragalus genargenteus auct. non Moris, 2006 (cd_nom 718903)
+- Astragalus genargenteus subsp. greuterii (Bacch. & Brullo) B.Bock (cd_nom 612617)
+- Astragalus sirinicus auct. non Ten., 1826 (cd_nom 84901)

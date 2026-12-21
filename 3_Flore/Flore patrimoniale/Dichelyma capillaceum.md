@@ -19,3 +19,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Directive Habitats** : CDH2
 * **Protection** : nationale
+
+## Synonymes
+- Fontinalis capillacea Dicks., 1801 (cd_nom 1079369)

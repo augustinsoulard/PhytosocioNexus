@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Auricula lutea (Vill.) Opiz, 1839 (cd_nom 85183)
+- Primula auricula auct. non L., 1753 (cd_nom 719119)
+- Primula auricula subsp. tatriaca Li Bing Zhang, 2004 (cd_nom 987154)
+- Primula auricula var. widmerae Pax, 1905 (cd_nom 987149)
+- Primula illibata Gand., 1876 (cd_nom 115880)
+- Primula lutea subsp. lutea Vill., 1787 (cd_nom 718396)
+- Primula lutea subsp. tatriaca (Li Bing Zhang) Li Bing Zhang, 2005 (cd_nom 987152)
+- Primula lutea subsp. widmerae (Pax) Li Bing Zhang, 2005 (cd_nom 987156)

@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Trifolium ciliosum Thuill., 1799 (cd_nom 127271)
+- Trifolium hirtum subsp. diffusum (Ehrh.) Bonnier, 1914 (cd_nom 141857)
+- Trifolium pratense subsp. diffusum (Ehrh.) Gibelli & Belli, 1889 (cd_nom 141886)
+- Trifolium purpurascens Roth, 1806 (cd_nom 127450)

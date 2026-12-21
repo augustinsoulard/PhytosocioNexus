@@ -52,3 +52,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Alsinastrum callitrichoides (Nyl.) Rupr., 1860 (cd_nom 81691)
+- Alsinastrum triandrum (Schkuhr) Rupr., 1860 (cd_nom 81696)
+- Crypta triandra (Schkuhr) Nutt., 1818 (cd_nom 93467)
+- Elatine callitrichoides (Nyl.) Kauffm., 1866 (cd_nom 95849)
+- Elatine callitrichoides (Nyl.) Rupr. ex Petrovsky, 1874 (cd_nom 615062)
+- Elatine inaperta J.Lloyd, 1877 (cd_nom 95861)
+- Elatine orientalis Makino, 1960 (cd_nom 95867)
+- Elatine triandra f. callitrichoides (Nyl.) Saelán, Kihlm. & Hjelt, 1889 (cd_nom 1007386)
+- Elatine triandra var. callitrichoides Nyl., 1852 (cd_nom 1007382)
+- Elatine triandra var. triandra Schkuhr, 1791 (cd_nom 1007388)
+- Ilyphilos triandrus (Schkuhr) Lunell, 1916 (cd_nom 103537)

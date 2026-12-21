@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Bootia saponaria Neck., 1770 (cd_nom 86152)
+- Bootia vulgaris Neck., 1768 (cd_nom 86153)
+- Lychnis officinalis (L.) Scop., 1771 (cd_nom 106935)
+- Saponaria alluvionalis Des Moul., 1867 (cd_nom 120810)
+- Saponaria bellojocensis Gand. (cd_nom 1009782)
+- Saponaria hybrida Mill., 1768 (cd_nom 120818)
+- Saponaria officinalis var. glaberrima Ser., 1824 (cd_nom 151188)
+- Saponaria officinalis var. puberula Syme ex Rouy & Foucaud, 1896 (cd_nom 151189)
+- Saponaria vulgaris Pall., 1776 (cd_nom 120832)
+- Silene saponaria Fr., 1842 (cd_nom 123626)

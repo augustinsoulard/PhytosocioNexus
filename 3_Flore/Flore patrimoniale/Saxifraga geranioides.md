@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Evaiezoa geranioides (L.) Raf., 1837 (cd_nom 97880)
+- Saxifraga candollei Tausch, 1828 (cd_nom 120998)
+- Saxifraga geranioides subsp. palmata (Gaut.) H.Marcailhou & Marcailhou, 1902 (cd_nom 140634)
+- Saxifraga geranioides var. palmata Gaut., 1898 (cd_nom 151227)
+- Saxifraga ladanifera Lapeyr., 1801 (cd_nom 121093)
+- Saxifraga quinquefida Lam., 1779 (cd_nom 121166)

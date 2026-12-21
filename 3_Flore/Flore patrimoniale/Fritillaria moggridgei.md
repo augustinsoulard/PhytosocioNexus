@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fritillaria delphinensis subsp. moggridgei (Baker) K.Richt., 1890 (cd_nom 134727)
+- Fritillaria lutea Rchb., 1848 (cd_nom 619498)
+- Fritillaria meleagris subsp. moggridgei (Baker) K.Richt., 1890 (cd_nom 134733)
+- Fritillaria tubiformis subsp. moggridgei (Baker) Rix, 1978 (cd_nom 134735)
+- Fritillaria tubiformis var. moggridgei (Baker) P.Fourn., 1935 (cd_nom 147176)

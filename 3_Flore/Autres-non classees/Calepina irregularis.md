@@ -36,3 +36,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Bunias cochlearioides Waldst. & Kit., 1802 (cd_nom 86966)
+- Bunias cochlearioides M.Bieb., 1808 (cd_nom 86967)
+- Bunias nova Winterl, 1788 (cd_nom 86974)
+- Calepina cochlearioides (Murray) Dumort., 1827 (cd_nom 87440)
+- Calepina corvini (All.) Desv., 1815 (cd_nom 87441)
+- Calepina ruellii Bubani, 1901 (cd_nom 87443)
+- Cochlearia auriculata Lam., 1786 (cd_nom 92033)
+- Cochlearia lyrata Sm., 1813 (cd_nom 92050)
+- Crambe amplexicaulis Sol., 1794 (cd_nom 92777)
+- Crambe corvini All., 1785 (cd_nom 92778)
+- Crucifera corvini (All.) E.H.L.Krause, 1902 (cd_nom 93348)
+- Laelia cochlearioides Pers., 1806 (cd_nom 104802)
+- Laelia corvini (All.) Samp., 1913 (cd_nom 104803)
+- Myagrum bursifolium Thuill., 1799 (cd_nom 108932)
+- Myagrum erucifolium Chaix, 1785 (cd_nom 108939)
+- Myagrum iberoides Brot., 1804 (cd_nom 108941)
+- Myagrum irregulare Asso, 1779 (cd_nom 108942)
+- Neslia erucifolia Noulet, 1837 (cd_nom 109591)
+- Rapistrum bursifolium Bergeret, 1786 (cd_nom 117367)

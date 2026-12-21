@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Cachrys maritima (L.) Spreng., 1813 (cd_nom 87162)
+- Crithmum canariense Cav., 1801 (cd_nom 93189)

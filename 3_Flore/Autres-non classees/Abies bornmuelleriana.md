@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Abies nordmanniana subsp. bornmuelleriana (Mattf.) Coode & Cullen, 1965 (cd_nom 130694)
+- Abies nordmanniana var. bornmuelleriana (Mattf.) Silba, 1990 (cd_nom 1040810)

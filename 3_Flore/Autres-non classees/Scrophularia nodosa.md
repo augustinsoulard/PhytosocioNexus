@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Scrophularia hemshinica K.Koch, 1849 (cd_nom 122013)
+- Scrophularia italica Mill., 1768 (cd_nom 122015)
+- Scrophularia major Bubani, 1897 (cd_nom 122022)
+- Scrophularia nodosa subsp. foliosa Sennen, 1928 (cd_nom 140830)
+- Scrophularia subnodosa Schur, 1904 (cd_nom 122050)

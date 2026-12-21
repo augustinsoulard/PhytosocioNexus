@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Anisantha x guetrotii (A.Camus) B.Bock (cd_nom 788771)

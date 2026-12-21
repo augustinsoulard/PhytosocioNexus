@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Schmaltzia glabra (L.) Small, 1903 (cd_nom 1023688)
+- Toxicodendron glabrum (L.) Mill., 1768 (cd_nom 126912)
+- Toxicodendron glabrum (L.) Kuntze, 1891 (cd_nom 1023693)

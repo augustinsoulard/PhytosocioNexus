@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Vicia incurva Roth, 1783 (cd_nom 621550)

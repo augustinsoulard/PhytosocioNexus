@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Alerte ; Pyrénées : Non envahissante ; Méd. Occ. : Alerte ; Méd. PACA : Alerte ; Massif Central : Alerte ; Alpine : Absente
 
 **Description** :
-- ** Port** : plante annuelle robuste, vert foncé.
+- **Port** : plante annuelle robuste, vert foncé.
 
 **Milieux** : **Milieux agricoles ; Milieux anthropiques**
 
@@ -42,10 +42,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La vergerette à fleurs nombreuses peut entrer en compétition avec des espèces indigènes. Les composés allélopathiques qu'elle produit sont fongicides, antimicrobiens et antibactériens.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est connu actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Au Cameroun, cette espèce se trouve couramment comme mauvaise herbe le long des routes et est largement utilisée en médecine traditionnelle pour traiter l'angine de poitrine, l'infertilité féminine, le SIDA, les douleurs dentaires, les maux de tête et diverses maladies d'origine microbienne et non microbienne (Petrelli *et al.*, 2016). Au Congo, l'espèce est utilisée pour ses propriétés antitussives (Loufoua *et al.*, 2015).
+**Impacts écologiques** : **D'après la bibliographie:** La vergerette à fleurs nombreuses peut entrer en compétition avec des espèces indigènes. Les composés allélopathiques qu'elle produit sont fongicides, antimicrobiens et antibactériens.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Au Cameroun, cette espèce se trouve couramment comme mauvaise herbe le long des routes et est largement utilisée en médecine traditionnelle pour traiter l'angine de poitrine, l'infertilité féminine, le SIDA, les douleurs dentaires, les maux de tête et diverses maladies d'origine microbienne et non microbienne (Petrelli *et al.*, 2016). Au Congo, l'espèce est utilisée pour ses propriétés antitussives (Loufoua *et al.*, 2015).
 
 **Gestion** :
 - **Prévention** : **Éviter de laisser le sol à nu** dans les terrains envahis par la plante, semer des espèces indigènes couvrantes adaptées au milieu.
@@ -67,9 +67,9 @@ sources:
 - **Singhurs J.R., Holmes W.C., 2013.** *Conyza floribunda* (Asteraceae) new to the flora of Texas. Phytoneuron 13: 1-4.
 - **Thébaud C., Abbott R.J., 1995.** Characterization of invasive *Conyza species* (Asteraceae) in Europe: quantitative trait and isozyme analysis. *American Journal of Botany,* 82: 360-368.
 
-**Citation recommandée** : **CBNMed, 2021**. Erigeron floribundus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Erigeron floribundus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=611690)
 
@@ -91,3 +91,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Conyza elata Kunth & Bouché, 1848 (cd_nom 92381)
+- Conyza floribunda Kunth, 1820 (cd_nom 92384)
+- Conyza myriocephala J.Rémy, 1849 (cd_nom 92391)
+- Conyza rouyana Sennen, 1905 (cd_nom 92394)
+- Conyza sumatrensis var. floribunda (Kunth) J.B.Marshall, 1974 (cd_nom 145682)
+- Dimorphanthes floribunda (Kunth) Cass., 1822 (cd_nom 95009)
+- Erigeron coronopifolius Sennen, 1929 (cd_nom 96751)
+- Erigeron gonzaloi Sennen, 1929 (cd_nom 96765)

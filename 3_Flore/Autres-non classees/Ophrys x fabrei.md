@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ophrys x apicula subsp. fabrei (Chr.Bernard) H.Baumann & Künkele, 1986 (cd_nom 138355)

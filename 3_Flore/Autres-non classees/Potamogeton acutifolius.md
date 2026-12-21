@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Potamogeton cuspidatus Mert. & W.D.J.Koch, 1823 (cd_nom 115248)

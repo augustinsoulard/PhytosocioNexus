@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Anthrichaerophyllum loretii (Rouy & E.G.Camus) P.Fourn., 1937 (cd_nom 130178)
+- Anthriscus graui Sennen, 1927 (cd_nom 82938)
+- Anthriscus mollis Boiss. & Reut., 1856 (cd_nom 82941)
+- Anthriscus oliveri Sennen, 1926 (cd_nom 82946)
+- Anthriscus procera Besser, 1821 (cd_nom 82947)
+- Cerefolium sylvestre (L.) Besser, 1809 (cd_nom 90239)
+- Chaerefolium sylvestre (L.) Schinz & Thell., 1909 (cd_nom 90324)
+- Chaerophyllum ghilanicum Stapf & Wettst., 1886 (cd_nom 90337)
+- Chaerophyllum infestum Salisb., 1796 (cd_nom 90340)
+- Chaerophyllum sylvestre L., 1753 (cd_nom 90353)
+- Chaerophyllum x loretii Rouy & E.G.Camus, 1901 (cd_nom 90361)
+- Cicutaria vulgaris H.Koch (cd_nom 91206)
+- Myrrhis sylvestris (L.) Spreng., 1813 (cd_nom 109165)
+- Myrrhoides sylvestre (L.) Kuntze, 1891 (cd_nom 109171)
+- Selinum cicutaria E.H.L.Krause, 1904 (cd_nom 122335)

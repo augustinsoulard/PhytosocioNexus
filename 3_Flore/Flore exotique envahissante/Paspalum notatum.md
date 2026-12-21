@@ -28,3 +28,8 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Paspalum notatum var. saurae Parodi, 1948 (cd_nom 789378)
+- Paspalum saltense Arechav., 1894 (cd_nom 635444)
+- Paspalum taphrophyllum Steud., 1854 (cd_nom 635449)

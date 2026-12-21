@@ -41,3 +41,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Aporanthus trifoliastrum Bromf., 1856 (cd_nom 83233)
+- Falcatula falsotrifolium Brot., 1801 (cd_nom 97957)
+- Falcatula ornithopodioides (L.) Samp., 1913 (cd_nom 97959)
+- Medicago ornithopodioides (L.) Trautv., 1841 (cd_nom 107679)
+- Melilotus ornithopodioides (L.) Desr., 1797 (cd_nom 107944)
+- Telis ornithopodioides (L.) Kuntze, 1891 (cd_nom 125862)
+- Trifolium perpusillum Simonk., 1890 (cd_nom 127431)
+- Trigonella ornithopodioides (L.) DC., 1805 (cd_nom 127569)
+- Trigonella ornithopodioides var. melilotea Mall., 1891 (cd_nom 152252)
+- Trigonella purpurascens Lam., 1779 (cd_nom 127574)
+- Trigonella uniflora Munby, 1864 (cd_nom 127578)

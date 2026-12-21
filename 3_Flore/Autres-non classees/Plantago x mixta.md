@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Plantago x incerta P.Fourn., 1938 (cd_nom 113999)

@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Petasites niveus (Vill.) Baumg., 1816 (cd_nom 112785)
+- Petasites niveus var. paradoxus (Retz.) P.Fourn., 1939 (cd_nom 149297)
+- Petasites vulgaris subsp. niveus (Vill.) Bonnier & Layens, 1894 (cd_nom 138653)
+- Tussilago frigida Vill., 1788 (cd_nom 1012273)
+- Tussilago nivea Vill., 1792 (cd_nom 128047)
+- Tussilago paradoxa Retz., 1781 (cd_nom 128048)

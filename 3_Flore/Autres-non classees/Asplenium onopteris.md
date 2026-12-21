@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium acutum Bory ex Willd., 1810 (cd_nom 84457)
+- Asplenium adiantum-nigrum f. acutum (Bory ex Willd.) Heufl., 1856 (cd_nom 1042959)
+- Asplenium adiantum-nigrum f. virgilii (Bory) Heufl., 1856 (cd_nom 1042960)
+- Asplenium adiantum-nigrum subsp. acutum (Bory ex Willd.) Moore & More, 1866 (cd_nom 131802)
+- Asplenium adiantum-nigrum var. acutum (Bory ex Willd.) Newman, 1844 (cd_nom 143974)
+- Asplenium adiantum-nigrum var. onopteris (L.) Heufl., 1856 (cd_nom 131809)
+- Asplenium adiantum-nigrum var. onopteris (L.) Druce, 1928 (cd_nom 143983)
+- Asplenium virgilii Bory, 1832 (cd_nom 84539)

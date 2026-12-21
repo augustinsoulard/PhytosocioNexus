@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Molinietum mediterraneum Braun-Blanq. 1931 ; Molinietum mediterraneum Braun-Blanq. ex Zitti 1938.
 
 **Description :** Végétation herbacée vivace, haute d'environ 1 m, au recouvrement total, dominée par Molinia caerulea souvent accompagnée de Schoenus nigricans qui cependant ne domine pas et de Dorycnium pentaphyllum subsp. gracile.
 
@@ -23,3 +22,7 @@ Chorologie BdR (13) : Crau humide.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Scirpo%20holoschoeni-Molinietum%20caeruleae.png)
+
+## Synonymes
+- Molinietum mediterraneum Braun-Blanq. 1931
+- Molinietum mediterraneum Braun-Blanq. ex Zitti 1938

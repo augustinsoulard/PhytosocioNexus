@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Antirrhinum album Lam., 1779 (cd_nom 83013)
+- Antirrhinum chalepense L., 1753 (cd_nom 83028)
+- Linaria alba Moench, 1794 (cd_nom 106143)

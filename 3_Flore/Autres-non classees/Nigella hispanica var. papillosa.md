@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Y
+
+## Synonymes
+- Nigella papillosa G.López, 1985 (cd_nom 109637)
+- Nigella papillosa subsp. papillosa G.López, 1985 (cd_nom 138074)

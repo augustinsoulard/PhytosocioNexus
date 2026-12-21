@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Scrophularia geminiflora Lam., 1779 (cd_nom 122011)
+- Scrophularia lesbiaca Candargy, 1897 (cd_nom 122017)
+- Scrophularia meridionalis auct. non L.f., 1782, sensu C.Presl, 1826 (cd_nom 122025)
+- Scrophularia paniculata Seenus, 1803 (cd_nom 122030)
+- Scrophularia sexangularis Moench, 1794 (cd_nom 122048)
+- Scrophularia triphylla Bianca, 1846 (cd_nom 122057)

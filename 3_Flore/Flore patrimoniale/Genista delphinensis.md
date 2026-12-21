@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaespartium delphinense (Verl.) Soják, 1972 (cd_nom 90525)
+- Chamaespartium sagittale subsp. delphinense (Verl.) O.Bolòs & Vigo, 1984 (cd_nom 133212)
+- Genista sagittalis subsp. delphinensis (Verl.) Nyman, 1878 (cd_nom 134988)

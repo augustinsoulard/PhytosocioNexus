@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chenopodium album subsp. striatum (Krašan) Murr, 1904 (cd_nom 133231)
+- Chenopodium album var. striatum Krašan, 1894 (cd_nom 983832)
+- Chenopodium betaceum Andrz. ex Trautv., 1884 (cd_nom 90692)
+- Chenopodium glaucophyllum Aellen, 1929 (cd_nom 90731)
+- Chenopodium orphanidis Murr, 1904 (cd_nom 90778)
+- Chenopodium striatum (Krašan) Murr, 1896 (cd_nom 90818)
+- Chenopodium strictum auct. non Roth, 1821 (cd_nom 90819)
+- Chenopodium strictum subsp. striatum (Krašan) Aellen & Iljin, 1936 (cd_nom 133247)

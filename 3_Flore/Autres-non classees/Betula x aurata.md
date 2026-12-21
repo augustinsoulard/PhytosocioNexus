@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Betula x hybrida Bechst., 1797 (cd_nom 85917)

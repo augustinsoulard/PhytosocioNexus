@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alaternus alpinus (L.) Moench, 1794 (cd_nom 81003)
+- Atadinus alpinus (L.) Raf., 1838 (cd_nom 84953)
+- Frangula latifolia Mill., 1768 (cd_nom 98889)
+- Oreoherzogia alpina (L.) W.Vent, 1962 (cd_nom 111237)
+- Oreoherzogia alpina subsp. alpina (L.) W.Vent, 1962 (cd_nom 984958)
+- Rhamnus alpina subsp. alpina L., 1753 (cd_nom 139873)
+- Rhamnus alpina var. kabylica Maire, 1926 (cd_nom 620436)
+- Rhamnus kabylica (Maire) Grubov, 1949 (cd_nom 117537)

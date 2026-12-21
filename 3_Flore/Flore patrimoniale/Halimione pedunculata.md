@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Atriplex pedunculata L., 1754 (cd_nom 85103)
+- Ceratocarpus salinus Pall., 1771 (cd_nom 90179)
+- Chenopodium pedunculatum (L.) E.H.L.Krause, 1901 (cd_nom 90784)
+- Diotis atriplicina Spreng., 1826 (cd_nom 95050)
+- Diotis atriplicoides M. Bieb., 1808 (cd_nom 95051)
+- Halimus pedunculatus (L.) Wallr., 1822 (cd_nom 100732)
+- Obione pedunculata (L.) Moq., 1840 (cd_nom 109786)

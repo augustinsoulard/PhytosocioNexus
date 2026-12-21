@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Blairia nodiflora (L.) Gaertn., 1788 (cd_nom 86089)
+- Lippia nodiflora (L.) Michx., 1803 (cd_nom 106355)
+- Phyla chinensis Lour., 1790 (cd_nom 113292)
+- Phyla nodiflora var. antillana Moldenke, 1978 (cd_nom 635681)
+- Piarimula chinensis (Lour.) Raf., 1837 (cd_nom 113425)
+- Verbena nodiflora L., 1753 (cd_nom 128753)
+- Zapania nodiflora (L.) Lam., 1791 (cd_nom 614987)
+- Zapania repens (Bertol.) Spreng., 1815 (cd_nom 614988)
+- Zapania repens Bertol., 1810 (cd_nom 620140)
+- Zappania nodiflora (L.) Lam., 1791 (cd_nom 130606)
+- Zappania repens (Bertol.) Spreng. (cd_nom 130607)

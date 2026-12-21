@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
+
+## Synonymes
+- Hieracium cantalicum subsp. lysanum (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135510)

@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Hippophae rhamnoides subsp. maritima Soest, 1952 (cd_nom 136647)

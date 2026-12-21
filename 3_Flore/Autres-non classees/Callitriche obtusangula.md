@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Callitriche aquatica subsp. obtusangula (Le Gall) Bonnier, 1921 (cd_nom 132428)
+- Callitriche palustris subsp. obtusangula (Le Gall) Jahand. & Maire, 1932 (cd_nom 132436)

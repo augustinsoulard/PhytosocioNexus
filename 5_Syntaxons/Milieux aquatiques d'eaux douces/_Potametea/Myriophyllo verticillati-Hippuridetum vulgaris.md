@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : gr. à [[Hippuris vulgaris]] Molin. & Tallon 1950.
 
 **Description :** Végétation herbacée vivace aquatique, submergée, formant un herbier plutôt dense, généralement dominée par [[Hippuris vulgaris]], associé à divers potamots et à [[Myriophyllum spicatum]].
 
@@ -23,3 +22,6 @@ Chorologie BdR : Autrefois dans les canaux de la Crau humide aux environs d'Arle
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Myriophyllo%20verticillati-Hippuridetum%20vulgaris.png)
+
+## Synonymes
+- gr. à [[Hippuris vulgaris]] Molin. & Tallon 1950

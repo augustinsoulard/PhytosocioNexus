@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Daucus broteri Ten., 1830 (cd_nom 94501)
+- Daucus muricatus var. broteri (Ten.) Burnat, 1906 (cd_nom 146057)

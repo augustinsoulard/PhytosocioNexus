@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Angelica litoralis Fr., 1817 (cd_nom 621114)
+- Archangelica litoralis (Fr.) C.Agardh ex DC., 1830 (cd_nom 789159)

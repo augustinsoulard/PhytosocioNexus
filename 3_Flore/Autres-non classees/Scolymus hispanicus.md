@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Myscolus hispanicus (L.) D.Dietr., 1850 (cd_nom 109198)
+- Myscolus microcephalus Cass., 1825 (cd_nom 109200)
+- Scolymus angiospermos Gaertn., 1791 (cd_nom 121896)
+- Scolymus congestus Lam., 1779 (cd_nom 121898)
+- Scolymus hispanicus subsp. hispanicus L., 1753 (cd_nom 612562)
+- Scolymus hispanicus subsp. occidentalis F.M.Vázquez, 2000 (cd_nom 612563)
+- Scolymus perennis Gérard, 1761 (cd_nom 969298)
+- Scolymus theophrasti Bubani, 1899 (cd_nom 121904)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Polygala glumacea Sm., 1813 (cd_nom 114558)
+- Polygala sicula Ten. ex Tornab., 1847 (cd_nom 114590)
+- Polygala straminea C.Presl, 1826 (cd_nom 114591)
+- Tricholophus monspeliacus (L.) Spach, 1838 (cd_nom 127163)

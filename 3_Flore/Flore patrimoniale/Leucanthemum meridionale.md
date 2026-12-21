@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Leucanthemum vulgare subsp. meridionale (Le Grand) Nyman, 1889 (cd_nom 137264)
+- Leucanthemum vulgare var. meridionale (Le Grand) Rouy, 1903 (cd_nom 148182)

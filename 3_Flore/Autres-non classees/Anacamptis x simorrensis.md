@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Anacamptorchis simorrensis E.G.Camus, 1908 (cd_nom 130170)

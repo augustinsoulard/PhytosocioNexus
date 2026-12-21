@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Silene cisplatensis Cambess., 1829 (cd_nom 123440)
+- Silene crispa Moench, 1794 (cd_nom 123459)

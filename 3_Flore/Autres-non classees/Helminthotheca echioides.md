@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Crepis echioides (L.) All., 1785 (cd_nom 93038)
+- Helminthia dichotomos Dulac, 1867 (cd_nom 101205)
+- Helminthia echioides (L.) Gaertn., 1791 (cd_nom 101206)
+- Helminthia echioides proles humifusa (Trevis.) Rouy, 1908 (cd_nom 153286)
+- Helminthia echioides subsp. humifusa (Trevis.) Arcang., 1882 (cd_nom 135278)
+- Helminthia humifusa Trevis., 1826 (cd_nom 101207)
+- Helminthia tuberculata Moench, 1794 (cd_nom 101209)
+- Picris echioides L., 1753 (cd_nom 113469)

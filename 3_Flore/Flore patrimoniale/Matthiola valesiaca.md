@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cheiranthus valesiacus J.Gay ex DC., 1824 (cd_nom 161185)
+- Matthiola fruticulosa subsp. valesiaca (J.Gay ex Boiss.) P.W.Ball, 1962 (cd_nom 137590)
+- Matthiola tristis subsp. valesiaca (J.Gay ex Boiss.) Rouy & Foucaud, 1893 (cd_nom 137597)
+- Matthiola varia subsp. valesiaca (J.Gay ex Boiss.) Nyman, 1878 (cd_nom 137598)

@@ -36,3 +36,25 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Caryophyllus carthusianorum (L.) Moench, 1794 (cd_nom 89284)
+- Dianthus bukovinensis (Zapał.) Klokov, 1952 (cd_nom 94706)
+- Dianthus capillifrons (Borbás) H.Neumayer, 1942 (cd_nom 94713)
+- Dianthus carpaticus Woł., 1888 (cd_nom 94715)
+- Dianthus carthusianorum subsp. capillifrons (Borbás) Soó, 1978 (cd_nom 160142)
+- Dianthus carthusianorum subsp. capillifrons (Borbás) Dostál, 1984 (cd_nom 160143)
+- Dianthus carthusianorum var. bukovinensis Zapał. (cd_nom 160210)
+- Dianthus carthusianorum var. capillifrons Borbás (cd_nom 160141)
+- Dianthus carthusianorum var. commutatus Zapał. (cd_nom 160245)
+- Dianthus commutatus (Zapał.) Klokov, 1952 (cd_nom 94722)
+- Dianthus ferrugineus Pourr. ex Gren. & Godr., 1847 (cd_nom 976172)
+- Dianthus giganteus subsp. italicus Tutin, 1963 (cd_nom 154858)
+- Dianthus polonicus Zapał., 1911 (cd_nom 94795)
+- Dianthus rogowiczii Kleopow, 1931 (cd_nom 94809)
+- Dianthus tenuifolius Schur, 1859 (cd_nom 94839)
+- Dianthus velebiticus Borbás ex Degen, 1937 (cd_nom 94845)
+- Dianthus velebiticus Borbás ex Velen., 1893 (cd_nom 160195)
+- Diosanthos carthusianicum St.-Lag., 1880 (cd_nom 95036)
+- Silene carthusianorum (L.) E.H.L.Krause, 1901 (cd_nom 123432)
+- Tunica carthusianorum (L.) Scop., 1771 (cd_nom 127976)

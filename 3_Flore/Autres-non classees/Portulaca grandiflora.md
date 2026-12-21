@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Portulaca megalantha Steud., 1841 (cd_nom 115212)
+- Portulaca mendocinensis Gillies ex Rohrb., 1872 (cd_nom 115213)
+- Portulaca pilosa subsp. grandiflora (Hook.) R.Geesink, 1969 (cd_nom 453407)

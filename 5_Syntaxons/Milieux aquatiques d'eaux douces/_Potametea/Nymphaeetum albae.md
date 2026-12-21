@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : [[Myriophyllo verticillati-Nupharetum]] W. Koch 1926.
 
 **Description :** Végétation herbacée vivace aquatique montrant une strate supérieure d'hydrophytes flottants avec [[Nuphar lutea]] et souvent [[Nymphaea alba]], et une strate d'hydrophytes submergés généralement dominée par des [[Myriophyllum]] spp.
 
@@ -25,3 +24,6 @@ Les peuplements à [[Nymphaea alba]] de la Crau sont très souvent liés aux lau
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Nymphaeetum%20albae.png)
+
+## Synonymes
+- [[Myriophyllo verticillati-Nupharetum]] W. Koch 1926

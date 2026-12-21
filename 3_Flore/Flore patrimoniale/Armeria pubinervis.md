@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 2
+
+## Synonymes
+- Armeria alpina subsp. pubinervis (Boiss.) Malag., 1968 (cd_nom 131639)
+- Armeria cantabrica auct. non Boiss. & Reut. ex Willk. & Lange, 1868, sensu H.J.Coste, 1904 (cd_nom 83813)
+- Armeria cantabrica var. montana Rouy, 1895 (cd_nom 143792)
+- Armeria coriascens Gand., 1898 (cd_nom 83814)
+- Armeria maritima subsp. pubinervis (Boiss.) Malag., 1976 (cd_nom 131667)
+- Armeria pubinervis subsp. cantabrica Bonnier & Layens, 1894 (cd_nom 131679)
+- Armeria pubinervis subsp. orissonensis Donad., 1985 (cd_nom 131680)
+- Statice cantabrica sensu P.Fourn., 1937 (cd_nom 124868)
+- Statice cantabrica subsp. pubinervis (Boiss.) P.Fourn., 1937 (cd_nom 141424)

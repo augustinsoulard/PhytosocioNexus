@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ranunculus arbascensis Timb.-Lagr. (cd_nom 116930)
+- Ranunculus geraniifolius var. carinthiacus (Hoppe) P.Fourn., 1936 (cd_nom 150465)
+- Ranunculus lebrunii Chouard, 1953 (cd_nom 117091)
+- Ranunculus montanus subsp. carinthiacus Hegi, 1912 (cd_nom 139734)
+- Ranunculus montanus subsp. carinthiacus (Hoppe) Arcang., 1882 (cd_nom 139735)
+- Ranunculus velebiticus (Degen ex Gáyer) Trinajstić, 1973 (cd_nom 117267)

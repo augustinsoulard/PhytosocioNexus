@@ -36,3 +36,28 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Medica falcata (L.) Mill., 1768 (cd_nom 107533)
+- Medica sylvestris Bubani, 1899 (cd_nom 107558)
+- Medicago angustifolia Chevall., 1827 (cd_nom 107570)
+- Medicago asiatica Sinskaya, 1950 (cd_nom 107579)
+- Medicago aurantiaca Godr., 1853 (cd_nom 107580)
+- Medicago borealis Grossh., 1945 (cd_nom 107583)
+- Medicago difalcata Sinskaya, 1948 (cd_nom 107603)
+- Medicago falcata L., 1753 (cd_nom 107610)
+- Medicago falcata proles silvestris (Fr.) Rouy, 1899 (cd_nom 153476)
+- Medicago falcata subsp. falcata L., 1753 (cd_nom 137604)
+- Medicago falcata subsp. glandulosa (Davidov) Kožuharov, 1965 (cd_nom 137605)
+- Medicago falcata var. diffusa Schur, 1866 (cd_nom 148531)
+- Medicago falcata var. major W.D.J.Koch, 1844 (cd_nom 148534)
+- Medicago glandulosa Davidov, 1902 (cd_nom 107618)
+- Medicago intermedia Schult., 1809 (cd_nom 107631)
+- Medicago macrocarpa (Urb.) Goldschm., 1912 (cd_nom 107650)
+- Medicago macrocarpa Moris, 1837 (cd_nom 107651)
+- Medicago procumbens Besser, 1809 (cd_nom 107694)
+- Medicago procumbens var. viscosa Rchb., 1832 (cd_nom 137660)
+- Medicago quasifalcata Sinskaya, 1950 (cd_nom 107700)
+- Medicago romanica Prodan, 1923 (cd_nom 107709)
+- Medicago sativa subsp. viscosa (Rchb.) C.R.Gunn, 1978 (cd_nom 137675)
+- Medicago suffruticosa Grossh., 1919 (cd_nom 107724)

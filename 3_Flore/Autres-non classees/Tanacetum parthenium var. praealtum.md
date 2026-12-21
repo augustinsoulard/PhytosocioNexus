@@ -20,3 +20,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Chrysanthemum praealtum Vent., 1800 (cd_nom 611309)
+- Pyrethrum niveum Lag., 1805 (cd_nom 621337)
+- Pyrethrum partheniifolium var. canescens Boiss. (cd_nom 621338)

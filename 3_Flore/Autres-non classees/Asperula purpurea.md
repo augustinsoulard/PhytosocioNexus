@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Galium purpureum L., 1753 (cd_nom 99512)
+- Thliphthisa purpurea (L.) P.Caputo & Del Guacchio, 2020 (cd_nom 1076914)

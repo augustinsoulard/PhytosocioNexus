@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 3
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Abbotia palustris (L.) Raf., 1836 (cd_nom 79317)
+- Juncago palustris (L.) Moench, 1794 (cd_nom 104081)
+- Triglochin andina Phil., 1873 (cd_nom 127535)
+- Triglochin chilensis Meyen, 1843 (cd_nom 127540)
+- Triglochin fonticola Phil., 1860 (cd_nom 127543)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Silene hirsuta Poir., 1789 (cd_nom 123500)
+- Silene hispida Desf., 1798 (cd_nom 123502)
+- Silene vespertina Retz., 1783 (cd_nom 123675)

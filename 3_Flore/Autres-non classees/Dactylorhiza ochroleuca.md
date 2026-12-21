@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Dactylorhiza incarnata subsp. ochroleuca (Wüstnei ex Boll) P.F.Hunt & Summerh., 1965 (cd_nom 133676)
+- Dactylorhiza incarnata var. ochroleuca (Wüstnei ex Boll) Hyl., 1966 (cd_nom 146006)
+- Dactylorhiza incarnata var. straminea (Rchb.f.) Soó, 1962 (cd_nom 619231)
+- Orchis incarnata var. ochroleuca Wüstnei ex Boll, 1860 (cd_nom 149030)
+- Orchis incarnata var. straminea Rchb.f., 1851 (cd_nom 1054639)
+- Orchis traunsteineri subsp. ochroleuca (Wüstnei ex Boll) O.Schwarz, 1949 (cd_nom 138422)

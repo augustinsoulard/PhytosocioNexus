@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Abies gordoniana Carrière, 1867 (cd_nom 79332)
+- Picea grandis (Douglas ex D.Don) Loudon, 1838 (cd_nom 113436)
+- Pinus grandis Douglas ex D.Don, 1832 (cd_nom 161822)

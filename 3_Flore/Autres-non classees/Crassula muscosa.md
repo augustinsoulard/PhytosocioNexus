@@ -33,3 +33,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Crassula anguina Harv., 1862 (cd_nom 92787)
+- Crassula imbricata Aiton, 1789 (cd_nom 92794)
+- Crassula littoralis (Eckl. & Zeyh.) Endl. ex Walp., 1843 (cd_nom 92795)
+- Crassula lycopodioides Lam., 1786 (cd_nom 92796)
+- Crassula pseudolycopodioides Dinter & Schinz, 1909 (cd_nom 92801)
+- Tetraphyle littoralis Eckl. & Zeyh., 1837 (cd_nom 125961)
+- Tetraphyle muscosa (L.) Eckl. & Zeyh., 1837 (cd_nom 125962)
+- Tetraphyle polpodacea Eckl. & Zeyh., 1837 (cd_nom 125963)

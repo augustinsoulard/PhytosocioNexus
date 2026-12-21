@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Aetheorhiza bulbosa (L.) Cass., 1827 (cd_nom 80340)
+- Crepis bulbosa (L.) Tausch, 1828 (cd_nom 93019)
+- Hieracioides bulbosum (L.) Kuntze, 1891 (cd_nom 101553)
+- Hieracium bulbosum (L.) Willd., 1803 (cd_nom 101745)
+- Hieracium tuberosum Brot., 1804 (cd_nom 102668)
+- Hieracium x stoloniferum Viv., 1808 (cd_nom 102779)
+- Intybus bulbosus (L.) Fr., 1828 (cd_nom 103587)
+- Leontodon bulbosus L., 1753 (cd_nom 105483)
+- Prenanthes bulbosa (L.) DC., 1805 (cd_nom 115805)
+- Taraxacum bulbosum (L.) Rchb., 1832 (cd_nom 125531)

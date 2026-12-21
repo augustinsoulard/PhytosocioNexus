@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Phanerophlebia falcata auct. non (L.f.) Copel., 1947 (cd_nom 113050)
+- Phanerophlebia fortunei (J.Sm.) Copel., 1947 (cd_nom 1045238)
+- Polypodium falcatum auct. non L.f., 1782 (cd_nom 114959)
+- Polystichum falcatum auct. non (L.f.) Diels, 1899 (cd_nom 115055)
+- Polystichum fortunei (J.Sm.) Nakai, 1925 (cd_nom 958814)

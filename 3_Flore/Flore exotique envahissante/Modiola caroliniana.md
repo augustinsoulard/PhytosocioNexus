@@ -48,3 +48,24 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Abutilodes carolinianum (L.) Kuntze, 1891 (cd_nom 79679)
+- Malva caroliniana L., 1753 (cd_nom 107238)
+- Malva decumbens Willd., 1809 (cd_nom 1015568)
+- Malva eriocarpa DC., 1824 (cd_nom 107250)
+- Malva prostrata Cav., 1786 (cd_nom 107300)
+- Malva urticifolia Kunth, 1822 (cd_nom 1015567)
+- Modanthos caroliniana (L.) Alef., 1863 (cd_nom 108668)
+- Modanthos decumbens (Willd.) Alef., 1863 (cd_nom 108669)
+- Modanthos eriocarpa (DC.) Alef., 1863 (cd_nom 108670)
+- Modanthos prostrata (Cav.) Alef., 1863 (cd_nom 108671)
+- Modiola decumbens (Willd.) G.Don, 1831 (cd_nom 619951)
+- Modiola erecta Lesp., 1860 (cd_nom 1002110)
+- Modiola eriocarpa (DC.) G.Don, 1831 (cd_nom 108673)
+- Modiola fissistipula J. Presl, 1845 (cd_nom 108674)
+- Modiola multifida Moench, 1794 (cd_nom 108675)
+- Modiola prostrata (Cav.) A.St.-Hil., 1827 (cd_nom 108676)
+- Modiola prostrata (Cav.) G. Don, 1831 (cd_nom 1015569)
+- Modiola reptans A.St.-Hil., 1827 (cd_nom 108677)
+- Modiola urticifolia (Kunth) G.Don, 1831 (cd_nom 108678)

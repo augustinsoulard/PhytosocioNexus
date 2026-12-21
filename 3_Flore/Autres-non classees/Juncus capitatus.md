@@ -37,3 +37,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Juncinella capitata (Weigel) Fourr., 1869 (cd_nom 104086)
+- Juncinella capitata (Weigel) Záv.Drábk. & Proćków, 2023 (cd_nom 1052234)
+- Juncus ericetorum Pollich, 1776 (cd_nom 104180)
+- Juncus gracilis Roth, 1788 (cd_nom 104203)
+- Juncus minimus G.Forst., 1798 (cd_nom 104254)
+- Juncus mutabilis Cav., 1795 (cd_nom 104265)
+- Juncus mutabilis Lam., 1789 (cd_nom 789085)
+- Juncus tenellus M.Geuns, 1788 (cd_nom 104352)
+- Juncus triandrus Gouan, 1796 (cd_nom 104358)
+- Schoenus ferrugineus Krock., 1787 (cd_nom 121569)
+- Schoenus minimus T.F.Forst., 1798 (cd_nom 121578)
+- Scirpus michelianus Gouan, 1773 (cd_nom 121749)

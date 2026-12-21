@@ -33,7 +33,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Modérée ; Pyrénées : Modérée ; Méd. Occ. : Majeure ; Méd. PACA : Modérée ; Massif Central : Modérée ; Alpine : Alerte
 
 **Description** :
-- ** Port** : plante herbacée annuelle robuste.
+- **Port** : plante herbacée annuelle robuste.
 - **Confusions possibles** :  avec les autres vergerettes (*Erigeron *spp. incluant *Conyza *spp. : 15 espèces présentes en zone méditerranéenne française continentale, dont 8 exotiques) et en particulier *Erigeron blackei*, *Erigeron bonariensis*, *Erigeron canadensis* et *Erigeron floribundus*, dont elle se distingue par ses capitules très nombreux et ses feuilles oblancéolées.
 
 **Milieux** : **Dunes côtières et plages de sable ; Milieux agricoles ; Milieux anthropiques**
@@ -44,12 +44,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La vergerette de Barcelone est une espèce pionnière, elle colonise principalement des milieux rudéraux et perturbés. Elle est sensible à la compétition interspécifique et ne semble pas pouvoir s'établir dans des communautés non perturbées. Elle peut néanmoins changer la composition microbienne du sol dans les zones envahies.
-**Impacts sanitaires** : **D'après la bibliographie : **La vergerette de Barcelone produit de grandes quantités de pollen qui peut être allergène pour les personnes sensibles.
-**Impacts sur les activités humaines** : **Local : **En région Occitanie : la vergerette de Barcelone est une adventice des vignes.
+**Impacts écologiques** : **D'après la bibliographie:** La vergerette de Barcelone est une espèce pionnière, elle colonise principalement des milieux rudéraux et perturbés. Elle est sensible à la compétition interspécifique et ne semble pas pouvoir s'établir dans des communautés non perturbées. Elle peut néanmoins changer la composition microbienne du sol dans les zones envahies.
+**Impacts sanitaires** : **D'après la bibliographie:** La vergerette de Barcelone produit de grandes quantités de pollen qui peut être allergène pour les personnes sensibles.
+**Impacts sur les activités humaines** : **Local:** En région Occitanie : la vergerette de Barcelone est une adventice des vignes.
 
-**D'après la bibliographie : **La vergerette de Barcelone est un hôte de certaines maladies des cultures.
-**Aspects positifs** : **D'après la bibliographie : **La vergerette de Barcelone a des propriétés médicinales.
+**D'après la bibliographie:** La vergerette de Barcelone est un hôte de certaines maladies des cultures.
+**Aspects positifs** : **D'après la bibliographie:** La vergerette de Barcelone a des propriétés médicinales.
 
 **Gestion** :
 - **Prévention** : **Éviter de laisser le sol à nu** dans les terrains envahis par la plante, semer des espèces indigènes couvrantes adaptées au milieu.
@@ -77,9 +77,9 @@ sources:
 - **Thébaud C., Finzi A.C., Affre L., Debussche M., Escarre J., 1996.** Assessing why two introduced *Conyza* differ in their ability to invade Mediterranean old fields. *Ecology,* 77: 791-804.
 - **Vladimirov V., 2009.** *Erigeron sumatrensis* (Asteraceae): a recently recognized alien species in the Bulgarian flora. *Phytologia Balcanica*, 15: 361-365.
 
-**Citation recommandée** : **CBNMed, 2021**. Erigeron sumatrensis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Erigeron sumatrensis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=96814)
 
@@ -101,3 +101,18 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Conyza albida Willd. ex Spreng., 1826 (cd_nom 92370)
+- Conyza altissima Naudin & Debeaux ex Debeaux, 1880 (cd_nom 92371)
+- Conyza barcinonensis Sennen, 1916 (cd_nom 92373)
+- Conyza capillipes S.Moore, 1895 (cd_nom 92380)
+- Conyza erigeroides DC., 1836 (cd_nom 92382)
+- Conyza flahaultiana Sennen, 1905 (cd_nom 92383)
+- Conyza naudinii Bonnet, 1878 (cd_nom 92392)
+- Conyza sumatrensis (Retz.) E.Walker, 1971 (cd_nom 92401)
+- Erigeron albidus (Willd. ex Spreng.) A.Gray, 1862 (cd_nom 96735)
+- Erigeron crispus subsp. naudinii (Bonnet) Bonnier, 1922 (cd_nom 134216)
+- Erigeron flahaultianus (Sennen) Thell., 1912 (cd_nom 96757)
+- Erigeron musashiensis Makino, 1926 (cd_nom 96787)
+- Erigeron naudinii (Bonnet) P.Fourn., 1939 (cd_nom 96789)

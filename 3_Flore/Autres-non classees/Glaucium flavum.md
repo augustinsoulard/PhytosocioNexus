@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Chelidonium fulvum Poir., 1817 (cd_nom 90662)
+- Chelidonium glaucium L., 1753 (cd_nom 90664)
+- Chelidonium glaucum Hill, 1767 (cd_nom 90665)
+- Glaucium flavum var. glabratum Willk. & Lange, 1880 (cd_nom 147437)
+- Glaucium flavum var. vestitum Willk. & Lange, 1880 (cd_nom 147438)
+- Glaucium fulvum Sm., 1805 (cd_nom 100290)
+- Glaucium glaucum Moench, 1794 (cd_nom 100291)
+- Glaucium luteum Scop., 1771 (cd_nom 100292)
+- Glaucium maritimum Bernh. (cd_nom 100293)
+- Glaucium serpieri Heldr., 1873 (cd_nom 100296)

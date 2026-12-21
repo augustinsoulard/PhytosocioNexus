@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Populus przewalskii Maxim., 1881 (cd_nom 115148)

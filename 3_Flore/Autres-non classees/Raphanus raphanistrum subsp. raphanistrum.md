@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Raphanus articulatus var. ochroleucus Stokes, 1812 (cd_nom 150539)
+- Raphanus raphanistrum var. luteus L. (cd_nom 150541)
+- Raphanus raphanistrum var. ochroleucus (Stokes) Peterm., 1838 (cd_nom 150542)
+- Raphanus raphanistrum var. purpurascens Dumort., 1827 (cd_nom 150543)
+- Raphanus raphanistrum var. raphanistrum L., 1753 (cd_nom 161355)

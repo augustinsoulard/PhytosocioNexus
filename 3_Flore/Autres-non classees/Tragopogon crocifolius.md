@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Tragopogon crocifolius subsp. crocifolius L., 1759 (cd_nom 141807)
+- Tragopogon flaviflorus (Willk.) Willk. (cd_nom 127008)
+- Tragopogon floccosus Cutanda, 1861 (cd_nom 127009)
+- Tragopogon porrifolius subsp. crocifolius (L.) Bonnier & Layens, 1894 (cd_nom 141814)

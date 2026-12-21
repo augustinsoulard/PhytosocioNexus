@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arisarum pictum (L.f.) Raf., 1837 (cd_nom 83752)
+- Arum corsicum Loisel., 1828 (cd_nom 84098)
+- Gymnomesium pictum (L.f.) Schott, 1855 (cd_nom 100653)

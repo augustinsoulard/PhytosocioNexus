@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Knautia arvensis subsp. godetii (Reut.) Rouy, 1903 (cd_nom 137003)
+- Knautia arvensis subsp. longifolia sensu Bonnier & Layens, 1894 (cd_nom 137004)
+- Knautia longifolia auct. non (Waldst. & Kit.) Koch, 1836, sensu H.J.Coste, 1903 (cd_nom 104543)

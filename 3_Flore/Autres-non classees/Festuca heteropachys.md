@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca ovina subvar. heteropachys St.-Yves, 1924 (cd_nom 153188)
+- Festuca ovina var. heteropachys (St.-Yves) Stohr, 1960 (cd_nom 146885)

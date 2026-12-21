@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Artemisia x mirabilis Rouy, 1903 (cd_nom 84072)

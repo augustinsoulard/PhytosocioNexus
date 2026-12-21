@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus echinatus Desf., 1799 (cd_nom 619114)
+- Cirsium willkommianum Porta ex Willk., 1886 (cd_nom 91432)
+- Cnicus echinatus (Desf.) Willd., 1803 (cd_nom 91961)

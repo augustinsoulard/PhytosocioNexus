@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Lipusa multiflora (L.) Alef., 1866 (cd_nom 106358)
+- Phaseolus multiflorus Lam., 1789 (cd_nom 113067)
+- Phaseolus multiflorus Willd., 1803 (cd_nom 113068)

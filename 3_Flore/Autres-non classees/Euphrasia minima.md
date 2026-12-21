@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Euphrasia capitulata F.Towns., 1890 (cd_nom 97737)
+- Euphrasia drosocalyx Freyn, 1885 (cd_nom 97749)
+- Euphrasia minima f. drosocalyx (Freyn) Rouy, 1909 (cd_nom 153160)
+- Euphrasia minima proles pallida (Gremli) Rouy, 1909 (cd_nom 153161)
+- Euphrasia minima subsp. drosocalyx (Freyn) P.Fourn., 1937 (cd_nom 134427)
+- Euphrasia minima var. nana Rouy, 1909 (cd_nom 146593)
+- Euphrasia minima var. pallida Gremli, 1881 (cd_nom 619443)
+- Euphrasia minor Link, 1829 (cd_nom 97773)
+- Euphrasia officinalis subsp. minima (Jacq. ex DC.) Bonnier, 1926 (cd_nom 134445)

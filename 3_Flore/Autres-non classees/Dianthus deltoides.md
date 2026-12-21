@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Caryophyllus deltoides (L.) Moench, 1794 (cd_nom 89285)
+- Cylichnanthus deltoides (L.) Dulac, 1867 (cd_nom 93744)
+- Silene deltoides (L.) E.H.L.Krause, 1901 (cd_nom 123469)

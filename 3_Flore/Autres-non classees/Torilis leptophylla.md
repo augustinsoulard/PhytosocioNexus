@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Caucalis daucoides subsp. leptophylla (L.) Bonnier & Layens, 1894 (cd_nom 154768)
+- Caucalis erythrotricha (Rchb.f.) Boiss. & Hausskn., 1872 (cd_nom 89392)
+- Caucalis humilis Jacq., 1773 (cd_nom 89397)
+- Caucalis leptophylla L., 1753 (cd_nom 89403)
+- Caucalis parviflora Lam., 1785 (cd_nom 89414)
+- Caucalis pumila Lam., 1779 (cd_nom 89418)
+- Caucalis tenuisecta Pau, 1918 (cd_nom 89428)
+- Caucalis xanthotricha Steven, 1856 (cd_nom 89430)
+- Daucalis leptophylla (L.) Pomel, 1874 (cd_nom 94492)
+- Daucus leptophyllus (L.) Scop., 1771 (cd_nom 94527)
+- Nigera parviflora Bubani, 1899 (cd_nom 109643)
+- Pullipes leptophylla (L.) Raf., 1840 (cd_nom 116406)
+- Torilis erythrotricha Rchb.f., 1867 (cd_nom 620939)
+- Torilis xanthotricha (Steven) Schischk., 1950 (cd_nom 126880)

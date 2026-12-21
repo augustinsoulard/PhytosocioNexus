@@ -34,3 +34,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Phyteuma atropurpureum Hoppe, 1802 (cd_nom 113358)
+- Phyteuma halleri subsp. nigrum (F.W.Schmidt) Arcang., 1882 (cd_nom 138753)
+- Phyteuma nigrum var. caeruleum Boreau (cd_nom 149445)
+- Phyteuma ovale Hoppe, 1794 (cd_nom 113391)
+- Phyteuma rapunculus Pers., 1797 (cd_nom 113398)
+- Phyteuma spicatum subsp. nigrum (F.W.Schmidt) Čelak., 1870 (cd_nom 138776)
+- Phyteuma spicatum subsp. nigrum (F.W.Schmidt) Rouy, 1908 (cd_nom 138777)
+- Phyteuma spicatum subsp. nigrum (F.W.Schmidt) Weeda, 1989 (cd_nom 160182)
+- Phyteuma spicatum var. caerulescens Godr., 1843 (cd_nom 997376)

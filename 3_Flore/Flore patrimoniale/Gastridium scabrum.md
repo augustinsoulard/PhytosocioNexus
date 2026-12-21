@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Gastridium lendigerum subsp. scabrum (C.Presl) Bonnier & Layens, 1894 (cd_nom 134963)
+- Gastridium lendigerum var. muticum (Günther) Mutel, 1837 (cd_nom 147346)
+- Gastridium lendigerum var. scabrum (C.Presl) Fiori, 1895 (cd_nom 147348)
+- Gastridium muticum Günther, 1819 (cd_nom 99663)
+- Gastridium scabrum var. ambiguum Maire & Weiller, 1953 (cd_nom 147349)
+- Gastridium siculum Trin., 1824 (cd_nom 99667)
+- Milium scabrum (C.Presl) Guss., 1827 (cd_nom 108550)

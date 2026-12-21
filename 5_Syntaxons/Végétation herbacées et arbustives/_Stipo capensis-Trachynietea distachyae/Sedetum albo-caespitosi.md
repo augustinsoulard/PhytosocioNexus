@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Phlomido lychinitidis - Brachypodietum ramosi sedetosum micranthi Molin. 1934 ; Onobrychido capitis-galii - Barbuletum gracilis sedetosum micranthi Molin. ex Braun-Blanq. et al. 1952.
 
 **Description :** Végétation herbacée rase, d'extension souvent réduite, généralement marquée par la dominance de Sedum album qui s'associe à des bryophytes, des lichens et de nombreux thérophytiques méditerranéens qui apparaissent de manière éphémère au printemps.
 
@@ -27,3 +26,7 @@ Dans les Bouches-du-Rhône, cette association, occupant une niche relativement s
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Sedetum%20albo-caespitosi.png)
+
+## Synonymes
+- Phlomido lychinitidis - Brachypodietum ramosi sedetosum micranthi Molin. 1934
+- Onobrychido capitis-galii - Barbuletum gracilis sedetosum micranthi Molin. ex Braun-Blanq. et al. 1952

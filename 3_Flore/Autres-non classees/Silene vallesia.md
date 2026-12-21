@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Silene clavata Moench, 1794 (cd_nom 123443)
+- Silene vallesia subsp. vallesia L., 1759 (cd_nom 141200)

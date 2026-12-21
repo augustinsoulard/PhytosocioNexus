@@ -40,3 +40,26 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Aira aggregata Timeroy ex Jord., 1852 (cd_nom 80835)
+- Aira aggregata var. sabulosa Mabille, 1864 (cd_nom 143048)
+- Aira caryophyllea subsp. multiculmis (Dumort.) Bonnier & Layens, 1894 (cd_nom 131014)
+- Aira caryophyllea subsp. multiculmis (Dumort.) Corb., 1894 (cd_nom 131015)
+- Aira caryophyllea subsp. plesiantha (Jord. ex Boreau) K.Richt., 1890 (cd_nom 131017)
+- Aira caryophyllea var. aggregata (Timeroy ex Jord.) Syme, 1873 (cd_nom 143064)
+- Aira caryophyllea var. magna P.Monts., 1964 (cd_nom 143077)
+- Aira caryophyllea var. major Gaudin ex Ducommun, 1869 (cd_nom 143078)
+- Aira caryophyllea var. minima Tinant, 1836 (cd_nom 143080)
+- Aira caryophyllea var. multiculmis (Dumort.) Lej. & Courtois, 1828 (cd_nom 143083)
+- Aira caryophyllea var. multiculmis Dumort., 1827 (cd_nom 143084)
+- Aira caryophyllea var. multiculmis Mathieu, 1855 (cd_nom 143085)
+- Aira multiculmis var. expansa Martrin-Donos, 1864 (cd_nom 143126)
+- Aira plesiantha Jord. ex Boreau, 1857 (cd_nom 80910)
+- Airella multiculmis (Dumort.) Dumort., 1868 (cd_nom 929330)
+- Avena caryophyllea subsp. multiculmis (Dumort.) Nyman, 1882 (cd_nom 131980)
+- Avena caryophyllea var. aggregata (Timeroy ex Jord.) Nyman, 1882 (cd_nom 144094)
+- Avena caryophyllea var. elatior Lecoq & Lamotte, 1847 (cd_nom 144096)
+- Avena caryophyllea var. multiculmis (Dumort.) Nyman, 1855 (cd_nom 144097)
+- Avena multiculmis (Dumort.) Nyman ex Ducommun, 1869 (cd_nom 85311)
+- Salmasia multiculmis (Dumort.) Bubani, 1902 (cd_nom 120579)

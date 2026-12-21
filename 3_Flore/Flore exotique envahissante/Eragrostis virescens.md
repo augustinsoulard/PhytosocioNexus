@@ -51,3 +51,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Eragrostis chilensis (Moris) Nees, 1843 (cd_nom 619399)
+- Eragrostis cordobensis Jedwabn., 1924 (cd_nom 96589)
+- Eragrostis frankii sensu Kerguélen, 1993 (cd_nom 96600)
+- Eragrostis leptantha Trin., 1830 (cd_nom 160904)
+- Eragrostis mexicana subsp. virescens (J.Presl) S.D.Koch & Sánchez Vega, 1985 (cd_nom 134179)
+- Eragrostis rahmeri Phil., 1891 (cd_nom 619397)
+- Eragrostis virescens var. trachyphylla Hack., 1906 (cd_nom 146457)
+- Poa chilensis Moris, 1831 (cd_nom 619398)
+- Poa leptantha (Trin.) Kunth, 1833 (cd_nom 619396)
+- Poa virescens (J.Presl) Kunth, 1833 (cd_nom 114428)

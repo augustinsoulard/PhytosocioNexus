@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Acrostichum ruta-muraria (L.) Lam., 1799 (cd_nom 80128)
+- Amesium ruta-muraria (L.) Newman, 1844 (cd_nom 82115)
+- Asplenium murale Salisb., 1796 (cd_nom 84507)
+- Asplenium murorum Lam., 1779 (cd_nom 84509)
+- Phyllitis ruta-muraria (L.) Moench, 1794 (cd_nom 113299)
+- Scolopendrium ruta-muraria (L.) Roth, 1799 (cd_nom 121891)
+- Tarachia ruta-muraria (L.) C.Presl, 1851 (cd_nom 125477)
+- Trichomanes ruta-muraria (L.) Bubani, 1902 (cd_nom 127177)

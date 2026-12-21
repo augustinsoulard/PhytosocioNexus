@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cynosurus cylindricus Balb., 1801 (cd_nom 93861)
+- Festuca argentea Savi, 1800 (cd_nom 98075)
+- Sesleria alba Sm., 1806 (cd_nom 123067)
+- Sesleria argentea subsp. cylindrica (Balb.) P.Fourn., 1934 (cd_nom 141048)
+- Sesleria cylindrica (Balb.) DC., 1806 (cd_nom 123074)

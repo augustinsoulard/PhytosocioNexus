@@ -53,3 +53,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Carduncellus caeruleus (L.) Less., 1832 (cd_nom 88050)
+- Carduncellus caeruleus (L.) C.Presl, 1826 (cd_nom 811234)
+- Carduncellus tingitanus (L.) C.Presl, 1826 (cd_nom 971904)
+- Carthamodes caeruleus (L.) Kuntze, 1891 (cd_nom 89218)
+- Carthamus multifidus Desf., 1799 (cd_nom 89237)
+- Carthamus tingitanus L., 1763 (cd_nom 89240)
+- Kentrophyllum caeruleum (L.) Godr., 1850 (cd_nom 104460)
+- Kentrophyllum tingitanum Ces., Pass. & Gibelli, 1886 (cd_nom 104470)
+- Lamottea caerulea Pomel, 1860 (cd_nom 104916)
+- Onobroma caeruleum (L.) Gaertn., 1791 (cd_nom 110096)
+- Onobroma multifidum Spreng., 1826 (cd_nom 110101)

@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Genista anglica subvar. subinermis Le Grand, 1894 (cd_nom 619521)
+- Genista anglica var. anglica L., 1753 (cd_nom 613523)
+- Genista anglica var. subinermis (Le Grand) Rouy, 1897 (cd_nom 613342)
+- Genista germanica var. subinermis (Le Grand) Rouy, 1897 (cd_nom 147360)
+- Genista inermis Pančić, 1874 (cd_nom 99768)
+- Genista minor Lam., 1779 (cd_nom 99783)
+- Listera anglica (L.) Fourr., 1868 (cd_nom 106366)
+- Phyllobotrys anglica (L.) Fourr., 1869 (cd_nom 113303)
+- Telinaria anglica (L.) C.Presl, 1845 (cd_nom 125844)

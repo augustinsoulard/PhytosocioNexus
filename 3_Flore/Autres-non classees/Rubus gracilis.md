@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus atrocaulis P.J.Müll., 1859 (cd_nom 118967)
+- Rubus discolor subsp. villicaulis (Weihe & Nees) Berher, 1887 (cd_nom 140194)
+- Rubus villicaulis Köhl. ex Weihe & Nees, 1825 (cd_nom 119386)
+- Rubus viridis var. atrocaulis (P.J.Müll.) Boulay, 1900 (cd_nom 151007)

@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Carex attenuata R.Br., 1823 (cd_nom 88362)
+- Carex drummondiana Dewey, 1836 (cd_nom 88486)
+- Carex dufourei Lapeyr., 1818 (cd_nom 88487)
+- Carex petraea Wahlenb., 1803 (cd_nom 88772)
+- Caricinella rupestris (All.) St.-Lag., 1889 (cd_nom 89143)
+- Edritria rupestris (All.) Raf., 1840 (cd_nom 95820)

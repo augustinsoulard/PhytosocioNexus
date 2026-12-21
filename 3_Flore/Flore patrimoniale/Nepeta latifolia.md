@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Cataria latifolia (DC.) Bubani, 1897 (cd_nom 89344)
+- Nepeta grandiflora Lapeyr., 1813 (cd_nom 109520)
+- Nepeta latifolia subsp. latifolia DC., 1805 (cd_nom 138050)
+- Nepeta latifolia subsp. oscensis P.Monts., 1984 (cd_nom 138051)
+- Nepeta nuda subsp. latifolia (DC.) O.Bolòs & Vigo, 1983 (cd_nom 138053)
+- Nepeta violacea auct. non L., 1753, sensu Lapeyr., 1813 (cd_nom 109540)

@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crataegus austera Salisb., 1796 (cd_nom 92822)
+- Malus sorbus Borkh., 1798 (cd_nom 107215)
+- Mespilus domestica (L.) All., 1785 (cd_nom 108417)
+- Prunus sorbus G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 116141)
+- Pyrenia sorbus Clairv., 1811 (cd_nom 116494)
+- Pyrus domestica (L.) Ehrh., 1791 (cd_nom 116581)
+- Pyrus sorbus Gaertn., 1790 (cd_nom 116608)
+- Pyrus sorbus Borkh., 1790 (cd_nom 116609)
+- Sorbus domestica L., 1753 (cd_nom 124319)
+- Sorbus syrmiensis Kit., 1864 (cd_nom 124343)

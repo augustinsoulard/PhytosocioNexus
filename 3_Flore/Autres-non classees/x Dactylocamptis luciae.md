@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x luciae E.Royer, 1907 (cd_nom 111147)
+- x Orchidactyla luciae (E. Royer) Borsos & Soó, 1966 (cd_nom 130380)

@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Filago arvensoides H.Lév., 1917 (cd_nom 98670)
+- Filago canescens Jord., 1846 (cd_nom 98672)
+- Filago eriocephala auct. non Guss., 1826 (cd_nom 718978)
+- Filago germanica subsp. canescens (Jord.) Nyman, 1879 (cd_nom 134673)
+- Filago germanica var. albida Wimm. & Grab., 1829 (cd_nom 147086)
+- Filago germanica var. canescens (Jord.) Gaut., 1898 (cd_nom 147087)
+- Filago germanica var. canescens P.Fourn., 1939 (cd_nom 147088)
+- Filago lutescens subsp. canescens (Jord.) Berher, 1887 (cd_nom 134681)
+- Filago pyramidata subsp. canescens (Jord.) O.Bolòs & Vigo, 1983 (cd_nom 134683)
+- Filago rotundata Moench, 1794 (cd_nom 98700)
+- Filago vulgaris Lam., 1779 (cd_nom 98707)
+- Gifola germanica (L.) Dumort., 1827 (cd_nom 100249)
+- Gnaphalium germanicum Scop., 1772 (cd_nom 100465)

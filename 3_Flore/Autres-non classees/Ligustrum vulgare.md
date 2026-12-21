@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ligustrum italicum Mill., 1768 (cd_nom 105959)
+- Ligustrum occidentale Gand., 1882 (cd_nom 105962)
+- Ligustrum vulgare subsp. italicum (Mill.) Fukarek, 1983 (cd_nom 137280)
+- Ligustrum vulgare var. italicum (Mill.) Vahl, 1804 (cd_nom 148198)
+- Ligustrum vulgare var. vulgare L., 1753 (cd_nom 619854)
+- Olea humilis Salisb., 1796 (cd_nom 110005)

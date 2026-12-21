@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Herorchis morio (L.) D.Tyteca & E.Klein, 2008 (cd_nom 718993)
+- Orchis morio L., 1753 (cd_nom 110927)
+- Orchis officinalis Salisb., 1796 (cd_nom 110940)

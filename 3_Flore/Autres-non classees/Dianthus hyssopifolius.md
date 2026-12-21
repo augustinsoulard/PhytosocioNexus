@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dianthus fimbriatus subsp. monspessulanus (L.) Bonnier & Layens, 1894 (cd_nom 133836)
+- Dianthus fimbriatus var. alpicola W.D.J.Koch (cd_nom 161663)
+- Dianthus hyssopifolius subsp. hyssopifolius L., 1755 (cd_nom 133850)
+- Dianthus hyssopifolius subsp. monspessulanus (L.) Graebn. & P.Graebn., 1922 (cd_nom 133851)
+- Dianthus monspessulanus L., 1759 (cd_nom 94783)
+- Dianthus sprengelii G.Don, 1831 (cd_nom 94829)
+- Dianthus sternbergii Schleich. ex Ser., 1824 (cd_nom 619265)

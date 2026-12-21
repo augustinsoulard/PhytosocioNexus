@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Gaillardia bicolor Lam., 1788 (cd_nom 99218)
+- Gaillardia picta Sweet, 1828 (cd_nom 99220)

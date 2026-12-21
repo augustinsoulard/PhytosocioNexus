@@ -27,3 +27,8 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Agave rigida auct. non Mill., 1768, sensu Cordem., 1895 (cd_nom 710231)
+- Agave rigida var. sisalana (Perrine) Engelm., 1875 (cd_nom 631361)
+- Agave sisalana var. armata Trel., 1913 (cd_nom 707336)

@@ -38,3 +38,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Anarrhinum bellidifolium (L.) Desf., 1799 (cd_nom 161949)
+- Anarrhinum bellidifolium var. lanceolatum Rouy, 1882 (cd_nom 143486)
+- Anarrhinum bellidifolium var. lusitanicum (Jord. & Fourr.) P.Fourn., 1937 (cd_nom 143487)
+- Anarrhinum linnaeanum Jord. & Fourr., 1866 (cd_nom 82358)
+- Anarrhinum lusitanicum Jord. & Fourr., 1866 (cd_nom 82359)
+- Anarrhinum violaceum Dulac, 1867 (cd_nom 82360)
+- Antirrhinum bellidifolium L., 1753 (cd_nom 83024)
+- Linaria bellidifolia (L.) Delarbre, 1800 (cd_nom 106152)
+- Simbuleta bellidifolia (L.) Asch. & Schweinf., 1868 (cd_nom 123706)

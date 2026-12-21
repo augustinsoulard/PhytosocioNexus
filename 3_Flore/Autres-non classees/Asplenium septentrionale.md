@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Acropteris septentrionalis (L.) Link, 1833 (cd_nom 1042552)
+- Acrostichum septentrionale L., 1753 (cd_nom 80129)
+- Amesium septentrionale (L.) Newman, 1844 (cd_nom 82116)
+- Asplenium bifurcatum Opiz, 1820 (cd_nom 84467)
+- Belvisia septentrionalis (L.) Mirb., 1802 (cd_nom 85756)
+- Scolopendrium septentrionale (L.) Roth, 1799 (cd_nom 121893)
+- Trichomanes petraeum Bubani, 1902 (cd_nom 127174)

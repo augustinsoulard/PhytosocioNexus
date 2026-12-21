@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys fusca subsp. iricolor (Desf.) K.Richt., 1890 (cd_nom 138294)
+- Ophrys fusca subsp. iricolor (Desf.) Holmboe, 1914 (cd_nom 138295)
+- Ophrys fusca subsp. iricolor (Desf.) O. Schwarz, 1934 (cd_nom 138297)
+- Ophrys fusca var. iricolor (Desf.) Rchb.f., 1851 (cd_nom 1052852)

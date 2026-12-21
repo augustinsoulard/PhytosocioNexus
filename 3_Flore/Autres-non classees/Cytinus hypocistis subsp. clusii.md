@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Cytinus clusii (Nyman) Gand., 1916 (cd_nom 94078)
+- Cytinus hypocistis subsp. kermesinus (Guss.) Arcang., 1882 (cd_nom 133628)
+- Cytinus hypocistis var. kermesinus Guss., 1844 (cd_nom 162012)
+- Cytinus ruber Fritsch, 1922 (cd_nom 94080)
+- Hypocistis rubra Fourr., 1869 (cd_nom 103387)

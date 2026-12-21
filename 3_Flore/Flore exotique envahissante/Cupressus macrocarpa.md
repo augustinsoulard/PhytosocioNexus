@@ -52,3 +52,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Callitropsis macrocarpa (Hartw.) D.P.Little, 2006 (cd_nom 1040686)
+- Cupressus hartwegii Carrière, 1855 (cd_nom 93578)
+- Cupressus lambertiana hort. ex Carrière, 1855 (cd_nom 162350)
+- Cupressus macrocarpa Hartw., 1847 (cd_nom 93585)
+- Cupressus macrocarpa var. lambertiana Mast., 1896 (cd_nom 162351)
+- Neocupressus macrocarpa (Hartw.) de Laub., 2009 (cd_nom 1040639)

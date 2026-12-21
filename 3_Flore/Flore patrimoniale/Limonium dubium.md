@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium pignattii Brullo, 1980 (cd_nom 106096)
+- Statice dubia Guss., 1832 (cd_nom 124883)
+- Statice duriuscula var. dubia (Guss.) Rouy, 1908 (cd_nom 152020)
+- Statice virgata subsp. dubia (Guss.) Arcang., 1882 (cd_nom 141435)

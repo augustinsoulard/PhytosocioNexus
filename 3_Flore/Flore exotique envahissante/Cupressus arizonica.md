@@ -51,3 +51,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Callitropsis arizonica (Greene) D.P.Little, 2006 (cd_nom 1040699)
+- Cupressus arizonica Greene, 1882 (cd_nom 93570)
+- Cupressus arizonica subsp. arizonica Greene, 1882 (cd_nom 133553)
+- Cupressus arizonica var. arizonica Greene, 1882 (cd_nom 613146)
+- Cupressus arizonica var. bonita Lemmon, 1895 (cd_nom 145793)
+- Neocupressus arizonica (Greene) de Laub., 2009 (cd_nom 1040703)

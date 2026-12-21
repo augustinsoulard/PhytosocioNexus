@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Herniaria arenaria Kunze, 1864 (cd_nom 101396)
+- Herniaria ceretana Sennen, 1928 (cd_nom 101398)
+- Herniaria ceretanica (Sennen) Sennen, 1916 (cd_nom 101399)
+- Herniaria corrigioloides Lojac., 1907 (cd_nom 101406)
+- Herniaria germanica Döll, 1843 (cd_nom 101410)
+- Herniaria glabra subsp. ceretana (Sennen) Sennen, 1927 (cd_nom 135314)
+- Herniaria glabra subsp. glabra L., 1753 (cd_nom 135315)
+- Herniaria glabra subsp. microcarpos F.Herm. (cd_nom 135316)
+- Herniaria glabra var. glabra L., 1753 (cd_nom 147654)
+- Herniaria glabra var. magniflora Chaudhri, 1968 (cd_nom 147655)
+- Herniaria glabra var. parviflora Lange, 1866 (cd_nom 147651)
+- Herniaria glabra var. setulosa Beck, 1890 (cd_nom 147656)
+- Herniaria kotovii Klokov (cd_nom 101415)
+- Herniaria suavis Klokov (cd_nom 101424)
+- Herniaria vulgaris Spreng., 1825 (cd_nom 101428)
+- Herniaria vulgaris subsp. glabra (L.) Bonnier & Layens, 1894 (cd_nom 135326)
+- Paronychia herniaria E.H.L.Krause, 1901 (cd_nom 112441)

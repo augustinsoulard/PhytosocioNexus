@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
+
+## Synonymes
+- Alchemilla atrovirens Buser ex Jaquet, 1907 (cd_nom 717907)

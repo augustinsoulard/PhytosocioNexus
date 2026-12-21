@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cucurbita andreana Naudin, 1896 (cd_nom 93542)
+- Cucurbita pileiformis M.Roem., 1846 (cd_nom 93556)
+- Cucurbita turbaniformis M.Roem., 1846 (cd_nom 93559)
+- Pepo maximus (Duchesne) Peterm., 1838 (cd_nom 112699)

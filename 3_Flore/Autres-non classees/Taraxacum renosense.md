@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Taraxacum gamisansii Soest, 1974 (cd_nom 125604)

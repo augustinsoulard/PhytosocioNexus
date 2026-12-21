@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Anonis scariosa Moench, 1794 (cd_nom 789116)
+- Bugranopsis mitissima (L.) Pomel, 1874 (cd_nom 86906)
+- Ononis bracteata Pourr. (cd_nom 789115)
+- Ononis mitissima var. campanulata J.J.Rodriguez, 1878 (cd_nom 789343)
+- Ononis spicata Gaterau, 1789 (cd_nom 110235)

@@ -50,3 +50,24 @@ Canne de Provence (_Arundo donax_) est une espèce introduite classée comme en 
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Amphidonax bengalensis (Retz.) Nees, 1836 (cd_nom 82183)
+- Arundo bengalensis Retz., 1788 (cd_nom 84156)
+- Arundo bifaria Retz., 1786 (cd_nom 84158)
+- Arundo donax var. angustifolia Döll, 1878 (cd_nom 143908)
+- Arundo donax var. variegata Vilm., 1863 (cd_nom 143909)
+- Arundo donax var. variegata Endl., 1842 (cd_nom 143910)
+- Arundo donax var. versicolor (Mill.) Aiton, 1789 (cd_nom 143911)
+- Arundo glauca Bubani, 1902 (cd_nom 84179)
+- Arundo latifolia Salisb., 1796 (cd_nom 84188)
+- Arundo longifolia Salisb., 1796 (cd_nom 631680)
+- Arundo sativa Lam., 1779 (cd_nom 84214)
+- Arundo triflora Roxb. (cd_nom 631683)
+- Arundo versicolor Mill., 1768 (cd_nom 84224)
+- Cynodon donax (L.) Raspail, 1825 (cd_nom 93804)
+- Donax arundinaceus P.Beauv., 1812 (cd_nom 95193)
+- Donax sativus C.Presl, 1820 (cd_nom 95198)
+- Donax versicolor P.Beauv., 1812 (cd_nom 95199)
+- Scolochloa arundinacea (P.Beauv.) Mert. & W.D.J.Koch, 1823 (cd_nom 121882)
+- Scolochloa donax (L.) Gaudin, 1828 (cd_nom 121883)

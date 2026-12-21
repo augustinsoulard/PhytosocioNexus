@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Andrachne nummulariifolia Stapf, 1887 (cd_nom 82412)
+- Andrachne rotundifolia C.A.Mey., 1831 (cd_nom 82413)
+- Andrachne telephioides subsp. telephioides L., 1753 (cd_nom 131350)
+- Andrachne virescens Stapf, 1887 (cd_nom 82415)
+- Telephioides procumbens Moench, 1802 (cd_nom 125840)

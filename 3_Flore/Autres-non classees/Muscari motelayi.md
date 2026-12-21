@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Muscari botryoides subsp. motelayi (Foucaud) Kerguélen, 1987 (cd_nom 137893)
+- Muscari botryoides var. motelayi (Foucaud) P.Fourn., 1935 (cd_nom 148805)
+- Muscari lelievrei proles motelayi (Foucaud) Rouy, 1910 (cd_nom 153501)
+- Muscari racemosum var. motelayi (Foucaud) R.C.V.Douin, 1929 (cd_nom 148806)

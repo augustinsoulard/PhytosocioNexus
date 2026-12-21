@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine lanuginosa H.J.Coste, 1894 (cd_nom 81748)
+- Alsine rostrata proles lanuginosa (H.J.Coste) Rouy & Foucaud, 1896 (cd_nom 152697)
+- Minuartia mutabilis subsp. lesurina (Braun-Blanq.) Favarger & F.Conti, 2000 (cd_nom 612519)
+- Minuartia rostrata subsp. lanuginosa (H.J.Coste) P.Fourn., 1936 (cd_nom 137837)
+- Minuartia rostrata subsp. lesurina Braun-Blanq., 1933 (cd_nom 137838)

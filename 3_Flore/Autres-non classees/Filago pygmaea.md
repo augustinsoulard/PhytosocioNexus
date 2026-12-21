@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Evax pygmaea (L.) Brot., 1804 (cd_nom 97892)
+- Evax pygmaea subsp. pygmaea (L.) Brot., 1804 (cd_nom 134471)
+- Evax umbellata Gaertn., 1791 (cd_nom 98706)
+- Filago acaulis L., 1767 (cd_nom 98666)
+- Filago pygmaea subsp. pygmaea L., 1753 (cd_nom 612470)
+- Micropus pygmaeus (L.) Desf., 1799 (cd_nom 108517)

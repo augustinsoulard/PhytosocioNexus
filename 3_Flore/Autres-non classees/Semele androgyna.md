@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Semele androgyna L., 1753 (cd_nom 161049)

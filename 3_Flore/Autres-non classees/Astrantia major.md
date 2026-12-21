@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Astrantia candida Mill., 1768 (cd_nom 84928)
+- Astrantia elatior Friv., 1836 (cd_nom 84932)
+- Astrantia major var. minor Wimm. & Grab., 1827 (cd_nom 144045)
+- Astrantia montana Clairv., 1811 (cd_nom 84938)
+- Astrantia nigra Scop., 1771 (cd_nom 84939)
+- Astrantia saniculifolia Salisb., 1796 (cd_nom 84942)

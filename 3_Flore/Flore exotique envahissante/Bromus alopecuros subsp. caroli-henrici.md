@@ -28,3 +28,9 @@ sources:
 
 * **Indigénat (TAXREF v18)** : M
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Bromus alopecuros subsp. biaristulatus (Maire) Acedo & Llamas, 1994 (cd_nom 132233)
+- Bromus caroli-henrici Greuter, 1972 (cd_nom 86563)
+- Bromus caroli-henrici subsp. biaristulatus (Maire) H.Scholz, 1974 (cd_nom 132241)
+- Bromus lanceolatus subsp. biaristulatus Maire, 1942 (cd_nom 132272)

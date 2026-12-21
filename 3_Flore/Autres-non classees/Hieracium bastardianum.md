@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium diaphanoides subsp. bastardianum (Boreau) Zahn, 1921 (cd_nom 135630)

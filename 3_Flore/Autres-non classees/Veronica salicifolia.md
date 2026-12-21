@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Hebe salicifolia (G.Forst.) Pennell, 1921 (cd_nom 100762)

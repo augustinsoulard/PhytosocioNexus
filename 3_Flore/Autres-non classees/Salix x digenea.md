@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x gremliana Schweiger ex Woerl., 1893 (cd_nom 120384)

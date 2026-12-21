@@ -50,3 +50,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Antholyza floribunda Salisb., 1812 (cd_nom 621524)
+- Antkolyza aethiopica L. (cd_nom 707712)

@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Lagurus dalmaticus Gand., 1883 (cd_nom 104836)
+- Lagurus dimorphus Gand., 1883 (cd_nom 104837)
+- Lagurus freynii Gand., 1883 (cd_nom 104838)
+- Lagurus humilis Gand., 1883 (cd_nom 104839)
+- Lagurus longifolius Gand., 1883 (cd_nom 104840)
+- Lagurus ovatus var. glabrilemmis Maire, 1941 (cd_nom 148035)
+- Lagurus ovatus var. globosus Zohary, 1933 (cd_nom 148036)
+- Lagurus ovatus var. villilemmis Maire, 1941 (cd_nom 148038)

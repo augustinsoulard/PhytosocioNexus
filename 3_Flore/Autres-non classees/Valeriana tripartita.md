@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Valeriana rotundifolia auct. non Vill., 1787 (cd_nom 1002057)
+- Valeriana rotundifolia var. tripartita Gamisans, 1971 (cd_nom 152342)

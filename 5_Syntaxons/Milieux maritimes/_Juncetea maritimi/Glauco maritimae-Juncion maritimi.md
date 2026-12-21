@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
-Syn : Lysimachio maritimae-Juncion maritimi ???
 
 **Description** : Végétation d’hémicryptophytes herbacées (schorre)
 
@@ -31,3 +30,6 @@ Associations :
 - [[Junco-Festucetum arundinaceae]] Géhu 1979 ; 
 - [[Limonio vulgaris-Juncetum maritimi]] Géhu 2006 ; 
 - [[Oenantho lachenalii-Juncetum maritimi]] Tüxen 1937
+
+## Synonymes
+- Lysimachio maritimae-Juncion maritimi ???

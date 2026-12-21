@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gagea arvensis auct. non Dumort., 1827 (cd_nom 99160)
+- Gagea arvensis subsp. hervieri Degen ex Hervier, 1905 (cd_nom 155112)
+- Gagea boissieri Pascher, 1904 (cd_nom 99166)
+- Gagea soleirolii var. cyrnea Briq. (cd_nom 619504)
+- Gagea villosa subsp. hervieri (Degen ex Hervier) Á.Löve & Kjellq., 1973 (cd_nom 134810)
+- Ornithogalum oligocephala Gand., 1876 (cd_nom 111360)
+- Ornithogalum villosum M.Bieb., 1808 (cd_nom 111395)
+- Ornithoxanthum villosum (M.Bieb.) Link, 1829 (cd_nom 111443)

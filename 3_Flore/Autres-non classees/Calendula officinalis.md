@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caltha officinalis (L.) Moench, 1794 (cd_nom 87538)

@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Orchis cimicina Crantz, 1769 (cd_nom 110822)
+- Orchis coriophora subsp. cimicina (Crantz) Arcang., 1882 (cd_nom 138367)
+- Orchis coriophora subsp. coriophora L., 1753 (cd_nom 138368)
+- Orchis nervulosa Sakalo, 1941 (cd_nom 110935)

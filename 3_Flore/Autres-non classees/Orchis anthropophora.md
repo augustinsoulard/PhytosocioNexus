@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aceras anthropophorum (L.) W.T.Aiton, 1789 (cd_nom 79816)
+- Aceras anthropophorum var. angustata Rouy, 1912 (cd_nom 142522)
+- Aceras anthropophorum var. latior Rouy, 1912 (cd_nom 142523)
+- Arachnites anthropophorus (L.) F.W.Schmidt, 1793 (cd_nom 83437)
+- Himantoglossum anthropophorum (L.) Spreng., 1826 (cd_nom 102796)
+- Loroglossum anthropophorum (L.) Rich., 1817 (cd_nom 106621)
+- Loroglossum brachyglotte Rich., 1817 (cd_nom 106622)
+- Ophrys anthropomorpha Willd., 1805 (cd_nom 110332)
+- Ophrys anthropophora L., 1753 (cd_nom 110333)
+- Satyrium anthropophorum (L.) Pers., 1807 (cd_nom 120933)

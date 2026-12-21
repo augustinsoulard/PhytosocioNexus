@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Cytisus balansae subsp. europaeus (G.López & Jarvis) Muñoz Garm., 1985 (cd_nom 133634)
+- Cytisus balansae var. europaeus G.López & Jarvis, 1984 (cd_nom 145884)
+- Cytisus purgans auct. non (L.) Boiss., 1839, sensu P.Fourn., 1936 (cd_nom 94159)
+- Genista purgans auct. non L., 1759, sensu H.J.Coste, 1901 (cd_nom 99806)
+- Genista purgans var. brachycarpa Rouy, 1897 (cd_nom 147367)
+- Sarothamnus purgans auct. non (L.) Gren. & Godr., 1848 (cd_nom 120865)
+- Sarothamnus purgans (L.) Gren. & Godr., 1848 (cd_nom 619208)

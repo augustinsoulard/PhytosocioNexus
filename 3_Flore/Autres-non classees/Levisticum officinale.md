@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Angelica levisticum (L.) All., 1785 (cd_nom 82717)
+- Angelica paludapifolia Lam., 1779 (cd_nom 82727)
+- Hipposelinum levisticum (L.) Britton, 1913 (cd_nom 102865)
+- Levisticum paludapifolium Asch., 1866 (cd_nom 105940)
+- Levisticum vulgare Rchb., 1832 (cd_nom 105858)
+- Ligusticum levisticum L., 1753 (cd_nom 105933)

@@ -22,3 +22,11 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Blitum tartaricum Mill., 1768 (cd_nom 86120)
+- Blitum terminale Stokes, 1830 (cd_nom 86121)
+- Blitum virgatum subsp. capitatum (L.) Bonnier & Layens, 1894 (cd_nom 132172)
+- Chenopodium capitatum (L.) Ambrosi, 1857 (cd_nom 90705)
+- Chenopodium capitatum (L.) Asch., 1864 (cd_nom 619105)
+- Morocarpus capitatus (L.) Scop., 1771 (cd_nom 108808)

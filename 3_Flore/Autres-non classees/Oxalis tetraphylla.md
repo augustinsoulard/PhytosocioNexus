@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Ionoxalis tetraphylla (Cav.) Rose, 1906 (cd_nom 103673)
+- Oxalis deppei G. Lodd., 1829 (cd_nom 111880)
+- Oxalis deppei G.Lodd. ex Sweet, 1831 (cd_nom 1019485)
+- Sassia tetraphylla (Cav.) Holub, 1998 (cd_nom 120884)

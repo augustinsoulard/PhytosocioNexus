@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bromus pannonicus Kumm. & Sendtn., 1849 (cd_nom 86702)

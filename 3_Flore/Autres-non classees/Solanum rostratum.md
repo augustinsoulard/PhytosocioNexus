@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Androcera lobata Nutt., 1818 (cd_nom 82416)
+- Androcera rostrata (Dunal) Rydb., 1904 (cd_nom 82417)
+- Nycterium rostratum (Dunal) Link, 1821 (cd_nom 109749)
+- Solanum cornutum auct. non Lam., 1793, sensu Hawkes & Edmonds, 1972 (cd_nom 124027)
+- Solanum heterandrum Pursh, 1814 (cd_nom 124048)

@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Androrchis langei (Lange ex K.Richt.) D.Tyteca & E.Klein, 2008 (cd_nom 718887)
+- Orchis hispanica A.Niesch. & C.Niesch., 1970 (cd_nom 110880)
+- Orchis mascula subsp. hispanica (A.Niesch. & C.Niesch.) Soó, 1972 (cd_nom 138388)
+- Orchis mascula subsp. laxifloriformis Rivas Goday & B.Rodr., 1946 (cd_nom 138390)
+- Orchis mascula var. fallax E.G.Camus, 1889 (cd_nom 149037)
+- Orchis masculo-laxiflora Lange, 1860 (cd_nom 110915)
+- Orchis masculo-laxiflora Lange, 1861 (cd_nom 110916)

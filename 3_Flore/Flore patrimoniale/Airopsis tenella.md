@@ -38,3 +38,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Agrostis tenella (Cav.) Poir., 1810 (cd_nom 80772)
+- Aira globosa Thore, 1809 (cd_nom 80877)
+- Airopsis globosa (Thore) Desv., 1808 (cd_nom 80950)
+- Airopsis tenella (Cav.) Asch. & Graebn., 1899 (cd_nom 80955)
+- Briza globosa (Thore) Mutel, 1837 (cd_nom 971404)
+- Milium tenellum Cav., 1794 (cd_nom 971405)
+- Paspalum globosum (Thore) Raspail, 1825 (cd_nom 112492)
+- Sphaerella pumila Bubani, 1902 (cd_nom 124595)

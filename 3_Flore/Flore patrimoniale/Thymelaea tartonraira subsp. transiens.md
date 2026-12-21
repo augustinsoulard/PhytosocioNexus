@@ -17,3 +17,6 @@ auteurs:
 * **Liste rouge nationale** : NT
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Protection** : nationale
+
+## Synonymes
+- Thymelaea tartonraira subvar. transiens Briq., 1938 (cd_nom 621492)

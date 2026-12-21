@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Galium eminens Gren., 1850 (cd_nom 99419)
+- Galium hypanicum Klokov, 1961 (cd_nom 99439)
+- Galium praecox (K.H.Lang) Heinr.Braun, 1893 (cd_nom 99504)
+- Galium ruthenicum Willd., 1798 (cd_nom 619517)
+- Galium verosimile Roem. & Schult., 1818 (cd_nom 99579)
+- Galium verum subsp. praecox (K.H.Lang ex Hagenb.) Petr., 1910 (cd_nom 134955)
+- Galium verum subsp. ruthenicum (Willd.) Bonnier, 1922 (cd_nom 134956)
+- Galium verum var. praecox K.H.Lang ex Hagenb., 1843 (cd_nom 147340)
+- Galium wirtgenii F.W.Schultz, 1855 (cd_nom 99591)

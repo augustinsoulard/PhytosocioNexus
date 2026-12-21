@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Stachys intermedia auct. non Aiton, 1789, sensu Rouy, 1909 (cd_nom 1036857)
+- Stachys x alpinoides auct. non H.Lév., 1917, sensu H.Lév., 1917 (cd_nom 1036856)
+- Stachys x paradoxa Rouy, 1893 (cd_nom 124833)

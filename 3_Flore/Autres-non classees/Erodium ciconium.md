@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Erodium brevicaule Bertol., 1844 (cd_nom 96889)
+- Erodium carthaginense Pau, 1904 (cd_nom 96891)
+- Erodium longirostrum Formánek, 1899 (cd_nom 96915)
+- Erodium sennenii Bianor, 1917 (cd_nom 96944)
+- Erodium viscosum (Mill.) Steud., 1821 (cd_nom 96956)
+- Geranium ciconium L., 1755 (cd_nom 100038)
+- Geranium ciconium L., 1763 (cd_nom 100039)
+- Geranium viscosum Mill., 1768 (cd_nom 162322)

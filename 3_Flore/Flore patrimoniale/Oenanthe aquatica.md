@@ -40,3 +40,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Ligusticum phellandrium Crantz, 1767 (cd_nom 105943)
+- Oenanthe gigantea Zumagl., 1849 (cd_nom 109873)
+- Oenanthe phellandrium Lam., 1779 (cd_nom 109892)
+- Phellandrium aquaticum L., 1753 (cd_nom 113103)
+- Phellandrium divaricatum Gilib., 1782 (cd_nom 113104)
+- Phellandrium divaricatum Gray, 1821 (cd_nom 113105)

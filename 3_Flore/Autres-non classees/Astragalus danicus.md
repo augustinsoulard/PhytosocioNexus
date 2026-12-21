@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus arenarius L., 1754 (cd_nom 84796)
+- Astragalus arenarius Pall., 1800 (cd_nom 84797)
+- Astragalus hypoglottis auct. non L., 1771, sensu H.J.Coste (cd_nom 84851)
+- Astragalus onobrychis auct. non L., 1753, sensu Pollich, 1776 (cd_nom 84877)
+- Astragalus onobrychis subsp. hypoglottis auct. non (L.) Bonnier & Layens, 1894 (cd_nom 131921)
+- Hypoglottis polysperma Torr. & A.Gray (cd_nom 103389)
+- Oxytropis montana Spreng., 1832 (cd_nom 111990)

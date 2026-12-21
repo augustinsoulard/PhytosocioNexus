@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla firma Buser, 1893 (cd_nom 81074)
+- Alchemilla frigens Buser ex Jaquet, 1904 (cd_nom 81084)
+- Alchemilla libericola auct. non S.E.Fröhner, 1965 (cd_nom 934034)
+- Alchemilla longana auct. non Buser, 1901 (cd_nom 934033)
+- Alchemilla pyrenaica Rothm. (cd_nom 81151)

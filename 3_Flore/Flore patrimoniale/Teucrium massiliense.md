@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Scorodonia cordata Moench, 1794 (cd_nom 121909)
+- Scorodonia massiliensis (L.) Link, 1829 (cd_nom 121911)
+- Teucrium cuspidatum Čelak., 1883 (cd_nom 125988)
+- Teucrium odoratum Lam., 1779 (cd_nom 126012)

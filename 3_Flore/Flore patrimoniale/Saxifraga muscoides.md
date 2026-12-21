@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dactyloides muscoides (Wulfen) Nieuwl., 1915 (cd_nom 94228)
+- Saxifraga planifolia auct. non Lapeyr., 1801 (cd_nom 121150)

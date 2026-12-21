@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Dorycnium parviflorum (Desf.) Ser., 1825 (cd_nom 619882)
+- Lotus microcarpus Brot., 1804 (cd_nom 106686)
+- Lotus parviflorus var. uniflorus Gillot, 1877 (cd_nom 148437)

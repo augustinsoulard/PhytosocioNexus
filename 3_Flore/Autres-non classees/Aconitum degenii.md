@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aconitum paniculatum subsp. degenii (Gáyer) Graebn. & P.Graebn., 1929 (cd_nom 154675)
+- Aconitum variegatum auct. non L., 1753 (cd_nom 80066)

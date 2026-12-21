@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Sempervivum x verlotii Lamotte, 1864 (cd_nom 122526)

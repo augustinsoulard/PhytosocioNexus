@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Casuarina excelsa Salisb., 1796 (cd_nom 89310)
+- Casuarina stricta Aiton, 1789 (cd_nom 89312)
+- Casuarina verticillata Lam., 1788 (cd_nom 89313)

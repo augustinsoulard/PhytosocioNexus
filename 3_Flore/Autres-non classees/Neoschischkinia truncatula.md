@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Agrostis truncatula Parl., 1840 (cd_nom 80784)

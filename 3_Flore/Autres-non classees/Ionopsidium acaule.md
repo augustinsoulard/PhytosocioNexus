@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Directive Habitats** : CDH2
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Cochlearia acaulis Desf., 1798 (cd_nom 92025)
+- Crucifera ionopsidium E.H.L.Krause, 1902 (cd_nom 93369)

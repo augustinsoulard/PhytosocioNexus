@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Critesion marinum (Huds.) Á.Löve, 1980 (cd_nom 93186)
+- Hordeum marinum subsp. marinum Huds., 1778 (cd_nom 136666)
+- Hordeum maritimum Stokes ex With., 1787 (cd_nom 102970)
+- Hordeum maritimum subsp. pubescens (Guss.) K.Richt., 1890 (cd_nom 136670)
+- Hordeum maritimum var. pubescens (Guss.) J.Woods, 1850 (cd_nom 147741)
+- Hordeum pubescens Guss., 1827 (cd_nom 102982)
+- Hordeum rigidum Roth, 1797 (cd_nom 102986)
+- Hordeum secalinum subsp. marinum (Huds.) Fouill. & Litard., 1926 (cd_nom 136681)
+- Zeocriton maritimum (Stokes ex With.) P.Beauv., 1812 (cd_nom 130632)

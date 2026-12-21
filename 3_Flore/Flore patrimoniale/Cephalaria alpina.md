@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Cephalaria alpina (L.) Schrad., 1814 (cd_nom 161812)
+- Lepicephalus alpinus (L.) Lag., 1816 (cd_nom 105584)
+- Scabiosa alpina L., 1753 (cd_nom 121307)
+- Succisa alpina (L.) Moench, 1794 (cd_nom 125265)

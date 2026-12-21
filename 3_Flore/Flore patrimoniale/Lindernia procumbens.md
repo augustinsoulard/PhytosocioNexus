@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Anagalloides procumbens Krock., 1790 (cd_nom 82349)
+- Gratiola inundata Kit. ex Spreng., 1813 (cd_nom 851803)
+- Lindernia erecta (Benth.) Bonati, 1927 (cd_nom 106253)
+- Lindernia kitaibelii G. Don, 1838 (cd_nom 851805)
+- Lindernia palustris Hartmann, 1767 (cd_nom 106257)
+- Lindernia procumbens (Krock.) Borbás, 1881 (cd_nom 851802)
+- Lindernia pyxidaria All., 1766 (cd_nom 161978)
+- Pyxidaria procumbens (Krock.) Borbás, 1881 (cd_nom 851800)
+- Torenia quinquenervis Llanos, 1851 (cd_nom 851806)
+- Vandellia erecta Benth., 1835 (cd_nom 128508)

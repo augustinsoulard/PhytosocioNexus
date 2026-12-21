@@ -32,3 +32,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Epipactis lusitanica D.Tyteca, 1995 (cd_nom 96451)

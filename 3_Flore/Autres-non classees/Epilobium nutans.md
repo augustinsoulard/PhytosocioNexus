@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Epilobium alpinum subsp. nutans (F.W.Schmidt) Čelak., 1875 (cd_nom 154942)
+- Epilobium anagallidifolium var. nutans (F.W.Schmidt) Pohl, 1910 (cd_nom 146370)
+- Epilobium heterophyllum Hegetschw., 1839 (cd_nom 96178)
+- Epilobium hornemannii Schur, 1866 (cd_nom 96181)

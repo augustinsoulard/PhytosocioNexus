@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Vicia varia var. eriocarpa Hausskn., 1893 (cd_nom 160966)
+- Vicia villosa subsp. eriocarpa (Hausskn.) P.W.Ball, 1968 (cd_nom 160964)

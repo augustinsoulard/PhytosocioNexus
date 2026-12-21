@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Caricina paniculata (L.) St.-Lag., 1889 (cd_nom 89134)
+- Physiglochis paniculata (L.) Raf., 1840 (cd_nom 113337)
+- Vignea paniculata (L.) Rchb., 1830 (cd_nom 129397)

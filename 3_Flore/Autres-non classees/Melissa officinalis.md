@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Melissa corsica hort. ex Benth., 1835 (cd_nom 989573)
+- Mutelia officinalis (L.) Mutel, 1836 (cd_nom 108917)
+- Thymus melissa E.H.L.Krause, 1903 (cd_nom 126546)

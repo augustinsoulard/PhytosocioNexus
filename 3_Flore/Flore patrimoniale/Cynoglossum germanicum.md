@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cynoglossum germanicum subsp. germanicum Jacq., 1767 (cd_nom 133594)
+- Cynoglossum germanicum subsp. pellucidum (Lapeyr.) Sutorý, 1988 (cd_nom 133595)
+- Cynoglossum germanicum subsp. rotundum Sutorý, 1988 (cd_nom 133596)
+- Cynoglossum haenkei Schult., 1814 (cd_nom 93831)
+- Cynoglossum montanum auct. non L., 1753 (cd_nom 93839)
+- Cynoglossum pellucidum Lapeyr., 1818 (cd_nom 93842)
+- Cynoglossum sylvaticum Haenke, 1789 (cd_nom 93847)

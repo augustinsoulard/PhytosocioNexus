@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Rumex bucephalophorus subsp. graecus (Steinh.) Rech.f., 1939 (cd_nom 140356)
+- Rumex bucephalophorus subsp. hipporegii (Steinh.) Rech.f., 1939 (cd_nom 140358)

@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ammophiletum arundinaceae Braun.-Blanq. 1921 ; ass. à Ammophila arundinacea et Medicago marina Braun-Blanq. 1931 ; Echinophoro spinosae - Ammophiletum arundinaceae Géhu et al. 1972 in Géhu et al. 1984. 
 
 Physionomie : Végétation herbacée vivace de hautes herbes cespiteuses formant des touffes assez denses, généralement dominée par la grande graminée [[Ammophila arenaria subsp. arundinacea]]. 
 
@@ -27,3 +26,8 @@ Précision dynamique : Végétation pionnière sans évolution potentielle dans 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Medicagini%20marinae-Ammophiletum%20australis.png)
+
+## Synonymes
+- Ammophiletum arundinaceae Braun.-Blanq. 1921
+- ass. à Ammophila arundinacea et Medicago marina Braun-Blanq. 1931
+- Echinophoro spinosae - Ammophiletum arundinaceae Géhu et al. 1972 in Géhu et al. 1984

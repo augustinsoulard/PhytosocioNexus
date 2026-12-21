@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Daphne vermiculata Vahl, 1790 (cd_nom 94455)

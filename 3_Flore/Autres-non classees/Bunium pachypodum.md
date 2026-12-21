@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bulbocastanum balearicum Sennen, 1928 (cd_nom 86930)
+- Bulbocastanum incrassatum (Boiss.) Amo, 1873 (cd_nom 161799)
+- Bunium incrassatum auct. non Lange, 1874, sensu H.J.Coste, 1902 p.p. (cd_nom 86992)
+- Bunium incrassatum Lange, 1874 (cd_nom 160400)
+- Carum incrassatum Boiss., 1840 (cd_nom 161798)

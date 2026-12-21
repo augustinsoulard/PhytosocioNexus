@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Allosorus x insularis (Rasbach & Reichst.) Rumsey, 2014 (cd_nom 717725)
+- Cheilanthes x insularis Rasbach & Reichst., 1982 (cd_nom 90596)

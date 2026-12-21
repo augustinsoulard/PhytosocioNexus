@@ -23,3 +23,11 @@ auteurs:
 * **Liste rouge nationale** : NA
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Medicago aschersoniana Urb., 1873 (cd_nom 107578)
+- Medicago diffusa Poir., 1814 (cd_nom 107604)
+- Medicago laciniata subsp. longispina Arcang., 1882 (cd_nom 137628)
+- Medicago monantha Blatt., 1933 (cd_nom 107661)
+- Medicago polymorpha var. laciniata L., 1753 (cd_nom 148585)
+- Medicago pseudogranatensis Blatt., 1933 (cd_nom 107696)

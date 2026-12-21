@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga lapeyrousii Sternb., 1810 (cd_nom 121099)

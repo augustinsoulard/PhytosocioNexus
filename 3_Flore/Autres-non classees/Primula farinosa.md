@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Aleuritia farinosa (L.) Opiz, 1839 (cd_nom 81244)
+- Androsace farinosa (L.) Spreng., 1815 (cd_nom 82499)
+- Primula farinosa auct. non L., 1753 (cd_nom 115867)
+- Primula farinosa subsp. alpigena O.Schwarz, 1968 (cd_nom 139366)
+- Primula farinosa subsp. farinosa L., 1753 (cd_nom 139367)
+- Primula farinosa var. denudata W.D.J.Koch, 1838 (cd_nom 150227)
+- Primula farinosa var. hornemanniana (Lehm.) Knuth, 1905 (cd_nom 150228)
+- Primula farinosa var. pygmaea Gaudin, 1829 (cd_nom 150229)
+- Primula hornemanniana Lehm., 1817 (cd_nom 115878)
+- Primula nivalis Turcz. (cd_nom 115899)

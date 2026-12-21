@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Melanthium album (L.) Thunb., 1797 (cd_nom 107833)
+- Veratrum album proles lobelianum sensu Rouy, 1910 (cd_nom 154177)
+- Veratrum album subsp. album L., 1753 (cd_nom 612583)
+- Veratrum album subsp. lobelianum auct. non (Bernh.) Schübl. & G.Martens, 1834 (cd_nom 142086)
+- Veratrum lobelianum auct. non Bernh., 1808 (cd_nom 128521)
+- Veratrum viride auct. non Röhl., 1812 (cd_nom 128524)

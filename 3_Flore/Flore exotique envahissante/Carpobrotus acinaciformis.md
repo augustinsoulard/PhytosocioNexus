@@ -40,20 +40,20 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : les impacts des griffes de sorcière ont été bien étudiés sur l'île de Bagaud (Parc national de Port-Cros, Var). Elles provoquent une diminution très nette de l’abondance et de la richesse des plantes indigènes, une modification des propriétés du sol et une restructuration des réseaux de pollinisateurs indigènes. Cette espèce représente une menace forte pour des espèces rares et menacées des écosystèmes littoraux méditerranéens comme le statice nain (*Limonium pseudominutum*) ou encore la romulée de Florent (*Romulea florentii*).
+**Impacts écologiques** : **Local:** En région PACA : les impacts des griffes de sorcière ont été bien étudiés sur l'île de Bagaud (Parc national de Port-Cros, Var). Elles provoquent une diminution très nette de l’abondance et de la richesse des plantes indigènes, une modification des propriétés du sol et une restructuration des réseaux de pollinisateurs indigènes. Cette espèce représente une menace forte pour des espèces rares et menacées des écosystèmes littoraux méditerranéens comme le statice nain (*Limonium pseudominutum*) ou encore la romulée de Florent (*Romulea florentii*).
 
 L'espèce impacte aussi la romulée d'Arnaud (*Romulea arnaudii*) qui est une espèce végétale très rare et protégée en région PACA et inscrite sur la liste rouge régionale (espèce en danger critique d'extinction). Cette espèce est endémique de la presqu'île de Saint-Tropez (Var) et menacée notamment par la concurrence avec les stations de griffes de sorcière.
 
-**D'après la bibliographie : **Les espèces du genre *Carpobrotus* figurent parmi les plantes introduites les plus problématiques et induisent de forts impacts négatifs sur la biodiversité à l'échelle locale et mondiale, se propageant dans des habitats naturels qui hébergent des taxons végétaux rares et endémiques tels que les îles et écosystèmes méditerranéens.
+**D'après la bibliographie:** Les espèces du genre *Carpobrotus* figurent parmi les plantes introduites les plus problématiques et induisent de forts impacts négatifs sur la biodiversité à l'échelle locale et mondiale, se propageant dans des habitats naturels qui hébergent des taxons végétaux rares et endémiques tels que les îles et écosystèmes méditerranéens.
 
 La présence des griffes de sorcières provoque une forte diminution de la diversité végétale et menace des espèces patrimoniales des rochers littoraux en entrant directement en compétition avec les espèces végétales indigènes (pour l’espace et les ressources mésologiques notamment). Cela entraine, indirectement, une modification de l’habitat (altération de la stabilité du substrat et de la géomorphologie, simplification des réseaux trophiques, altération de la chimie des sols, banalisation du cortège floristique et entomologique, etc.). Cette espèce modifie aussi les caractéristiques du sol par l'émission de tanins et de substances allélopathiques (anti-bactériennes). Cela constitue une barrière à la germination des graines d'espèces végétales indigènes, induit un ralentissement de la décomposition de la matière organique, une acidification du sol et une augmentation de la concentration en azote et en carbone.
 
 De plus, les fleurs des griffes de sorcières attirent certains pollinisateurs, qui délaissent certaines plantes indigènes comme le lotier faux-cytise (*Lotus cytisoides*) par exemple. Les *Carpobrotus* ont à la fois des impacts négatifs sur la richesse moyenne des espèces et sur l'abondance des populations de coléoptères, d'hyménoptères (formicidés) et d'hétéroptères (Braschi, 2021).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique connu actuellement.
-**Aspects positifs** : **Local : **En région PACA et Occitanie : c'est une espèce plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson, 2010).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique connu actuellement.
+**Aspects positifs** : **Local:** En région PACA et Occitanie : c'est une espèce plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson, 2010).
 
-**D'après la bibliographie : **Les fruits sont riches en eau et en énergie et peuvent être consommés par les petits mammifères. Cette plante permet aussi d'offrir un gite à quelques espèces (reptiles par exemple).
+**D'après la bibliographie:** Les fruits sont riches en eau et en énergie et peuvent être consommés par les petits mammifères. Cette plante permet aussi d'offrir un gite à quelques espèces (reptiles par exemple).
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce.
@@ -101,9 +101,9 @@ Des techniques de feux contrôlés montant à des températures supérieures à 
 - **Vila M., Tessier M., Suehs C.M., Brundu G., Carta L., Galanidis A., Lambdon P., Manca M., Médail F., Moragues E., Traveset A., Troumbis A.Y. & Hulme P., 2006.** Local and regional assessments of the impacts of plant invaders on vegetation structure and soil properties of Mediterranean islands. Journal of Biogeography, 33: 853-861.
 - **Weber E., 2003.** Invasive plant species of the world – a reference guided to environmental weeds. CABI Publishing. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Carpobrotus acinaciformis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Carpobrotus acinaciformis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, MR, PS, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=89211)
 
@@ -125,3 +125,7 @@ Des techniques de feux contrôlés montant à des températures supérieures à 
 * **Salinité** : 3
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Abryanthemum acinaciforme (L.) Rothm., 1941 (cd_nom 79368)
+- Mesembryanthemum acinaciforme L., 1753 (cd_nom 108384)

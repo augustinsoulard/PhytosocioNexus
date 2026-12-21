@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-**Syn**. : Ass. à Sclerochloa et Coronopus ruelli Braun-Blanq. 1931 ; Sclerochloetum durae Braun-Blanq. 1931.
 
 **Description :** Végétation annuelle rase généralement assez ouverte, formant des pelouses sur de faibles surfaces, marquées par les touffes de Lepidium squamatum.
 
@@ -26,8 +25,6 @@ Le « groupement caractérisé par Coronopus procumbens » donné en Crau par Mo
 
 ## D'après Braun-Blanquet (1952)
 
-**Syn**. : Polygonetum avicularis Gams 1927 pro parte ; Ass. à Sclerochloa dura et Coronopus procumbens Br.-Bl. 1931
-
 **Espèces indicatrices** : [[Sclerochloa dura]] (V), [[Lolium perenne]] (V), [[Lepidium coronopus]] (III).
 
 **Écologie** : chemins peu fréquentés, parfois inondés, de la plaine littorale ; supporte bien le piétinement et l'inondation temporaire. L'aspect varie beaucoup au cours du développement annuel ; en été, on la distingue très difficilement de l'Hordeetum. Se rapproche par certains caractères du Lolieto-Plantaginetum de l'Europe moyenne et occidentale, qui apparaît aux limites nord de la Région méditerranéenne.
@@ -37,3 +34,9 @@ Le « groupement caractérisé par Coronopus procumbens » donné en Crau par Mo
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Coronopodo%20procumbentis-Sclerochloetum%20durae.png)
+
+## Synonymes
+- Ass. à Sclerochloa et Coronopus ruelli Braun-Blanq. 1931
+- Sclerochloetum durae Braun-Blanq. 1931
+- Polygonetum avicularis Gams 1927 pro parte (d'après Braun-Blanquet (1952))
+- Ass. à Sclerochloa dura et Coronopus procumbens Br.-Bl. 1931 (d'après Braun-Blanquet (1952))

@@ -39,3 +39,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera rediviva (L.) E.H.L.Krause, 1902 (cd_nom 93403)
+- Draba odorata Bergeret, 1786 (cd_nom 95344)
+- Lunaria alpina J.P.Bergeret, 1786 (cd_nom 106753)
+- Lunaria lanceolata Stokes, 1812 (cd_nom 106757)
+- Lunaria odorata Lam., 1779 (cd_nom 106758)
+- Lunaria perennis C.C.Gmel., 1808 (cd_nom 106760)
+- Lunaria rediviva var. alpina (J.P.Bergeret) DC., 1821 (cd_nom 148441)
+- Lunaria rediviva var. purpurea DC., 1821 (cd_nom 148442)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Juniperetum oxycedro-phoeniceae oxycedretosum Molin. 1958 (Le massif de la Sainte-Baume. Considération d'ensemble d'après la nouvelle carte de 1/20.000eme. Bull. Mus. Hist. Nat. Marseille 18 : 45-104.) 
 
 Physionomie : Végétation sous-arbustive plus ou moins dense, haute de 1-2 m, dominée par [[Juniperus oxycedrus subsp. oxycedrus]] (junipéraie) et [[Rosmarinus officinalis]], parfois coiffée d’une strate arbustive de jeunes [[Pinus halepensis]]. La strate herbacée est peu recouvrante, riche en espèces de l’[[Helianthemo italici-Aphyllanthion monspeliensis]]. 
 
@@ -22,3 +21,5 @@ Chorologie BdR (13) : Plaines et vallons de la partie orientale du département 
 
 Précision dynamique : Evolution vers la chênaie mixte mésoméditerranéenne ([[Lathyro latifolii-Quercetum pubescentis]] Loisel 1976). 
 
+## Synonymes
+- Juniperetum oxycedro-phoeniceae oxycedretosum Molin. 1958 (Le massif de la Sainte-Baume. Considération d'ensemble d'après la nouvelle carte de 1/20.000eme. Bull. Mus. Hist. Nat. Marseille 18 : 45-104.)

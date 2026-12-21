@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Carex allorgei Sennen, 1931 (cd_nom 88327)
+- Carex alpestris All., 1785 (cd_nom 88329)
+- Carex alpestris Clairv., 1811 (cd_nom 88330)
+- Carex diversiflora Host, 1801 (cd_nom 88481)
+- Carex gynobasis Vill. ex Chaix, 1785 (cd_nom 88556)
+- Carex gynobasis Vill., 1787 (cd_nom 88557)
+- Carex halleriana subsp. halleriana Asso, 1779 (cd_nom 132735)
+- Carex halleriana var. lerinensis Christ, 1885 (cd_nom 145192)
+- Carex ptychocarpa Link, 1799 (cd_nom 88798)
+- Carex rhizantha J.F.Gmel., 1791 (cd_nom 88828)
+- Carex tenuifolia Poir., 1789 (cd_nom 88911)
+- Olotrema gynobasis (Vill. ex Chaix) Raf., 1840 (cd_nom 110057)

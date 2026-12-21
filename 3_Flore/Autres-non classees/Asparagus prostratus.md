@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Asparagus altilis subsp. prostratus (Dumort.) K.Richt., 1890 (cd_nom 131754)
+- Asparagus officinalis proles prostratus (Dumort.) Rouy, 1910 (cd_nom 152783)
+- Asparagus officinalis subsp. prostratus (Dumort.) Corb., 1894 (cd_nom 131757)
+- Asparagus officinalis var. prostratus (Dumort.) Asch. & Graebn., 1905 (cd_nom 143931)
+- Asparagus officinalis var. prostratus (Dumort.) Nyman, 1882 (cd_nom 1048743)

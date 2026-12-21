@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Anchusa lutea (Desr.) M.Bieb., 1808 (cd_nom 161480)
+- Lycopsis lutea Desr., 1792 (cd_nom 621256)

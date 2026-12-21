@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hyacinthus amoenus (L.) E.H.L.Krause, 1906 (cd_nom 103061)
+- Othocallis amoena (L.) Salisb., 1866 (cd_nom 161777)
+- Scilla amoena L., 1753 (cd_nom 121602)

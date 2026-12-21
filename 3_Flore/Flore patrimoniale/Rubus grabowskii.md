@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus grabowskii subsp. grabowskii Weihe ex Günther, Schummel, Wimm. & Grab., 1827 (cd_nom 1039033)
+- Rubus thyrsanthus Focke, 1877 (cd_nom 119361)
+- Rubus thyrsiflorus subsp. thyrsanthus (Focke) Boulay, 1900 (cd_nom 140298)
+- Rubus thyrsoideus Wimm., 1832 (cd_nom 966524)
+- Rubus thyrsoideus subsp. thyrsanthus (Focke) Tourlet, 1908 (cd_nom 140302)

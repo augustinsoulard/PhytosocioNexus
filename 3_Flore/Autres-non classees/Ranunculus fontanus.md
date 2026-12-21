@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Ranunculus ophioglossifolius subsp. fontanus (C.Presl) Hayek, 1924 (cd_nom 139758)
+- Ranunculus ophioglossifolius var. fontanus (C.Presl) Rouy & Foucaud, 1893 (cd_nom 150498)

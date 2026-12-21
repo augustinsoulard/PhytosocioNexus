@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Daucus carota var. gummifer Syme, 1865 (cd_nom 613499)
+- Daucus communis subsp. gummifer (Syme) Rouy & E.G.Camus, 1901 (cd_nom 133748)
+- Daucus communis var. confusus Rouy & E.G.Camus, 1901 (cd_nom 146045)
+- Daucus communis var. dentatus (Bertol.) Rouy & E.G.Camus, 1901 (cd_nom 146046)
+- Daucus communis var. intermedius Corb., 1894 (cd_nom 146048)
+- Daucus communis var. witheringianus Rouy & E.G.Camus, 1901 (cd_nom 146056)
+- Daucus dentatus Bertol., 1837 (cd_nom 161202)
+- Daucus gummifer Lam., 1785 (cd_nom 94519)
+- Daucus maritimus With., 1796 (cd_nom 94533)

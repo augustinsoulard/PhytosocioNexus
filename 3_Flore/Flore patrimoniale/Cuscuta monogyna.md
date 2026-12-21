@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cuscuta astyla Engelm., 1846 (cd_nom 93604)
+- Cuscuta monogyna subsp. monogyna Vahl, 1791 (cd_nom 133571)
+- Monogynella monogyna (Vahl) Hadač & Chrtek, 1970 (cd_nom 108763)
+- Monogynella vahliana Des Moul., 1853 (cd_nom 108764)

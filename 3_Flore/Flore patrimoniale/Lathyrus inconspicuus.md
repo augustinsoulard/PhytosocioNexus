@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Graphiosa inconspicua (L.) Alef., 1861 (cd_nom 100574)
+- Lathyrus axillaris Lam., 1788 (cd_nom 105167)
+- Lathyrus erectus Lag., 1816 (cd_nom 105187)
+- Lathyrus hispidulus Boiss., 1846 (cd_nom 105203)
+- Lathyrus micranthus Gérard ex Loisel., 1809 (cd_nom 105224)
+- Lathyrus parviflorus Roth, 1797 (cd_nom 105242)
+- Lathyrus stans Vis., 1829 (cd_nom 105263)
+- Nissolia parviflora Moench, 1802 (cd_nom 109659)
+- Orobus hispidulus Alef., 1861 (cd_nom 111734)
+- Orobus inconspicuus (L.) A.Braun, 1853 (cd_nom 111735)

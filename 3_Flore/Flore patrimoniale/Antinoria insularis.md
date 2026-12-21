@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aira insularis (Parl.) Boiss., 1884 (cd_nom 80884)
+- Airopsis insularis (Parl.) Nyman, 1855 (cd_nom 80951)
+- Antinoria agrostidea var. insularis (Parl.) Maire & Weiller, 1929 (cd_nom 143656)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aralia japonica Thunb., 1784 (cd_nom 83464)
+- Echinopanax japonicus (Thunb.) Kuntze, 1891 (cd_nom 95696)

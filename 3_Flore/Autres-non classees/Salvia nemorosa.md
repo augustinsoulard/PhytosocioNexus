@@ -20,3 +20,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Salvia sylvestris auct. non L., 1753 (cd_nom 120694)
+- Salvia sylvestris var. nemorosa (L.) Nyman, 1881 (cd_nom 1027985)
+- Sclarea nemorosa (L.) Mill., 1768 (cd_nom 1030571)
+- Sclarea punctata Moench, 1794 (cd_nom 121818)

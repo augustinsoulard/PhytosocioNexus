@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dianthus x saxatilis subsp. varians (Rouy & Foucaud) Bernal, Laínz & Muñoz Garm., 1988 (cd_nom 133893)

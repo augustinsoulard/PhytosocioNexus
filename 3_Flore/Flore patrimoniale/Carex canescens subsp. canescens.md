@@ -32,3 +32,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex canescens var. canescens L. (cd_nom 773325)
+- Carex canescens var. robustina Macoun, 1890 (cd_nom 772572)
+- Carex canescens var. robustior Blytt ex Andersson, 1849 (cd_nom 772573)
+- Carex subloliacea (Laest.) E.P.Bicknell, 1908 (cd_nom 771600)

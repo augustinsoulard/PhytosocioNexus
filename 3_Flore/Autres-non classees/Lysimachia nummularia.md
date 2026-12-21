@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Ephemerum nummularia (L.) Schur, 1866 (cd_nom 96118)
+- Lysimachia nummularia var. festiva E.Fourn. ex Belèze, 1905 (cd_nom 148470)
+- Lysimachia repens Stokes, 1812 (cd_nom 107079)
+- Lysimachia rotundifolia F.W.Schmidt, 1793 (cd_nom 107080)
+- Lysimachia suaveolens Schönh. ex Garcke, 1858 (cd_nom 107084)
+- Lysimachia zawadskii Wiesner, 1854 (cd_nom 107092)
+- Naumburgia prostrata Opiz (cd_nom 109457)
+- Nummularia centimorbia Fourr., 1869 (cd_nom 109726)
+- Nummularia officinalis Erndt (cd_nom 109727)
+- Nummularia prostrata Opiz, 1852 (cd_nom 109728)

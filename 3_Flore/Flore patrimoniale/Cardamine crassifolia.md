@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 7
+
+## Synonymes
+- Cardamine mariae Sennen, 1926 (cd_nom 87941)
+- Cardamine nuriae Sennen, 1917 (cd_nom 87952)
+- Cardamine pratensis subsp. crassifolia (Pourr.) P.Fourn., 1936 (cd_nom 132560)
+- Cardamine pratensis subsp. nuriae (Sennen) Sennen, 1929 (cd_nom 132564)

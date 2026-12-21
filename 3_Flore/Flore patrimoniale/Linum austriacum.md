@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Linum alpinum subsp. austriacum (L.) Bonnier & Layens, 1894 (cd_nom 137358)
+- Linum austriacum subsp. austriacum L., 1753 (cd_nom 137364)
+- Linum austriacum subsp. squamulosum (Rudolphi ex Willd.) Velen., 1891 (cd_nom 137367)
+- Linum austriacum var. austriacum L., 1753 (cd_nom 148248)
+- Linum perenne subsp. austriacum (L.) O.Bolòs & Vigo, 1974 (cd_nom 137378)
+- Linum squamulosum Rudolphi ex Willd., 1809 (cd_nom 619868)
+- Linum trinervium Freyn, 1876 (cd_nom 106348)

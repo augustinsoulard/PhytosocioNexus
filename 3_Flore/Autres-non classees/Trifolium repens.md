@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amoria repens (L.) C.Presl, 1831 (cd_nom 82158)
+- Trifolium album Lam., 1779 (cd_nom 127213)
+- Trifolium humifusum Latourr., 1785 (cd_nom 127335)
+- Trifolium limonium Phil., 1856 (cd_nom 127365)
+- Trifolium nothum Steven, 1856 (cd_nom 127407)
+- Trifolium repens subsp. repens L., 1753 (cd_nom 141902)
+- Trifolium stipitatum Clos, 1847 (cd_nom 127492)
+- Trifolium transsilvanicum Schur, 1866 (cd_nom 127507)

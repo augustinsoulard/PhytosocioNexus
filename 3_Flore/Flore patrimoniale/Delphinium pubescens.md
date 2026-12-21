@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Consolida loscosii (Costa) Holub, 1960 (cd_nom 92266)
+- Consolida pubescens (DC.) Soó, 1922 (cd_nom 92269)
+- Consolida pubescens var. loscosii (Costa) P.W.Ball & Heywood, 1962 (cd_nom 1079505)
+- Delphinium consolida subsp. pubescens (DC.) Nyman, 1878 (cd_nom 133762)
+- Delphinium loscosii Costa, 1873 (cd_nom 94589)
+- Delphinium pubescens proles loscosii (Costa) Rouy & Foucaud, 1893 (cd_nom 153060)
+- Delphinium pubescens subsp. loscosii (Costa) Graebn. & P.Graebn., 1929 (cd_nom 133785)
+- Delphinium pubescens subsp. loscosii (Costa) P. Fourn., 1936 (cd_nom 619155)

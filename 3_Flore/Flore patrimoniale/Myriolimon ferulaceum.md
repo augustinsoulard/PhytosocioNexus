@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium ferulaceum (L.) Chaz., 1790 (cd_nom 106072)
+- Statice ferulacea L., 1762 (cd_nom 124890)
+- Statice setigera Bubani, 1897 (cd_nom 124931)
+- Taxanthema ferulacea (L.) Sweet, 1826 (cd_nom 125805)

@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Acacia lophantha Willd., 1806 (cd_nom 79699)
+- Albizia distachya J.F.Macbr., 1919 (cd_nom 81011)
+- Albizia lophantha (Willd.) Benth., 1844 (cd_nom 81014)
+- Mimosa distachya Vent., 1801 (cd_nom 108569)

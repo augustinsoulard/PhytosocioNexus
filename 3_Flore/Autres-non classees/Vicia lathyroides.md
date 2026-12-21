@@ -35,3 +35,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ervum soloniense L., 1756 (cd_nom 97120)
+- Vicia arenivaga Lamotte, 1877 (cd_nom 129114)
+- Vicia lathyroides proles olbiensis (Reut.) Rouy, 1899 (cd_nom 154202)
+- Vicia lathyroides subsp. arenivaga (Lamotte) Nyman, 1878 (cd_nom 142206)
+- Vicia lathyroides subsp. olbiensis (Reut.) Bujor., 1929 (cd_nom 142207)
+- Vicia lathyroides var. lathyroides L., 1753 (cd_nom 152450)
+- Vicia lathyroides var. olbiensis (Reut.) P.Fourn., 1937 (cd_nom 152451)
+- Vicia minima Dulac, 1867 (cd_nom 129237)
+- Vicia minima Gilib., 1782 (cd_nom 129238)
+- Vicia olbiensis Reut., 1866 (cd_nom 129259)
+- Wiggersia lathyroides (L.) G.Gaertn., B.Mey. & Scherb., 1801 (cd_nom 130092)
+- Wiggersia minima Alef., 1861 (cd_nom 130094)

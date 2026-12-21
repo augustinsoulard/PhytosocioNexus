@@ -22,3 +22,14 @@ date_maj: "2026-11-26"
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Festuca bastardii Kerguélen & Plonka, 1988 (cd_nom 98097)
+- Festuca duriuscula var. cinerea Lej., 1825 (cd_nom 146702)
+- Festuca duriuscula var. lemanii (Bastard) Doumenjou, 1847 (cd_nom 146721)
+- Festuca guestfalica subsp. kerguelenii Boeuf & Portal, 2022 (cd_nom 1017958)
+- Festuca guestfalica var. kerguelenii Boeuf & Portal, 2022 (cd_nom 1051600)
+- Festuca ovina var. lemanii (Bastard) Nyman, 1882 (cd_nom 146887)
+- Festuca pictaviensis Gand., 1891 (cd_nom 98443)
+- Festuca rubra var. lemanii (Bastard) Chevall., 1827 (cd_nom 146980)
+- Festuca trachyphylla auct. non (Hack.) Krajina, 1930, sensu A.Huon, 1970 (cd_nom 98583)

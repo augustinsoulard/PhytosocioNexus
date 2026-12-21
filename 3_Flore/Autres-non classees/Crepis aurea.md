@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Apargia aurea (L.) F.W.Schmidt, 1795 (cd_nom 83106)
+- Aracium aureum (L.) D.Dietr., 1847 (cd_nom 83455)
+- Berinia aurea (L.) Sch.Bip., 1866 (cd_nom 993904)
+- Brachyderea aurea (L.) Sch.Bip., 1866 (cd_nom 86241)
+- Calliopea aurea (L.) D.Don, 1829 (cd_nom 87455)
+- Crepis kitaibelii Froel., 1838 (cd_nom 93070)
+- Geracium aureum (L.) Rchb., 1831 (cd_nom 100000)
+- Hieracioides aureum (L.) Kuntze, 1891 (cd_nom 101551)
+- Hieracium aureum (L.) Scop., 1772 (cd_nom 101671)
+- Leontodon aureus L., 1759 (cd_nom 105479)

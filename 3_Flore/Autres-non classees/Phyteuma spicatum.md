@@ -35,3 +35,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Phyteuma alpestre (Godr.) Prain, 1913 (cd_nom 113354)
+- Phyteuma ambigens (Rouy) Château, 1911 (cd_nom 113355)
+- Phyteuma spicatum proles alpestre (Godr.) Rouy, 1908 (cd_nom 153629)
+- Phyteuma spicatum subsp. alpestre (Godr.) Kerguélen, 1993 (cd_nom 138772)
+- Phyteuma spicatum subsp. ambigens Rouy, 1908 (cd_nom 138773)
+- Phyteuma spicatum subsp. coeruleum Rich. Schulz, 1904 (cd_nom 138775)
+- Phyteuma spicatum subsp. occidentale Rich.Schulz, 1904 (cd_nom 138778)
+- Phyteuma spicatum subsp. spicatum L., 1753 (cd_nom 138779)
+- Phyteuma spicatum var. alpestre Godr., 1843 (cd_nom 149452)
+- Phyteuma spicatum var. caeruleum Gremli, 1881 (cd_nom 149453)
+- Phyteuma spicatum var. caeruleum Godr., 1853 (cd_nom 620144)
+- Phyteuma spicatum var. ochroleucum Rich.Schulz, 1904 (cd_nom 149454)
+- Rapunculus spicatus (L.) Mill., 1768 (cd_nom 117404)

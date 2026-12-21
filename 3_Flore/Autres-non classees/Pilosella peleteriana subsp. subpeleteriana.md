@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium peleterianum subsp. subpeleterianum Nägeli & Peter, 1885 (cd_nom 136093)

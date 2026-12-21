@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga x inclinata A.Kern., 1870 (cd_nom 1009793)
+- Saxifraga x laggeri Foucaud, 1901 (cd_nom 121251)
+- Saxifraga x regelii A.Kern., 1863 (cd_nom 121281)

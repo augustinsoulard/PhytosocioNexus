@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Z
+
+## Synonymes
+- Tulipa didieri subsp. billietiana (Jord.) Nyman, 1890 (cd_nom 141995)
+- Tulipa praecox var. billietiana (Jord.) R.C.V.Douin, 1929 (cd_nom 152284)

@@ -39,3 +39,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 9
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Alga marina (L.) Lam., 1779 (cd_nom 81246)
+- Zostera latifolia (Morong) Morong, 1893 (cd_nom 130672)
+- Zostera marina var. angustifolia Hornem., 1816 (cd_nom 695871)
+- Zostera marina var. latifolia Morong, 1886 (cd_nom 621063)
+- Zostera maritima Gaertn., 1788 (cd_nom 130674)
+- Zostera oceanica Weber, 1780 (cd_nom 130682)
+- Zostera oregona S.Watson, 1891 (cd_nom 130683)
+- Zostera pacifica S.Watson, 1891 (cd_nom 130684)
+- Zostera trinervis Stokes, 1812 (cd_nom 130688)

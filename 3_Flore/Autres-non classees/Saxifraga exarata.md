@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Evaiezoa exarata (Vill.) Raf., 1837 (cd_nom 97879)
+- Saxifraga exarata subsp. exarata Vill., 1779 (cd_nom 140624)
+- Saxifraga exarata subsp. leucantha (E.Thomas ex Sternb.) Braun-Blanq. (cd_nom 140627)
+- Saxifraga exarata var. nervosa Engl., 1872 (cd_nom 151224)
+- Saxifraga leucantha E.Thomas ex Sternb., 1831 (cd_nom 620608)
+- Saxifraga nervosa Lapeyr., 1801 (cd_nom 121126)
+- Saxifraga nervosa subsp. exarata (Vill.) Bonnier & Layens, 1894 (cd_nom 140662)
+- Saxifraga palmata Clairv., 1811 (cd_nom 121135)

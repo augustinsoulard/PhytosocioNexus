@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gymnadenia conopsea proles densiflora (Wahlenb.) Rouy, 1912 (cd_nom 153267)
+- Gymnadenia conopsea subsp. densiflora (Wahlenb.) K.Richt., 1890 (cd_nom 135133)
+- Gymnadenia conopsea var. densiflora (Wahlenb.) Lindl., 1835 (cd_nom 619560)
+- Gymnadenia conopsea var. densiflora (Wahlenb.) Hartm., 1820 (cd_nom 719337)
+- Orchis conopsea var. densiflora Wahlenb., 1806 (cd_nom 110841)

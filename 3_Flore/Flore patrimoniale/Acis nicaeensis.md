@@ -42,3 +42,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Leucojum hiemale auct. non DC., 1815 (cd_nom 105834)
+- Leucojum nicaeense Ardoino, 1867 (cd_nom 105836)
+- Ruminia nicaeensis Jord. & Fourr., 1866 (cd_nom 119684)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Myrtillus nigra Gilib., 1782 (cd_nom 109175)
+- Myrtillus sylvatica Drejer, 1838 (cd_nom 109176)
+- Vaccinium angulosum Dulac, 1867 (cd_nom 128338)
+- Vaccinium montanum Salisb., 1796 (cd_nom 128344)
+- Vaccinium myrtillus var. anomalum Rouy, 1908 (cd_nom 152324)
+- Vaccinium myrtillus var. leucocarpum Hausm., 1852 (cd_nom 152325)
+- Vitis-idaea myrtillus (L.) Moench, 1794 (cd_nom 129945)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Odontites lanceolatus subsp. provincialis Bolliger, 1989 (cd_nom 160917)
+- Odontites provincialis (Bolliger) Landolt, 2010 (cd_nom 621328)

@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium aspericaule Jord. ex Boreau, 1857 (cd_nom 611277)
+- Hieracium maranzae subsp. valdescabrum (Zahn) Greuter, 2008 (cd_nom 719257)
+- Hieracium racemosum auct. non Waldst. & Kit. ex Willd., 1803 p.p. (cd_nom 937981)
+- Hieracium sabaudum subsp. fruticetorum (Jord. ex Boreau) Zahn, 1923 (cd_nom 136343)
+- Hieracium sabaudum subsp. scabiosum Sudre, 1900 (cd_nom 136356)
+- Hieracium scabiosum (Sudre) Sudre, 1902 (cd_nom 102507)
+- Hieracium subsalignum Jord. ex Martrin-Donos, 1864 (cd_nom 102609)

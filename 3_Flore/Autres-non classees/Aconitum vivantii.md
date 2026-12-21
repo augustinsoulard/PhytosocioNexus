@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aconitum variegatum subsp. pyrenaicum Vivant & Delay, 1981 (cd_nom 130803)

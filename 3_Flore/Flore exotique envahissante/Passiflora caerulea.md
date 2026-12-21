@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** ***J*** ***A*** ***S*** ***O*** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La passiflore bleue peut envahir des milieux naturels ou semi-naturels et empêcher le développement d'espèces indigènes (l'émergence ou la survie des plantules), ce qui est problématique dans le cas d'espèces rares et menacées.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est connu actuellement.
-**Aspects positifs** : **D'après la bibliographie : **La passiflore bleue est une plante ornementale appréciée (liane décorative). Son fruit est comestible mais a peu de valeur gustative. Elle peut servir de porte-greffe pour d'autres espèces dont le fruit est plus apprécié (par exemple, le fruit de la passion ou grenadille *Passiflora edulis*). De plus, elle est utilisée comme plante médicinale.
+**Impacts écologiques** : **D'après la bibliographie:** La passiflore bleue peut envahir des milieux naturels ou semi-naturels et empêcher le développement d'espèces indigènes (l'émergence ou la survie des plantules), ce qui est problématique dans le cas d'espèces rares et menacées.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** La passiflore bleue est une plante ornementale appréciée (liane décorative). Son fruit est comestible mais a peu de valeur gustative. Elle peut servir de porte-greffe pour d'autres espèces dont le fruit est plus apprécié (par exemple, le fruit de la passion ou grenadille *Passiflora edulis*). De plus, elle est utilisée comme plante médicinale.
 
 **Gestion** :
 - **Prévention** : Éviter de planter la passiflore bleue en milieux naturels et semi-naturels.
@@ -64,9 +64,9 @@ Ne pas entreprendre une action sans suivi régulier.
 - **Invasives South Africa, 2019**. Blue passionflower *Passiflora caerulea *[en ligne] Invasive Species South Africa. Disponible sur : http://www.invasives.org.za/legislation/item/296-blue-passion-flower-passiflora-caerulea (page consultée le 12/02/2019)
 - **Popay I., 2019.** *Passiflora caerulea* (blue passionflower) [en ligne]. Centre for Agriculture and Biosciences International, CABI. Disponible sur : https://www.cabi.org/isc/datasheet/116172 (page consultée le 06/05/2021)
 
-**Citation recommandée** : **CBNMed, 2021.** Passiflora caerulea [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MLB, MH, KD, CC,CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Passiflora caerulea* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=112536)
 

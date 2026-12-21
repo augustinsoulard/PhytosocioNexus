@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium x acidulum Borbás, 1879 (cd_nom 96290)
+- Epilobium x ternatum Čelak. (cd_nom 96417)

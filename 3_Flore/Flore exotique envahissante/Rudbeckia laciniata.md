@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J ***J*** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Les peuplements denses formés par la rudbeckie laciniée participent à la réduction de la biodiversité locale par compétition avec les espèces végétales indigènes (la vigueur de son développement rhizomateux et l'importance de ses parties aériennes conduisent rapidement à la formation de peuplements monospécifiques). Elle s'oppose à la dynamique naturelle de la colonisation de ligneux des friches herbacées dans les zones alluviales.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Toxique, son ingestion peut être fatale pour certains animaux : *Rudbeckia laciniata* a en effet déjà causé des empoisonnements chez les porcs, les moutons et les chevaux aux États-Unis (Couplan, 1990 *in* Vuillemenot, 2022).
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est mellifère et certaines variétés ("Goldquelle"par exemple) sont commercialisées.
+**Impacts écologiques** : **D'après la bibliographie:** Les peuplements denses formés par la rudbeckie laciniée participent à la réduction de la biodiversité locale par compétition avec les espèces végétales indigènes (la vigueur de son développement rhizomateux et l'importance de ses parties aériennes conduisent rapidement à la formation de peuplements monospécifiques). Elle s'oppose à la dynamique naturelle de la colonisation de ligneux des friches herbacées dans les zones alluviales.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Toxique, son ingestion peut être fatale pour certains animaux : *Rudbeckia laciniata* a en effet déjà causé des empoisonnements chez les porcs, les moutons et les chevaux aux États-Unis (Couplan, 1990 *in* Vuillemenot, 2022).
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est mellifère et certaines variétés ("Goldquelle"par exemple) sont commercialisées.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** cette espèce en milieux naturels et semi-naturels ou d'accepter de recevoir de la terre dont on ignore la provenance (ne pas utiliser de la terre contaminée). Les graines de rudbeckie laciniée ne germant que dans des sites ouverts et perturbés, le meilleur moyen de prévenir leur développement est de **garder un couvert végétal dense**.
@@ -73,9 +73,9 @@ sources:
 - **Vuillemenot M., 2011**. Plan de lutte contre les espèces végétales invasives du marais de Saône (25) : Bilan des expérimentations des méthodes de contrôle 2006-2010 sur *Symphyotrichum x salignum* et *Rudbeckia laciniata* et perspectives d’actions. Conservatoire botanique national de Franche-Comté / Syndicat mixte du marais de Saône, 68 p. + annexes
 - **Vuillemenot M., 2022**. État des lieux des espèces végétales exotiques envahissantes ou potentiellement envahissantes problématiques pour la santé humaine en Franche-Comté (hors ambroisies) [en ligne]. Conservatoire botanique national de Franche-Comté – Observatoire régional de invertébrés, 27 p. + annexes. Disponible sur : http://cbnfc-ori.org/sites/cbnfc-ori.org/files/documentaton/files/471_rapport_eee_enjeu_sanitaire_2022_web_0.pdf (page consultée le 13/09/2022)
 
-**Citation recommandée** : **CBNMed, 2021**. ***Rudbeckia laciniata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Rudbeckia laciniata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=119407)
 
@@ -96,3 +96,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Rudbeckia digitata Mill., 1768 (cd_nom 119402)
+- Rudbeckia quinata Mill., 1768 (cd_nom 119411)

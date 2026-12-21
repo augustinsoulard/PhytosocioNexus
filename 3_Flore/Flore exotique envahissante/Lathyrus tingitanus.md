@@ -51,3 +51,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus coruscans Emb. & Maire, 1929 (cd_nom 105181)
+- Lathyrus pulcher Salisb., 1796 (cd_nom 105250)
+- Navidura tingitana (L.) Alef., 1861 (cd_nom 109463)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Molium roseum (L.) Fourr., 1869 (cd_nom 108730)
+- Nectaroscordum roseum (L.) Galasso & Banfi, 2011 (cd_nom 1041078)

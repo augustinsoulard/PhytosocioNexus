@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Geranium nodosum subsp. striatum Bonnier, 1912 (cd_nom 135060)
+- Geranium striatum L., 1759 (cd_nom 100155)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula florida Salisb., 1796 (cd_nom 87645)
+- Marianthemum medium (L.) Schur, 1853 (cd_nom 107367)
+- Medium grandiflorum Spach, 1838 (cd_nom 107772)
+- Rapuntia medium (L.) Chevall., 1827 (cd_nom 117407)
+- Sikorea hortensis Opiz, 1852 (cd_nom 123364)

@@ -38,3 +38,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Agerella acinifolia (L.) Fourr., 1869 (cd_nom 80393)
+- Cardia orbicularis Dulac, 1867 (cd_nom 88031)
+- Veronica coniosperma Wallr., 1840 (cd_nom 128838)
+- Veronica perpusilla Boiss., 1846 (cd_nom 128955)

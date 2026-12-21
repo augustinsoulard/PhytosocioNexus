@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Narcissus juncifolius auct. non Salisb., 1796 (cd_nom 109264)
+- Narcissus pallens Freyn ex Willk., 1893 (cd_nom 109284)
+- Narcissus parvulus Sweet, 1830 (cd_nom 109289)
+- Narcissus requienii M.Roem., 1847 (cd_nom 109303)
+- Queltia pusilla Herb., 1837 (cd_nom 116636)

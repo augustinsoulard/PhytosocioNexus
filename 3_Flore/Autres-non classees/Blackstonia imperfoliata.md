@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Blackstonia perfoliata subsp. imperfoliata (L.f.) Franco & Rocha Afonso, 1971 (cd_nom 132167)
+- Chlora dubia Lam., 1793 (cd_nom 90901)
+- Chlora imperfoliata L.f., 1782 (cd_nom 90903)
+- Chlora lanceolata W.D.J.Koch & Ziz, 1814 (cd_nom 618880)
+- Chlora sessilifolia Desv., 1807 (cd_nom 90907)
+- Disinstylis italica Raf., 1837 (cd_nom 95166)
+- Seguiera imperfoliata (L.f.) Kuntze, 1891 (cd_nom 122297)

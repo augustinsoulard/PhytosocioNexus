@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Centaurea hanryi subsp. shuttleworthii (Rouy) Kerguélen, 1993 (cd_nom 132895)
+- Centaurea paniculata subsp. shuttleworthii Rouy, 1905 (cd_nom 132976)
+- Centaurea shuttleworthii (Rouy) A.W.Hill, 1926 (cd_nom 89709)
+- Centaurea spinabadia subsp. shuttleworthii (Rouy) Dostál, 1976 (cd_nom 133012)

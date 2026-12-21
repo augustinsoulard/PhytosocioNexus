@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carex glauca Scop., 1772 (cd_nom 88538)
+- Trasus glaucus (Scop.) Gray, 1821 (cd_nom 127099)

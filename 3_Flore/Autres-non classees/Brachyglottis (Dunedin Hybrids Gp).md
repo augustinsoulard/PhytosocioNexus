@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Senecio greyi auct. non Hook.f., 1853 (cd_nom 611432)

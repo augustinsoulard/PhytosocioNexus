@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Epipactis albensis subsp. fibri (Scappat. & Robatsch) Kreutz, 2005 (cd_nom 719234)
+- Epipactis albensis var. fibri (Scappat. & Robatsch) P.Delforge, 1997 (cd_nom 719331)

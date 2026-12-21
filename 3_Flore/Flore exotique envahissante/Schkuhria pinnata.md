@@ -49,3 +49,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amblyopappus mendocinus Phil., 1870 (cd_nom 82071)
+- Pectis pinnata Lam., 1792 (cd_nom 112565)
+- Rothia pinnata (Lam.) Kuntze, 1898 (cd_nom 118884)
+- Schkuhria abrotanoides Roth, 1797 (cd_nom 121524)
+- Schkuhria advena Thell., 1912 (cd_nom 121525)
+- Schkuhria bonariensis Hook. & Arn., 1841 (cd_nom 121526)
+- Schkuhria coquimbana Phil., 1895 (cd_nom 121527)
+- Schkuhria isopappa Benth., 1845 (cd_nom 121528)
+- Schkuhria octoaristata DC., 1836 (cd_nom 121529)
+- Schkuhria pinnata (Lam.) Kuntze ex Cabrera, 1932 (cd_nom 121531)
+- Schkuhria pinnata Kuntze ex Heiser, 1945 (cd_nom 121532)

@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lolium arvense var. rigidum (Gaudin) Laterr., 1846 (cd_nom 148269)
+- Lolium humile (Rouy) Prain, 1921 (cd_nom 106484)
+- Lolium macilentum Delastre, 1842 (cd_nom 106493)
+- Lolium multiflorum var. rigidum (Gaudin) Trab., 1895 (cd_nom 148295)
+- Lolium perenne subsp. rigidum (Gaudin) Á.Löve & D.Löve, 1975 (cd_nom 137406)
+- Lolium rigidum var. strictum (C.Presl) Cufod., 1968 (cd_nom 148356)
+- Lolium strictum C.Presl, 1820 (cd_nom 106515)
+- Lolium strictum proles humile Rouy, 1913 (cd_nom 153439)
+- Lolium strictum subsp. humile (Rouy) Rouy, 1927 (cd_nom 137413)
+- Lolium strictum var. humile (Rouy) P.Fourn., 1934 (cd_nom 148362)

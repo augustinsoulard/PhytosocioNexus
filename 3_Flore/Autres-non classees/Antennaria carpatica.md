@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Antennaria lanata Chrtek & Pouzar, 1960 (cd_nom 82800)
+- Chamaezelum carpaticum (Wahlenb.) Link, 1827 (cd_nom 90545)
+- Gnaphalium alpinum Willd., 1803 (cd_nom 100435)
+- Gnaphalium carpaticum Wahlenb., 1826 (cd_nom 100448)

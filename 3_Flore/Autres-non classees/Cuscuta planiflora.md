@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cuscuta epithymum subsp. planiflora (Ten.) Rouy, 1908 (cd_nom 133567)
+- Cuscuta planiflora var. planiflora Ten., 1829 (cd_nom 133576)

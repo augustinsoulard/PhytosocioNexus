@@ -34,3 +34,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Primula acaulis subsp. vulgaris (Huds.) O.Schwarz, 1949 (cd_nom 139355)

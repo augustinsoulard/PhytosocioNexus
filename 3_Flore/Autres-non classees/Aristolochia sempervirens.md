@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Aristolochia undata Moench, 1794 (cd_nom 83797)

@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chamaeplium polyceratium (L.) Wallr., 1822 (cd_nom 90505)
+- Erysimum polyceratium (L.) Link, 1822 (cd_nom 97248)
+- Hesperis polyceratia (L.) Kuntze, 1891 (cd_nom 101468)
+- Phryne subulata Bubani, 1901 (cd_nom 113288)
+- Sisymbrium corniculatum Lam., 1779 (cd_nom 123813)

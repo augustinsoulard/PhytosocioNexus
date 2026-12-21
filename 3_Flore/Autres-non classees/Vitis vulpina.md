@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Q
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Vitis cordifolia Lam., 1794 (cd_nom 129934)

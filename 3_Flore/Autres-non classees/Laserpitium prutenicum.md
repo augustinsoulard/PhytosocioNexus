@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Lacellia prutenica (L.) Bubani, 1899 (cd_nom 104728)
+- Laserpitium prutenicum var. parviflorum Cariot & St.-Lag., 1889 (cd_nom 148056)
+- Laserpitium selinoides Crantz, 1763 (cd_nom 105089)
+- Selinum hispidum Clairv., 1811 (cd_nom 122350)

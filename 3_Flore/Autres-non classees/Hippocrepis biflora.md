@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hippocrepis monocarpa C.Presl (cd_nom 102848)
+- Hippocrepis unisiliquosa auct. non L., 1753 (cd_nom 102858)
+- Hippocrepis unisiliquosa subsp. biflora (Spreng.) O.Bolòs & Vigo, 1984 (cd_nom 154894)
+- Hippocrepis vulgaris sensu Bubani, 1899 (cd_nom 102859)

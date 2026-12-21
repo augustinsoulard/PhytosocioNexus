@@ -38,3 +38,30 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Crucifera lepidium E.H.L.Krause, 1902 (cd_nom 93378)
+- Iberis campestris (L.) Wallr., 1822 (cd_nom 103429)
+- Lasioptera campestris Andrz. ex DC., 1821 (cd_nom 161561)
+- Lepia accedens (Jord.) Fourr., 1868 (cd_nom 105568)
+- Lepia campestris (L.) Desv., 1815 (cd_nom 105569)
+- Lepia campicola (Jord.) Fourr., 1868 (cd_nom 105570)
+- Lepia errabunda (Jord.) Fourr., 1868 (cd_nom 105571)
+- Lepidium accedens Jord., 1864 (cd_nom 105593)
+- Lepidium aristatum Lapeyr., 1813 (cd_nom 105601)
+- Lepidium campestre subvar. umbrosum Clavaud (cd_nom 161562)
+- Lepidium campestre var. accedens (Jord.) Rouy & Foucaud, 1895 (cd_nom 148134)
+- Lepidium campestre var. campicola (Jord.) Rouy & Foucaud, 1895 (cd_nom 148135)
+- Lepidium campestre var. confusum Rouy & Foucaud, 1895 (cd_nom 148136)
+- Lepidium campestre var. errabundum (Jord.) Rouy & Foucaud, 1895 (cd_nom 148137)
+- Lepidium campestre var. foliosum Rouy & Foucaud, 1895 (cd_nom 148138)
+- Lepidium campestre var. simplex Rouy & Foucaud, 1895 (cd_nom 148139)
+- Lepidium campestre var. vagum (Jord.) Rouy & Foucaud, 1895 (cd_nom 148140)
+- Lepidium campicola Jord., 1864 (cd_nom 105608)
+- Lepidium denticulatum Sennen (cd_nom 105613)
+- Lepidium errabundum Jord., 1864 (cd_nom 105623)
+- Lepidium vagum Jord., 1864 (cd_nom 105686)
+- Neolepia campestris (L.) W.A.Weber, 1989 (cd_nom 771524)
+- Thlaspi campestre L., 1753 (cd_nom 126341)
+- Thlaspi hirtum Georgi, 1775 (cd_nom 126356)
+- Thlaspi vulgatum Roucel, 1803 (cd_nom 126412)

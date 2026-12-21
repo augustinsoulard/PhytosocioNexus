@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Isatis allionii P.W.Ball, 1964 (cd_nom 103802)
+- Isatis apennina Ten. ex Grande, 1913 (cd_nom 103805)
+- Isatis tinctoria var. alpina (Vill.) DC., 1805 (cd_nom 147858)
+- Isatis tinctoria var. alpina W.D.J.Koch, 1837 (cd_nom 147859)
+- Isatis villarsii Gaudin, 1829 (cd_nom 103818)

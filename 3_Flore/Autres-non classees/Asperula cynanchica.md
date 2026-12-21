@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asperula collina Salisb., 1796 (cd_nom 84304)
+- Asperula cynanchica subsp. cynanchica L., 1753 (cd_nom 131768)
+- Asperula minor Gray, 1822 (cd_nom 84314)
+- Asperula rubeola Lam., 1779 (cd_nom 84322)
+- Cynanchica pyrenaica subsp. cynanchica (L.) P.Caputo & Del Guacchio, 2020 (cd_nom 1076924)
+- Cynanchica tenuifolia Fourr., 1868 (cd_nom 93775)
+- Galium cynanchicum (L.) Scop., 1771 (cd_nom 1077006)

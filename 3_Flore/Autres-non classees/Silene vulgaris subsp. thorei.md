@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cucubalus fabarius Thore, 1803 (cd_nom 93496)
+- Oberna behen subsp. thorei (Dufour) Soják, 1986 (cd_nom 138119)
+- Oberna thorei (Dufour) Holub, 1977 (cd_nom 109782)
+- Silene crassifolia Thore, 1810 (cd_nom 161644)
+- Silene cucubalus subsp. thorei (Dufour) Rouy & Foucaud, 1896 (cd_nom 141139)
+- Silene cucubalus var. tenella Rouy & Foucaud, 1896 (cd_nom 151785)
+- Silene inflata subsp. thorei (Dufour) Bonnier & Layens, 1894 (cd_nom 141158)
+- Silene thorei Dufour, 1825 (cd_nom 123660)
+- Silene uniflora subsp. thorei (Dufour) Jalas, 1984 (cd_nom 141198)

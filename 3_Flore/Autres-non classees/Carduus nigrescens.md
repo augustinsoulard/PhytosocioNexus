@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus hamulosus var. spinigerus (Jord.) Nyman, 1879 (cd_nom 145100)
+- Carduus nigrescens subsp. spiniger (Jord.) P.Fourn., 1940 (cd_nom 132604)
+- Carduus nigrescens var. spiniger (Jord.) Cariot & St.-Lag., 1889 (cd_nom 145106)
+- Carduus spiniger Jord., 1846 (cd_nom 88202)

@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Z
+
+## Synonymes
+- Tulipa praecox subsp. didieri (Jord.) Bonnier & Layens, 1894 (cd_nom 141998)

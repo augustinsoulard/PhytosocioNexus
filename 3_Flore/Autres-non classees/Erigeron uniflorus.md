@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Aster uniflorus (L.) E.H.L.Krause, 1905 (cd_nom 84726)

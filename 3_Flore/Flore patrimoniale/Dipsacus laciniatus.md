@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dipsacus fullonum subsp. laciniatus (L.) Thell., 1912 (cd_nom 133914)
+- Dipsacus sylvestris subsp. laciniatus (L.) Berher, 1887 (cd_nom 133919)

@@ -42,10 +42,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Elle forme des peuplements denses voire impénétrables qui diminuent la diversité des espèces indigènes dans les sites envahis.
-**Impacts sanitaires** : **D'après la bibliographie : **Sa sève peut provoquer une dermatite de contact irritante formant des rougeurs et des cloques sur une à deux semaines. Les épisodes de démangeaisons peuvent se reproduire pendant un an par la suite, même sans trace visible d'éruption cutanée. L'irritation est, en partie, causée par l'oxalate de calcium qui en pénétrant à travers la peau provoque des dégâts vasculaires. Les parties séchées de la plante peuvent quant à elles être manipulées sans effet nocif. Les épines, et notamment celles à la pointe de la feuille peuvent occasionner des blessures. Elles sont souvent coupées dans les jardins ou le long des sentiers.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'espèce engendre des coûts élevés d'application des mesures de contrôle (Invasoras, 2020).
-**Aspects positifs** : **D'après la bibliographie : **Au Mexique, c'est une espèce utilisée pour contrôler l'érosion, elle est utilisée en pharmacopée traditionnelle et en cosmétique. Elle est également utilisée comme fibre végétale dans certains pays, pour l'alimentation et en tant que fourrage. De plus, elle est aussi utilisée comme combustible ou pour réaliser une boisson alcoolisée mexicaine, le mezcal (variété *maguey*).
+**Impacts écologiques** : **D'après la bibliographie:** Elle forme des peuplements denses voire impénétrables qui diminuent la diversité des espèces indigènes dans les sites envahis.
+**Impacts sanitaires** : **D'après la bibliographie:** Sa sève peut provoquer une dermatite de contact irritante formant des rougeurs et des cloques sur une à deux semaines. Les épisodes de démangeaisons peuvent se reproduire pendant un an par la suite, même sans trace visible d'éruption cutanée. L'irritation est, en partie, causée par l'oxalate de calcium qui en pénétrant à travers la peau provoque des dégâts vasculaires. Les parties séchées de la plante peuvent quant à elles être manipulées sans effet nocif. Les épines, et notamment celles à la pointe de la feuille peuvent occasionner des blessures. Elles sont souvent coupées dans les jardins ou le long des sentiers.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'espèce engendre des coûts élevés d'application des mesures de contrôle (Invasoras, 2020).
+**Aspects positifs** : **D'après la bibliographie:** Au Mexique, c'est une espèce utilisée pour contrôler l'érosion, elle est utilisée en pharmacopée traditionnelle et en cosmétique. Elle est également utilisée comme fibre végétale dans certains pays, pour l'alimentation et en tant que fourrage. De plus, elle est aussi utilisée comme combustible ou pour réaliser une boisson alcoolisée mexicaine, le mezcal (variété *maguey*).
 
 **Gestion** :
 - **Prévention** : Éviter sa plantation.
@@ -77,9 +77,9 @@ Si le mât est recouvert de fruits, tenter de les récupérer au maximum (dans u
 - **Silva V., Figueiredo E. & Smith G. F., 2015.** Alien succulents naturalised and cultivated on the central west coast of Portugal. Bradleya 33: 58-81.
 - **Solichon J. M., 2013.** Le genre *Agave* L. Cactus & Succulentes 5(2): 58-66.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Agave americana* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Agave americana* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : LF, PS, MH, KD, CC
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=80383)
 
@@ -101,3 +101,8 @@ Si le mât est recouvert de fruits, tenter de les récupérer au maximum (dans u
 * **Salinité** : 1
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Agave communis Gaterau, 1789 (cd_nom 80384)
+- Agave ramosa Moench, 1794 (cd_nom 80385)
+- Agave spectabilis Salisb., 1796 (cd_nom 80386)

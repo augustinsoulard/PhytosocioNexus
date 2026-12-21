@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Anchusa pulla (L.) M.Bieb., 1808 (cd_nom 82400)
+- Lycopsis pulla L., 1758 (cd_nom 107033)
+- Lycopsis pulla L., 1759 (cd_nom 107034)
+- Lycopsis taurica Ledeb., 1820 (cd_nom 621090)
+- Nonea erecta Bernh., 1800 (cd_nom 109685)
+- Nonea erecta subsp. erecta Bernh., 1800 (cd_nom 138102)
+- Nonea rossica Steven, 1851 (cd_nom 109691)
+- Nonea taurica (Ledeb.) Ledeb., 1847 (cd_nom 109693)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Veronica hederifolia subsp. lucorum (Klett & Richt.) Hartl, 1968 (cd_nom 142149)
+- Veronica hederifolia var. lucorum Klett & Richt., 1830 (cd_nom 152400)

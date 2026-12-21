@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Calamintha ascendens Jord., 1846 (cd_nom 87333)
+- Calamintha menthifolia auct. non Host, 1831, sensu Godr., 1853 (cd_nom 619130)
+- Calamintha menthifolia subsp. ascendens (Jord.) Raus, 2012 (cd_nom 719223)
+- Calamintha officinalis subsp. ascendens (Jord.) Mateo, 1992 (cd_nom 132404)
+- Calamintha officinalis subsp. menthifolia auct. non (Host) Arcang., 1882 (cd_nom 132407)
+- Calamintha sylvatica subsp. ascendens (Jord.) P.W.Ball, 1972 (cd_nom 132413)
+- Clinopodium ascendens (Jord.) Samp., 1913 (cd_nom 91901)
+- Satureja ascendens (Jord.) K.Malý, 1907 (cd_nom 120887)
+- Satureja calamintha subsp. ascendens (Jord.) Briq., 1895 (cd_nom 140581)
+- Satureja vulgaris subsp. ascendens (Jord.) Rouy, 1909 (cd_nom 140590)

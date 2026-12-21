@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus colemannii subsp. inopacatus (P.J.Müll. & Lefèvre) Nyár. (cd_nom 155048)
+- Rubus silvaticus subsp. gremlii (Focke) Nyman, 1878 (cd_nom 140283)

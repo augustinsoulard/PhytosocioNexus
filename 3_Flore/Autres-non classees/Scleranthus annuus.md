@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Knavel annuum (L.) Scop., 1771 (cd_nom 104573)
+- Scleranthus annuus subsp. ceretanus (Sennen) Sennen (cd_nom 140782)
+- Scleranthus annuus var. annotinus Rchb., 1832 (cd_nom 1009844)
+- Scleranthus annuus var. fasciculatus Gillot & Coste ex Rouy, 1910 (cd_nom 969300)
+- Scleranthus ceretanus Sennen (cd_nom 121827)
+- Scleranthus comosus Dumort., 1827 (cd_nom 121829)
+- Scleranthus divaricatus Dumort., 1827 (cd_nom 121832)
+- Scleranthus glaucovirens Halácsy, 1900 (cd_nom 121835)
+- Scleranthus velebiticus Degen & Rossi, 1937 (cd_nom 121847)
+- Scleranthus venustus Strobl, 1874 (cd_nom 121848)

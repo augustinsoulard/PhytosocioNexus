@@ -21,3 +21,14 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Hypericum acutum subsp. baeticum (Boiss.) Cout., 1913 (cd_nom 136731)
+- Hypericum acutum subsp. undulatum (Schousb. ex Willd.) Rouy & Foucaud, 1896 (cd_nom 136735)
+- Hypericum baeticum Boiss., 1838 (cd_nom 103249)
+- Hypericum decipiens H.C.Watson, 1844 (cd_nom 103263)
+- Hypericum maculatum subsp. undulatum (Schousb. ex Willd.) P.Fourn., 1936 (cd_nom 136754)
+- Hypericum quadrangulum subsp. undulatum (Schousb. ex Willd.) Hook.f., 1870 (cd_nom 136770)
+- Hypericum tetrapterum subsp. undulatum (Schousb. ex Willd.) P.Silva, 1951 (cd_nom 136775)
+- Hypericum undulatum subsp. baeticum (Boiss.) Nyman, 1878 (cd_nom 136778)
+- Hypericum undulatum var. baeticum (Boiss.) Lange, 1878 (cd_nom 1014120)

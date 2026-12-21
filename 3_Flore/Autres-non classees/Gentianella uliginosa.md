@@ -21,3 +21,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Indicatrice zone humide** : Oui
+
+## Synonymes
+- Gentiana amarella subsp. uliginosa (Willd.) P. Fourn., 1938 (cd_nom 135007)
+- Gentiana amarella subsp. uliginosa (Willd.) Nyman, 1881 (cd_nom 135008)
+- Gentiana amarella var. uliginosa (Willd.) Griseb., 1838 (cd_nom 147388)
+- Gentiana uliginosa Willd., 1798 (cd_nom 619533)
+- Gentianella amarella subsp. uliginosa (Willd.) Tzvelev, 1978 (cd_nom 135049)

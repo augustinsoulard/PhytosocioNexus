@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Convallaria bracteata E.Thomas ex Gaudin, 1828 (cd_nom 92274)
+- Convallaria multiflora L., 1753 (cd_nom 92284)
+- Polygonatum bracteatum (B.Thomas ex Gaudin) A.Dietr., 1835 (cd_nom 114606)
+- Polygonatum gussonei Ces., Pass. & Gibelli (cd_nom 114607)
+- Polygonatum multiflorum subsp. bracteatum (B.Thomas ex Gaudin) K.Richt., 1890 (cd_nom 139076)
+- Polygonatum multiflorum var. bracteatum (B.Thomas ex Gaudin) Kunth (cd_nom 789367)
+- Polygonatum salomonis Friche-Joset & Montandon, 1856 (cd_nom 114615)

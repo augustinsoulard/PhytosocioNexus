@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lysimachia punctata subsp. punctata L., 1753 (cd_nom 137545)
+- Lysimachia quadrifolia Mill., 1768 (cd_nom 107078)
+- Lysimachia villosa F.W.Schmidt, 1793 (cd_nom 107089)

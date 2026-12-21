@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Arenaria alpina (Gaudin) A.Kern., 1882 (cd_nom 83537)
+- Arenaria serpyllifolia proles marschlinsii (W.D.J.Koch) Rouy & Foucaud, 1896 (cd_nom 152764)
+- Arenaria serpyllifolia subsp. marschlinsii (W.D.J.Koch) Nyman, 1878 (cd_nom 131608)
+- Arenaria serpyllifolia var. alpina Gaudin, 1828 (cd_nom 161969)
+- Arenaria serpyllifolia var. marschlinsii (W.D.J.Koch) Ces., Pass. & Gibelli, 1883 (cd_nom 143775)

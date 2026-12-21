@@ -29,3 +29,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium cydoniifolium subsp. mespilifolium (Arv.-Touv.) Zahn, 1921 (cd_nom 135588)
+- Hieracium cydoniifolium subsp. mespilifolium (Arv.-Touv.) Zahn, 1905 (cd_nom 968745)
+- Hieracium mollitum Arv.-Touv., 1877 (cd_nom 102221)
+- Hieracium mollitum subsp. leucotrichodes Zahn, 1930 (cd_nom 135929)
+- Hieracium mollitum subsp. mollitum Arv.-Touv., 1977 (cd_nom 162562)

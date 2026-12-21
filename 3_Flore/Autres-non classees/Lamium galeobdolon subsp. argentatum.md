@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Galeobdolon argentatum Smejkal, 1975 (cd_nom 99265)
+- Lamiastrum argentatum (Smejkal) Soják, 1982 (cd_nom 104847)
+- Lamiastrum galeobdolon f. argentatum (Smejkal) Mennema, 1989 (cd_nom 619802)
+- Lamiastrum galeobdolon subsp. argentatum (Smejkal) Stace, 1989 (cd_nom 137066)
+- Lamium argentatum (Smejkal) Henker ex G.H.Loos, 1997 (cd_nom 984744)

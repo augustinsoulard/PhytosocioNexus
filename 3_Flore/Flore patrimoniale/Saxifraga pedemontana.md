@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga allionii N.Terracc., 1892 (cd_nom 120971)
+- Saxifraga pedemontana subsp. pedemontana All., 1785 (cd_nom 140673)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tulipa acutiflora Poir., 1808 (cd_nom 127914)
+- Tulipa oculus-solis St.-Amans, 1821 (cd_nom 127947)

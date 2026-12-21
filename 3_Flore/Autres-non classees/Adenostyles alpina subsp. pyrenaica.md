@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Adenostyles albida subsp. pyrenaica (Lange) Rouy, 1903 (cd_nom 130829)
+- Adenostyles albifrons subsp. pyrenaica (Lange) H.Marcailhou & Marcailhou, 1905 (cd_nom 130830)
+- Adenostyles alliariae subsp. hybrida auct. non (DC.) Tutin, 1973, sensu Tutin (cd_nom 130832)
+- Adenostyles alliariae subsp. pyrenaica (Lange) P.Fourn., 1940 (cd_nom 130833)
+- Adenostyles pyrenaica Lange, 1861 (cd_nom 80192)
+- Cacalia alliariae subsp. pyrenaica (Lange) Kerguélen, 1993 (cd_nom 132365)

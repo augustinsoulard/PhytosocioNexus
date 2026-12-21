@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Angelica aquilegiifolia Lam., 1779 (cd_nom 82704)
+- Angelica trilobum (L.) Desf., 1804 (cd_nom 82739)
+- Laserpitium alpinum Waldst. & Kit., 1812 (cd_nom 105057)
+- Laserpitium aquilegifolium Jacq., 1774 (cd_nom 105060)
+- Laserpitium trilobum L., 1753 (cd_nom 105094)
+- Siler aquilegiifolium (L.) Gaertn., 1788 (cd_nom 123692)
+- Siler trilobum (L.) Crantz, 1767 (cd_nom 123697)

@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Astragalus pelecinus (L.) Barneby, 1964 (cd_nom 84881)
+- Biserrula mediterranea Bubani, 1899 (cd_nom 86072)
+- Biserrula pelecinus subsp. dalmatica Trinajstić, 1968 (cd_nom 132163)
+- Pelecinus biserrula Moench, 1794 (cd_nom 112639)
+- Pelecinus vulgaris Medik., 1787 (cd_nom 112640)

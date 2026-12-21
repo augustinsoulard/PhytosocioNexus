@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Pinguicula longifolia proles reichenbachiana (J.Schindl.) Rouy, 1909 (cd_nom 153632)
+- Pinguicula longifolia subsp. reichenbachiana (J.Schindl.) Casper, 1962 (cd_nom 138821)
+- Pinguicula longifolia var. reichenbachiana (J.Schindl.) P.Fourn., 1937 (cd_nom 149488)

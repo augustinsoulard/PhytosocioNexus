@@ -43,21 +43,21 @@ sources:
 **Phénologie** :
 - **Floraison** : **J** **F** **M** **A** **M** **J** **J** **A** **S** **O** **N** **D**
 
-**Impacts écologiques** : **Local : **En région Occitanie : Le séneçon du Cap peut entrer en compétition avec des espèces endémiques comme la centaurée de la Clape (*Centaurea corymbosa*), protégée en France et à très forts enjeux de conservation, ou le ciste de Pouzolz (*Cistus pouzolzii*), localisé et protégé.
+**Impacts écologiques** : **Local:** En région Occitanie : Le séneçon du Cap peut entrer en compétition avec des espèces endémiques comme la centaurée de la Clape (*Centaurea corymbosa*), protégée en France et à très forts enjeux de conservation, ou le ciste de Pouzolz (*Cistus pouzolzii*), localisé et protégé.
 
-**D'après la bibliographie : **Le séneçon du Cap peut envahir les milieux naturels et semi-naturels, mais il forme des peuplements denses principalement dans des milieux anthropiques. Espèce pionnière, il lui est difficile de devenir dominant dans une communauté de prairie déjà bien établie. Il présente cependant une grande amplitude écologique, et peut se développer sur des sols pauvres, aussi bien calcaires qu’acides, humides que secs et ceci sous quasiment tous les types de climats. De plus, il est capable de modifier la composition, la structure et le fonctionnement des écosystèmes (Fried, 2012).
-**Impacts sanitaires** : **D'après la bibliographie : **Même si le séneçon du Cap est toxique pour les humains (du à la présence d'alcaloïdes dans la plante, principalement dans ses fleurs et ses feuilles et dans les premiers stades de son développement) aucun cas d'incident par ingestion n'est actuellement connu.
-**Impacts sur les activités humaines** : **Local : **En région PACA et Occitanie : dans les vignobles, le séneçon du Cap constitue une adventice parfois difficile à contrôler. Dans les Pyrénées-Orientales, il pose problème dans les prairies où il diminue la valeur pastorale.
+**D'après la bibliographie:** Le séneçon du Cap peut envahir les milieux naturels et semi-naturels, mais il forme des peuplements denses principalement dans des milieux anthropiques. Espèce pionnière, il lui est difficile de devenir dominant dans une communauté de prairie déjà bien établie. Il présente cependant une grande amplitude écologique, et peut se développer sur des sols pauvres, aussi bien calcaires qu’acides, humides que secs et ceci sous quasiment tous les types de climats. De plus, il est capable de modifier la composition, la structure et le fonctionnement des écosystèmes (Fried, 2012).
+**Impacts sanitaires** : **D'après la bibliographie:** Même si le séneçon du Cap est toxique pour les humains (du à la présence d'alcaloïdes dans la plante, principalement dans ses fleurs et ses feuilles et dans les premiers stades de son développement) aucun cas d'incident par ingestion n'est actuellement connu.
+**Impacts sur les activités humaines** : **Local:** En région PACA et Occitanie : dans les vignobles, le séneçon du Cap constitue une adventice parfois difficile à contrôler. Dans les Pyrénées-Orientales, il pose problème dans les prairies où il diminue la valeur pastorale.
 
-**D'après la bibliographie : **Le séneçon du Cap est toxique pour le bétail et peut causer des dommages (parfois irréversibles) au foie. Même si cette plante fait l'objet de refus de pâturage (notamment chez les chevaux), son développement dans les prairies peut être problématique puisque toutes les parties de la plante sont toxiques (en vert comme séchées) et le foin récolté peut devenir impropre à la consommation. Étant donné qu'il n'est pas consommé par le bétail, le séneçon du Cap peut envahir les pâturages et en dégrader la qualité.
-**Aspects positifs** : **D'après la bibliographie : **Le séneçon du Cap est une source de nectar pour les abeilles. C'est également une plante médicinale.
+**D'après la bibliographie:** Le séneçon du Cap est toxique pour le bétail et peut causer des dommages (parfois irréversibles) au foie. Même si cette plante fait l'objet de refus de pâturage (notamment chez les chevaux), son développement dans les prairies peut être problématique puisque toutes les parties de la plante sont toxiques (en vert comme séchées) et le foin récolté peut devenir impropre à la consommation. Étant donné qu'il n'est pas consommé par le bétail, le séneçon du Cap peut envahir les pâturages et en dégrader la qualité.
+**Aspects positifs** : **D'après la bibliographie:** Le séneçon du Cap est une source de nectar pour les abeilles. C'est également une plante médicinale.
 
 **Gestion** :
 - **Prévention** : La meilleure prévention possible pour limiter l'installation du séneçon du Cap consiste à **éviter le transport** de matériel contaminé par les graines (laine, terre, etc.).
 
-De même, il est préconisé de** limiter les terres dénudées** (chantiers, bords de routes, friches) en semant des espèces à fort recouvrement comme le trèfle et la luzerne. En milieu agricole, il faut **éviter le surpâturage et l'écobuage**. En effet, les espèces végétales indigènes de prairie (graminées et légumineuses) sont très concurrentielles et empêchent la croissance du séneçon du Cap lorsque celui-ci arrive dans une communauté déjà établie et fonctionnelle.
+De même, il est préconisé de **limiter les terres dénudées** (chantiers, bords de routes, friches) en semant des espèces à fort recouvrement comme le trèfle et la luzerne. En milieu agricole, il faut **éviter le surpâturage et l'écobuage**. En effet, les espèces végétales indigènes de prairie (graminées et légumineuses) sont très concurrentielles et empêchent la croissance du séneçon du Cap lorsque celui-ci arrive dans une communauté déjà établie et fonctionnelle.
 - **Méthodes de contrôle ou d’éradication manuelles** : Le séneçon du Cap peut être contrôlé par **arrachage manuel** dans des zones peu étendues. L'arrachage doit avoir lieu avant la fructification (avant fin juin) pour éviter la dispersion des graines, et être répété au moins une fois par an et durant plusieurs années, jusqu'à épuisement de la banque de graines du sol. L'arrachage peut être suivi d'un ensemencement avec des espèces indigènes à fort pouvoir couvrant, pour limiter la reprise de la banque de graines.
-- **Méthodes de contrôle ou d’éradication mécaniques** : La** fauche** peut être pratiquée sur les grandes surfaces envahies, toujours avant la fructification (avant fin juin). La fauche empêche le séneçon du Cap de produire des graines, mais ne permet pas de l'éliminer. Elle doit être répétée plusieurs fois durant la saison, car les tiges coupées peuvent repartir et fleurir à nouveau.
+- **Méthodes de contrôle ou d’éradication mécaniques** : La **fauche** peut être pratiquée sur les grandes surfaces envahies, toujours avant la fructification (avant fin juin). La fauche empêche le séneçon du Cap de produire des graines, mais ne permet pas de l'éliminer. Elle doit être répétée plusieurs fois durant la saison, car les tiges coupées peuvent repartir et fleurir à nouveau.
 
 Dans les parcelles agricoles, le **labour** permet de limiter l'expansion du séneçon du Cap. Il doit également être réalisé avant la fructification.
 - **Méthodes de contrôle ou d’éradication chimiques** : L'espèce semblerait être sensible au glyphosate et au sulfosate, mais résistante à d'autres herbicides. Les herbicides ne constituent pas une solution à long terme pour lutter contre le séneçon du Cap. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
@@ -66,10 +66,10 @@ Dans les parcelles agricoles, le **labour** permet de limiter l'expansion du sé
 Le séneçon du Cap est **prédaté** par certains gastéropodes, des lapins et certains insectes. Cependant, lorsque les tiges repoussent après avoir été consommées par les lapins, elles deviennent plus toxiques et ne sont plus consommées.
 
 En Europe, le **puceron *Aphis jacobaeae*** et le **scarabéee *Longitarsus jacobaeae***, dont l'hôte habituel est la plante indigène *Jacobaea vulgaris*, sont capables de s'installer sur le séneçon du Cap et de l'affaiblir. Ces insectes sont étudiés comme potentiels agents de lutte biologique. En Amérique du Sud, ce sont le **lépidoptère *Homeosoma oconequensis* **et le **diptère *Ensina hyallipennis*** qui sont étudiés comme agents de lutte biologique contre le séneçon du Cap.
-- **Méthodes inefficaces ou inappropriées** : Le séneçon du Cap est résistant à certains** herbicides **(phenoxid, benzoic, acide picolinique, isoxazolidone).
+- **Méthodes inefficaces ou inappropriées** : Le séneçon du Cap est résistant à certains **herbicides **(phenoxid, benzoic, acide picolinique, isoxazolidone).
 - **Gestion des déchets** : Les plants fauchés ou arrachés doivent être **exportés dans des sacs** ou **incinérés** car les fleurs, même en boutons, peuvent fructifier deux à trois jours après leur déracinement. Les tiges ne doivent pas être laissées sur le sol car elles peuvent se bouturer. Elles ne doivent pas non plus être utilisées comme fourrage car le séneçon du Cap est toxique pour le bétail.
 
-Afin d'éviter tout risque de contamination,** il est fortement déconseillé de mettre les déchets de plantes, y compris les racines et tiges, sur son compost de jardin.** Seul un compostage professionnel avec phase d'hygiénisation thermophile ou une méthanisation thermophile peut être conseillé, sinon reste l'incinération avec les déchets ménagers.
+Afin d'éviter tout risque de contamination, **il est fortement déconseillé de mettre les déchets de plantes, y compris les racines et tiges, sur son compost de jardin.** Seul un compostage professionnel avec phase d'hygiénisation thermophile ou une méthanisation thermophile peut être conseillé, sinon reste l'incinération avec les déchets ménagers.
 - **Précautions** : Le séneçon du Cap  produit beaucoup de graines, il faut donc impérativement **réaliser les opérations de contrôle avant la floraison.** Les graines s'accrochant aux machines, vêtements et chaussures, une **vérification est à effectuer avant de quitter les sites** où elle est présente.
 - **Commentaires** : Le séneçon du Cap appartient à la liste des organismes exotiques envahissants interdits d'introduction au Canada et en Suisse (selon l'[Ordonnance suisse sur la dissémination dans l'environnement d'organismes exotiques](https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20220101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-614-20220101-fr-pdf-a-1.pdf)).
 
@@ -103,9 +103,9 @@ Afin d'éviter tout risque de contamination,** il est fortement déconseillé de
 - **Val'hor, 2020**. *Senecio inaequidens* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/(page consultée le 28/04/2020)
 - **Zambettakis C., 2009**. *Séneçon du Cap*. Conservatoire botanique national de Brest, 5 p.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Senecio inaequidens* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Senecio inaequidens* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS
-**Révision** : 2021 *
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=122630)
 
@@ -127,3 +127,8 @@ Afin d'éviter tout risque de contamination,** il est fortement déconseillé de
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Senecio harveianus auct. non MacOwan, 1890, sensu Jovet, 1975 (cd_nom 122622)
+- Senecio reclinatus auct. non L.f., 1782 (cd_nom 620669)
+- Senecio vimineus sensu P.Fourn., 1961 (cd_nom 122742)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Taraxacum montserratii Sahlin, 1984 (cd_nom 719179)
+- Taraxacum pseudopyrenaicum Soest, 1964 (cd_nom 125712)

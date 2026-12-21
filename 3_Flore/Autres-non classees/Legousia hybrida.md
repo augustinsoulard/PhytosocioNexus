@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula hybrida L., 1753 (cd_nom 87662)
+- Legousia conferta Samp., 1913 (cd_nom 105404)
+- Pentagonia hybrida (L.) Kuntze, 1891 (cd_nom 112671)
+- Prismatocarpus confertus Moench, 1794 (cd_nom 115960)
+- Prismatocarpus hybridus (L.) F.W.Schmidt, 1793 (cd_nom 115962)
+- Prismatocarpus hybridus (L.) L'Hér., 1789 (cd_nom 997407)
+- Specularia hybrida (L.) A.DC., 1830 (cd_nom 124486)
+- Specularia parviflora St.-Lag. (cd_nom 124487)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium x sauteri F.W.Schultz, 1845 (cd_nom 91576)
+- Cirsium x semipectinatum Rchb., 1831 (cd_nom 91579)
+- Cnicus x erucagineus (DC.) Arcang., 1882 (cd_nom 92001)

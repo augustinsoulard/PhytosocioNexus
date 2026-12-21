@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Equisetum hyemale subsp. moorei (Newman) Moore & More, 1866 (cd_nom 134166)
+- Equisetum hyemale var. moorei (Newman) Hook. & Arn., 1862 (cd_nom 146409)
+- Equisetum x trachyodon var. moorei (Newman) Newman ex H.C.Watson & Syme, 1857 (cd_nom 146430)
+- Hippochaete x moorei (Newman) H.P.Fuchs, 1963 (cd_nom 102832)

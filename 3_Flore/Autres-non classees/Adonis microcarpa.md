@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Adonis aestivalis subsp. microcarpa (DC.) Holmboe, 1914 (cd_nom 130840)
+- Adonis dentata subsp. intermedia (Webb & Berthel.) Riedl, 1963 (cd_nom 130850)
+- Adonis dentata subsp. microcarpa (DC.) Riedl, 1963 (cd_nom 130851)
+- Adonis intermedia Webb & Berthel., 1836 (cd_nom 80227)
+- Adonis microcarpa subsp. intermedia (Webb & Berthel.) Nyman, 1878 (cd_nom 130853)
+- Adonis microcarpa subsp. microcarpa DC., 1817 (cd_nom 130854)

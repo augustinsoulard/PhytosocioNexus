@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Betonica germanica (L.) Walther, 1802 (cd_nom 85834)
+- Eriostomum lusitanicum Hoffmanns. & Link, 1809 (cd_nom 1036847)
+- Stachys fuchsii Bubani, 1897 (cd_nom 124770)
+- Stachys heterophylla Moench, 1802 (cd_nom 124776)
+- Stachys tomentosa Gaterau, 1789 (cd_nom 124817)

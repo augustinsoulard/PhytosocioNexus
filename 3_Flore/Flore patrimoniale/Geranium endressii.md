@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Geranium batrachioides Hochst. & Steud., 1840 (cd_nom 938674)
+- Geranium palustre subsp. endressii (J.Gay) Bonnier & Layens, 1894 (cd_nom 135061)

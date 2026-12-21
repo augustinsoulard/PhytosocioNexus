@@ -43,12 +43,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** **O** ***N*** D
 
-**Impacts écologiques** : **Local : **En région PACA : Les solidages américains entrent en compétition avec des communautés végétales non soumises à des crues régulières, comme les sous-bois de ripisylve (Durance, Buëch, Bléone, etc.) ou les végétations de bords de canaux.
+**Impacts écologiques** : **Local:** En région PACA : Les solidages américains entrent en compétition avec des communautés végétales non soumises à des crues régulières, comme les sous-bois de ripisylve (Durance, Buëch, Bléone, etc.) ou les végétations de bords de canaux.
 
-**D'après la bibliographie : **Les solidages américains forment des peuplements monospécifiques (jusqu'à 300 tiges/m²) réduisant la biodiversité par compétition et entravant la colonisation par les ligneux. Ils ont un impact sur la composition chimique du sol, sur les communautés microbiennes du sol (favorisant les champignons par rapport aux bactéries) et sur les communautés d'invertébrés. Ils émettent des substances toxiques pour les autres végétaux (composés allélopathiques).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les solidages américains envahissent les cultures abandonnées et constituent une entrave à la remise en culture des parcelles (ils produisent des composés allélopathiques toxiques pour les cultures). Ils peuvent gêner les activités sylvicoles en retardant la colonisation des ligneux. Ils peuvent aussi diminuer la valeur fourragère des prairies, n'étant pas très appétents pour les herbivores.
-**Aspects positifs** : **D'après la bibliographie : **Le solidage géant est utilisé comme plante médicinale (propriétés spasmolytiques et diurétiques). C'est une plante mellifère (attirant les insectes).
+**D'après la bibliographie:** Les solidages américains forment des peuplements monospécifiques (jusqu'à 300 tiges/m²) réduisant la biodiversité par compétition et entravant la colonisation par les ligneux. Ils ont un impact sur la composition chimique du sol, sur les communautés microbiennes du sol (favorisant les champignons par rapport aux bactéries) et sur les communautés d'invertébrés. Ils émettent des substances toxiques pour les autres végétaux (composés allélopathiques).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les solidages américains envahissent les cultures abandonnées et constituent une entrave à la remise en culture des parcelles (ils produisent des composés allélopathiques toxiques pour les cultures). Ils peuvent gêner les activités sylvicoles en retardant la colonisation des ligneux. Ils peuvent aussi diminuer la valeur fourragère des prairies, n'étant pas très appétents pour les herbivores.
+**Aspects positifs** : **D'après la bibliographie:** Le solidage géant est utilisé comme plante médicinale (propriétés spasmolytiques et diurétiques). C'est une plante mellifère (attirant les insectes).
 
 **Gestion** :
 - **Prévention** : **Éviter de planter cette espèce en milieux naturels ou semi-naturels**. Ne pas accepter de recevoir des terres dont on ignore la provenance. S'il faut agir, préférer réaliser des actions avant la montée en graine.
@@ -104,9 +104,9 @@ Les graines pouvant être diffusées à travers le déplacement des engins agric
 - **Weber E., 2003**. Invasive plant species of the world – a reference guided to environmental weeds. *CABI Publishing*. Wallingford, UK, 548 p.
 - **Weber E., Jakobs G., 2005**. Biological flora of central Europe: *Solidago gigantea* Aiton. *Flora,* 200: 109-118
 
-**Citation recommandée** : **CBNMed, 2021**. Solidago gigantea [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Solidago gigantea* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=124168)
 
@@ -128,3 +128,12 @@ Les graines pouvant être diffusées à travers le déplacement des engins agric
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster latissimifolius var. serotinus Kuntze, 1891 (cd_nom 154291)
+- Solidago canadensis subsp. glabra (cd_nom 631076)
+- Solidago gigantea subsp. gigantea Aiton, 1789 (cd_nom 141291)
+- Solidago gigantea subsp. serotina (Kuntze) McNeill, 1973 (cd_nom 141292)
+- Solidago gigantea var. leiophylla Fernald, 1934 (cd_nom 151911)
+- Solidago glabra Desf., 1829 (cd_nom 124169)
+- Solidago serotina Aiton, 1789 (cd_nom 124197)

@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 3
+
+## Synonymes
+- Ferriera serpyllifolia (Chaix) Bubani, 1901 (cd_nom 98011)
+- Illecebrum serpyllifolium Chaix, 1785 (cd_nom 103533)
+- Paronychia capitata subsp. serpyllifolia (Chaix) Arcang., 1882 (cd_nom 138613)
+- Paronychia imbricata proles serpyllifolia (Chaix) Rouy, 1910 (cd_nom 153603)
+- Paronychia serpyllifolia (Chaix) DC., 1804 (cd_nom 112457)
+- Paronychia serpyllifolia (Chaix) DC., 1805 (cd_nom 112458)

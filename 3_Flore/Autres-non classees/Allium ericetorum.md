@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Allium ambiguum sensu DC., 1805 (cd_nom 81307)
+- Allium graminifolium Pers., 1805 (cd_nom 81392)
+- Allium ochroleucum auct. non Waldst. & Kit., 1804 (cd_nom 81453)
+- Allium ochroleucum auct. non Waldst. & Kit., 1804, sensu Willk., 1861 (cd_nom 81454)
+- Allium ochroleucum var. haussmanni Rouy (cd_nom 618710)
+- Allium suaveolens proles ericetorum (Thore) Rouy, 1910 (cd_nom 152687)
+- Allium suaveolens subsp. ericetorum (Thore) Cout., 1913 (cd_nom 131213)
+- Allium xanthicum Griseb. & Schenk, 1852 (cd_nom 81552)

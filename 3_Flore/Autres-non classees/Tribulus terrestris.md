@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Tribulus bimucronatus Kralik, 1849 (cd_nom 127120)
+- Tribulus bispinulosus Kralik, 1849 (cd_nom 127121)
+- Tribulus hispidus C.Presl, 1845 (cd_nom 127122)
+- Tribulus intermedius Kralik, 1849 (cd_nom 127123)
+- Tribulus kotschyanus Boiss., 1854 (cd_nom 127124)
+- Tribulus micans Welw., 1859 (cd_nom 127125)
+- Tribulus muricatus Stokes, 1812 (cd_nom 127126)
+- Tribulus orientalis A.Kern., 1872 (cd_nom 127127)
+- Tribulus robustus Boiss. & Noë, 1854 (cd_nom 127129)
+- Tribulus saharae A.Chev., 1920 (cd_nom 127130)
+- Tribulus terrestris var. brevispinosus Rouy, 1897 (cd_nom 1012252)

@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Helianthemum guttatum subsp. praecox (Salzm. ex Boiss. & Reut.) Emb. & Maire, 1941 (cd_nom 135194)
+- Helianthemum praecox Salzm. ex Boiss. & Reut., 1852 (cd_nom 100974)
+- Therocistus praecox (Salzm. ex Boiss. & Reut.) Holub, 1986 (cd_nom 126285)
+- Tuberaria guttata subsp. praecox (Salzm. ex Boiss. & Reut.) Briq., 1936 (cd_nom 141991)
+- Xolantha praecox (Salzm. ex Boiss. & Reut.) Gallego, Muñoz Garm. & C.Navarro, 1993 (cd_nom 130558)

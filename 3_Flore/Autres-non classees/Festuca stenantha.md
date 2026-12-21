@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Festuca halleri subsp. stenantha (Hack.) Hegi, 1908 (cd_nom 134534)
+- Festuca halleri var. stenantha (Hack.) Brand, 1907 (cd_nom 146808)
+- Festuca ovina var. stenantha (Hack.) Fiori, 1923 (cd_nom 146900)
+- Festuca ovina var. stenantha Hack., 1882 (cd_nom 619474)

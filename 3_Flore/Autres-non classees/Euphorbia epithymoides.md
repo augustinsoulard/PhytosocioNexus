@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Euphorbia polychroma A.Kern., 1875 (cd_nom 1009065)

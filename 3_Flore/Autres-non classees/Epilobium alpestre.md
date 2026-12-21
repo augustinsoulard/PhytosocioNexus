@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Epilobium montanum var. alpestre Jacq., 1762 (cd_nom 146375)
+- Epilobium roseum subsp. trigonum (Schrank) Bonnier & Layens, 1894 (cd_nom 134124)
+- Epilobium trigonum Schrank, 1789 (cd_nom 96274)

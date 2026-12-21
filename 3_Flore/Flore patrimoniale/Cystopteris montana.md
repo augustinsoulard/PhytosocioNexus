@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium montanum (Lam.) Sw., 1801 (cd_nom 84420)
+- Aspidium myrrhidifolium (Vill.) Chevall., 1827 (cd_nom 84422)
+- Cyathea montana (Lam.) Sm., 1793 (cd_nom 93691)
+- Cyste montana (Lam.) Dulac, 1867 (cd_nom 94049)
+- Cystopteris allionii Newman, 1851 (cd_nom 94055)
+- Cystopteris myrrhidifolia (Vill.) Newman, 1854 (cd_nom 94069)
+- Polypodium montanum Lam., 1779 (cd_nom 114983)
+- Polypodium myrrhidifolium Vill., 1779 (cd_nom 114986)

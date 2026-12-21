@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dipsacus carminatorius Salisb., 1796 (cd_nom 95145)
+- Dipsacus fullonum auct. non L., 1753, sensu H.J.Coste, 1903 (cd_nom 95148)
+- Dipsacus fullonum subsp. sativus (L.) Thell. ex P.Fourn., 1939 (cd_nom 133915)
+- Dipsacus fullonum var. sativus L., 1753 (cd_nom 146205)
+- Dipsacus sylvestris subsp. fullonum Bonnier & Layens, 1894 (cd_nom 133918)

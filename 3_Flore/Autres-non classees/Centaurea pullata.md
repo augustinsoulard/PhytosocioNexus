@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cyanus pullatus (L.) Gaertn., 1791 (cd_nom 93678)
+- Jacea involucrata Lam., 1779 (cd_nom 103964)
+- Melanoloma excelsior Cass., 1823 (cd_nom 107828)
+- Melanoloma humilis Cass., 1823 (cd_nom 107829)
+- Melanoloma lyrata Cass., 1823 (cd_nom 107830)
+- Seridia pullata (L.) Sweet, 1826 (cd_nom 122892)

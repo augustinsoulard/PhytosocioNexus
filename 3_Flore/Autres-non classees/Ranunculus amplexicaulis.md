@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Ranunculus plantaginifolius Salisb., 1796 (cd_nom 117173)
+- Ranunculus pyrenaeus subsp. amplexicaulis (L.) Bonnier & Layens, 1894 (cd_nom 139785)

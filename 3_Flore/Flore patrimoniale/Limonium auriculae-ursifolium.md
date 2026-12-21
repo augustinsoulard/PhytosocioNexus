@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium auriculae-ursifolium subsp. auriculae-ursifolium (Pourr.) Druce, 1928 (cd_nom 137289)
+- Limonium binervosum subsp. lychnidifolium P.Fourn., 1937 (cd_nom 159465)
+- Limonium lychnidifolium Kuntze, 1891 (cd_nom 106086)
+- Limonium normannicum auct. non Ingr., 1985 (cd_nom 946509)
+- Statice auriculaeursifolia Pourr., 1788 (cd_nom 124858)
+- Statice lychnidifolia Girard, 1842 (cd_nom 124907)
+- Statice willdenowii Poir., 1817 (cd_nom 124942)

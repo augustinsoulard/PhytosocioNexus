@@ -34,3 +34,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Oxalis ambigua Salisb., 1796 (cd_nom 111861)
+- Oxalis boreaui P.Fourn., 1937 (cd_nom 111866)
+- Oxalis corniculata proles navieri (Jord.) Rouy, 1897 (cd_nom 153581)
+- Oxalis corniculata subsp. navieri (Jord.) Tourlet, 1908 (cd_nom 138496)
+- Oxalis corniculata var. dillenii (Jacq.) Trel., 1897 (cd_nom 991527)
+- Oxalis corniculata var. lyonii (Pursh) Zucc., 1831 (cd_nom 991532)
+- Oxalis dillenii var. radicans Shinners, 1956 (cd_nom 991529)
+- Oxalis lyonii Pursh, 1814 (cd_nom 991530)
+- Oxalis navierei Jord., 1854 (cd_nom 111906)
+- Oxalis recurva var. floridana Wiegand, 1925 (cd_nom 991534)
+- Oxalis stricta auct. non L., 1753 (cd_nom 111922)
+- Oxalis stricta var. piletocarpa Wiegand, 1925 (cd_nom 991548)
+- Oxys lutea Moench, 1794 (cd_nom 111969)
+- Xanthoxalis dillenii (Jacq.) Holub, 1972 (cd_nom 130501)

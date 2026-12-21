@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Paris pentafolia P.Renault, 1804 (cd_nom 112420)
+- Paris trifolia P.Renault, 1804 (cd_nom 112422)

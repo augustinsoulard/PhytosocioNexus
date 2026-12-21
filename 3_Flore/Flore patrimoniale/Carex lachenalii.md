@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Carex approximata Hoppe ex Hoffm., 1804 (cd_nom 88346)
+- Carex furva Webb, 1838 (cd_nom 88528)
+- Carex lagopina Wahlenb., 1803 (cd_nom 88611)
+- Carex leporina auct. non L., 1753, sensu L., 1754 (cd_nom 88625)
+- Carex leporina auct. non L., 1753 (cd_nom 88627)
+- Carex lobata Lam., 1789 (cd_nom 88641)
+- Carex nuda Lam., 1779 (cd_nom 88725)
+- Carex tripartita All., 1785 (cd_nom 88922)
+- Vignea lachenalii (Schkuhr) Soják, 1980 (cd_nom 129389)
+- Vignea lagopina (Wahlenb.) Rchb., 1830 (cd_nom 129390)

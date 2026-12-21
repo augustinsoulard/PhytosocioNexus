@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Bruniera vivipara Franch., 1864 (cd_nom 86820)
+- Lemna arrhiza L., 1771 (cd_nom 105424)
+- Lenticula arrhiza (L.) Lam., 1779 (cd_nom 105460)
+- Telmatophace arrhiza (L.) Friche-Joset & Montandon, 1856 (cd_nom 125864)
+- Telmatophace arrhiza (L.) Schur, 1853 (cd_nom 1048248)
+- Wolffia michelii Schleid., 1844 (cd_nom 130122)

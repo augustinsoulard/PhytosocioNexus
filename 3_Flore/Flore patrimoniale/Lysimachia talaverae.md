@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Anagallis arvensis proles micrantha (Gren.) Rouy, 1908 (cd_nom 152710)
+- Anagallis arvensis subsp. micrantha (Gren.) P.Fourn., 1937 (cd_nom 131333)
+- Anagallis arvensis subsp. parviflora (Hoffmanns. & Link) Arcang., 1882 (cd_nom 131334)
+- Anagallis arvensis var. micrantha Gren., 1853 (cd_nom 621613)
+- Anagallis parviflora Hoffmanns. & Link, 1820 (cd_nom 82338)
+- Lysimachia arvensis f. parviflora (Hoffmanns. & Link) B.Bock, 2011 (cd_nom 613840)
+- Lysimachia arvensis subsp. parviflora (Hoffmanns. & Link) Peruzzi, 2010 (cd_nom 718248)

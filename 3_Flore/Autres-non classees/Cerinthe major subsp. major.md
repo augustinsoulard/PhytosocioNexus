@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cerinthe aspera Roth, 1797 (cd_nom 90247)
+- Cerinthe aspera subsp. gymnandra (Gasp.) Arcang., 1882 (cd_nom 133171)
+- Cerinthe gymnandra Gasp., 1863 (cd_nom 90253)
+- Cerinthe major subsp. gymnandra (Gasp.) Rouy, 1908 (cd_nom 133179)
+- Cerinthe major var. elegans Fiori, 1926 (cd_nom 1025620)
+- Cerinthe major var. gymnandra (Gasp.) P. Fourn., 1937 (cd_nom 145443)
+- Cerinthe major var. gymnandra (Gasp.) Guadagno, 1917 (cd_nom 1025613)
+- Cerinthe strigosa Rchb., 1831 (cd_nom 90263)

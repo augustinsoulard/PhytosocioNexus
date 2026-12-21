@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Leontodon besarabicus Hornem., 1819 (cd_nom 1040213)
+- Taraxacum dens-leonis subsp. salsugineum (Lamotte) R.C.V.Douin, 1923 (cd_nom 141513)
+- Taraxacum erythrospermum var. besarabicum (Hornem.) DC., 1838 (cd_nom 1040484)
+- Taraxacum leptocephalum Rchb., 1831 (cd_nom 125647)
+- Taraxacum officinale proles leptocephalum (Rchb.) Rouy, 1905 (cd_nom 154063)
+- Taraxacum salsugineum Lamotte, 1874 (cd_nom 125744)

@@ -35,3 +35,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Medica orbiculata Bubani, 1899 (cd_nom 107546)
+- Medicago ambigua Jord. ex Boreau, 1857 (cd_nom 107569)
+- Medicago applanata Willd. ex Schltdl., 1813 (cd_nom 107573)
+- Medicago biancae (Urb.) Q.J.P.Silva, 1974 (cd_nom 107581)
+- Medicago clypeata Lindl., 1839 (cd_nom 107591)
+- Medicago cuneata J.Woods, 1850 (cd_nom 107597)
+- Medicago marginata Willd., 1809 (cd_nom 107653)
+- Medicago orbicularis (L.) Krock. (cd_nom 159729)
+- Medicago orbicularis proles marginata (Willd.) Rouy, 1899 (cd_nom 153483)
+- Medicago orbicularis subsp. marginata (Willd.) Nyman, 1878 (cd_nom 137654)
+- Medicago orbicularis subsp. orbicularis (L.) Bartal., 1776 (cd_nom 137655)
+- Medicago orbicularis var. biancae Urb. (cd_nom 619899)
+- Medicago orbicularis var. marginata (Willd.) Benth., 1826 (cd_nom 148575)
+- Medicago polymorpha var. orbicularis L., 1753 (cd_nom 148589)

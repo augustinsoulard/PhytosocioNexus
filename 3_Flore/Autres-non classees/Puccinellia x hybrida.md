@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Glyceria x jansenii P.Fourn., 1934 (cd_nom 100417)

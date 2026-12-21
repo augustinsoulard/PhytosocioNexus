@@ -43,14 +43,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F **M** **A** M J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : l'espèce est présente sur la bordure littorale de Toulon à l'Italie, plus particulièrement dans les secteurs où le climat est doux et les précipitations sont suffisantes. Elle semble surtout envahissante dans les habitats dégradés bien qu'elle puisse aussi coloniser les maquis littoraux non perturbés.
+**Impacts écologiques** : **Local:** En région PACA : l'espèce est présente sur la bordure littorale de Toulon à l'Italie, plus particulièrement dans les secteurs où le climat est doux et les précipitations sont suffisantes. Elle semble surtout envahissante dans les habitats dégradés bien qu'elle puisse aussi coloniser les maquis littoraux non perturbés.
 
 En région Corse : une population localisée de grand prasium (*Prasium majus*), une espèce végétale à forts enjeux en Corse, est directement concurrencée par l'élide en forme d'asperge.
 
-**D'après la bibliographie : **En Australie, sa tendance à former des draperies "volumineuses", diminuant de ce fait la disponibilité de la lumière aux étages sous-arbustif et herbacé, représente une menace pour plusieurs espèces végétales indigènes dont certaines en danger critique d'extinction (*Pterostylis* sp.).
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **En Australie, l'élide en forme d'asperge colonise les vergers de citronnier ce qui entraine une baisse de rendements. Sa gestion implique des coûts élevés pouvant chiffrer jusqu'à 2000$/ha/an.
-**Aspects positifs** : **D'après la bibliographie : **Outre ses qualités ornementales, l'élide en forme d'asperge serait utilisée dans son aire d'indigénat pour ses vertus thérapeutiques contre les maux d'estomac et l'irritation des yeux.
+**D'après la bibliographie:** En Australie, sa tendance à former des draperies "volumineuses", diminuant de ce fait la disponibilité de la lumière aux étages sous-arbustif et herbacé, représente une menace pour plusieurs espèces végétales indigènes dont certaines en danger critique d'extinction (*Pterostylis* sp.).
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** En Australie, l'élide en forme d'asperge colonise les vergers de citronnier ce qui entraine une baisse de rendements. Sa gestion implique des coûts élevés pouvant chiffrer jusqu'à 2000$/ha/an.
+**Aspects positifs** : **D'après la bibliographie:** Outre ses qualités ornementales, l'élide en forme d'asperge serait utilisée dans son aire d'indigénat pour ses vertus thérapeutiques contre les maux d'estomac et l'irritation des yeux.
 
 **Gestion** :
 - **Prévention** : Éviter de la planter.
@@ -60,7 +60,7 @@ En région Corse : une population localisée de grand prasium (*Prasium majus*),
 Une **fauche répétée** des parties aériennes avant fructification s'avère efficace pour limiter la production de semences et donc la propagation de l'espèce. Elle doit cependant être répétée à plusieurs reprises pour épuiser la banque de graines du sol et les réserves nutritives contenues dans les rhizomes.
 
 Une perturbation trop importante du milieu, résultant de l'arrachage des pieds dont le système racinaire serait profondément ancré dans le sol, est susceptible de favoriser la recolonisation du milieu par d'autres espèces végétales exotiques envahissante pionnières.
-- **Méthodes de contrôle ou d’éradication chimiques** : Des procédés de** lutte chimique** ont été utilisés par le passé, par application de glyphosate sur l'espèce (sur plusieurs années consécutives) ou encore par l'utilisation d'autres herbicides à base de paraquat ou metsulfuron-methyl. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
+- **Méthodes de contrôle ou d’éradication chimiques** : Des procédés de **lutte chimique** ont été utilisés par le passé, par application de glyphosate sur l'espèce (sur plusieurs années consécutives) ou encore par l'utilisation d'autres herbicides à base de paraquat ou metsulfuron-methyl. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 
 Des tests de traitement par le sel ou par aspersion de saumure peuvent être menés afin d'évaluer l'efficacité de cette méthode sur l'élide en forme d'asperge. Cependant, ce traitement n'est pas sélectif et risque d'impacter d'autres espèces et de polluer le sol. Il faudra donc choisir précosionneusement les zones de test.
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Appétante pour le bétail, *Asparagus asparagoides* peut être contrôlée par le biais du **pâturage**. En Australie, les observations font état de la régression voire de la disparition de la plante sur les parcelles pâturées par les vaches et les moutons (Siderov *et al*., 2004). Cette méthode peut aussi être choisie comme complément d'action afin de réduire la densité de la population au préalable d'un contrôle phytosanitaire.
@@ -86,9 +86,9 @@ Une **gestion intégrée** combinant plusieurs méthodes de contrôle optimise d
 - **Tutin T. G. *et al*., 1980.** Flora europaea, Volume 5, Alisamataceae to Orchidaceae (monocotyledones). Cambridge university press. 452 p.
 - **Weber E., 2003.** Invasive plant species of the world – a reference guided to environmental weeds. CABI Publishing. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Asparagus asparagoides* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : PS, PB, AC, KD, CC, CS, IS* *Révision : 2026*
-**Révision** : 2026*
+**Citation recommandée** : **CBNMed, 2021**. *Asparagus asparagoides* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : PS, PB, AC, KD, CC, CS, IS
+**Révision** : 2026
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=84269)
 
@@ -110,3 +110,12 @@ Une **gestion intégrée** combinant plusieurs méthodes de contrôle optimise d
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Asparagus medeoloides (L.f.) Thunb., 1794 (cd_nom 84278)
+- Dracaena medeoloides L.f., 1782 (cd_nom 95394)
+- Elide asparagoides (L.) Kerguélen, 1993 (cd_nom 95976)
+- Medeola asparagoides L., 1753 (cd_nom 107521)
+- Medeola latifolia Salisb., 1796 (cd_nom 107522)
+- Myrsiphyllum asparagoides (L.) Willd., 1808 (cd_nom 109172)
+- Ruscus volubilis Thunb., 1794 (cd_nom 119705)

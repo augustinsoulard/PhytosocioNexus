@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crucifera capselloides E.H.L.Krause, 1902 (cd_nom 93341)
+- Draba ramosa Gaterau, 1789 (cd_nom 95350)
+- Drabella columnae Bubani, 1901 (cd_nom 95388)
+- Drabella muralis (L.) Fourr., 1868 (cd_nom 95390)
+- Eruca muralis (L.) Besser, 1821 (cd_nom 97028)

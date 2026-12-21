@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium lachenalii subsp. aspernatum (Jord. ex Boreau) Zahn, 1921 (cd_nom 154808)
+- Hieracium vulgatum subsp. aspernatum (Jord. ex Boreau) Zahn, 1921 (cd_nom 136520)
+- Hieracium vulgatum subsp. purpureoviolascens Zahn, 1921 (cd_nom 136546)

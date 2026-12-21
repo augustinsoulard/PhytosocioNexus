@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Alchemilla alpina subsp. subsericea (Reut.) E.G.Camus, 1900 (cd_nom 131060)
+- Alchemilla alpina subsp. subsericea (Reut.) Arcang., 1882 (cd_nom 131061)
+- Alchemilla alpina var. subsericea (Reut.) Nyman, 1878 (cd_nom 143157)
+- Alchemilla jucunda Buser ex Maill., 1944 (cd_nom 81111)

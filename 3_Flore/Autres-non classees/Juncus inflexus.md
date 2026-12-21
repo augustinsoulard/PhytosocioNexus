@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Agathryon inflexum (L.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052384)
+- Juncus acutus auct. non L., 1753, sensu Thuill., 1799 (cd_nom 104103)
+- Juncus glaucus Ehrh. ex Sibth., 1794 (cd_nom 104200)
+- Juncus glaucus var. inflexus (L.) Spenn., 1825 (cd_nom 1051937)
+- Juncus tenax Poir., 1813 (cd_nom 104351)

@@ -38,3 +38,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Pinguicula alpina auct. non L., 1753, sensu Thore, 1803 (cd_nom 113610)
+- Pinguicula subaequalis Stokes, 1830 (cd_nom 113634)
+- Pinguicula villosa auct. non L., 1753 sensu Huds., 1762 (cd_nom 113638)
+- Pinguicula vulgaris auct. non L., 1753, sensu Maulny, 1786 (cd_nom 113640)

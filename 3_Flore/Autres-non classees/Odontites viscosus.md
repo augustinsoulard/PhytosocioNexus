@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dispermotheca alpestris (Jord. & Fourr.) Beauverd, 1911 (cd_nom 95167)
+- Dispermotheca viscosa (L.) Beauverd, 1911 (cd_nom 95168)
+- Euphrasia brigantiaca (Rouy) Prain, 1913 (cd_nom 97734)
+- Euphrasia viscosa L., 1767 (cd_nom 97827)
+- Euphrasia viscosa proles brigantiaca Rouy, 1909 (cd_nom 153170)
+- Odontites alpestris Jord. & Fourr., 1868 (cd_nom 109824)

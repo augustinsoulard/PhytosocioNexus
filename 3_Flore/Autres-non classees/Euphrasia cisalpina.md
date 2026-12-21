@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Euphrasia alpina subsp. castaneorum Christ (cd_nom 161492)

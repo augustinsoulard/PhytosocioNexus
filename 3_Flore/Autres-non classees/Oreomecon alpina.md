@@ -22,3 +22,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Papaver alpinum L., 1753 (cd_nom 112276)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Caprifolium roseum Lam., 1779 (cd_nom 87837)
+- Chamaecerasus niger (L.) Medik., 1789 (cd_nom 90403)
+- Euchylia nigra (L.) Dulac, 1867 (cd_nom 97415)
+- Lonicera carpatica Kit., 1864 (cd_nom 106558)

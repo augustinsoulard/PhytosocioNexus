@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Taraxacum corsicum Soest, 1959 (cd_nom 125554)

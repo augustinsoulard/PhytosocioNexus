@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Hagaea alsinifolia Biv., 1815 (cd_nom 100705)
+- Lahaya alsinifolia (Biv.) Schult., 1819 (cd_nom 104842)
+- Mollia alsinifolia (Biv.) Spreng., 1825 (cd_nom 108731)
+- Polycarpon alsinifolium (Biv.) DC., 1828 (cd_nom 114509)
+- Polycarpon bivonae J.Gay, 1847 (cd_nom 114510)
+- Polycarpon diphyllum Cav., 1793 (cd_nom 114511)
+- Polycarpon peploides var. rotundifolium (Rouy) P.Fourn., 1936 (cd_nom 154500)
+- Polycarpon rotundifolium Rouy, 1891 (cd_nom 114516)
+- Polycarpon tetraphyllum proles alsinifolium (Biv.) Rouy & Foucaud, 1896 (cd_nom 153656)
+- Polycarpon tetraphyllum subsp. diphyllum (Cav.) O.Bolòs & Font Quer, 1962 (cd_nom 139031)
+- Polycarpon tetraphyllum var. alsinifolium (Biv.) Arcang., 1882 (cd_nom 953990)

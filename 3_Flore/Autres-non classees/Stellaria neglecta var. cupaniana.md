@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Alsine cupaniana Jord. & Fourr., 1868 (cd_nom 81721)
+- Alsine cupaniana subsp. postii (Holmboe) Holub, 1986 (cd_nom 131245)
+- Alsine grandiflora Ten., 1815 (cd_nom 81740)
+- Alsine postii (Holmboe) Holub, 1998 (cd_nom 81772)
+- Stellaria cupaniana (Jord. & Fourr.) Bég., 1909 (cd_nom 124987)
+- Stellaria media subsp. cupaniana (Jord. & Fourr.) Nyman, 1878 (cd_nom 141442)
+- Stellaria media subsp. postii Holmboe, 1914 (cd_nom 141452)
+- Stellaria neglecta subsp. postii (Holmboe) Sam., 1934 (cd_nom 141456)
+- Stellaria postii (Holmboe) Slavík, Jarol. & Chrtek, 1993 (cd_nom 125031)

@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Sedum aizoon subsp. kamtschaticum (Fisch.) Fröd., 1931 (cd_nom 140846)
+- Sedum aizoon subsp. middendorffianum (Maxim.) R.T.Clausen (cd_nom 140847)
+- Sedum kamtschaticum Fisch., 1841 (cd_nom 122190)
+- Sedum kamtschaticum subsp. kamtschaticum Fisch., 1841 (cd_nom 140865)
+- Sedum middendorffianum Maxim., 1859 (cd_nom 122206)

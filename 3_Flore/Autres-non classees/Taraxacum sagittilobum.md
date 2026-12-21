@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Taraxacum exsertiforme Hagend., Soest & Zevenb., 1978 (cd_nom 719176)

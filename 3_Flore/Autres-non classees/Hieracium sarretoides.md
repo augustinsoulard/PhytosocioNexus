@@ -29,3 +29,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium christianbernardii de Retz, 1974 (cd_nom 101817)
+- Hieracium christianbernardii var. subarretoides de Retz, 1974 (cd_nom 968398)
+- Hieracium sonchoides subsp. sarretoides (Arv.-Touv. & H.J.Coste) Zahn, 1921 (cd_nom 136399)

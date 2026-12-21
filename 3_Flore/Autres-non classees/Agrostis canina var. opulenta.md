@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Agrostis canina var. opulentus Portal, 2009 (cd_nom 924273)

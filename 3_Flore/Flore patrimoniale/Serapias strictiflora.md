@@ -39,3 +39,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Serapias gracilis Kreutz, 1989 (cd_nom 122800)
+- Serapias gregaria Godfery, 1921 (cd_nom 122802)
+- Serapias lingua subsp. duriaei (Rchb.f. ex Batt.) Maire, 1931 (cd_nom 141000)
+- Serapias lingua subsp. duriaei (Rchb.f. ex Batt.) Soó, 1928 (cd_nom 1053816)
+- Serapias lingua subsp. tunetana B.Baumann & H.Baumann, 2005 (cd_nom 789282)
+- Serapias lingua var. duriaei Rchb.f. ex Batt., 1884 (cd_nom 151529)
+- Serapias mauretanica Schltr., 1923 (cd_nom 122817)
+- Serapias olbia var. gregaria (Godfery) E.Nelson, 1962 (cd_nom 151533)
+- Serapias strictiflora subsp. gregaria (Godfery) Kreutz, 2004 (cd_nom 1053817)

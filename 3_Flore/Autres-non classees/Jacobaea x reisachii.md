@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Senecio x jacobaeoides H.Lév., 1917 (cd_nom 122761)
+- Senecio x reisachii Grembl., 1837 (cd_nom 122774)

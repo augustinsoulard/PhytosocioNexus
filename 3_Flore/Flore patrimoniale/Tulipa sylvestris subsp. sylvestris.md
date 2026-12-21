@@ -39,3 +39,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tulipa australis subsp. gallica (Laun. ex Loisel.) K.Richt., 1890 (cd_nom 141994)
+- Tulipa balcanica Velen., 1893 (cd_nom 620974)
+- Tulipa biebersteiniana Schult. & Schult.f., 1829 (cd_nom 127920)
+- Tulipa gallica Laun. ex Loisel., 1820 (cd_nom 127933)
+- Tulipa hypanica Klokov & Zoz, 1936 (cd_nom 127936)
+- Tulipa quercetorum Klokov & Zoz, 1936 (cd_nom 127955)
+- Tulipa sylvestris subsp. balcanica (Velen.) Hayek (cd_nom 142002)
+- Tulipa sylvestris subsp. gallica (Laun. ex Loisel.) R.C.V.Douin, 1929 (cd_nom 142004)
+- Tulipa sylvestris subsp. grandiflora (Hy) Hayek (cd_nom 142005)
+- Tulipa tchitounyi Azn., 1917 (cd_nom 127967)
+- Tulipa thirkeana K.Koch, 1849 (cd_nom 127968)
+- Tulipa transtagana Brot., 1804 (cd_nom 127969)

@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cynoglossum nebrodense subsp. pustulatum (Boiss.) O.Bolòs & Vigo, 1995 (cd_nom 1026749)
+- Cynoglossum nebrodense var. pustulatum (Boiss.) Boiss., 1845 (cd_nom 1026751)

@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Renaux et al. - 2019 - Contribution au prodrome des végétations de France  les Carpino betuli - Fagetea sylvaticae Jakucs]]"
 ---
-Syn. : Groupement à Salvia glutinosa et Fraxinus excelsior Choisnet & Le Hénaff 2010 ; Symphyto tuberosi-Fraxinetum excelsioris Choisnet & Le Hénaff in Renaux, Le Hénaff & Choisnet 2015 nom. inval. (art. 5, 16).
 
 **Description :** Forêt dominée par les frênes ([[Fraxinus excelsior]], [[Fraxinus angustifolia]] et leur hybride) et [[Alnus glutinosa]]. Strate arbustive dense marquée par [[Buxus sempervirens]] et [[Corylus avellana]]. Strate herbacée ouverte caractérisée par des espèces des sols neutroclines ([[Melica uniflora]], [[Mercurialis perennis]], [[Hedera helix]]). Floraison printanière de [[Ficaria verna]] et [[Anemone nemorosa]].
 
@@ -37,3 +36,7 @@ Chorologie : Bordure sud-est du Massif central ; association connue des Cévenne
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Symphyto%20tuberosi-Fraxinetum%20excelsioris.png)
+
+## Synonymes
+- Groupement à Salvia glutinosa et Fraxinus excelsior Choisnet & Le Hénaff 2010
+- Symphyto tuberosi-Fraxinetum excelsioris Choisnet & Le Hénaff in Renaux, Le Hénaff & Choisnet 2015 nom. inval. (art. 5, 16)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arabis pumila auct. non Jacq., 1775 (cd_nom 83384)
+- Arabis pumila subsp. stellulata (Bertol.) Nyman, 1878 (cd_nom 154704)
+- Arabis schivereckiana Andrz., 1824 (cd_nom 83403)
+- Arabis schiwereckiana Andrz., 1824 (cd_nom 614946)
+- Arabis stellulata Bertol., 1813 (cd_nom 83410)

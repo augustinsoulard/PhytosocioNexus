@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fritillaria caussolensis Goaty & Pons ex Ardoino, 1867 (cd_nom 98968)
+- Fritillaria intermedia N.Terracc., 1896 (cd_nom 98971)
+- Fritillaria involucrata subsp. caussolensis (Goaty & Pons ex Ardoino) Arcang., 1894 (cd_nom 134728)
+- Fritillaria liburnica B.Lengyel, 1936 (cd_nom 98974)
+- Fritillaria orientalis Adams, 1805 (cd_nom 98982)
+- Fritillaria orsiniana Parl., 1857 (cd_nom 98983)
+- Fritillaria pollinensis N.Terracc., 1896 (cd_nom 98984)
+- Fritillaria tenella M.Bieb., 1808 (cd_nom 98986)

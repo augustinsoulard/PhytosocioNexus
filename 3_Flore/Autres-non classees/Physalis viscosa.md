@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Physalis fuscomaculata Rouville ex Dunal, 1852 (cd_nom 968812)
+- Physalis glabriuscula Dunal, 1852 (cd_nom 637468)
+- Physalis mendocina Phil., 1862 (cd_nom 985058)
+- Physalis pensylvanica L., 1763 (cd_nom 951777)
+- Physalis viscosa var. fuscomaculata (Rouville ex Dunal) Thell., 1912 (cd_nom 968808)

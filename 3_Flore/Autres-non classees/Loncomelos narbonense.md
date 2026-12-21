@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Beryllis stachyoides (Aiton) Salisb., 1866 (cd_nom 85802)
+- Ornithogalum arcuatum Velen. (cd_nom 111313)
+- Ornithogalum brachystachys K.Koch, 1849 (cd_nom 111323)
+- Ornithogalum brachystyla Zahar., 1978 (cd_nom 111324)
+- Ornithogalum brevistyla Wolfner, 1857 (cd_nom 111325)
+- Ornithogalum lacteum Vill., 1787 (cd_nom 111346)
+- Ornithogalum narbonense L., 1756 (cd_nom 111357)
+- Ornithogalum prasinantherum Zahar., 1977 (cd_nom 111365)
+- Ornithogalum pyramidale auct. non L., 1753 (cd_nom 159763)
+- Ornithogalum pyramidale subsp. narbonense (L.) Asch. & Graebn., 1907 (cd_nom 154918)
+- Ornithogalum pyrenaicum subsp. narbonense (L.) Bonnier & Layens, 1894 (cd_nom 138448)
+- Ornithogalum stachyoides Aiton, 1789 (cd_nom 111379)
+- Parthenostachys narbonensis (L.) Fourr., 1869 (cd_nom 112471)
+- Scilla montana Savi, 1804 (cd_nom 121636)

@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Agropyron x oliveri Druce, 1912 (cd_nom 80529)
+- Elymus x drucei (Stace) Lambinon, 2004 (cd_nom 621139)
+- Elymus x oliveri (Druce) Melderis & McClint., 1983 (cd_nom 96017)
+- Elymus x oliveri (Druce) Lambinon, 1983 (cd_nom 96018)
+- Elytrigia x drucei Stace, 2001 (cd_nom 160556)

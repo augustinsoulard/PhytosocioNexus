@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Origanum aestivum (Reut. ex Willk. & Lange) Kuntze, 1891 (cd_nom 111258)
+- Thymus aestivus Reut. ex Willk. & Lange, 1868 (cd_nom 126485)
+- Thymus x valentinus Rouy, 1888 (cd_nom 126579)

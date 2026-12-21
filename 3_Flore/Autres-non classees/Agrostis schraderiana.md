@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Agrostis agrostiflora (Beck) Rauschert, 1966 (cd_nom 80556)
+- Agrostis pilosa Schleich. ex Gaudin, 1811 (cd_nom 80703)
+- Agrostis tenella Willd. ex Spreng., 1815 (cd_nom 80774)
+- Agrostis tenella (Schrad.) Roem. & Schult., 1817 (cd_nom 618686)
+- Arundo tenella Schrad., 1806 (cd_nom 84221)
+- Calamagrostis agrostiflora Beck, 1890 (cd_nom 87205)
+- Calamagrostis pilosa (P.Beauv.) Greuter, 1968 (cd_nom 87270)
+- Calamagrostis schraderiana Cif. & Giacom., 1950 (cd_nom 87284)
+- Calamagrostis tenella auct. non Host, 1809, sensu Bonnier & Layens, 1894 (cd_nom 87292)
+- Calamagrostis tenella (Schrad.) Link, 1827 (cd_nom 87294)
+- Calamagrostis tenella var. aristata Mutel, 1837 (cd_nom 144965)
+- Calamagrostis tenella var. mutica Mutel, 1837 (cd_nom 144967)
+- Vilfa pilosa P.Beauv., 1812 (cd_nom 129447)

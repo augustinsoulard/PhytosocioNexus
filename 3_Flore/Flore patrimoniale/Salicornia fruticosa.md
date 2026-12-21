@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Arthrocnemum fruticosum (L.) Moq., 1840 (cd_nom 84086)
+- Halocnemum fruticosum (L.) D.Dietr., 1833 (cd_nom 100735)
+- Salicornia europaea var. fruticosa L., 1753 (cd_nom 151056)
+- Salicornia glauca Stokes, 1812 (cd_nom 160172)
+- Sarcocornia fruticosa (L.) A.J.Scott, 1978 (cd_nom 120842)
+- Sarcocornia fruticosa var. fruticosa (L.) A.J.Scott, 1978 (cd_nom 151192)

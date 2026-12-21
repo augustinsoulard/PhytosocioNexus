@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Cotoneaster crispii Exell, 1928 (cd_nom 717743)

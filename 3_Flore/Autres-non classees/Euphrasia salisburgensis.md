@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphrasia ceretanica Sennen, 1916 (cd_nom 97741)
+- Euphrasia cupraea Jord., 1852 (cd_nom 97746)
+- Euphrasia cuspidatissima St.-Lag., 1880 (cd_nom 97748)
+- Euphrasia officinalis subsp. salisburgensis (Funck) Bonnier, 1926 (cd_nom 134455)
+- Euphrasia olympica Halácsy & Sint., 1890 (cd_nom 97782)
+- Euphrasia salisburgensis proles cupreus (Jord.) Rouy, 1909 (cd_nom 153166)
+- Euphrasia salisburgensis proles soyeri (Timb.-Lagr.) Rouy, 1909 (cd_nom 153167)
+- Euphrasia salisburgensis subsp. cupraea (Jord.) Nyman, 1881 (cd_nom 134467)
+- Euphrasia soyeri Timb.-Lagr., 1862 (cd_nom 97810)

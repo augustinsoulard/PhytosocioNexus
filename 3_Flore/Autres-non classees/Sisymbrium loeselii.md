@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera loeselii (L.) E.H.L.Krause, 1902 (cd_nom 93379)
+- Hesperis loeselii (L.) Kuntze, 1891 (cd_nom 101458)
+- Leptocarpaea loeselii (L.) DC., 1821 (cd_nom 105731)
+- Leptocarpaea pseudoloeselii Schur (cd_nom 105732)
+- Nasturtium loeselianum E.H.L.Krause (cd_nom 109417)
+- Sisymbrium glabratum Stapf ex O.E.Schulz, 1924 (cd_nom 123830)
+- Sisymbrium hastifolium Stapf, 1886 (cd_nom 123834)
+- Sisymbrium hispidum Moench, 1802 (cd_nom 123837)
+- Sisymbrium scolare E.Fourn., 1865 (cd_nom 123891)
+- Turritis loeselii (L.) W.T.Aiton, 1812 (cd_nom 128016)

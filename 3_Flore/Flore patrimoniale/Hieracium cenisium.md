@@ -18,3 +18,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : VU
+
+## Synonymes
+- Hieracium dentatum subsp. callianthoides Arv.-Touv. & Briq., 1900 (cd_nom 135609)
+- Hieracium dentatum subsp. cenisium (Arv.-Touv.) Zahn, 1921 (cd_nom 135610)

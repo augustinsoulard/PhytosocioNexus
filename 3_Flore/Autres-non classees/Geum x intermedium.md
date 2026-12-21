@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Geum x rubifolium Lej., 1825 (cd_nom 100235)
+- Geum x umbrosum Dumort., 1827 (cd_nom 100240)

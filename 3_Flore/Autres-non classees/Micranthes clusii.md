@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hexaphoma pyrenaica Raf., 1837 (cd_nom 101530)
+- Hexaphoma viscida Raf., 1837 (cd_nom 101531)
+- Saxifraga clusii Gouan, 1773 (cd_nom 121011)
+- Saxifraga clusii subsp. clusii Gouan, 1773 (cd_nom 140611)
+- Saxifraga leucanthemifolia Lapeyr., 1801 (cd_nom 121102)
+- Saxifraga stellaris subsp. clusii (Gouan) Arcang., 1882 (cd_nom 140690)
+- Saxifraga stellaris subsp. clusii Bonnier & Layens, 1894 (cd_nom 140691)
+- Saxifraga stellaris var. clusii (Gouan) Gren., 1849 (cd_nom 151257)
+- Spathularia clusii (Gouan) Haw., 1821 (cd_nom 124482)

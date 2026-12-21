@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cerinthe aperta Clairv., 1811 (cd_nom 90245)
+- Cerinthe glauca Moench, 1794 (cd_nom 90252)

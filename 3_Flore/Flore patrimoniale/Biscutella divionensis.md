@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella ambigua auct. non DC., 1811, sensu Lorey & Duret, 1831 (cd_nom 162072)
+- Biscutella laevigata subsp. divionensis (Jord.) Rouy & Foucaud, 1895 (cd_nom 132150)

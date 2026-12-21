@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Acrostichum alpinum Bolton, 1790 (cd_nom 80119)
+- Acrostichum hyperboreum Lilj., 1793 (cd_nom 80122)
+- Ceterach alpinum (Bolton) DC., 1805 (cd_nom 90289)
+- Polypodium alpinum (Bolton) With., 1792 (cd_nom 114928)
+- Polypodium hyperboreum (Lilj.) Sw., 1801 (cd_nom 114969)
+- Trichocyclus hyperboreus (Lilj.) Dulac, 1867 (cd_nom 127145)
+- Woodsia hyperborea (Lilj.) R.Br., 1815 (cd_nom 130127)
+- Woodsia ilvensis subsp. alpina (Bolton) Asch., 1896 (cd_nom 142484)
+- Woodsia ilvensis subsp. hyperborea (Lilj.) Hartm., 1846 (cd_nom 142486)
+- Woodsia pilosella Rupr., 1845 (cd_nom 130129)

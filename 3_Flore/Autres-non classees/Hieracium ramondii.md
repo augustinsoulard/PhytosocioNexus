@@ -30,3 +30,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium chloroides Arv.-Touv. & Gaut., 1906 (cd_nom 101810)
+- Hieracium neochrysanthemum Arv.-Touv., 1913 (cd_nom 102250)
+- Hieracium pendulinum Arv.-Touv. & Gaut., 1904 (cd_nom 102320)
+- Hieracium ramondii subsp. chloroides (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136299)
+- Hieracium ramondii subsp. neochrysanthemum (Arv.-Touv.) Zahn, 1921 (cd_nom 136302)
+- Hieracium ramondii subsp. odontocerinthe Arv.-Touv. ex Zahn, 1921 (cd_nom 136304)
+- Hieracium ramondii subsp. pendulinum (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136305)
+- Hieracium ramondii subsp. ramondii Griseb., 1852 (cd_nom 162590)

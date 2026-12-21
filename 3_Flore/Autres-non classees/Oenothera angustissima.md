@@ -20,3 +20,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Oenothera muricata subsp. rubricuspis (Renner ex Rostanski) Weihe, 1972 (cd_nom 138156)
+- Oenothera parviflora subsp. angustissima (R.R.Gates) Munz, 1965 (cd_nom 138157)
+- Oenothera rubricuspis Renner ex Rostański, 1965 (cd_nom 109960)

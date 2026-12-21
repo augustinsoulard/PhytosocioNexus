@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Celsia caduca Moench, 1794 (cd_nom 89461)
+- Celsia orientalis L., 1753 (cd_nom 89464)
+- Verbascum elegans Salisb., 1796 (cd_nom 128570)

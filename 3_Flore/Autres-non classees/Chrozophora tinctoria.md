@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chrozophora hierosolymitana Spreng., 1826 (cd_nom 91008)
+- Chrozophora obliqua (Vahl) A. Juss., 1824 (cd_nom 91009)
+- Chrozophora obliqua (Vahl) A.Juss. ex Spreng., 1826 (cd_nom 1009722)
+- Chrozophora verbascifolia (Willd.) A.Juss. ex Spreng., 1826 (cd_nom 91011)
+- Chrozophora verbascifolia (Willd.) A.Juss., 1824 (cd_nom 1009723)
+- Croton obliquus Vahl, 1790 (cd_nom 93292)
+- Croton tinctorius L., 1753 (cd_nom 93293)
+- Croton verbascifolius Willd., 1805 (cd_nom 93294)
+- Ricinoides tinctoria (L.) Moench, 1794 (cd_nom 117803)
+- Tournesol tinctoria (L.) Baill., 1884 (cd_nom 1009721)
+- Tournesolia tinctoria (L.) Baill., 1892 (cd_nom 126908)
+- Tournesolia tinctoria (L.) Scop., 1777 (cd_nom 1009719)

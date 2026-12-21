@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Santolina chamaecyparissus subsp. chamaecyparissus L., 1753 (cd_nom 140561)
+- Santolina chamaecyparissus subsp. tomentosa Arcang., 1882 (cd_nom 140565)
+- Santolina chamaecyparissus var. provincialis (Jord. & Fourr.) Guinea, 1970 (cd_nom 1020221)
+- Santolina cupressiformis Lam., 1779 (cd_nom 120788)
+- Santolina dentata Moench, 1794 (cd_nom 120789)
+- Santolina marchii Arrigoni, 1977 (cd_nom 120793)
+- Santolina pallida Salisb., 1796 (cd_nom 120797)
+- Santolina provincialis Jord. & Fourr., 1869 (cd_nom 1020220)
+- Santolina tomentosa Pers., 1807 (cd_nom 620595)

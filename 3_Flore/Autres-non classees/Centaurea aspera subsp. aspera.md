@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Alophium tenuifolium Cass., 1829 (cd_nom 81684)
+- Calcitrapa heterophylla Moench, 1802 (cd_nom 87396)
+- Calcitrapa parviflora Lam., 1779 (cd_nom 87407)
+- Centaurea alophium DC., 1838 (cd_nom 89514)
+- Centaurea heterophylla Willd., 1803 (cd_nom 89612)
+- Centaurea isnardii L., 1753 (cd_nom 89618)
+- Centaurea parviflora Lam., 1779 (cd_nom 89661)
+- Centaurea praetermissa Martrin-Donos, 1852 (cd_nom 89670)
+- Cistrum isnardi Hill, 1762 (cd_nom 91625)
+- Polyacantha procumbens Gray, 1821 (cd_nom 114507)
+- Seridia microcephala Cass., 1827 (cd_nom 122890)
+- Triplocentron apulum (Lam.) Cass., 1828 (cd_nom 127616)

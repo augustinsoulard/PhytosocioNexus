@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acanthoxanthium spinosum (L.) Fourr., 1869 (cd_nom 79718)
+- Xanthium canescens (Costa) Widder (cd_nom 811182)
+- Xanthium spinosum f. inerme (Bel) O.Bolòs & Vigo, 1988 (cd_nom 162420)
+- Xanthium spinosum var. inerme Bel, 1893 (cd_nom 162419)

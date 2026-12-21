@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Antirrhinum pilosum Jacq., 1767 (cd_nom 1014741)
+- Linaria pilosa (Jacq.) DC., 1805 (cd_nom 1014742)
+- Sibthorpia prostrata Salisb., 1796 (cd_nom 123180)

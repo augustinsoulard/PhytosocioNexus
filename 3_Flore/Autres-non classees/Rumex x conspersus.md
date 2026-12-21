@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rumex x rechingeri Błocki, 1895 (cd_nom 119669)
+- Rumex x similatus Hausskn., 1885 (cd_nom 119677)

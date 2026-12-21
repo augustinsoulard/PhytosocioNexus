@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Potamogeton condylocarpus Tausch, 1836 (cd_nom 115241)
+- Potamogeton monogynus Webb & Berthel., 1847 (cd_nom 115277)
+- Potamogeton pusillus subsp. trichoides (Cham. & Schltdl.) Bonnier & Layens, 1894 (cd_nom 139208)
+- Potamogeton trichoides var. leiocarpus Asch., 1864 (cd_nom 150051)
+- Potamogeton trichoides var. monogynus Magnin, 1897 (cd_nom 150052)
+- Potamogeton tuberculatus Ten. & Guss., 1842 (cd_nom 115327)

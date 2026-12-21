@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Alnus suaveolens Req., 1825 (cd_nom 81578)
+- Alnus viridis proles suaveolens (Req.) Rouy, 1910 (cd_nom 152693)
+- Alnus viridis subsp. suaveolens (Req.) P.W.Ball, 1963 (cd_nom 131231)
+- Alnus viridis var. suaveolens (Req.) P. Fourn., 1935 (cd_nom 143300)
+- Alnus viridis var. suaveolens (Req.) Regel, 1861 (cd_nom 1024852)
+- Duschekia alnobetula subsp. suaveolens (Req.) Holub, 1986 (cd_nom 133993)

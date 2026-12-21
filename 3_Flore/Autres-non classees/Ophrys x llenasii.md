@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Ophrys x breviappendiculata (Duffort ex E.G.Camus) Soó, 1931 (cd_nom 110515)
+- Ophrys x laborei Duffort ex G.Keller, 1940 (cd_nom 110639)
+- Ophrys x llenasii Sennen, 1912 (cd_nom 110646)

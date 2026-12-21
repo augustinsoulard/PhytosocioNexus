@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus longiglandulosus Sudre, 1902 (cd_nom 119196)
+- Rubus serpens subsp. commiscibilis (P.J.Müll.) Boulay, 1900 (cd_nom 140277)
+- Rubus serpens var. elegans (P.J.Müll.) Boulay, 1900 (cd_nom 151002)
+- Rubus serpens var. puripulvis (Sudre) Sudre, 1913 (cd_nom 620533)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cornus erythrocarpa St.-Lag., 1884 (cd_nom 92495)
+- Cornus mascula L., 1759 (cd_nom 92498)
+- Cornus nudiflora Dumort., 1827 (cd_nom 92499)
+- Cornus praecox Stokes, 1812 (cd_nom 92500)
+- Cornus vernalis Salisb., 1796 (cd_nom 92503)

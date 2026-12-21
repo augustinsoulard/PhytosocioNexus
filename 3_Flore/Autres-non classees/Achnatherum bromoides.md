@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Agrostis bromoides L., 1767 (cd_nom 80584)
+- Agrostis stipata Koeler, 1802 (cd_nom 80758)
+- Andropogon hermaphroditum Pourr., 1788 (cd_nom 82447)
+- Aristella bromoides (L.) Bertol., 1835 (cd_nom 83757)
+- Calamagrostis gracilis Seenus, 1805 (cd_nom 87234)
+- Lasiagrostis bromoides (L.) Nevski & Roshev., 1934 (cd_nom 105103)
+- Stipa aristella L., 1768 (cd_nom 125129)
+- Stipa bromoides (L.) Dörfl., 1897 (cd_nom 125132)

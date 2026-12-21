@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Bassia crassifolia (Pall.) Soldano, 1994 (cd_nom 85625)
+- Bassia hirsuta (L.) Asch., 1867 (cd_nom 85626)
+- Chenolea hirsuta (L.) Arcang., 1882 (cd_nom 90676)
+- Chenopodium hirsutum L., 1753 (cd_nom 90739)
+- Chenopodium pallasianum Schult., 1809 (cd_nom 90780)
+- Echinopsilon hirsutum (L.) Moq., 1834 (cd_nom 95717)
+- Kochia hirsuta (L.) Nolte, 1826 (cd_nom 104586)
+- Kochia tripteris Dumort., 1827 (cd_nom 104597)
+- Salsola hirsuta (L.) L., 1762 (cd_nom 830407)
+- Suaeda albida Pall., 1803 (cd_nom 125250)
+- Suaeda crassifolia Pall., 1803 (cd_nom 125254)
+- Suaeda hirsuta (L.) Rchb., 1832 (cd_nom 125257)
+- Willemetia hirsuta (L.) Moq., 1834 (cd_nom 130109)

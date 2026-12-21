@@ -36,3 +36,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum cymbalaria L., 1753 (cd_nom 83033)
+- Antirrhinum hederaceum Lam., 1779 (cd_nom 83045)
+- Antirrhinum hederifolium Salisb., 1796 (cd_nom 83046)
+- Cymbalaria flabellifer A.Chev., 1937 (cd_nom 93757)
+- Cymbalaria gerbaultii A.Chev., 1937 (cd_nom 93758)
+- Cymbalaria glechomifolia A.Chev., 1937 (cd_nom 93759)
+- Cymbalaria globosa A.Chev., 1937 (cd_nom 93760)
+- Cymbalaria hederacea Gray, 1821 (cd_nom 93761)
+- Cymbalaria muralis f. muralis G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 613723)
+- Cymbalaria muralis f. toutonii (A.Chev.) Cufod., 1947 (cd_nom 613815)
+- Cymbalaria muralis f. triloba Czaja, 1960 (cd_nom 621574)
+- Cymbalaria muralis f. visianii Kümmerle ex Jav. (cd_nom 789037)
+- Cymbalaria muralis subsp. muralis G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 133588)
+- Cymbalaria muralis subsp. visianii (Kümmerle ex Jav.) D.A.Webb, 1972 (cd_nom 789301)
+- Cymbalaria toutonii A.Chev., 1937 (cd_nom 93765)
+- Elatine cymbalaria (L.) Moench, 1794 (cd_nom 95854)
+- Linaria acutangula Ten., 1831 (cd_nom 106139)
+- Linaria cymbalaria (L.) Mill., 1768 (cd_nom 106166)
+- Linaria toutonii A.Chev. (cd_nom 159949)

@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga continentalis (Engl. & Irmsch.) D.A.Webb, 1950 (cd_nom 121018)
+- Saxifraga hypnoides auct. non L., 1753 (cd_nom 160374)
+- Saxifraga hypnoides subsp. continentalis Engl. & Irmsch., 1916 (cd_nom 140645)
+- Saxifraga hypnoides var. cantabrica Boiss. & Reut. ex Engl., 1872 (cd_nom 151236)
+- Saxifraga hypnoides var. gemmifera Ser., 1830 (cd_nom 151237)
+- Saxifraga hypnoides var. pungens Engl. & Irmsch., 1916 (cd_nom 151238)

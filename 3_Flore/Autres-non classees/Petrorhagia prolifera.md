@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cylichnanthus prolifer (L.) Dulac, 1867 (cd_nom 93748)
+- Dianthus diminutus L., 1762 (cd_nom 94729)
+- Dianthus prolifer L., 1753 (cd_nom 94797)
+- Dianthus prolifer var. gracilis Martrin-Donos, 1862 (cd_nom 1022846)
+- Diosanthos proliferum (L.) Bubani, 1901 (cd_nom 95039)
+- Kohlrauschia prolifera (L.) Kunth, 1838 (cd_nom 104690)
+- Silene prolifera (L.) E.H.L.Krause, 1901 (cd_nom 123602)
+- Tunica prolifera (L.) Scop., 1762 (cd_nom 521655)

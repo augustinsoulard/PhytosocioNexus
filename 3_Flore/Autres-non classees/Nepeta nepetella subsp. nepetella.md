@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Nepeta delphinensis Mutel, 1836 (cd_nom 109518)
+- Nepeta grandiflora Mutel, 1830 (cd_nom 109521)
+- Nepeta graveolens Vill., 1787 (cd_nom 109523)
+- Nepeta lanceolata Lam., 1785 (cd_nom 109526)
+- Nepeta paniculata Mill., 1768 (cd_nom 109536)

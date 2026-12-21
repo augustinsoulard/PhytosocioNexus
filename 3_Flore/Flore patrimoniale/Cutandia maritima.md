@@ -38,3 +38,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Agropyron maritimum (L.) P.Beauv., 1812 (cd_nom 80484)
+- Brachypodium maritimum (L.) Roem. & Schult., 1817 (cd_nom 86281)
+- Cutandia maritima (L.) Barbey, 1885 (cd_nom 93663)
+- Festuca lanceolata Forssk., 1775 (cd_nom 98324)
+- Festuca maritima (L.) DC., 1805 (cd_nom 98359)
+- Festuca robusta Mutel, 1837 (cd_nom 98507)
+- Festuca robusta var. lanceolata (Forssk.) Mutel, 1837 (cd_nom 146958)
+- Poa maritima Pourr., 1788 (cd_nom 114275)
+- Sclerochloa maritima (L.) Sweet, 1826 (cd_nom 121865)
+- Sclerochloa triticum J.Woods, 1850 (cd_nom 121869)
+- Scleropoa maritima (L.) Parl., 1850 (cd_nom 121874)
+- Triticum maritimum L., 1762 (cd_nom 127769)

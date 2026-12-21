@@ -42,13 +42,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** **O** **N** D
 
-**Impacts écologiques** : **Local : **En région PACA : L'espèce n'a pas un impact très élevé dans les milieux qu'il colonise. Il peut cependant former des peuplements assez denses concurrençant les communautés végétales indigènes de certains milieux naturels (par ex. le long de la Durance) : les zones alluviales, les berges de cours d'eau, les ripisylves, les grèves, etc. Actuellement, il n'existe aucune station connue où *Bidens frondosa* concurrence *Bidens tripartita* en région PACA, mais ces deux espèces peuvent potentiellement être présentes sur les même stations.
+**Impacts écologiques** : **Local:** En région PACA : L'espèce n'a pas un impact très élevé dans les milieux qu'il colonise. Il peut cependant former des peuplements assez denses concurrençant les communautés végétales indigènes de certains milieux naturels (par ex. le long de la Durance) : les zones alluviales, les berges de cours d'eau, les ripisylves, les grèves, etc. Actuellement, il n'existe aucune station connue où *Bidens frondosa* concurrence *Bidens tripartita* en région PACA, mais ces deux espèces peuvent potentiellement être présentes sur les même stations.
 
 *Bidens frondosa* est présent dans l'habitat d’intérêt communautaire 3270-1 *Bidention des rivières et Chenopodion rubri (hors Loire)* (une station dans le Vaucluse, à Maubec). À noter que cette espèce est aussi présente, sans y être abondante, dans une station du Vaucluse (Beaumont de Pertuis) où est aussi présente l'espèce *Corispermum gallicum* protégée en région PACA. Cette station comprend aussi malheureusement d'autres espèces végétales exotiques envahissantes ou potentiellement envahissantes : *Xanthium orientale* subsp. *italicum*, *Erigeron canadensis*, etc.
 
-**D'après la bibliographie : ***Bidens frondosa* peut parfois former des populations assez denses dans les alluvions, les roselières, les thyphaies, les zones sableuses humides, les ripisylves, les berges d'étangs. Il entre en concurrence avec les *Bidens* indigènes (par ex. *Bidens tripartita*), car ils occupent la même niche écologique (Gruberova & Prach, 2003).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'espèce est recensée comme "mauvaise herbe agricole" notamment au Canada et en Chine (GCW, 2021)
+**D'après la bibliographie:** *Bidens frondosa* peut parfois former des populations assez denses dans les alluvions, les roselières, les thyphaies, les zones sableuses humides, les ripisylves, les berges d'étangs. Il entre en concurrence avec les *Bidens* indigènes (par ex. *Bidens tripartita*), car ils occupent la même niche écologique (Gruberova & Prach, 2003).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'espèce est recensée comme "mauvaise herbe agricole" notamment au Canada et en Chine (GCW, 2021)
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce.
@@ -74,9 +74,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Tison J., Jauzein P. & Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.). 2078 p.
 - **Val'hor, 2020.** *Bidens frondosa *[en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. ***Bidens frondosa* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MR, PB, LF, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Bidens frondosa* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, PB, LF, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=85957)
 
@@ -99,3 +99,8 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens frondosa var. anomala Porter ex Fernald, 1903 (cd_nom 144286)
+- Bidens frondosa var. frondosa L., 1753 (cd_nom 144287)
+- Bidens melanocarpa Wiegand, 1899 (cd_nom 85969)

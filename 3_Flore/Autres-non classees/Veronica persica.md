@@ -40,3 +40,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cardia filiformis Dulac, 1867 (cd_nom 88023)
+- Cochlidiosperma buxbaumii Opiz, 1852 (cd_nom 92069)
+- Pocilla persica (Poir.) Fourr., 1869 (cd_nom 114449)
+- Veronica areolata Colenso, 1892 (cd_nom 128799)
+- Veronica buxbaumii Ten., 1811 (cd_nom 128820)
+- Veronica buxbaumii var. kochiana Godr., 1843 (cd_nom 152394)
+- Veronica byzantina (Sm.) Britton, Sterns & Poggenb., 1888 (cd_nom 128822)
+- Veronica byzantina Mazziari, 1934 (cd_nom 128823)
+- Veronica diffusa Raf., 1838 (cd_nom 128852)
+- Veronica hospita Mert. & W.D.J.Koch, 1823 (cd_nom 128882)

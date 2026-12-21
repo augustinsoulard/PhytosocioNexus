@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Cistus longifolius Lam., 1786 (cd_nom 91766)
+- Cistus x populifolioides H.Lév., 1915 (cd_nom 91784)
+- Cistus x pourretii Rouy & Foucaud, 1895 (cd_nom 91786)
+- Ledonia heterophylla Spach, 1836 (cd_nom 105390)

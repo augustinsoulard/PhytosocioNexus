@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Azalea ferruginea (L.) Kuntze, 1891 (cd_nom 85458)
+- Chamaerhododendron ferrugineum (L.) Bubani, 1899 (cd_nom 90516)
+- Plinthochroma ferruginea (L.) Dulac, 1867 (cd_nom 114068)
+- Rhododendron ferrugineum subsp. ferrugineum L., 1753 (cd_nom 139953)
+- Rhododendron myrtifolium Schott & Kotschy, 1851 (cd_nom 117690)

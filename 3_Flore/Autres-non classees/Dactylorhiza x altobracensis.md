@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dactylorhiza x ruppertii (M.Schulze) Borsos & Soó, 1960 (cd_nom 94353)
+- Orchis x altobracensis H.J.Coste, 1897 (cd_nom 111024)
+- Orchis x ruppertii M.Schulze, 1899 (cd_nom 111186)

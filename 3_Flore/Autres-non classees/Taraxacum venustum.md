@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Taraxacum carinthiacum Soest, 1959 (cd_nom 125537)
+- Taraxacum complicatum Soest, 1959 (cd_nom 125550)

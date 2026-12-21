@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium periphanoides Zahn, 1905 (cd_nom 102324)
+- Hieracium periphanoides subsp. antennarium Arv.-Touv. & Faure ex Zahn, 1912 (cd_nom 136102)
+- Hieracium periphanoides subsp. periphanoides Zahn, 1905 (cd_nom 162576)
+- Hieracium periphanoides subsp. subniveum Arv.-Touv. & Hervier ex Zahn, 1923 (cd_nom 136103)

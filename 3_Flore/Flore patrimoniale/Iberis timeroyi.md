@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Iberis intermedia subsp. timeroyi (Jord.) Nyman, 1878 (cd_nom 136811)
+- Iberis linifolia subsp. timeroyi (Jord.) Moreno, 1984 (cd_nom 136823)

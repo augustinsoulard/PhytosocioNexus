@@ -50,3 +50,21 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Agropyron incrustatum Adamović, 1904 (cd_nom 80468)
+- Agropyron junceum subsp. obtusiflorum (DC.) K.Richt., 1890 (cd_nom 130899)
+- Agropyron littorale Dumort., 1824 (cd_nom 80481)
+- Agropyron littorale var. obtusiflorum (DC.) Dumort., 1824 (cd_nom 142727)
+- Agropyron obtusiflorum (DC.) Roem. & Schult., 1817 (cd_nom 80487)
+- Agropyron varnense (Velen.) Hayek, 1932 (cd_nom 80512)
+- Elymus elongatus subsp. ponticus (Podp.) Melderis, 1978 (cd_nom 134069)
+- Elymus obtusiflorus (DC.) Conert, 1997 (cd_nom 789073)
+- Elymus varnensis (Velen.) Runemark, 1972 (cd_nom 96012)
+- Elytrigia elongata subsp. pontica (Podp.) Gamisans, 1993 (cd_nom 134077)
+- Elytrigia pontica (Podp.) Holub, 1973 (cd_nom 96041)
+- Lophopyrum ponticum (Podp.) Á.Löve, 1984 (cd_nom 789072)
+- Thinopyrum ponticum (Podp.) Barkworth & D.R.Dewey, 1984 (cd_nom 126318)
+- Triticum obtusiflorum DC., 1813 (cd_nom 127776)
+- Triticum ponticum Podp., 1902 (cd_nom 127786)
+- Triticum varnense Velen., 1898 (cd_nom 127831)

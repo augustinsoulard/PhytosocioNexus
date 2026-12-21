@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Bougainvillea spectabilis var. glabra (Choisy) Hook., 1854 (cd_nom 631934)

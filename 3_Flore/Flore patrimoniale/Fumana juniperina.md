@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Fumana barrelieri sensu Rouy & Foucaud, 1895 (cd_nom 160229)
+- Fumana bracteifera Pau, 1930 (cd_nom 99013)
+- Fumana laevis subsp. juniperina (Lag. ex Dunal) Güemes & Molero, 1992 (cd_nom 134741)
+- Fumana thymifolia f. juniperina (Lag. ex Dunal) Grosser, 1903 (cd_nom 153222)
+- Fumana viscida var. juniperina (Lag. ex Dunal) Rouy & Foucaud, 1895 (cd_nom 147186)
+- Helianthemum juniperinum Lag. ex Dunal, 1824 (cd_nom 100938)

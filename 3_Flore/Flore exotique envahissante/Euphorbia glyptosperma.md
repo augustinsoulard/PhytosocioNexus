@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaesyce glyptosperma (Engelm.) Small, 1903 (cd_nom 90529)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rosa tomentosa subsp. vestita Nyman, 1878 (cd_nom 140146)
+- Rosa x vestita Godet, 1852 (cd_nom 118846)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Oenothera oehlkersi Kappus (cd_nom 109944)
+- Oenothera oehlkersi Kappus ex Rostański (cd_nom 109945)
+- Oenothera x oehlkersii Kappus ex Rostański, 1985 (cd_nom 608202)

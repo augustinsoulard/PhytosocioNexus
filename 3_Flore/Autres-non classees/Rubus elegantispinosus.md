@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus argenteus subsp. elegantispinosus A.Schumach., 1959 (cd_nom 140184)
+- Rubus elegans Utsch, 1885 (cd_nom 119064)

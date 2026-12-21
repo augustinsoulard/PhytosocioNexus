@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Anacamptorchis klingei P. Fourn., 1928 (cd_nom 130167)
+- x Anacamptorchis larzacensis H.Kurze & O.Kurze, 1990 (cd_nom 130169)

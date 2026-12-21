@@ -51,3 +51,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Veronica tournefortii C.C.Gmel., 1805 (cd_nom 129026)

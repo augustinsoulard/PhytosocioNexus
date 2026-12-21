@@ -21,3 +21,6 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Cynoglossum nebrodense auct. non Guss., 1827 (cd_nom 1026747)

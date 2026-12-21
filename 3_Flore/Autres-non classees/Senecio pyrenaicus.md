@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Senecio persicifolius Ramond, 1790 (cd_nom 122685)
+- Senecio rotundifolius Lapeyr., 1813 (cd_nom 122707)
+- Senecio tournefortii Lapeyr., 1813 (cd_nom 122734)

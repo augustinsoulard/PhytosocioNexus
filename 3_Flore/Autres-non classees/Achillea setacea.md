@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Achillea millefolium subsp. setacea (Waldst. & Kit.) Čelak. (cd_nom 618643)

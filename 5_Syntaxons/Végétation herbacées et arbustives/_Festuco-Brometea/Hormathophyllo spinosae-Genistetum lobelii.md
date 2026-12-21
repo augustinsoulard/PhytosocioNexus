@@ -12,8 +12,6 @@ sources:
   - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 
-Syn. : Genistetum lobelii (Molin. 1934) Molin. & Archiloque 1967, variante à Ptilotrichum spinosum R.J. Loisel 1976.
-
 **Description :** Végétation herbacée vivace diversifiée, structurée par des chaméphytes épineux, en particulier [[Genista lobelii]] et Hormathophylla spinosa. Le recouvrement est variable mais généralement fort (en moyenne 62 % dans les relevés).
 
 **Espèces indicatrices** : Hormathophylla spinosa, [[Santolina decumbens]], [[Genista lobelii]] (combinaison caractéristique, tab. 7 : Hormathophylla spinosa V, Santolina decumbens V, Genista lobelii IV).
@@ -35,3 +33,6 @@ Syn. : Genistetum lobelii (Molin. 1934) Molin. & Archiloque 1967, variante à Pt
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Hormathophyllo%20spinosae-Genistetum%20lobelii.png)
+
+## Synonymes
+- Genistetum lobelii (Molin. 1934) Molin. & Archiloque 1967, variante à Ptilotrichum spinosum R.J. Loisel 1976

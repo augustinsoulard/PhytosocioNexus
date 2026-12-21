@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Marrubium album St.-Lag., 1889 (cd_nom 107377)
+- Marrubium album Garsault, 1764 (cd_nom 1036838)
+- Marrubium apulum Ten., 1811 (cd_nom 107378)
+- Marrubium ballotoides Boiss. & Balansa, 1859 (cd_nom 107381)
+- Marrubium germanicum Schrank ex Steud., 1821 (cd_nom 107386)
+- Marrubium hamatum Kunth, 1818 (cd_nom 1036832)
+- Marrubium vaillantii Coss. & Germ., 1843 (cd_nom 107396)
+- Marrubium vulgare subsp. apulum (Ten.) H.Lindb., 1946 (cd_nom 137583)
+- Marrubium vulgare subsp. vulgare L., 1753 (cd_nom 160522)
+- Marrubium vulgare var. lanatum Benth., 1834 (cd_nom 148504)
+- Marrubium vulgare var. vaillantii (Coss. & Germ.) P.Fourn., 1937 (cd_nom 148505)
+- Prasium marrubium E.H.L. Krause, 1903 (cd_nom 115801)

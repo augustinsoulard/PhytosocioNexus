@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carex argentea Chaix ex Vill., 1787 (cd_nom 88351)
+- Carex argentea J.F.Gmel., 1791 (cd_nom 88352)
+- Carex nemorosa Schrank, 1789 (cd_nom 88715)

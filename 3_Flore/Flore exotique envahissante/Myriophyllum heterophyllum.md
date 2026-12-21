@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Prévention ; Pyrénées : Prévention ; Méd. Occ. : Prévention ; Méd. PACA : Prévention ; Massif Central : Prévention ; Alpine : Prévention
 
 **Description** :
-- **Port : **plante herbacée aquatique vivace enracinée. Une forme terrestre existe, mais il s'agit plutôt d'une stratégie de survie.
+- **Port:** plante herbacée aquatique vivace enracinée. Une forme terrestre existe, mais il s'agit plutôt d'une stratégie de survie.
 - **Tige** : robuste, elle peut dépasser de l'eau de 10-15 cm.
 - **Fleurs** : les fleurs femelles sont petites, rouges, à l'aisselle des feuilles émergées. Floraison de mai à octobre.
 - **Fruits** : pas de production de graines dans l'aire d'introduction.
@@ -46,9 +46,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le myriophylle hétérophylle peut former des populations denses, pouvant éliminer par compétition les espèces végétales indigènes. Ses populations entraînent une diminution de l’intensité lumineuse, une baisse de la teneur en oxygène dissous dans l’eau, une augmentation du pH et une augmentation de la sédimentation (eutrophisation), ce qui a des effets négatifs sur les populations de plantes et de poissons indigènes. De plus, la dégradation de la biomasse formée par le myriophylle hétérophylle libère des substances toxiques comme l’ammoniac, le sulfure d’hydrogène ou le méthane.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les populations denses formées par le myriophylle hétérophylle peuvent nuire à la pêche et aux activités nautiques. Elles peuvent également augmenter le risque d'inondation en augmentant la sédimentation et en réduisant l'écoulement de l'eau.
+**Impacts écologiques** : **D'après la bibliographie:** Le myriophylle hétérophylle peut former des populations denses, pouvant éliminer par compétition les espèces végétales indigènes. Ses populations entraînent une diminution de l’intensité lumineuse, une baisse de la teneur en oxygène dissous dans l’eau, une augmentation du pH et une augmentation de la sédimentation (eutrophisation), ce qui a des effets négatifs sur les populations de plantes et de poissons indigènes. De plus, la dégradation de la biomasse formée par le myriophylle hétérophylle libère des substances toxiques comme l’ammoniac, le sulfure d’hydrogène ou le méthane.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les populations denses formées par le myriophylle hétérophylle peuvent nuire à la pêche et aux activités nautiques. Elles peuvent également augmenter le risque d'inondation en augmentant la sédimentation et en réduisant l'écoulement de l'eau.
 
 **Gestion** :
 - **Prévention** : Éviter d'acheter cette espèce pour l'ornement des étangs, bassins et des aquariums. Le myriophylle hétérophylle est désormais inscrit sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -60,7 +60,7 @@ Le **hersage**, qui consiste à gratter le fond du cours d'eau, permet de dérac
 Des **toiles opaques** peuvent être posées au fond de l'eau durant 45 à 60 jours afin de stopper la pénétration de la lumière et donc la croissance du myriophylle hétérophylle. Cependant, les toiles bloquent également la lumière pour les plantes indigènes, cette méthode est donc plutôt utilisée pour des peuplements monospécifiques.
 
 Un **assec** prolongé peut également être utilisé comme méthode de contrôle, mais il peut avoir un impact négatif sur la flore et la faune indigènes présentes sur le site envahi.
-- **Méthodes de contrôle ou d’éradication chimiques** : De nombreux herbicides ont été utilisés aux États-Unis pour lutter contre le myriophylle hétérophylle, avec plus ou moins de succès. Cependant, depuis 2009 en France, tous les herbicides sont interdits dans les milieux aquatiques ou humides.** Pour rappel, l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
+- **Méthodes de contrôle ou d’éradication chimiques** : De nombreux herbicides ont été utilisés aux États-Unis pour lutter contre le myriophylle hétérophylle, avec plus ou moins de succès. Cependant, depuis 2009 en France, tous les herbicides sont interdits dans les milieux aquatiques ou humides. **Pour rappel, l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Les **carpes chinoises** (*Ctenopharyngodon idella*) peuvent réduire les populations de myriophylle hétérophylle mais ne permettent pas de l'éliminer. Cependant, en France, il est **interdit** d'introduire ces espèces en milieux naturels ou semi-naturels.
 - **Méthodes inefficaces ou inappropriées** : Le **faucardage mécanique utilisé seul **accentue la propagation du myriophylle hétérophylle en produisant de très nombreux fragments. L'efficacité de cette technique utilisée seule est de plus limitée : elle ne permet de faire disparaître que transitoirement la partie visible des herbiers.
 
@@ -87,9 +87,9 @@ Les engins et outils doivent faire l'objet d'un **nettoyage**, avant de traiter 
 - **EPPO, 2016**. *Myriophyllum heterophyllum* Michaux. European and Mediterranean Plant Protection Organization. *Bulletin OEPP/EPPO*, 46: 20–24.
 - **Val'hor, 2020**. *Myriophyllum heterophyllum *[en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021.** Myriophyllum heterophyllum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Myriophyllum heterophyllum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=109144)
 

@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Coelas procumbens (L.) Dulac, 1867 (cd_nom 92092)
+- Dactylophyllum sibbaldii (Haller f.) Spenn., 1829 (cd_nom 94233)
+- Potentilla perpusilla Hook.f., 1876 (cd_nom 620703)
+- Potentilla procumbens (L.) Clairv., 1811 (cd_nom 115607)
+- Potentilla sibbaldia Kurtz, 1894 (cd_nom 985128)
+- Potentilla sibbaldii Haller f., 1818 (cd_nom 115647)
+- Sibbaldia aphanopetala Hand.-Mazz., 1936 (cd_nom 123170)
+- Sibbaldia cuneata Edgew., 1846 (cd_nom 123171)
+- Sibbaldia macrophylla Turcz., 1836 (cd_nom 123172)
+- Sibbaldia olgae Juz. & Ovcz., 1941 (cd_nom 123173)
+- Sibbaldia parviflora Willd., 1799 (cd_nom 123174)
+- Sibbaldia perpusilla (Hook.f.) Chatterjee, 1938 (cd_nom 123175)
+- Sibbaldia semiglabra C.A.Mey., 1849 (cd_nom 123177)
+- Sibbaldia taiwanensis H.L.Li, 1952 (cd_nom 123178)

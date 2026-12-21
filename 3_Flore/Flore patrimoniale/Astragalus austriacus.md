@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus dichopterus Pall., 1800 (cd_nom 84832)
+- Astragalus sulcatus Lam., 1779 (cd_nom 84908)
+- Craccina austriaca (Jacq.) Steven, 1856 (cd_nom 92774)
+- Oxytropis dichoptera (Pall.) DC., 1802 (cd_nom 111975)
+- Oxytropis oloptera DC. (cd_nom 111994)
+- Tragacantha austriaca (Jacq.) Kuntze, 1891 (cd_nom 126967)

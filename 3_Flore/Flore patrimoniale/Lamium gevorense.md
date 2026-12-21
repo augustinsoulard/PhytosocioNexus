@@ -16,3 +16,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : S
 * **Liste rouge nationale** : VU
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
+
+## Synonymes
+- Lamium bifidum subsp. gevorense Gómez Hern., 1977 (cd_nom 621675)

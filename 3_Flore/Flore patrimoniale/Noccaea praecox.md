@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Noccaea praecox subsp. praecox (Wulfen) F.K.Mey., 1973 (cd_nom 138098)
+- Thlaspi praecox Wulfen, 1789 (cd_nom 126381)
+- Thlaspi praecox subsp. tricastanorum Breistr., 1967 (cd_nom 141672)

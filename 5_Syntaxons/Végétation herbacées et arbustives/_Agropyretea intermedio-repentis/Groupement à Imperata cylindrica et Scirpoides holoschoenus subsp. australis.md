@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : incl. Imperato-Erianthetum Molin. & Tallon 1965 imperatetosum Molin. & Tallon 1965. 
 
 Physionomie : Végétation herbacée vivace marquée physionomiquement par la présence et le recouvrement d’[[Imperata cylindrica]] associée à quelques touffes de [[Scirpoides holoschoenus subsp. australis]]. 
 
@@ -26,3 +25,6 @@ Note Catalogue BdR (13) : La conception historique de l’Imperato-Erianthetum d
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Groupement%20%C3%A0%20Imperata%20cylindrica%20et%20Scirpoides%20holoschoenus%20subsp.%20australis.png)
+
+## Synonymes
+- incl. Imperato-Erianthetum Molin. & Tallon 1965 imperatetosum Molin. & Tallon 1965

@@ -35,3 +35,9 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Heterandra reniformis P.Beauv., 1799 (cd_nom 101497)
+- Heteranthera acuta Willd., 1801 (cd_nom 101500)
+- Leptanthus reniformis (Ruiz & Pav.) Michx., 1803 (cd_nom 105720)
+- Schollera reniformis (Ruiz & Pav.) Kuntze, 1891 (cd_nom 121591)

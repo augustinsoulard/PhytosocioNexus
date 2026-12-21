@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Thesium alpinum subsp. pratense (Ehrh. ex Schrad.) Bonnier & Layens, 1894 (cd_nom 141643)
+- Thesium pratense Ehrh. ex Schrad., 1790 (cd_nom 126309)
+- Thesium pyrenaicum subsp. pratense (Ehrh. ex Schrad.) O.Schwarz, 1949 (cd_nom 141649)
+- Xerolophus pratensis (Ehrh. ex Schrad.) Dulac, 1867 (cd_nom 130529)

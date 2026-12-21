@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Saxifraga corsica subsp. corsica (Ser.) Gren. & Godr., 1848 (cd_nom 140612)
+- Saxifraga granulata subsp. corsica (Ser.) Arcang., 1882 (cd_nom 140636)
+- Saxifraga granulata var. corsica Ser., 1828 (cd_nom 151229)
+- Saxifraga russoi auct. non C.Presl, 1822 (cd_nom 1077893)

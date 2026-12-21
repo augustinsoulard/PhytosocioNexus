@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Alsinanthe biflora (L.) Rchb., 1842 (cd_nom 81687)
+- Arenaria apetala Vill., 1779 (cd_nom 83539)
+- Arenaria bavarica Pall., 1773 (cd_nom 83543)
+- Arenaria biflora var. apetala (Vill.) Cariot & St.-Lag., 1889 (cd_nom 143755)
+- Arenaria rotundifolia M.Bieb., 1808 (cd_nom 83644)
+- Sabulina biflora (L.) Rchb., 1832 (cd_nom 119738)

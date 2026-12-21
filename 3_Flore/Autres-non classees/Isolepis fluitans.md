@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Baeothryon fluitans (L.) Friche-Joset & Montandon, 1856 (cd_nom 85477)
+- Clavula fluitans (L.) Dumort., 1827 (cd_nom 91839)
+- Cyperus fluitans (L.) Missbach & E.H.L.Krause, 1900 (cd_nom 93932)
+- Eleocharis fluitans (L.) Hook., 1830 (cd_nom 95902)
+- Eleogiton curvula Nees, 1834 (cd_nom 95944)
+- Eleogiton fascicularis Nees, 1835 (cd_nom 710376)
+- Eleogiton fluitans (L.) Link, 1827 (cd_nom 95948)
+- Isolepis fascicularis (Nees) Kunth, 1837 (cd_nom 708429)
+- Scirpidiella fluitans (L.) Rauschert, 1983 (cd_nom 121671)
+- Scirpus fluitans L., 1753 (cd_nom 121714)
+- Scirpus fluitans var. fascicularis (Nees) Boeckeler, 1870 (cd_nom 708430)
+- Scirpus stolonifer Roth, 1794 (cd_nom 121788)

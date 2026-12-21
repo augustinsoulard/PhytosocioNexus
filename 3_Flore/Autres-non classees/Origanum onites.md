@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Majorana onites (L.) Benth., 1834 (cd_nom 1029246)

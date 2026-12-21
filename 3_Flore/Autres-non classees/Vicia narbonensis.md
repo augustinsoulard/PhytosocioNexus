@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bona narbonensis (L.) Medik., 1787 (cd_nom 86137)
+- Faba narbonensis (L.) Schur, 1877 (cd_nom 97917)
+- Vicia latifolia Moench, 1794 (cd_nom 129208)
+- Vicia narbonensis var. integrifolia Ser., 1825 (cd_nom 152456)
+- Vicia platycarpos Roth, 1787 (cd_nom 1012387)
+- Vicia serratifolia subsp. salmonea Mouterde, 1970 (cd_nom 142238)

@@ -51,3 +51,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lagocodes hyacinthoides (L.) Raf., 1837 (cd_nom 104814)
+- Prospero hyacinthoideum Salisb., 1866 (cd_nom 115976)
+- Scilla eriophora Mill., 1768 (cd_nom 121617)
+- Scilla hyacinthoides L., 1767 (cd_nom 121625)
+- Scilla parviflora Salisb., 1796 (cd_nom 121643)

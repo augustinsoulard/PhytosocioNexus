@@ -32,3 +32,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Lantana mutabilis Salisb., 1796 (cd_nom 104930)

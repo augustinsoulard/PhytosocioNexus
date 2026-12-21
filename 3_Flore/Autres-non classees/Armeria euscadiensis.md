@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Armeria cantabrica var. maritima Rouy, 1895 (cd_nom 143791)

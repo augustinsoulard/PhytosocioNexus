@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gymnadenia conopsea proles pyrenaica (Philippe) Rouy, 1912 (cd_nom 153269)
+- Gymnadenia conopsea subsp. pyrenaica (Philippe) K.Richt., 1890 (cd_nom 135136)
+- Gymnadenia odoratissima subsp. longicalcarata C.E.Hermos. & Sabando, 1996 (cd_nom 619563)
+- Gymnadenia odoratissima var. pyrenaica (Philippe) P.Delforge, 2000 (cd_nom 619562)
+- Orchis pyrenaica Philippe, 1859 (cd_nom 110969)

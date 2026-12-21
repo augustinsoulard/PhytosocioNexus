@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : herbe annuelle.
+- **Port** : herbe annuelle.
 
 **Milieux** : **Milieux agricoles ; Milieux anthropiques**
 
@@ -42,12 +42,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J A **S** **O** N D
 
-**Impacts écologiques** : **Local : **En région PACA : mentionné dans quelques localités du Vaucluse, il reste ponctuel dans les vignes et dans les milieux perturbés où il forme des tapis denses. Très peu répandu, il n'a pas d'impacts connus sur la flore indigène actuellement.
+**Impacts écologiques** : **Local:** En région PACA : mentionné dans quelques localités du Vaucluse, il reste ponctuel dans les vignes et dans les milieux perturbés où il forme des tapis denses. Très peu répandu, il n'a pas d'impacts connus sur la flore indigène actuellement.
 
-**D'après la bibliographie : **Le cenchrus à longues épines peut remplacer la végétation indigène et altérer les communautés végétales. Il envahit notamment des réserves naturelles en Ukraine.
-**Impacts sanitaires** : **D'après la bibliographie : **Les fruits épineux peuvent blesser.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le cenchrus à longues épines peut envahir les systèmes agricoles, où il entre en compétition avec les cultures (soja, maïs, sorgho, etc.) pour l'eau, les nutriments et la lumière. Il peut réduire la quantité et la qualité des récoltes. Les fruits épineux peuvent blesser le bétail et réduire la qualité de la laine en s'y accrochant. Ils peuvent également contaminer les fruits secs et le foin.
-**Aspects positifs** : **D'après la bibliographie : **Le cenchrus à longues épines est un bon fourrage pour le bétail à l'état végétatif.
+**D'après la bibliographie:** Le cenchrus à longues épines peut remplacer la végétation indigène et altérer les communautés végétales. Il envahit notamment des réserves naturelles en Ukraine.
+**Impacts sanitaires** : **D'après la bibliographie:** Les fruits épineux peuvent blesser.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le cenchrus à longues épines peut envahir les systèmes agricoles, où il entre en compétition avec les cultures (soja, maïs, sorgho, etc.) pour l'eau, les nutriments et la lumière. Il peut réduire la quantité et la qualité des récoltes. Les fruits épineux peuvent blesser le bétail et réduire la qualité de la laine en s'y accrochant. Ils peuvent également contaminer les fruits secs et le foin.
+**Aspects positifs** : **D'après la bibliographie:** Le cenchrus à longues épines est un bon fourrage pour le bétail à l'état végétatif.
 
 **Gestion** :
 - **Prévention** : La méthode permettant de limiter la propagation du cenchrus à longues épines la plus efficace est la **prévention**. Plus le milieu naturel est en bon état de conservation, moins il y a de risques que le cenchrus à longues épines puisse l'envahir.
@@ -76,9 +76,9 @@ Une méthode de surveillance par détection précoce et réaction rapide ("*seek
 - **Verloove F., Sánchez Gullón E., 2012.** A taxonomic revision of non-native *Cenchrus* s.str. (*Paniceae, Poaceae*) in the Mediterranean area. *Willdenowia,* 42: 67-75.
 - **Wolf K., 2016.** *Cenchrus longispinus* Risk Assessment [en ligne]. California Invasive Plant Council. Disponible sur : http://www.cal-ipc.org/plants/risk/cenchrus-longispinus-risk/ (page consultée le 13/03/18).
 
-**Citation recommandée** : **CBNMed, 2021**. Cenchrus longispinus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Cenchrus longispinus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, AC, MP, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=89489)
 
@@ -100,3 +100,8 @@ Une méthode de surveillance par détection précoce et réaction rapide ("*seek
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cenchrus echinatus f. longispinus Hack., 1903 (cd_nom 152936)
+- Cenchrus incertus auct. non M.A.Curtis, 1835 (cd_nom 789963)
+- Cenchrus tribuloides auct. non L., 1753 p.p. (cd_nom 790169)

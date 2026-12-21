@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Absinthium arborescens Vaill., 1754 (cd_nom 79661)
+- Absinthium arborescens Moench, 1794 (cd_nom 79662)
+- Artemisia elegans Salisb., 1796 (cd_nom 83968)

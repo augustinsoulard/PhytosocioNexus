@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Offerhaus - 2026 - Contribution étude phytosociologique étage mésoméditerranéen des Alpes-Maritimes]]"
 ---
-Syn. : Melico uniflorae-Ostryetum Lapraz 1979 nom. inval. (art. 5) pro parte ; nom muté : Melico uniflorae-Carpinetum ostryae Lapraz nom. mut. nov. et ass. nov. hoc loco (Offerhaus 2026).
 
 **Description :** Forêt riveraine dominée majoritairement par [[Carpinus ostrya]], [[Alnus glutinosa]], [[Populus alba]], [[Populus nigra]] subsp. neapolitana, [[Fraxinus ornus]]. Secondairement recouvrants dans la strate arborée : [[Laurus nobilis]], [[Acer campestre]], [[Ulmus minor]], [[Tilia platyphyllos]], [[Fraxinus angustifolia]], [[Acer opalus]] subsp. opalus, [[Quercus pubescens]], [[Quercus ilex]]. La strate arbustive, au recouvrement faible à moyen, comprend [[Laurus nobilis]], [[Ligustrum vulgare]], [[Cornus sanguinea]], [[Corylus avellana]], [[Hippocrepis emerus]], [[Euonymus europaeus]], [[Crataegus monogyna]]. La strate herbacée présente un recouvrement moyen, avec [[Hedera helix]], [[Melica uniflora]], [[Carex pendula]], [[Geranium nodosum]], [[Aegopodium podagraria]], [[Salvia glutinosa]], [[Symphytum bulbosum]], [[Brachypodium sylvaticum]], [[Primula vulgaris]] subsp. vulgaris, [[Mercurialis perennis]]...
 
@@ -36,3 +35,7 @@ Chorologie : Alpes-Maritimes (vallon de Saint-Blaise, rivières de la Cagne, du 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Melico%20uniflorae-Ostryetum%20carpinifoliae.png)
+
+## Synonymes
+- Melico uniflorae-Ostryetum Lapraz 1979 nom. inval. (art. 5) pro parte
+- nom muté : Melico uniflorae-Carpinetum ostryae Lapraz nom. mut. nov. et ass. nov. hoc loco (Offerhaus 2026)

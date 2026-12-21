@@ -17,3 +17,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : régionale
+
+## Synonymes
+- Kengia serotina subsp. serotina (L.) Packer, 1960 (cd_nom 136991)

@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Cestrum campestre Griseb., 1879 (cd_nom 90284)
+- Cestrum foetidissimum Jacq., 1798 (cd_nom 90285)
+- Cestrum salicifolium Kunth ex Spreng., 1825 (cd_nom 90287)
+- Cestrum virgatum Ruiz & Pav., 1799 (cd_nom 90288)

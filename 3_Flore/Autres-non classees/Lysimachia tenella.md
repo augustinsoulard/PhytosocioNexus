@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Anagallis palustris Clairv., 1811 (cd_nom 82337)
+- Anagallis repens Pomel, 1874 (cd_nom 82344)
+- Anagallis serpyllifolia Dumort., 1827 (cd_nom 82345)
+- Anagallis tenella (L.) L., 1771 (cd_nom 82346)
+- Euparea bractealis Baudo, 1843 (cd_nom 97431)
+- Jirasekia alpina F.W.Schmidt, 1793 (cd_nom 104053)
+- Jirasekia tenella (L.) Rchb., 1831 (cd_nom 104054)
+- Lysimachia pumila Klatt (cd_nom 107076)

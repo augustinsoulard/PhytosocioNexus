@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium calopogon (Touton & Zahn) Prain, 1913 (cd_nom 610142)
+- Hieracium calyptadenum Arv.-Touv., 1913 (cd_nom 101766)
+- Hieracium cryptadenum subsp. calopogon (Arv.-Touv.) Zahn (cd_nom 135580)
+- Hieracium glaucopsis subsp. trichoglaucopsis (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135740)
+- Hieracium trichoglaucopsis Arv.-Touv. & Gaut., 1905 (cd_nom 102663)

@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Sparganium minimum Wallr., 1840 (cd_nom 124410)
+- Sparganium minimum Fr., 1846 (cd_nom 161934)

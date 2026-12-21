@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca indigesta subsp. heteroidea (Verg.) Kerguélen, 1975 (cd_nom 134541)
+- Festuca ochroleuca subsp. heteroidea (Verg.) Markgr.-Dann., 1978 (cd_nom 134566)
+- Festuca ovina var. heteroidea Verg., 1928 (cd_nom 154376)

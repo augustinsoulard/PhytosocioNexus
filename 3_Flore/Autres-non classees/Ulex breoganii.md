@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Ulex gallii subsp. breoganii (Castrov. & Valdés Berm.) Rivas Mart., T.E.Díaz, Fern.Prieto, Loidi & Penas, 1984 (cd_nom 142023)
+- Ulex minor subsp. breoganii Castrov. & Valdés Berm., 1983 (cd_nom 142025)

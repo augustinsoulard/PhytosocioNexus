@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Peucedanum italicum Mill., 1768 (cd_nom 112860)
+- Peucedanum officinale subsp. italicum (Mill.) Arcang., 1882 (cd_nom 138666)
+- Selinum officinale (L.) Vest, 1806 (cd_nom 122369)
+- Selinum peucedanum Crantz, 1767 (cd_nom 122379)
+- Selinum peucedanum F.H.Wigg. (cd_nom 122380)
+- Selinum peucedanum Weber, 1780 (cd_nom 614179)

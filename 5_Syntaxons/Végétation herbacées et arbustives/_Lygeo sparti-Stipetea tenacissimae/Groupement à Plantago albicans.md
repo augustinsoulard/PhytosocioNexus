@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Convolvuleto - Ononidetum pubescentis sensu Molin. 1980
 
 **Description :** Végétation herbacée vivace basse, largement dominée par Plantago albicans lui conférant une teinte grisâtre caractéristique. Le recouvrement est variable mais laisse toujours assez d'ouvertures pour l'expression d'une composante théophytique diversifiée.
 
@@ -25,3 +24,6 @@ Végétation peu caractérisée, méconnue et peut-être aujourd'hui trop dégra
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Groupement%20%C3%A0%20Plantago%20albicans.png)
+
+## Synonymes
+- Convolvuleto - Ononidetum pubescentis sensu Molin. 1980

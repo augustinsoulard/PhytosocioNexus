@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Polygala oxyptera Rchb., 1823 (cd_nom 114577)
+- Polygala vulgaris proles oxyptera (Rchb.) Rouy & Foucaud, 1896 (cd_nom 153661)
+- Polygala vulgaris subsp. illyrica Hayek, 1921 (cd_nom 139064)
+- Polygala vulgaris subsp. tempskyana Degen & Dörfl., 1897 (cd_nom 139074)

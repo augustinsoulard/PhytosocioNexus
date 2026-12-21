@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Asphodelus albus var. deseglisei (Jord. & Fourr.) Rouy, 1910 (cd_nom 1049815)
+- Asphodelus albus var. sphaerocarpus (Gren. & Godr.) Rouy, 1910 (cd_nom 143951)
+- Asphodelus albus var. sphaerocarpus (Gren. & Godr.) Nyman, 1882 (cd_nom 1049816)
+- Asphodelus deseglisei Jord. & Fourr., 1868 (cd_nom 84354)
+- Asphodelus sphaerocarpus Gren. & Godr., 1855 (cd_nom 84376)

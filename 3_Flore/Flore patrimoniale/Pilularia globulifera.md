@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Calamistrum globuliferum (L.) Kuntze, 1891 (cd_nom 87370)
+- Pilularia natans Mérat, 1821 (cd_nom 113549)
+- Pilularia sessilis St.-Lag., 1889 (cd_nom 113550)
+- Pilularia sessilis var. natans (Mérat) St.-Lag., 1889 (cd_nom 1045959)

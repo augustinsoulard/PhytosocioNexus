@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Cucubalus alpestris All., 1789 (cd_nom 93481)

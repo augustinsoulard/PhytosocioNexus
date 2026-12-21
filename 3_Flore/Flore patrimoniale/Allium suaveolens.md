@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Allium ambiguum DC., 1805 (cd_nom 81308)
+- Allium ericetorum subsp. suaveolens (Jacq.) P.Fourn., 1935 (cd_nom 131157)
+- Allium ochroleucum subsp. suaveolens (Jacq.) R.C.V.Douin, 1929 (cd_nom 131170)
+- Allium serotinum Lapeyr., 1801 (cd_nom 81513)
+- Allium suaveolens subsp. serotinum (Lapeyr.) Nyman, 1882 (cd_nom 131214)
+- Endotis pyrenaica Raf., 1837 (cd_nom 96077)

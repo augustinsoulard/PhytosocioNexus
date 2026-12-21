@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Orchis x predaensis Gsell, 1936 (cd_nom 111173)

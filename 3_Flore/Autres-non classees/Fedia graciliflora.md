@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Fedia caput-bovis Pomel, 1874 (cd_nom 718971)
+- Fedia cornucopiae auct. non (L.) Gaertn., 1790 (cd_nom 97988)
+- Fedia cornucopiae subsp. graciliflora (Fisch. & C.A.Mey.) Nyman, 1879 (cd_nom 155108)
+- Fedia sulcata Pomel, 1874 (cd_nom 718972)

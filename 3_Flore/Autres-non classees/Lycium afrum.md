@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Jasminoides afrum (L.) Medik., 1789 (cd_nom 104028)
+- Jasminoides linearifolia Moench, 1802 (cd_nom 104030)
+- Lycium crassifolium Salisb., 1796 (cd_nom 106967)
+- Oplukion afrum (L.) Raf., 1838 (cd_nom 110734)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lathyrus oleraceus Lam., 1779 (cd_nom 105238)
+- Pisum commune subsp. sativum (L.) Bonnier & Layens, 1894 (cd_nom 138863)
+- Pisum hortense Asch. & Graebn., 1910 (cd_nom 620174)
+- Pisum vulgare S.B.Jundz., 1791 (cd_nom 811030)

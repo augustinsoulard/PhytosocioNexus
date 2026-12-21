@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Biauricularia spathulata (DC.) Bubani, 1901 (cd_nom 85934)
+- Iberis lapeyrousii Bordère & Soubervieille ex Rouy & Foucaud, 1895 (cd_nom 103458)
+- Iberis spathulata J.P.Bergeret, 1786 (cd_nom 621086)
+- Iberis spathulata proles aniensis Foucaud & Rouy, 1895 (cd_nom 153368)
+- Iberis spathulata proles lapeyrousii Rouy & Foucaud, 1895 (cd_nom 153369)
+- Iberis spathulata subsp. spathulata DC., 1805 (cd_nom 136840)

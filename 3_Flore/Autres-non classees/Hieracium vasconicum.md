@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hieracium amygdalinum Arv.-Touv. & Gaut., 1894 (cd_nom 101619)
+- Hieracium flagellosum Martrin-Donos, 1864 (cd_nom 101976)
+- Hieracium laurinum subsp. amygdalinum (Arv.-Touv.) Zahn, 1923 (cd_nom 135877)
+- Hieracium laurinum subsp. vasconicum (Martrin-Donos) Zahn, 1916 (cd_nom 135881)
+- Hieracium pseudopsis Jord. ex Boreau, 1857 (cd_nom 102418)
+- Hieracium vendeanum Jord. ex Boreau, 1857 (cd_nom 102688)

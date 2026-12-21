@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Agathryon tenageia (Ehrh. ex L.f.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052342)
+- Juncus tenageia var. filiformis Gaudin, 1828 (cd_nom 147926)
+- Juncus tenageia var. racemosus Gaudin, 1828 (cd_nom 147927)
+- Juncus tenageia var. strictus Gaudin, 1828 (cd_nom 147929)
+- Juncus vaillantii Thuill., 1799 (cd_nom 104370)
+- Tenageia vaillantii (Thuill.) Rchb., 1847 (cd_nom 125876)

@@ -34,3 +34,8 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Cylindropuntia rosea auct. non (DC.) Backeb., 1958 (cd_nom 811146)
+- Opuntia pallida Rose, 1908 (cd_nom 996945)
+- Opuntia rosea auct. non DC., 1828 (cd_nom 717353)

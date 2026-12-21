@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Euphorbia micrantha Stephan ex Willd., 1799 (cd_nom 97577)
+- Euphorbia platyphyllos subsp. stricta (L.) Bonnier & Layens, 1894 (cd_nom 134404)
+- Euphorbia platyphyllos var. serrulata (Thuill.) Pers., 1806 (cd_nom 1009518)
+- Euphorbia serrulata Thuill., 1799 (cd_nom 97668)
+- Tithymalus strictus (L.) Klotzsch & Garcke, 1858 (cd_nom 126777)

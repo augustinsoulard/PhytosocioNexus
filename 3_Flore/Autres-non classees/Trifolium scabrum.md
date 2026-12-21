@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium trichodontium Gand., 1883 (cd_nom 127508)

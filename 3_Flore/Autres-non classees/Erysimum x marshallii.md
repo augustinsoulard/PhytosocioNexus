@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Cheiranthus x marschallii Henfr., 1850 (cd_nom 90641)
+- Erysimum perovskianum var. marshallii (Henfr.) Boom (cd_nom 619418)
+- Erysimum x allionii sensu Grignan, 1912 (cd_nom 97278)
+- Erysimum x perofskianum hort. (cd_nom 97280)

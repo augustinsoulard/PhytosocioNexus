@@ -19,3 +19,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Rosa pimpinellifolia subsp. caviniacensis (Ozanon) Malag., 1969 (cd_nom 140096)
+- Rosa x aveyronensis Pons & H.J.Coste, 1898 (cd_nom 118620)
+- Rosa x eliasii Sennen, 1928 (cd_nom 118671)
+- Rosa x eliasii var. iberica Sennen, 1928 (cd_nom 150940)
+- Rosa x sagotii Rouy, 1900 (cd_nom 118800)

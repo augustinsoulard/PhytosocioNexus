@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : A
+
+## Synonymes
+- Fragaria virginiana Duchesne, 1766 (cd_nom 98867)

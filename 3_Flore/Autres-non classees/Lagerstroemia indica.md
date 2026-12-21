@@ -19,3 +19,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Lagerstroemia chinensis Lam., 1792 (cd_nom 104809)
+- Lagerstroemia elegans Wall. ex Paxton, 1848 (cd_nom 104810)
+- Lagerstroemia pulchra Salisb., 1796 (cd_nom 104812)
+- Lagerstroemia speciosa DC. (cd_nom 637790)
+- Murtughas indica (L.) Kuntze, 1891 (cd_nom 108864)

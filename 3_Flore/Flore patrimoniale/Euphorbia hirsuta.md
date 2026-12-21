@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Euphorbia crispata Willd. ex Hornem., 1819 (cd_nom 97484)
+- Euphorbia leucotricha Boiss., 1842 (cd_nom 97559)
+- Euphorbia platyphyllos subsp. pubescens (Vahl) Knoche, 1922 (cd_nom 134403)
+- Euphorbia pubescens Vahl, 1791 (cd_nom 97631)
+- Euphorbia pubescens var. leucotricha (Boiss.) Boiss., 1862 (cd_nom 146583)
+- Euphorbia pubescens var. subglabra Godr., 1855 (cd_nom 146584)
+- Tithymalus pubescens (Vahl) Samp., 1931 (cd_nom 126765)

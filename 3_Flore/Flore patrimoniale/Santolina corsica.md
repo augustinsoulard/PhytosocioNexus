@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Santolina chamaecyparissus subvar. corsica (Jord. & Fourr.) Rouy, 1903 (cd_nom 1020257)
+- Santolina chamaecyparissus var. corsica (Jord. & Fourr.) Fiori, 1927 (cd_nom 1020258)

@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Aster alpinus var. alpinus L., 1753 (cd_nom 131883)

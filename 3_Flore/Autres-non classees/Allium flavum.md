@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium flavum subsp. flavum L., 1753 (cd_nom 131159)
+- Allium flavum subsp. guicciardii (Heldr.) K.Richt., 1890 (cd_nom 131160)
+- Allium guicciardii Heldr., 1876 (cd_nom 81397)
+- Allium pulchellum subsp. guicciardii (Heldr.) Nyman, 1882 (cd_nom 131184)
+- Allium webbii Clementi, 1857 (cd_nom 81550)
+- Cepa flava (L.) Moench, 1794 (cd_nom 89906)
+- Codonoprasum flavum (L.) Rchb., 1830 (cd_nom 92086)

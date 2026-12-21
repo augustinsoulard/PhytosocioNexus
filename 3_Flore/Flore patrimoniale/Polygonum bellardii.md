@@ -39,3 +39,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centinodia bellardii (All.) Fourr., 1869 (cd_nom 89875)
+- Polygonum aviculare subsp. bellardii (All.) Bonnier & Layens, 1894 (cd_nom 139087)
+- Polygonum aviculare var. bellardii (All.) Duby, 1828 (cd_nom 149911)
+- Polygonum bellardii var. aphyllum Costa, 1872 (cd_nom 149924)
+- Polygonum kitaibelianum Sadler, 1825 (cd_nom 114754)
+- Polygonum monspeliense Guss., 1827 (cd_nom 114786)
+- Polygonum murbeckii Sennen & Elías, 1924 (cd_nom 114789)
+- Polygonum novoascanicum Klokov, 1927 (cd_nom 114798)
+- Polygonum nudum Dulac, 1867 (cd_nom 114799)
+- Polygonum patulum auct. non M.Bieb., 1808, sensu P.Fourn., 1935 (cd_nom 114816)
+- Polygonum patulum sensu D.A.Webb & Chater, 1964 (cd_nom 114817)
+- Polygonum reynieri Giraudias, 1903 (cd_nom 114848)
+- Polygonum virgatum Loisel., 1827 (cd_nom 114896)

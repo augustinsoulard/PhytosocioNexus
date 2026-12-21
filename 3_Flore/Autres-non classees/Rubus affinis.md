@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus affinis auct. non Weihe & Nees, 1822 (cd_nom 118936)
+- Rubus affinis subsp. germanicus (Boulay) Boulay, 1900 (cd_nom 140179)
+- Rubus vigorosus P.J.Mull & Wirtg., 1862 (cd_nom 119384)

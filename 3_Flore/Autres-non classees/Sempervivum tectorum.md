@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Sedum tectorum (L.) Scop., 1771 (cd_nom 1009863)
+- Sempervivum ciliatum Bubani, 1899 (cd_nom 122433)
+- Sempervivum crassifolium Salisb., 1796 (cd_nom 122439)
+- Sempervivum tectorium Dulac, 1867 (cd_nom 122492)

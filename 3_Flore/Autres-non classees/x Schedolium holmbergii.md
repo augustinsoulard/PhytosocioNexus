@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Festuca x holmbergii Dörfl., 1911 (cd_nom 98621)
+- x Festulolium holmbergii (Dörfl.) P.Fourn., 1934 (cd_nom 130288)

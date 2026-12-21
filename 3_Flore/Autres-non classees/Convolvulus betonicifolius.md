@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Convolvulus aleppensis Sa'ad, 1967 (cd_nom 92296)
+- Convolvulus amoenus K.Koch, 1845 (cd_nom 92299)
+- Convolvulus armenus Boiss. & Kotschy, 1879 (cd_nom 92301)
+- Convolvulus hirsutus M.Bieb., 1808 (cd_nom 92322)
+- Convolvulus sibthorpii Roem. & Schult., 1819 (cd_nom 92355)
+- Convolvulus tomentosus Choisy, 1845 (cd_nom 92363)

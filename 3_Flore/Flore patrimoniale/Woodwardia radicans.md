@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Blechnum houttuynii Poir., 1811 (cd_nom 1043464)
+- Blechnum radicans L., 1771 (cd_nom 86100)
+- Blechnum stans (Cav. ex Sm.) Poir., 1811 (cd_nom 1043460)
+- Woodwardia stans Cav. ex Sm., 1806 (cd_nom 1043458)

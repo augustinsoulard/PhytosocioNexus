@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
-Syn. : prairie à Festuca arundinacea Molin. & Tallon 1968 ; Arrhenatheretum elatioris festucetosum arundinaceae Molin. & Tallon 1970.
 
 **Description :** Végétation prairiale haute, dense à fermée, dominée par Schedonorus arundinaceus, parfois Holcus lanatus. La floraison de Dorycnium pentaphyllum subsp. gracile marque le groupement en période estivale.
 
@@ -23,3 +22,7 @@ Chorologie BdR (13) : Camargue et bordures de l'étang de Berre. Les relevés m�
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Dorycnio%20gracilis-Festucetum%20arundinaceae.png)
+
+## Synonymes
+- prairie à Festuca arundinacea Molin. & Tallon 1968
+- Arrhenatheretum elatioris festucetosum arundinaceae Molin. & Tallon 1970

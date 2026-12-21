@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine rostrata proles burnatii Rouy & Foucaud, 1896 (cd_nom 152695)
+- Minuartia cymifera auct. non (Rouy & Foucaud) Graebn., 1918 (cd_nom 928796)
+- Minuartia glomerata subsp. cymifera auct. non (Rouy & Foucaud) Favarger & F.Conti, 2000 (cd_nom 159925)
+- Minuartia rostrata subsp. burnatii (Rouy & Foucaud) Cavill. (cd_nom 160945)
+- Minuartia rostrata var. burnatii (Rouy & Foucaud) P.Fourn., 1936 (cd_nom 148743)

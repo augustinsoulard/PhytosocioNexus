@@ -37,3 +37,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Apium crispum Mill., 1768 (cd_nom 83191)
+- Apium hortulanum Brunfels (cd_nom 83196)
+- Apium laetum Salisb., 1796 (cd_nom 83199)
+- Apium latifolium Mill., 1768 (cd_nom 83200)
+- Apium romanum Zuccagni, 1809 (cd_nom 83216)
+- Apium vulgare Lam., 1779 (cd_nom 83227)
+- Petroselinum anatolicum Freyn & Sint., 1894 (cd_nom 112820)
+- Petroselinum crispum (Mill.) Nyman ex A.W.Hill, 1925 (cd_nom 610003)
+- Petroselinum hortense Hoffm., 1814 (cd_nom 112822)
+- Petroselinum macedonicum Bubani, 1899 (cd_nom 112823)
+- Petroselinum romanum (Zuccagni) Sweet, 1830 (cd_nom 112824)
+- Petroselinum sativum Hoffm., 1814 (cd_nom 112825)
+- Petroselinum sativum subsp. crispum (Mill.) Schübl. & G.Martens, 1834 (cd_nom 138664)
+- Petroselinum vulgare Gray, 1821 (cd_nom 112828)
+- Wydleria portoricensis DC., 1829 (cd_nom 130134)

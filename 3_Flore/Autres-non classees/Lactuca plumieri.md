@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Agathyrsus plumieri (L.) D.Don, 1829 (cd_nom 80382)
+- Cicerbita plumieri (L.) Kirschl., 1852 (cd_nom 91149)
+- Hieracium plumieri (L.) E.H.L.Krause, 1906 (cd_nom 102367)
+- Lactuca brevirostra Dulac, 1867 (cd_nom 104741)
+- Lactucopsis plumieri (L.) Vis., 1870 (cd_nom 104792)
+- Mulgedium plumieri (L.) DC., 1838 (cd_nom 108856)
+- Sonchus acanthifolius Clairv., 1811 (cd_nom 124226)
+- Sonchus cichoraceus Moench, 1802 (cd_nom 124238)
+- Sonchus plumieri L., 1759 (cd_nom 124268)

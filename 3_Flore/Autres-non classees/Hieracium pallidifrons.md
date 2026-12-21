@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium murorum subsp. pyroloides Sudre, 1916 (cd_nom 135990)
+- Hieracium pyroloides Sudre, 1916 (cd_nom 102441)

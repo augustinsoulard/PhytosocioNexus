@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Hordeum bulbosum auct. non L., 1756 (cd_nom 102941)
+- Hordeum nodosum L., 1762 (cd_nom 102976)
+- Hordeum strictum Desf., 1798 (cd_nom 102994)
+- Zeocriton strictum (Desf.) P.Beauv., 1812 (cd_nom 130635)

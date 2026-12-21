@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus weihei Lej., 1831 (cd_nom 119391)

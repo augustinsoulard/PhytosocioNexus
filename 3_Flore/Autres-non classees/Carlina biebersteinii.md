@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carlina longifolia Rchb., 1846 (cd_nom 89163)
+- Carlina nebrodensis var. longifolia (Nyman) H.J.Coste, 1903 (cd_nom 154314)
+- Carlina stricta (Rouy) Fritsch, 1909 (cd_nom 89175)
+- Carlina vulgaris proles stricta Rouy, 1903 (cd_nom 152935)
+- Carlina vulgaris subsp. intermedia auct. non (Schur) Hayek, 1931 (cd_nom 619030)
+- Carlina vulgaris subsp. longifolia Nyman, 1879 (cd_nom 132848)
+- Carlina vulgaris subsp. stricta (Rouy) Domin, 1935 (cd_nom 132850)

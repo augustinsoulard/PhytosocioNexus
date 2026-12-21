@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Bernhardia spinosa Gray, 1821 (cd_nom 85789)
+- Lycopodina spinulosa Bubani, 1902 (cd_nom 106995)
+- Lycopodium ciliatum Lam., 1779 (cd_nom 107002)
+- Lycopodium selaginoides L., 1753 (cd_nom 107021)
+- Selaginella selaginoides (L.) Link, 1841 (cd_nom 620664)
+- Selaginella spinosa P. Beauv., 1805 (cd_nom 122309)
+- Selaginella spinulosa A. Braun ex Döll, 1843 (cd_nom 122310)

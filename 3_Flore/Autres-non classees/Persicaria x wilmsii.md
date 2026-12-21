@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polygonum x digeneum Rouy, 1910 (cd_nom 114903)
+- Polygonum x intermedium Hy, 1896 (cd_nom 114909)
+- Polygonum x wilmsii Beck, 1906 (cd_nom 114919)

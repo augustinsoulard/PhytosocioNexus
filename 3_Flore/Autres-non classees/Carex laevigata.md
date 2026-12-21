@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Carex biligularis DC., 1813 (cd_nom 88383)
+- Carex helodes auct. non Link, 1800, sensu P.Fourn., 1935 (cd_nom 88563)
+- Carex helodes subsp. andalusica H.Lindb., 1932 (cd_nom 132736)
+- Carex intacta Samp., 1909 (cd_nom 88593)
+- Carex laevigata var. biligularis (DC.) Asch. & Graebn., 1903 (cd_nom 145199)
+- Carex patula Schkuhr, 1801 (cd_nom 88760)
+- Carex schraderi Schkuhr, 1806 (cd_nom 88859)
+- Carex welwitschii Boiss. ex Steud., 1855 (cd_nom 88958)
+- Edritria laevigata (Sm.) Raf., 1840 (cd_nom 95816)
+- Trasus laevigatus (Sm.) Gray, 1821 (cd_nom 127101)

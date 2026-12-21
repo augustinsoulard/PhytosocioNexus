@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ranunculus auricomus subsp. alnetorum Engel, 1968 (cd_nom 139641)

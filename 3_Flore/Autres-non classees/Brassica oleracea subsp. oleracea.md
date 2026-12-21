@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Brassica maritima Tardent, 1841 (cd_nom 86390)
+- Brassica oleracea var. oleracea L., 1753 (cd_nom 144390)

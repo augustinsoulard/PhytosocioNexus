@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Festuca rubra proles trichophylla (Ducros ex Gaudin) Rouy, 1913 (cd_nom 153205)
+- Festuca rubra var. trichophylla Ducros ex Gaudin, 1828 (cd_nom 147005)
+- Festuca rubra var. trichophylla Ducros ex Mutel, 1837 (cd_nom 147006)
+- Festuca rubra var. trichophylla Hack., 1881 (cd_nom 147007)

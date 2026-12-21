@@ -34,3 +34,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Quercus intermedia Boenn. ex Rchb., 1831 (cd_nom 116826)
+- Quercus x allardii Hy, 1896 (cd_nom 116798)
+- Quercus x bossebovii Hy, 1896 (cd_nom 116803)
+- Quercus x brevipes Heuff., 1850 (cd_nom 116804)
+- Quercus x feketei Simonk., 1887 (cd_nom 116815)
+- Quercus x hybrida Bechst., 1816 (cd_nom 116824)
+- Quercus x secalliana C.Vicioso, 1950 (cd_nom 116844)
+- Quercus x sessiloides H. Lév., 1917 (cd_nom 116846)

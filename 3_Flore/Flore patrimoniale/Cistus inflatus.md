@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cistus hirsutus Lam., 1786 (cd_nom 91670)
+- Cistus psilosepalus auct. non Sweet, 1826 (cd_nom 91710)
+- Ledonia hirsuta Spach, 1836 (cd_nom 105391)

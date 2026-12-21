@@ -38,3 +38,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Vallisneria jacquinii Savi, 1816 (cd_nom 128501)
+- Vallisneria michelii Savi, 1816 (cd_nom 128502)

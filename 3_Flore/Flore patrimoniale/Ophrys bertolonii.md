@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Arachnites bertolonii (Moretti) Tod., 1842 (cd_nom 83441)
+- Ophrys bertolonii var. dalmatica Murr, 1901 (cd_nom 950446)
+- Ophrys dalmatica (Murr) Soó, 1926 (cd_nom 110534)
+- Ophrys insectifera subsp. bertolonii (Moretti) Moggr. & Rchb.f., 1869 (cd_nom 138306)

@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 8
+
+## Synonymes
+- Crucifera subularia E.H.L.Krause, 1902 (cd_nom 93421)
+- Draba subularia Lam., 1823 (cd_nom 95366)

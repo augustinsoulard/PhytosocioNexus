@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium diaphanoides subsp. diaphanoides Lindeb., 1882 (cd_nom 162534)

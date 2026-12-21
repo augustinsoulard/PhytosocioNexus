@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Buxus longifolia Boiss., 1853 (cd_nom 87141)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Myosotis sylvatica subsp. teresiana (Sennen) O.Bolòs & Vigo, 1983 (cd_nom 137955)
+- Myosotis teresiana Sennen, 1930 (cd_nom 109106)

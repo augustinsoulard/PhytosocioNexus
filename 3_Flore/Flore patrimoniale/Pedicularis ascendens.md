@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Pedicularis barrelieri Rchb., 1831 (cd_nom 112570)
+- Pedicularis gaudinii Arv.-Touv., 1881 (cd_nom 112578)

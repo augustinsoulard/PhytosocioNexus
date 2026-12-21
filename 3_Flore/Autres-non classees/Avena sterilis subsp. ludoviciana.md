@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Avena ludoviciana Durieu, 1855 (cd_nom 85298)
+- Avena ludoviciana var. glabrescens Godr., 1856 (cd_nom 144133)
+- Avena macrocarpa proles ludoviciana (Durieu) Rouy, 1913 (cd_nom 152806)
+- Avena persica Steud., 1854 (cd_nom 85335)
+- Avena sativa var. ludoviciana (Durieu) Fiori, 1923 (cd_nom 613686)
+- Avena sterilis subsp. ludoviciana (Durieu) Nyman, 1882 (cd_nom 132027)
+- Avena sterilis var. glabrescens (Godr.) Thell., 1911 (cd_nom 144203)
+- Avena sterilis var. glabriflora Malzev, 1930 (cd_nom 144204)
+- Avena sterilis var. ludoviciana (Durieu) Husn., 1897 (cd_nom 144205)
+- Avena sterilis var. minor Coss. & Durieu, 1855 (cd_nom 144207)

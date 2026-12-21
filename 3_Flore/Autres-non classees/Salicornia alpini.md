@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Sarcocornia alpini (Lag.) Rivas Mart., 1988 (cd_nom 966904)
+- Sarcocornia perennis subsp. alpini (Lag.) Castrov., 1980 (cd_nom 612595)

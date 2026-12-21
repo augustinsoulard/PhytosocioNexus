@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium quadrivalens (D.E.Mey.) Landolt, 2010 (cd_nom 1042761)
+- Asplenium trichomanes subsp. lovisii Rothm., 1963 (cd_nom 131852)

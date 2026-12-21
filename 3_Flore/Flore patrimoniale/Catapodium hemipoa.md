@@ -38,3 +38,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 2
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Catapodium occidentale Paunero, 1968 (cd_nom 89337)
+- Catapodium rigidum subsp. hemipoa (Delile ex Spreng.) Kerguélen, 1983 (cd_nom 132859)
+- Desmazeria rigida subsp. hemipoa (Delile ex Spreng.) Stace, 1978 (cd_nom 133804)
+- Festuca hemipoa Delile ex Spreng., 1827 (cd_nom 98276)
+- Festuca maritima subsp. hemipoa (Delile ex Spreng.) Ball, 1878 (cd_nom 134557)
+- Festuca rigida var. hemipoa (Delile ex Spreng.) Coss. & Durieu, 1855 (cd_nom 146955)
+- Poa hemipoa (Delile ex Spreng.) Loret & Barrandon, 1876 (cd_nom 114236)
+- Sclerochloa hemipoa (Delile ex Spreng.) Guss., 1843 (cd_nom 121862)
+- Sclerochloa rigida subsp. hemipoa (Delile ex Spreng.) Bonnier (cd_nom 161631)
+- Sclerochloa rigida var. hemipoa J.Woods, 1850 (cd_nom 151321)
+- Scleropoa hemipoa (Delile ex Spreng.) Parl., 1850 (cd_nom 121872)
+- Scleropoa rigida subsp. hemipoa (Delile ex Spreng.) Bonnier & Layens, 1894 (cd_nom 140798)
+- Scleropoa rigida var. hemipoa (Delile ex Spreng.) Fiori, 1896 (cd_nom 151325)
+- Scleropoa subsessilis St.-Lag., 1883 (cd_nom 121878)
+- Triticum hemipoa (Delile ex Spreng.) Ten., 1830 (cd_nom 127743)

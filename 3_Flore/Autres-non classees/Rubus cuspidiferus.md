@@ -22,3 +22,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Rubus bifrons subsp. cuspidiferus (P.J.Müll. & Lefèvre) O.Bolòs & Vigo, 1974 (cd_nom 620502)
+- Rubus cuspidifer P.J. Müll. & Lefèvre, 1859 (cd_nom 119040)
+- Rubus hedycarpus subsp. cuspidiferus (P.J.Müll. & Lefèvre) Corb., 1894 (cd_nom 140211)
+- Rubus hedycarpus subsp. cuspidiferus (P.J. Müll. & Lefèvre) Boulay, 1900 (cd_nom 140212)

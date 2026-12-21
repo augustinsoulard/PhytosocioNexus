@@ -43,14 +43,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **Local : **L'habitat d'intérêt communautaire "Mares temporaires méditerranéennes (3170)" pourrait être particulièrement sensible à un envahissement par *Crassula helmsii* en cas d'introduction (Dortel & Dutartre, 2018).
+**Impacts écologiques** : **Local:** L'habitat d'intérêt communautaire "Mares temporaires méditerranéennes (3170)" pourrait être particulièrement sensible à un envahissement par *Crassula helmsii* en cas d'introduction (Dortel & Dutartre, 2018).
 
-**D'après la bibliographie : **L'orpin de Helms forme des populations denses et monospécifiques, ce qui induit des altérations physico-chimique et biotique du milieu aquatique, et diminue l’intensité lumineuse disponible pour les espèces immergées, pouvant entrainer la disparition locale d'espèces aquatiques indigènes (cas de *Helosciadium inundatum*, *Ranunculus ophioglossifolius* ou *Cardamine parviflora* dans les marais de Machecoul, Loire-Atlantique par exemple) et conduisant à des situations d'anoxie néfastes à la faune aquatique (notamment aux amphibiens). Cette espèce stolonifère compétitive peut aussi dominer des plantes indigènes (par la densité et la superficie de ses populations) grâce à une croissance rapide et une occupation de sa niche écologique tout au long de l’année.
+**D'après la bibliographie:** L'orpin de Helms forme des populations denses et monospécifiques, ce qui induit des altérations physico-chimique et biotique du milieu aquatique, et diminue l’intensité lumineuse disponible pour les espèces immergées, pouvant entrainer la disparition locale d'espèces aquatiques indigènes (cas de *Helosciadium inundatum*, *Ranunculus ophioglossifolius* ou *Cardamine parviflora* dans les marais de Machecoul, Loire-Atlantique par exemple) et conduisant à des situations d'anoxie néfastes à la faune aquatique (notamment aux amphibiens). Cette espèce stolonifère compétitive peut aussi dominer des plantes indigènes (par la densité et la superficie de ses populations) grâce à une croissance rapide et une occupation de sa niche écologique tout au long de l’année.
 
 Cette espèce peut résister à des mises en assec plus ou moins prolongées par réduction de son évapotranspiration diurne (via la fermeture des stomates). Ses caractéristiques biologiques en font une plante pionnière à fort pouvoir colonisateur, en particulier dans les eaux douces peu profondes, ensoleillées, riches en nutriments, surtout lorsque la végétation est clairsemée pour des causes naturelles ou suite à un aménagement (Dortel & Dutartre, 2018).
-**Impacts sanitaires** : **D'après la bibliographie : **L'orpin de Helms forme un tapis végétal homogène en bordure de plans d'eau qui peut se confondre avec une surface solide végétalisée (pré par exemple), pouvant entraîner un risque de chute et de noyade pour le bétail s'aventurant sur ces tapis végétaux émergés.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'orpin de Helms entraîne l'obstruction des cours d'eau et une réduction de l'écoulement de l'eau, pouvant augmenter le risque d'inondation et empêcher certaines activités nautiques et activités de pêche.
-**Aspects positifs** : **D'après la bibliographie : **L’usage de l'orpin de Helms comme plante oxygénante et épuratrice a été mentionné dans la littérature. Des conditions anaérobiques ont pourtant été observées suite à leur introduction dans des plans d'eau, en résultat notamment de l’augmentation de la biomasse végétale.
+**Impacts sanitaires** : **D'après la bibliographie:** L'orpin de Helms forme un tapis végétal homogène en bordure de plans d'eau qui peut se confondre avec une surface solide végétalisée (pré par exemple), pouvant entraîner un risque de chute et de noyade pour le bétail s'aventurant sur ces tapis végétaux émergés.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'orpin de Helms entraîne l'obstruction des cours d'eau et une réduction de l'écoulement de l'eau, pouvant augmenter le risque d'inondation et empêcher certaines activités nautiques et activités de pêche.
+**Aspects positifs** : **D'après la bibliographie:** L’usage de l'orpin de Helms comme plante oxygénante et épuratrice a été mentionné dans la littérature. Des conditions anaérobiques ont pourtant été observées suite à leur introduction dans des plans d'eau, en résultat notamment de l’augmentation de la biomasse végétale.
 
 **Gestion** :
 - **Prévention** : Ne pas utiliser cette espèce : elle est désormais **réglementée** en France métropolitaine. Il est ainsi interdit de l'introduire dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -129,9 +129,9 @@ La plupart des gestionnaires ayant travaillé sur la gestion de cette espèce in
 - **Sarat E., Blottière D., Dutartre A., Poulet N., Soubeyran Y., 2018.** Les espèces exotiques envahissantes dans les milieux aquatiques : connaissances pratiques et expériences de gestion (bis). Volume 3 - Expériences de gestion. Onema. Collection Comprendre pour agir. 212 p.
 - **Val'hor, 2020.** *Crassula helmsii* [en ligne]. Code de conduite plantes envahissantes.  Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Crassula helmsii [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Crassula helmsii* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=92793)
 
@@ -153,3 +153,8 @@ La plupart des gestionnaires ayant travaillé sur la gestion de cette espèce in
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Bulliarda recurva Hook.f., 1847 (cd_nom 619168)
+- Crassula recurva (Hook.f.) Ostenf., 1918 (cd_nom 92804)
+- Tillaea helmsii Kirk, 1899 (cd_nom 126681)

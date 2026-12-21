@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Viola nummulariifolia auct. non Vill., 1779 (cd_nom 719206)

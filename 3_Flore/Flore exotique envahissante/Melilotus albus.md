@@ -51,3 +51,20 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Medicago alba (Medik.) E.H.L.Krause, 1901 (cd_nom 107567)
+- Melilotus albus subsp. parviflorus (Boiss.) O.E.Schulz, 1901 (cd_nom 137734)
+- Melilotus albus var. argutus (Rchb.) Rouy, 1899 (cd_nom 148665)
+- Melilotus arboreus Ser., 1825 (cd_nom 107889)
+- Melilotus argutus Rchb., 1832 (cd_nom 107891)
+- Melilotus kotschyi O.E.Schulz, 1900 (cd_nom 107919)
+- Melilotus leucanthus DC., 1815 (cd_nom 107923)
+- Melilotus melanospermus Besser ex Ser., 1825 (cd_nom 107932)
+- Melilotus rugulosus Willd., 1809 (cd_nom 107961)
+- Melilotus tenellus Wallr., 1840 (cd_nom 107968)
+- Melilotus vulgaris Willd., 1809 (cd_nom 107971)
+- Sertula alba (Medik.) Kuntze, 1891 (cd_nom 122973)
+- Trifolium album Loisel., 1807 (cd_nom 127214)
+- Trifolium vulgare Hayne, 1807 (cd_nom 127518)
+- Trigonella alba (Medik.) Coulot & Rabaute, 2013 (cd_nom 788841)

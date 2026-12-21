@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Koeleria epauneroi Kerguélen, 1975 (cd_nom 104622)
+- Koeleria pauneroi Ujhelyi, 1964 (cd_nom 104658)
+- Koeleria vallesiana var. abbreviata Domin, 1907 (cd_nom 161957)

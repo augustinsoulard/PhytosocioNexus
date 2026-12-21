@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Leucanthemum glaucophyllum var. esterellense (Briq. & Cavill.) Jahand., 1922 (cd_nom 968308)
+- Leucanthemum vulgare var. esterellense Briq. & Cavill., 1916 (cd_nom 148178)

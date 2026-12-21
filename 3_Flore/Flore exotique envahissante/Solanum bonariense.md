@@ -50,3 +50,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Solanum arborescens Moench, 1794 (cd_nom 124015)
+- Solanum excelsum Salisb., 1796 (cd_nom 124039)

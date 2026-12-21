@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Baeothryon cespitosum subsp. germanicum (Palla) Á.Löve & D.Löve, 1965 (cd_nom 132056)
+- Baeothryon germanicum (Palla) Holub, 1983 (cd_nom 85478)
+- Scirpus cespitosus subsp. germanicus (Palla) Brodd., 1912 (cd_nom 140763)
+- Scirpus germanicus (Palla) Lindm. (cd_nom 121715)
+- Trichophorum germanicum Palla, 1897 (cd_nom 127194)

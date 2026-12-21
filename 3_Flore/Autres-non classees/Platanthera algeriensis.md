@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Platanthera algeriensis Trab., 1895 (cd_nom 114010)
+- Platanthera chlorantha subsp. algeriensis (Batt. & Trab.) Emb., 1935 (cd_nom 789281)

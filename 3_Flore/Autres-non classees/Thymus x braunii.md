@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Thymus reinegeri auct. non Opiz, 1852 (cd_nom 620916)

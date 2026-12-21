@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cirsium corbariense Sennen, 1902 (cd_nom 91311)
+- Cirsium corbariense var. involucratum Sennen, 1902 (cd_nom 967992)
+- Cirsium eriophorum subsp. richterianum (Gillot) Nyman, 1889 (cd_nom 133322)
+- Cirsium eriophorum var. corbariense (Sennen) Rouy, 1904 (cd_nom 145554)
+- Cirsium eriophorum var. richterianum (Gillot) Rouy, 1904 (cd_nom 145560)

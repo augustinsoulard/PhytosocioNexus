@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium flavescens Tineo, 1817 (cd_nom 127307)
+- Trifolium pallidum var. flavescens (Tineo) Rouy, 1899 (cd_nom 152198)
+- Trifolium pratense subsp. pallidum (Waldst. & Kit.) Gibelli & Belli, 1889 (cd_nom 141892)
+- Trifolium villosum C.Presl, 1822 (cd_nom 127516)

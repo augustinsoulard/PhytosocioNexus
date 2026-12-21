@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Corniola corsica (Loisel.) C.Presl, 1845 (cd_nom 92490)
+- Cytisanthus corsicus (Loisel.) P.Fourn., 1936 (cd_nom 94082)
+- Spartium corsicum Loisel., 1807 (cd_nom 124447)

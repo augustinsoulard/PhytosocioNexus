@@ -25,8 +25,8 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Prévention ; Pyrénées : Prévention ; Méd. Occ. : Prévention ; Méd. PACA : Prévention ; Massif Central : Prévention ; Alpine : Prévention
 
 **Description** :
-- **Port : **plante vivace grimpante**. **
-- **Confusions possibles : **le kudzu se reconnaît facilement à son port grimpant, ses feuilles trifoliées et ses fleurs papillionnacées. Il existe 3 variétés en Asie : *Pueraria montana* var. *lobata*, var. *montana* et var. *thomsonii*, mais seule la variété *lobata* est considérée comme envahissante.
+- **Port:** plante vivace grimpante**. **
+- **Confusions possibles:** le kudzu se reconnaît facilement à son port grimpant, ses feuilles trifoliées et ses fleurs papillionnacées. Il existe 3 variétés en Asie : *Pueraria montana* var. *lobata*, var. *montana* et var. *thomsonii*, mais seule la variété *lobata* est considérée comme envahissante.
 
 **Milieux** : **Forêts et maquis ; Milieux agricoles ; Milieux anthropiques ; Prairies humides**
 **Type de reproduction / propagation** : Le kudzu se reproduit principalement de manière végétative par ses rhizomes et par bouturage des tiges au niveau des nœuds. La reproduction sexuée est également possible bien qu'il produise peu de graines (une à deux graines viables par gousse, faible taux de germination). Il est pollinisé par des hyménoptères (un manque de pollinisateurs est possible dans les zones d'introduction). Les graines peuvent être dispersées par les animaux et les activités humaines (sols contaminés).
@@ -35,10 +35,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le kudzu est une plante grimpante à croissance rapide (jusqu'à 26 cm par jour et 15 m par saison de croissance), qui peut impacter très fortement des populations de plantes indigènes (y compris des arbres) en grimpant dessus, les étouffant et leur empêchant l'accès à la lumière. Il peut former des stations monospécifiques et ainsi réduire la diversité floristique et faunistique (notamment en communautés d'arthropodes). Il peut également modifier le cycle de l'azote (il vit en symbiose avec des bactéries fixatrices d'azote). Néanmoins, le kudzu envahit surtout des milieux perturbés.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le kudzu peut envahir les plantations de pins et d'autres cultures. Dans le secteur de la foresterie aux États-Unis, les pertes sont estimées à 340 millions de dollars par an (120 $/ha/an). Le kudzu peut être porteur de la rouille du soja (provoquée par le champignon *Phakopsora pachyrhizi*) et contaminer des cultures. Il peut pousser sur des bâtiments, des poteaux, des câbles électriques ou téléphoniques et les abîmer. Enfin, il peut envahir des terrains militaires.
-**Aspects positifs** : **D'après la bibliographie : **Le kudzu est comestible : ses rhizomes (source d'amidon), ses feuilles et ses fleurs sont consommés en Asie. Il est également utilisé comme plante médicinale et comme plante mellifère. Les tiges et les fibres sont utilisées en vannerie, papeterie, cannage, etc. Il est aussi utilisé comme engrais vert (il vit en symbiose avec des bactéries fixatrices d'azote) et agrocarburant. Dans ses zones d'introduction il était utilisé comme plante ornementale, fourragère et pour lutter contre l'érosion des sols.
+**Impacts écologiques** : **D'après la bibliographie:** Le kudzu est une plante grimpante à croissance rapide (jusqu'à 26 cm par jour et 15 m par saison de croissance), qui peut impacter très fortement des populations de plantes indigènes (y compris des arbres) en grimpant dessus, les étouffant et leur empêchant l'accès à la lumière. Il peut former des stations monospécifiques et ainsi réduire la diversité floristique et faunistique (notamment en communautés d'arthropodes). Il peut également modifier le cycle de l'azote (il vit en symbiose avec des bactéries fixatrices d'azote). Néanmoins, le kudzu envahit surtout des milieux perturbés.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le kudzu peut envahir les plantations de pins et d'autres cultures. Dans le secteur de la foresterie aux États-Unis, les pertes sont estimées à 340 millions de dollars par an (120 $/ha/an). Le kudzu peut être porteur de la rouille du soja (provoquée par le champignon *Phakopsora pachyrhizi*) et contaminer des cultures. Il peut pousser sur des bâtiments, des poteaux, des câbles électriques ou téléphoniques et les abîmer. Enfin, il peut envahir des terrains militaires.
+**Aspects positifs** : **D'après la bibliographie:** Le kudzu est comestible : ses rhizomes (source d'amidon), ses feuilles et ses fleurs sont consommés en Asie. Il est également utilisé comme plante médicinale et comme plante mellifère. Les tiges et les fibres sont utilisées en vannerie, papeterie, cannage, etc. Il est aussi utilisé comme engrais vert (il vit en symbiose avec des bactéries fixatrices d'azote) et agrocarburant. Dans ses zones d'introduction il était utilisé comme plante ornementale, fourragère et pour lutter contre l'érosion des sols.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce (ou de le rejeter dans la nature). Le kudzu est désormais inscrit sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -80,12 +80,22 @@ Le kudzu est réglementé en Australie, aux États-Unis et en Europe. Les coûts
 - **PIER, 2017.** *Pueraria montana* var. *lobata* [en ligne]. Pacific Island Ecosystems at Risk. Disponible sur : http://www.hear.org/pier/species/pueraria_montana_var_lobata.htm (page consultée le 02/03/2020)
 - **Val'hor, 2020**. *Pueraria montana* var. *lobata* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021.** Pueraria montana var. lobata [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Pueraria montana var. lobata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=532918)
 
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Dolichos hirsuta Thunb., 1794 (cd_nom 161451)
+- Dolichos lobatus Willd., 1802 (cd_nom 700458)
+- Pueraria hirsuta (Thunb.) C.K.Schneid., 1907 (cd_nom 161449)
+- Pueraria lobata (Willd.) Ohwi, 1947 (cd_nom 821356)
+- Pueraria lobata var. lobata (Willd.) Ohwi (cd_nom 832310)
+- Pueraria montana var. lobata (Willd.) Sanjappa & Pradeep (cd_nom 673972)
+- Pueraria thunbergiana Benth., 1867 (cd_nom 161450)
+- Pueraria triloba (Lour.) Makino (cd_nom 832311)

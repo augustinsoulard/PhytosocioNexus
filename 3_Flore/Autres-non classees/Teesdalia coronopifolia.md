@@ -40,3 +40,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Guepinia lepidium DC., 1815 (cd_nom 100594)
+- Lepidium nudicaule L., 1753 (cd_nom 105655)
+- Teesdalia falciformis Merino, 1897 (cd_nom 125827)
+- Teesdalia lepidium sensu H.J.Coste, 1900 (cd_nom 125830)
+- Teesdalia regularis Sm., 1815 (cd_nom 125833)
+- Thlaspi coronopifolium J.P.Bergeret, 1786 (cd_nom 126344)
+- Thlaspi nudicaule (L.) Desf., 1804 (cd_nom 126372)
+- Thlaspi nudicaule (L.) Desf. ex DC., 1805 (cd_nom 126373)

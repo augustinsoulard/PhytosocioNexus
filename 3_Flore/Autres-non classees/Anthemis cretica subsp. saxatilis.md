@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Anthemis collina Jord., 1848 (cd_nom 162037)
+- Anthemis montana subsp. saxatilis (DC. ex Willd.) Rouy, 1903 (cd_nom 154699)
+- Anthemis saxatilis DC. ex Willd., 1809 (cd_nom 82879)

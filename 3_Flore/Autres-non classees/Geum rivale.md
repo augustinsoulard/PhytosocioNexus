@@ -37,3 +37,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Bernullia hybrida Raf., 1840 (cd_nom 85791)
+- Bernullia rivalis (L.) Raf., 1840 (cd_nom 85794)
+- Caryophyllata aquatica Lam., 1779 (cd_nom 89272)
+- Caryophyllata nutans Moench, 1794 (cd_nom 89274)
+- Caryophyllata rivalis (L.) Scop., 1771 (cd_nom 89277)
+- Geum hybridum Wulfen ex Jacq., 1782 (cd_nom 100204)
+- Geum nutans Crantz, 1769 (cd_nom 100209)
+- Geum rivale subsp. islandicum Á.Löve & D.Löve, 1961 (cd_nom 135077)
+- Geum rivale var. luxurians Tratt., 1823 (cd_nom 147426)

@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis forondae Sennen, 1926 (cd_nom 82975)
+- Anthyllis sampaioana Rothm., 1941 p.p. (cd_nom 621535)
+- Anthyllis vulneraria subsp. sampaioana (Rothm.) Vasc., 1962 p.p. (cd_nom 612397)

@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cerasus schuebeleri N.I.Orlova, 1959 (cd_nom 90170)
+- Padus avium subsp. petraea (Tausch) Holub, 1963 (cd_nom 138526)
+- Padus avium var. petraea (Tausch) Belozor, 1983 (cd_nom 160178)
+- Padus petraea (Tausch) M.Roem., 1847 (cd_nom 112022)
+- Padus racemosa subsp. petraea (Tausch) Dostál, 1948 (cd_nom 138527)
+- Prunus padus subsp. borealis Nyman, 1878 (cd_nom 139442)
+- Prunus padus subsp. borealis Cajander, 1906 (cd_nom 139443)
+- Prunus padus subsp. petraea (Tausch) Domin, 1935 (cd_nom 139445)
+- Prunus petraea Tausch, 1838 (cd_nom 620350)

@@ -49,3 +49,27 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Briza canadensis Nutt., 1818 (cd_nom 86480)
+- Glyceria aquatica subsp. nervata (Willd.) Bonnier & Layens, 1894 (cd_nom 135105)
+- Glyceria michauxii Kunth, 1829 (cd_nom 619552)
+- Glyceria neogaea Steud., 1854 (cd_nom 100396)
+- Glyceria nervata (Willd.) Trin., 1830 (cd_nom 100397)
+- Glyceria nervata f. stricta (Scribn.) House, 1924 (cd_nom 619551)
+- Glyceria nervata var. stricta (Scribn.) Hitchc., 1908 (cd_nom 619553)
+- Glyceria nervata var. stricta (Scribn.) Fernald, 1929 (cd_nom 619554)
+- Glyceria rigida Rydb., 1932 (cd_nom 100403)
+- Glyceria striata subsp. neogaea (Steud.) Portal, 2014 (cd_nom 788975)
+- Glyceria striata subsp. stricta (Scribn.) Hultén, 1942 (cd_nom 154994)
+- Glyceria striata var. striata (Lam.) Hitchc., 1928 (cd_nom 773345)
+- Glyceria striata var. stricta (Scribn.) Fernald, 1929 (cd_nom 772904)
+- Panicularia nervata (Willd.) Kuntze, 1891 (cd_nom 159769)
+- Panicularia nervata var. stricta Scribn., 1898 (cd_nom 154465)
+- Panicularia striata (Lam.) Hitchc., 1933 (cd_nom 112084)
+- Poa lamarckii Kunth, 1833 (cd_nom 114256)
+- Poa lineata Pers., 1805 (cd_nom 114266)
+- Poa nervata Willd., 1797 (cd_nom 114298)
+- Poa parviflora Pursh, 1814 (cd_nom 114316)
+- Poa striata Lam., 1791 (cd_nom 114387)
+- Poa sulcata Roem. & Schult., 1817 (cd_nom 114397)

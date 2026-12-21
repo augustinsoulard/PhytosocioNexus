@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 4
+
+## Synonymes
+- Campanula longisepala Podlech, 1965 (cd_nom 87672)
+- Campanula rotundifolia var. rotundifolia L., 1753 (cd_nom 618979)

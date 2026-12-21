@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Lavatera mauritanica Durieu, 1847 (cd_nom 621622)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Allium oleraceum subsp. girerdii J.-M.Tison, 1993 (cd_nom 131172)
+- Allium paniculatum auct. non L., 1759 p.p. (cd_nom 81466)

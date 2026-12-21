@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Andryala incana (Lapeyr.) DC., 1815 (cd_nom 82561)
+- Andryala laciniata Lam., 1783 (cd_nom 82563)
+- Andryala lyrata Pourr., 1788 (cd_nom 82566)
+- Andryala tomentosa Salisb., 1796 (cd_nom 82577)
+- Crepis incana Lapeyr., 1813 (cd_nom 93063)
+- Rothia argentea Lapeyr., 1813 (cd_nom 118880)
+- Rothia lyrata (Pourr.) Bubani, 1899 (cd_nom 118883)

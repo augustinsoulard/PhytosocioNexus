@@ -41,3 +41,6 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Carex hordeiformis Thuill., 1799 (cd_nom 88575)

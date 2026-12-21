@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Daphne dioica Gouan, 1773 (cd_nom 94424)
+- Gastrilia geminata Raf., 1838 (cd_nom 99670)
+- Passerina dioica (Gouan) Ramond, 1800 (cd_nom 112520)
+- Passerina empetrifolia Lapeyr., 1813 (cd_nom 112521)
+- Stellera dioica (Gouan) Kuntze, 1891 (cd_nom 125076)

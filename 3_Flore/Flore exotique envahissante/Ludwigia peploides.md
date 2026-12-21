@@ -39,7 +39,7 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** **N** D
 
-**Impacts écologiques** : **Local : **En région PACA et Occitanie : les jussies peuvent notamment coloniser et dégrader de nombreux habitats d'intérêt communautaire :
+**Impacts écologiques** : **Local:** En région PACA et Occitanie : les jussies peuvent notamment coloniser et dégrader de nombreux habitats d'intérêt communautaire :
 
 (3110-1) Eaux stagnantes à végétation vivace oligotrophique planitiaire à collinéenne des régions atlantiques, des *Littorelletea uniflorae*,
 (3130) Eaux stagnantes, oligotrophes à mésotrophes avec végétation des *Littorelletea uniflorae* et/ou des *Isoeto-Nanojuncetea*,
@@ -54,14 +54,14 @@ sources:
 (6430-4) Mégaphorbiaies eutrophes des eaux douces,
 (7210) Marais calcaires à *Cladium mariscus* et espèces du *Caricion davallianae*, etc.
 
-**D'après la bibliographie : **Les jussies ont une grande capacité de croissance et de multiplication, elles forment de denses tapis monospécifiques qui monopolisent l'espace et la ressource lumineuse, et produisent des composés allélopathiques qui inhibent la germination et la croissance des autres espèces.
+**D'après la bibliographie:** Les jussies ont une grande capacité de croissance et de multiplication, elles forment de denses tapis monospécifiques qui monopolisent l'espace et la ressource lumineuse, et produisent des composés allélopathiques qui inhibent la germination et la croissance des autres espèces.
 
 Elles remplacent la flore indigène par compétition et diminuent la diversité spécifique.
 Les denses tapis de jussies limitent la diffusion de l’oxygène de l’air causant une asphyxie du milieu aquatique qui menace la faune aquatique (poissons et invertébrés).
 
 Dépérissant en partie l’hiver, les jussies accélèrent également la sédimentation des matières organiques et donc l’eutrophisation des eaux et l’envasement du milieu. Ce sont donc des espèces transformatrices des écosystèmes.
-**Impacts sanitaires** : **D'après la bibliographie : **Les tapis denses formés par les jussies peuvent fournir un habitat pour les larves de moustiques.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La prolifération des jussies occasionne une gêne pour la pratique des activités de pêche et de navigation. Lorsque les foyers sont importants, ils peuvent occasionner ou amplifier des phénomènes d’inondation en amont. Les jussies réduisent les surfaces de pâturage disponibles pour le bétail (faible appétence). Elles peuvent nuire aux cultures en bloquant les fossés et canaux d'irrigations, et elles envahissent les rizières dans plusieurs pays (Argentine, Australie, Californie, Chili, Colombie).
+**Impacts sanitaires** : **D'après la bibliographie:** Les tapis denses formés par les jussies peuvent fournir un habitat pour les larves de moustiques.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La prolifération des jussies occasionne une gêne pour la pratique des activités de pêche et de navigation. Lorsque les foyers sont importants, ils peuvent occasionner ou amplifier des phénomènes d’inondation en amont. Les jussies réduisent les surfaces de pâturage disponibles pour le bétail (faible appétence). Elles peuvent nuire aux cultures en bloquant les fossés et canaux d'irrigations, et elles envahissent les rizières dans plusieurs pays (Argentine, Australie, Californie, Chili, Colombie).
 
 **Gestion** :
 - **Prévention** : Il est interdit de commercialiser (vendre/acheter), d'utiliser ou d'introduire dans le milieu naturel les jussies depuis 2007. De plus, les jussies (jussie à grandes fleurs, *Ludwigia grandiflora* et jussie rampante, *Ludwigia peploides*) sont désormais inscrites sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire ces espèces dans le milieu naturel, de les utiliser, de les transporter, de les détenir, de les échanger ou de les commercialiser.
@@ -170,9 +170,9 @@ En France, sur 364 actions de gestion évaluées (actions effectuées avant 2002
 - **Vuillemenot M. & Mischler L., 2011**. La jussie à grandes fleurs (*Ludwigia grandiflora* (Michx.) Greuter et Burdet) en Franche-Comté : Proposition d’un plan de lutte. (version 1, décembre 2011). Conservatoire botanique national de Franche-Comté – Observatoire régional des Invertébrés / Direction régionale de l’Environnement, de l’Aménagement et du Logement de Franche-Comté, Union européenne, Agence de l’eau Rhône-Méditerranée-Corse, Conseil général du Doubs, Conseil général du Jura, Conseil général de la Haute-Saône, Conseil général du Territoire de Belfort. 43 p. + annexes.
 - **Zambettakis C., 2016.** La Jussie [en ligne]. Conservatoire botanique national de Brest. 6 p. Disponible sur : http://www.cbnbrest.fr/site/pdf/jussie.pdf (page consultée le 11/10/2016).
 
-**Citation recommandée** : ** CBNMed, 2021.** Ludwigia peploides [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021.** *Ludwigia peploides* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : LF, MLB, MH, KD, CC, ET, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=612514)
 
@@ -194,3 +194,7 @@ En France, sur 364 actions de gestion évaluées (actions effectuées avant 2002
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Jussiaea montevidensis Spreng., 1825 (cd_nom 621326)
+- Jussiaea peploides auct. non Kunth, 1823 (cd_nom 945960)

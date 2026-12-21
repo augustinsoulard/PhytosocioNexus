@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Potamogeton fasciculatus Wolfg., 1827 (cd_nom 115251)
+- Potamogeton filiformis Pers., 1805 (cd_nom 115252)
+- Potamogeton marinus auct. non L., 1753 (cd_nom 115273)
+- Potamogeton pamiricus Baagøe ex Paulsen, 1903 (cd_nom 115291)
+- Potamogeton setaceus Schumach., 1801 (cd_nom 115318)

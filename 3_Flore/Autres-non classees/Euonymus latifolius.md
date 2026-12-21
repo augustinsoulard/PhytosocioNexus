@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euonymus europaeus subsp. latifolius (L.) Bonnier & Layens, 1894 (cd_nom 134474)
+- Euonymus europaeus var. latifolius L., 1753 (cd_nom 146606)
+- Evonymus latifolius (L.) Mill., 1768 (cd_nom 97900)
+- Kalonymus latifolius (L.) Prokh., 1949 (cd_nom 104451)

@@ -37,3 +37,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Hecatonia aconitifolia (L.) Schur, 1866 (cd_nom 100771)
+- Ranula aconitifolia (L.) Fourr., 1868 (cd_nom 116882)
+- Ranunculus aconitifolius proles intermedius (DC.) Rouy & Foucaud, 1893 (cd_nom 153784)
+- Ranunculus aconitifolius subsp. aconitifolius L., 1753 (cd_nom 620387)
+- Ranunculus aconitifolius var. crassicaulis DC., 1817 (cd_nom 150403)
+- Ranunculus aconitifolius var. flexicaulis Martrin-Donos, 1862 (cd_nom 150406)
+- Ranunculus aconitifolius var. humilis DC., 1817 (cd_nom 150407)
+- Ranunculus aconitifolius var. intermedius DC., 1817 (cd_nom 150408)
+- Ranunculus argenteus E.H.L.Krause, 1901 (cd_nom 116931)
+- Ranunculus caballeroi Losa & P.Monts., 1952 (cd_nom 116955)
+- Ranunculus giganteus Lapeyr., 1818 (cd_nom 117041)
+- Ranunculus heterophyllus Lapeyr., 1813 (cd_nom 117060)
+- Ranunculus intermedius (Rouy & Foucaud) A.W.Hill, 1926 (cd_nom 117076)
+- Ranunculus medius Bernh., 1808 (cd_nom 117114)
+- Ranunculus multiflorus Dulac, 1867 (cd_nom 117126)

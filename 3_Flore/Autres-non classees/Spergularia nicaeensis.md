@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Spergula nicaeensis (Sarato ex Burnat) G.López, 2010 (cd_nom 717561)
+- Spergularia rubra subsp. nicaeensis (Sarato ex Burnat) Briq., 1910 (cd_nom 141381)

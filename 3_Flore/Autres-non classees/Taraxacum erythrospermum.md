@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Leontodon erythrospermum (Besser) Eichw., 1830 (cd_nom 105493)
+- Leontodon laevigatus Willd., 1803 (cd_nom 620891)
+- Taraxacum austriacum Soest (cd_nom 811065)
+- Taraxacum hoppeanum Griseb., 1852 (cd_nom 125633)
+- Taraxacum laevigatum (Willd.) DC., 1813 (cd_nom 125643)
+- Taraxacum laevigatum subsp. laevigatum (Willd.) DC., 1813 (cd_nom 162471)
+- Taraxacum officinale subsp. erythrospermum (Andrz. ex Besser) Berher, 1887 (cd_nom 141525)
+- Taraxacum officinale subsp. erythrospermum Corb., 1894 (cd_nom 141526)
+- Taraxacum officinale subsp. vulgare auct. non (Benth.) Schinz & R.Keller, 1905 (cd_nom 161624)
+- Taraxacum vulgare subsp. erythrospermum (Andrz. ex Besser) Arcang., 1882 (cd_nom 141536)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Betonica annua L., 1753 (cd_nom 85825)
+- Olisia annua (L.) Fourr., 1869 (cd_nom 110055)
+- Stachys betonica Crantz, 1769 (cd_nom 124750)
+- Stachys nervosa Gaterau, 1789 (cd_nom 124792)

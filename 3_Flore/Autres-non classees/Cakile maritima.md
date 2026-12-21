@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Bunias cakile L., 1753 (cd_nom 86964)
+- Crucifera cakile (L.) E.H.L.Krause, 1902 (cd_nom 93337)
+- Rapistrum cakile (L.) Bergeret, 1786 (cd_nom 117368)
+- Rapistrum maritimum (Scop.) Bergeret, 1786 (cd_nom 117387)

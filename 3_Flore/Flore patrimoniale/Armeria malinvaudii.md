@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Statice majellensis subsp. malinvaudii (H.J.Coste & Soulié) P.Fourn., 1937 (cd_nom 141434)

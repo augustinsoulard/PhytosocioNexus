@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Androrchis brancifortii (Biv.) D.Tyteca & E.Klein, 2008 (cd_nom 718885)

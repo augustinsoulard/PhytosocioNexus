@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus angustifolius Lam., 1783 (cd_nom 81958)
+- Amaranthus angustifolius subsp. graecizans (L.) Maire, 1962 (cd_nom 131281)
+- Amaranthus viridis subsp. graecizans (L.) Nyman, 1881 (cd_nom 131306)
+- Blitum graecizans (L.) Moench, 1794 (cd_nom 86112)

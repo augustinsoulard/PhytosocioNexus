@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Apium crassipes (W.D.J.Koch) Rchb.f., 1867 (cd_nom 83190)
+- Sium crassipes (W.D.J.Koch) Spreng., 1827 (cd_nom 123948)

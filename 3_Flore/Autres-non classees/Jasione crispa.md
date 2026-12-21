@@ -34,3 +34,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Jasione atlantica Ball, 1873 (cd_nom 104012)
+- Jasione humilis (Pers.) Loisel., 1810 (cd_nom 104017)
+- Jasione megalocalyx Pomel, 1874 (cd_nom 104021)
+- Jasione montana var. humilis Pers., 1806 (cd_nom 619764)
+- Jasione perennis subsp. humilis (Pers.) Bonnier & Layens, 1894 (cd_nom 136890)
+- Ovilla humilis (Pers.) Bubani, 1899 (cd_nom 111857)
+- Phyteuma crispum Pourr., 1788 (cd_nom 113373)

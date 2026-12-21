@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hippocrepis comosa subsp. glauca auct. non (Ten.) Rouy, 1899 (cd_nom 136641)
+- Hippocrepis glauca auct. non Ten., 1811, sensu H.J.Coste, 1901 (cd_nom 102847)
+- Hippocrepis rossetii Sennen, 1928 (cd_nom 102856)

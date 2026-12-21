@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hieracium juranum Fr., 1848 (cd_nom 102098)
+- Hieracium juranum subsp. juranum Fr., 1848 (cd_nom 162552)
+- Hieracium juranum subsp. subperfoliatiforme (Arv.-Touv.) Zahn, 1921 (cd_nom 135806)
+- Hieracium perfoliatum Froel., 1838 (cd_nom 102323)
+- Hieracium prenanthoides subsp. perfoliatum (Froel.) Arcang., 1882 (cd_nom 136250)
+- Hieracium rhombifolium Arv.-Touv., 1888 (cd_nom 102463)
+- Hieracium subperfoliatum Arv.-Touv., 1883 (cd_nom 102601)

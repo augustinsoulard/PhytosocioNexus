@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Cerastium alpinum subsp. latifolium (L.) Bonnier & Layens, 1894 (cd_nom 133072)
+- Cerastium flexuosum Hegetschw., 1822 (cd_nom 90007)
+- Cerastium wahlenbergii Rupr., 1870 (cd_nom 90127)
+- Stellaria latifolia (L.) Gray, 1821 (cd_nom 125011)

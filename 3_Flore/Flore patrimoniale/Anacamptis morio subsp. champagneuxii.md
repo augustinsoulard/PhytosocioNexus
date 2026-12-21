@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Anacamptis champagneuxii (Barnéoud) R.M.Bateman, Pridgeon & M.W.Chase, 1997 (cd_nom 82279)
+- Herorchis champagneuxii (Barnéoud) D.Tyteca & E.Klein, 2008 (cd_nom 718988)
+- Orchis champagneuxii Barnéoud, 1843 (cd_nom 110819)
+- Orchis morio proles champagneuxii (Barnéoud) Rouy, 1912 (cd_nom 153564)
+- Orchis morio subsp. champagneuxii (Barnéoud) E.G.Camus, 1929 (cd_nom 138402)

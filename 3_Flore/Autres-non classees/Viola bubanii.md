@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Viola bubanii subsp. palentina (Losa) Rivas Mart., Izco & Costa, 1971 (cd_nom 142297)
+- Viola bubanii subsp. trinitatis (Losa) Laínz, 1968 (cd_nom 142298)
+- Viola bubanii var. tenuicula Merino, 1912 (cd_nom 152507)
+- Viola hispida Lapeyr., 1813 (cd_nom 129588)
+- Viola lutea subsp. trinitatis (Losa) Font Quer, 1951 (cd_nom 142349)
+- Viola lutea var. bubanii (Timb.-Lagr.) Nyman, 1878 (cd_nom 152538)
+- Viola lutea var. hispida Nyman, 1878 (cd_nom 152540)
+- Viola lutea var. pyrenaica Gren., 1847 (cd_nom 152542)
+- Viola palentina Losa, 1950 (cd_nom 129636)
+- Viola tricolor proles bubanii (Timb.-Lagr.) Bonnier (cd_nom 161598)
+- Viola trinitatis Losa, 1949 (cd_nom 129726)

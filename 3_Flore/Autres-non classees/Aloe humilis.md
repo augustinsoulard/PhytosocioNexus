@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aloe perfoliata var. humilis L., 1753 (cd_nom 143301)
+- Aloe verrucosospinosa All., 1773 (cd_nom 81604)
+- Catevala humilis (L.) Medik., 1786 (cd_nom 1049929)

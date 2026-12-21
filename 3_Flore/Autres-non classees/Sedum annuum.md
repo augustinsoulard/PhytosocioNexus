@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Etiosedum annuum (L.) Á.Löve & D.Löve, 1985 (cd_nom 97393)
+- Sedum aestivum All., 1785 (cd_nom 122102)
+- Sedum divaricatum Lapeyr., 1813 (cd_nom 122155)
+- Sedum saxatile F.H.Wigg., 1780 (cd_nom 122250)
+- Sedum saxatile DC., 1805 (cd_nom 122251)
+- Sedum zollikoferi F.Herm. & Stef., 1935 (cd_nom 122295)

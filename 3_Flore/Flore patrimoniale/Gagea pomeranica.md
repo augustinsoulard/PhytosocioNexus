@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gagea drumana J.-M.Tison (cd_nom 619503)
+- Gagea pratensis subsp. pomeranica (R.Ruthe) Asch. & Graebn., 1898 (cd_nom 134803)

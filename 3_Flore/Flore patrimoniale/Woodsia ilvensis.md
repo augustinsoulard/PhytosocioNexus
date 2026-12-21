@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Acrostichum ilvense L., 1753 (cd_nom 80123)
+- Aspidium rufidulum (Michx.) Sw., 1806 (cd_nom 84438)
+- Nephrodium rufidulum Michx., 1803 (cd_nom 109563)
+- Polypodium arvonicum With., 1796 (cd_nom 114933)
+- Polypodium ilvense (L.) Vill., 1789 (cd_nom 114970)
+- Woodsia hyperborea proles rufidula (Michx.) Rouy, 1913 (cd_nom 154222)
+- Woodsia hyperborea subsp. ilvensis (L.) Hook.f., 1870 (cd_nom 142482)
+- Woodsia hyperborea subsp. rufidula (Michx.) Korsh., 1893 (cd_nom 142483)
+- Woodsia ilvensis subsp. arvonica (With.) Milde, 1865 (cd_nom 142485)
+- Woodsia ilvensis subsp. rufidula (Michx.) Asch., 1896 (cd_nom 142487)
+- Woodsia rufidula (Michx.) L.C.Beck, 1833 (cd_nom 130131)

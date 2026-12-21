@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Conopsidium platantherum Wallr., 1842 (cd_nom 92248)
+- Habenaria chlorantha (Custer) Bab., 1836 (cd_nom 100697)
+- Orchis bifolia subsp. montana (F.W. Schmidt) Bonnier & Layens (cd_nom 160006)
+- Orchis chlorantha Custer, 1827 (cd_nom 110820)
+- Orchis montana F.W. Schmidt, 1793 (cd_nom 110925)
+- Orchis ochroleuca Rchb., 1830 (cd_nom 110937)
+- Platanthera bifolia subsp. chlorantha (Custer) Rouy, 1912 (cd_nom 138920)
+- Platanthera chlorantha subsp. chlorantha (Custer) Rchb., 1828 (cd_nom 138923)
+- Platanthera montana (F.W.Schmidt) Rchb.f., 1851 (cd_nom 114014)
+- Platanthera virescens K.Koch, 1849 (cd_nom 114016)

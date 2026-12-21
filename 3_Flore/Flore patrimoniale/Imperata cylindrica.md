@@ -40,3 +40,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Calamagrostis lagurus Koeler, 1802 (cd_nom 87244)
+- Imperata arundinacea Cirillo, 1792 (cd_nom 103560)
+- Imperata condensata Steud., 1854 (cd_nom 103561)
+- Imperata cylindrica (L.) P.Beauv., 1812 (cd_nom 619752)
+- Imperata laguroides J.Roux, 1958 (cd_nom 103563)
+- Imperata sieberi Opiz, 1825 (cd_nom 103564)
+- Lagurus cylindricus L., 1759 (cd_nom 104835)
+- Saccharum cylindricum (L.) Lam., 1785 (cd_nom 119761)
+- Saccharum laguroides Pourr., 1788 (cd_nom 119765)
+- Saccharum sieberi Opiz (cd_nom 119771)
+- Saccharum sisca Cav., 1795 (cd_nom 119772)

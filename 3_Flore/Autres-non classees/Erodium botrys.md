@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Erodium botrys var. botrys (Cav.) Bertol., 1817 (cd_nom 146502)
+- Erodium gasparrinii Guss., 1828 (cd_nom 96903)
+- Erodium pauciflorum Turcz., 1858 (cd_nom 96930)
+- Geranium botrys Cav., 1787 (cd_nom 100034)

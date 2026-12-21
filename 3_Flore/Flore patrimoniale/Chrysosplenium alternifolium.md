@@ -41,3 +41,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Chrysosplenium nivale Schur, 1853 (cd_nom 91119)

@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dianthus fallacinus Rouy & Foucaud, 1896 (cd_nom 1000917)
+- Dianthus hirtus Chaix ex Vill., 1789 (cd_nom 94761)
+- Dianthus scaber subsp. scaber Chaix, 1785 (cd_nom 133868)

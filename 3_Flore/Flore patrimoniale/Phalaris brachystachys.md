@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Phalaris brachystachys var. robusta Thell., 1912 (cd_nom 149337)
+- Phalaris canariensis auct. non L., 1753, sensu Brot., 1804 (cd_nom 112987)
+- Phalaris canariensis subsp. brachystachys (Link) Maire, 1953 (cd_nom 138688)
+- Phalaris canariensis subsp. brachystachys (Link) Posp., 1881 (cd_nom 149338)
+- Phalaris nitida C.Presl, 1820 (cd_nom 113011)
+- Phalaris quadrivalvis Lag., 1816 (cd_nom 113023)

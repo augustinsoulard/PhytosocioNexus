@@ -37,3 +37,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Ladanum verum Raf., 1838 (cd_nom 104801)

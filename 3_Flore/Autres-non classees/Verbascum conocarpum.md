@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Verbascum boerhavii subsp. conocarpum (Moris) Nyman, 1881 (cd_nom 142089)
+- Verbascum majale proles conocarpum (Moris) Rouy, 1909 (cd_nom 154178)
+- Verbascum rotundifolium subsp. conocarpum (Moris) I.K.Ferguson, 1972 (cd_nom 142103)

@@ -34,3 +34,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine elegantula Gand., 1884 (cd_nom 81725)
+- Alsine philippiana Gand., 1884 (cd_nom 81769)
+- Alsine pleiopsila Gand., 1884 (cd_nom 81770)
+- Alsine recurva (All.) Wahlenb., 1813 (cd_nom 81775)
+- Arenaria recurva All., 1785 (cd_nom 83642)
+- Sabulina recurva (All.) Rchb., 1832 (cd_nom 119750)
+- Tryphane recurva (All.) Rchb., 1842 (cd_nom 127893)

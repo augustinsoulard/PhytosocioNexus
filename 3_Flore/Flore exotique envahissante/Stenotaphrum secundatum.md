@@ -52,3 +52,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Diastemenanthe platystachys Steud., 1854 (cd_nom 94900)
+- Ischaemum secundatum Walter, 1788 (cd_nom 103820)
+- Rottboellia dimidiata auct. non (L.) L.f., 1782, sensu H.J.Coste (cd_nom 620868)
+- Rottboellia stolonifera Poir., 1804 (cd_nom 118892)
+- Rottboellia tripsacoides Lam., 1792 (cd_nom 118894)
+- Stenotaphrum americanum Schrank, 1822 (cd_nom 125104)
+- Stenotaphrum dimidiatum auct. non (L.) Brongn., 1832 (cd_nom 954353)
+- Stenotaphrum dimidiatum var. americanum (Schrank) Hack., 1911 (cd_nom 636860)
+- Stenotaphrum glabrum var. americanum (Schrank) Döll, 1877 (cd_nom 636861)
+- Stenotaphrum sarmentosum Nees, 1829 (cd_nom 125106)

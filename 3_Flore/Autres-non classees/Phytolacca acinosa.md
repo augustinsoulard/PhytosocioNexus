@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Phytolacca esculenta Van Houtte, 1848 (cd_nom 113421)

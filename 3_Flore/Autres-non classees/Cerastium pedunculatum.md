@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cerastium alpinum proles pedunculatum (Gaudin) Bonnier (cd_nom 161694)
+- Cerastium filiforme Schleich. ex Gaudin, 1828 (cd_nom 161695)
+- Cerastium latifolium subsp. pedunculatum (Gaudin) Nyman, 1878 (cd_nom 133118)

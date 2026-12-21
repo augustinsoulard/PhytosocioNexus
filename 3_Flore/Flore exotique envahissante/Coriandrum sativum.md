@@ -50,3 +50,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Apium leptophyllum auct. non (Pers.) F.Muell. ex Benth., 1867 (cd_nom 707810)
+- Coriandrum diversifolium Gilib., 1782 (cd_nom 92459)
+- Coriandrum globosum Salisb., 1796 (cd_nom 92460)
+- Coriandrum majus Gouan, 1762 (cd_nom 92463)
+- Coriandrum melphitense Ten. & Guss., 1837 (cd_nom 92464)
+- Selinum coriandrum E.H.L.Krause, 1904 (cd_nom 122339)

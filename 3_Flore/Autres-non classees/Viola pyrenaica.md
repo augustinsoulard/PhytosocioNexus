@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Viola chelmea Halácsy (cd_nom 129535)
+- Viola hirta subsp. sciaphila (W.D.J.Koch) Rouy & Foucaud, 1896 (cd_nom 142340)
+- Viola pyrenaica subsp. montserratii Fern.Casado & Nava, 1986 (cd_nom 142370)
+- Viola sciaphila W.D.J.Koch, 1846 (cd_nom 129687)
+- Viola umbrosa Saut., 1839 (cd_nom 129729)

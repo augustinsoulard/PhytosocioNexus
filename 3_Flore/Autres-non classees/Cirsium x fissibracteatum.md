@@ -19,3 +19,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Cirsium x bracteosum Arv.-Touv., 1879 (cd_nom 91455)
+- Cirsium x cephalanthum Arv.-Touv., 1889 (cd_nom 91470)
+- Cirsium x decipiens Franch., 1856 (cd_nom 91476)
+- Cirsium x fallax Franch., 1857 (cd_nom 91490)
+- Cirsium x guthnickianum M.Loehr, 1842 (cd_nom 91507)

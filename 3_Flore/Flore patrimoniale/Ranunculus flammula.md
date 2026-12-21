@@ -38,3 +38,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Flammula ranunculus Fourr., 1868 (cd_nom 98734)

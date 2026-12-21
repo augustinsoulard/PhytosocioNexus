@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Plantago accedens Raf., 1817 (cd_nom 113801)
+- Plantago caroliniana Walter, 1788 (cd_nom 113828)
+- Plantago ludoviciana Raf., 1817 (cd_nom 113898)
+- Plantago missouriensis Steud., 1849 (cd_nom 113912)
+- Plantago purpurascens Nutt. ex Rapin, 1827 (cd_nom 113939)

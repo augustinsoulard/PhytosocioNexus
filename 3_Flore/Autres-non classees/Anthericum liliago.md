@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthericum amoenum Salisb., 1796 (cd_nom 82892)
+- Anthericum liliago var. liliago L., 1753 (cd_nom 143571)
+- Anthericum liliago var. multiflorum P.Küpfer, 1974 (cd_nom 143572)
+- Anthericum liliago var. sphaerocarpum P.Küpfer, 1974 (cd_nom 143573)
+- Liliago vulgaris C. Presl, 1845 (cd_nom 105974)
+- Ornithogalum gramineum Lam., 1779 (cd_nom 111342)
+- Phalangites liliago (L.) Bubani, 1902 (cd_nom 112955)
+- Phalangium acuminatum Dulac, 1867 (cd_nom 112957)
+- Phalangium liliago (L.) Schreb., 1771 (cd_nom 112959)

@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca alpina subsp. alpina Suter, 1802 (cd_nom 134480)
+- Festuca alpina subsp. riverae Chas, Kerguélen & Plonka, 1994 (cd_nom 134482)
+- Festuca alpina var. subviolacea Ducommun, 1869 (cd_nom 146626)
+- Festuca alpina var. suteri St.-Yves, 1922 (cd_nom 146627)
+- Festuca alpina var. viridis Ducommun, 1869 (cd_nom 146628)
+- Festuca ovina subsp. alpina (Suter) Hack., 1881 (cd_nom 134571)
+- Festuca ovina var. alpina (Suter) W.D.J.Koch, 1838 (cd_nom 146865)

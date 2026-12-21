@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex amphilogos K.Koch, 1848 (cd_nom 88341)
+- Carex banata Sm., 1819 (cd_nom 88373)
+- Carex incurva Lightf., 1777 (cd_nom 88589)
+- Carex incurva proles leveillei (Husn.) Rouy, 1912 (cd_nom 152925)
+- Carex incurva subsp. leveillei Husn., 1905 (cd_nom 132742)
+- Carex incurviformis Mack., 1917 (cd_nom 88590)
+- Carex juncifolia All., 1785 (cd_nom 88600)
+- Carex psammogaea Steud., 1855 (cd_nom 88791)
+- Caricina incurva (Lightf.) St.-Lag., 1889 (cd_nom 89131)
+- Olotrema juncifolia (Lightf.) Raf., 1840 (cd_nom 110058)
+- Vignea incurva (Lightf.) Rchb., 1833 (cd_nom 129387)

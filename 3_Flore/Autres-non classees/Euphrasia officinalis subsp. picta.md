@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Euphrasia officinalis subsp. picta (Wimm.) Bonnier, 1926 (cd_nom 134452)
+- Euphrasia picta Wimm., 1857 (cd_nom 97785)
+- Euphrasia picta subsp. picta Wimm., 1857 (cd_nom 134461)
+- Euphrasia praecox Vollm., 1905 (cd_nom 97790)
+- Euphrasia versicolor A.Kern., 1881 (cd_nom 160320)

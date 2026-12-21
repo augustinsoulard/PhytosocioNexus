@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Aegilops x grenieri (K.Richt.) Husn., 1899 (cd_nom 80307)
+- Triticum x grenieri K.Richt., 1890 (cd_nom 127838)

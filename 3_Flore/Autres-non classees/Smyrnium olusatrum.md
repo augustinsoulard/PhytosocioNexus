@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Smyrnium maritimum Salisb., 1796 (cd_nom 123999)
+- Smyrnium vulgare Gray, 1821 (cd_nom 124007)

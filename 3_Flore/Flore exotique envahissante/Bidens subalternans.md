@@ -42,13 +42,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** **O** **N** D
 
-**Impacts écologiques** : **Local : **En région PACA : l'espèce colonise avant tout les milieux perturbés et son impact sur les communautés végétales indigènes reste faible (plante essentiellement rudérale).
+**Impacts écologiques** : **Local:** En région PACA : l'espèce colonise avant tout les milieux perturbés et son impact sur les communautés végétales indigènes reste faible (plante essentiellement rudérale).
 
-**D'après la bibliographie : **Peu d'impacts du bident à folioles subalternes sur la biodiversité sont rapportés à ce jour. En Espagne, l'espèce est mentionnée dans des habitats divers, dont certains à haute valeur écologique comme le delta de l'Ebre et les zones humides du Marjal de Pego-Oliva. De toutes les autres espèces exotiques du genre *Bidens*, c'est celle qui supporte le mieux le manque d'eau, ce qui lui permet de coloniser des milieux plus secs, souvent modifiés par l'homme (milieux agricoles).
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **Local : **En région PACA : l'espèce est une adventice dans les vignes et les vergers, bien que l'ampleur de son impact en milieu semi-naturel reste à préciser. Il est rapporté que *Bidens subalternans* envahit les habitats agricoles en Serbie mais à ce jour il n'y a pas de données montrant les impacts sur les rendements des cultures ou sur la biodiversité (EPPO, 2020).
+**D'après la bibliographie:** Peu d'impacts du bident à folioles subalternes sur la biodiversité sont rapportés à ce jour. En Espagne, l'espèce est mentionnée dans des habitats divers, dont certains à haute valeur écologique comme le delta de l'Ebre et les zones humides du Marjal de Pego-Oliva. De toutes les autres espèces exotiques du genre *Bidens*, c'est celle qui supporte le mieux le manque d'eau, ce qui lui permet de coloniser des milieux plus secs, souvent modifiés par l'homme (milieux agricoles).
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **Local:** En région PACA : l'espèce est une adventice dans les vignes et les vergers, bien que l'ampleur de son impact en milieu semi-naturel reste à préciser. Il est rapporté que *Bidens subalternans* envahit les habitats agricoles en Serbie mais à ce jour il n'y a pas de données montrant les impacts sur les rendements des cultures ou sur la biodiversité (EPPO, 2020).
 
-**D'après la bibliographie : **L'espèce est considérée comme une adventice des cultures sur terrains secs, plus particulièrement dans les vignes en région méditerranéenne.
+**D'après la bibliographie:** L'espèce est considérée comme une adventice des cultures sur terrains secs, plus particulièrement dans les vignes en région méditerranéenne.
 
 **Gestion** :
 - **Prévention** : Une gestion précoce des stations où la plante à été détectée est le seul moyen de limiter sa propagation à plus large échelle.
@@ -73,9 +73,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **GT IBMA, 2016.** *Bidens subalternans*. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France et Onema. Disponible sur : http://www.gt-ibma.eu/espece/bidens-subalternans/?print-products=pdf
 - **Sanz Elorza M., Dana Sanchez E.D., Sobrino Vesparinas E., 2004.** Atlas de las plantas Alóctonas invasoras en Espagña. Dirección General para la Biodiversidad. Madrid, 384 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Bidens subalternans [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Bidens subalternans* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, MLB, AC, MA, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=85981)
 
@@ -97,3 +97,8 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens platensis Manganaro, 1913 (cd_nom 85973)
+- Bidens quadrangularis DC., 1836 (cd_nom 85977)
+- Bidens triangularis DC. (cd_nom 85984)

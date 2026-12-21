@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Atropa acuminata Royle, 1834 (cd_nom 85151)
+- Atropa bella-donna var. lutea Döll, 1859 (cd_nom 144074)
+- Atropa belladonna L., 1753 (cd_nom 1007670)
+- Atropa caucasica Kreyer, 1925 (cd_nom 85153)
+- Atropa lethalis Salisb., 1796 (cd_nom 85154)
+- Belladonna baccifera Lam., 1779 (cd_nom 85699)
+- Belladonna trichotoma Scop., 1771 (cd_nom 85701)
+- Belladonna trichotoma Moench, 1794 (cd_nom 85702)

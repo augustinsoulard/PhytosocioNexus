@@ -51,3 +51,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ambrosia californica Rydb., 1922 (cd_nom 82081)
+- Ambrosia coronopifolia Torr. & A.Gray, 1842 (cd_nom 82082)
+- Ambrosia psilostachya var. californica (Rydb.) Blake, 1925 (cd_nom 143453)
+- Ambrosia psilostachya var. coronopifolia (Torr. & A.Gray) Farw. (cd_nom 160133)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Nigella arvensis proles gallica (Jord.) Bonnier, 1912 (cd_nom 161237)
+- Nigella gallica Jord., 1852 (cd_nom 109629)
+- Nigella hispanica proles gallica (Jord.) Rouy & Foucaud, 1893 (cd_nom 153530)
+- Nigella hispanica var. parviflora Coss., 1849 (cd_nom 718725)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Asplenium x dolosum var. uginense Beauverd, 1911 (cd_nom 144020)
+- Asplenium x reichlingii Lawalrée, 1951 (cd_nom 84595)

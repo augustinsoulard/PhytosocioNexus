@@ -20,3 +20,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Euphorbia barrelieri subsp. barrelieri Savi, 1808 (cd_nom 134352)

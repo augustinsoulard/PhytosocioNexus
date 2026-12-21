@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Pervinca minor (L.) Scop., 1771 (cd_nom 112776)
+- Vinca ellipticifolia Stokes, 1812 (cd_nom 129464)
+- Vinca humilis Salisb., 1796 (cd_nom 129466)
+- Vinca intermedia Tausch, 1836 (cd_nom 129467)
+- Vinca minor 'Alba' (cd_nom 446547)
+- Vinca minor var. alba Weston, 1770 (cd_nom 1023790)
+- Vinca minor var. intermedia (Tausch) Nyman, 1881 (cd_nom 1023789)

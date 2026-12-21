@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla argentea L., 1753 (cd_nom 92513)
+- Coronilla glauca var. acaulis Debeaux & Neyraut ex Timb.-Lagr., 1892 (cd_nom 145683)
+- Coronilla glauca var. pentaphylloides (Rouy) P.Fourn., 1936 (cd_nom 145684)
+- Coronilla hispanica Mill., 1768 (cd_nom 92524)
+- Coronilla pallida Salisb., 1796 (cd_nom 92530)
+- Coronilla valentina proles pentaphylloides Rouy, 1899 (cd_nom 153019)
+- Coronilla valentina subsp. glauca (L.) Batt., 1889 (cd_nom 133438)
+- Coronilla valentina subsp. pentaphylla auct. non (Desf.) Batt., sensu Guin. & R.Vilm., 1984 (cd_nom 133439)
+- Ornithopus glaucus (L.) Hornem., 1815 (cd_nom 111411)

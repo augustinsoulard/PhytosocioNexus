@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Erodium petraeum subsp. rodiei Braun-Blanq., 1933 (cd_nom 134259)

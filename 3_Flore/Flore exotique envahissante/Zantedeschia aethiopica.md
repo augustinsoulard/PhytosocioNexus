@@ -43,16 +43,16 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **Local : **En région Occitanie : *Zantedeschia aethiopica* colonise certains milieux humides marécageux et forme des populations denses.
+**Impacts écologiques** : **Local:** En région Occitanie : *Zantedeschia aethiopica* colonise certains milieux humides marécageux et forme des populations denses.
 
-**D'après la bibliographie : **L'arum d’Éthiopie peut former des stations denses et empêcher la régénération de la flore indigène.
-**Impacts sanitaires** : **Local : **En région PACA et Occitanie : aucun incident n'est recensé actuellement du à l'ingestion de la plante par l'humain.
+**D'après la bibliographie:** L'arum d’Éthiopie peut former des stations denses et empêcher la régénération de la flore indigène.
+**Impacts sanitaires** : **Local:** En région PACA et Occitanie : aucun incident n'est recensé actuellement du à l'ingestion de la plante par l'humain.
 
-**D'après la bibliographie : **L'arum d’Éthiopie est toxique pour l'homme (toutes les parties de la plante contiennent des alcaloïdes toxiques et des cristaux d'oxalate de calcium). Son ingestion provoque nausées, douleurs digestives et buccales pouvant aller jusqu'au vomissement, diarrhées et aux troubles cardiaques... ou pire (en fonction des quantités ingérées).
-**Impacts sur les activités humaines** : **Local : **En région PACA et Occitanie : aucun incident n'est recensé actuellement du à l'ingestion de la plante par le bétail.
+**D'après la bibliographie:** L'arum d’Éthiopie est toxique pour l'homme (toutes les parties de la plante contiennent des alcaloïdes toxiques et des cristaux d'oxalate de calcium). Son ingestion provoque nausées, douleurs digestives et buccales pouvant aller jusqu'au vomissement, diarrhées et aux troubles cardiaques... ou pire (en fonction des quantités ingérées).
+**Impacts sur les activités humaines** : **Local:** En région PACA et Occitanie : aucun incident n'est recensé actuellement du à l'ingestion de la plante par le bétail.
 
-**D'après la bibliographie : **L'arum d’Éthiopie est aussi toxique pour le bétail.
-**Aspects positifs** : **D'après la bibliographie : **L'arum d’Éthiopie est utilisé comme plante ornementale (à forte demande commerciale), médicinale ou en phytoremédiation.
+**D'après la bibliographie:** L'arum d’Éthiopie est aussi toxique pour le bétail.
+**Aspects positifs** : **D'après la bibliographie:** L'arum d’Éthiopie est utilisé comme plante ornementale (à forte demande commerciale), médicinale ou en phytoremédiation.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** l'arum d’Éthiopie en milieux naturels et semi-naturels (ne pas le rejeter dans la nature, ni transporter les terres de jardin pouvant contenir des rhizomes).
@@ -77,9 +77,9 @@ Il est préconisé de porter des équipements de protection individuel (gants, e
 - **Warner J., 2003**. Plant Assessment Form *Zantedeschia aethiopica* [en ligne]. California Invasive Plant Council. Disponibe sur : https://www.cal-ipc.org/plants/paf/zantedeschia-aethiopica-plant-assessment-form/ (page consultée le 14/04/2020)
 - **Weeds of Australia, 2016**. *Zantedeschia aethiopica* [en ligne]. Australia governemnt. Disponible sur : https://keyserver.lucidcentral.org/weeds/data/media/Html/zantedeschia_aethiopica.htm (page consultée le 06/05/2021)
 
-**Citation recommandée** : **CBNMed, 2021**. Zantedeschia aethiopica [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Zantedeschia aethiopica* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=130605)
 
@@ -101,3 +101,11 @@ Il est préconisé de porter des équipements de protection individuel (gants, e
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Calla aethiopica L., 1753 (cd_nom 87448)
+- Calla moschata Moench, 1794 (cd_nom 87449)
+- Colocasia aethiopica (L.) Link, 1795 (cd_nom 92185)
+- Otosma aethiopica (L.) Raf., 1837 (cd_nom 111855)
+- Richardia aethiopica (L.) Spreng., 1826 (cd_nom 1006667)
+- Richardia africana Kunth, 1818 (cd_nom 117802)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium x babingtonii Rouy, 1905 (cd_nom 91446)
+- Cirsium x jaubertianum Sennen & Septimin, 1916 (cd_nom 91520)
+- Cirsium x sextenum Ausserd. ex Huter, 1906 (cd_nom 91584)

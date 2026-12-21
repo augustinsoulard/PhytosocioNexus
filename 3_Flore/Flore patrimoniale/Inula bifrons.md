@@ -43,3 +43,12 @@ Floraison : juillet à septembre
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aster bifrons (L.) All., 1785 (cd_nom 84636)
+- Conyza bifrons L., 1753 (cd_nom 92374)
+- Conyza bifrons var. flosculosa L., 1753 (cd_nom 145680)
+- Conyza bifrons var. radiata L., 1753 (cd_nom 145681)
+- Helenium bifrons (L.) Kuntze, 1891 (cd_nom 100860)
+- Inula glabra Besser, 1810 (cd_nom 103621)
+- Inula glomeriflora Lam., 1779 (cd_nom 103622)

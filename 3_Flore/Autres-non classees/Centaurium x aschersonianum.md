@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Centaurium x aschersonianum (Seemen) P. Fourn., 1938 (cd_nom 1011198)
+- Erythraea x aschersoniana Seemen, 1897 (cd_nom 1011197)

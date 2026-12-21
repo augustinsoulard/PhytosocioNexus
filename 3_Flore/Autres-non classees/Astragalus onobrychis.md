@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus banaticus Heuff. (cd_nom 84803)
+- Astragalus chlorocarpus Griseb., 1843 (cd_nom 84815)
+- Astragalus circassicus Grossh., 1939 (cd_nom 84819)
+- Astragalus dacicus Heuff., 1858 (cd_nom 84827)
+- Astragalus linearifolius Pers., 1807 (cd_nom 84861)
+- Astragalus onobrychis var. microphyllus Ser., 1825 (cd_nom 144039)
+- Astragalus pancicii Heuff., 1853 (cd_nom 84878)
+- Astragalus pseudohirsutus Nyár., 1939 (cd_nom 84888)
+- Astragalus rochelianus Heuff. ex Griseb. & Schenk, 1852 (cd_nom 84893)
+- Astragalus skorpilii Velen., 1891 (cd_nom 84902)
+- Astragalus sofianus Velen., 1891 (cd_nom 84903)
+- Astragalus stenophyllus Schur (cd_nom 84906)
+- Macrosema onobrychis (L.) Steven, 1856 (cd_nom 160087)
+- Tragacantha onobrychis (L.) Kuntze, 1891 (cd_nom 126982)

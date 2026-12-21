@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cineraria anthemoides Lam., 1786 (cd_nom 91222)
+- Jacobanthus gallicus (Vill.) Fourr., 1868 (cd_nom 104007)
+- Senecio desfontainei Druce, 1928 (cd_nom 122588)
+- Senecio desquamatus Willd. ex Schltdl., 1813 (cd_nom 122589)
+- Senecio difficilis Dufour, 1825 (cd_nom 122590)
+- Senecio exsquameus Brot., 1804 (cd_nom 122600)
+- Senecio gallicus var. difficilis (Dufour) DC., 1838 (cd_nom 151499)
+- Senecio gallicus var. laxiflorus DC., 1838 (cd_nom 151500)
+- Senecio laxiflorus Viv., 1824 (cd_nom 122649)
+- Senecio scheuchzeri Gaudin, 1829 (cd_nom 122716)

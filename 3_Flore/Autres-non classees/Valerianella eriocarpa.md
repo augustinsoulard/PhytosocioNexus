@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fedia campanulata (Biv.) C.Presl, 1826 (cd_nom 97985)
+- Fedia eriocarpa (Desv.) Roem. & Schult., 1817 (cd_nom 97993)
+- Fedia muricata Steven ex Roem. & Schult., 1817 (cd_nom 97997)
+- Fedia truncata Rchb., 1824 (cd_nom 621003)
+- Valerianella campanulata Biv., 1818 (cd_nom 128459)
+- Valerianella cucullata Krok, 1864 (cd_nom 128464)
+- Valerianella ericarpa var. intermedia M.-A.Thiébaud, 1996 (cd_nom 789371)
+- Valerianella eriocarpa subsp. eriocarpa Desv., 1809 (cd_nom 718831)
+- Valerianella eriocarpa subsp. muricata (Steven ex Roem. & Schult.) Nyman, 1879 (cd_nom 142079)
+- Valerianella eriocarpa subsp. truncata (Rchb.) Burnat, 1915 (cd_nom 142080)
+- Valerianella eriocarpa subsp. truncata (Rchb.) Malag., 1976 (cd_nom 142081)
+- Valerianella macrocyathus Pomel, 1874 (cd_nom 128477)
+- Valerianella muricata (Steven ex Roem. & Schult.) Baxter, 1839 (cd_nom 128483)
+- Valerianella truncata (Rchb.) Betcke, 1826 (cd_nom 128495)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Dactylogymnadenia fuchsii (G.Keller & Soó) Soó, 1966 (cd_nom 130259)
+- x Orchigymnadenia fuchsii G.Keller & Soó, 1935 (cd_nom 130400)

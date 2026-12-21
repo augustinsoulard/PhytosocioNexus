@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acetosa intermedia (DC.) Fourr., 1869 (cd_nom 79836)
+- Acetosa thyrsiflora subsp. intermedia (DC.) Á.Löve, 1986 (cd_nom 130722)
+- Rumex acetosa subsp. intermedius (DC.) Bonnier & Layens, 1894 (cd_nom 140331)
+- Rumex intermedius subsp. lusitanicus Franco, 1971 (cd_nom 140366)
+- Rumex multifidus All., 1785 (cd_nom 119543)
+- Rumex thyrsoides Gren. & Godr., 1856 (cd_nom 620556)
+- Rumex thyrsoides subsp. intermedius (DC.) Maire & Weiller, 1961 (cd_nom 140395)
+- Rumex tournefortii Campd., 1819 (cd_nom 119598)

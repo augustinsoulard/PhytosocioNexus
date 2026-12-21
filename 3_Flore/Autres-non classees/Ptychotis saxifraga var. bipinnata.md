@@ -21,3 +21,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Ptychotis heterophylla subsp. timbalii (Jord.) Nyman, 1879 (cd_nom 139470)
+- Ptychotis saxifraga subsp. timbalii (Jord.) Thell., 1926 (cd_nom 139473)
+- Ptychotis saxifraga subsp. timbalii P.Fourn., 1936 (cd_nom 139474)
+- Ptychotis timbalii Jord., 1849 (cd_nom 116341)

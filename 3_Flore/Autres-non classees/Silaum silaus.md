@@ -36,3 +36,26 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Cnidium pratense Bubani, 1899 (cd_nom 92013)
+- Cnidium silaus (L.) Spreng., 1820 (cd_nom 92017)
+- Crithmum silaus (L.) Wibel, 1799 (cd_nom 93192)
+- Ligusticum aquilegiifolium Willd., 1798 (cd_nom 105911)
+- Ligusticum silaus (L.) Vill., 1779 (cd_nom 105951)
+- Ligusticum tripartitum Dumort., 1827 (cd_nom 105956)
+- Meum silaus (L.) Baill., 1879 (cd_nom 108470)
+- Peucedanum alpestre L., 1753 (cd_nom 620706)
+- Peucedanum flavum Salisb., 1796 (cd_nom 112850)
+- Peucedanum pratense Lam., 1779 (cd_nom 112879)
+- Peucedanum silaus L., 1753 (cd_nom 112885)
+- Sagapenon aquilegiifolium (All.) Raf., 1840 (cd_nom 119777)
+- Seseli pratense Crantz, 1767 (cd_nom 123046)
+- Seseli selinoides Jacq., 1762 (cd_nom 123055)
+- Silaum alpestre (L.) Thell. (cd_nom 123365)
+- Silaum flavescens (Bernh.) Hayek (cd_nom 123366)
+- Silaus flavescens Bernh., 1800 (cd_nom 123369)
+- Silaus flavescens var. latisectus Beck, 1892 (cd_nom 151763)
+- Silaus pratensis Besser, 1820 (cd_nom 123370)
+- Silaus selinoides (Jacq.) Beck, 1884 (cd_nom 123372)
+- Sium silaus (L.) Roth, 1788 (cd_nom 123976)

@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium capitatum Arv.-Touv., 1871 (cd_nom 101780)
+- Hieracium cymosum L., 1763 (cd_nom 101885)
+- Hieracium cymosum subsp. gnaphalophorum Nägeli & Peter, 1885 (cd_nom 135595)
+- Hieracium cymosum subsp. irregulare Nägeli & Peter, 1885 (cd_nom 135596)
+- Hieracium cymosum subsp. lanipedicellum Nägeli & Peter, 1885 (cd_nom 135597)
+- Hieracium cymosum subsp. meizocephalum Nägeli & Peter, 1885 (cd_nom 135598)
+- Hieracium cymosum subsp. subglomeratum Arv.-Touv. & Gaut. ex Zahn, 1923 (cd_nom 135601)
+- Hieracium cymosum subsp. xanthophylloides Zahn, 1916 (cd_nom 135603)
+- Hieracium nestleri Vill., 1812 (cd_nom 102261)
+- Hieracium sphaerophorum Nägeli & Peter, 1885 (cd_nom 102564)
+- Pilosella sabina (Sebast. & Mauri) Sch.Bip., 1862 (cd_nom 113532)

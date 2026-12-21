@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Petasites alpinus (L.) Baumg., 1816 (cd_nom 112779)
+- Tussilago alpina L., 1753 (cd_nom 128039)
+- Tussilago sylvestris Scop., 1772 (cd_nom 128056)

@@ -31,3 +31,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium bellardii Arv.-Touv., 1902 (cd_nom 101699)
+- Hieracium chloropsis subsp. chloropsis Gren. & Godr., 1850 (cd_nom 162523)
+- Hieracium chloropsis subsp. gerardi (Arv.-Touv. ex Le Grand) Zahn, 1916 (cd_nom 135528)
+- Hieracium chloropsis subsp. gerardi (Arv.-Touv. ex Le Grand) Zahn, 1921 (cd_nom 611904)
+- Hieracium gerardi Arv.-Touv. ex Le Grand, 1903 (cd_nom 102007)
+- Hieracium glaucopsis auct. non Gren. & Godr., 1850 (cd_nom 943102)
+- Hieracium lithospermifolium Arv.-Touv., 1913 (cd_nom 102162)
+- Hieracium praestans Arv.-Touv. & Gaut., 1905 (cd_nom 102387)
+- Hieracium rupestre subsp. chloropsis (Gren. & Godr.) Arcang., 1882 (cd_nom 136333)
+- Hieracium spectabile Arv.-Touv., 1888 (cd_nom 947363)
+- Hieracium villosum subsp. chloropsis (Gren. & Godr.) Bonnier, 1924 (cd_nom 136493)

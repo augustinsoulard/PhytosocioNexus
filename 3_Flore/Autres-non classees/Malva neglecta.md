@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Malva rotundifolia auct. non L., 1753 (cd_nom 107309)
+- Malva rotundifolia auct. non L., 1753, sensu P.Fourn., 1936 (cd_nom 619893)
+- Malva vulgaris Fr., 1828 (cd_nom 107326)

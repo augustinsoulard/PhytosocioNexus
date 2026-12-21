@@ -40,3 +40,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Arabis supina (L.) Lam., 1779 (cd_nom 83416)
+- Braya supina (L.) W.D.J.Koch, 1837 (cd_nom 161173)
+- Chamaeplium supinum (L.) Wallr., 1822 (cd_nom 90507)
+- Crucifera supina (L.) E.H.L.Krause, 1902 (cd_nom 93422)
+- Erysimum supinum (L.) Link, 1822 (cd_nom 97271)
+- Hesperis supina (L.) Kuntze, 1891 (cd_nom 101483)
+- Kibera supina (L.) Fourr., 1868 (cd_nom 104499)
+- Nasturtium supinum (L.) Beurl. ex Nyman, 1878 (cd_nom 991952)
+- Sisymbrium supinum L., 1753 (cd_nom 123905)

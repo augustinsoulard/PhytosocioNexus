@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Phelipanche inexspectata Carlón, G.Gómez, M.Laínz, Moreno Mor., Ó.Sánchez & Schneew., 2005 (cd_nom 610875)

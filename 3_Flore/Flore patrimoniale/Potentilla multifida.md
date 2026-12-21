@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Potentilla lapponica (F.Nyl.) Juz., 1941 (cd_nom 115540)
+- Potentilla multifida var. lapponica F.Nyl. (cd_nom 620327)
+- Potentilla ornithopoda Tausch, 1823 (cd_nom 115583)

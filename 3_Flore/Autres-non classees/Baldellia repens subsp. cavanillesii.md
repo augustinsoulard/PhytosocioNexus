@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Baldellia ranunculoides subsp. cavanillesii Molina Abril, A.Galán, J.M.Pizarro & Sard.Rosc., 1994 (cd_nom 612413)
+- Baldellia ranunculoides subsp. repens auct. non (Lam.) Á.Löve & D.Löve, 1961 (cd_nom 621327)

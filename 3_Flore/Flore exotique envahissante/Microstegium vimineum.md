@@ -35,19 +35,19 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Aux États-Unis, *Microstegium vimineum* forme des stations denses, colonisant notamment les strates herbacées des écosystèmes forestiers. Il entre en compétition avec la végétation indigène en réduisant la disponibilité lumineuse pour les espèces végétales.
+**Impacts écologiques** : **D'après la bibliographie:** Aux États-Unis, *Microstegium vimineum* forme des stations denses, colonisant notamment les strates herbacées des écosystèmes forestiers. Il entre en compétition avec la végétation indigène en réduisant la disponibilité lumineuse pour les espèces végétales.
 
 De plus, il empêche la régénération des espèces ligneuses indigènes et porte atteinte à leur croissance. Il diminue la diversité spécifique et l'abondance des espèces végétales herbacées et des arthropodes.
 
 Il altère la qualité de la nidification de certains oiseaux nicheurs au sol (cailles par exemple). De plus, il augmente le pH du sol, immobilise l'azote, diminue l'épaisseur de litière et peut modifier la composition microbienne du sol. Il semblerait également favoriser les vers de terre exotiques.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement : *Microstegium vimineum* n'est pas consommé par le bétail.
-**Aspects positifs** : **D'après la bibliographie : ***Microstegium vimineum* est une plante hôte ou un habitat pour certaines espèces indigènes aux États-Unis (papillons, amphibiens, rongeurs).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement : *Microstegium vimineum* n'est pas consommé par le bétail.
+**Aspects positifs** : **D'après la bibliographie:** *Microstegium vimineum* est une plante hôte ou un habitat pour certaines espèces indigènes aux États-Unis (papillons, amphibiens, rongeurs).
 
 **Gestion** :
-- **Prévention** : Éviter d'acheter cette espèce et de la rejeter dans la nature. La microstégie en osier est désormais inscrite sur le** Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
+- **Prévention** : Éviter d'acheter cette espèce et de la rejeter dans la nature. La microstégie en osier est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
 - **Méthodes de contrôle ou d’éradication manuelles** : L'**arrachage manuel** est possible pour gérer les populations de *Microstegium vimineum* pour les petites stations envahies. Il doit être réalisé plusieurs fois durant la saison de croissance et avant la libération des graines, et répété durant plusieurs années jusqu'à épuiser la banque de graines du sol.
-- **Méthodes de contrôle ou d’éradication mécaniques** : La** fauche** permet de réduire la production de graines de *Microstegium vimineum* mais pas de l'éradiquer. Elle doit être impérativement réalisée juste avant la floraison, si elle est réalisée trop tôt ou trop régulièrement elle favorise la production de graines au ras du sol.
+- **Méthodes de contrôle ou d’éradication mécaniques** : La **fauche** permet de réduire la production de graines de *Microstegium vimineum* mais pas de l'éradiquer. Elle doit être impérativement réalisée juste avant la floraison, si elle est réalisée trop tôt ou trop régulièrement elle favorise la production de graines au ras du sol.
 - **Méthodes de contrôle ou d’éradication chimiques** : Des **herbicides** variés sont utilisés aux États-Unis pour lutter contre *Microstegium vimineum* (clethodim, fexoxaprop-p-ethyl, fluazifop-p-butyl, glyphosate, imazapic, pendimethalin, quizalofop sethoxydim, trifuralin, etc.). **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives. **De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Un **paillage** peut être utilisé pour limiter la germination des graines après arrachage de *Microstegium vimineum.* Un **champignon ***(Bipolaris* sp.) a été observé s'attaquant à *Microstegium vimineum* aux États-Unis. Il peut réduire la production de feuilles de 40% (Kleczewski* et al*., 2012).
 - **Méthodes inefficaces ou inappropriées** : Une **fauche régulière** favorise la production de graines de *Microstegium vimineum* au ras du sol.
@@ -72,12 +72,15 @@ Il altère la qualité de la nidification de certains oiseaux nicheurs au sol (c
 - **Val'hor, 2020**. *Microstegium vimineum* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Warren R.J., Wright J.P., Bradford M.A., 2011**. The putative niche requirements and landscape dynamics of *Microstegium vimineum*: an invasive Asian grass. *Biological Invasions*, 13: 471-483.
 
-**Citation recommandée** : **CBNMed, 2021**. Microstegium vimineum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Microstegium vimineum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=20000092)
 
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : A
+
+## Synonymes
+- Andropogon vimineus Trin. (cd_nom 895127)

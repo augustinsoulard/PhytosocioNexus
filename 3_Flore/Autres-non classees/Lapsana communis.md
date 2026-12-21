@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Lalda communis (L.) Bubani, 1899 (cd_nom 104843)
+- Lampsana communis Juss. (cd_nom 161041)

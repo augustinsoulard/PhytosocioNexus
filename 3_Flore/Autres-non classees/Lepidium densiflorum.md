@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera apetala E.H.L.Krause, 1902 (cd_nom 93322)
+- Lepidium densiflorum subsp. densiflorum Schrad., 1832 (cd_nom 612506)
+- Lepidium densiflorum subsp. neglectum (Thell.) P.Fourn., 1936 (cd_nom 137220)
+- Lepidium intermedium A.Gray, 1852 (cd_nom 105638)
+- Lepidium medium Thell. (cd_nom 105648)
+- Lepidium micranthum Casp., 1866 (cd_nom 105649)
+- Lepidium neglectum Thell., 1904 (cd_nom 105654)
+- Lepidium ruderale Richardson (cd_nom 105672)

@@ -39,3 +39,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aconitum capsiriense (Jeanb. & Timb.-Lagr.) Gáyer, 1909 (cd_nom 80012)
+- Aconitum compactum Rchb. ex Gáyer, 1909 (cd_nom 80013)
+- Aconitum compactum Rchb., 1819 (cd_nom 618662)
+- Aconitum compactum Rchb., 1823 (cd_nom 1055902)
+- Aconitum humile Delarbre, 1800 (cd_nom 80025)
+- Aconitum napellus subsp. compactum (Rchb.) Gáyer, 1912 (cd_nom 130783)
+- Aconitum napellus subsp. vulgare (DC.) Rouy & Foucaud, 1893 (cd_nom 130792)
+- Aconitum napellus var. capsiriense Jeanb. & Timb.-Lagr., 1887 (cd_nom 618661)
+- Aconitum napellus var. compactum (Rchb.) P.Fourn., 1936 (cd_nom 142560)
+- Aconitum napellus var. pubescens DC., 1815 (cd_nom 1055953)
+- Aconitum neomontanum auct. non Wulfen ex Koelle, 1787, sensu Lapeyr., 1813 (cd_nom 1055944)
+- Aconitum pyramidale var. capsiriense (Jeanb. & Timb.-Lagr.) P.Fourn., 1936 (cd_nom 142565)
+- Aconitum vulgare var. pubescens (DC.) DC., 1817 (cd_nom 142573)
+- Aconitum willemetianum Delarbre, 1800 (cd_nom 80072)
+- Napellus vulgaris Fourr., 1868 (cd_nom 109225)

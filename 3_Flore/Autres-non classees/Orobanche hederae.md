@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Catodiacrum luteum Dulac, 1867 (cd_nom 89362)
+- Orobanche balearica Sennen & Pau, 1911 (cd_nom 111471)
+- Orobanche barbata Sm., 1843 (cd_nom 111472)
+- Orobanche chaboissaei Lacroix, 1859 (cd_nom 111502)
+- Orobanche glaberrima Guss. ex Reut., 1847 (cd_nom 111553)
+- Orobanche hederae-helicis F.W.Schultz, 1830 (cd_nom 111562)
+- Orobanche hederae var. godronii Rouy, 1909 (cd_nom 149107)
+- Orobanche hederifixa St.-Lag., 1889 (cd_nom 111563)
+- Orobanche hederihaerens St.-Lag., 1883 (cd_nom 111564)
+- Orobanche helicis Rota, 1853 (cd_nom 111566)
+- Orobanche vaucheri Noulet, 1837 (cd_nom 111704)

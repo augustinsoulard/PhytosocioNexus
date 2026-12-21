@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x erythrantha Beck, 1890 (cd_nom 111083)
+- Orchis x haussknechtii M.Schulze, 1885 (cd_nom 111105)
+- Orchis x kisslingii Beck, 1888 (cd_nom 111134)

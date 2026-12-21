@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche minor subsp. ozanonis (Beck) Rouy, 1909 (cd_nom 138471)
+- Orobanche ozanonis F.W.Schultz ex Beck, 1890 (cd_nom 111621)
+- Orobanche salviae subsp. ozanonis (F.W.Schultz) Nyman, 1881 (cd_nom 138484)

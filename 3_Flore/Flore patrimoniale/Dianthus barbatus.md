@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Caryophyllus barbatus (L.) Moench, 1794 (cd_nom 89283)
+- Cylichnanthus barbatus (L.) Dulac, 1867 (cd_nom 93742)
+- Dianthus fimbriatus subsp. barbatus (L.) Bonnier (cd_nom 159462)
+- Diosanthos barbatum (L.) Bubani, 1901 (cd_nom 95035)
+- Silene barbata E.H.L.Krause, 1901 (cd_nom 123403)
+- Tunica barbata (L.) Scop., 1771 (cd_nom 127974)

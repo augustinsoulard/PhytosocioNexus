@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Herniaria ciliolata auct. non Melderis, 1957 (cd_nom 101403)

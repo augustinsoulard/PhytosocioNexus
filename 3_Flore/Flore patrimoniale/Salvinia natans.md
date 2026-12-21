@@ -19,3 +19,7 @@ date_maj: "2026-11-26"
 * **Liste rouge nationale** : NA
 * **Protection** : nationale
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Marsilea natans L., 1753 (cd_nom 107405)
+- Salvinia europaea Desv., 1827 (cd_nom 120708)

@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Cistus lunulatus All., 1789 (cd_nom 91689)

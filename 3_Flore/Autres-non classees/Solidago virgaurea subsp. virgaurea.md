@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Solidago macrorhiza Lange, 1865 (cd_nom 124178)
+- Solidago nudiflora Viv., 1824 (cd_nom 124186)
+- Solidago occitanea Jeanb. & Timb.-Lagr., 1876 (cd_nom 124188)
+- Solidago rupicola (Rouy) A.W.Hill, 1926 (cd_nom 124195)
+- Solidago virgaurea proles nudiflora (Viv.) Rouy, 1903 (cd_nom 154038)
+- Solidago virgaurea proles rupicola Rouy, 1903 (cd_nom 154039)
+- Solidago virgaurea subsp. macrorhiza (Lange) Nyman, 1879 (cd_nom 141295)
+- Solidago virgaurea subsp. nudiflora (Viv.) Nyman, 1879 (cd_nom 141297)
+- Solidago virgaurea subsp. rupicola (Rouy) Lambinon, 1962 (cd_nom 141298)
+- Solidago virgaurea var. nudiflora (Viv.) DC., 1836 (cd_nom 151919)

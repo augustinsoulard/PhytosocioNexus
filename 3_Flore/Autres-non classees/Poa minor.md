@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Poa alpina var. supina Neilr., 1859 (cd_nom 149586)
+- Poa laxa subsp. minor (Gaudin) Hook.f., 1870 (cd_nom 138981)
+- Poa laxa var. minor (Gaudin) Fiori, 1896 (cd_nom 149694)
+- Poa minor var. aurata Schröt. & Jaccard, 1908 (cd_nom 149705)
+- Poa minor var. minima Beck, 1890 (cd_nom 149706)
+- Poa pyrenaica Lange, 1861 (cd_nom 620239)
+- Poa sabauda Beauverd, 1931 (cd_nom 114371)
+- Poa supina Panz., 1812 (cd_nom 114399)

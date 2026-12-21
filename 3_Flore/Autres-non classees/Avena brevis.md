@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Avena brevis var. uniflora (Parl.) Drouet, 1866 (cd_nom 144087)
+- Avena nuda subsp. brevis (Roth) Mansf., 1959 (cd_nom 131992)
+- Avena sativa subsp. brevis (Roth) Asch. & Graebn., 1899 (cd_nom 132007)
+- Avena sativa var. brevis (Roth) Fiori, 1923 (cd_nom 958292)
+- Avena strigosa subsp. brevis (Roth) Husn., 1897 (cd_nom 154730)
+- Avena strigosa subsp. mandoniana Tab.Morais, 1937 (cd_nom 154732)
+- Avena uniflora Parl., 1842 (cd_nom 85394)

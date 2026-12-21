@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Laurentia tenella auct. non A.DC., 1839 (cd_nom 105290)
+- Solenopsis minuta subsp. corsica Meikle, 1979 (cd_nom 141287)

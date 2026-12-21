@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tilia officinarum subsp. platyphyllos (Scop.) Hayek, 1927 (cd_nom 141764)
+- Tilia platyphyllos subvar. nickerlii Nyman, 1878 (cd_nom 1012244)

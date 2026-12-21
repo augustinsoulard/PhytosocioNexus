@@ -52,3 +52,6 @@ sources:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Heliotropium glaucum Salisb., 1796 (cd_nom 101145)

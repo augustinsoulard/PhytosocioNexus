@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium acutifolium auct. non (Rchb.) C.E.Salmon, 1924 (cd_nom 106041)

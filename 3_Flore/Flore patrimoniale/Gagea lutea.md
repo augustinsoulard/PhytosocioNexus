@@ -39,3 +39,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Gagea fascicularis Salisb., 1806 (cd_nom 99175)
+- Gagea lutea subsp. lutea (L.) Ker Gawl., 1809 (cd_nom 134801)
+- Gagea silvatica (Pers.) Loudon, 1830 (cd_nom 99203)
+- Ornithogalum luteum L., 1753 (cd_nom 111352)
+- Ornithogalum persoonii Hoppe, 1807 (cd_nom 111364)
+- Ornithogalum sylvaticum Pers., 1794 (cd_nom 111387)
+- Ornithoxanthum luteum (L.) Link, 1829 (cd_nom 111437)
+- Ornithoxanthum persoonii Link, 1829 (cd_nom 111439)
+- Solenarium luteum (L.) Dulac, 1867 (cd_nom 124149)
+- Stellaris lutea (L.) Moench, 1794 (cd_nom 125059)
+- Stellaster luteus (L.) Kuntze, 1891 (cd_nom 125070)

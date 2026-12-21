@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cyclachaena xanthiifolia (Nutt.) Fresen., 1838 (cd_nom 93694)
+- Euphrosyne xanthiifolia (Nutt.) A.Gray, 1853 (cd_nom 97852)

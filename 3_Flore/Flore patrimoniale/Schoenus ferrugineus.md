@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Chaetospora ferruginea (L.) Rchb., 1830 (cd_nom 90392)
+- Streblidia ferruginea (L.) Link, 1827 (cd_nom 125221)

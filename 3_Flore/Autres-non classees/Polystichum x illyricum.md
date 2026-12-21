@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aspidium x christii Le Grand, 1901 (cd_nom 84449)
+- Aspidium x illyricum Borbás, 1891 (cd_nom 84451)
+- Aspidium x lonchitoides H. Lév., 1917 (cd_nom 84454)
+- Aspidium x murbeckii Raim., 1891 (cd_nom 84456)
+- Dryopteris x illyrica (Borbás) Beck, 1917 (cd_nom 95613)
+- Polystichum x eberlei D.E.Mey., 1959 (cd_nom 115084)

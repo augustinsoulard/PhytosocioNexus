@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Carduus congestus Guss., 1831 (cd_nom 88100)

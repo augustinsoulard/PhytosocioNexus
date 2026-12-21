@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Sempervivum arvernense sensu H.J.Coste, 1902 (cd_nom 122422)
+- Sempervivum columnare Jord. & Fourr., 1868 (cd_nom 122436)
+- Sempervivum racemosum Jord. & Fourr., 1868 (cd_nom 122478)
+- Sempervivum tectorum subsp. calcareum (Jord.) Rouy & E.G.Camus, 1901 (cd_nom 140924)
+- Sempervivum tectorum var. calcareum (Jord.) Cariot & St.-Lag., 1889 (cd_nom 151459)
+- Sempervivum tectorum var. columnare (Jord. & Fourr.) Rouy & E.G.Camus, 1901 (cd_nom 151462)
+- Sempervivum tectorum var. racemosum (Jord. & Fourr.) Rouy & E.G.Camus, 1901 (cd_nom 151474)

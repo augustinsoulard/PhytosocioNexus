@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scorzonera brevicaulis Vahl, 1791 (cd_nom 121941)
+- Scorzonera coronopifolia Desf., 1799 (cd_nom 121945)
+- Scorzonera coronopifolia var. asphodeloides Rouy (cd_nom 151333)
+- Scorzonera coronopifolia var. denticulata Rouy (cd_nom 151334)
+- Scorzonera coronopifolia var. longifolia Rouy (cd_nom 151335)
+- Scorzonera coronopifolia var. pinnatifida Rouy (cd_nom 151336)
+- Scorzonera coronopifolia var. undulata Rouy (cd_nom 151337)
+- Scorzonera crispatula (Boiss.) Boiss., 1845 (cd_nom 121947)
+- Scorzonera hispanica subsp. coronopifolia (Desf.) Rouy (cd_nom 811110)

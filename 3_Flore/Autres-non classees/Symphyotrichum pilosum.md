@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aster pilosus Willd., 1803 (cd_nom 84691)

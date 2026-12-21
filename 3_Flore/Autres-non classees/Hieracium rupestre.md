@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium lanatum subsp. rupestre (All.) Bonnier & Layens, 1894 (cd_nom 135873)

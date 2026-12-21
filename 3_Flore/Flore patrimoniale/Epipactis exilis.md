@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Epipactis baumanniorum Ströhle, 2004 (cd_nom 718958)
+- Epipactis gracilis B. Baumann & H. Baumann, 1988 (cd_nom 791820)
+- Epipactis persica subsp. gracilis W.Rossi, 1990 (cd_nom 930354)

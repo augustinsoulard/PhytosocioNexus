@@ -40,10 +40,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'azolla fausse-fougère forme des peuplements denses qui appauvrissent la faune et la flore aquatiques. Les tapis flottants à la surface de l'eau réduisent l'intensité lumineuse, ce qui empêche la photosynthèse des plantes submergées et les impacte directement. Cette espèce, en forte densité, entraine aussi un blocage des échanges gazeux (anoxie), limite le réchauffement de l'eau et favorise l'accumulation de matière organique (eutrophisation). L'anoxie des plans d'eau peut provoquer des mortalités importantes des poissons et d'autres espèces animales.
-**Impacts sanitaires** : **D'après la bibliographie : **L'azolla fausse-fougère induit une baisse de la qualité de l'eau potable en Afrique du Sud. Elle peut engendrer une intoxication du bétail, si ingestion.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'azolla fausse-fougère peut colmater les ouvrages hydrauliques, obstruer les pompes d'irrigation et gêner l'écoulement de l'eau, la navigation, la pêche et la baignade. L'anoxie, pouvant provoquer d'importantes mortalités de poissons, peut entraver la production piscicole et la pêche. Les tapis denses à la surface de l'eau, semblables aux zones pâturées, peut entrainer parfois la chute du bétail dans l'eau. Enfin, l'espèce participe à la réduction de la qualité de l'eau pour la riziculture.
-**Aspects positifs** : **D'après la bibliographie : **Plusieurs usages de l'azolla fausse-fougère sont répertoriés, mais non référencés en France : elle peut être utilisée comme engrais vert (notamment dans les rizières) car l'espèce vit en association avec une cyanobactérie *Anabaena azollae* qui l'aide à fixer son azote ; l'espèce peut servir d'aliment pour le bétail, les volailles et surtout les poissons ; elle peut servir à traiter les effluents des teintures textiles, des métaux lourds et des eaux riches en nutriments ;
+**Impacts écologiques** : **D'après la bibliographie:** L'azolla fausse-fougère forme des peuplements denses qui appauvrissent la faune et la flore aquatiques. Les tapis flottants à la surface de l'eau réduisent l'intensité lumineuse, ce qui empêche la photosynthèse des plantes submergées et les impacte directement. Cette espèce, en forte densité, entraine aussi un blocage des échanges gazeux (anoxie), limite le réchauffement de l'eau et favorise l'accumulation de matière organique (eutrophisation). L'anoxie des plans d'eau peut provoquer des mortalités importantes des poissons et d'autres espèces animales.
+**Impacts sanitaires** : **D'après la bibliographie:** L'azolla fausse-fougère induit une baisse de la qualité de l'eau potable en Afrique du Sud. Elle peut engendrer une intoxication du bétail, si ingestion.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'azolla fausse-fougère peut colmater les ouvrages hydrauliques, obstruer les pompes d'irrigation et gêner l'écoulement de l'eau, la navigation, la pêche et la baignade. L'anoxie, pouvant provoquer d'importantes mortalités de poissons, peut entraver la production piscicole et la pêche. Les tapis denses à la surface de l'eau, semblables aux zones pâturées, peut entrainer parfois la chute du bétail dans l'eau. Enfin, l'espèce participe à la réduction de la qualité de l'eau pour la riziculture.
+**Aspects positifs** : **D'après la bibliographie:** Plusieurs usages de l'azolla fausse-fougère sont répertoriés, mais non référencés en France : elle peut être utilisée comme engrais vert (notamment dans les rizières) car l'espèce vit en association avec une cyanobactérie *Anabaena azollae* qui l'aide à fixer son azote ; l'espèce peut servir d'aliment pour le bétail, les volailles et surtout les poissons ; elle peut servir à traiter les effluents des teintures textiles, des métaux lourds et des eaux riches en nutriments ;
 produire du biogaz ou encore participer au contrôle des populations de moustiques dans certains pays.
 
 **Gestion** :
@@ -83,9 +83,9 @@ Des recherches ont actuellement lieu en Iran concernant la **pyrale *Diasemiopsi
 - **Val'hor, 2020.** Code de conduite plantes envahissantes [en ligne]. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Zazouli M.-A., Balarak D. & Mahdavi Y., 2013.** Effect of *Azolla filiculoides* on removal of reactive red 198 in aqueous solution. J Adv Environ Health Res. 1: 44-50.
 
-**Citation recommandée** : **CBNMed, 2021.** Azolla filiculoides [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MR, LF, MLB, MH, KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Azolla filiculoides* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, LF, MLB, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=85469)
 
@@ -107,3 +107,14 @@ Des recherches ont actuellement lieu en Iran concernant la **pyrale *Diasemiopsi
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Azolla arbuscula Desv., 1827 (cd_nom 966818)
+- Azolla bonariensis Bertol., 1861 (cd_nom 966821)
+- Azolla caroliniana Willd., 1810 (cd_nom 618863)
+- Azolla densa Desv., 1827 (cd_nom 966820)
+- Azolla filiculoides subsp. filiculoides Lam., 1783 (cd_nom 1031128)
+- Azolla magellanica Willd., 1810 (cd_nom 618862)
+- Azolla microphylla Kaulf., 1824 (cd_nom 162284)
+- Azolla squamosa Molina, 1810 (cd_nom 966816)
+- Salvinia azolla Raddi, 1825 (cd_nom 966817)

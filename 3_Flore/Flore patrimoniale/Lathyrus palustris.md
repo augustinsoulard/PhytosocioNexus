@@ -39,3 +39,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Lathyrus myrtifolius Muhl. & Willd. (cd_nom 772269)
+- Lathyrus palustris var. linearifolius Ser., 1825 (cd_nom 148097)
+- Lathyrus palustris var. macranthus (T.G.White) Fernald, 1911 (cd_nom 772726)
+- Lathyrus palustris var. myrtifolius (Muhl. ex Willd.) A.Gray, 1862 (cd_nom 772728)
+- Lathyrus palustris var. retusus Fernald & H.St.John, 1921 (cd_nom 772727)
+- Lathyrus stipulaceus Leconte, 1819 (cd_nom 105265)
+- Lathyrus viciiformis Wallr., 1822 (cd_nom 105281)
+- Orobus myrtifolius (Muhl. ex Willd.) Hall (cd_nom 772270)
+- Orobus palustris (L.) Rchb., 1832 (cd_nom 111742)
+- Pisum palustre (L.) E.H.L.Krause, 1901 (cd_nom 113776)

@@ -20,3 +20,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Dimorphotheca aurantiaca hort. (cd_nom 95010)
+- Dimorphotheca calendulacea Harv. & Sond., 1865 (cd_nom 95012)
+- Dimorphotheca pseudoaurantiaca Schinz & Thell., 1923 (cd_nom 95021)

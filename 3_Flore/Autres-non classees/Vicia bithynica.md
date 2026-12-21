@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arachus vicioides Medik., 1787 (cd_nom 83453)
+- Lathyrus bithynicus L., 1753 (cd_nom 105169)
+- Lathyrus tumidus Willd., 1802 (cd_nom 105274)
+- Lathyrus turgidus Lam., 1788 (cd_nom 105276)
+- Vicia angulosa Gaterau, 1789 (cd_nom 129107)
+- Vicia minuta Moench, 1802 (cd_nom 129239)

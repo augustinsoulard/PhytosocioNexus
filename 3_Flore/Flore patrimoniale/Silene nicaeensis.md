@@ -38,3 +38,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Silene arenaria Desf., 1798 (cd_nom 123393)
+- Silene arenicola C.Presl, 1826 (cd_nom 123395)
+- Silene littoralis Pourr., 1788 (cd_nom 123531)
+- Silene nicaeensis var. arenicola C.Presl, 1826 (cd_nom 151810)
+- Silene subvinosa Delile, 1838 (cd_nom 123649)
+- Silene vallesiaca Link, 1829 (cd_nom 123670)
+- Silene villosa Moench, 1794 (cd_nom 123677)
+- Silene viscosissima Ten., 1815 (cd_nom 123682)

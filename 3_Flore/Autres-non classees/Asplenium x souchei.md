@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Asplenium x adiantonigroides H. Lév., 1915 (cd_nom 84543)
+- Asplenium x paradoxum Beauverd, 1911 (cd_nom 84588)

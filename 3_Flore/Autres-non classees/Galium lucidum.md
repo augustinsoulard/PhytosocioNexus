@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Galium mollugo subsp. lucidum (All.) Schinz & Thell., 1914 (cd_nom 134892)
+- Galium provinciale var. lucidum (All.) Lam., 1788 (cd_nom 1077320)

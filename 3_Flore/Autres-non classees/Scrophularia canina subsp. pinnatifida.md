@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Scrophularia humifusa Timb.-Lagr. & Gaut., 1875 (cd_nom 969305)
+- Scrophularia pinnatifida Brot., 1804 (cd_nom 122034)

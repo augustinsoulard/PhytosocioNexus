@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : W
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Symphytum floribundum Shuttlew. ex Buckn., 1913 (cd_nom 125347)
+- Symphytum mediterraneum F.W. Schultz, 1874 (cd_nom 125351)
+- Symphytum x hyerense Pawł., 1971 (cd_nom 125368)

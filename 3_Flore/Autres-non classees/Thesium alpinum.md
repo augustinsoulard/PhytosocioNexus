@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Linosyris alpina (L.) Kuntze, 1891 (cd_nom 106265)
+- Steinreitera secunda Opiz, 1852 (cd_nom 124957)
+- Thesium alpinum subsp. alpinum L., 1753 (cd_nom 141642)
+- Thesium litwinowii Petrov (cd_nom 126306)
+- Thesium tenuifolium Saut. ex W.D.J.Koch, 1846 (cd_nom 126311)
+- Thesium weikerianum Opiz, 1839 (cd_nom 126312)
+- Xerolophus alpinus (L.) Dulac, 1867 (cd_nom 130528)

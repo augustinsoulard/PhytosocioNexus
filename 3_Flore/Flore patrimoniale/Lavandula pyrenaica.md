@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Lavandula angustifolia subsp. pyrenaica (DC.) Guinea, 1972 (cd_nom 137162)
+- Lavandula officinalis proles pyrenaica (DC.) Rouy, 1909 (cd_nom 153424)
+- Lavandula officinalis var. faucheana (Briq.) Rouy, 1909 (cd_nom 148111)
+- Lavandula officinalis var. pyrenaica (DC.) P.Fourn., 1937 (cd_nom 148112)
+- Lavandula spica var. faucheana Briq., 1895 (cd_nom 148114)
+- Lavandula spica var. pyrenaica (DC.) Nyman, 1881 (cd_nom 1027736)
+- Lavandula vera var. pyrenaica (DC.) Benth., 1833 (cd_nom 148115)

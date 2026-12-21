@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Opulaster opulifolius (L.) Kuntze, 1891 (cd_nom 110741)
+- Opulaster opulifolius Rydb., 1908 (cd_nom 110742)
+- Physocarpus opulifolius Raf., 1838 (cd_nom 113341)
+- Spiraea opulifolia L., 1753 (cd_nom 124659)

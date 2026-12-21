@@ -40,3 +40,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Alisma ranunculoides L., 1753 (cd_nom 81273)
+- Alisma ranunculoides var. zosteriifolia Fr. ex W.D.J.Koch, 1844 (cd_nom 143238)
+- Baldellia ranunculoides subsp. ranunculoides (L.) Parl., 1854 (cd_nom 132057)
+- Echinodorus ranunculoides (L.) Engelm., 1864 (cd_nom 95694)

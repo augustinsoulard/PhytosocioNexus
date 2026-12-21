@@ -39,3 +39,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Myosotis alberti É.Huet & Burnat, 1884 (cd_nom 619978)
+- Myosotis marcillyana Burnat ex Bég., 1904 (cd_nom 109052)
+- Myosotis speluncicola Schott, 1853 (cd_nom 996652)
+- Myosotis speluncicola proles alberti (É.Huet & Burnat) Rouy, 1908 (cd_nom 1027158)
+- Myosotis speluncicola subsp. grandiflora Rouy, 1891 (cd_nom 1027244)
+- Myosotis speluncicola var. marcillyana Rouy, 1908 (cd_nom 148826)
+- Myosotis stricta subsp. speluncicola (Schott ex Boiss.) Nyman, 1881 (cd_nom 137947)
+- Myosotis stricta var. speluncicola Schott ex Boiss., 1875 (cd_nom 148828)

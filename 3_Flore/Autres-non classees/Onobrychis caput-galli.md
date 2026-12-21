@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hedysarum caput-galli L., 1753 (cd_nom 100829)
+- Onobrychis alectorocephala St.-Lag., 1880 (cd_nom 110104)
+- Onobrychis alectorolopha St.-Lag., 1880 (cd_nom 110105)
+- Onobrychis depressa C.Presl, 1826 (cd_nom 110117)

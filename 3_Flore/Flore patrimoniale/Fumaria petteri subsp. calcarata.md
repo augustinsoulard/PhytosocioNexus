@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fumaria calcarata Cadevall, 1905 (cd_nom 99057)
+- Fumaria glaucescens (Pau) Pau, 1926 (cd_nom 99082)
+- Fumaria muralis var. glaucescens Pau, 1921 (cd_nom 1020381)
+- Fumaria transiens P.D.Sell, 1963 (cd_nom 99137)

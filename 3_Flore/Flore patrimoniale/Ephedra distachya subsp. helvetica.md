@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Ephedra helvetica C.A.Mey., 1845 (cd_nom 159645)
+- Ephedra helvetica f. gracilis G.Negri, 1907 (cd_nom 154614)
+- Ephedra negrii Nouviant, 1993 (cd_nom 96111)
+- Ephedra vulgaris subsp. helvetica (C.A.Mey.) Nyman, 1882 (cd_nom 1047041)

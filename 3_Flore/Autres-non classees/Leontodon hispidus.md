@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Apargia communis Spenn., 1826 (cd_nom 83109)
+- Apargia hispida (L.) Moench, 1794 (cd_nom 83116)
+- Hedypnois hispida (L.) Huds., 1778 (cd_nom 100806)
+- Hieracium incanum Pollich, 1777 (cd_nom 102065)
+- Leontodon crispatus (Gren.) Griseb. & Schenk, 1852 (cd_nom 968278)
+- Leontodon hastilis subsp. hispidus (L.) Čelak., 1871 (cd_nom 137184)
+- Leontodon hispidus var. dubius (Rchb.) P.Fourn., 1940 (cd_nom 148126)
+- Leontodon proteiformis var. crispatus Gren., 1850 (cd_nom 968280)
+- Leontodon protheiformis Vill., 1779 (cd_nom 105515)
+- Leontodon protheiformis subsp. hispidus (L.) Arcang., 1882 (cd_nom 137199)
+- Picris hispida (L.) All., 1785 (cd_nom 113476)
+- Virea hispida (L.) Gray, 1821 (cd_nom 129878)

@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 9
+
+## Synonymes
+- Ranunculus alismoides Bory, 1820 (cd_nom 116914)
+- Ranunculus angustifolius subsp. alismoides (Bory) Malag. (cd_nom 139616)
+- Ranunculus naudoi Sennen, 1936 (cd_nom 117132)
+- Ranunculus pyrenaeus subsp. alismoides (Bory) O.Bolòs & Font Quer, 1962 (cd_nom 139784)
+- Ranunculus pyrenaeus subsp. angustifolius (DC.) Rouy & Foucaud, 1893 (cd_nom 139786)
+- Ranunculus pyrenaeus var. angustifolius (DC.) F.W.Schultz (cd_nom 150514)

@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Clematis lugubris Salisb., 1796 (cd_nom 91872)
+- Viticella deltoidea Moench, 1794 (cd_nom 129920)

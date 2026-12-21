@@ -39,3 +39,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Lentibularia vulgaris (L.) Moench, 1794 (cd_nom 105459)

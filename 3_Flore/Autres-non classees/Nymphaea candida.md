@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Castalia candida (J.Presl & C.Presl) Schinz & Thell., 1907 (cd_nom 89301)
+- Nymphaea alba subsp. candida (J.Presl & C.Presl) Korsh., 1892 (cd_nom 138108)
+- Nymphaea alba var. semiaperta (C.Klinggr.) Schmalh., 1895 (cd_nom 138112)
+- Nymphaea candida subsp. semiaperta (C.Klinggr.) Nyman, 1878 (cd_nom 1016571)
+- Nymphaea semiaperta C.Klinggr., 1848 (cd_nom 109763)

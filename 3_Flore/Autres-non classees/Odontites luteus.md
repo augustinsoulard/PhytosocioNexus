@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bartsia lutea (L.) Rchb.f., 1862 (cd_nom 85609)
+- Euphrasia coris Crantz, 1769 (cd_nom 97744)
+- Euphrasia laevis Gaterau, 1789 (cd_nom 97764)
+- Euphrasia linifolia L., 1753 (cd_nom 97767)
+- Euphrasia lutea L., 1753 (cd_nom 97769)
+- Euphrasia lutea proles linifolia (L.) Rouy, 1909 (cd_nom 153159)
+- Odontites linifolius (L.) G.Don, 1838 (cd_nom 109835)
+- Orthantha lutea (L.) A.Kern. ex Wettst., 1894 (cd_nom 111769)

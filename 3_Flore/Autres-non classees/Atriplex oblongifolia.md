@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Armola campestris Friche-Joset & Montandon, 1856 (cd_nom 83860)

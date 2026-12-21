@@ -20,3 +20,12 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Eragrostis novo-caldedonica Jedwabn., 1924 (cd_nom 160814)
+- Eragrostis pellucida (R.Br.) Steud., 1854 (cd_nom 160815)
+- Eragrostis pilosa Benth. (cd_nom 160816)
+- Eragrostis tenella Nees, 1841 (cd_nom 160817)
+- Poa micrantha Spreng., 1824 (cd_nom 619365)
+- Poa parviflora R.Br., 1810 (cd_nom 619366)
+- Poa pellucida R.Br., 1810 (cd_nom 619364)

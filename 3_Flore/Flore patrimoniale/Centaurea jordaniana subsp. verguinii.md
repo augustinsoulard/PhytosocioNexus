@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Centaurea balbisiana subsp. verguinii (Briq. & Cavill.) Kerguélen (cd_nom 159457)
+- Centaurea procumbens subsp. verguinii (Briq. & Cavill.) Dostál, 1976 (cd_nom 132996)
+- Centaurea procumbens var. verguinii Briq. & Cavill., 1931 (cd_nom 145341)
+- Centaurea verguinii (Briq. & Cavill.) Kerguélen, 1993 (cd_nom 89737)

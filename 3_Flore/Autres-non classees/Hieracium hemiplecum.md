@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium juranum subsp. hemiplecum (Arv.-Touv.) Zahn, 1921 (cd_nom 135797)
+- Hieracium juranum subsp. pseudohemiplecum Zahn, 1901 (cd_nom 135801)
+- Hieracium juranum subsp. subconstrictiforme Zahn, 1921 (cd_nom 135805)
+- Hieracium praealpinum Arv.-Touv., 1902 (cd_nom 102380)
+- Hieracium umbrosum subsp. praealpinum (Arv.-Touv.) Zahn (cd_nom 136463)

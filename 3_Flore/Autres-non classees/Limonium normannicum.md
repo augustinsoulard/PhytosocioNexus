@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Limonium auriculae-ursifolium subsp. normannicum (Ingr.) Provost (cd_nom 161061)
+- Limonium lychnidifolium var. corymbosum (Boiss.) C.E.Salmon, 1901 (cd_nom 148208)
+- Statice lychnidifolia var. corymbosa Boiss., 1848 (cd_nom 152024)

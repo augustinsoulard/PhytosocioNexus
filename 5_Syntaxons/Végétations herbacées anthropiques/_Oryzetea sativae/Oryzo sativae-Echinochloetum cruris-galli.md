@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Typho angustifoliae - Scirpetum mucronati Tallon 1950 ; Oryzo sativae - Cyperetum difformis Koch 1954 ; Cypero difformis - Ammannietum coccineae O. Bolòs & Masclans 1955.
 
 **Description :** Végétation clairsemée au sein des cultures de riz, composée de nombreux thérophytes et de quelques hélophytes à développement estivo-automnal, la plupart d'origine tropicale et naturalisés en France.
 
@@ -23,3 +22,8 @@ Chorologie BdR (13) : Camargue.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Oryzo%20sativae-Echinochloetum%20cruris-galli.png)
+
+## Synonymes
+- Typho angustifoliae - Scirpetum mucronati Tallon 1950
+- Oryzo sativae - Cyperetum difformis Koch 1954
+- Cypero difformis - Ammannietum coccineae O. Bolòs & Masclans 1955

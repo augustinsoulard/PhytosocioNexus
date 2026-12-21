@@ -45,3 +45,11 @@ sources:
 * **Salinité** : 3
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Alopecurus bulbosus Huds., 1762 (cd_nom 81625)
+- Alopecurus bulbosus L., 1763 (cd_nom 81626)
+- Alopecurus bulbosus var. tenuis Laterr., 1829 (cd_nom 143324)
+- Alopecurus geniculatus var. bulbosus Gray, 1821 (cd_nom 143335)
+- Alopecurus palustris subsp. bulbosus (L.) Syme, 1873 (cd_nom 154691)
+- Tozzettia nodosa Bubani, 1902 (cd_nom 126922)

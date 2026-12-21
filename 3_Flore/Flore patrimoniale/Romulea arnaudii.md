@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Romulea bulbocodium auct. non (L.) Sebast. & Mauri, 1818 p.p. (cd_nom 985117)
+- Romulea rosea auct. non (L.) Eckl., 1827 (cd_nom 150607)

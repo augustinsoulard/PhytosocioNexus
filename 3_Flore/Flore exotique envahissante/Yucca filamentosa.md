@@ -34,3 +34,6 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Yucca concava Haw., 1819 (cd_nom 130578)

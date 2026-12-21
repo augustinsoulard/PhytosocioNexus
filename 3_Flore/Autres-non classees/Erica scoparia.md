@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Chlorocodon scoparium (L.) Fourr., 1869 (cd_nom 90927)
+- Erica alba Delarbre, 1800 (cd_nom 96658)
+- Ericodes scoparium (L.) Kuntze, 1891 (cd_nom 96725)

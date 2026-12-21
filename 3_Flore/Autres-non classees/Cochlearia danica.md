@@ -34,3 +34,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cochlearia danica proles stenocarpa Rouy & Foucaud, 1895 (cd_nom 153011)
+- Cochlearia danica var. auriculata Senay, 1945 (cd_nom 1020275)
+- Cochlearia hederacea Gray, 1821 (cd_nom 92045)
+- Crucifera danica (L.) E.H.L.Krause, 1902 (cd_nom 93349)

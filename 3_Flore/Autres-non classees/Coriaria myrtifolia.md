@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Coriaria tinctoria Dulac, 1867 (cd_nom 92468)
+- Coriaria vulgaris Bubani, 1901 (cd_nom 92469)

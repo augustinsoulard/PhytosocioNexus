@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Paspalum distichum subsp. paucispicatum (Vasey) Verloove & Reynders, 2007 (cd_nom 612535)

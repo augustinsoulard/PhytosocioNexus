@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Festuca durandoi Clauson, 1859 (cd_nom 935239)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ononis longiaristata C.Presl, 1826 (cd_nom 110200)
+- Ononis pygmaea K.Koch, 1847 (cd_nom 110222)
+- Ononis viscosa proles longiaristata (C.Presl) Rouy, 1897 (cd_nom 153547)
+- Ononis viscosa subsp. breviflora (DC.) Nyman, 1878 (cd_nom 138214)

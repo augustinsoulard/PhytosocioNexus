@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Eryngium barrelieri Boiss., 1844 (cd_nom 97138)

@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Anisum italicum Raf., 1840 (cd_nom 82769)
+- Apium peregrinum (L.) Crantz, 1767 (cd_nom 83207)
+- Caucalis tuberculata Poir., 1811 (cd_nom 89429)
+- Ledeburia pimpinelloides Link, 1821 (cd_nom 105385)
+- Pimpinella glabella Gand. (cd_nom 113567)
+- Pimpinella hispida Loisel., 1809 (cd_nom 113572)
+- Torilis tuberculata (Poir.) Spreng., 1820 (cd_nom 126877)
+- Tragium peregrinum (L.) Spreng., 1813 (cd_nom 126991)
+- Tragium tauricum Ledeb., 1819 (cd_nom 126993)

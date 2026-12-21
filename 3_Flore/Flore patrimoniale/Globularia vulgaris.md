@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Globularia aphyllanthes Crantz, 1766 (cd_nom 100337)
+- Globularia cambessedesii subsp. hispanica Willk., 1893 (cd_nom 154916)
+- Globularia collina Salisb., 1796 (cd_nom 100339)
+- Globularia linifolia Lam., 1788 (cd_nom 984572)
+- Globularia linifolia subsp. hispanica (Willk.) M.B.Crespo & Mateo, 2010 (cd_nom 719244)
+- Globularia linnaei Rouy, 1882 (cd_nom 100345)
+- Globularia spinosa Lam., 1788 (cd_nom 619548)
+- Globularia valentina Willk., 1850 (cd_nom 100353)
+- Globularia valentina sensu V.Boullet, 1984 (cd_nom 100354)
+- Globularia vulgaris subsp. linnaei Rouy, 1909 (cd_nom 135098)
+- Globularia vulgaris subsp. linnaei Wettst., 1895 (cd_nom 135099)

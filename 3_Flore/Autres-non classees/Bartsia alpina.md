@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Alicosta alpina (L.) Dulac, 1867 (cd_nom 81248)
+- Bartsia parviflora E.Thomas, 1837 (cd_nom 85612)
+- Bartsia urticoides Gand., 1883 (cd_nom 85618)
+- Rhinanthus alpinus (L.) Lam., 1779 (cd_nom 117588)
+- Staehelinia alpina (L.) Crantz, 1769 (cd_nom 124844)

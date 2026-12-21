@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Leontodon obovatus Waldst. & Kit. ex Willd. (cd_nom 620893)
+- Taraxacum dens-leonis subsp. obovatum (Waldst. & Kit. ex Willd.) R.C.V.Douin, 1923 (cd_nom 141509)
+- Taraxacum officinale proles obovatum (Waldst. & Kit. ex Willd.) Rouy, 1905 (cd_nom 154065)
+- Taraxacum vulgare subsp. obovatum (Waldst. & Kit. ex Willd.) Arcang., 1882 (cd_nom 141538)

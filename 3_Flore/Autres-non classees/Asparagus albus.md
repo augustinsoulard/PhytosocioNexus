@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Asparagopsis alba (L.) Kunth, 1850 (cd_nom 84263)
+- Asparagus pallidus Salisb., 1796 (cd_nom 84280)

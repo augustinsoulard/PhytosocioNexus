@@ -39,3 +39,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gladiolus atrorubens Hanry, 1853 (cd_nom 621516)
+- Gladiolus communis auct. non L., 1753 (cd_nom 984571)
+- Gladiolus communis proles dubius (Guss.) Rouy, 1912 (cd_nom 153260)
+- Gladiolus communis var. ramosus Tallon ex Molin., 1981 (cd_nom 621517)
+- Gladiolus dubius var. dubius Guss., 1832 (cd_nom 613527)
+- Gladiolus hanrii Jord., 1903 (cd_nom 621518)
+- Gladiolus illyricus auct. non W.D.J.Koch, 1837 p.p. (cd_nom 945365)
+- Gladiolus imbricatus auct. non L., 1753 p.p. (cd_nom 945377)
+- Gladiolus narbonensis Bubani, 1902 (cd_nom 100277)

@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x intercedens Beck, 1890 (cd_nom 120407)
+- Salix x neilreichii A.Kern., 1860 (cd_nom 120463)
+- Salix x neriifolia Schleich., 1815 (cd_nom 120466)
+- Salix x pontederana Schleich., 1815 (cd_nom 120489)
+- Salix x sphaerocephala A.Kern., 1864 (cd_nom 120538)

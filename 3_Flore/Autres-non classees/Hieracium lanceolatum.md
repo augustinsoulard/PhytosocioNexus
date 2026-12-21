@@ -38,3 +38,22 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hieracium asteriforme Arv.-Touv., 1888 (cd_nom 101660)
+- Hieracium corymbosum subsp. subvirens (Arv.-Touv.) Sudre, 1902 (cd_nom 135571)
+- Hieracium melanotrichum Reut., 1853 (cd_nom 102207)
+- Hieracium praeruptorum Godr., 1857 (cd_nom 102386)
+- Hieracium prenanthoides subsp. canelliceps Zahn, 1921 (cd_nom 136240)
+- Hieracium prenanthoides subsp. divaricatulum Zahn, 1921 (cd_nom 136243)
+- Hieracium prenanthoides subsp. lanceolatum (Vill.) Zahn, 1901 (cd_nom 136247)
+- Hieracium prenanthoides subsp. melanotrichum (Reut.) Zahn, 1921 (cd_nom 136248)
+- Hieracium prenanthoides subsp. orthophylloides Zahn, 1921 (cd_nom 136249)
+- Hieracium prenanthoides subsp. praeruptorum (Godr.) Zahn, 1921 (cd_nom 136251)
+- Hieracium prenanthoides subsp. pyense Zahn, 1921 (cd_nom 136253)
+- Hieracium prenanthoides subsp. strictissimum (Froel.) Zahn, 1906 (cd_nom 136254)
+- Hieracium prenanthoides subsp. subelatifolium Zahn, 1916 (cd_nom 136255)
+- Hieracium spicatifolium Arv.-Touv., 1872 (cd_nom 102565)
+- Hieracium strictissimum Froel., 1838 (cd_nom 102583)
+- Hieracium strictum Fr., 1848 (cd_nom 160977)
+- Hieracium subvirens Arv.-Touv., 1888 (cd_nom 102618)

@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Caucalis infesta subsp. purpurea (Ten.) Arcang., 1882 (cd_nom 132865)
+- Caucalis purpurea Ten., 1815 (cd_nom 89419)
+- Caucalis torgesiana Hausskn., 1889 (cd_nom 621729)
+- Torilis arvensis subsp. purpurea (Ten.) Hayek, 1927 (cd_nom 141799)
+- Torilis helvetica subsp. purpurea (Ten.) Nyman, 1879 (cd_nom 141800)
+- Torilis helvetica var. purpurea (Ten.) DC., 1830 (cd_nom 152151)
+- Torilis purpurea (Ten.) Guss., 1827 (cd_nom 126869)
+- Torilis torgesiana (Hausskn.) Hayek, 1927 (cd_nom 126876)

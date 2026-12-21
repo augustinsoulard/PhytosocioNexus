@@ -27,3 +27,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Verbena litoralis var. brasiliensis (Vell.) Briq. ex Munir, 2002 (cd_nom 719384)

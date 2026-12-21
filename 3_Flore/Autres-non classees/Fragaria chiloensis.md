@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : A
+
+## Synonymes
+- Fragaria chiloensis (L.) Duchesne ex Weston, 1771 (cd_nom 159676)
+- Fragaria chiloensis (L.) Duchesne, 1766 (cd_nom 938658)
+- Fragaria vesca var. chiloensis L., 1753 (cd_nom 719335)
+- Potentilla chiloensis (L.) Mabb., 2002 (cd_nom 810188)

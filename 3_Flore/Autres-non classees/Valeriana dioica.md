@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Valeriana dioica subsp. pinnatifida Čelak., 1871 (cd_nom 142053)
+- Valeriana exigua Bubani, 1899 (cd_nom 128398)
+- Valeriana pusilla Royle, 1839 (cd_nom 128427)
+- Valeriana sylvestris Gray, 1821 (cd_nom 128442)

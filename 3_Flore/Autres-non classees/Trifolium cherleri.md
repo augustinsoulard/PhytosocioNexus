@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium hirtum subsp. cherleri (L.) Gibelli & Belli, 1889 (cd_nom 141856)
+- Trifolium involucratum Lam., 1779 (cd_nom 127346)
+- Trifolium obvallatum Moench, 1794 (cd_nom 127410)
+- Trifolium phlebocalyx Fenzl, 1860 (cd_nom 127435)
+- Trifolium pilosum Dulac, 1867 (cd_nom 127438)
+- Trifolium sphaerocephalum Desf., 1799 (cd_nom 127486)

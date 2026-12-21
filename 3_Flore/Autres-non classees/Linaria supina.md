@@ -36,3 +36,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum bipunctatum Thuill., 1799 (cd_nom 83025)
+- Antirrhinum dubium Vill., 1787 (cd_nom 83034)
+- Antirrhinum multicaule L., 1753 (cd_nom 619865)
+- Antirrhinum supinum L., 1753 (cd_nom 83086)
+- Antirrhinum thuillieri Poir., 1816 (cd_nom 83087)
+- Linaria ambigua A.L.P.Huet, 1853 (cd_nom 106145)
+- Linaria filiformis Moench, 1794 (cd_nom 106170)
+- Linaria multicaulis (L.) Mill., 1768 (cd_nom 106195)
+- Linaria propinqua auct. non Boiss. & Reut., 1852 (cd_nom 946639)
+- Linaria pyrenaica DC., 1805 (cd_nom 106210)
+- Linaria supina (L.) Desf., 1799 (cd_nom 161947)
+- Linaria supina subsp. pyrenaica (DC.) Nyman, 1881 (cd_nom 137342)
+- Linaria supina var. ambigua (A.L.P.Huet) Rouy, 1882 (cd_nom 148232)
+- Linaria supina var. lineata Rouy, 1882 (cd_nom 148233)
+- Linaria supina var. pyrenaica (DC.) Gaut., 1898 (cd_nom 148234)
+- Linaria thuillieri Mérat, 1812 (cd_nom 106228)

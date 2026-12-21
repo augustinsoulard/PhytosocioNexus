@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Leontodon ceratophorus Ledeb., 1829 (cd_nom 620888)
+- Taraxacum ceratophorum (Ledeb.) DC., 1838 (cd_nom 125540)

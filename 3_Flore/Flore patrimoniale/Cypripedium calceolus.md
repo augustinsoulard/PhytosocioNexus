@@ -41,3 +41,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Calceolus alternifolius St.-Lag., 1889 (cd_nom 87384)
+- Calceolus marianus Crantz, 1769 (cd_nom 87385)
+- Cypripedilum calceolus (L.) Rouy, 1912 (cd_nom 94039)
+- Cypripedium boreale Salisb., 1796 (cd_nom 94040)
+- Cypripedium calceolus var. biflorum Rouy, 1912 (cd_nom 145864)
+- Cypripedium cruciatum Dulac, 1867 (cd_nom 94042)
+- Cypripedium ferrugineum Gray, 1821 (cd_nom 94043)
+- Cypripedium microsaccon Kraenzl., 1913 (cd_nom 94044)

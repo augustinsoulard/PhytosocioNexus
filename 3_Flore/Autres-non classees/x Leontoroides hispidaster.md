@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Leontodon x hispidaster Bordère ex Beauverd, 1921 (cd_nom 105535)
+- Leontodon x karpathianus Soó, 1954 (cd_nom 105540)

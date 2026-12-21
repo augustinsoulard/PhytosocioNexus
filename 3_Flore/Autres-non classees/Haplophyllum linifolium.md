@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Y
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Ruta linifolia L., 1753 (cd_nom 119720)

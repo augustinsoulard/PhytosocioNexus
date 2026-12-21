@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Lycopodium abietiforme Gray, 1822 (cd_nom 106997)
+- Lycopodium densum Lam., 1779 (cd_nom 107006)
+- Lycopodium disseminatum Dulac, 1867 (cd_nom 107009)
+- Lycopodium selaginifolium Salisb., 1796 (cd_nom 107020)
+- Lycopodium selago L., 1753 (cd_nom 107022)
+- Mirmau selago (L.) H.P.Fuchs, 1955 (cd_nom 108634)
+- Plananthus fastigiatus Opiz, 1819 (cd_nom 113793)
+- Plananthus selago (L.) P. Beauv. ex Mirb., 1802 (cd_nom 113794)
+- Plananthus selago (L.) P.Beauv., 1805 (cd_nom 772007)
+- Selago vulgaris Schur, 1866 (cd_nom 122311)
+- Urostachys selago (L.) Herter, 1923 (cd_nom 128258)

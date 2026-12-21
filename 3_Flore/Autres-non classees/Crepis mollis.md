@@ -37,3 +37,26 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aracium succisifolia (All.) D.Dietr., 1847 (cd_nom 83460)
+- Crepis croatica (Waldst. & Kit.) Schloss. & Vuk., 1881 (cd_nom 93029)
+- Crepis hieracioides Waldst. & Kit. ex Willd., 1803 (cd_nom 93059)
+- Crepis integrifolia Dulac, 1867 (cd_nom 93066)
+- Crepis mollis subsp. hieracioides (Waldst. & Kit. ex Willd.) Domin, 1935 (cd_nom 133511)
+- Crepis mollis subsp. succisifolia (All.) Jáv., 1925 (cd_nom 133512)
+- Crepis planitierum Klokov, 1965 (cd_nom 93106)
+- Crepis succisifolia (All.) Tausch, 1828 (cd_nom 93139)
+- Crepis tristis Klokov, 1965 (cd_nom 93147)
+- Geracium croaticum Rchb., 1828 (cd_nom 100001)
+- Geracium succisifolium (All.) Rchb., 1828 (cd_nom 100006)
+- Hapalostephium hieracioides (Waldst. & Kit. ex Willd.) Sweet, 1839 (cd_nom 100742)
+- Hieracioides molle (Jacq.) Kuntze, 1891 (cd_nom 101565)
+- Hieracium altissimum Lapeyr., 1818 (cd_nom 101611)
+- Hieracium croaticum Waldst. & Kit., 1812 (cd_nom 101871)
+- Hieracium integrifolium auct. non Willd., 1803, sensu Loisel., 1807 (cd_nom 102074)
+- Hieracium molle Jacq., 1774 (cd_nom 102220)
+- Hieracium sternbergii Hornem., 1815 (cd_nom 102579)
+- Hieracium succisifolium All., 1785 (cd_nom 102620)
+- Omalocline succisifolia (All.) Monnier, 1829 (cd_nom 110060)
+- Succisocrepis succisifolia (All.) Fourr., 1869 (cd_nom 125311)

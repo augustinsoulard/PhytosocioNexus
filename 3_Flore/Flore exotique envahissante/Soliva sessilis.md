@@ -48,3 +48,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Gymnostyles alata Spreng., 1826 (cd_nom 100659)
+- Gymnostyles pterosperma Juss., 1804 (cd_nom 100660)
+- Ranunculus alatus Lam., 1804 (cd_nom 116910)
+- Soliva alata (Spreng.) DC., 1838 (cd_nom 124210)
+- Soliva barclayana DC., 1838 (cd_nom 124211)
+- Soliva lusitanica Less., 1832 (cd_nom 124212)
+- Soliva pterosperma (Juss.) Less., 1832 (cd_nom 124213)

@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Mariscus congestus (Vahl) C.B.Clarke, 1897 (cd_nom 706515)

@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Corchorus japonicus Thunb., 1784 (cd_nom 92428)
+- Rubus japonicus L., 1771 (cd_nom 119164)

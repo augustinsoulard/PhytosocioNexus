@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Bromus cristatus L., 1753 (cd_nom 86577)
+- Triticum cristatum (L.) Schreb., 1772 (cd_nom 127721)

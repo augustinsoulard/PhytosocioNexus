@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium x arvernense Rouy & E.G.Camus, 1901 (cd_nom 96296)

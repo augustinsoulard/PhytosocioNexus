@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Anemone alpina Scop., 1771 (cd_nom 82597)
+- Anemone fragifera Wulfen, 1781 (cd_nom 82614)
+- Anemonoides baldensis (L.) Galasso, Banfi & Soldano, 2005 (cd_nom 965450)
+- Pulsatilla baldensis (L.) Delarbre, 1800 (cd_nom 116444)
+- Pulsatilla baldensis (L.) Chaz., 1790 (cd_nom 1079939)

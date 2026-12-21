@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alyssum spinosum L., 1753 (cd_nom 81945)
+- Anodontea spinosa (L.) Sweet, 1827 (cd_nom 82782)
+- Draba spinosa (L.) Lam., 1779 (cd_nom 95359)
+- Koniga spinosa (L.) Spach, 1838 (cd_nom 104699)
+- Ptilotrichum spinosum (L.) Boiss., 1839 (cd_nom 116332)

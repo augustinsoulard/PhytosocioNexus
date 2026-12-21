@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Aglitheis ursina (L.) Raf., 1837 (cd_nom 80397)
+- Allium latifolium Gilib., 1792 (cd_nom 1041059)
+- Allium nemorale Salisb., 1796 (cd_nom 81448)
+- Allium petiolatum Lam., 1779 (cd_nom 81475)
+- Allium ursinum subsp. ursinum L., 1753 (cd_nom 131220)
+- Cepa ursina (L.) Bernh., 1800 (cd_nom 89914)
+- Hylogeton ursinus (L.) Salisb., 1866 (cd_nom 103154)
+- Moly latifolium Gray, 1822 (cd_nom 108742)
+- Ophioscorodon ursinus (L.) Wallr., 1822 (cd_nom 110316)

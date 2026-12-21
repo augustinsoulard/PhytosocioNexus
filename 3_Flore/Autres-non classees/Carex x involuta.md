@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carex vesicaria subsp. involuta Bab., 1847 (cd_nom 132825)
+- Carex x pannewitziana Figert, 1887 (cd_nom 89072)

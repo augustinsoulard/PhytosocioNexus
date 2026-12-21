@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca duriuscula var. litardierei (St.-Yves) P.Fourn., 1934 (cd_nom 146722)
+- Festuca indigesta subsp. litardierei (St.-Yves) Kerguélen, 1975 (cd_nom 134543)
+- Festuca ovina subvar. chabertii St.-Yves, 1924 (cd_nom 153181)
+- Festuca ovina var. litardierei St.-Yves, 1922 (cd_nom 154377)

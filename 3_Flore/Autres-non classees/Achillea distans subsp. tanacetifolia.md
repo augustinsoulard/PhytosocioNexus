@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Achillea ambigua Pollini, 1816 (cd_nom 79866)
+- Achillea compacta Lam., 1783 (cd_nom 162023)
+- Achillea lanata Spreng. ex Willd., 1809 (cd_nom 79900)
+- Achillea magna All., 1785 (cd_nom 79906)
+- Achillea millefolium subsp. compacta (Lam.) Bonnier & Layens, 1894 (cd_nom 130733)
+- Achillea millefolium subsp. tanacetifolia (Janch.) P.Fourn., 1939 (cd_nom 130741)
+- Achillea platyptera Arv.-Touv., 1872 (cd_nom 79920)
+- Achillea serrata Arv.-Touv., 1871 (cd_nom 79926)
+- Achillea subtanacetifolia Tzvelev, 1994 (cd_nom 79933)
+- Achillea tanacetifolia All., 1785 (cd_nom 79937)
+- Achillea tanacetifolia subsp. lanata (Spreng. ex Willd.) Velen., 1891 (cd_nom 130751)
+- Achillea tanacetifolia var. dentifera (DC.) Gaudin, 1829 (cd_nom 142546)
+- Chamaemelum tanacetifolium E.H.L.Krause, 1905 (cd_nom 90476)

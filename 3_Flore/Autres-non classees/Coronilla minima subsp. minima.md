@@ -31,3 +31,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla clusii Dufour, 1821 (cd_nom 92514)
+- Coronilla coronata auct. non L., 1759, sensu DC., 1825 (cd_nom 161876)
+- Coronilla extensa Jord., 1852 (cd_nom 92518)
+- Coronilla minima subsp. clusii (Dufour) Murb., 1897 (cd_nom 133434)
+- Coronilla minima var. extensa (Jord.) Cariot & St.-Lag., 1889 (cd_nom 145686)
+- Coronilla minima var. extensa (Jord.) Rouy, 1899 (cd_nom 145687)
+- Coronilla rupestris Miégev., 1891 (cd_nom 92535)

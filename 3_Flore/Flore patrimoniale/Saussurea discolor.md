@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Cnicus discolor (Willd.) Schult., 1814 (cd_nom 91958)
+- Saussurea lapathifolia (L.) H.Karst., 1883 (cd_nom 120953)
+- Serratula alpina var. lapathifolia L., 1763 (cd_nom 620596)
+- Serratula discolor Willd., 1803 (cd_nom 122948)
+- Theodorea discolor (Willd.) Kuntze, 1891 (cd_nom 126282)

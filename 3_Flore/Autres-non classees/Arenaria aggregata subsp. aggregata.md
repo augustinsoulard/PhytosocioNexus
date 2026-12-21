@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria aggregata subsp. capitata Font Quer, 1948 (cd_nom 131579)
+- Arenaria aggregata var. aggregata (L.) Loisel., 1827 (cd_nom 613456)
+- Arenaria aggregata var. pseudoquerioides (Font Quer) Baudière & Cauwet, 1968 (cd_nom 613457)
+- Arenaria aggregata var. pseudoquerioides Font Quer, 1948 (cd_nom 993856)
+- Arenaria capitata Lam., 1779 (cd_nom 83554)
+- Arenaria capitata var. brevifolia Rouy & Foucaud, 1896 (cd_nom 143756)
+- Arenaria capitata var. tenuifolia Rouy & Foucaud, 1896 (cd_nom 143757)
+- Arenaria tetraquetra var. legitima Gren. & Godr., 1848 (cd_nom 161680)

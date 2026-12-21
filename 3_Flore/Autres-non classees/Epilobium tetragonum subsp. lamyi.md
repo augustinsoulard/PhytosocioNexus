@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Epilobium canescens (Döll) Thell. ex Nacg. & Thell. (cd_nom 96145)
+- Epilobium lamyi F.W.Schultz, 1844 (cd_nom 96190)
+- Epilobium obscurum Lowe, 1868 (cd_nom 96219)
+- Epilobium tetragonum proles lamyi (F.W.Schultz) Rouy & E.G.Camus, 1901 (cd_nom 153109)

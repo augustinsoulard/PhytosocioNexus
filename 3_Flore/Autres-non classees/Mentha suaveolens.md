@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Mentha bellojocensis Gillot, 1881 (cd_nom 991079)
+- Mentha lapeyrouseana Gand., 1884 (cd_nom 108095)
+- Mentha macrostachya Ten., 1811 (cd_nom 108104)
+- Mentha meduanensis Déségl. & T.Durand, 1878 (cd_nom 108106)
+- Mentha oblongifolia Lej. ex Strail, 1887 (cd_nom 108117)
+- Mentha ramondiana Gand., 1884 (cd_nom 108142)
+- Mentha ripartii Déségl. & T.Durand, 1878 (cd_nom 108305)
+- Mentha rotundifolia auct. non (L.) Huds., 1762 (cd_nom 108151)
+- Mentha rotundifolia subsp. macrostachya (Ten.) H. Marcailhou & Marcailhou, 1908 (cd_nom 137788)
+- Mentha rotundifolia subsp. macrostachya (Ten.) Nyman, 1881 (cd_nom 1028797)
+- Mentha rotundifolia var. meduanensis (Déségl. & T.Durand) Briq., 1891 (cd_nom 1028798)
+- Mentha rotundifolia var. oblongifolia Lej. ex Malinv., 1879 (cd_nom 1028799)
+- Mentha rotundifolia var. ramosa V.Rastetter, 1966 (cd_nom 987587)
+- Mentha suaveolens subsp. suaveolens Ehrh., 1792 (cd_nom 137771)
+- Mentha suaveolens var. ramosa (V.Rastetter) M.Hoff, 2021 (cd_nom 987586)
+- Mentha vasconica Gand., 1884 (cd_nom 108185)
+- Mentha x villosa var. ripartii (Déségl. & T.Durand) Rouy, 1909 (cd_nom 1028766)

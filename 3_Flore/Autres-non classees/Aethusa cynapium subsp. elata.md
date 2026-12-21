@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aethusa cynapioides M.Bieb., 1808 (cd_nom 80357)
+- Aethusa cynapium subsp. cynapioides (M.Bieb.) Nyman, 1879 (cd_nom 130872)
+- Aethusa cynapium var. cynapioides (M.Bieb.) P.Fourn., 1937 (cd_nom 142657)
+- Aethusa cynapium var. elata (Friedl. ex Hoffm.) Lecoq & Lamotte, 1848 (cd_nom 618677)
+- Aethusa cynapium var. elatior Döll, 1843 (cd_nom 618678)
+- Aethusa cynapium var. gigantea Lej., 1824 (cd_nom 142659)
+- Aethusa cynapium var. nemorum Lamotte, 1877 (cd_nom 618675)
+- Aethusa cynapium var. sylvestris Godr., 1843 (cd_nom 618676)
+- Aethusa elata Friedl. ex Fisch., 1812 (cd_nom 80360)
+- Aethusa elata Friedl. ex Hoffm., 1814 (cd_nom 615211)

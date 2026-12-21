@@ -34,3 +34,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Bolboschoenus compactus (Hoffm.) Drobow, 1913 (cd_nom 86129)
+- Bolboschoenus maritimus subsp. compactus (Hoffm.) Hejný, 1950 (cd_nom 132173)
+- Bolboschoenus maritimus var. planiculmis (F.Schmidt) Jauzein, 2010 (cd_nom 613704)
+- Scirpidium septentrionalis Friche-Joset & Montandon, 1856 (cd_nom 121672)
+- Scirpus affinis Roth, 1821 (cd_nom 121677)
+- Scirpus compactus Hoffm., 1800 (cd_nom 121701)
+- Scirpus corymbosus Forssk., 1775 (cd_nom 121705)
+- Scirpus cyperoides Lam., 1779 (cd_nom 121707)
+- Scirpus macrostachyos Lam., 1791 (cd_nom 121743)
+- Scirpus maritimus var. compactus (Hoffm.) G.Mey., 1836 (cd_nom 151305)
+- Scirpus planiculmis F.Schmidt, 1868 (cd_nom 621763)
+- Scirpus polyopsis Bubani, 1902 (cd_nom 121767)

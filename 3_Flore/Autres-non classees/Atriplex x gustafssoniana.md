@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Atriplex longipes subsp. kattegatensis Turesson, 1925 (cd_nom 131950)

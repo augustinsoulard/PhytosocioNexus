@@ -1,5 +1,3 @@
-Syn. : Galio - Juncetum subnodulosi Braun-Blanq. 1931 ; Junceto - Galietum Braun-Blanq. in Braun-Blanq. et al. 1952 ; Juncetum subnodulosi sensu Molin. & Tallon 1950. 
-
 Physionomie : Végétation herbacée vivace, dense, formant une prairie où Juncus subnodulosus peut dominer. 
 
 Espèces indicatrices : [[Juncus subnodulosus]], [[Juncus anceps]], [[Oenanthe lachenalii]], [[Galium debile]], [[Juncus striatus]]. 
@@ -13,3 +11,8 @@ Chorologie BdR (13) : Crau humide d’après un relevé de Molinier & Tallon 195
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Galio%20constricti-Juncetum%20subnodulosi.png)
+
+## Synonymes
+- Galio - Juncetum subnodulosi Braun-Blanq. 1931
+- Junceto - Galietum Braun-Blanq. in Braun-Blanq. et al. 1952
+- Juncetum subnodulosi sensu Molin. & Tallon 1950

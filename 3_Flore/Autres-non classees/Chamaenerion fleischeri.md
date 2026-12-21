@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Chamaerion fleischeri (Hochst.) Holub, 1972 (cd_nom 90519)
+- Chamerion fleischeri (Hochst.) Holub, 1972 (cd_nom 976696)
+- Epilobium dodonaei f. platyphyllum Hausskn., 1884 (cd_nom 619321)
+- Epilobium dodonaei f. stenophyllum Hausskn., 1884 (cd_nom 619322)
+- Epilobium dodonaei proles fleischeri (Hochst.) Rouy & E.G.Camus, 1901 (cd_nom 153108)
+- Epilobium dodonaei subsp. fleischeri (Hochst.) Schinz & Thell., 1923 (cd_nom 134114)
+- Epilobium dodonaei var. platyphyllum (Hausskn.) Rouy & E.G.Camus, 1901 (cd_nom 146371)
+- Epilobium dodonaei var. stenophyllum (Hausskn.) Rouy & E.G.Camus, 1901 (cd_nom 146372)
+- Epilobium fleischeri Hochst., 1826 (cd_nom 96168)
+- Epilobium rosmarinifolium subsp. fleischeri (Hochst.) Bonnier & Layens, 1894 (cd_nom 134125)

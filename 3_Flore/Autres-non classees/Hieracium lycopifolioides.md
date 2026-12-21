@@ -21,3 +21,6 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium lycopifolium subsp. lycopifolioides Zahn, 1906 (cd_nom 135898)

@@ -38,3 +38,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Anagyris foetida subsp. neapolitana (Ten.) Arcang., 1882 (cd_nom 131339)
+- Anagyris neapolitana Ten., 1831 (cd_nom 82351)

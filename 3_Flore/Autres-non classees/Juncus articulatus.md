@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Juncus adscendens Host, 1805 (cd_nom 104105)
+- Juncus isthmiacus Neck., 1768 (cd_nom 104219)
+- Verojuncus articulatus (L.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052256)

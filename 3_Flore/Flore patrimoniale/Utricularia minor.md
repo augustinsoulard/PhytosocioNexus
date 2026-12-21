@@ -40,3 +40,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Lentibularia minor (L.) Raf., 1838 (cd_nom 771728)

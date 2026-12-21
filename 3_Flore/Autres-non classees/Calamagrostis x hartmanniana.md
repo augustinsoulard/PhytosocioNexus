@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Calamagrostis x heidenreichii Dörfl., 1897 (cd_nom 87308)

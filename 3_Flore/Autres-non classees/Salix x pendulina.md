@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Salix elegantissima K.Koch, 1871 (cd_nom 120351)
+- Salix x blanda Andersson, 1867 (cd_nom 120302)
+- Salix x pendula hort. (cd_nom 120479)
+- Salix x pendulina var. elegantissima (K.Koch) Meikle, 1985 (cd_nom 151136)

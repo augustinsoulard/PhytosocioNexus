@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tilia apiculata Courtois, 1835 (cd_nom 126622)
+- Tilia aurea Jüngst, 1852 (cd_nom 126624)
+- Tilia cordifolia Besser, 1809 (cd_nom 126629)
+- Tilia grandifolia Ehrh. ex W.D.J. Koch, 1837 (cd_nom 126635)
+- Tilia grandifolia Ehrh. ex Hoffm., 1791 (cd_nom 161015)
+- Tilia grandifolia Ehrh., 1790 (cd_nom 620934)
+- Tilia mollis Spach, 1834 (cd_nom 126642)
+- Tilia officinarum subsp. grandifolia (Ehrh. ex Hoffm.) Hayek, 1927 (cd_nom 141763)
+- Tilia pauciflora Hayne, 1813 (cd_nom 126649)
+- Tilia platyphyllos subsp. grandifolia (Ehrh. ex Hoffm.) Vollm., 1916 (cd_nom 141767)

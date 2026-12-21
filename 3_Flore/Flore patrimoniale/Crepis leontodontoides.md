@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Aegoseris leontodontoides (All.) Fourr., 1869 (cd_nom 80323)
+- Barkhausia leontodon DC., 1805 (cd_nom 85581)
+- Barkhausia leontodontoides (All.) Spreng., 1826 (cd_nom 85582)
+- Crepis triangula C.Presl, 1822 (cd_nom 93146)
+- Hieracioides leontodontoides (All.) Kuntze, 1891 (cd_nom 101563)
+- Lagoseris leontodontoides (All.) Link, 1822 (cd_nom 104828)
+- Prenanthes negrelii Req. ex Robert, 1838 (cd_nom 162502)

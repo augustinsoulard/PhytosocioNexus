@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cepaea caesalpinii Fourr., 1868 (cd_nom 89917)
+- Sedum amani Post, 1893 (cd_nom 122111)
+- Sedum cepaea var. gallioides (All.) Rouy & E.G.Camus, 1901 (cd_nom 151379)
+- Sedum gallioides All., 1785 (cd_nom 122165)
+- Sedum paniculatum Lam., 1779 (cd_nom 122223)
+- Sedum spathulatum Waldst. & Kit., 1805 (cd_nom 122260)
+- Sedum tetraphyllum Sm., 1809 (cd_nom 122271)
+- Sedum verticillatum Dulac, 1867 (cd_nom 122280)

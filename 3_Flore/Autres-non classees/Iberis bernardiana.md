@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 3
+
+## Synonymes
+- Biauricularia benthamiana Bubani, 1901 (cd_nom 85926)
+- Biauricularia devillei Bubani, 1901 (cd_nom 85927)
+- Iberis benthamiana Boiss. & Reut., 1852 (cd_nom 103422)
+- Iberis bernardiana proles bubanii (Deville) Rouy & Foucaud, 1895 (cd_nom 153360)
+- Iberis bernardiana var. bubanii (Deville) P.Fourn., 1936 (cd_nom 147834)
+- Iberis bernardiana var. bubanii (Deville) Nyman, 1878 (cd_nom 147835)
+- Iberis bubanii Deville, 1859 (cd_nom 103427)
+- Iberis ciliata subsp. bernardiana (Godr. & Gren.) Bonnier & Layens, 1894 (cd_nom 136804)
+- Iberis spathulata subsp. bernardiana (Godr. & Gren.) Malag. (cd_nom 136836)
+- Iberis spathulata subsp. bubanii (Deville) Guin., 1982 (cd_nom 136837)

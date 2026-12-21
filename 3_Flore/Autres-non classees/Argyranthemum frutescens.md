@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Chrysanthemum floridum Salisb., 1796 (cd_nom 91038)
+- Chrysanthemum frutescens L., 1753 (cd_nom 91040)
+- Matricaria frutescens (L.) Desr., 1792 (cd_nom 107448)

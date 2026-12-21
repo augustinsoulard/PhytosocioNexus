@@ -53,3 +53,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Buphthalmum oleraceum Lour., 1790 (cd_nom 87008)
+- Chamaemelum coronarium (L.) E.H.L.Krause, 1905 (cd_nom 90453)
+- Chrysanthemum coronarium L., 1753 (cd_nom 91032)
+- Chrysanthemum roxburghii (Desf.) DC., 1838 (cd_nom 91070)
+- Chrysanthemum roxburghii Desf., 1829 (cd_nom 621571)
+- Glebionis coronaria (L.) Tzvelev, 1999 (cd_nom 621568)
+- Glebionis roxburghii (Desf.) Tzvelev, 1999 (cd_nom 621569)
+- Matricaria coronaria (L.) Desr., 1792 (cd_nom 107441)
+- Pinardia coronaria (L.) Less., 1832 (cd_nom 113604)
+- Pinardia roxburghii Fisch. & C.A.Mey., 1837 (cd_nom 113605)
+- Pyrethrum breviradiatum Ledeb., 1815 (cd_nom 116500)
+- Xanthophtalmum coronarium (L.) Trehame ex Cullen, 2000 (cd_nom 621570)

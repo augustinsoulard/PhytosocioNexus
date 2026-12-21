@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Hypericum ciliatum Desr. ex Lam., 1797 (cd_nom 103256)
+- Hypericum ciliatum var. acutifolium Choisy, 1824 (cd_nom 147791)
+- Hypericum dentatum Loisel., 1807 (cd_nom 103266)
+- Hypericum heldreichii Boiss., 1849 (cd_nom 103285)
+- Hypericum myrtifolium Spach, 1836 (cd_nom 103303)

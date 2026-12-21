@@ -36,3 +36,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Prunus spinosa proles amelanchierflora (Paill.) Rouy & E.G.Camus, 1900 (cd_nom 153767)
+- Prunus spinosa proles fastigiata (Paill.) Rouy & E.G.Camus, 1900 (cd_nom 153768)
+- Prunus spinosa proles ligerica (J.Lloyd & Foucaud) Rouy & E.G.Camus, 1900 (cd_nom 153769)
+- Prunus spinosa proles microstigma (Paill.) Rouy & E.G.Camus, 1900 (cd_nom 153770)
+- Prunus spinosa subsp. fruticans (Weihe) Nyman, 1878 (cd_nom 139455)
+- Prunus spinosa var. macrocarpa Wallr., 1822 (cd_nom 150305)
+- Prunus x amelanchierflora Paill., 1876 (cd_nom 116156)
+- Prunus x fastigiata Paill., 1876 (cd_nom 116160)
+- Prunus x fruticans Weihe, 1826 (cd_nom 116162)
+- Prunus x ligerina J.Lloyd & Foucaud, 1876 (cd_nom 116167)
+- Prunus x microstigma Paill., 1876 (cd_nom 116168)
+- Prunus x montana Schur, 1866 (cd_nom 116169)

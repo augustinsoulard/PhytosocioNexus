@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scorzonera bupleurifolia Pouzolz ex Timb.-Lagr. & Jeanb., 1874 (cd_nom 162414)
+- Scorzonera crispa auct. non M.Bieb., 1808, sensu H.J.Coste, 1903 (cd_nom 121946)

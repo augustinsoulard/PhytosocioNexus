@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Acosta vallesiaca (DC.) Holub, 1974 (cd_nom 80106)
+- Centaurea paniculata subsp. vallesiaca (DC.) Nyman, 1879 (cd_nom 132978)
+- Centaurea paniculata var. vallesiaca DC., 1838 (cd_nom 161127)
+- Centaurea praetoria Rchb.f., 1853 (cd_nom 89671)

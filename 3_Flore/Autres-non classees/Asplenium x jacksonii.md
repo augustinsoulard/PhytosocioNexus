@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- x Asplenophyllitis jacksonii Alston, 1940 (cd_nom 130186)

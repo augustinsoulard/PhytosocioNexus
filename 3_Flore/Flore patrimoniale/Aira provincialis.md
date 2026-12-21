@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Aira capillaris subsp. provincialis (Jord.) Bonnier, 1931 (cd_nom 131008)
+- Aira caryophyllea var. provincialis (Jord.) Fiori, 1796 (cd_nom 143088)
+- Aira pulchella subsp. provincialis (Jord.) Asch. & Graebn., 1899 (cd_nom 131028)
+- Aira pulchella var. provincialis (Jord.) Fiori, 1923 (cd_nom 143132)
+- Airella provincialis (Jord.) Dumort. ex E.Salisb., 1947 (cd_nom 80937)
+- Airella provincialis (Jord.) Dumort., 1868 (cd_nom 929327)
+- Avena capillaris subsp. provincialis (Jord.) Nyman, 1882 (cd_nom 131979)
+- Avena provincialis (Jord.) Nyman, 1865 (cd_nom 85343)

@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Agathryon effusum (L.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052370)
+- Juncus communis proles effusus (L.) Rouy, 1912 (cd_nom 153393)
+- Juncus communis subsp. effusus (L.) Čelak., 1867 (cd_nom 136931)
+- Juncus communis subsp. effusus (L.) Bonnier & Layens, 1894 (cd_nom 136932)
+- Juncus communis var. effusus (L.) E.Mey., 1819 (cd_nom 708433)
+- Juncus conglomeratus var. effusus (L.) Kostel., 1824 (cd_nom 773273)

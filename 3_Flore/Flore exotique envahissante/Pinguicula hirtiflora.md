@@ -31,7 +31,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Emergente ; Massif Central :  ; Alpine : Non envahissante
 
 **Description** :
-- ** Port** : plante herbacée vivace carnivore des falaises suintantes.
+- **Port** : plante herbacée vivace carnivore des falaises suintantes.
 - **Confusions possibles** : avec les autres grassettes (*Pinguicula* spp.), les 7 autres espèces présentes en France méditerranéenne continentale sont toutes indigènes. Elle se distingue par ses rosettes persistant l'hiver et la forme de ses fleurs.
 
 **Milieux** : **Marais, tourbières, tufières**
@@ -42,12 +42,12 @@ sources:
 **Phénologie** :
 - **Floraison** : **J** **F** **M** **A** **M** **J** **J** ***A*** ***S*** ***O*** ***N*** ***D***
 
-**Impacts écologiques** : **Local : **En région PACA : La grassette à fleurs hirsutes menace une espèce endémique, la grassette de Reichenbach (*Pinguicula reichenbachiana*) en occupant son biotope. Elle montre une dynamique importante sur le site, avec une population en expansion.
+**Impacts écologiques** : **Local:** En région PACA : La grassette à fleurs hirsutes menace une espèce endémique, la grassette de Reichenbach (*Pinguicula reichenbachiana*) en occupant son biotope. Elle montre une dynamique importante sur le site, avec une population en expansion.
 
 La grassette de Reichenbach est menacée ("vulnérable" en France et en PACA selon l'Union internationale pour la conservation de la nature), protégée en région Provence-Alpes-Côte d'Azur et a de forts enjeux de conservation régionaux.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est commercialisée et appréciée par les collectionneurs de plantes carnivores exotiques.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est commercialisée et appréciée par les collectionneurs de plantes carnivores exotiques.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** la grassette à fleurs hirsutes en milieux naturels et semi-naturels. Ne pas la rejeter dans la nature.
@@ -67,9 +67,9 @@ Pour plus d'informations : http://www.invmed.fr/src/agir/action-fiche.php?id=178
 - **Pires M., Diadema K., Médail F., 2012**. Plan de conservation de *Pinguicula reichenbachiana* Schindler, endémique des Alpes maritimes et ligures : Biologie et écologie d'une plante carnivore rare et menacée. Rapport inédit. CBNMed, IMBE, Région PACA, DREAL PACA, 37 p. + annexes.
 - **Pires M., Diadema K., Médail F., 2015**. Plan régional d'actions en faveur de *Pinguicula reichenbachiana* Schindler 2016-2026. Rapport inédit. CBNMed, IMBE, PNM, Région PACA, DREAL PACA, 63 p. + annexes.
 
-**Citation recommandée** : **CBNMed, 2021.** Pinguicula hirtiflora [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MP, MH, KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Pinguicula hirtiflora* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MP, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=719104)
 
@@ -78,3 +78,7 @@ Pour plus d'informations : http://www.invmed.fr/src/agir/action-fiche.php?id=178
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Pinguicula albanica Griseb., 1844 (cd_nom 113607)
+- Pinguicula crystallina subsp. hirtiflora (Ten.) Strid, 1991 (cd_nom 718275)

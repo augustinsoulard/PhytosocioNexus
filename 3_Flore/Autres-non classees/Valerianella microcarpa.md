@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Valerianella abyssinica Fresen., 1837 (cd_nom 128455)
+- Valerianella microcarpa var. glabra M.-A.Thiébaud (cd_nom 621002)
+- Valerianella morisonii proles microcarpa (Loisel.) Rouy, 1903 (cd_nom 154176)
+- Valerianella morisonii subsp. microcarpa (Loisel.) P.Fourn., 1938 (cd_nom 142084)

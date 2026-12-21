@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Chenopodium blitum F. Muell., 1874 (cd_nom 90696)
+- Chenopodium foliosum Asch., 1864 (cd_nom 90727)
+- Chenopodium virgatum (L.) Ambrosi, 1857 (cd_nom 90831)
+- Morocarpus foliosus Moench, 1794 (cd_nom 108809)

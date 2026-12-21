@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Butomus caesalpinii Neck., 1768 (cd_nom 87133)
+- Butomus floridus Gaertn., 1788 (cd_nom 87134)
+- Butomus junceus Turcz., 1854 (cd_nom 87135)

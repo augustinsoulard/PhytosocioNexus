@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Oenothera biennis subsp. rubricaulis (Kleb.) Stomps, 1948 (cd_nom 138150)
+- Oenothera biennis var. parviflora Abrom., 1898 (cd_nom 148947)
+- Oenothera muricata L., 1767 (cd_nom 109939)

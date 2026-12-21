@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus discerptus P.J.Müll., 1859 (cd_nom 119047)
+- Rubus genevieri subsp. discerptus (P.J.Müll.) P.Fourn., 1928 (cd_nom 140202)
+- Rubus radula subsp. discerptus (P.J.Müll.) Corb., 1894 (cd_nom 140263)
+- Rubus radula subsp. discerptus Boulay, 1900 (cd_nom 140264)

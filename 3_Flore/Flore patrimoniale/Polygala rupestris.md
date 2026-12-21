@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Polygala juniperina Cav., 1801 (cd_nom 114561)
+- Polygala oxycoccos Chodat (cd_nom 114576)
+- Polygala saxatilis Desf., 1799 (cd_nom 114587)

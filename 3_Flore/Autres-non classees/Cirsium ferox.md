@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus ferox (L.) Vill., 1779 (cd_nom 88119)
+- Cnicus ferox L., 1767 (cd_nom 91963)
+- Eriolepis ferox (L.) Fourr., 1869 (cd_nom 96839)

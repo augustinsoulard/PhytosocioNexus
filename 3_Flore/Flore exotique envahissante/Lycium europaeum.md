@@ -50,3 +50,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Lycium dumosum Salisb., 1796 (cd_nom 106968)
+- Lycium mediterraneum Dunal, 1852 (cd_nom 106973)
+- Lycium orientale Miers, 1854 (cd_nom 106975)
+- Lycium saevum Miers, 1854 (cd_nom 106978)
+- Lycium salicifolium Mill., 1768 (cd_nom 106979)

@@ -39,16 +39,16 @@ sources:
 **Phénologie** :
 - **Floraison** : ***J*** **F** **M** **A** ***M*** ***J*** J A S ***O*** ***N*** ***D***
 
-**Impacts écologiques** : **Local : **Sa croissance rapide et sa période de croissance précoce (formation de rosettes à la fin de l'automne et sénescence de la plante au début du printemps) limite les interférences avec la plupart des espèces annuelles méditerranéennes indigènes qui pourrait souffrir de sa présence.
+**Impacts écologiques** : **Local:** Sa croissance rapide et sa période de croissance précoce (formation de rosettes à la fin de l'automne et sénescence de la plante au début du printemps) limite les interférences avec la plupart des espèces annuelles méditerranéennes indigènes qui pourrait souffrir de sa présence.
 
-**D'après la bibliographie : **Les peuplements monospécifiques d'*Oxalis pes-caprae* s'étendent souvent sur plusieurs centaines de mètres carrés, ce qui peut avoir un impact localement sur la croissance d'autres espèces adventices rudérales y compris des espèces indigènes précoces. Cela conduit à une baisse de la biodiversité (d'environ 10% dans les zones envahies).
+**D'après la bibliographie:** Les peuplements monospécifiques d'*Oxalis pes-caprae* s'étendent souvent sur plusieurs centaines de mètres carrés, ce qui peut avoir un impact localement sur la croissance d'autres espèces adventices rudérales y compris des espèces indigènes précoces. Cela conduit à une baisse de la biodiversité (d'environ 10% dans les zones envahies).
 
 Elle peut coloniser une grande diversité de milieux, même si elle est extrêmement abondante dans les zones cultivées (où il y a généralement de l'ombre des arbres, comme l'olivier et les vergers d'agrumes ou de vignobles). Les bulbes sont souvent disséminés dans des habitats secondaires qui présentent un certain degré de perturbation tels que lits de rivières, les fossés, les dunes, les zones rudérales, les éboulis et les maquis méditerranéens dégradés par exemple.
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **Local : **Dans le Var, lors d’opérations liées aux obligations légales de débroussaillement (qui consistent à réduire les matières végétales de toute nature pouvant prendre feu et propager un incendie aux habitations), les pieds d’*Oxalis pes-caprae* parviennent à bourrer les lames des débroussailleuses une fois coupés. La plante peut d'ailleurs émettre une odeur particulière lors de sa coupe.
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **Local:** Dans le Var, lors d’opérations liées aux obligations légales de débroussaillement (qui consistent à réduire les matières végétales de toute nature pouvant prendre feu et propager un incendie aux habitations), les pieds d’*Oxalis pes-caprae* parviennent à bourrer les lames des débroussailleuses une fois coupés. La plante peut d'ailleurs émettre une odeur particulière lors de sa coupe.
 
-**D'après la bibliographie : **Cette espèce peut avoir un impact sur les activités pastorales. En effet, il a été recensé des cas d'intoxication du bétail suite à son ingestion (en grande quantité), due aux oxalates contenus dans la plante (exemple en Sardaigne). Elle peut aussi impacter la production agricole dans les champs cultivés et être une nuisance pendant la récolte.
-**Aspects positifs** : **D'après la bibliographie : ***Oxalis pes-caprae* est utilisé à petites doses dans l’alimentation en ajoutant les feuilles, les tiges ou les fleurs dans les salades afin de les assaisonner. Dans certaines régions, on consomme également les bulbes après les avoir rôtis.
+**D'après la bibliographie:** Cette espèce peut avoir un impact sur les activités pastorales. En effet, il a été recensé des cas d'intoxication du bétail suite à son ingestion (en grande quantité), due aux oxalates contenus dans la plante (exemple en Sardaigne). Elle peut aussi impacter la production agricole dans les champs cultivés et être une nuisance pendant la récolte.
+**Aspects positifs** : **D'après la bibliographie:** *Oxalis pes-caprae* est utilisé à petites doses dans l’alimentation en ajoutant les feuilles, les tiges ou les fleurs dans les salades afin de les assaisonner. Dans certaines régions, on consomme également les bulbes après les avoir rôtis.
 
 **Gestion** :
 - **Prévention** : La prévention de la contamination des sols est essentiel : se renseigner sur la provenance des terres, être alerte sur les remaniements de terres (transplantations d'oliviers par exemple) et sur la présence de sangliers qui sont des voies d'introduction et de dispersion potentielles de la plante.
@@ -78,9 +78,9 @@ En dehors de l'Europe, la **noctuelle** *Klugeana philoxalis* est un spécialist
 - **Toison V. & Crouzet N., 2007**. Tentative d'éradication de l'*Oxalis pes-caprae* L. par bâchage prolongé. Note du Parc national de Port-Cros, 2 p.
 - **UICN Comité français, Suez Recyclage & Valorisation France, 2022.** Accompagner le traitement des déchets de plantes exotiques envahissantes issus d’interventions de gestion. Guide technique. Centre de ressources Espèces exotiques envahissantes. UICN Comité français & Office français de la biodiversité. 136 p.
 
-**Citation recommandée** : **CBNMed, 2021.** Oxalis pes-caprae [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021.** *Oxalis pes-caprae* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=111910)
 
@@ -102,3 +102,13 @@ En dehors de l'Europe, la **noctuelle** *Klugeana philoxalis* est un spécialist
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acetosella cernua (Thunb.) Kuntze, 1891 (cd_nom 79853)
+- Bolboxalis cernua (Thunb.) Small, 1907 (cd_nom 86133)
+- Oxalis burmannii Jacq., 1794 (cd_nom 111869)
+- Oxalis cernua Thunb., 1781 (cd_nom 111872)
+- Oxalis concinna Salisb., 1796 (cd_nom 111875)
+- Oxalis grandiflora Arechav., 1897 (cd_nom 111887)
+- Oxalis lybica Viv., 1824 (cd_nom 111899)
+- Oxalis lybica Viv. ex Willk. & Lange, 1878 (cd_nom 620077)

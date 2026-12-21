@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Nicotia rustica (L.) Opiz, 1852 (cd_nom 109601)
+- Nicotiana rugosa Mill., 1768 (cd_nom 109612)
+- Tabacum ovatofolium Gilib., 1782 (cd_nom 125396)

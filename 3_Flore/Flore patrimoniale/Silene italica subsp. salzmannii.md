@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Silene badaroi Breistr., 1966 (cd_nom 123402)
+- Silene salzmannii Badarò ex Moretti, 1827 (cd_nom 123624)
+- Silene tyrrhenia Jeanm. & Bocquet, 1983 (cd_nom 123665)

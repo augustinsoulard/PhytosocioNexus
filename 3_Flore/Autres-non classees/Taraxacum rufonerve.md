@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Taraxacum authionense Soest, 1961 (cd_nom 125513)

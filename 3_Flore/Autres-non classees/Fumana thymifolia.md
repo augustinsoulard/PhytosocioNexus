@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthelis glutinosa (L.) Raf., 1815 (cd_nom 82808)
+- Cistus glutinosus L., 1771 (cd_nom 91664)
+- Cistus thymifolius L., 1753 (cd_nom 91723)
+- Fumana glutinosa (L.) Boiss., 1867 (cd_nom 99018)
+- Fumana laevipes subsp. viscida Bonnier & Layens, 1894 (cd_nom 134740)
+- Fumana thymifolia subsp. barrelieri (Ten.) J.Duvign., 1985 (cd_nom 160230)
+- Fumana thymifolia subsp. thymifolia (L.) Spach ex Webb, 1838 (cd_nom 134744)
+- Fumana viscida Spach, 1836 (cd_nom 161585)
+- Fumana viscida var. thymifolia (L.) Gren. & Godr., 1848 (cd_nom 147188)
+- Fumanopsis glutinosa (L.) Pomel, 1860 (cd_nom 99037)
+- Fumanopsis thymifolia (L.) Fourr., 1868 (cd_nom 99039)
+- Helianthemum barrelieri Ten., 1815 (cd_nom 100898)
+- Helianthemum glandulosum C.Presl, 1828 (cd_nom 100921)
+- Helianthemum glutinosum (L.) Pers., 1806 (cd_nom 100923)
+- Helianthemum thymifolium (L.) Dum.Cours., 1802 (cd_nom 100996)
+- Helianthemum thymifolium (L.) Pers., 1806 (cd_nom 100997)
+- Helianthemum thymifolium subsp. glutinosum (L.) Nyman, 1878 (cd_nom 135243)

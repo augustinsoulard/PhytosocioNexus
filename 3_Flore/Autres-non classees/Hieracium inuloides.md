@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium corymbosum sensu H.J.Coste, 1903 (cd_nom 101861)
+- Hieracium eupatorium Griseb., 1853 (cd_nom 101950)
+- Hieracium eupatorium subsp. inuloides (Tausch) Rouy, 1905 (cd_nom 135660)
+- Hieracium fistulosum Lindeb., 1879 (cd_nom 101974)
+- Hieracium inuloides subsp. inuloides Tausch, 1837 (cd_nom 162549)
+- Hieracium tauschianum Uechtr., 1881 (cd_nom 102634)

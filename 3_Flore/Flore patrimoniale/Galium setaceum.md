@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Aparinella setacea (Lam.) Fourr., 1868 (cd_nom 83150)
+- Galium decaisnei Boiss., 1846 (cd_nom 99411)
+- Galium microcarpum Vahl, 1791 (cd_nom 99467)
+- Galium setaceum subsp. decaisnei (Boiss.) Ehrend., 1958 (cd_nom 134932)
+- Galium setaceum subsp. setaceum Lam., 1788 (cd_nom 134933)
+- Galium setaceum var. longipes Rouy, 1903 (cd_nom 147319)
+- Galium sibthorpii Roem. & Schult., 1818 (cd_nom 99543)
+- Galium urvillei Req., 1830 (cd_nom 99573)

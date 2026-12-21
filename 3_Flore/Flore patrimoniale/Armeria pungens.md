@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Armeria fasciculata (Vent.) Willd., 1809 (cd_nom 83820)
+- Armeria maritima subsp. pungens (Link) Bernis, 1950 (cd_nom 131668)
+- Armeria pungens subsp. bernisiana Malag. (cd_nom 131681)
+- Armeria pungens subsp. major (Daveau) Franco, 1984 (cd_nom 131682)
+- Armeria pungens var. major Daveau (cd_nom 618810)
+- Reverchonia fasciculata (Vent.) Gand., 1890 (cd_nom 117499)
+- Reverchonia pungens (Link) Gand., 1890 (cd_nom 117500)
+- Statice fasciculata Vent., 1801 (cd_nom 124889)
+- Statice pungens Link, 1800 (cd_nom 124922)

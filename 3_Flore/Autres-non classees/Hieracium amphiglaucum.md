@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium bifidum subsp. vensicum Zahn, 1916 (cd_nom 135473)
+- Hieracium cirritum subsp. amphiglaucum Zahn, 1906 (cd_nom 135540)

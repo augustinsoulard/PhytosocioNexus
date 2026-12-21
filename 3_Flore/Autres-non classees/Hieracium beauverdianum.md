@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium epimedium subsp. beauverdianum Besse & Zahn, 1906 (cd_nom 135644)

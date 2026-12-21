@@ -34,3 +34,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cryptomeria elegans J.Veitch. f., 1863 (cd_nom 637683)
+- Cryptomeria fortunei Hooibr. ex Billain, 1853 (cd_nom 93470)
+- Cryptomeria japonica f. elegans (J.Veitch f.) Beissn., 1887 (cd_nom 637684)
+- Cryptomeria lobbiana Billain, 1853 (cd_nom 1046912)
+- Cryptomeria nigricans Carrière, 1871 (cd_nom 93472)
+- Cupressus japonica L.f., 1782 (cd_nom 93580)
+- Schubertia japonica (L.f.) Spach, 1841 (cd_nom 121595)
+- Taxodium japonicum (L.f.) Brongn., 1833 (cd_nom 125813)

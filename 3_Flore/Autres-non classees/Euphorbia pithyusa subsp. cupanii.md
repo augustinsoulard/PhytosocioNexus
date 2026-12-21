@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Euphorbia cupanii Guss. ex Bertol., 1842 (cd_nom 97489)
+- Euphorbia lugubris Chabert, 1900 (cd_nom 97568)
+- Tithymalus cupanii (Guss. ex Bertol.) Klotzsch & Garcke, 1860 (cd_nom 126728)

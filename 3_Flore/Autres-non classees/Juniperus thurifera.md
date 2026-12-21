@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Juniperus hispanica Mill., 1768 (cd_nom 104402)
+- Juniperus sabina var. arborea Mutel, 1830 (cd_nom 619784)
+- Juniperus thurifera proles gallica (Coincy) Rouy, 1913 (cd_nom 153398)
+- Juniperus thurifera subsp. gallica (Coincy) A.E.Murray, 1982 (cd_nom 136986)
+- Juniperus thurifera var. gallica Coincy, 1899 (cd_nom 147947)
+- Juniperus thurifera var. thurifera L., 1753 (cd_nom 612502)

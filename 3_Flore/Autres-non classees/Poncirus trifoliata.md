@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Aegle sepiaria DC., 1824 (cd_nom 80314)
+- Citrus trifoliata L., 1763 (cd_nom 453569)
+- Citrus trifoliatus L., 1763 (cd_nom 91815)

@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J ***A*** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La renouée de Sakhaline (et les renouées asiatiques en général) ont une croissance très rapide et forment des peuplements denses monospécifiques. Elles entrent en compétition avec les espèces indigènes en monopolisant l'espace et les ressources (lumière, nutriments, etc.) et en secrétant des substances toxiques (composés allélopathiques). Ces peuplements denses transforment les écosystèmes fluviaux en fragilisant et en déstabilisant les sols, en favorisant l'érosion des berges (qui restent nues pendant l'hiver), en empêchant la régénération de la ripisylve, en modifiant les communautés d'invertébrés, et en déstructurant les frayères.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les massifs de renouées asiatiques constituent une entrave à l’accès des usagers des cours d’eau (pêcheurs, promeneurs, etc.). Leurs racines très puissantes peuvent fissurer du béton et ainsi déstabiliser ou dégrader des ouvrages (barrages, ponts, digues, fondations, murs, trottoirs, etc.). Elles augmentent les risques d'inondation en entravant les écoulements (embâcles) et en endommageant les structures de prévention des inondations. Leur implantation au niveau des dépendances routières, des friches et des bords de voies ferrées peut porter atteinte à la sécurité en limitant la visibilité.
-**Aspects positifs** : **D'après la bibliographie : **En milieux urbains, la présence de renouées asiatiques attirent les insectes dans des zones dégradées où les végétaux indigènes ne pourraient pas forcément s’installer. Les renouées asiatiques sont utilisées dans les pharmacopées traditionnelles chinoise et japonaise, et sont parfois consommées dans ces pays. En Europe, la renouée de Sakhaline est utilisée pour décontaminer les sols métallifères, et ses extraits sont parfois utilisés comme fongicides ou herbicides.
+**Impacts écologiques** : **D'après la bibliographie:** La renouée de Sakhaline (et les renouées asiatiques en général) ont une croissance très rapide et forment des peuplements denses monospécifiques. Elles entrent en compétition avec les espèces indigènes en monopolisant l'espace et les ressources (lumière, nutriments, etc.) et en secrétant des substances toxiques (composés allélopathiques). Ces peuplements denses transforment les écosystèmes fluviaux en fragilisant et en déstabilisant les sols, en favorisant l'érosion des berges (qui restent nues pendant l'hiver), en empêchant la régénération de la ripisylve, en modifiant les communautés d'invertébrés, et en déstructurant les frayères.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les massifs de renouées asiatiques constituent une entrave à l’accès des usagers des cours d’eau (pêcheurs, promeneurs, etc.). Leurs racines très puissantes peuvent fissurer du béton et ainsi déstabiliser ou dégrader des ouvrages (barrages, ponts, digues, fondations, murs, trottoirs, etc.). Elles augmentent les risques d'inondation en entravant les écoulements (embâcles) et en endommageant les structures de prévention des inondations. Leur implantation au niveau des dépendances routières, des friches et des bords de voies ferrées peut porter atteinte à la sécurité en limitant la visibilité.
+**Aspects positifs** : **D'après la bibliographie:** En milieux urbains, la présence de renouées asiatiques attirent les insectes dans des zones dégradées où les végétaux indigènes ne pourraient pas forcément s’installer. Les renouées asiatiques sont utilisées dans les pharmacopées traditionnelles chinoise et japonaise, et sont parfois consommées dans ces pays. En Europe, la renouée de Sakhaline est utilisée pour décontaminer les sols métallifères, et ses extraits sont parfois utilisés comme fongicides ou herbicides.
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion de la renouée de Sakhaline** : en premier lieu, cela signifie de ne pas accepter de recevoir de la terre dont on ignore la provenance (soit d'éviter de transporter de la terre d’une zone envahies par les renouées asiatiques).
@@ -165,9 +165,9 @@ En France, **la renouée de Sakhaline est également soumise à la règlementati
 - **Val'hor, 2020**. *Reynoutria sachalinensis *[en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Zambettakis C, 2016**. Les renouées asiatiques : Renouée du Japon, Renouée de l’Himalaya (renouée à nombreux épis), Renouée Sakhaline (renouée géante) [en ligne]. Conservatoire botanique national de Brest. 6 p. Disponibe sur : http://www.cbnbrest.fr/site/pdf/renouee.pdf (page consultée le 19/10/2016).
 
-**Citation recommandée** : **CBNMed, 2021**. ***Reynoutria sachalinensis *[en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : LF, EK, MR, MLB, MH, KD, CC, CS **Révision : 2021*
-**Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS **Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Reynoutria sachalinensis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=117505)
 
@@ -189,3 +189,11 @@ En France, **la renouée de Sakhaline est également soumise à la règlementati
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Fallopia sachalinensis (F.Schmidt) Ronse Decr., 1988 (cd_nom 97965)
+- Pleuropterus sachalinensis (F.Schmidt) Moldenke, 1932 (cd_nom 114059)
+- Polygonum sachalinense F.Schmidt, 1859 (cd_nom 114863)
+- Reynoutria brachyphylla (Honda) Nakai, 1938 (cd_nom 117501)
+- Reynoutria sachalinensis var. brachyphylla Honda, 1936 (cd_nom 620435)
+- Tiniaria sachalinensis (F.Schmidt) Janch., 1950 (cd_nom 126701)

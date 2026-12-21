@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pistacia x terebinthoides H. Lév., 1917 (cd_nom 113752)

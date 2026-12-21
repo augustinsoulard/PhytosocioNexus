@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Luzula bulgarica Chrtek & Křísa, 1962 (cd_nom 106816)
+- Luzula italica Parl., 1857 (cd_nom 106837)
+- Luzula spicata subsp. italica (Parl.) K.Richt., 1890 (cd_nom 137515)

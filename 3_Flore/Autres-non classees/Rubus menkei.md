@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Rubus menkei subsp. menkei Weihe, 1825 (cd_nom 140240)

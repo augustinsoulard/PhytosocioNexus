@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : incl. Imperato-Erianthetum Molin. & Tallon 1965 erianthetosum Molin. & Tallon 1965. 
 
 Physionomie : Végétation herbacée vivace haute, dense, marquée physionomiquement par [[Schoenus nigricans]] et [[Juncus littoralis]] et par la présence de grosses touffes de [[Tripidium ravennae]]. 
 
@@ -26,3 +25,6 @@ Note Catalogue BdR (13) : Les communautés subhalophiles dominées par [[Tripidi
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Eriantho%20ravennae-Schoenetum%20nigricantis.png)
+
+## Synonymes
+- incl. Imperato-Erianthetum Molin. & Tallon 1965 erianthetosum Molin. & Tallon 1965

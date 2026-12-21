@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Juncus atlanticus Laharpe, 1827 (cd_nom 104128)
+- Juncus mimizani Guillard ex Coss. & Durieu, 1867 (cd_nom 104252)
+- Verojuncus heterophyllus (Dufour) Záv.Drábk. & Proćków, 2023 (cd_nom 1052310)

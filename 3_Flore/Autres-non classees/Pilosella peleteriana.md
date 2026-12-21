@@ -34,3 +34,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium macrolepideum Norrl., 1888 (cd_nom 102186)
+- Hieracium peleterianum Mérat, 1812 (cd_nom 102317)
+- Hieracium pilosella proles peleterianum (Mérat) Rouy, 1905 (cd_nom 153329)
+- Hieracium pilosella subsp. peleterianum Čelak., 1871 (cd_nom 136135)
+- Hieracium pilosella subsp. peleterianum (Mérat) Schnittsp., 1840 (cd_nom 136136)
+- Hieracium pilosella subsp. peleterianum Tourlet, 1908 (cd_nom 136137)

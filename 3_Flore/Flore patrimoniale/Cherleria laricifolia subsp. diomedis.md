@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Minuartia diomedis Braun-Blanq., 1919 (cd_nom 108591)
+- Minuartia laricifolia subsp. diomedis (Braun-Blanq.) Mattf., 1922 (cd_nom 137826)

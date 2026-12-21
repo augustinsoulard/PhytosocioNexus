@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Iberis stricta Jord., 1864 (cd_nom 103499)
+- Iberis stricta subsp. stricta Jord., 1864 (cd_nom 136842)

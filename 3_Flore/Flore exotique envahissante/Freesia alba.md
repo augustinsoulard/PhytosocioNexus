@@ -37,3 +37,9 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Freesia alba (G.L.Mey.) Gumbl., 1896 (cd_nom 98958)
+- Freesia corymbosa auct. non (Burm.f.) N.E.Br., 1929 (cd_nom 621115)
+- Freesia refracta auct. non (Jacq.) Klatt, 1866 (cd_nom 621116)
+- Freesia refracta var. alba G.L.Mey., 1881 (cd_nom 1051104)

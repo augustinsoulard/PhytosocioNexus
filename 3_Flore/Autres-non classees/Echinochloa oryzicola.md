@@ -34,3 +34,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Echinochloa crus-galli subsp. erecta (Pollacci) Cif. & Giacom., 1950 (cd_nom 133998)
+- Echinochloa crus-galli subsp. oryzicola (Vasinger) T.Koyama, 1987 (cd_nom 134001)
+- Echinochloa crus-galli var. oryzicola (Vasinger) Ohwi, 1942 (cd_nom 146302)
+- Echinochloa oryzoides subsp. phyllopogon (Stapf) Tzvelev, 1968 (cd_nom 134008)
+- Echinochloa phyllopogon auct. non (Stapf) Stapf ex Kossenko, 1940 (cd_nom 789979)
+- Echinochloa phyllopogon subsp. oryzicola (Vasinger) Kossenko, 1940 (cd_nom 134009)
+- Echinochloa phyllopogon subsp. stapfiana Koso-Pol., 1958 (cd_nom 134010)
+- Panicum crus-galli var. erectum (Pollacci) Fiori, 1921 (cd_nom 154473)
+- Panicum oryzicola Vasinger, 1931 (cd_nom 619298)
+- Panicum phylloryzoides Novelli, 1912 (cd_nom 112215)

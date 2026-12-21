@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Potentilla alpestris var. pyrenaica (Ramond ex DC.) Nyman, 1865 (cd_nom 150063)
+- Potentilla grandiflora var. pyrenaica (Ramond ex DC.) Ser., 1825 (cd_nom 150113)
+- Potentilla maculata var. pyrenaica (Ramond ex DC.) Lehm., 1851 (cd_nom 150137)
+- Potentilla reverchonii Siegfr. ex Debeaux, 1895 (cd_nom 115625)
+- Potentilla salisburgensis proles pyrenaica (Ramond ex DC.) Rouy & E.G.Camus, 1900 (cd_nom 153706)
+- Potentilla salisburgensis var. elatior Rouy & E.G.Camus, 1900 (cd_nom 150161)
+- Potentilla salisburgensis var. minor Rouy & E.G.Camus, 1900 (cd_nom 150164)

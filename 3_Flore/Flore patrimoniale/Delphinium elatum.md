@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Delphinastrum elatum (L.) Spach, 1839 (cd_nom 94565)

@@ -11,7 +11,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
-Syn. : Ass. à [[Rosmarinus officinalis]] et [[Lithospermum fruticosum]] Braun-Blanq. 1931. 
 
 Physionomie : Végétation sous-arbustive, haute de 1-1.5 m, plutôt ouverte (recouvrement d’env. 40-60 %) généralement dominée par [[Rosmarinus officinalis]] souvent accompagné de [[Juniperus oxycedrus subsp. oxycedrus]], laissant s’exprimer une strate herbacée chaméphytique au recouvrement faible. Un faciès à [[Ulex parviflorus]] dominant peut se développer en secteurs régulièrement incendiés. 
 
@@ -37,8 +36,6 @@ auteurs:
 sources:
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
-
-Syn. : Ass. à Rosmarinus officinalis et Lithospermum fruticosum Br.-Bl. 1924
 
 C'est la brousse du Rosmarineto-Lithospermetum qui, sur le calcaire marneux, remplace généralement les groupements du [[Quercion ilicis]] après leur destruction. Elle envahit des surfaces étendues de la Provence aux Corbières et s'élève de la plaine à 300–440 m, exceptionnellement à 600 m en Provence, procurant un maigre pâture aux nombreux troupeaux de brebis. Les facteurs microclimatiques et édaphiques conditionnent de nombreuses sous-associations et variantes. Espèces différentielles principales (Tableau III, valeurs de recouvrement) : [[Staehelina dubia]], [[Linum campanulatum]], [[Helianthemum canum]], [[Helianthemum hirtum]], [[Thymelaea sanamunda]], [[Fumana thymifolia]], [[Lithospermum fruticosum]], [[Helianthemum italicum]], [[Avena bromoides]], [[Euphrasia lutea]], [[Pinus halepensis]], [[Smilax aspera]], [[Rubia peregrina]], [[Schoenus nigricans]], [[Chrysopogon gryllus]], [[Bromus erectus]], [[Thymus serpyllum]] ssp. angustifolius, [[Trinia glauca]], [[Inula viscosa]], [[Pinus nigra|Pinus Clusiana]] ssp. salzmannii, [[Globularia alypum]], [[Helichrysum stoechas]] var. dolomiticum, [[Helianthemum pilosum]], [[Dorycnium suffruticosum]], [[Bupleurum rigidum]], [[Santolina chamaecyparissus]], [[Thesium humifusum subsp. divaricatum]], [[Sideritis hirsuta]], [[Helianthemum marifolium]], [[Coronilla minima]] ssp. australis, [[Coronilla juncea]], [[Coronilla juncea]], [[Juniperus phoenicea]].
 
@@ -70,3 +67,7 @@ Groupe de la Provence occidentale :
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Rosmarino%20officinalis-Lithospermetum%20fruticosi.png)
+
+## Synonymes
+- Ass. à [[Rosmarinus officinalis]] et [[Lithospermum fruticosum]] Braun-Blanq. 1931
+- Ass. à Rosmarinus officinalis et Lithospermum fruticosum Br.-Bl. 1924

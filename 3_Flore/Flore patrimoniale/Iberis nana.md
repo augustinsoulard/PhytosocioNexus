@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Iberis candolleana Jord., 1847 (cd_nom 103430)
+- Iberis pruitii subsp. candolleana (cd_nom 159477)
+- Iberis spathulata subsp. nana (All.) Heywood, 1964 (cd_nom 136839)
+- Iberis spathulata var. nana (All.) P.Fourn. (cd_nom 619748)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Onopordum acanthium subsp. eriocephalum (Rouy) P.Fourn., 1940 (cd_nom 138218)
+- Onopordum glomeratum Gaut. (cd_nom 162048)

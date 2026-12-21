@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Bulbocodium ligusticum (Parl.) Kuntze, 1891 (cd_nom 86939)
+- Romulea bulbocodium subsp. ligustica (Parl.) Maire & Weiller, 1960 (cd_nom 139983)
+- Romulea bulbocodium var. ligustica (Parl.) Rouy, 1912 (cd_nom 150598)
+- Romulea ligustica subsp. rouyana (Batt.) Bég., 1907 (cd_nom 139992)
+- Romulea ligustica var. rouyana (Batt.) Batt., 1910 (cd_nom 1051093)
+- Romulea rouyana Batt., 1888 (cd_nom 1051076)

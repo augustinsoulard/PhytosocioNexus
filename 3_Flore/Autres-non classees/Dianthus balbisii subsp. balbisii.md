@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dianthus balbisii subsp. liburnicus auct. non (Bartl.) Pignatti, 1977 (cd_nom 160418)

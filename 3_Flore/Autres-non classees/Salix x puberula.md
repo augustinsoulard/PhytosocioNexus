@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Salix x heimerlii Heinr.Braun, 1881 (cd_nom 120393)
+- Salix x strepida Forbes, 1829 (cd_nom 120543)
+- Salix x vaudensis Schleich. ex Forbes, 1829 (cd_nom 120563)

@@ -35,3 +35,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Olea latifolia (L.) Salisb., 1796 (cd_nom 110007)
+- Phillyrea angustifolia subsp. latifolia (L.) Maire, 1934 (cd_nom 138702)
+- Phillyrea coriacea Link, 1818 (cd_nom 1002816)
+- Phillyrea ilicifolia Willd., 1809 (cd_nom 113146)
+- Phillyrea laevis (Aiton) Willd., 1809 (cd_nom 113147)
+- Phillyrea latifolia subsp. stricta (Bertol.) Rouy, 1908 (cd_nom 138705)
+- Phillyrea major Zumagl., 1849 (cd_nom 113150)
+- Phillyrea obliqua (Aiton) Willd., 1809 (cd_nom 113153)
+- Phillyrea obtusata Link, 1820 (cd_nom 113154)
+- Phillyrea pedunculata Chaub., 1838 (cd_nom 113156)
+- Phillyrea racemosa Link, 1820 (cd_nom 113158)
+- Phillyrea spinosa Mill., 1768 (cd_nom 113160)
+- Phillyrea stricta Bertol., 1833 (cd_nom 113161)

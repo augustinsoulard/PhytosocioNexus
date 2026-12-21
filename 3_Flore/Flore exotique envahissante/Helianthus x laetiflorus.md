@@ -34,3 +34,8 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Helianthus scaberrimus Elliott, 1823 (cd_nom 101051)
+- Helianthus x rigidus auct. non (Cass.) Desf., 1829, sensu Rydb. (cd_nom 101059)
+- Helianthus x subrhomboideus Rydb., 1900 (cd_nom 101061)

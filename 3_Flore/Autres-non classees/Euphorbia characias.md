@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Characias purpurea Gray, 1821 (cd_nom 90563)
+- Esula characias (L.) Haw., 1812 (cd_nom 97359)
+- Tithymalus characias (L.) Bubani, 1897 (cd_nom 126724)
+- Tithymalus characias (L.) Hill, 1768 (cd_nom 1009300)
+- Tithymalus purpureus Lam., 1779 (cd_nom 126766)

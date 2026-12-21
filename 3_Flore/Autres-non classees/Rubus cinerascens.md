@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rubus obscurus Kaltenb., 1845 (cd_nom 119240)

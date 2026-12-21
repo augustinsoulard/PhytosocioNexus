@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Hjaltalinia villosa (L.) Á.Löve & D.Löve, 1985 (cd_nom 102881)
+- Oreosedum villosum (L.) Grulich, 1984 (cd_nom 111246)
+- Sedum villosum subsp. villosum L., 1753 (cd_nom 140904)

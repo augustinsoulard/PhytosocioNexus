@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Tarachia lepida (C.Presl) C.Presl, 1851 (cd_nom 1042846)

@@ -38,3 +38,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Gnaphalium angustifolium Lam., 1788 (cd_nom 100438)
+- Gnaphalium glutinosum Ten., 1830 (cd_nom 619583)
+- Gnaphalium italicum Roth, 1790 (cd_nom 100472)
+- Helichrysum angustifolium (Lam.) DC., 1815 (cd_nom 101062)
+- Helichrysum italicum subsp. angustifolium (Lam.) P.Fourn., 1939 (cd_nom 135253)
+- Helichrysum rupestre subsp. glutinosum (Ten.) Nyman, 1879 (cd_nom 154793)

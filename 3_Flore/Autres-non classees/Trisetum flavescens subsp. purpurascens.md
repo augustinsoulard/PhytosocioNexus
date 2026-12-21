@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Avena alpestris auct. non Host, 1805, sensu DC., 1815 (cd_nom 85197)
+- Avena alpestris var. purpurascens (DC.) DC., 1815 (cd_nom 144084)
+- Avena candollei J.Serres, 1857 (cd_nom 85219)
+- Avena carpatica Schur, 1858 (cd_nom 85223)
+- Avena flavescens subsp. purpurascens (DC.) Nyman, 1882 (cd_nom 131990)
+- Avena flavescens var. purpurascens (DC.) Fiori, 1896 (cd_nom 144126)
+- Avena flavescens var. variegata Bluff & Fingerh., 1825 (cd_nom 144127)
+- Avena flavescens var. violacea Cariot & St.-Lag., 1889 (cd_nom 144129)
+- Avena purpurascens DC., 1813 (cd_nom 85350)
+- Trisetaria flavescens subsp. purpurascens (DC.) Banfi & Soldano, 1996 (cd_nom 141939)
+- Trisetum candollei (J.Serres) Verl., 1872 (cd_nom 127652)
+- Trisetum flavescens subsp. tatricum Chrtek, 1966 (cd_nom 141952)
+- Trisetum flavescens var. purpurascens (DC.) P.Fourn. (cd_nom 620960)

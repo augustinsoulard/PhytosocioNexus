@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Echium laetum Salisb., 1796 (cd_nom 95760)

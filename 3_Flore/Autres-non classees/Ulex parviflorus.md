@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ulex scaber Kunze, 1846 (cd_nom 159878)

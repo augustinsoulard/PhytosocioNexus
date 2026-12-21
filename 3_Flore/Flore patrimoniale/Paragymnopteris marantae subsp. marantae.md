@@ -32,3 +32,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Notholaena marantae subsp. marantae (L.) Desv., 1813 (cd_nom 621757)
+- Notholaena marantae var. minima Legendre ex Rouy, 1913 (cd_nom 148918)

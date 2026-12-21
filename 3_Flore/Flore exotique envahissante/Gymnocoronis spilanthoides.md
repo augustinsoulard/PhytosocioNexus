@@ -31,9 +31,9 @@ sources:
 **Type de reproduction / propagation** : L'espèce peut se reproduire par graines, qui présentent un fort taux de germination et peuvent rester viables plusieurs années dans le sol (3 à 16 ans). Néanmoins dans son aire d'introduction elle semble se reproduire principalement de manière végétative par des fragments de tiges (ou même parfois de feuilles) qui peuvent s'enraciner aux nœuds sur sol humide ou dans l'eau. Les graines et les fragments de tiges ou de feuilles peuvent être dispersées par l'eau, par la boue accrochée aux animaux ou par les activités humaines (machines, véhicules, équipements).
 **Type(s) biologique** : Hydrophyte
 
-**Impacts écologiques** : **D'après la bibliographie : **Le Faux hygrophile a une croissance rapide (jusqu'à 15 cm / semaine) et peut former des tapis denses à la surface de l'eau et ainsi évincer la végétation indigène. Il peut également avoir un impact négatif sur la faune associée (notamment les oiseaux d'eau). Il réduit la teneur en hydrogène de l'eau et diminue les flux. La qualité de l'eau est affectée par lorsque les parties végétatives meurent.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les tapis de Faux hygrophiles peuvent bloquer les canaux de drainage et aggraver les inondations. Ils peuvent également impacter les activités de loisir et l'irrigation. Le Faux hygrophile pousse dans une rizière en Italie (mais pour le moment aucune perte économique n'a été notée).
-**Aspects positifs** : **D'après la bibliographie : **Le Faux hygrophile est utilisé comme plante ornementale pour les aquariums et les mares. C'est une plante attractive pour les insectes (notamment les papillons).
+**Impacts écologiques** : **D'après la bibliographie:** Le Faux hygrophile a une croissance rapide (jusqu'à 15 cm / semaine) et peut former des tapis denses à la surface de l'eau et ainsi évincer la végétation indigène. Il peut également avoir un impact négatif sur la faune associée (notamment les oiseaux d'eau). Il réduit la teneur en hydrogène de l'eau et diminue les flux. La qualité de l'eau est affectée par lorsque les parties végétatives meurent.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les tapis de Faux hygrophiles peuvent bloquer les canaux de drainage et aggraver les inondations. Ils peuvent également impacter les activités de loisir et l'irrigation. Le Faux hygrophile pousse dans une rizière en Italie (mais pour le moment aucune perte économique n'a été notée).
+**Aspects positifs** : **D'après la bibliographie:** Le Faux hygrophile est utilisé comme plante ornementale pour les aquariums et les mares. C'est une plante attractive pour les insectes (notamment les papillons).
 
 **Gestion** :
 - **Prévention** : Éviter d'acheter cette espèce pour l'ornement des étangs, bassins et des aquariums. Ne pas rejeter le contenu des aquariums dans le milieu naturel.
@@ -74,12 +74,16 @@ Les engins et outils doivent faire l'objet d'un nettoyage, avant de traiter la z
 - **van Valkenburg, J. L. C. H., & Odé, B.** 2020. Smalle theeplant (Gymnocoronis spilanthoides (D. Don ex Hook. & Arn.) DC., Asteraceae), een onverwachte eerste vondst voor Nederland. Gorteria, 42(1), 39-45.
 - **Weeds CRC, 2008**. Weed management guide: *G. spilanthoides* – Gymnocoronis spilanthoides.
 
-**Citation recommandée** : **CBNMed, 2024**. **Gymnocoronis spilanthoides DC** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr* *Auteurs CBNMed : MLB, KD, MH, CC, CS*,* MLB,* *MF* *Révision : 2024*
-**Auteurs CBNMed** : MLB, KD, MH, CC, CS*,* MLB,* *MF* *Révision : 2024*
-**Révision** : 2024*
+**Citation recommandée** : **CBNMed, 2024**. *Gymnocoronis spilanthoides DC* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS, MLB, MF
+**Révision** : 2024
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=927726)
 
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : J
+
+## Synonymes
+- Alomia spilanthoides D.Don ex Hook. & Arn., 1835 (cd_nom 927727)
+- Gymnocoronis attenuata DC., 1836 (cd_nom 927728)

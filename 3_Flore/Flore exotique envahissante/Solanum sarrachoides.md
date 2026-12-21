@@ -48,3 +48,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Solanum sarachoides Sendtn., 1846 (cd_nom 985230)

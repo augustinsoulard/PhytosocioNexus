@@ -36,3 +36,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arachnites musciflorus F.W.Schmidt, 1793 (cd_nom 83449)
+- Epipactis myodes (L.) F.W.Schmidt, 1791 (cd_nom 96457)
+- Malaxis myodes Bernh., 1800 (cd_nom 107173)
+- Ophrys ambusta F.Picard, 1904 (cd_nom 110330)
+- Ophrys fucus Bergeret, 1784 (cd_nom 110393)
+- Ophrys insectifera subsp. myodes Ehrh., 1780 (cd_nom 138308)
+- Ophrys insectifera var. myodes L., 1753 (cd_nom 149002)
+- Ophrys muscaria (Scop.) Reichard, 1778 (cd_nom 110434)
+- Ophrys muscifera Huds., 1762 (cd_nom 110435)
+- Ophrys musciflora Moritzi, 1844 (cd_nom 110436)
+- Ophrys musciflora Schrank, 1789 (cd_nom 110437)
+- Ophrys myodes Jacq., 1781 (cd_nom 110438)
+- Orchis insectifera (L.) Crantz, 1769 (cd_nom 110886)
+- Orchis muscaria Scop., 1772 (cd_nom 110930)
+- Orchis muscifera (Huds.) Salisb., 1796 (cd_nom 110931)
+- Orchis musciflora Schrank, 1789 (cd_nom 110932)

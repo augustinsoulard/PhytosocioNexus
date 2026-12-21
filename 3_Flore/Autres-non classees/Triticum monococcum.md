@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Crithodium monococcum (L.) Á.Löve, 1984 (cd_nom 789152)
+- Triticum tenax Hausskn., 1899 (cd_nom 159877)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Berberis japonica (Thunb.) R. Br., 1818 (cd_nom 717096)
+- Ilex japonica Thunb., 1784 (cd_nom 719049)
+- Mahonia japonica (Thunb.) DC., 1821 (cd_nom 107156)

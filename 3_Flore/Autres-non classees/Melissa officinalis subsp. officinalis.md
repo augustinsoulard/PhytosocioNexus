@@ -31,3 +31,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Melissa cordifolia Pers., 1806 (cd_nom 989568)
+- Melissa graveolens Host, 1831 (cd_nom 107986)
+- Melissa hirsuta Hornem., 1815 (cd_nom 989578)

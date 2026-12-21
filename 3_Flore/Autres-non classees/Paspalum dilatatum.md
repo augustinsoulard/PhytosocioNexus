@@ -35,3 +35,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Digitaria dilatata (Poir.) H.J.Coste, 1906 (cd_nom 94978)
+- Panicum platense (Spreng.) Kuntze, 1898 (cd_nom 112216)
+- Paspalum dilatatum var. decumbens Vasey, 1886 (cd_nom 149265)
+- Paspalum dilatatum var. eriophorum (Schult.) Steud., 1841 (cd_nom 149266)
+- Paspalum dilatatum var. pauciciliatum Parodi, 1937 (cd_nom 149267)
+- Paspalum dilatatum var. sacchariferum Arechav., 1894 (cd_nom 149268)
+- Paspalum eriophorum Schult. & Schult.f., 1827 (cd_nom 112486)
+- Paspalum lanatum auct. non Kunth, 1816, sensu Spreng., 1827 (cd_nom 112497)
+- Paspalum ovatum Nees ex Trin., 1826 (cd_nom 112501)
+- Paspalum ovatum var. grandiflorum Nees, 1829 (cd_nom 149272)
+- Paspalum pauciciliatum (Parodi) Herter, 1940 (cd_nom 112503)
+- Paspalum pedunculare J.Presl, 1830 (cd_nom 112504)
+- Paspalum platense Spreng., 1825 (cd_nom 112505)

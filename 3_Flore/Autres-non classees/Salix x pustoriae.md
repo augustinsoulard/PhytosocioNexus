@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Salix x pustoriae Rouy, 1904 (cd_nom 120497)

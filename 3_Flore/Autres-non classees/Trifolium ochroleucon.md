@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium cerverense Gand., 1899 (cd_nom 127267)
+- Trifolium cinerascens Kit., 1864 (cd_nom 127273)
+- Trifolium dipsaceum Camus (cd_nom 127292)
+- Trifolium ochroleucon proles pallidulum (Jord.) Rouy, 1899 (cd_nom 154154)
+- Trifolium ochroleucon subsp. roseum (C.Presl) Lassen, 2012 (cd_nom 719295)
+- Trifolium ochroleucon var. ochroleucon Huds., 1762 (cd_nom 152194)
+- Trifolium ochroleucon var. pallidulum (Jord.) P.Fourn., 1936 (cd_nom 152195)
+- Trifolium ochroleucon var. roseum (C.Presl) Guss., 1828 (cd_nom 152196)
+- Trifolium pallidulum Jord., 1852 (cd_nom 127420)
+- Trifolium roseum C.Presl, 1822 (cd_nom 127461)
+- Trifolium viciosoanum Pau, 1930 (cd_nom 127515)

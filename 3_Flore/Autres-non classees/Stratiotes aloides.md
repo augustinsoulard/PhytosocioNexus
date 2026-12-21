@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Stratiotes aculeatus Stokes, 1812 (cd_nom 125218)
+- Stratiotes aquaticus Pall., 1776 (cd_nom 125220)

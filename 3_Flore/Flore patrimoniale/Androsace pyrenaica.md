@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Androsace diapensioides Lapeyr., 1801 (cd_nom 82497)
+- Aretia pyrenaica (Lam.) Loisel., 1806 (cd_nom 83698)
+- Primula pyrenaica (Lam.) Kuntze, 1891 (cd_nom 115906)

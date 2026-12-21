@@ -33,7 +33,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Modérée ; Pyrénées : Modérée ; Méd. Occ. : Modérée ; Méd. PACA : Modérée ; Massif Central : Modérée ; Alpine : Modérée
 
 **Description** :
-- ** Port** : plante herbacée annuelle vert clair ou vert cendré.
+- **Port** : plante herbacée annuelle vert clair ou vert cendré.
 - **Confusions possibles** : avec les autres vergerettes (*Erigeron *spp. incluant *Conyza *spp. : 15 espèces présentes en zone méditerranéenne française continentale, dont 8 exotiques) et notamment *Erigeron karvinskianus*, dont il se distingue par son port dressé, sa taille plus grande, et ses ligules plus fines. Ses capitules peuvent être confondus avec ceux des pâquerettes (*Bellis *spp*.*), mais il s'en différencie par sa taille bien plus grande et ses feuilles plus dentées.
 
 **Milieux** : **Berges et ripisylves ; Marais, tourbières, tufières ; Milieux anthropiques**
@@ -44,9 +44,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A ***M*** **J** **J** **A** ***S*** ***O*** ***N*** ***D***
 
-**Impacts écologiques** : **D'après la bibliographie : **L'érigéron annuel a une grande plasticité écologique, il se rencontre dans les milieux anthropisés, mais aussi semi-naturels ou naturels. Il a une forte capacité de colonisation (croissance rapide et grande production de graines), et peut entrer en compétition avec les espèces indigènes, pour l'espace, la lumière et les nutriments. De plus, il produit des composés allélopathiques qui peuvent limiter la germination et la croissance des autres espèces.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'érigéron annuel peut entrer en compétition avec les espèces cultivées, impactant le rendement agricole, et il produit des composés allélopahtiques qui peuvent limiter leur germination et leur croissance (ex. patate douce, laitues, maïs).
+**Impacts écologiques** : **D'après la bibliographie:** L'érigéron annuel a une grande plasticité écologique, il se rencontre dans les milieux anthropisés, mais aussi semi-naturels ou naturels. Il a une forte capacité de colonisation (croissance rapide et grande production de graines), et peut entrer en compétition avec les espèces indigènes, pour l'espace, la lumière et les nutriments. De plus, il produit des composés allélopathiques qui peuvent limiter la germination et la croissance des autres espèces.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'érigéron annuel peut entrer en compétition avec les espèces cultivées, impactant le rendement agricole, et il produit des composés allélopahtiques qui peuvent limiter leur germination et leur croissance (ex. patate douce, laitues, maïs).
 
 **Gestion** :
 - **Prévention** : Éviter de planter l'érigéron annuel (et de transporter des terres dont on ignore la provenance).
@@ -71,9 +71,9 @@ sources:
 - **Tunaitienė V., Naugžemys D., Patamsytė J., Žvingila D., 2015.** Gradient of genetic diversity of *Erigeron annuus* in the part of invasive European range. *Botanica Lithuanica*, 21: 81-88.
 - **Tunaitienė V., Patamsytė J., Naugžemys D., Kleizaitė V., Čėsnienė T., Rančelis V., Žvingila D., 2017.** Genetic and allelopathic differences between populations of daisy fleabane *Erigeron annuus* (L.) Pers. (Asteraceae) from disturbed and stable habitats. *Biochemical systematics and ecology*, 70: 294-303.
 
-**Citation recommandée** : **CBNMed, 2021**. Erigeron annuus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MR, PB, MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Erigeron annuus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, PB, MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=96739)
 
@@ -95,3 +95,30 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster annuus L., 1753 (cd_nom 84628)
+- Cineraria corymbosa Moench, 1794 (cd_nom 91236)
+- Diplopappus annuus (L.) Bluff & Fingerh., 1825 (cd_nom 95091)
+- Diplopappus dubius Cass., 1817 (cd_nom 95094)
+- Doronicum bellidifolium Schrank, 1789 (cd_nom 95212)
+- Erigeron annuus (L.) Pers., 1807 (cd_nom 96740)
+- Erigeron annuus subsp. septentrionalis (Fernald & Wiegand) Wagenitz, 1965 (cd_nom 134213)
+- Erigeron annuus var. annuus (L.) Desf., 1804 (cd_nom 134212)
+- Erigeron annuus var. discoideus (Vict. & J.Rousseau) Cronquist, 1947 (cd_nom 772397)
+- Erigeron heterophyllus Muhl. ex Willd., 1803 (cd_nom 96770)
+- Erigeron ramosus subsp. septentrionalis (Fernald & Wiegand) Wagenitz (cd_nom 619402)
+- Erigeron ramosus var. septentrionalis Fernald & Wiegand, 1913 (cd_nom 146487)
+- Erigeron strigosus var. septentrionalis (Fernald & Wiegand) Fernald, 1942 (cd_nom 146488)
+- Phalacroloma acutifolia Cass., 1826 (cd_nom 112951)
+- Phalacroloma annua (L.) Dumort., 1827 (cd_nom 112952)
+- Phalacroloma annua subsp. septentrionalis (Fernald & Wiegand) Adema, 1984 (cd_nom 138680)
+- Pulicaria annua (L.) Gaertn., 1791 (cd_nom 116385)
+- Pulicaria bellidiflora Wallr., 1822 (cd_nom 116388)
+- Stenactis annua (L.) Cass. ex Less., 1832 (cd_nom 125093)
+- Stenactis annua (L.) Nees, 1832 (cd_nom 161851)
+- Stenactis annua subsp. septentrionalis (Fernald & Wiegand) Á.Löve & D.Löve, 1974 (cd_nom 141467)
+- Stenactis bellidiflora (Wallr.) A.Braun, 1846 (cd_nom 125094)
+- Stenactis dubia Cass., 1825 (cd_nom 125095)
+- Stenactis septentrionalis (Fernald & Wiegand) Holub, 1974 (cd_nom 125100)
+- Stenactis strigosa var. septentrionalis (Fernald & Wiegand) J.Duvign. & Lambinon (cd_nom 619403)

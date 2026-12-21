@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Genista hispanica var. villosa Willk. (cd_nom 619522)
+- Genista occidentalis (Rouy) H.J.Coste, 1901 (cd_nom 99790)

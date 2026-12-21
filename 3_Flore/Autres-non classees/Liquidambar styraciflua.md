@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Liquidambar barbata Stokes, 1812 (cd_nom 106359)
+- Liquidambar gummifera Salisb., 1796 (cd_nom 106360)

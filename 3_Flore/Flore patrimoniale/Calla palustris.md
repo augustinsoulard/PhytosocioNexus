@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Callaion palustris (L.) Raf., 1836 (cd_nom 87451)
+- Dracunculus paludosus Friche-Joset & Montandon, 1856 (cd_nom 95423)
+- Provenzalia bispatha Raf., 1837 (cd_nom 115982)
+- Provenzalia palustris (L.) Raf., 1837 (cd_nom 115983)

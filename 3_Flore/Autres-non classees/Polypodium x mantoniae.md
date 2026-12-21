@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Polypodium vulgare subsp. mantoniae (Rothm.) Schidlay, 1966 (cd_nom 139152)

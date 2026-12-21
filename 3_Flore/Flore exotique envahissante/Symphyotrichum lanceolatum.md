@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'aster lancéolé forme des populations monospécifiques denses concurrençant la flore indigène. Ces asters américains sont très compétitifs et font souvent disparaître les populations d'espèces (patrimoniales) des prairies alluviales.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'aster lancéolé complique la pratique d'activités agro-pastorales si les prairies en sont envahies, de même pour les activités sylvicoles, ces plantes empêchant la colonisation des ligneux. Au stade jeune plant, elles seraient consommées par le bétail mais non au stade adulte, entraînant une perte de qualité fourragère des prairies.
-**Aspects positifs** : **D'après la bibliographie : **Les asters américains présentent des intérêts ornementaux.
+**Impacts écologiques** : **D'après la bibliographie:** L'aster lancéolé forme des populations monospécifiques denses concurrençant la flore indigène. Ces asters américains sont très compétitifs et font souvent disparaître les populations d'espèces (patrimoniales) des prairies alluviales.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'aster lancéolé complique la pratique d'activités agro-pastorales si les prairies en sont envahies, de même pour les activités sylvicoles, ces plantes empêchant la colonisation des ligneux. Au stade jeune plant, elles seraient consommées par le bétail mais non au stade adulte, entraînant une perte de qualité fourragère des prairies.
+**Aspects positifs** : **D'après la bibliographie:** Les asters américains présentent des intérêts ornementaux.
 
 **Gestion** :
 - **Prévention** : Il est recommandé de ne pas utiliser cette plante pour l'ornement et d'**éviter de la planter**. **Limiter le déplacement de matériel contaminé**, notamment les terres. **Surveiller les zones à risques** de façon à intervenir le plus rapidement possible.
@@ -56,7 +56,7 @@ sources:
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Le **pâturage** a été testé dans les marais de la Saône (Doubs). Une fauche est réalisée en fin d'été, suivi d'un pâturage permanent (bovins et équidés en alternance) le reste de l'année. Cette méthode semble moins efficace que la fauche biannuelle mais permet de contenir l'envahissement en empêchant la floraison et en abaissant la hauteur des tiges (Vuillemenot, 2011).
 
 Ces méthodes de gestion peuvent s'accompagner d'actions de renaturation, par exemple un reboisement qui peut freiner voire empêcher le retour des asters sur le long terme.
-- **Méthodes inefficaces ou inappropriées** : Le **désherbage thermique**, testé dans les marais de la Saône (Doubs) s'est avéré inapproprié car il semble stimuler la production de tiges nouvelles bien que grêles (Vuillemenot, 2011). La **fauche** simple propage l'aster lancéolé ** si celui-ci est en graines**.
+- **Méthodes inefficaces ou inappropriées** : Le **désherbage thermique**, testé dans les marais de la Saône (Doubs) s'est avéré inapproprié car il semble stimuler la production de tiges nouvelles bien que grêles (Vuillemenot, 2011). La **fauche** simple propage l'aster lancéolé **si celui-ci est en graines**.
 - **Gestion des déchets** : Si les résidus de fauche (effectuée hors période de fructification) ne peuvent être exportés, il est possible de les **laisser sécher sur place** en veillant à ne pas faire de trop gros tas pour permettre la dessiccation complète de toute les tiges.
 - **Précautions** : L'aster lancéolé produit des graines, il faut donc impérativement **réaliser les opérations de contrôle avant la maturation des fruits.**
 
@@ -74,9 +74,9 @@ Les années suivantes, il convient de réaliser une surveillance des zones où l
 - **Val'hor, 2020.** *Symphyotrichum lanceolatum* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Vuillemot M., 2011**. Plan de lutte contre les espèces végétales invasives du marais de Saône (25) : Bilan des expérimentations des méthodes de contrôle 2006-2010 sur *Symphyotrichum x salignum* et *Rudbeckia laciniata* et perspectives d’actions. Conservatoire botanique national de Franche-Comté, Syndicat mixte du marais de Saône. 68 p. + annexes
 
-**Citation recommandée** : **CBNMed, 2021**. ****Symphyotrichum lanceolatum** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : EK, MR, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : EK, MR, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Symphyotrichum lanceolatum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, MR, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=125330)
 
@@ -98,3 +98,11 @@ Les années suivantes, il convient de réaliser une surveillance des zones où l
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster bellidiflorus Willd., 1809 (cd_nom 84633)
+- Aster frutetorum Wimm., 1841 (cd_nom 84658)
+- Aster lanceolatus Willd., 1803 (cd_nom 84671)
+- Aster praealtus Poir., 1810 (cd_nom 84692)
+- Aster simplex Willd., 1809 (cd_nom 84713)
+- Aster tradescantii auct. non L., 1753 p.p. (cd_nom 84720)

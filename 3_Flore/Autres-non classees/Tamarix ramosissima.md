@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Tamarix eversmannii C.Presl ex Bunge, 1843 (cd_nom 125423)
+- Tamarix odessana Steven ex Bunge, 1852 (cd_nom 125436)

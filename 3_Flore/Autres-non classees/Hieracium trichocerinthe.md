@@ -29,3 +29,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium cerinthoides subsp. loretii (Fr.) Bonnier, 1924 (cd_nom 135516)
+- Hieracium cerinthoides var. pilosissimum F.W.Schultz (cd_nom 619661)
+- Hieracium gavarnianum Rouy, 1905 (cd_nom 102002)
+- Hieracium lapeyrousii proles trichocerinthe (Arv.-Touv.) Rouy, 1905 (cd_nom 153316)
+- Hieracium loretii Fr., 1862 (cd_nom 102172)
+- Hieracium mixtiforme Arv.-Touv., 1904 (cd_nom 102216)
+- Hieracium ramondii subsp. trichocerinthe (Arv.-Touv.) Zahn, 1921 (cd_nom 136306)

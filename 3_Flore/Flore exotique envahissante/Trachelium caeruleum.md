@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Trachelium azureum Gouan, 1762 (cd_nom 126929)

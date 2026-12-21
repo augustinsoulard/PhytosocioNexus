@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Genista florida f. florida L., 1759 (cd_nom 134971)
+- Genista florida subsp. florida L., 1759 (cd_nom 962429)
+- Genista florida subsp. leptoclada (Spach) Cout., 1913 (cd_nom 134972)
+- Genista florida subsp. polygaliphylla (Brot.) Cout. ex Cantó, Rivas Mart., Greinw. & Rensen, 1997 (cd_nom 134973)
+- Genista florida subsp. polygaliphylla (Brot.) Cout., 1913 (cd_nom 134974)
+- Genista leptoclada Spach, 1845 (cd_nom 99774)
+- Genista polygalifolia DC., 1825 (cd_nom 99799)
+- Genista polygaliphylla Brot., 1804 (cd_nom 99800)

@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ceratosanthus ajacis (L.) Schur, 1866 (cd_nom 90228)
+- Consolida ajacis (L.) Schur, 1853 (cd_nom 92259)
+- Consolida ambigua (L.) P.W.Ball & Heywood, 1962 (cd_nom 92260)
+- Consolida baluchistanica Qureshi & Chaudhri, 1979 (cd_nom 92262)
+- Consolida gayana (Wilmott) Laínz, 1968 (cd_nom 92264)
+- Delphinium ajacis var. brevipes Rouy & Foucaud, 1893 (cd_nom 146060)
+- Delphinium ambiguum Mill., 1768 (cd_nom 94569)
+- Delphinium ambiguum L., 1762 (cd_nom 721793)
+- Delphinium gayanum Wilmott, 1924 (cd_nom 94582)
+- Delphinium orientale J. Gay ex Gren., 1847 (cd_nom 94593)
+- Delphinium ornatum C.D.Bouché, 1843 (cd_nom 976121)
+- Delphinium simplex Salisb., 1796 (cd_nom 94602)

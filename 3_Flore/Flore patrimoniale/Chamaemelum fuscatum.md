@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Anthemis fallax Willd. ex Schltdl., 1813 (cd_nom 82842)
+- Anthemis fuscata Brot., 1804 (cd_nom 82844)
+- Anthemis praecox Link ex Willd., 1803 (cd_nom 82868)
+- Anthemis praecox Link, 1799 (cd_nom 82869)
+- Anthemis praecox Link ex P.Fourn., 1939 (cd_nom 82870)
+- Chamomilla fuscata (Brot.) Godr., 1843 (cd_nom 90552)
+- Maruta fuscata (Brot.) DC., 1838 (cd_nom 107422)
+- Ormenis fuscata (Brot.) Sch.Bip. ex Rouy, 1903 (cd_nom 111305)
+- Ormenis praecox (Link) Briq. & Cavill., 1916 (cd_nom 111308)
+- Periderea fuscata (Brot.) Webb, 1838 (cd_nom 112711)

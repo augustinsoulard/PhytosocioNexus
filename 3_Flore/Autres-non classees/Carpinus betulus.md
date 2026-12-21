@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carpinus betulus [rang non précisé] columnaris Späth, 1891 (cd_nom 1024779)
+- Carpinus betulus f. columnaris (Späth) Schelle, 1903 (cd_nom 619032)
+- Carpinus betulus f. fastigiata (hort. ex G.Nicholson) Schelle, 1903 (cd_nom 619031)
+- Carpinus betulus f. quercifolia Desf., 1804 (cd_nom 145254)
+- Carpinus betulus subsp. carpinizza (Host) O.Schwarz, 1949 (cd_nom 132852)
+- Carpinus betulus var. fastigiata hort. ex G.Nicholson, 1883 (cd_nom 145253)
+- Carpinus betulus var. incisa Aiton, 1789 (cd_nom 1024741)
+- Carpinus betulus var. provincialis Gay ex Gren. & Godr., 1855 (cd_nom 972503)
+- Carpinus betulus var. quercifolia A.DC., 1864 (cd_nom 1024760)
+- Carpinus carpinizza Host, 1831 (cd_nom 89201)
+- Carpinus caucasica Grossh., 1940 (cd_nom 89202)
+- Carpinus incisa (Aiton) Borkh., 1803 (cd_nom 89203)
+- Carpinus nervata Dulac, 1867 (cd_nom 89204)
+- Carpinus sepium Lam., 1779 (cd_nom 89206)
+- Carpinus ulmifolia Salisb., 1796 (cd_nom 89207)
+- Carpinus ulmoides Gray, 1821 (cd_nom 89208)
+- Carpinus vulgaris Mill., 1768 (cd_nom 89209)

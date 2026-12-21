@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carduus tinctorius (L.) Falk, 1785 (cd_nom 88211)
+- Centaurea carthamus E.H.L.Krause, 1906 (cd_nom 89549)

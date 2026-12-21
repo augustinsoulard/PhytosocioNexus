@@ -43,14 +43,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La présence de cette espèce dans les milieux frais et humides (berges de rivière, ripisylves, clairières forestières, etc.) impacte les espèces par exclusion compétitive en formant des populations denses. Ses peuplements denses diminuent la biodiversité floristique, et affectent notamment les espèces héliophiles (Fried, 2012).
+**Impacts écologiques** : **D'après la bibliographie:** La présence de cette espèce dans les milieux frais et humides (berges de rivière, ripisylves, clairières forestières, etc.) impacte les espèces par exclusion compétitive en formant des populations denses. Ses peuplements denses diminuent la biodiversité floristique, et affectent notamment les espèces héliophiles (Fried, 2012).
 
 Elle participe à l'augmentation de l'érosion des berges en hiver lors de la disparition de la plante.
 
 L'espèce a aussi un impact sur le succès reproducteur des plantes indigènes en attirant les insectes pollinisateurs.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **La balsamine de Balfour est généralement utilisée comme plante horticole.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** La balsamine de Balfour est généralement utilisée comme plante horticole.
 
 **Gestion** :
 - **Prévention** : Ne pas planter cette espèce au sein des espaces naturels.
@@ -85,9 +85,9 @@ Le compostage est à éviter.
 - **Lamand F. (coord.), 2015.** Espèces exotiques envahissantes des milieux aquatiques et associés en France métropolitaine. Recueil de fiches d'identification. ONEMA. 168 p.
 - **Muller S. (coord), 2004.** Plantes invasives en France: état des connaissances et propositions d'actions. *Collections Patrimoines Naturels* (Vol. 62), Publications Scientifiques du Muséum national d'histoire naturelle, Paris. 168 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Impatiens balfourii [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Impatiens balfourii* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=103543)
 
@@ -109,3 +109,7 @@ Le compostage est à éviter.
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Impatiens insubrica Beauverd, 1928 (cd_nom 103549)
+- Impatiens mathildae Chiov., 1928 (cd_nom 103552)

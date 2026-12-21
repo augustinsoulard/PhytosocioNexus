@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex chordorrhiza var. sphagnicola Laest. ex Th.Fr., 1857 (cd_nom 773359)
+- Carex fulvicoma Dewey, 1836 (cd_nom 88524)
+- Carex funiformis Clairv., 1811 (cd_nom 88526)
+- Vignea chordorrhiza (L.f.) Rchb., 1830 (cd_nom 129371)

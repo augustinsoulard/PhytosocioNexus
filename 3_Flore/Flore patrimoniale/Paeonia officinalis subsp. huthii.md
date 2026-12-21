@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Paeonia humilis var. villosa (Huth) Stern, 1943 (cd_nom 160557)
+- Paeonia officinalis subsp. villosa (Huth) Cullen & Heywood, 1964 (cd_nom 138538)
+- Paeonia officinalis var. villosa auct. non Fiori, 1924, sensu Fiori, 1924 (cd_nom 160560)
+- Paeonia officinalis var. villosa auct. non P.Fourn., 1936, sensu P.Fourn., 1936 (cd_nom 1021585)
+- Paeonia paradoxa G.Anderson, 1818 (cd_nom 112043)
+- Paeonia peregrina proles paradoxa (G.Anderson) Rouy & Foucaud, 1893 (cd_nom 154640)
+- Paeonia peregrina var. villosa Huth, 1891 (cd_nom 154464)

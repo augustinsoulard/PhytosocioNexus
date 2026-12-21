@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Leucojum aestivum subsp. aestivum L., 1759 (cd_nom 137271)
+- Leucojum autumnale Gouan, 1762 (cd_nom 105829)
+- Nivaria aestivalis (L.) Moench, 1802 (cd_nom 109661)
+- Nivaria monodelpha Medik., 1790 (cd_nom 109663)
+- Polyanthemum aestivale Bubani, 1902 (cd_nom 114508)

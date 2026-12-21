@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Avena alba var. atherantha (C.Presl) Grossh., 1939 (cd_nom 154293)
+- Avena atherantha C.Presl, 1820 (cd_nom 85204)
+- Avena barbata subsp. atherantha (C.Presl) Rocha Afonso, 1978 (cd_nom 131971)
+- Avena barbata var. atherantha (C.Presl) Nyman, 1855 (cd_nom 144085)

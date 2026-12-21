@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Peuplements à Scolopendrium hemionitis Knoerr 1960 ; Pallenido maritimae - Asplenietum sagittati Knoerr ex B. Foucault 2016 syn. syntax.
 
 **Description :** Végétation souvent d'étendue très limitée par des exigences d'exposition et de microtopographie précises, reconnaissable par la présence d'Asplenium sagittatum, espèce rare en France.
 
@@ -25,3 +24,7 @@ Malgré des relevés réalisés sur des surfaces certainement trop larges, Knoer
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Parietario%20judaicae-Phyllitidetum%20sagittatae.png)
+
+## Synonymes
+- Peuplements à Scolopendrium hemionitis Knoerr 1960
+- Pallenido maritimae - Asplenietum sagittati Knoerr ex B. Foucault 2016 syn. syntax

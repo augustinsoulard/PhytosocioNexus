@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x arenicola (Rouy) Prain, 1913 (cd_nom 120290)
+- Salix x subsericea proles arenicola Rouy, 1910 (cd_nom 153947)

@@ -38,3 +38,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chabraea compressa Bubani, 1899 (cd_nom 90303)
+- Lythrum portula f. pseudamphibium (V.Rastetter) M.Hoff, 2021 (cd_nom 987588)
+- Lythrum portula subsp. longidentatum (J.Gay) P.D.Sell, 1967 (cd_nom 137550)
+- Lythrum portula subsp. portula (L.) D.A.Webb, 1967 (cd_nom 137551)
+- Peplis glandulifera Dulac, 1867 (cd_nom 112691)
+- Peplis longidentata (J.Gay) Batt., 1889 (cd_nom 112693)
+- Peplis portula L., 1753 (cd_nom 112695)
+- Peplis portula f. callitrichoides A.Braun ex Koehne, 1881 (cd_nom 149289)
+- Peplis portula f. pseudamphibia V.Rastetter, 1959 (cd_nom 987589)
+- Peplis portula proles longidentata (J.Gay) Rouy & E.G.Camus, 1901 (cd_nom 153610)
+- Peplis portula subsp. longidentata (J.Gay) Nyman, 1879 (cd_nom 138644)
+- Peplis portula var. alternifolia Bréb., 1859 (cd_nom 149288)
+- Peplis portula var. longidentata J.Gay, 1832 (cd_nom 149290)
+- Portula diffusa Moench, 1794 (cd_nom 115202)
+- Portula palustris Gray, 1821 (cd_nom 115204)

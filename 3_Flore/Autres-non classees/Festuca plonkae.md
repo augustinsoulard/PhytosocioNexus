@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca dura var. hexaploidea Bidault, 1968 (cd_nom 154374)
+- Festuca halleri subsp. yvesii Kerguélen & Plonka, 1988 (cd_nom 134535)
+- Festuca halleri var. dura sensu P.Fourn., 1934 (cd_nom 146807)

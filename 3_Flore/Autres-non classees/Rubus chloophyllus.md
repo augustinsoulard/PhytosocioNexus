@@ -21,3 +21,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus silesiacus subsp. chloophyllus (Sudre) Sudre, 1909 (cd_nom 1039316)

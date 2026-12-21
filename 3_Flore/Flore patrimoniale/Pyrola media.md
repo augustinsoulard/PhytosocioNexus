@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Amelia media (Sw.) Alef., 1856 (cd_nom 82109)
+- Pyrola convallariifolia Genty, 1890 (cd_nom 116533)
+- Pyrola minor subsp. media (Sw.) Bonnier & Layens, 1894 (cd_nom 139529)
+- Thelaia media (Sw.) Alef., 1862 (cd_nom 126264)

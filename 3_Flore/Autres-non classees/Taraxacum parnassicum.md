@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Taraxacum badium Soest, 1969 (cd_nom 125516)
+- Taraxacum brevipapposum Sonck, 1990 (cd_nom 125529)
+- Taraxacum gracillimum Soest, 1969 (cd_nom 125613)
+- Taraxacum silesiacum Dahlst. ex G.E.Haglund, 1938 (cd_nom 125754)

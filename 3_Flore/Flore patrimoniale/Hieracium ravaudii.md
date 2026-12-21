@@ -29,3 +29,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium tomentosum subsp. ravaudii (Arv.-Touv.) Nägeli & Peter, 1889 (cd_nom 136437)

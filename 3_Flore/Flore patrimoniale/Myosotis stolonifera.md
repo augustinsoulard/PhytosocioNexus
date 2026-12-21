@@ -17,3 +17,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
+
+## Synonymes
+- Myosotis brevifolia C.E.Salmon, 1926 (cd_nom 109003)
+- Myosotis cespitosa var. stolonifera J.Gay ex DC., 1846 (cd_nom 148813)
+- Myosotis secunda subsp. stolonifera (J.Gay ex DC.) Laínz, 1971 (cd_nom 137945)

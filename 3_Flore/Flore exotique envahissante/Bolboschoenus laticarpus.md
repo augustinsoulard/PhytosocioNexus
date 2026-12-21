@@ -50,3 +50,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Bolboschoenus macrostachys Grossh., 1928 (cd_nom 86130)
+- Bolboschoenus maritimus subsp. cymosus (Rchb.) Soják, 1972 (cd_nom 160135)
+- Bolboschoenus maritimus var. cymosus (Rchb.) Kit Tan & Oteng-Yeb., 1985 (cd_nom 144303)
+- Scirpus koshewnikowii Litv. ex Kotsom, 1882 (cd_nom 121734)
+- Scirpus maritimus proles macrostachys (Vis.) Rouy, 1912 (cd_nom 153966)
+- Scirpus maritimus var. cymosus Rchb., 1830 (cd_nom 621132)
+- Scirpus maritimus var. macrostachys Vis., 1842 (cd_nom 151307)

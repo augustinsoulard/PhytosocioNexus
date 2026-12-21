@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alchemilla charbonneliana Buser ex Charb., 1920 (cd_nom 81052)
+- Alchemilla coruscans Buser, 1906 (cd_nom 81062)

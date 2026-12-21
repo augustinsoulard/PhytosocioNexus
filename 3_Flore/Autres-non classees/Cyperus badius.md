@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cyperus badius subsp. elongatus (Ces.) Arcang., 1882 (cd_nom 133603)
+- Cyperus longus subsp. badius (Desf.) Bonnier & Layens, 1894 (cd_nom 133610)
+- Pycreus badius (Desf.) Hayek, 1932 (cd_nom 116476)

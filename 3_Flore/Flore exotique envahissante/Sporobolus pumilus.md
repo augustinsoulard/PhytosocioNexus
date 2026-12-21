@@ -35,7 +35,7 @@ sources:
 **Description** :
 - **Confusions possibles** : avec les autres spartines (5 espèces présentes en France). C'est la seule qui est présente sur le littoral méditerranéen français.
 
-**Milieux** : ****
+**Milieux** : 
 
 **Type de reproduction / propagation** : La spartine bigarrée est généralement stérile dans sa zone d'introduction, et se reproduit de manière végétative par ses rhizomes.
 **Type(s) biologique** : Géophyte à rhizome
@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La spartine bigarrée peut envahir des milieux naturels ou semi-naturels (dunes côtières et rivages sableux, prés salés, etc.), notamment des communautés bien implantées non perturbées. Elle peut former des colonies denses monospécifiques, et évincer par exclusion compétitive la végétation indigène.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Cette espèce serait attractive pour les oiseaux.
+**Impacts écologiques** : **D'après la bibliographie:** La spartine bigarrée peut envahir des milieux naturels ou semi-naturels (dunes côtières et rivages sableux, prés salés, etc.), notamment des communautés bien implantées non perturbées. Elle peut former des colonies denses monospécifiques, et évincer par exclusion compétitive la végétation indigène.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Cette espèce serait attractive pour les oiseaux.
 
 **Gestion** :
 - **Prévention** : La **prévention **et la détection précoce des nouvelles populations sont les stratégies les plus efficaces afin d'éviter que la spartine bigarrée ne s'installe en milieux naturels et semi-naturels. Éviter de planter cette espèce (et ne pas la rejeter dans la nature).
@@ -72,9 +72,9 @@ Le **bâ****chage** peut être utilisé pour limiter la repousse de la spartine 
 - **Milne D.H., 2007**. Controlling an invasive salt marsh grass (*Spartina patens*) in Washington state: a case study of resilience.* Environmental Practice*, 9: 251-265.
 - **SanLeón D.G., Izco J., Sánchez J.M., 1999**. *Spartina patens *as a weed in Galician saltmarshes (NW Iberian Peninsula). *Hydrobiologia*, 415: 213-222
 
-**Citation recommandée** : **CBNMed, 2021**. Spartina patens [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Spartina patens* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=1015865)
 
@@ -96,3 +96,12 @@ Le **bâ****chage** peut être utilisé pour limiter la repousse de la spartine 
 * **Salinité** : 7
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Dactylis patens Aiton, 1789 (cd_nom 633028)
+- Spartina durieui Parl., 1850 (cd_nom 124427)
+- Spartina juncea (Michx.) Willd., 1809 (cd_nom 124429)
+- Spartina patens (Aiton) Muhl., 1813 (cd_nom 630704)
+- Spartina pumila Roth, 1806 (cd_nom 1015866)
+- Spartina versicolor E.Fabre, 1850 (cd_nom 124435)
+- Trachynotia juncea Michx., 1803 (cd_nom 954151)

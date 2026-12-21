@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Anserina ficifolia (Sm.) Friche-Joset & Montandon, 1856 (cd_nom 82788)
+- Chenopodium album subsp. ficifolium (Sm.) Hook.f., 1870 (cd_nom 133223)
+- Chenopodium ficifolium var. coronatum Beaugé, 1973 (cd_nom 973514)
+- Chenopodium serotinum auct. non L., 1756 (cd_nom 90809)
+- Chenopodium trilobatum Jáv., 1926 (cd_nom 90826)

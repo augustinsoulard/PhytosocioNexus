@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cheiranthus bocconei All., 1785 (cd_nom 90603)
+- Erysimum australe J. Gay, 1842 (cd_nom 159652)
+- Erysimum bocconei (All.) Pers., 1806 (cd_nom 97179)
+- Erysimum canescens DC., 1821 (cd_nom 978726)
+- Erysimum cheiranthus subsp. australe (J.Gay) Bonnier, 1914 (cd_nom 161182)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Caprifolium alpigenum (L.) Gaertn., 1788 (cd_nom 87818)
+- Caprifolium alpinum Lam., 1779 (cd_nom 87819)
+- Chamaecerasus alpigenus (L.) Medik., 1789 (cd_nom 90400)
+- Euchylia alpigena (L.) Dulac, 1867 (cd_nom 97413)
+- Isika alpigena (L.) Borkh., 1803 (cd_nom 103822)
+- Isika lucida Moench, 1794 (cd_nom 103824)
+- Lonicera alpigena var. semiconnata Zabel, 1903 (cd_nom 148393)

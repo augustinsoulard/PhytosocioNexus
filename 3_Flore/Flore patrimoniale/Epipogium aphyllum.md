@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Epipactis epipogium (L.) Crantz, 1769 (cd_nom 96442)
+- Epipogium gmelinii Rich., 1818 (cd_nom 96500)
+- Limodorum epipogium (L.) Sw., 1799 (cd_nom 106027)
+- Orchis aphylla (Sw.) F.W.Schmidt, 1791 (cd_nom 110802)
+- Satyrium epipogium L., 1753 (cd_nom 120938)

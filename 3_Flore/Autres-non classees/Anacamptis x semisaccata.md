@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Y
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Orchis x semisaccata E.G.Camus, 1908 (cd_nom 111196)

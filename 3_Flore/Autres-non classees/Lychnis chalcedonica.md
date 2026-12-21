@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Agrostemma chalcedonica (L.) Döll, 1843 (cd_nom 80537)
+- Lychnis coccinea Salisb., 1796 (cd_nom 106904)
+- Lychnis fulgida Moench, 1794 (cd_nom 106921)
+- Silene chalcedonica (L.) E.H.L.Krause, 1901 (cd_nom 123437)

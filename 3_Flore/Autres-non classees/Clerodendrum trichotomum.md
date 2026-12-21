@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Clerodendron trichotomum Thunb., 1780 (cd_nom 610632)

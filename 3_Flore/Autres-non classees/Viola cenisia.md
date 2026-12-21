@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Viola integrifolia Dulac, 1867 (cd_nom 129595)

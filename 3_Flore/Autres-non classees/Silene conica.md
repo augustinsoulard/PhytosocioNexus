@@ -35,3 +35,23 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Conosilene conica (L.) Fourr., 1868 (cd_nom 92250)
+- Cucubalus conicus (L.) Lam., 1779 (cd_nom 93491)
+- Lychnis conica (L.) Scop., 1771 (cd_nom 106907)
+- Pleconax conica (L.) Šourková, 1972 (cd_nom 114044)
+- Pleconax striata Raf., 1840 (cd_nom 114047)
+- Silene adenoclada Gand., 1880 (cd_nom 123375)
+- Silene carnosa Moench, 1802 (cd_nom 123431)
+- Silene cladophora Gand., 1880 (cd_nom 123441)
+- Silene conica subsp. conica L., 1753 (cd_nom 141128)
+- Silene conica var. gavarniensis Chouard, 1949 (cd_nom 151774)
+- Silene drumensis Gand., 1880 (cd_nom 123476)
+- Silene idanensis Gand., 1880 (cd_nom 123506)
+- Silene lutetiana Gand., 1880 (cd_nom 123536)
+- Silene oceanica Gand., 1880 (cd_nom 123571)
+- Silene oppositifolia S.G.Gmel., 1774 (cd_nom 123576)
+- Silene praestans Gand., 1880 (cd_nom 123600)
+- Silene subsimplex Gand., 1880 (cd_nom 123648)
+- Silene trichostricta Gand., 1880 (cd_nom 123663)

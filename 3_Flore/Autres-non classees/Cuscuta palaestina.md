@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Cuscuta globularis Bertol., 1851 (cd_nom 93625)
+- Cuscuta palaestina subsp. palaestina Boiss., 1849 (cd_nom 133572)

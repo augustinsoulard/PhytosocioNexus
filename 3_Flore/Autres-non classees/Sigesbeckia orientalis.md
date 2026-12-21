@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : A
+
+## Synonymes
+- Siegesbeckia orientalis L., 1753 (cd_nom 621354)

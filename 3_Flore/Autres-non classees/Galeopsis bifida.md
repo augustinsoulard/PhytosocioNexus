@@ -33,3 +33,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Galeopsis crenatifolia Sennen, 1932 (cd_nom 99287)
+- Galeopsis tetrahit proles bifida (Boenn.) Rouy, 1909 (cd_nom 153238)
+- Galeopsis tetrahit subsp. bifida (Boenn.) Hartm., 1846 (cd_nom 134834)
+- Galeopsis tetrahit subsp. bifida (Boenn.) Fr., 1839 (cd_nom 134835)
+- Galeopsis tetrahit var. bifida (Boenn.) Lej. & Courtois, 1831 (cd_nom 619510)

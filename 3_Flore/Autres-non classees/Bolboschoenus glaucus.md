@@ -34,3 +34,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Bolboschoenus maritimus subsp. macrostachys (Willd.) Soják, 1983 (cd_nom 612415)
+- Scirpus glaucus Lam., 1791 (cd_nom 121717)
+- Scirpus macrostachys Willd., 1809 (cd_nom 121744)
+- Scirpus maritimus var. glaucus (Lam.) Nees, 1834 (cd_nom 760871)

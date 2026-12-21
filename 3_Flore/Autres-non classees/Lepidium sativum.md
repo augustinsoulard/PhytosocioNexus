@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Arabis chinensis Rottler ex Wight, 1831 (cd_nom 83302)
+- Cardamon sativum (L.) Fourr., 1868 (cd_nom 88010)
+- Crucifera nasturtium E.H.L.Krause, 1902 (cd_nom 93388)
+- Lepia sativa (L.) Desv., 1815 (cd_nom 105575)
+- Lepidium obovatum Kit. ex Spreng., 1802 (cd_nom 105656)
+- Lepidium sativum subsp. sativum L., 1753 (cd_nom 137228)
+- Lepidium sativum var. latifolium DC., 1824 (cd_nom 148150)
+- Lepidium sativum var. sativum L., 1753 (cd_nom 148151)
+- Nasturtium crispum Medik., 1792 (cd_nom 109404)
+- Nasturtium sativum (L.) Moench, 1794 (cd_nom 109433)
+- Thlaspi nasturtium J.P.Bergeret, 1786 (cd_nom 126369)
+- Thlaspi sativum (L.) Crantz, 1762 (cd_nom 126395)
+- Thlaspidium sativum (L.) Spach, 1838 (cd_nom 126418)

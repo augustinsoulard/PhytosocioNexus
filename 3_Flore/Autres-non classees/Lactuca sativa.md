@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lactuca crispa (L.) Roth, 1787 (cd_nom 104748)
+- Lactuca esculenta Salisb., 1796 (cd_nom 104753)
+- Lactuca scariola subsp. sativa (L.) Bonnier & Layens, 1894 (cd_nom 137059)

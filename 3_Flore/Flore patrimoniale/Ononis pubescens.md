@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ononis arthropodia Brot., 1816 (cd_nom 110164)
+- Ononis calycina Lam., 1785 (cd_nom 110173)
+- Ononis morisonii Gouan, 1773 (cd_nom 110210)
+- Ononis paniculata Cav., 1801 (cd_nom 110213)
+- Ononis pyramidalis Cav., 1801 (cd_nom 110223)

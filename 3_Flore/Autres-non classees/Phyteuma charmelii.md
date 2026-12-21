@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Phyteuma charmelii Vill., 1785 (cd_nom 113366)
+- Phyteuma reniforme Dulac, 1867 (cd_nom 113399)
+- Phyteuma scheuchzeri subsp. charmelii (Vill.) Nyman, 1879 (cd_nom 138770)

@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium laevigatum subsp. grandidens Zahn, 1901 (cd_nom 997394)
+- Hieracium laevigatum subsp. lancidens Zahn, 1905 (cd_nom 135841)

@@ -44,14 +44,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : il n'y a aucun impact recensé de l'herbe à la ouate sur la richesse spécifique végétale indigène dans les milieux envahis, mais des retours d'expérience ont déjà montré un effet négatif sur le couvert des espèces de prairies (Kelemen, 2016).
+**Impacts écologiques** : **Local:** En région PACA : il n'y a aucun impact recensé de l'herbe à la ouate sur la richesse spécifique végétale indigène dans les milieux envahis, mais des retours d'expérience ont déjà montré un effet négatif sur le couvert des espèces de prairies (Kelemen, 2016).
 
-**D'après la bibliographie : ***Asclepias syriaca* ne constituerait pas une menace pour les communautés de nématodes du sol mais aurait un impact négatif sur les plantes indigènes (Jurova, 2020). En effet, cette espèce affecte négativement le couvert végétal des plantes de prairies. Elle forme des colonies importantes, sans qu'elles soient non plus très denses (grâce à ses rejets souterrains). Certains insectes pollinisateurs de petites tailles peuvent être piégés dans les fleurs, dont les pattes restent accrochées une fois les sacs de pollens retirés.
-**Impacts sanitaires** : **Local : **En région PACA : aucun cas d'incident n'est actuellement connu en région.
+**D'après la bibliographie:** *Asclepias syriaca* ne constituerait pas une menace pour les communautés de nématodes du sol mais aurait un impact négatif sur les plantes indigènes (Jurova, 2020). En effet, cette espèce affecte négativement le couvert végétal des plantes de prairies. Elle forme des colonies importantes, sans qu'elles soient non plus très denses (grâce à ses rejets souterrains). Certains insectes pollinisateurs de petites tailles peuvent être piégés dans les fleurs, dont les pattes restent accrochées une fois les sacs de pollens retirés.
+**Impacts sanitaires** : **Local:** En région PACA : aucun cas d'incident n'est actuellement connu en région.
 
-**D'après la bibliographie : **Son latex peut provoquer des allergies cutanées. En effet, *Asclepias syriaca* contient plusieurs substances toxiques, les faisant considérer comme potentiellement dangereuses. Le latex contenu dans les feuilles et les fruits est allergisant et provoque par contact des éruptions cutanées (Botineau, 2011 *in* Vuillemenot, 2022).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Une baisse de rendement des productions de sorgho due à la présence de l'herbe à la ouate a localement été relevée en Amérique du Nord. Aussi son latex est toxique pour le bétail (bovins, ovins, volaille) : des fourrages contaminés par cette plante ont entraîné la mort de bovins.
-**Aspects positifs** : **D'après la bibliographie : **Aux États-Unis, l'espèce est utilisée pour ses vertus médicinales et ses fibres servent traditionnellement à la fabrication de ficelle. Dans son aire d'indigénat, elle représente une source nectarifère pour certains papillons (dont le papillon monarque), abeilles et autres insectes adaptés à la morphologie de l'espèce.
+**D'après la bibliographie:** Son latex peut provoquer des allergies cutanées. En effet, *Asclepias syriaca* contient plusieurs substances toxiques, les faisant considérer comme potentiellement dangereuses. Le latex contenu dans les feuilles et les fruits est allergisant et provoque par contact des éruptions cutanées (Botineau, 2011 *in* Vuillemenot, 2022).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Une baisse de rendement des productions de sorgho due à la présence de l'herbe à la ouate a localement été relevée en Amérique du Nord. Aussi son latex est toxique pour le bétail (bovins, ovins, volaille) : des fourrages contaminés par cette plante ont entraîné la mort de bovins.
+**Aspects positifs** : **D'après la bibliographie:** Aux États-Unis, l'espèce est utilisée pour ses vertus médicinales et ses fibres servent traditionnellement à la fabrication de ficelle. Dans son aire d'indigénat, elle représente une source nectarifère pour certains papillons (dont le papillon monarque), abeilles et autres insectes adaptés à la morphologie de l'espèce.
 
 **Gestion** :
 - **Prévention** : Éviter de planter. L'herbe à la ouate est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -120,9 +120,9 @@ Pas d'informations recensées ni de retours d'expériences efficaces connus sur 
 - **Val'hor, 2020.** Code de conduite plantes envahissantes [en ligne]. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Vuillemenot M., 2022**. État des lieux des espèces végétales exotiques envahissantes ou potentiellement envahissantes problématiques pour la santé humaine en Franche-Comté (hors ambroisies) [en ligne]. Conservatoire botanique national de Franche-Comté – Observatoire régional de invertébrés, 27 p. + annexes. Disponible sur : http://cbnfc-ori.org/sites/cbnfc-ori.org/files/documentaton/files/471_rapport_eee_enjeu_sanitaire_2022_web_0.pdf (page consultée le 13/09/2022).
 
-**Citation recommandée** : **CBNMed, 2021**. ***Asclepias syriaca* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MR, AC, PB, MH, KD, CC, CS Révision : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Asclepias syriaca* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, AC, PB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=84251)
 
@@ -144,3 +144,10 @@ Pas d'informations recensées ni de retours d'expériences efficaces connus sur 
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Asclepias apocinum Gaterau, 1789 (cd_nom 84241)
+- Asclepias cornuti Decne., 1844 (cd_nom 84242)
+- Asclepias kansana Vail, 1904 (cd_nom 84245)
+- Asclepias pubescens Moench, 1794 (cd_nom 84247)
+- Asclepias pubigera Dumort., 1827 (cd_nom 84248)

@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Dactylorchis deweveri Verm., 1949 (cd_nom 619233)
+- Dactylorchis ruthei (M.Schulze) Verm., 1949 (cd_nom 94239)
+- Dactylorchis traunsteineri subsp. sphagnicola (Höppner) Verm. (cd_nom 619234)
+- Dactylorhiza deweveri (Verm.) Soó, 1962 (cd_nom 94251)
+- Dactylorhiza incarnata subsp. sphagnicola (Höppner) H.Sund., 1980 (cd_nom 133682)
+- Dactylorhiza majalis subsp. sphagnicola (Höppner) H.A.Pedersen & Hedrén, 2004 (cd_nom 719231)
+- Dactylorhiza ruthei (M.Schulze) Soó, 1962 (cd_nom 94277)
+- Orchis ruthei M.Schulze, 1898 (cd_nom 110977)
+- Orchis sphagnicola Höppner, 1927 (cd_nom 110993)

@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Ballota nigra f. uncinata Bég., 1903 (cd_nom 152811)
+- Ballota nigra subsp. uncinata (Bég.) Patzak, 1958 (cd_nom 132064)
+- Ballota ruderalis Sw., 1810 (cd_nom 85503)

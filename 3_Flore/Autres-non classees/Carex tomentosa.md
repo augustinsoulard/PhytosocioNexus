@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex bruckneri Kük., 1890 (cd_nom 88399)
+- Carex caesia Griseb., 1846 (cd_nom 88405)
+- Carex filiformis auct. non L., 1753 p.p. (cd_nom 88506)
+- Carex sphaerocarpa Ehrh., 1791 (cd_nom 88883)
+- Carex subvillosa M.Bieb., 1808 (cd_nom 88900)
+- Carex tomentosa subsp. grossmanniana Asch., 1864 (cd_nom 132821)
+- Carex tomentosa subsp. subvillosa (M.Bieb.) Nyman, 1882 (cd_nom 132822)
+- Trasus tomentosus (L.) Gray, 1821 (cd_nom 127114)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x loretii Gaut., 1898 (cd_nom 128710)
+- Verbascum x loretii Gaut. ex Rouy, 1909 (cd_nom 128711)

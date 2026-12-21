@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Elatinoides commutata (Rchb.) Wettst., 1891 (cd_nom 95883)
+- Linaria commutata Bernh. ex Rchb., 1831 (cd_nom 106162)
+- Linaria graeca auct. non (Bory & Chaub.) Chav., 1833, sensu Bonnier & Layens, 1894 (cd_nom 106176)
+- Linaria graeca auct. non (Bory & Chaub.) Chav., 1833, sensu Gren. & Godr., 1850 (cd_nom 162446)
+- Linaria radicans Le Gall ex Gren. & Godr., 1853 (cd_nom 987947)

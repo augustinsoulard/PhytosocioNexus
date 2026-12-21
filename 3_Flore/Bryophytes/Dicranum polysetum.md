@@ -15,3 +15,7 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dicranum rugosum Hoffm. ex Brid., 1806 (cd_nom 4753)
+- Dicranum undulatum Ehrh. ex F. Weber & D. Mohr, 1803 (cd_nom 4762)

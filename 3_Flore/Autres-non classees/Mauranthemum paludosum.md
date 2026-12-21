@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Chrysanthemum paludosum Poir., 1789 (cd_nom 91063)
+- Leucanthemum paludosum (Poir.) Pomel, 1875 (cd_nom 105809)

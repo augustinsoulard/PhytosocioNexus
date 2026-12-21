@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cracca sylvatica (L.) Opiz, 1852 (cd_nom 92768)
+- Ervum sylvaticum (L.) Peterm., 1838 (cd_nom 97122)
+- Vicia sylvatica L., 1753 (cd_nom 129319)
+- Vicilla sylvatica (L.) Schur, 1866 (cd_nom 129351)
+- Vicioides sylvatica (L.) Moench, 1794 (cd_nom 129356)
+- Wiggersia sylvatica (L.) G.Gaertn., B.Mey. & Scherb., 1801 (cd_nom 130096)

@@ -20,3 +20,10 @@ auteurs:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Jasminum aureum D.Don, 1825 (cd_nom 104027)
+- Jasminum grandiflorum L., 1762 (cd_nom 104037)
+- Jasminum grandiflorum subsp. grandiflorum L., 1762 (cd_nom 136891)
+- Jasminum officinale f. grandiflorum (L.) Kobuski, 1932 (cd_nom 453300)
+- Jasminum officinale var. grandiflorum (L.) Stokes, 1830 (cd_nom 453301)

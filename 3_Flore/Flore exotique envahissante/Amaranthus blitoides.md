@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus aragonensis Sennen, 1911 (cd_nom 81959)
+- Amaranthus blitoides var. crassius Jeps., 1916 (cd_nom 143438)
+- Amaranthus turolensis Sennen, 1914 (cd_nom 82032)
+- Galliaria blitoides (S.Watson) Nieuwl., 1914 (cd_nom 99627)

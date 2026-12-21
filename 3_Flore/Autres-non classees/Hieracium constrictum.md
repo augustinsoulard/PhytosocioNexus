@@ -21,3 +21,8 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium juranum subsp. stenoplecoides (Arv.-Touv.) Zahn, 1921 (cd_nom 135804)
+- Hieracium prenanthoides subsp. constrictum (Arv.-Touv.) Zahn, 1921 (cd_nom 136241)
+- Hieracium stenoplecoides Arv.-Touv., 1913 (cd_nom 102577)

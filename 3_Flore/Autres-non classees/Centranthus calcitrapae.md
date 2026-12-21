@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Centranthus calcitrapae (L.) DC., 1815 (cd_nom 161803)
+- Centranthus calcitrapae subsp. calcitrapae (L.) Dufr., 1811 (cd_nom 133058)
+- Centranthus clausonis Pomel, 1874 (cd_nom 89882)
+- Centranthus pinnatifidus St.-Lag., 1880 (cd_nom 89887)
+- Hybidium calcitrapae (L.) Fourr., 1868 (cd_nom 103095)
+- Ocymastrum calcitrapae (L.) Kuntze, 1891 (cd_nom 109813)
+- Rittera calcitrapa (L.) Raf., 1840 (cd_nom 117832)
+- Valeriana annua Gray, 1821 (cd_nom 128383)
+- Valeriana calcitrapae L., 1753 (cd_nom 128388)
+- Valeriana laciniata Salisb., 1796 (cd_nom 128409)
+- Valeriana orbiculata Sm., 1806 (cd_nom 128420)
+- Valeriana parviflora Miégev., 1867 (cd_nom 128421)
+- Valeriana rotundifolia Sm., 1806 (cd_nom 128430)
+- Valeriana stevenii Ledeb., 1844 (cd_nom 128440)

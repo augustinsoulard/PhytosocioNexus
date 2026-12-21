@@ -39,3 +39,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Achnodon bellardii Link, 1827 (cd_nom 79977)
+- Achnodonton tenuis (Host) P.Beauv., 1812 (cd_nom 79978)
+- Phalaris bellardii Willd., 1801 (cd_nom 112979)
+- Phalaris bulbosa L., 1755 (cd_nom 112983)
+- Phalaris cylindrica DC., 1805 (cd_nom 112994)
+- Phalaris sativa Pers., 1805 (cd_nom 113026)
+- Phalaris subulata Savi, 1798 (cd_nom 113030)
+- Phalaris tenuis Host, 1802 (cd_nom 113031)
+- Phleum bellardii Willd., 1809 (cd_nom 113181)
+- Phleum bulbosum (L.) K.Richt., 1890 (cd_nom 113188)
+- Phleum tenue (Host) Schrad., 1806 (cd_nom 113232)
+- Plantinia cylindracea Bubani, 1902 (cd_nom 114004)

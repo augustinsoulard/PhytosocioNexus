@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carlina corymbosa subsp. hispanica (Lam.) O.Bolòs & Vigo, 1984 (cd_nom 161954)

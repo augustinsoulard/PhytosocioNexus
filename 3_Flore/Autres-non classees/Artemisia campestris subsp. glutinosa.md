@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Artemisia campestris proles glutinosa (J.Gay ex Besser) Rouy, 1903 (cd_nom 152775)
+- Artemisia campestris var. glutinosa (J.Gay ex Besser) Y.R.Ling, 1992 (cd_nom 618819)
+- Artemisia campestris var. humifusa H.J.Coste & Soulié, 1899 (cd_nom 143860)
+- Artemisia campestris var. littorea (Jord. & Fourr.) Rouy, 1903 (cd_nom 143863)
+- Artemisia campestris var. monspeliensis (Jord. & Fourr.) Rouy, 1903 (cd_nom 143865)
+- Artemisia campestris var. pyramidata (Jord. & Fourr.) Rouy, 1903 (cd_nom 143869)
+- Artemisia campestris var. xylopoda (Jord. & Fourr.) Rouy, 1903 (cd_nom 143873)
+- Artemisia glutinosa J.Gay ex Besser, 1844 (cd_nom 83976)
+- Artemisia jussieana J.Gay ex Besser, 1835 (cd_nom 83994)
+- Draconia campestris subsp. glutinosa (J.Gay ex Besser) Soják, 1983 (cd_nom 133961)
+- Oligosporus littoreus Jord. & Fourr., 1868 (cd_nom 110041)
+- Oligosporus monspeliensis Jord. & Fourr., 1868 (cd_nom 110042)
+- Oligosporus pyramidatus Jord. & Fourr., 1868 (cd_nom 110047)
+- Oligosporus xylopodus Jord. & Fourr., 1868 (cd_nom 110054)

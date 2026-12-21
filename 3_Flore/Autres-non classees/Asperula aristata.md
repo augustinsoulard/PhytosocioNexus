@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asperula cynanchica subsp. aristata (L.f.) Briq. & Cavill., 1915 (cd_nom 131766)
+- Asperula cynanchica subsp. aristata (L.f.) Bég., 1903 (cd_nom 1076926)
+- Cynanchica aristata (L.f.) P.Caputo & Del Guacchio, 2020 (cd_nom 1076927)

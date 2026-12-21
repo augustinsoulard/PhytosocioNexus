@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Baeothryon cespitosum (L.) A.Dietr., 1833 (cd_nom 85476)
+- Clavula cespitosa (L.) Dumort., 1827 (cd_nom 91838)
+- Eleocharis cespitosa (L.) Link, 1822 (cd_nom 95896)
+- Scirpus bracteatus Bigelow, 1816 (cd_nom 771656)
+- Scirpus cespitosus L., 1753 (cd_nom 121699)
+- Scirpus cespitosus var. callosus Bigelow, 1824 (cd_nom 772666)
+- Scirpus cespitosus var. delicatulus Fernald, 1921 (cd_nom 772667)

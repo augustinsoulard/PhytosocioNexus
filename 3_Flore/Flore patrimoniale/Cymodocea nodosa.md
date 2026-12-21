@@ -39,3 +39,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 9
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Algoidastrum marinum O.Targ.Tozz., 1826 (cd_nom 81247)
+- Cymodocea aequorea K.D.Koenig, 1805 (cd_nom 93773)
+- Phucagrostis major Cavolini, 1792 (cd_nom 113291)
+- Zostera mediterranea DC., 1805 (cd_nom 130675)
+- Zostera nodosa Ucria, 1796 (cd_nom 130678)
+- Zostera nodosa Ucria, 1793 (cd_nom 697020)
+- Zostera serrulata Bertol., 1855 (cd_nom 130686)
+- Zostera serrulata O.Targ.Tozz., 1826 (cd_nom 130687)

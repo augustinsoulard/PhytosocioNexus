@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ambrina pinnatisecta Spach, 1836 (cd_nom 82076)
+- Atriplex multifida (L.) Crantz, 1766 (cd_nom 85094)
+- Chenopodium multifidum L., 1753 (cd_nom 90766)
+- Chenopodium payco Molina, 1810 (cd_nom 90782)
+- Chenopodium tenue Colla, 1836 (cd_nom 90823)
+- Orthosporum multifidum (L.) Kostel., 1835 (cd_nom 111780)
+- Roubieva multifida (L.) Moq., 1834 (cd_nom 118897)

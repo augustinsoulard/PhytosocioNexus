@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Galium cenisium Arv.-Touv., 1872 (cd_nom 99395)
+- Galium helveticum auct. non Weigel, 1772 (cd_nom 99435)
+- Galium helveticum var. allionii Rouy, 1903 (cd_nom 154389)
+- Galium helveticum var. cenisium (Arv.-Touv.) Rouy, 1903 (cd_nom 154390)
+- Galium montanum Vill., 1787 (cd_nom 99476)
+- Galium rupicola Bertol., 1836 (cd_nom 99524)
+- Galium sylvestre subsp. montanum (Klett & Richt.) Berher, 1887 (cd_nom 134947)
+- Galium sylvestre var. montanum St.-Lag., 1889 (cd_nom 147330)
+- Galium sylvestre var. montanum Klett & Richt., 1830 (cd_nom 1077277)

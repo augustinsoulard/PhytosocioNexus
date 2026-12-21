@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arabis pumila Jacq., 1775 (cd_nom 83383)
+- Crucifera bellidifolia (Crantz) E.H.L.Krause, 1902 (cd_nom 93330)

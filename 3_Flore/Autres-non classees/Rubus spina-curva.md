@@ -21,3 +21,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus cretatus Matzk., 1996 (cd_nom 811196)

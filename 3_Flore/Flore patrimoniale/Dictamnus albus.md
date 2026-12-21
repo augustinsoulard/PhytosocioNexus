@@ -38,3 +38,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Dictamnus angustifolius Sweet, 1831 (cd_nom 94924)
+- Dictamnus caucasicus Fisch. & C.A.Mey., 1840 (cd_nom 94925)
+- Dictamnus fraxinella Pers., 1805 (cd_nom 94926)
+- Dictamnus gymnostylis Steven, 1856 (cd_nom 94927)
+- Dictamnus obtusiflorus W.D.J.Koch, 1846 (cd_nom 94928)
+- Dictamnus odorus Salisb., 1796 (cd_nom 94929)
+- Fraxinella alba (L.) Gaertn., 1788 (cd_nom 98906)
+- Fraxinella dictamnus Moench, 1794 (cd_nom 98907)
+- Fraxinella fulgurans Bubani, 1901 (cd_nom 98908)

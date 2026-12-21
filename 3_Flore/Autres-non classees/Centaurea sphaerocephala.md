@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Calcitrapoides sphaerocephala (L.) Holub, 1973 (cd_nom 87416)
+- Centaurea fontanesii Spach ex Durieu, 1847 (cd_nom 972576)
+- Seridia sphaerocephala (L.) Webb, 1838 (cd_nom 122894)

@@ -37,3 +37,23 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cardia spicata (L.) Dulac, 1867 (cd_nom 88038)
+- Hedystachys spicata (L.) Fourr., 1869 (cd_nom 100853)
+- Pseudolysimachion spicatum (L.) Opiz, 1852 (cd_nom 116205)
+- Pseudolysimachion spicatum subsp. spicatum (L.) Opiz, 1852 (cd_nom 985141)
+- Veronica acuminata Link, 1828 (cd_nom 128783)
+- Veronica australis Schrad., 1803 (cd_nom 128802)
+- Veronica clusii H. Schott ex Host, 1827 (cd_nom 128834)
+- Veronica clusii H.Schott ex Roem. & Schult., 1817 (cd_nom 1020591)
+- Veronica glandulifera Opiz, 1825 (cd_nom 621012)
+- Veronica hybrida L., 1753 (cd_nom 128885)
+- Veronica obtusiuscula Opiz, 1825 (cd_nom 128936)
+- Veronica sessilifolia Opiz, 1825 (cd_nom 129004)
+- Veronica spicata subsp. glandulifera (Opiz) Dostál, 1949 (cd_nom 142167)
+- Veronica spicata subsp. hybrida (L.) E.F.Warb., 1950 (cd_nom 142168)
+- Veronica spicata subsp. spicata L., 1753 (cd_nom 142170)
+- Veronica spicata var. major Rchb., 1831 (cd_nom 152416)
+- Veronica spicata var. minor Bréb., 1869 (cd_nom 152417)
+- Veronica squamosa J.Presl & C.Presl, 1819 (cd_nom 129010)

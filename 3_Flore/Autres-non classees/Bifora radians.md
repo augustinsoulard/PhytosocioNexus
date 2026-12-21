@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anidrum radians (M.Bieb.) Kuntze, 1891 (cd_nom 82747)
+- Bifora dicocca subsp. radians (M.Bieb.) Bonnier & Layens, 1894 (cd_nom 132138)
+- Selinum radians (M.Bieb.) E.H.L.Krause, 1904 (cd_nom 122391)

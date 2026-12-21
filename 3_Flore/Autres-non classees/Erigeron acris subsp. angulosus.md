@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Erigeron acer proles angulosus (Gaudin) Rouy, 1903 (cd_nom 153115)
+- Erigeron angulosus Gaudin, 1829 (cd_nom 96738)
+- Trimorpha angulosa (Gaudin) Vierh., 1906 (cd_nom 127582)

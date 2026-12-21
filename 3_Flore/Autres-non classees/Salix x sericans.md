@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x dasyclados auct. non Wimm., 1849 (cd_nom 620582)
+- Salix x smithiana Willd., 1809 (cd_nom 120533)

@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium compositum subsp. eriocerinthe (Fr.) Nyman, 1879 (cd_nom 135553)
+- Hieracium cordifolium sensu Lapeyr., 1818 (cd_nom 101854)
+- Hieracium cordifolium proles eriocerinthe (Fr.) Rouy, 1905 (cd_nom 153302)
+- Hieracium cordifolium subsp. eriocerinthe (Fr.) Zahn, 1921 (cd_nom 135568)
+- Hieracium eriocerinthe Fr., 1861 (cd_nom 101938)

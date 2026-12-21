@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Hieracium basicrinum (Zahn) Roffey, 1925 (cd_nom 101695)
+- Hieracium canescens Schleich., 1815 (cd_nom 101774)
+- Hieracium praecox subsp. basicrinum Zahn (cd_nom 619701)

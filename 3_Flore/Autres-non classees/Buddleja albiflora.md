@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Buddleja hemsleyana Koehne, 1903 (cd_nom 86871)

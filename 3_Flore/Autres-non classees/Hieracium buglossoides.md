@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium onosmoides subsp. buglossoides (Arv.-Touv.) Zahn (cd_nom 136051)
+- Hieracium onosmoides subsp. suboreades (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136061)

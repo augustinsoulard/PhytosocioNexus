@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Thesium alpinum proles tenuifolium (Saut. ex W.D.J.Koch) Rouy, 1910 (cd_nom 154119)
+- Thesium alpinum subsp. tenuifolium (Saut. ex W.D.J.Koch) Bonnier & Layens, 1894 (cd_nom 141644)

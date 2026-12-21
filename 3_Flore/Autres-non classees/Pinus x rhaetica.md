@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Pinus x digenea Beck, 1888 (cd_nom 113712)
+- Pinus x rhaetica nothosubsp. digenea (Beck) K.Richt., 1890 (cd_nom 1040869)

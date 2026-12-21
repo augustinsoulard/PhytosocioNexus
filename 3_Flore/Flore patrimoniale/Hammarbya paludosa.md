@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Epipactis paludosa (L.) F.W.Schmidt, 1791 (cd_nom 96464)
+- Malaxis paludosa (L.) Sw., 1800 (cd_nom 107174)
+- Malaxis palustris Rich., 1817 (cd_nom 107175)
+- Ophrys paludosa L., 1753 (cd_nom 110443)
+- Orchis paludosa (L.) Pall., 1776 (cd_nom 110947)
+- Sturmia paludosa (L.) Rchb., 1828 (cd_nom 125241)

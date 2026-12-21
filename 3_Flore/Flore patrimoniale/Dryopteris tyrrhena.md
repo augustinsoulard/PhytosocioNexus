@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium nevadense Boiss., 1838 (cd_nom 84423)
+- Dryopteris x cebennae Fraser-Jenk., 1977 (cd_nom 95560)
+- Nephrodium rigidum subsp. nevadense (Boiss.) Rouy, 1913 (cd_nom 138058)

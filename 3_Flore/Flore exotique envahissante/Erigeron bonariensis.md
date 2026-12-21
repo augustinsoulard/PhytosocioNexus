@@ -33,7 +33,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Modérée ; Pyrénées : Alerte ; Méd. Occ. : Modérée ; Méd. PACA : Modérée ; Massif Central : Alerte ; Alpine : Prévention
 
 **Description** :
-- ** Port** : plante herbacée annuelle (parfois vivace monocarpique à vie brève).
+- **Port** : plante herbacée annuelle (parfois vivace monocarpique à vie brève).
 - **Confusions possibles** : avec les autres vergerettes (*Erigeron *spp. incluant *Conyza *spp. : 15 espèces présentes en zone méditerranéenne française continentale, dont 8 exotiques) et en particulier *Erigeron blackei*, *Erigeron canadensis*, *Erigeron floribundus* et *Erigeron sumatrensis*, dont il se distingue par sa taille relativement petite et ses rameaux subterminaux tardifs.
 
 **Milieux** : **Dunes côtières et plages de sable ; Milieux agricoles ; Milieux anthropiques**
@@ -41,10 +41,10 @@ sources:
 **Type de reproduction / propagation** : L'érigéron crépu se reproduit par graines qui sont dispersées par le vent. Il produit en moyenne 119 000 graines par individu (400 graines par capitule) qui peuvent rester viables 2-3 ans dans le sol. Il peut s'hybrider avec le conyze du Canada (*Erigeron canadensis*).
 **Type(s) biologique** : Thérophyte
 
-**Impacts écologiques** : **D'après la bibliographie : **L'impact de l'érigéron crépu sur les milieux naturels est modéré, car il se cantonne aux zones perturbées par les activités humaines.
-**Impacts sanitaires** : **D'après la bibliographie : **L'érigéron crépu produit de grandes quantités de pollen qui peut être allergène pour les personnes sensibles.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'érigéron crépu est une mauvaise herbe des vergers et des pâturages. Il est devenu résistant à plusieurs herbicides.
-**Aspects positifs** : **D'après la bibliographie : **L'érigéron crépu a des propriétés médicinales et antifongiques.
+**Impacts écologiques** : **D'après la bibliographie:** L'impact de l'érigéron crépu sur les milieux naturels est modéré, car il se cantonne aux zones perturbées par les activités humaines.
+**Impacts sanitaires** : **D'après la bibliographie:** L'érigéron crépu produit de grandes quantités de pollen qui peut être allergène pour les personnes sensibles.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'érigéron crépu est une mauvaise herbe des vergers et des pâturages. Il est devenu résistant à plusieurs herbicides.
+**Aspects positifs** : **D'après la bibliographie:** L'érigéron crépu a des propriétés médicinales et antifongiques.
 
 **Gestion** :
 - **Prévention** : **Éviter de laisser le sol à nu** dans les terrains envahis par la plante, semer des espèces indigènes couvrantes adaptées au milieu. Lorsque des cultures ne sont pas utilisées ou abandonnées, il est conseillé de **semer des poacées**, car les astéracées et les fabacées peuvent favoriser l'installation de l'érigéron crépu et du conyze du Canada.
@@ -72,9 +72,9 @@ sources:
 - **Ye B., Gressel J., 2000.** Transient, oxidant-induced antioxidant transcript and enzyme levels correlate with greater oxidant-resistance in paraquat-resistant *Conyza bonariensis*. *Planta, *211: 50-61.
 - **Wu H., Walker S., Rollin M.J., Tan D.K.Y., Robinson G., Werth J., 2007.** Germination, persistence, and emergence of flaxleaf fleabane (*Conyza bonariensis* [L.] Cronquist). *Weed Biology and Management,* 7: 192-199.
 
-**Citation recommandée** : **CBNMed, 2021**. Erigeron bonariensis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Erigeron bonariensis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=96746)
 
@@ -96,3 +96,28 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aster ambiguus (DC.) E.H.L.Krause, 1903 (cd_nom 84624)
+- Aster bonariensis (L.) Spreng., 1826 (cd_nom 84637)
+- Conyza ambigua DC., 1815 (cd_nom 92372)
+- Conyza bonariensis (L.) Cronquist, 1943 (cd_nom 92377)
+- Conyza bonariensis var. leiotheca Blake, 1817 (cd_nom 632692)
+- Conyza bonariensis var. leiotheca (Blake) Cuatrec., 1963 (cd_nom 632693)
+- Conyza hispida Kunth, 1820 (cd_nom 92386)
+- Conyza linearis DC., 1836 (cd_nom 92388)
+- Conyza plebeia Phil., 1894 (cd_nom 92393)
+- Conyzella linifolia (Willd.) Greene, 1897 (cd_nom 92410)
+- Dimorphanthes ambigua (DC.) C.Presl, 1826 (cd_nom 95007)
+- Dimorphanthes angustifolia Cass., 1822 (cd_nom 95008)
+- Erigeron albidus (Willd. ex Spreng.) A.Gray, 1861 (cd_nom 452602)
+- Erigeron ambiguus (DC.) Sch.Bip., 1844 (cd_nom 96737)
+- Erigeron crispus Pourr., 1788 (cd_nom 96753)
+- Erigeron gusalakensis Rech.f. & Edelb., 1955 (cd_nom 96767)
+- Erigeron linearifolius Cav., 1801 (cd_nom 96780)
+- Erigeron linifolius Willd., 1803 (cd_nom 96781)
+- Erigeron undulatus Moench, 1794 (cd_nom 96815)
+- Leptilon bonariense (L.) Small, 1903 (cd_nom 105728)
+- Leptilon linifolium (Willd.) Small, 1903 (cd_nom 105729)
+- Marsea bonariensis (L.) V.M.Badillo, 1946 (cd_nom 107401)
+- Tessenia linifolia (Willd.) Bubani, 1899 (cd_nom 125924)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
+
+## Synonymes
+- Erucastrum zanonii Ball, 1860 (cd_nom 966280)
+- Sisymbrium zanonii (Ball) J.Gay, 1863 (cd_nom 811202)

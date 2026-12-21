@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Campanula rhodii proles songeonii (Chabert) Rouy, 1908 (cd_nom 152885)
+- Campanula rotundifolia subsp. rhomboidalis (L.) Bonnier & Layens, 1894 (cd_nom 132514)
+- Campanula songeonii Chabert, 1895 (cd_nom 87727)

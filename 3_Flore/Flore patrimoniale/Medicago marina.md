@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Medica marina (L.) Lam., 1779 (cd_nom 107543)
+- Medica maritima Bubani, 1899 (cd_nom 107544)
+- Medica tomentosa Moench, 1802 (cd_nom 107559)
+- Medicago marina var. inermis Rouy, 1899 (cd_nom 148555)
+- Medicago marina var. tuberculata Rouy, 1899 (cd_nom 148556)
+- Medicago murex var. inermis Rouy, 1899 (cd_nom 148561)
+- Medicago murex var. tuberculata Rouy, 1899 (cd_nom 148567)

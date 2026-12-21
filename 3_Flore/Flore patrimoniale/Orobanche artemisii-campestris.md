@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche artemisiae Gren., 1853 (cd_nom 111463)
+- Orobanche artemisii Vaucher ex Gaudin (cd_nom 159764)
+- Orobanche artemisiiepiphyta St.-Lag., 1883 (cd_nom 111465)
+- Orobanche artemisiophya St.-Lag., 1889 (cd_nom 111466)
+- Orobanche loricata Rchb., 1831 (cd_nom 111596)
+- Orobanche reichardiae Freyn, 1877 (cd_nom 111648)

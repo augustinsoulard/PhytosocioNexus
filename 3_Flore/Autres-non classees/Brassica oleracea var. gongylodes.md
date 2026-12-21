@@ -18,3 +18,11 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Brassica gongylodes (L.) Mill., 1768 (cd_nom 86372)
+- Brassica oleracea (Gongylodes Gp) (cd_nom 152853)
+- Brassica oleracea subsp. caulorapa Metzg., 1833 (cd_nom 132206)
+- Brassica oleracea subsp. gongylodes (L.) Schübl. & G.Martens, 1834 (cd_nom 132208)
+- Brassica oleracea var. caulorapa DC., 1821 (cd_nom 613663)
+- Brassica oleracea var. gongylodes sensu P.Fourn. (cd_nom 719317)

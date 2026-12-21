@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria obtusa All., 1773 (cd_nom 83627)
+- Arenaria polygonoides Wulfen, 1786 (cd_nom 83633)
+- Moehringia ciliata subsp. ciliata (Scop.) Dalla Torre, 1882 (cd_nom 137859)
+- Moehringia ciliata subsp. nana (St.-Lag.) Schinz & R.Keller, 1914 (cd_nom 137860)
+- Moehringia obtusa (All.) Chiov., 1912 (cd_nom 108687)
+- Moehringia polygonoides (Wulfen) Mert. & W.D.J.Koch, 1823 (cd_nom 108691)
+- Moehringia sperguloides Mutel, 1834 (cd_nom 108696)
+- Sabulina polygonoides (Wulfen) Rchb., 1832 (cd_nom 119749)
+- Stellaria ciliata Scop., 1771 (cd_nom 124984)
+- Stellaria polygonoides (Wulfen) Jess., 1879 (cd_nom 125030)

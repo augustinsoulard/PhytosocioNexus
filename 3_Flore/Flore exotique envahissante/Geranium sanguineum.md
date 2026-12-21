@@ -51,3 +51,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Geranium lancastriense Mill., 1768 (cd_nom 100075)
+- Geranium prostratum Cav., 1787 (cd_nom 100130)
+- Geranium sanguineum subsp. sanguineiforme Rouy, 1897 (cd_nom 135070)
+- Geranium sanguineum var. prostratum Pers., 1807 (cd_nom 1012862)
+- Geranium sanguineum var. sanguineiforme (Rouy) P.Fourn., 1937 (cd_nom 147422)
+- Geranium sanguineum var. sanguineum L., 1753 (cd_nom 147423)
+- Geranium sanguineum var. striatum Weston, 1771 (cd_nom 147424)

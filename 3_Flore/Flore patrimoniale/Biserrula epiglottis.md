@@ -41,3 +41,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus epiglottis L., 1753 (cd_nom 84835)
+- Astragalus epiglottis subsp. epiglottis L., 1753 (cd_nom 131909)
+- Biserrula epiglottis f. epiglottis (L.) Coulot, P.Rabaute & J.-M.Tison, 2014 (cd_nom 789042)
+- Biserrula epiglottis subsp. epiglottis (L.) Coulot, P.Rabaute & J.-M.Tison, 2014 (cd_nom 959785)
+- Glottis epiglottis (L.) Medik., 1787 (cd_nom 100367)
+- Tragacantha epiglottis (L.) Kuntze, 1891 (cd_nom 126971)

@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Calamaria durieui (Bory) Kuntze, 1891 (cd_nom 87324)
+- Isoetella durieui (Bory) Gennari, 1862 (cd_nom 103829)

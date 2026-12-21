@@ -25,3 +25,7 @@ auteurs:
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Protection** : nationale
 * **Intérêt patrimonial PACA** : TRES FORT
+
+## Synonymes
+- Saxifraga compacta Sternb., 1822 (cd_nom 121014)
+- Saxifraga diapensioides subsp. valdensis (DC.) Bonnier & Layens, 1894 (cd_nom 140622)

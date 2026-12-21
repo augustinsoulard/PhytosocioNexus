@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : S
 * **Liste rouge nationale** : LC
+
+## Synonymes
+- Rumex cantabricus Rech.f., 1960 (cd_nom 119464)

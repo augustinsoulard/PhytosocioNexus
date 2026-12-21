@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Stipa eriocaulis subsp. lutetiana H.Scholz, 1968 (cd_nom 141476)
+- Stipa pennata subsp. lutetiana (H.Scholz) Jauzein, 2013 (cd_nom 1037169)
+- Stipa pulcherrima subsp. gallica (Čelak.) V.Jirásek ex Dostál, 1951 (cd_nom 141487)

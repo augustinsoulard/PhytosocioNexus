@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Polygonum alpestre C.A.Mey., 1831 (cd_nom 114636)

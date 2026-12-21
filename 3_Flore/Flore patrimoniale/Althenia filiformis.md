@@ -37,3 +37,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Belvalia australis Delile, 1830 (cd_nom 85755)
+- Zannichellia vaginalis Delile ex Kunth, 1841 (cd_nom 1012412)

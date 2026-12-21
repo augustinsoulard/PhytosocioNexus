@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alkanna lutea Moris, 1845 (cd_nom 81286)
+- Alkanna lutea Moris, 1846 (cd_nom 1026376)
+- Onochiles lutea (A.DC.) Bubani, 1897 (cd_nom 110143)

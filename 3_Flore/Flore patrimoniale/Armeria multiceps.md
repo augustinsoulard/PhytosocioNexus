@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Armeria kochii Boiss., 1848 (cd_nom 952631)
+- Armeria multiceps subsp. meridionalis Arrigoni, 1970 (cd_nom 131671)
+- Armeria multiceps subsp. multiceps Wallr., 1844 (cd_nom 131672)
+- Statice pusilla (Loisel.) P.Fourn., 1937 (cd_nom 124923)

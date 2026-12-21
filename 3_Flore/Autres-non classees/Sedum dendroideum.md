@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Sedum dendroideum hort. (cd_nom 122152)
+- Sedum dendroideum subsp. dendroideum Moc. & Sessé ex DC., 1828 (cd_nom 612659)
+- Sedum dendroideum subsp. praealtum (A.DC.) R.T.Clausen, 1959 (cd_nom 154881)
+- Sedum praealtum A.DC., 1847 (cd_nom 122227)

@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Colchicum bertolonii Steven, 1829 (cd_nom 92129)
+- Colchicum bulbocodioides Brot., 1804 (cd_nom 92131)
+- Colchicum glossophyllum Heldr. ex Halácsy, 1904 (cd_nom 92140)
+- Colchicum latifolium Guss. (cd_nom 92145)
+- Colchicum parviflorum Biv. ex Parl., 1858 (cd_nom 92154)
+- Colchicum rhenium Heldr. ex Lakon, 1901 (cd_nom 92162)
+- Colchicum timidum Heldr. ex Lakon, 1901 (cd_nom 92163)
+- Colchicum valery Tineo ex Guss., 1844 (cd_nom 92165)

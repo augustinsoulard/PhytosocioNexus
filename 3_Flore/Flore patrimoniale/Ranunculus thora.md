@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ranunculus renifolius St.-Lag., 1889 (cd_nom 117198)
+- Ranunculus scutatus Waldst. & Kit., 1805 (cd_nom 117226)
+- Ranunculus squamosus Dulac, 1867 (cd_nom 117237)
+- Ranunculus thora proles dubius Rouy & Foucaud, 1893 (cd_nom 153850)
+- Thora venefica Fourr., 1868 (cd_nom 126420)

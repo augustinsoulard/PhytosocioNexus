@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Orobanche froelichii Rchb.f., 1862 (cd_nom 111544)
+- Orobanche petasites Borbás, 1885 (cd_nom 111626)
+- Orobanche tussilaginis Mutel, 1835 (cd_nom 111699)

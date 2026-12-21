@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Athamanta ramosissima Hoffmanns. & Link, 1824 (cd_nom 84980)
+- Athamanta turbith sensu Brot., 1827 (cd_nom 84984)
+- Hippaton tortuosum (L.) Raf., 1840 (cd_nom 102803)
+- Seseli flexuosum Orsini (cd_nom 123021)
+- Seseli littorale Willk., 1852 (cd_nom 123033)
+- Seseli massiliense Bubani, 1899 (cd_nom 123035)
+- Seseli pauciradiatum Schischk., 1950 (cd_nom 123041)
+- Seseli tortuosum subsp. ramosissimum (Hoffmanns. & Link) Alte, 1965 (cd_nom 141047)
+- Sium tortuosum (L.) Roth, 1788 (cd_nom 123979)

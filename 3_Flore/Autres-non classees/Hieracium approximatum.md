@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium celsicaule Jord. ex Boreau, 1857 (cd_nom 101788)
+- Hieracium maculatum subsp. approximatum (Jord.) Zahn, 1921 (cd_nom 135903)
+- Hieracium maculatum subsp. celsicaule (Jord. ex Boreau) Zahn, 1921 (cd_nom 135907)
+- Hieracium vulgatum subsp. approximatum (Jord.) Sudre, 1902 (cd_nom 136518)

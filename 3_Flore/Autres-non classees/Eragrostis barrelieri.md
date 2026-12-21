@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Eragrostis minor Pamp. (cd_nom 160673)
+- Eragrostis poaeoides auct. non P.Beauv., 1812 (cd_nom 160675)
+- Eragrostis poaeoides var. barrelieri (Daveau) Fiori, 1896 (cd_nom 146453)
+- Eragrostis vulgaris subsp. barrelieri (Daveau) R.C.V.Douin, 1934 (cd_nom 134188)
+- Poa eragrostis Desf., 1798 (cd_nom 161923)

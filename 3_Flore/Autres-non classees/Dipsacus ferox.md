@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Dipsacus bulgaricus Hayek, 1930 (cd_nom 95144)
+- Dipsacus fullonum subsp. ferox (Loisel.) Thell., 1912 (cd_nom 133913)
+- Dipsacus sylvestris subsp. ferox (Loisel.) Rouy, 1903 (cd_nom 133917)

@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Carex brizoides proles clavaudiana Rouy, 1912 (cd_nom 152907)
+- Carex ohmuelleriana auct. non Láng, 1843, sensu Coss. & Germ., 1845 (cd_nom 88733)
+- Carex pseudoarenaria Rchb., 1846 (cd_nom 619024)
+- Carex reichenbachii Bonnet, 1883 (cd_nom 88818)

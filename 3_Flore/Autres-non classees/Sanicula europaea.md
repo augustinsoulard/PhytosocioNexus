@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Astrantia diapensia Scop., 1771 (cd_nom 84930)
+- Caucalis capitata Stokes, 1812 (cd_nom 89381)
+- Caucalis sanicula Crantz, 1767 (cd_nom 89421)
+- Sanicula officinalis Clairv., 1811 (cd_nom 120773)
+- Sanicula officinarum Neck., 1868 (cd_nom 120774)
+- Sanicula officinarum Lam., 1779 (cd_nom 120775)
+- Sanicula sylvatica Salisb., 1796 (cd_nom 120776)
+- Sanicula uralensis Kleopow (cd_nom 120777)
+- Sanicula vulgaris W.D.J.Koch, 1837 (cd_nom 120778)

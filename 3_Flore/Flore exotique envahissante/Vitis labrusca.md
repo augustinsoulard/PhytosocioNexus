@@ -36,3 +36,7 @@ sources:
 * **Indigénat (TAXREF v18)** : Q
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Vitis blanda Raf., 1830 (cd_nom 129927)
+- Vitis ferruginea Raf., 1830 (cd_nom 129939)

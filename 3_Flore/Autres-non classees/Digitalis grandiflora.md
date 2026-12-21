@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Digitalis ambigua Murray, 1770 (cd_nom 94939)
+- Digitalis ambigua var. acutiloba Gren. & Godr., 1850 (cd_nom 146165)
+- Digitalis ambigua var. obtusiloba Gren. & Godr., 1850 (cd_nom 146166)
+- Digitalis flava Georgi, 1802 (cd_nom 94940)
+- Digitalis magniflora Mill., 1768 (cd_nom 94946)
+- Digitalis milleri G.Don, 1838 (cd_nom 94949)
+- Digitalis ochroleuca Jacq., 1773 (cd_nom 94954)
+- Digitalis orientalis Mill., 1768 (cd_nom 94955)

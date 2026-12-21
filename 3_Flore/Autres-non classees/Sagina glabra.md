@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Sagina repens (Zumagl.) Burnat ex Gremli, 1878 (cd_nom 119821)
+- Sagina repens (Zumagl.) Burnat, 1878 (cd_nom 119822)
+- Spergella repens Cadevall & Sallent, 1913 (cd_nom 124495)
+- Spergula glabra Willd., 1799 (cd_nom 124506)
+- Spergula puberula Cariot, 1865 (cd_nom 124524)
+- Spergula repens Zumagl., 1860 (cd_nom 124527)
+- Spergula saginoides All., 1785 (cd_nom 124529)

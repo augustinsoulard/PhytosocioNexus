@@ -23,3 +23,6 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Primula elatior subsp. intricata (Gren. & Godr.) Widmer, 1891 (cd_nom 139365)

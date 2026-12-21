@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Chaetocyperus setaceus (L.) Nees, 1834 (cd_nom 90387)
+- Cyperus setaceus (L.) Missbach & E.H.L.Krause, 1900 (cd_nom 94016)
+- Isolepis hookeriana Boeckeler, 1858 (cd_nom 103866)
+- Mariscus setaceus (L.) Moench, 1794 (cd_nom 107376)
+- Schoenoplectus setaceus (L.) Palla, 1907 (cd_nom 619761)
+- Scirpus clathratus Boreau (cd_nom 121700)
+- Scirpus setaceus L., 1753 (cd_nom 121785)

@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Faba bona Medik., 1787 (cd_nom 97914)
+- Faba communis Delarbre, 1800 (cd_nom 97915)
+- Faba major Desf., 1804 (cd_nom 97916)
+- Faba vulgaris Moench, 1794 (cd_nom 97921)
+- Orobus faba (L.) Brot., 1804 (cd_nom 111728)
+- Vicia esculenta Salisb., 1796 (cd_nom 129169)
+- Vicia vulgaris Gray, 1821 (cd_nom 129343)

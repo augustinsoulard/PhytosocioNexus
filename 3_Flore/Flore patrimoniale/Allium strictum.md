@@ -34,3 +34,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium halleri Crantz, 1766 (cd_nom 81399)
+- Allium lineare auct. non L., 1753 (cd_nom 81417)
+- Allium microcephalum Tausch, 1819 (cd_nom 81430)
+- Allium reticulatum J.Presl & C.Presl, 1819 (cd_nom 81493)
+- Allium schrenkii Regel, 1875 (cd_nom 81509)
+- Allium volhynicum Besser, 1817 (cd_nom 81548)
+- Porrum strictum (Schrad.) Rchb., 1830 (cd_nom 115200)

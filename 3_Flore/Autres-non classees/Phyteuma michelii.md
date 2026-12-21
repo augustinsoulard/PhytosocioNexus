@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Phyteuma michelii subsp. scorzonerifolium (Vill.) Arcang., 1882 (cd_nom 138758)
+- Phyteuma persicifolium Hoppe ex A.DC., 1830 (cd_nom 113395)
+- Phyteuma scorzonerifolium Vill., 1785 (cd_nom 113403)
+- Phyteuma scorzonerifolium Vill., 1787 (cd_nom 113404)
+- Phyteuma scorzonerifolium var. persicifolium (Hoppe ex A.DC.) Cariot & St.-Lag., 1889 (cd_nom 154495)
+- Rapunculus caesalpini Bubani, 1899 (cd_nom 117397)

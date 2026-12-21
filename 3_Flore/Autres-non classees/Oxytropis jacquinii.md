@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus jacquini (Bunge) A.W.Hill, 1926 (cd_nom 84854)
+- Astragalus montana L., 1763 (cd_nom 620084)
+- Astragalus montanus proles jacquini (Bunge) Rouy, 1899 (cd_nom 152799)
+- Astragalus montanus var. jacquini (Bunge) P.Fourn., 1936 (cd_nom 144036)
+- Oxytropis montana (L.) DC., 1802 (cd_nom 111989)
+- Oxytropis montana proles jacquini (Bunge) Rouy, 1899 (cd_nom 153585)
+- Oxytropis montana subsp. jacquini (Bunge) Nyman, 1878 (cd_nom 138517)
+- Phaca montana (L.) All., 1785 (cd_nom 112911)

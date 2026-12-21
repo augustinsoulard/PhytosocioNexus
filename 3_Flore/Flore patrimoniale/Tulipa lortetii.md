@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tulipa praecox proles lortetii (Jord.) Rouy, 1910 (cd_nom 154166)
+- Tulipa praecox subsp. lortetii (Jord.) K.Richt., 1890 (cd_nom 141999)
+- Tulipa praecox var. lortetii (Jord.) R.C.V.Douin, 1929 (cd_nom 152285)

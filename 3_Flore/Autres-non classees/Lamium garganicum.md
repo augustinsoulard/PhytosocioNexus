@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Lamium pallidum Salisb., 1796 (cd_nom 1036615)

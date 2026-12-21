@@ -38,3 +38,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Cotoneaster tomentosus var. delphinensis (Chatenier) P.Fourn., 1936 (cd_nom 145723)

@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Digitaria bangweolensis Pilg., 1915 (cd_nom 94970)
+- Digitaria decipiens Fig. & De Not., 1854 (cd_nom 94977)
+- Digitaria variabilis Fig. & De Not., 1854 (cd_nom 95001)
+- Panicum debile Desf., 1798 (cd_nom 112126)
+- Panicum reimarioides Andersson, 1864 (cd_nom 112232)
+- Panicum sanguinale var. debile (Desf.) Hook.f., 1896 (cd_nom 149199)
+- Paspalum debile (Desf.) Poir., 1804 (cd_nom 112480)

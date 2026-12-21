@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Rhododendron x halense Grembl., 1874 (cd_nom 117696)
+- Rhododendron x hirsutiforme Grembl., 1874 (cd_nom 117697)

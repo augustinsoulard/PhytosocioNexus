@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cracca pisiformis (L.) Opiz, 1852 (cd_nom 92765)
+- Ervilia pisiforme (L.) Schur, 1853 (cd_nom 97087)
+- Ervum pisiforme (L.) Peterm., 1838 (cd_nom 97114)
+- Vicia ochroleuca Gilib., 1782 (cd_nom 129258)
+- Vicilla pisiformis (L.) Schur, 1866 (cd_nom 129350)

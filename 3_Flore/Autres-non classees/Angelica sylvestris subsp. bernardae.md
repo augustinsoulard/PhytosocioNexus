@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Angelica alpina Schur, 1866 (cd_nom 82701)
+- Angelica elatior (Wahlenb.) Dalla Torre, 1899 (cd_nom 82713)
+- Angelica montana Brot., 1804 (cd_nom 82719)
+- Angelica montana St.-Lag., 1889 (cd_nom 82720)
+- Angelica sylvestris f. stenophylla Issler, 1965 (cd_nom 621544)
+- Angelica sylvestris subsp. montana (Brot.) Arcang., 1882 (cd_nom 131415)
+- Angelica sylvestris var. decurrens Fisch., 1842 (cd_nom 154281)
+- Angelica sylvestris var. elatior Wahlenb., 1814 (cd_nom 154282)
+- Imperatoria montana DC., 1815 (cd_nom 103576)

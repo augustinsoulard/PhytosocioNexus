@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Knautia x lamottei Szabó, 1934 (cd_nom 104569)
+- Knautia x sennenii Szabó, 1934 (cd_nom 104571)
+- Knautia x spectabilis Chass. & Szabó, 1934 (cd_nom 984006)

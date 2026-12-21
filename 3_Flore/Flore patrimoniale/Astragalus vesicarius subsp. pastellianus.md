@@ -34,3 +34,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus pastellianus Pollini, 1826 (cd_nom 84880)

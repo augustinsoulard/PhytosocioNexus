@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Quercus mixta Villalobos ex Colmeiro, 1888 (cd_nom 116834)
+- Quercus x bertrandii Albert & Reyn., 1902 (cd_nom 116802)

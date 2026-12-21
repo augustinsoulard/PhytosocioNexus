@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Balsamita audibertii Req., 1825 (cd_nom 85515)
+- Chrysanthemum audibertii (Req.) P.Fourn., 1939 (cd_nom 91020)

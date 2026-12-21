@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Esula dulcis (L.) Haw., 1812 (cd_nom 97365)
+- Euphorbia cordata Schrank, 1789 (cd_nom 97481)
+- Tithymalus dulcis (L.) Scop., 1771 (cd_nom 126733)

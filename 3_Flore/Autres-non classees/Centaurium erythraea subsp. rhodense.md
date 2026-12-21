@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurium erythraea var. sanguineum Gamisans, 1985 (cd_nom 145375)
+- Centaurium erythraea var. sanguineum (Mabille) Greuter, 1978 (cd_nom 1011375)
+- Centaurium majus subsp. rhodense (Boiss. & Reut.) Zeltner, 1970 (cd_nom 133035)
+- Erythraea rhodensis Boiss. & Reut., 1859 (cd_nom 97311)
+- Erythraea sanguinea Mabille, 1869 (cd_nom 97312)

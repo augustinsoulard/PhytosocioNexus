@@ -39,3 +39,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Alchemilla aggregata Buser, 1894 (cd_nom 81028)
+- Alchemilla alniformis S.E.Fröhner, 1992 (cd_nom 81030)
+- Alchemilla coriacea subsp. inconcinna (Buser) Murr, 1923 (cd_nom 131069)
+- Alchemilla coriacea subsp. straminea (Buser) Murr, 1923 (cd_nom 131070)
+- Alchemilla coriacea var. straminea (Buser) Schinz & R.Keller, 1900 (cd_nom 143164)
+- Alchemilla glaberrima var. aggregata (Buser) E.G.Camus, 1900 (cd_nom 143166)
+- Alchemilla inconcinna Buser, 1893 (cd_nom 81105)
+- Alchemilla kotulae Pawł., 1953 (cd_nom 81113)
+- Alchemilla straminea Buser, 1894 (cd_nom 81167)
+- Alchemilla vulgaris subsp. coriacea (Buser) E.G.Camus, 1900 (cd_nom 131102)
+- Alchemilla vulgaris subsp. inconcinna (Buser) Gams, 1923 (cd_nom 131111)
+- Alchemilla vulgaris subsp. straminea (Buser) O.Bolòs & Vigo, 1974 (cd_nom 131127)
+- Alchemilla vulgaris var. coriacea (Buser) Briq., 1899 (cd_nom 143194)
+- Alchemilla vulgaris var. inconcinna (Buser) Asch. & Graebn. ex Schinz & Thell., 1914 (cd_nom 143209)
+- Alchemilla vulgaris var. straminea (Buser) Schinz & Thell., 1914 (cd_nom 143216)

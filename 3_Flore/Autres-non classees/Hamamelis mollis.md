@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Hamamelis mollis Oliv. ex F.B. Forbes & Hemsl., 1887 (cd_nom 160080)

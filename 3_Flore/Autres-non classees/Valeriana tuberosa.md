@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Valeriana bulbosa Pall., 1771 (cd_nom 128386)
+- Valeriana monorrhiza Dufr., 1811 (cd_nom 128415)

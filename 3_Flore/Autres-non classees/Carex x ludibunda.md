@@ -18,3 +18,11 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carex paniculata subsp. ludibunda (J.Gay) K.Richt., 1890 (cd_nom 132784)
+- Carex schreberi subsp. ludibunda (J.Gay) Nyman, 1882 (cd_nom 132806)
+- Carex x axillaris Fr., 1839 (cd_nom 88968)
+- Carex x boenninghauseniana auct. non Weihe, 1825, sensu J.Lloyd, 1854 (cd_nom 88979)
+- Carex x canescentoides H.Lév., 1918 (cd_nom 88987)
+- Carex x silesiaca Figert, 1888 (cd_nom 89098)

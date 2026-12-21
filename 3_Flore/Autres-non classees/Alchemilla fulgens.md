@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla hybrida subsp. fulgens (Buser) O.Bolòs & Vigo, 1974 (cd_nom 131085)
+- Alchemilla splendens subsp. fulgens (Buser) Malag., 1975 (cd_nom 131095)
+- Alchemilla splendens var. fulgens (Buser) E.G.Camus, 1900 (cd_nom 143188)
+- Alchemilla splendens var. fulgens P.Fourn., 1936 (cd_nom 143189)

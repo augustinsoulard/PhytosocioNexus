@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chardinia cylindrica Desv., 1827 (cd_nom 90564)
+- Xeranthemum foetidum sensu P.Fourn., 1940 (cd_nom 130518)
+- Xeroloma foetidum Cass., 1829 (cd_nom 130527)

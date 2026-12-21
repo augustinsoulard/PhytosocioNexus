@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex aristata Clairv., 1811 (cd_nom 88354)
+- Caricinella microglochin (Wahlenb.) St.-Lag., 1889 (cd_nom 89140)
+- Uncinia europaea J.Gay, 1827 (cd_nom 128219)
+- Uncinia microglochin (Wahlenb.) Spreng., 1826 (cd_nom 128220)

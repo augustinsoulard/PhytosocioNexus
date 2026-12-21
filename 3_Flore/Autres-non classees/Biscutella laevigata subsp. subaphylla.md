@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Biscutella longifolia subsp. subaphylla (Mach.-Laur.) Á.Löve & D.Löve, 1974 (cd_nom 132160)
+- Biscutella varia subsp. subaphylla (Mach.-Laur.) Peniast., 1986 (cd_nom 132162)

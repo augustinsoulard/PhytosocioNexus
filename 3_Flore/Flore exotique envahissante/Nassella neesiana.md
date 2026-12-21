@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Alerte ; Pyrénées : Non envahissante ; Méd. Occ. : Alerte ; Méd. PACA : Alerte ; Massif Central : Alerte ; Alpine : Absente
 
 **Description** :
-- ** Port** : herbe vivace en touffes.
+- **Port** : herbe vivace en touffes.
 
 **Milieux** : **Milieux agricoles ; Milieux anthropiques ; Prairies, pelouses sèches et garrigues**
 
@@ -42,11 +42,11 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le stipe de Nees peut former des stations denses et évincer par exclusion compétitive la végétation indigène des prairies. Il réduit la richesse spécifique des plantes et des invertébrés indigènes, ainsi que le nombre d'invertébrés présents. L'invasion biologique par le stipe de Nees est favorisée lorsque le milieu a été perturbé (perturbation du sol, surpâturage, fauche à ras, etc.). De plus, le stipe de Nees participe à la réduction de l'humidité du sol dans les sites envahis.
+**Impacts écologiques** : **D'après la bibliographie:** Le stipe de Nees peut former des stations denses et évincer par exclusion compétitive la végétation indigène des prairies. Il réduit la richesse spécifique des plantes et des invertébrés indigènes, ainsi que le nombre d'invertébrés présents. L'invasion biologique par le stipe de Nees est favorisée lorsque le milieu a été perturbé (perturbation du sol, surpâturage, fauche à ras, etc.). De plus, le stipe de Nees participe à la réduction de l'humidité du sol dans les sites envahis.
 
 En Australie, le remplacement des graminées indigènes en C4 par des graminées exotiques en C3 (comme le stipe de Nees) cause un déclin du ruissellement et de l'écoulement des ruisseaux et augmente le drainage, ce qui contribue à la salinisation, l'acidification des sols et l'eutrophisation dans les bassins versants.
-**Impacts sanitaires** : **D'après la bibliographie : **Les graines du stipe de Nees ont des pointes tranchantes qui peuvent légèrement blesser les personnes.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le stipe de Nees est consommé par le bétail en hiver, lorsqu'il est à l'état végétatif, mais il n'est plus comestible lorsqu'il fleurit. Les graines du stipe de Nees ont des pointes tranchantes qui peuvent blesser le bétail (pouvant aller jusqu'à causer des abcès ou les rendre aveugles lorsque la pointe touche l’œil) et abîmer les peaux, toisons et laine. En Australie, ces impacts économiques (remplacement d'espèces plus appétentes pour le bétail, blessures du bétail, diminution de la qualité produite et augmentation des coûts de gestion), peuvent entraîner jusqu'à 50% de baisse de productivité en été.
+**Impacts sanitaires** : **D'après la bibliographie:** Les graines du stipe de Nees ont des pointes tranchantes qui peuvent légèrement blesser les personnes.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le stipe de Nees est consommé par le bétail en hiver, lorsqu'il est à l'état végétatif, mais il n'est plus comestible lorsqu'il fleurit. Les graines du stipe de Nees ont des pointes tranchantes qui peuvent blesser le bétail (pouvant aller jusqu'à causer des abcès ou les rendre aveugles lorsque la pointe touche l’œil) et abîmer les peaux, toisons et laine. En Australie, ces impacts économiques (remplacement d'espèces plus appétentes pour le bétail, blessures du bétail, diminution de la qualité produite et augmentation des coûts de gestion), peuvent entraîner jusqu'à 50% de baisse de productivité en été.
 
 **Gestion** :
 - **Prévention** : Il est possible de **prévenir la dispersion** du stipe de Nees dans des zones non envahies en nettoyant les machines, véhicules et équipements, et en contrôlant les mouvement du bétail des zones envahies aux zones dépourvues de la présence de l'espèce.
@@ -84,9 +84,9 @@ Le stipe de Nees produit beaucoup de graines, il faut donc impérativement **ré
 - **USDA, 2013**. Weed Risk Assessment for *Nassella neesiana* (Trin. & Rupr.) Barkworth (Poaceae) – Chilean needlegrass [en ligne]. United State Department of Agriculture. 20 p. Disponible sur : https://www.aphis.usda.gov/plant_health/plant_pest_info/weeds/downloads/wra/Nassella_neesiana_WRA.pdf (page consultée le 07/03/2018)
 - **Verloove F., 2005**. A synopsis of *Jarava* Ruiz & Pav. and *Nassella* E. Desv. (*Stipa* L. s.l.) (*Poaceae: Stipeae*) in southwestern Europe. *Candollea,* 60: 97-117.
 
-**Citation recommandée** : **CBNMed, 2021.** Nassella neesiana [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Nassella neesiana* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=109379)
 
@@ -108,3 +108,17 @@ Le stipe de Nees produit beaucoup de graines, il faut donc impérativement **ré
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Stipa contracta Phil., 1864 (cd_nom 125137)
+- Stipa eminens Nees, 1829 (cd_nom 125140)
+- Stipa fernandeziana Phil., 1873 (cd_nom 125144)
+- Stipa hispida Phil., 1896 (cd_nom 125148)
+- Stipa intricata Godr., 1853 (cd_nom 125153)
+- Stipa longiflora Steud., 1854 (cd_nom 125158)
+- Stipa manicata Desv., 1853 (cd_nom 125161)
+- Stipa neesiana Trin. & Rupr., 1842 (cd_nom 125166)
+- Stipa setigera var. glabrata Barkworth & Torres, 2001 (cd_nom 161808)
+- Stipa skottsbergii Pilg., 1914 (cd_nom 125182)
+- Stipa sublaevis Speg., 1901 (cd_nom 125186)
+- Stipa trachysperma Phil., 1864 (cd_nom 125193)

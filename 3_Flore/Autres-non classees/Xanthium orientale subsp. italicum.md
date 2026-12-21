@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Xanthium cavanillesii Schouw, 1849 (cd_nom 811164)
+- Xanthium echinatum subsp. italicum (Moretti) O.Bolòs & Vigo, 1987 (cd_nom 154831)
+- Xanthium echinatum var. italicum (Moretti) O.Bolòs & Vigo, 1988 (cd_nom 617142)
+- Xanthium italicum Moretti, 1822 (cd_nom 130481)
+- Xanthium macrocarpum subsp. italicum Bonnier & Layens, 1894 (cd_nom 142495)
+- Xanthium macrocarpum subsp. italicum (Moretti) Nyman, 1879 (cd_nom 142496)
+- Xanthium strumarium subsp. italicum (Moretti) D.Löve, 1976 (cd_nom 142497)

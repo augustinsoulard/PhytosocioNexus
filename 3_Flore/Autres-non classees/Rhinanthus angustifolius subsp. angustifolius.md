@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alectorolophus beyeri Behrendsen, 1903 (cd_nom 81205)
+- Alectorolophus chabertii Behrendsen, 1904 (cd_nom 81210)
+- Alectorolophus laricetorum Wilczek & Sterneck, 1913 (cd_nom 81222)
+- Rhinanthus ovifugus subsp. albanicus Soó, 1929 (cd_nom 139945)

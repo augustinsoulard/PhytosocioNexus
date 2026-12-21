@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Elaeodendron fortunei Turcz., 1863 (cd_nom 160040)
+- Euonymus hederaceus Champ. ex Benth., 1851 (cd_nom 1003557)
+- Euonymus radicans Siebold ex Miq. (cd_nom 159663)
+- Euonymus radicans var. acutus Rehder (cd_nom 154369)

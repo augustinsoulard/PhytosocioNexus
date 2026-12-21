@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Serapias cordigera subsp. olbia (Verg.) H.Sund., 1980 (cd_nom 140997)
+- Serapias olbia var. olbia Verg., 1908 (cd_nom 151534)
+- Serapias vomeracea var. olbia (Verg.) P. Fourn., 1935 (cd_nom 151536)
+- Serapias vomeracea var. olbia (Verg.) Schltr., 1926 (cd_nom 1053829)

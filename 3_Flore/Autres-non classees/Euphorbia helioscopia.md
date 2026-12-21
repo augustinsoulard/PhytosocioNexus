@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphorbia helioscopia proles helioscopioides sensu Rouy, 1910 (cd_nom 153150)
+- Euphorbia helioscopia subsp. helioscopioides auct. non (Loscos & J.Pardo) Nyman, 1881, sensu P.Fourn., 1936 (cd_nom 134390)
+- Euphorbion helioscopium (L.) St.-Lag., 1880 (cd_nom 772224)
+- Galarhoeus helioscopius (L.) Haw., 1812 (cd_nom 99239)
+- Tithymalus helioscopius (L.) Hill, 1768 (cd_nom 126741)

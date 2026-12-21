@@ -48,3 +48,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Verbena elongata Salisb., 1796 (cd_nom 128751)
+- Verbena quadrangularis Vell., 1829 (cd_nom 128756)
+- Verbena trichotoma Moench, 1802 (cd_nom 128764)

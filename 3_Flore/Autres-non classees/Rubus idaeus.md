@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Batidaea idaea (L.) Greene (cd_nom 811036)
+- Rubus komarovii Nakai, 1914 (cd_nom 811059)
+- Rubus melanolasius (Dieck. ex Focke) Kom., 1904 (cd_nom 811082)
+- Rubus sachalinensis H.Lév., 1909 (cd_nom 811083)
+- Rubus sericeus Gilib., 1782 (cd_nom 119333)
+- Rubus sibiricus (Kom.) Sinkova, 1973 (cd_nom 811103)
+- Rubus x euroasiaticus Sinkova, 1972 (cd_nom 811043)

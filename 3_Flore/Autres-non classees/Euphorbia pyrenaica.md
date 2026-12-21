@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Euphorbia chamaebuxus Bernard ex Gren. & Godr., 1846 (cd_nom 97476)
+- Euphorbia squamigera subsp. chamaebuxus (Bernard ex Gren. & Godr.) Malag., 1975 (cd_nom 134416)
+- Tithymalus pyrenaicus (Jord.) Bubani, 1897 (cd_nom 126767)

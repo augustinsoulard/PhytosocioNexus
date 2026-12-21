@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium viride subsp. intricatum (Arv.-Touv.) Zahn, 1921 (cd_nom 136506)

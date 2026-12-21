@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Glinus dictamnoides Burm.f., 1768 (cd_nom 100331)
+- Mollugo glinus A. Rich., 1847 (cd_nom 108733)
+- Mollugo lotoides (L.) Arcang., 1882 (cd_nom 1016061)
+- Mollugo lotoides (L.) C.B.Clarke, 1879 (cd_nom 1016062)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Angelica diversicolor Dulac, 1867 (cd_nom 82710)
+- Angelica ebulifolia Lapeyr., 1813 (cd_nom 82711)
+- Razulia alpina Raf., 1840 (cd_nom 117417)
+- Selinum razulii (Gouan) Link, 1821 (cd_nom 122393)

@@ -34,3 +34,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Genista aspalathoides var. salzmannii (DC.) Nyman, 1878 (cd_nom 154395)
+- Genista aspalathoides var. salzmannii (DC.) Asch. & Graebn., 1907 (cd_nom 154396)
+- Genista desoleana Vals., 1986 (cd_nom 99742)
+- Genista lobelii auct. non DC., 1805 (cd_nom 945211)
+- Genista lobelii proles salzmannii (DC.) Rouy, 1897 (cd_nom 153250)
+- Genista lobelii var. lobelioides Gamisans, 1973 (cd_nom 147363)
+- Genista salzmannii var. lobelioides (Gamisans) Gamisans, 1993 (cd_nom 147368)
+- Genista salzmannii var. salzmannii DC., 1825 (cd_nom 147369)

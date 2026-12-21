@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Lavandula approximata Gand., 1875 (cd_nom 105298)
+- Lavandula corsica Gand., 1875 (cd_nom 105300)
+- Lavandula debeauxii Gand., 1875 (cd_nom 105301)
+- Lavandula incana Salisb., 1796 (cd_nom 105309)
+- Lavandula olbiensis Gand., 1875 (cd_nom 105315)
+- Lavandula stoechas subsp. stoechas L., 1753 (cd_nom 137164)
+- Stoechas officinarum Mill., 1768 (cd_nom 125209)

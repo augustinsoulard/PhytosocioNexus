@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Anthemis carpatica auct. non Waldst. & Kit. ex Willd., 1803 (cd_nom 957688)
+- Anthemis cretica auct. non L., 1753, sensu Guin. & R.Vilm., 1982 (cd_nom 82836)
+- Anthemis cretica auct. non L., 1753, sensu R.Fern. (cd_nom 615069)
+- Anthemis montana subsp. columnae (Ten.) Arcang., 1882 (cd_nom 154697)
+- Anthemis montana var. columnae Ten., 1831 (cd_nom 154286)
+- Anthemis pyrethrum Gouan, 1764 (cd_nom 82875)

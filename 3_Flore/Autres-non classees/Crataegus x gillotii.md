@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- x Crataegomespilus gillotii Beck, 1914 (cd_nom 130219)

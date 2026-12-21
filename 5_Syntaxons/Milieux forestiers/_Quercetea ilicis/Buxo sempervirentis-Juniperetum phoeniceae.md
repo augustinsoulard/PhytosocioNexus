@@ -11,7 +11,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
-Syn. : Rosmarino - Lithospermetum subass. à Juniperus phoenicea et Stipa juncea Molin. 1934 ; Stipo - Juniperetum phoeniceae (Molin. 1934) O. Bolòs & Vigo 1984 ; Juniperetum oxycedro - phoeniceae Molin. 1958 phoeniceetosum Molin. 1958 ; Junipero phoeniceae - Quercetum ilicis Loisel 1976 nom. ined. et inval. (art. 1).
 
 
 **Description :** Végétation arbustive haute de 2-3 m, plutôt ouverte, formant un mattoral dominé par Juniperus phoenicea subsp. phoenicea accompagné parfois de Quercus ilex (arbustif), Amelanchier ovalis, Phillyrea latifolia ou Buxus sempervirens (Alpilles). Elle est composée uniquement d'une strate arbustive plus ou moins haute (parfois Quercus ilex peut dominer) et d'une strate herbacée qui héberge selon la couverture des arbustes un cortège variable d'espèces des Rosmarinetea officinalis.
@@ -56,3 +55,9 @@ Différentes associations phanérophytiques des parois calcaires ont été décr
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Buxo%20sempervirentis-Juniperetum%20phoeniceae.png)
+
+## Synonymes
+- Rosmarino - Lithospermetum subass. à Juniperus phoenicea et Stipa juncea Molin. 1934
+- Stipo - Juniperetum phoeniceae (Molin. 1934) O. Bolòs & Vigo 1984
+- Juniperetum oxycedro - phoeniceae Molin. 1958 phoeniceetosum Molin. 1958
+- Junipero phoeniceae - Quercetum ilicis Loisel 1976 nom. ined. et inval. (art. 1)

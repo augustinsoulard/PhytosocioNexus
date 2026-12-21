@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Geranium foetidum Moench, 1794 (cd_nom 100063)
+- Geranium graveolens Stokes, 1812 (cd_nom 100068)
+- Geranium palmatisectum Dulac, 1867 (cd_nom 100112)
+- Geranium rupertianum Beckh., 1893 (cd_nom 100147)
+- Robertiella robertiana (L.) Hanks, 1907 (cd_nom 117835)
+- Robertium vulgare Picard, 1837 (cd_nom 117839)

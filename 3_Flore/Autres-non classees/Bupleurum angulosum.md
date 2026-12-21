@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Bupleurum pyrenaeum Gouan, 1773 (cd_nom 87088)
+- Bupleurum pyrenaeum var. lancifolium Rouy & E.G.Camus, 1901 (cd_nom 144852)
+- Bupleurum pyrenaeum var. linearifolium Rouy & E.G.Camus, 1901 (cd_nom 144853)
+- Bupleurum pyrenaeum var. longifolium Rouy & E.G.Camus, 1901 (cd_nom 144854)
+- Bupleurum pyrenaicum Willd., 1802 (cd_nom 87089)
+- Tenoria pyrenaea (Gouan) Spreng., 1813 (cd_nom 125886)

@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Papillaria palustris (L.) Dulac, 1867 (cd_nom 112386)
+- Scheuchzeria asiatica Miq., 1857 (cd_nom 121499)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
+
+## Synonymes
+- Ranunculus auricomus subsp. envalirensis (Grau) Molero, J.Pujadas & Romo, 1988 (cd_nom 139654)
+- Ranunculus cebennensis Dunkel, 2018 (cd_nom 943997)

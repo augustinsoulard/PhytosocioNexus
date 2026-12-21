@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cuscuta corymbosa sensu H.J.Coste, 1903 (cd_nom 93616)
+- Cuscuta hassiaca Pfeiff., 1843 (cd_nom 93631)
+- Cuscuta racemosa var. chiliana Engelm., 1845 (cd_nom 145810)
+- Cuscutina suaveolens (Ser.) Pfeiff., 1846 (cd_nom 93659)
+- Engelmannia migrans Pfeiff., 1845 (cd_nom 96087)
+- Engelmannia suaveolens (Ser.) Pfeiff., 1845 (cd_nom 96088)
+- Grammica suaveolens (Ser.) Des Moul., 1854 (cd_nom 100568)

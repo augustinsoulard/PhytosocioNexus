@@ -21,3 +21,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : W
 * **Liste rouge nationale** : RE
+
+## Synonymes
+- Euphrasia odontites var. litoralis Fr., 1835 (cd_nom 162064)
+- Odontites litoralis (Fr.) Fr., 1845 (cd_nom 162062)
+- Odontites ruber subsp. litoralis (Fr.) Hartl, 1972 (cd_nom 162065)

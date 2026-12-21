@@ -46,3 +46,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Saponaria ocymifolia Salisb., 1796 (cd_nom 120822)
+- Saponaria ocymoides var. intermedia Rouy & Foucaud, 1896 (cd_nom 151187)
+- Saponaria viscosa Dulac, 1867 (cd_nom 120831)

@@ -22,3 +22,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : S
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
+
+## Synonymes
+- Scleranthus burnatii Briq., 1910 (cd_nom 121825)

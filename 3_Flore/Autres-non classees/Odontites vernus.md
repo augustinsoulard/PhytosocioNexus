@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Bartsia verna (Bellardi) Rchb.f., 1862 (cd_nom 85619)
+- Euphrasia rubra Bubani, 1897 (cd_nom 97803)
+- Euphrasia verna Bellardi, 1788 (cd_nom 97820)
+- Odontites ruber subsp. vernus (Bellardi) P. Fourn., 1937 (cd_nom 138131)
+- Odontites ruber subsp. vernus (Bellardi) Wettst., 1901 (cd_nom 138132)
+- Odontites serotinus subsp. vernus (Bellardi) Hayek, 1912 (cd_nom 138133)

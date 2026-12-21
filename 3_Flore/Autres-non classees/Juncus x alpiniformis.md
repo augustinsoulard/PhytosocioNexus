@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Juncus x buchenaui Dörfl., 1897 (cd_nom 104378)

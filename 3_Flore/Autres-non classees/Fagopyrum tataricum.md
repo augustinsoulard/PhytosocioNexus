@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Fagopyrum dentatum Moench, 1794 (cd_nom 97932)
+- Fagopyrum rotundatum Bab., 1841 (cd_nom 97937)
+- Helxine tatarica (L.) Kuntze, 1891 (cd_nom 101233)
+- Phegopyrum tataricum (L.) Peterm., 1841 (cd_nom 113089)
+- Polygonum tataricum L., 1753 (cd_nom 114884)

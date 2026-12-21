@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Cirsium compactum Lam., 1779 (cd_nom 91310)
+- Cirsium monspessulanum var. compactum Rouy, 1904 (cd_nom 145579)
+- Cirsium monspessulanum var. laxum Rouy, 1904 (cd_nom 145581)
+- Cirsium montanum Bubani, 1899 (cd_nom 91370)

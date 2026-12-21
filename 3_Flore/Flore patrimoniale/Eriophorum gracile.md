@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Eriophorum coreanum Palla, 1909 (cd_nom 96848)
+- Eriophorum gracile subsp. gracile Koch ex Roth, 1806 (cd_nom 762159)
+- Eriophorum gracile var. caurianum Fernald, 1905 (cd_nom 772645)
+- Eriophorum gracile var. gracile W.D.J.Koch ex Roth (cd_nom 772646)
+- Eriophorum pallidum Nees, 1834 (cd_nom 96855)
+- Eriophorum polystachion subsp. gracile (Koch ex Roth) Bonnier & Layens, 1894 (cd_nom 134228)
+- Eriophorum triquetrum Hoppe, 1800 (cd_nom 96860)
+- Scirpus ardea T.Koyama, 1958 (cd_nom 121683)

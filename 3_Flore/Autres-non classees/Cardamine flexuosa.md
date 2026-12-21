@@ -37,3 +37,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Cardamine drymeja Schur, 1866 (cd_nom 87913)
+- Cardamine duraniensis Revol ex Des Moul., 1855 (cd_nom 87914)
+- Cardamine hirsuta Besser (cd_nom 87929)
+- Cardamine hirsuta subsp. flexuosa (With.) Hook.f., 1870 (cd_nom 132555)
+- Cardamine hirsuta subsp. sylvatica (Link) Syme, 1863 (cd_nom 132557)
+- Cardamine hirsuta var. silvestris Fr., 1828 (cd_nom 145070)
+- Cardamine hirsuta var. sylvatica (Link) Coss. & Germ., 1845 (cd_nom 145071)
+- Cardamine inayatii O.E.Schulz, 1927 (cd_nom 87934)
+- Cardamine parviflora auct. non L., 1759, sensu Vill., 1788 (cd_nom 87959)
+- Cardamine scutata subsp. flexuosa (With.) H.Hara, 1952 (cd_nom 154756)
+- Cardamine sylvatica Link, 1803 (cd_nom 87976)
+- Ghinia sylvatica (Link) Bubani, 1901 (cd_nom 100248)

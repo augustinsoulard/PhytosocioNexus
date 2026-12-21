@@ -33,3 +33,7 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Oxalis humilis Thunb., 1800 (cd_nom 111893)
+- Oxalis variabilis Jacq., 1794 (cd_nom 111928)

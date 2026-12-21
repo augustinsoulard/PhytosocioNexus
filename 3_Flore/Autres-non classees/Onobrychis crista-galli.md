@@ -20,3 +20,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Hedysarum crista-galli (L.) Murray (cd_nom 100836)
+- Hedysarum crista-galli (L.) L., 1774 (cd_nom 614164)
+- Onobruchus crista-galli (L.) Medik., 1787 (cd_nom 110102)
+- Onobrychis ligulifera Pau, 1911 (cd_nom 110123)

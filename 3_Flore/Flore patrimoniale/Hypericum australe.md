@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hypericum dubium Mauri, 1820 (cd_nom 103269)
+- Hypericum humifusum subsp. australe (Ten.) Rouy, 1892 (cd_nom 136739)
+- Hypericum humifusum subsp. australe (Ten.) Rouy & Foucaud, 1896 (cd_nom 136740)
+- Hypericum humifusum var. australe (Ten.) Fiori, 1898 (cd_nom 147798)
+- Hypericum repens Poir., 1789 (cd_nom 1041794)

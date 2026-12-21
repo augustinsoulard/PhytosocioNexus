@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Asperula caerulea Bubani, 1899 (cd_nom 84298)
+- Asperula ciliata Moench, 1794 (cd_nom 84303)

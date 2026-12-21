@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Rumex californicus Rech.f., 1936 (cd_nom 119462)
+- Rumex lacustris Greene, 1895 (cd_nom 119518)
+- Rumex salicifolius subsp. triangulivalvis Danser, 1926 (cd_nom 140388)
+- Rumex salicifolius var. denticulatus Torr., 1859 (cd_nom 151028)
+- Rumex salicifolius var. montigenitus Jeps., 1925 (cd_nom 151029)
+- Rumex salicifolius var. triangulivalvis (Danser) Hickman, 1984 (cd_nom 151030)

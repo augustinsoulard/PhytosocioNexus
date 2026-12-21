@@ -38,3 +38,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Marsilea fabrei Dunal, 1836 (cd_nom 107404)
+- Marsilea pubescens Ten., 1815 (cd_nom 107406)

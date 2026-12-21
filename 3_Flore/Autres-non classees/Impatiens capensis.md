@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Balsamina capensis (Meerb.) DC., 1824 (cd_nom 85508)
+- Balsamina fulva Ser., 1849 (cd_nom 85509)
+- Impatiens biflora Walter, 1788 (cd_nom 103544)
+- Impatiens fulva Nutt., 1818 (cd_nom 103546)
+- Impatiens maculata Muhl., 1813 (cd_nom 103551)
+- Impatiens nortonii Rydb., 1910 (cd_nom 103554)

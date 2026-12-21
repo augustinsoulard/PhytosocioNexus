@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Ranunculus plantagineus All., 1785 (cd_nom 117171)
+- Ranunculus pyrenaeus subsp. orientalis (W.Huber) J.-M.Tison, 2010 (cd_nom 620405)
+- Ranunculus pyrenaeus subsp. plantagineus (All.) Rouy & Foucaud, 1893 (cd_nom 139787)

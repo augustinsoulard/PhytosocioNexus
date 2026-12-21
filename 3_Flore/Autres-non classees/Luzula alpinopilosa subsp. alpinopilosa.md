@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Juncus parviflorus Retz., 1795 (cd_nom 104292)
+- Juncus spadiceus All., 1785 (cd_nom 104326)
+- Luzula alpino-pilosa subsp. alpino-pilosa (Chaix) Breistr., 1947 (cd_nom 923552)
+- Luzula alpino-pilosa subsp. candollei (E. Mey.) Rothm., 1963 (cd_nom 923553)
+- Luzula alpinopilosa subsp. candollei (E.Mey.) Rothm., 1963 (cd_nom 137482)
+- Luzula pilosa var. candollei (E.Mey.) E.Mey., 1823 (cd_nom 148454)
+- Luzula spadicea (All.) DC., 1805 (cd_nom 106858)
+- Luzula spadicea subsp. candollei (E.Mey.) K.Richt., 1890 (cd_nom 137514)
+- Luzula spadicea var. candollei E.Mey., 1822 (cd_nom 148455)

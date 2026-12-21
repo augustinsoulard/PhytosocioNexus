@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Lobaria cuneifolia Haw., 1821 (cd_nom 106425)
+- Saxifraga cuneifolia Cav., 1795 (cd_nom 121029)
+- Saxifraga platyloba Mateo & M.B.Crespo, 1989 (cd_nom 121152)

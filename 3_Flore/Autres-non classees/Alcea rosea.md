@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alcea ficifolia L., 1753 (cd_nom 81020)
+- Althaea caribaea Sims, 1817 (cd_nom 81838)
+- Althaea chinensis Wall., 1831 (cd_nom 81839)
+- Althaea coromandeliana Cav., 1786 (cd_nom 81840)
+- Althaea ficifolia (L.) Cav., 1786 (cd_nom 81842)
+- Althaea rosea (L.) Cav., 1786 (cd_nom 81858)
+- Althaea sinensis Blanco, 1837 (cd_nom 81859)
+- Althaea sinensis Cav., 1786 (cd_nom 1015582)
+- Althaea x cultorum Bergmans (cd_nom 81864)
+- Malva florida Salisb., 1796 (cd_nom 107255)
+- Malva rosea (L.) E.H.L. Krause, 1902 (cd_nom 107308)

@@ -32,3 +32,9 @@ sources:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Arundinaria japonica Siebold & Zucc. ex Steud., 1854 (cd_nom 84139)
+- Bambusa metake S.Watson, 1889 (cd_nom 85521)
+- Sasa japonica (Siebold & Zucc. ex Steud.) Makino, 1912 (cd_nom 120877)
+- Yakadeya japonica (Siebold & Zucc. ex Steud.) Makino, 1929 (cd_nom 130574)

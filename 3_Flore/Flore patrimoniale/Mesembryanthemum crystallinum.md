@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Cryophytum crystallinum (L.) N.E.Br., 1926 (cd_nom 93452)
+- Gasoul crystallinum (L.) Rothm., 1941 (cd_nom 99657)
+- Mesembryanthemum glaciale Haw., 1819 (cd_nom 108396)

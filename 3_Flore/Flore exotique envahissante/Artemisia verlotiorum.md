@@ -43,13 +43,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J A S **O** **N** D
 
-**Impacts écologiques** : **Local : **En région PACA : L'espèce forme des peuplements denses surtout dans les milieux rudéraux, mais également dans les ripisylves où elle entre en compétition avec les communautés rivulaires (Durance, Bléone, etc.).
+**Impacts écologiques** : **Local:** En région PACA : L'espèce forme des peuplements denses surtout dans les milieux rudéraux, mais également dans les ripisylves où elle entre en compétition avec les communautés rivulaires (Durance, Bléone, etc.).
 
 En région Occitanie : *Artemisia verlotiorum* présente un fort impact sur la richesse spécifique des communautés envahies, et plus particulièrement sur la composition des forêts riveraines pionnières (Fried *et al.*, 2014).
 
-**D'après la bibliographie : **Elle peut former de grandes populations denses le long des cours d'eau.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Elle peut envahir rapidement les champs cultivés, les friches, les jachères et les milieux anthropiques où sont présentes des espèces rudérales.
+**D'après la bibliographie:** Elle peut former de grandes populations denses le long des cours d'eau.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Elle peut envahir rapidement les champs cultivés, les friches, les jachères et les milieux anthropiques où sont présentes des espèces rudérales.
 
 **Gestion** :
 - **Prévention** : Ne pas planter cette espèce. L'espèce se dispersant par rhizomes : éviter les mouvements de terres pouvant être contaminées par la plante.
@@ -66,14 +66,14 @@ En région Occitanie : *Artemisia verlotiorum* présente un fort impact sur la r
 - **Fried G., Laitung B., Pierre C., Chagué N., Panetta F. D., 2014.** Impact of invasive plants in Mediterranean habitats: disentangling the effects of characteristics of invaders and recipient communities. Biol. Invasions, 16(8): 1639-1658.
 - **GT IBMA, 2016.** *Artemisia verlotorium *[en ligne]. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France et Onema. Disponible sur : http://especes-exotiques-envahissantes.fr/espece/artemisia-verlotiorum/ (page consultée le 19/01/2018)
 - **Info Flora, 2012.** Armoise des frères Verlot *Artemisia verlotiorum* Lamotte (famille: Asteraceae, Composées). Info Flora, 2p.
-- **Jordan M.J., Lund B. & Jacobs ****W.A., 2002.** Effects of mowing, herbicide and fire on *Artemisia vulgaris, Lespedeza cuneata* and *Euphorbia cyparissias* at the Hempstead Plains grassland, Long Island, New York. Northeast Natural History Conference, New York State Museum, Albany, New York, April 2002.
+- **Jordan M.J., Lund B. & Jacobs W.A., 2002.** Effects of mowing, herbicide and fire on *Artemisia vulgaris, Lespedeza cuneata* and *Euphorbia cyparissias* at the Hempstead Plains grassland, Long Island, New York. Northeast Natural History Conference, New York State Museum, Albany, New York, April 2002.
 - **Lower Hudson (PRISM), 2021.** *Artemisia vulgaris* [en ligne]. Disponible sur : https://www.lhprism.org/species/artemisia-vulgaris (page consultée le 09/04/2021)
 - **Tison J., Jauzein P. & Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen. Naturalia publications (ed.). Turriers, 2078 p.
 - **Val'hor, 2020.** Code de conduite plantes envahissantes [en ligne]. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Artemisia verlotiorum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Artemisia verlotiorum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, PB, LF, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=84057)
 
@@ -95,3 +95,8 @@ En région Occitanie : *Artemisia verlotiorum* présente un fort impact sur la r
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Artemisia selengensis auct. non Turcz. ex Besser, 1834, sensu H.J.Coste, 1906 (cd_nom 84039)
+- Artemisia vestita Wall., 1831 (cd_nom 84058)
+- Artemisia vulgaris subsp. verlotiorum (Lamotte) Bonnier, 1922 (cd_nom 131740)

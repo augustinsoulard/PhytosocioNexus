@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cracca bertolonii Godr. & Gren., 1848 (cd_nom 92753)
+- Cracca pseudocracca (Bertol.) Alef., 1861 (cd_nom 92767)
+- Vicia ambigua Guss., 1828 (cd_nom 129103)
+- Vicia consentina Spreng., 1815 (cd_nom 129143)
+- Vicia littoralis Salzm., 1821 (cd_nom 129220)
+- Vicia pivonea Ser., 1825 (cd_nom 129276)
+- Vicia unguiculata subsp. pseudocracca (Bertol.) Bonnier & Layens, 1894 (cd_nom 142246)
+- Vicia varia subsp. ambigua (Guss.) Nyman, 1878 (cd_nom 142248)
+- Vicia villosa subsp. ambigua (Guss.) Kerguélen, 1987 (cd_nom 142250)
+- Vicia villosa subsp. pseudocracca (Bertol.) Rouy, 1899 (cd_nom 142255)
+- Vicia villosa var. ambigua (Guss.) Rouy, 1899 (cd_nom 152477)
+- Vicia villosa var. littoralis (Salzm.) Rouy, 1899 (cd_nom 152479)

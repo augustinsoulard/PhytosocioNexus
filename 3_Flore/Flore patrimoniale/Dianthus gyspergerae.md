@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Dianthus furcatus subsp. gyspergerae (Rouy) Burnat ex Briq., 1910 (cd_nom 133842)
+- Dianthus furcatus var. gyspergerae (Rouy) P.Fourn., 1936 (cd_nom 146136)

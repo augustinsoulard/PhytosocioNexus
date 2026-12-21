@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Taraxacum johannis-jansenii Soest (cd_nom 811128)

@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Liriodendron procerum Salisb., 1796 (cd_nom 106364)
+- Liriodendron tulipifera var. integrifolium G.Kirschn., 1864 (cd_nom 148258)
+- Liriodendron tulipifera var. pyramidale Lavallée, 1877 (cd_nom 148259)
+- Liriodendron tulipifera var. pyramidale Dippel, 1893 (cd_nom 1015226)
+- Tulipifera liriodendron Mill., 1768 (cd_nom 127972)

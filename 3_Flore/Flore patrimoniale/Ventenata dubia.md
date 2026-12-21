@@ -41,3 +41,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Avena dubia Leers, 1775 (cd_nom 85244)
+- Avena fertilis All., 1789 (cd_nom 85251)
+- Avena nervosa Lam., 1791 (cd_nom 85315)
+- Avena strigosa Vogler, 1776 (cd_nom 85379)
+- Avena tenuis Moench, 1794 (cd_nom 85384)
+- Avena triaristata Vill., 1779 (cd_nom 85388)
+- Avena triseta Clairv., 1811 (cd_nom 85390)
+- Festuca tenuis Raspail, 1825 (cd_nom 98575)
+- Gaudinia tenuis Trin., 1836 (cd_nom 99692)
+- Heteranthus bromoides Borkh., 1796 (cd_nom 101505)
+- Heteranthus tenuis Dumort., 1868 (cd_nom 101506)
+- Malya tenuis Opiz, 1852 (cd_nom 107341)
+- Trisetum tenue Roem. & Schult., 1817 (cd_nom 127682)
+- Ventenata avenacea Koeler, 1802 (cd_nom 128517)
+- Ventenata bromoides Koeler, 1802 (cd_nom 621004)
+- Ventenata triflora F.W. Schultz ex Nyman, 1882 (cd_nom 1012278)

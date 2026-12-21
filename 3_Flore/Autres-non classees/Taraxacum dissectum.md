@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Taraxacum zermattense Dahlst., 1907 (cd_nom 620889)

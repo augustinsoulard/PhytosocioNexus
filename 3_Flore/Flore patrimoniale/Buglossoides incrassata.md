@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 2
+
+## Synonymes
+- Buglossoides arvensis subsp. incrassata (Guss.) Kerguélen, 1987 (cd_nom 132325)
+- Lithospermum arvense subsp. incrassatum (Guss.) Bonnier & Layens, 1894 (cd_nom 137393)
+- Lithospermum incrassatum Guss., 1826 (cd_nom 106391)
+- Lithospermum incrassatum Guss. ex Ball, 1878 (cd_nom 137392)
+- Rhytispermum incrassatum (Guss.) Rchb.f., 1858 (cd_nom 117740)

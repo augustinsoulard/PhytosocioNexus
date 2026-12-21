@@ -40,3 +40,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Ranunculus nodiflorus subsp. lateriflorus (DC.) P.Fourn., 1936 (cd_nom 139756)
+- Ranunculus nodiflorus var. charbonelii Rouy & Foucaud (cd_nom 150493)

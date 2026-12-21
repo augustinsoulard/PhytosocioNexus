@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carduus acanthoides subsp. multiflorus (Gaudin) Nyman, 1879 (cd_nom 132580)
+- Carduus araneosus Sennen, 1926 (cd_nom 88071)
+- Carduus crispus subsp. multiflorus (Gaudin) Gremli, 1878 (cd_nom 132589)
+- Carduus crispus subsp. occidentalis Chass. & Arènes ex Arènes, 1949 (cd_nom 132590)
+- Carduus multiflorus Gaudin, 1829 (cd_nom 88162)
+- Carduus valentinus Boiss. & Reut., 1856 (cd_nom 88216)

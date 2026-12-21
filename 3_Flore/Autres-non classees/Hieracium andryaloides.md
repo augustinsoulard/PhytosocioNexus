@@ -32,3 +32,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium lanatum subsp. andryaloides (Vill.) Zahn, 1921 (cd_nom 135867)
+- Hieracium lanatum subsp. psilopogon (Arv.-Touv. & St.-Yves) Zahn, 1921 (cd_nom 135871)
+- Hieracium lanatum var. andryaloides (Vill.) P.Fourn., 1940 (cd_nom 147683)
+- Hieracium lansicum subsp. reboudianum (Arv.-Touv.) Zahn, 1921 (cd_nom 135874)
+- Hieracium psilopogon Arv.-Touv. & St.-Yves, 1908 (cd_nom 102425)
+- Hieracium reboudianum Arv.-Touv., 1888 (cd_nom 102452)
+- Hieracium tomentosum subsp. andryaloides (Vill.) Nägeli & Peter, 1889 (cd_nom 136434)
+- Hieracium tomentosum subsp. psilopogon (Arv.-Touv. & St.-Yves) Greuter, 2008 (cd_nom 967507)
+- Hieracium tomentosum subsp. ragusinoides (Arv.-Touv. & St.-Yves) Greuter, 2008 (cd_nom 967472)

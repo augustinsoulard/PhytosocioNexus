@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Juncetum maritimi Pignatti 1953. 
 
 Physionomie : Végétation herbacée vivace dense, homogène, parfois peu diversifiée marquée par la dominance de [[Juncus maritimus]]. 
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Camargue.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Puccinellio%20festuciformis-Juncetum%20maritimi.png)
+
+## Synonymes
+- Juncetum maritimi Pignatti 1953

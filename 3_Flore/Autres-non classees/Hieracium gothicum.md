@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium laevigatum subsp. gothicum (Fr.) Čelak., 1871 (cd_nom 135839)
+- Hieracium laevigatum subsp. gothicum Dahlst., 1894 (cd_nom 135840)

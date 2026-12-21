@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 2
+
+## Synonymes
+- Taraxacum duvigneaudii Soest, 1971 (cd_nom 125579)

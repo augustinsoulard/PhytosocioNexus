@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crepis parviflora Desf. ex Pers., 1807 (cd_nom 93102)

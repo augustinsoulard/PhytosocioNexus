@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum latifolium subsp. latifolium Mill., 1768 (cd_nom 131497)
+- Antirrhinum majus subsp. latifolium (Mill.) Bonnier & Layens, 1894 (cd_nom 131498)
+- Antirrhinum nicaeense Risso, 1844 (cd_nom 83064)

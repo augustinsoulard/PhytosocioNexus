@@ -38,3 +38,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Laurentia gasparrinii (Tineo) Strobl, 1883 (cd_nom 105288)
+- Laurentia michelii A.DC., 1839 (cd_nom 105289)
+- Lobelia gasparrinii Tineo, 1827 (cd_nom 620770)
+- Lobelia laurentia L., 1753 (cd_nom 106432)

@@ -35,3 +35,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Avena flavescens L., 1753 (cd_nom 85255)
+- Avena flavescens var. capillacea Gaudin, 1828 (cd_nom 144120)
+- Avena flavescens var. depauperata Mert. & W.D.J.Koch, 1823 (cd_nom 144121)
+- Avena flavescens var. hirsuta Pauquy, 1831 (cd_nom 144122)
+- Avena flavescens var. major Mert. & W.D.J.Koch, 1823 (cd_nom 144124)
+- Avena flavescens var. major Schrad., 1806 (cd_nom 144125)
+- Avena flavescens var. villosa Bluff & Fingerh., 1825 (cd_nom 144128)
+- Avena sikkimensis Hook.f., 1896 (cd_nom 85370)
+- Bromus bifidus Thunb., 1784 (cd_nom 86548)
+- Festuca flavescens (L.) Raspail, 1825 (cd_nom 98234)
+- Rebentischia flavescens (L.) Opiz, 1854 (cd_nom 117419)
+- Trisetaria flavescens (L.) Baumg., 1816 (cd_nom 127637)
+- Trisetum biaristatum Nakai, 1921 (cd_nom 127649)
+- Trisetum flavescens subsp. pratense Asch. & Graebn., 1899 (cd_nom 141950)
+- Trisetum pratense Pers., 1805 (cd_nom 127675)

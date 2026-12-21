@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea axillaris Willd., 1803 (cd_nom 89527)
+- Centaurea montana proles axillaris (Čelak.) Rouy, 1905 (cd_nom 152947)
+- Centaurea montana subsp. axillaris (Čelak.) Bonnier & Layens, 1894 (cd_nom 132936)
+- Centaurea montana subsp. axillaris Čelak., 1871 (cd_nom 132937)
+- Centaurea montana subsp. variegata (Lam.) Rouy, 1905 (cd_nom 132942)
+- Centaurea seusana Chaix, 1785 (cd_nom 89707)
+- Centaurea triumfetti subsp. axillaris (Čelak.) Dostál, 1931 (cd_nom 133016)
+- Centaurea triumfetti subsp. seusana (Chaix) Hayek (cd_nom 133019)
+- Centaurea triumfetti subsp. variegata (Lam.) Dostál, 1931 (cd_nom 133021)
+- Centaurea triumfetti var. seusana (Chaix) Gugler, 1914 (cd_nom 145363)
+- Centaurea variegata Lam., 1785 (cd_nom 89735)
+- Cyanus triumfetti subsp. axillaris (Čelak.) Štěpánek, 2004 (cd_nom 133579)
+- Jacea graminifolia Lam., 1779 (cd_nom 997274)

@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Callitropsis x leylandii (A.B.Jacks. & Dallim.) D.P.Little, 2006 (cd_nom 1040737)
+- Cupressus x leylandii A.B.Jacks. & Dallim., 1926 (cd_nom 621292)
+- x Cupressocyparis leylandii (A.B.Jacks. & Dallim.) Dallim., 1938 (cd_nom 130222)
+- x Cuprocyparis leylandii (A.B.Jacks. & Dallim.) Farjon, 2002 (cd_nom 611630)
+- x Neocupropsis leylandii (A.B.Jacks. & Dallim.) de Laub., 2009 (cd_nom 1040736)

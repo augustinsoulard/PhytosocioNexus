@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Cistus affinis Bertol., 1828 (cd_nom 91628)
+- Cistus collinus Salisb., 1796 (cd_nom 91642)
+- Cistus monspeliensis proles affinis (Bertol.) Rouy & Foucaud, 1895 (cd_nom 152990)
+- Cistus monspeliensis subsp. affinis (Bertol.) Sennen (cd_nom 133360)
+- Cistus monspeliensis var. affinis (Bertol.) P.Fourn., 1936 (cd_nom 145601)
+- Stephanocarpus monspeliensis (L.) Spach, 1836 (cd_nom 125108)

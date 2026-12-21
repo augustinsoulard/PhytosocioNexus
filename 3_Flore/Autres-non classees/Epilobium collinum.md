@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Epilobium carpetanum Willk., 1851 (cd_nom 96146)
+- Epilobium montanum proles carpetanum (Willk.) Rouy & E.G.Camus, 1901 (cd_nom 154615)
+- Epilobium montanum subsp. collinum (C.C.Gmel.) Schübl. & G.Martens, 1834 (cd_nom 134117)
+- Epilobium montanum var. collinum (C.C.Gmel.) Gren. & Godr., 1848 (cd_nom 619319)
+- Epilobium nutans Lej., 1824 (cd_nom 96217)
+- Epilobium perramosum Schur, 1866 (cd_nom 96234)
+- Epilobium ramosissimum Hegetschw., 1831 (cd_nom 96243)

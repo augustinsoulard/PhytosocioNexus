@@ -35,3 +35,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caprifolium germanicum Delarbre, 1800 (cd_nom 87826)
+- Caprifolium hortense Lam., 1779 (cd_nom 87828)
+- Caprifolium italicum Medik., 1799 (cd_nom 87830)
+- Caprifolium pallidum (Host) Schur, 1866 (cd_nom 87832)
+- Caprifolium perfoliatum Röhl., 1796 (cd_nom 87833)
+- Caprifolium rotundifolium Moench, 1794 (cd_nom 87838)
+- Caprifolium vulgare Medik., 1799 (cd_nom 87842)
+- Lonicera cariotii Gand., 1875 (cd_nom 106557)
+- Lonicera pallida Host, 1827 (cd_nom 106578)
+- Lonicera suavis Salisb., 1796 (cd_nom 106587)
+- Periclymenum italicum Mill., 1768 (cd_nom 112707)
+- Periclymenum perfoliatum Gray, 1821 (cd_nom 112708)

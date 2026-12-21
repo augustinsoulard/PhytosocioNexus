@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Chrysanthemum alpinum subsp. tomentosum (Loisel.) P.Fourn., 1939 (cd_nom 133264)
+- Chrysanthemum tomentosum Loisel., 1807 (cd_nom 91079)
+- Leucanthemopsis tomentosa (Loisel.) Marchi, 1980 (cd_nom 105767)
+- Leucanthemum tomentosum (Loisel.) Godr. & Gren., 1850 (cd_nom 105815)
+- Pyrethrum alpinum subsp. tomentosum (Loisel.) Rouy, 1903 (cd_nom 139527)
+- Pyrethrum tomentosum (Loisel.) DC., 1815 (cd_nom 116524)

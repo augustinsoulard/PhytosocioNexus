@@ -34,3 +34,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anurus linifolia C.Presl, 1837 (cd_nom 83103)
+- Lathyrus foliaceopetiolatus St.-Lag., 1880 (cd_nom 105192)
+- Lathyrus gramineus Gray, 1821 (cd_nom 105194)
+- Lathyrus gramineus A.Kern., 1863 (cd_nom 105195)
+- Lathyrus nissolia var. linearis Rouy, 1899 (cd_nom 148095)
+- Lathyrus phylloideus St.-Lag., 1889 (cd_nom 105243)
+- Nissolia uniflora Moench, 1794 (cd_nom 109660)

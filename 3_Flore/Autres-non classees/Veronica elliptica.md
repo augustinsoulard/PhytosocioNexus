@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hebe elliptica (G.Forst.) Pennell, 1921 (cd_nom 100758)
+- Hebe marginata Colenso, 1896 (cd_nom 100759)
+- Veronica decussata Sol. ex Aiton, 1789 (cd_nom 128845)

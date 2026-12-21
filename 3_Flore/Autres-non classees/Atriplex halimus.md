@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Atriplex halimoides Tineo, 1827 (cd_nom 85067)
+- Atriplex salsuginea Sennen & Pau, 1921 (cd_nom 85122)
+- Atriplex serrulata Pau, 1903 (cd_nom 85124)
+- Chenopodium halimus (L.) Thunb., 1794 (cd_nom 90735)
+- Schizotheca halimus (L.) Fourr., 1869 (cd_nom 121518)

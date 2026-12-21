@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Euphrasia x tirolensis Pugsley, 1936 (cd_nom 97851)

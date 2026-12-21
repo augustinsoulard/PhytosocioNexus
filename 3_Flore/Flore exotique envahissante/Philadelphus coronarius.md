@@ -49,3 +49,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Philadelphus acuminatus Lange, 1875 (cd_nom 113133)
+- Philadelphus nanus Mill., 1768 (cd_nom 113135)
+- Philadelphus pallidus Hayek ex C.K.Schneid., 1904 (cd_nom 113136)
+- Philadelphus pekinensis Rupr., 1857 (cd_nom 113137)
+- Philadelphus primuliflorus hort., 1871 (cd_nom 113138)
+- Philadelphus schrenkii Rupr., 1857 (cd_nom 113139)
+- Philadelphus tenuifolius Maxim., 1856 (cd_nom 113140)
+- Syringa suaveolens Moench, 1794 (cd_nom 125390)

@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Anacyclus bicolor Pers., 1807 (cd_nom 82302)
+- Anacyclus pallescens Guss., 1844 (cd_nom 82310)
+- Anacyclus purpurascens (Pers.) DC., 1815 (cd_nom 82314)
+- Anacyclus radiatus subsp. pallescens (Guss.) Arcang., 1882 (cd_nom 131325)
+- Anacyclus valentinus var. purpurascens Pers., 1807 (cd_nom 618754)
+- Chamaemelum radiatum (Loisel.) E.H.L.Krause, 1905 (cd_nom 90474)

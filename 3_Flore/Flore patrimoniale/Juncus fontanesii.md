@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Juncus articulatus subsp. fontanesii (J.Gay ex Laharpe) Bonnier & Layens, 1894 (cd_nom 136914)
+- Juncus striatus auct. non Schousb. ex E.Mey., 1822 (cd_nom 104336)
+- Verojuncus fontanesii (J.Gay ex Laharpe) Záv.Drábk. & Proćków, 2023 (cd_nom 1052303)

@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Eryngium amethystinum Comolli (cd_nom 97136)
+- Eryngium billardierei Marches. (cd_nom 97139)
+- Eryngium campestre subsp. contractum (Micheletti) Degen (cd_nom 134293)
+- Eryngium campestre var. littorale Rouy & E.G.Camus, 1901 (cd_nom 146527)
+- Eryngium campestre var. megacephalum Pouzolz ex Des Moul., 1858 (cd_nom 146528)
+- Eryngium latifolium Hoffmanns. & Link, 1824 (cd_nom 97143)
+- Eryngium officinale Garsault, 1764 (cd_nom 97146)
+- Eryngium trifidum L., 1756 (cd_nom 97150)
+- Eryngium virens Link, 1834 (cd_nom 97151)
+- Eryngium vulgare Lam., 1779 (cd_nom 97153)

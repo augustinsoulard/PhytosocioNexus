@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus discolor subsp. speciosus (P.J.Müll.) Berher, 1887 (cd_nom 140192)
+- Rubus discolor var. speciosus (P.J.Müll.) Cariot & St.-Lag., 1889 (cd_nom 150988)
+- Rubus hedycarpus Focke, 1877 (cd_nom 119125)
+- Rubus speciosus P.J.Müll., 1858 (cd_nom 119339)

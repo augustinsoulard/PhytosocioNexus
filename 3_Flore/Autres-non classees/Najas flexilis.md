@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Directive Habitats** : CDH4, CDH2
+
+## Synonymes
+- Caulinia flexilis Willd., 1801 (cd_nom 1050415)

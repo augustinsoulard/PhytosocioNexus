@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- x Anacamptorchis laniccae Braun-Blanq., 1921 (cd_nom 130168)

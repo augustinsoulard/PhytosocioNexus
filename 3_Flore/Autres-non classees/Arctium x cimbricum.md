@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Lappa x cimbrica E.H.L.Krause, 1890 (cd_nom 104990)

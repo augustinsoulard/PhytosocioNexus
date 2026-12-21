@@ -51,3 +51,14 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Anisophyllum serpens (Kunth) Klotzsch & Garcke, 1860 (cd_nom 82768)
+- Chamaesyce serpens (Kunth) Small, 1903 (cd_nom 90541)
+- Euphorbia flexicaulis Scheele, 1849 (cd_nom 97520)
+- Euphorbia herniarioides Nutt., 1835 (cd_nom 97539)
+- Euphorbia makinoi Hayata, 1911 (cd_nom 97572)
+- Euphorbia pileoides Millsp., 1900 (cd_nom 633578)
+- Euphorbia serpens var. radicans Engelm. ex Boiss., 1862 (cd_nom 811155)
+- Euphorbia serpillifolia auct. non Pers., 1806 (cd_nom 708140)
+- Euphorbia tenella Kunth, 1817 (cd_nom 766219)

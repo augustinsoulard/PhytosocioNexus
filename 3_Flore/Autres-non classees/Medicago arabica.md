@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Medica arabica (L.) Medik., 1787 (cd_nom 107524)
+- Medica maculata Bubani, 1899 (cd_nom 107542)
+- Medicago arabica var. longispina Rouy, 1899 (cd_nom 148524)
+- Medicago cordata Desr., 1792 (cd_nom 107593)
+- Medicago maculata Willd., 1802 (cd_nom 107652)
+- Medicago maculata Sibth., 1794 (cd_nom 619897)
+- Medicago maculata var. tetraphylla N.H.F.Desp., 1838 (cd_nom 148554)
+- Medicago polymorpha var. arabica L., 1753 (cd_nom 148578)
+- Medicago talyschensis Latsch., 1969 (cd_nom 107727)

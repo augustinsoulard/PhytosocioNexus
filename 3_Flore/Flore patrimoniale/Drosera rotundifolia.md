@@ -42,3 +42,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Drosera rotundifolia var. comosa Fernald, 1905 (cd_nom 772670)
+- Drosera rotundifolia var. corsica Briq., 1913 (cd_nom 146273)
+- Drosera rotundifolia var. rotundifolia L., 1753 (cd_nom 613510)
+- Drosera x belezeana E.G.Camus, 1891 (cd_nom 1006014)
+- Drosera x intermedioides H. Lév., 1917 (cd_nom 95444)
+- Rorella rotundifolia (L.) All., 1785 (cd_nom 117932)
+- Rossolis rotundifolia (L.) Moench, 1794 (cd_nom 118871)

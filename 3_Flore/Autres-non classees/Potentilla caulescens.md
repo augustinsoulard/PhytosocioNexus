@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Fragariastrum caulescens (L.) Schur, 1866 (cd_nom 98880)
+- Potentilla caulescens var. anadena Burnat & Briq., 1896 (cd_nom 150081)
+- Trichothalamus caulescens (L.) Spreng., 1818 (cd_nom 127199)

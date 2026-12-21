@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Jacobaea viscosa (L.) Moench, 1794 (cd_nom 104004)
+- Obaejaca viscosa (L.) Cass., 1825 (cd_nom 109774)
+- Senecio calvertii Boiss., 1856 (cd_nom 122566)
+- Senecio foetidus Bubani, 1899 (cd_nom 122606)
+- Senecio vulgaris subsp. viscosus (L.) Bonnier & Layens, 1894 (cd_nom 140993)
+- Seneciunculus viscosus (L.) Opiz, 1852 (cd_nom 122781)

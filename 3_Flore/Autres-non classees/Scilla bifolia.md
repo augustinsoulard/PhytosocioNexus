@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Adenoscilla bifolia (L.) Gren. & Godr., 1855 (cd_nom 80175)
+- Anthericum bifolium (L.) Scop., 1771 (cd_nom 82895)
+- Genlisa bifolia (L.) Raf., 1840 (cd_nom 99852)
+- Hyacinthus bifolius (L.) E.H.L. Krause, 1906 (cd_nom 103065)
+- Ornithogalum bifolium (L.) Neck., 1770 (cd_nom 111319)
+- Scilla carnea Sweet, 1830 (cd_nom 121610)
+- Scilla decidua Speta, 1976 (cd_nom 121613)
+- Scilla dubia K.Koch, 1846 (cd_nom 121614)
+- Scilla minor K.Koch, 1846 (cd_nom 121634)
+- Scilla nivalis Boiss., 1844 (cd_nom 121637)
+- Scilla resslii Speta, 1976 (cd_nom 121649)
+- Scilla secunda Janka, 1856 (cd_nom 121652)
+- Scilla uluensis Speta, 1976 (cd_nom 121662)
+- Scilla xanthandra K.Koch, 1846 (cd_nom 121669)
+- Stellaris bifolia (L.) Moench, 1794 (cd_nom 125054)

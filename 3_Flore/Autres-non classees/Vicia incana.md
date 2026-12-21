@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cracca gerardi Godr. & Gren., 1848 (cd_nom 92761)
+- Vicia candolleana Ten., 1838 (cd_nom 129135)
+- Vicia cracca proles grenieri Rouy, 1899 (cd_nom 154198)
+- Vicia cracca subsp. galloprovincialis (Poir.) Asch. & Graebn., 1909 (cd_nom 142190)
+- Vicia cracca subsp. gerardi (W.D.J.Koch) Briq., 1913 (cd_nom 142191)
+- Vicia cracca subsp. gerardi Bonnier & Layens, 1894 (cd_nom 142192)
+- Vicia cracca subsp. gerardi Gaudin (cd_nom 621015)
+- Vicia cracca subsp. incana (Burnat) Rouy, 1899 (cd_nom 142194)
+- Vicia cracca var. incana Burnat, 1896 (cd_nom 152439)
+- Vicia galloprovincialis Poir., 1817 (cd_nom 129175)
+- Vicia gerardi auct. non Jacq., 1775, sensu H.J.Coste, 1901 (cd_nom 129177)
+- Vicia incana Vill., 1786 (cd_nom 129197)

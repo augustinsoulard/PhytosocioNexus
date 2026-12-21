@@ -37,3 +37,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium baerianum Arv.-Touv., 1904 (cd_nom 101686)
+- Hieracium bifidum subsp. cardiobasis Zahn, 1906 (cd_nom 135440)
+- Hieracium bifidum subsp. laciniare Zahn, 1916 (cd_nom 135447)
+- Hieracium bifidum subsp. mollinense Zahn, 1916 (cd_nom 135451)
+- Hieracium bifidum subsp. sagittibasis Zahn, 1916 (cd_nom 135463)
+- Hieracium bifidum subsp. sinuosifrondiforme Zahn (cd_nom 135466)
+- Hieracium bifidum subsp. subcaesiiceps Zahn (cd_nom 135469)
+- Hieracium cardiobasis (Zahn) Üksip, 1960 (cd_nom 101781)
+- Hieracium cirritum subsp. biceps (Zahn) Zahn, 1921 (cd_nom 135542)
+- Hieracium cirritum subsp. pravum Zahn, 1921 (cd_nom 135545)
+- Hieracium cirritum subsp. pseudocirritum Touton & Zahn, 1903 (cd_nom 135546)
+- Hieracium gypsophilum Griseb., 1852 (cd_nom 102038)
+- Hieracium murorum subsp. gypsophilum (Griseb.) Zahn, 1921 (cd_nom 135977)
+- Hieracium pseudoprasinops Zahn, 1916 (cd_nom 102416)
+- Hieracium pseudoprasinops subsp. pseudoprasinops Zahn, 1916 (cd_nom 162587)

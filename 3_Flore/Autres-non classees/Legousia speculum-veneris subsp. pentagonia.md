@@ -22,3 +22,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Campanula pentagonia L., 1753 (cd_nom 87692)
+- Legousia pentagonia (L.) Druce, 1908 (cd_nom 105408)
+- Specularia pentagonia (L.) A.DC., 1830 (cd_nom 124488)
+- Specularia speculum subsp. pentagonia (L.) R.C.V.Douin, 1924 (cd_nom 154857)

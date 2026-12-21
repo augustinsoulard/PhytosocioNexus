@@ -39,3 +39,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Phalaris altissima Menezes, 1894 (cd_nom 112968)
+- Phalaris aquatica var. major Willk., 1893 (cd_nom 149322)
+- Phalaris arundinacea subsp. bulbosa Paunero, 1948 (cd_nom 138683)
+- Phalaris bulbosa auct. non L., 1755 (cd_nom 112982)
+- Phalaris bulbosa L., 1759 (cd_nom 112984)
+- Phalaris bulbosa var. alata (Trab.) Maire & Weiller, 1953 (cd_nom 154489)
+- Phalaris bulbosa var. hirtiglumis (Batt. & Trab.) Maire & Weiller, 1953 (cd_nom 154490)
+- Phalaris bulbosa var. nervosa Willk., 1861 (cd_nom 154491)
+- Phalaris commutata Roem. & Schult., 1817 (cd_nom 112993)
+- Phalaris nodosa L., 1774 (cd_nom 113012)
+- Phalaris tuberosa L., 1771 (cd_nom 113034)
+- Phalaris tuberosa var. alata Trab., 1895 (cd_nom 620120)
+- Phalaris tuberosa var. clausonis Maire & Trab., 1933 (cd_nom 149355)
+- Phalaris tuberosa var. hirtiglumis Batt. & Trab., 1885 (cd_nom 620119)
+- Phalaris tuberosa var. hirtiglumis Trab., 1895 (cd_nom 620121)

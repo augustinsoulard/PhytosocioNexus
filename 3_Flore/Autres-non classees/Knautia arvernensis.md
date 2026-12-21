@@ -34,3 +34,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Knautia arvensis subsp. angustata (Rouy) Bonnier, 1922 (cd_nom 136999)
+- Knautia arvernensis var. arvernensis (Briq.) Szabó, 1934 (cd_nom 718705)
+- Knautia arvernica Chass. & Szabó, 1934 (cd_nom 104565)
+- Knautia drymeia auct. non Heuff., 1856, sensu Guin. & R.Vilm., 1975 (cd_nom 104529)
+- Knautia drymeia subsp. arvernensis (Briq.) Szabó (cd_nom 811085)
+- Knautia lacaitae Szabó, 1934 (cd_nom 104538)
+- Knautia subcanescens var. arvernensis Briq., 1902 (cd_nom 147960)
+- Knautia sylvatica var. angustata Rouy (cd_nom 619788)
+- Trichera arvernensis (Briq.) Soják, 1980 (cd_nom 127134)

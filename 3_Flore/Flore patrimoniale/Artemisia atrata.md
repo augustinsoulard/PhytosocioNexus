@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Artemisia tanacetifolia All., 1785 (cd_nom 1018860)

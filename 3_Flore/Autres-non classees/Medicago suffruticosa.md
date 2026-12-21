@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 2
+
+## Synonymes
+- Medica suffruticosa (Ramond ex DC.) Bubani, 1899 (cd_nom 107557)
+- Medicago leiocarpa Benth., 1826 (cd_nom 107643)
+- Medicago paillecü Philippe, 1859 (cd_nom 107681)
+- Medicago suffruticosa subsp. leiocarpa (Benth.) Nyman, 1878 (cd_nom 137676)
+- Medicago suffruticosa subsp. leiocarpa (Benth.) Urb., 1873 (cd_nom 137677)
+- Medicago suffruticosa subsp. maroccana (Batt.) Maire, 1932 (cd_nom 137678)
+- Medicago suffruticosa subsp. suffruticosa Ramond ex DC., 1805 (cd_nom 137679)
+- Medicago suffruticosa var. benthamii Duby, 1828 (cd_nom 148605)
+- Medicago suffruticosa var. villosa Benth., 1826 (cd_nom 148606)
+- Medicago tomentosa Dulac, 1867 (cd_nom 107734)

@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Absinthium laxum Lam., 1779 (cd_nom 79669)
+- Absinthium mutellina (Vill.) Bluff & Fingerh., 1825 (cd_nom 79670)
+- Absinthium rupestre Clairv., 1811 (cd_nom 79672)
+- Artemisia gabriellae Braun-Blanq., 1945 (cd_nom 83970)
+- Artemisia glacialis var. umbelliformis (Lam.) Rouy, 1903 (cd_nom 143888)
+- Artemisia laxa Fritsch, 1893 (cd_nom 83998)
+- Artemisia laxiflora St.-Lag., 1889 (cd_nom 83999)
+- Artemisia mutellina Vill., 1779 (cd_nom 84007)
+- Artemisia oligantha Miégev., 1872 (cd_nom 84010)
+- Artemisia umbelliformis subsp. gabriellae (Braun-Blanq.) Vigo, 1983 (cd_nom 131738)
+- Artemisia umbelliformis subsp. umbelliformis Lam., 1783 (cd_nom 131739)
+- Artemisia x absinthoides H.Lév., 1915 (cd_nom 84062)
+- Artemisia x albertii Petitm., 1906 (cd_nom 84063)

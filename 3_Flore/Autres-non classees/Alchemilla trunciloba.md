@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla sinuata Buser, 1894 (cd_nom 81165)

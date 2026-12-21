@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Antirrhinum parviflorum Jacq., 1790 (cd_nom 83070)
+- Antirrhinum simplex Willd., 1800 (cd_nom 83081)
+- Linaria arvensis subsp. simplex (Willd.) Bonnier & Layens, 1894 (cd_nom 137327)
+- Linaria simplex Desf., 1804 (cd_nom 106219)

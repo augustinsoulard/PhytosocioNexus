@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Mnemion contemptum (Jord.) Fourr., 1868 (cd_nom 108666)
+- Viola arvensis subsp. megalantha Naumb., 1986 (cd_nom 142288)
+- Viola contempta Jord., 1852 (cd_nom 621429)
+- Viola provostii Boreau, 1857 (cd_nom 129653)

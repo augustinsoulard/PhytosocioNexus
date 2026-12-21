@@ -32,3 +32,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alopecias narbonense (Gouan) Steven, 1832 (cd_nom 81608)
+- Astragaloides alopecuros Moench, 1794 (cd_nom 84785)
+- Astragalus africanus Bunge, 1868 (cd_nom 618843)
+- Astragalus alopecuroides subsp. narbonensis (Gouan) Bonnier & Layens, 1894 (cd_nom 131901)
+- Astragalus marianorum Sennen, 1936 (cd_nom 84864)
+- Astragalus narbonensis Gouan, 1773 (cd_nom 84873)
+- Astragalus narbonensis subsp. africanus (Bunge) Ball, 1873 (cd_nom 131917)
+- Astragalus narbonensis subsp. atlanticus Ball, 1873 (cd_nom 131918)
+- Tragacantha narbonensis (Gouan) Kuntze, 1891 (cd_nom 126981)

@@ -21,3 +21,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus fuscus var. insectifolius (P.J.Müll. & Lefèvre) Boulay, 1900 (cd_nom 150992)

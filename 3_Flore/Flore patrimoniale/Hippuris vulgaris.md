@@ -38,3 +38,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Hippuris lanceolata Retz., 1783 (cd_nom 102866)
+- Hippuris maritima Haller f., 1793 (cd_nom 102867)
+- Hippuris polyphylla Raf., 1817 (cd_nom 102868)
+- Hippuris vulgaris subsp. pleiantha (Ces.) Arcang. (cd_nom 136649)
+- Hippuris vulgaris var. fluviatilis Coss. & Germ., 1861 (cd_nom 619606)
+- Hippuris vulgaris var. maritima (Haller f.) W.D.J.Koch, 1846 (cd_nom 147699)
+- Limnopeuce vulgaris (L.) Bubani, 1897 (cd_nom 106025)

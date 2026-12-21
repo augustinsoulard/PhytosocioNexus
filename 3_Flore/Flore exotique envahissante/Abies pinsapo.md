@@ -49,3 +49,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Abies hispanica Chambray, 1845 (cd_nom 79335)
+- Abies marocana Trab., 1906 (cd_nom 718871)
+- Abies pinsapo var. marocana (Trab.) Ceballos & Martín Bol., 1929 (cd_nom 718629)
+- Abies pinsapo var. pinsapo Boiss., 1838 (cd_nom 613444)
+- Abies pinsapo var. tazaotana (Côzar ex Villar) Pourtet, 1954 (cd_nom 1040820)
+- Abies tazaotana Côzar ex Villar, 1947 (cd_nom 1040819)

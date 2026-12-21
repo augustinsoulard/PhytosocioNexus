@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x tolosanum Timb.-Lagr., 1872 (cd_nom 128743)

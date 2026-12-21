@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ceratocephala leiocarpa Steven, 1848 (cd_nom 90181)
+- Ceratocephala orthoceras DC., 1817 (cd_nom 90182)
+- Ceratocephala platyceras Steven, 1848 (cd_nom 90184)
+- Ceratocephala reflexa Steven, 1848 (cd_nom 90185)
+- Ceratocephala spicata Moench, 1794 (cd_nom 90186)
+- Ceratocephala syriaca Steven, 1848 (cd_nom 90187)
+- Ceratocephala testiculata Roth, 1827 (cd_nom 90188)
+- Ceratocephalus falcatus (L.) Pers., 1805 (cd_nom 133165)
+- Ranunculus falcatus L., 1753 (cd_nom 117015)
+- Ranunculus testiculatus Crantz, 1767 (cd_nom 619085)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aloe succotrina All., 1773 (cd_nom 81600)
+- Aloe vera Mill., 1768 (cd_nom 81603)

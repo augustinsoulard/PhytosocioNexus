@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La symphorine à fruits blancs peut s'étendre rapidement grâce à ses drageons et entrer en compétition interspécifique avec la végétation indigène.
-**Impacts sanitaires** : **D'après la bibliographie : **Les fruits de la symphorine à fruits blancs sont toxiques pour l'homme si consommés en grande quantité.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Les fruits de la symphorine à fruits blancs sont consommés par les oiseaux. Les buissons formés peuvent constituer un abri pour la faune. Elle possède des propriétés médicinales.
+**Impacts écologiques** : **D'après la bibliographie:** La symphorine à fruits blancs peut s'étendre rapidement grâce à ses drageons et entrer en compétition interspécifique avec la végétation indigène.
+**Impacts sanitaires** : **D'après la bibliographie:** Les fruits de la symphorine à fruits blancs sont toxiques pour l'homme si consommés en grande quantité.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Les fruits de la symphorine à fruits blancs sont consommés par les oiseaux. Les buissons formés peuvent constituer un abri pour la faune. Elle possède des propriétés médicinales.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** la symphorine à fruits blancs en milieux naturels et semi-naturels (ne pas la rejeter dans la nature).
@@ -60,9 +60,9 @@ sources:
 - **CABI, 2019**. *Symphoricarpos albus *(common snowberry) [en ligne]. Centre for Agriculture and Biosciences. Disponible sur : https://www.cabi.org/isc/datasheet/52359 (page consultée le 27/03/2020)
 - **Möllerová J., 2005.** Notes on invasive and expansive trees and shrubs. *Journal of Forest Science,* 51: 19-23. **Tyrie C., 2006.** *Symphoricarpos albus*, snowberry [en ligne]. Invasive Alien Species in Northern Ireland. Disponible sur : http://www.habitas.org.uk/invasive/species.asp?item=4329 (page consultée le 27/03/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. ***Symphoricarpos albus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Symphoricarpos albus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=125324)
 
@@ -84,3 +84,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Lonicera alba (L.) Druce, 1914 (cd_nom 998295)
+- Lonicera racemosa (Michx.) Pers., 1805 (cd_nom 998297)
+- Symphoria alba Raf., 1836 (cd_nom 998294)
+- Symphoria racemosa (Michx.) Pursh, 1813 (cd_nom 998298)
+- Symphoricarpos humilis Borkh., 1803 (cd_nom 125325)
+- Symphoricarpos racemosus Michx., 1803 (cd_nom 998296)
+- Vaccinium album L., 1753 (cd_nom 128337)
+- Vitis-idaea alba (L.) Moench, 1794 (cd_nom 129944)

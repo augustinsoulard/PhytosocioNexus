@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Erodium longipes Bubani, 1901 (cd_nom 96914)

@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Robertsonia cuneifolia (L.) Haw., 1821 (cd_nom 117840)
+- Saxifraga cuneifolia subsp. cuneifolia L., 1759 (cd_nom 140615)

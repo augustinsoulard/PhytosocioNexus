@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ceratosanthus consolida (L.) Schur, 1866 (cd_nom 90229)
+- Consolida arvensis Opiz, 1852 (cd_nom 92261)
+- Consolida regalis Gray, 1822 (cd_nom 92270)
+- Consolida segetum Schur, 1853 (cd_nom 1056072)
+- Delphidium consolida (L.) Raf., 1830 (cd_nom 94563)
+- Delphinium diffusum Stokes, 1812 (cd_nom 94574)
+- Delphinium divaricatum Dulac, 1867 (cd_nom 94576)
+- Delphinium segetum Lam., 1779 (cd_nom 94601)
+- Delphinium versicolor Salisb., 1796 (cd_nom 94607)

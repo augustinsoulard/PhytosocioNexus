@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Asterocephalus rutifolius (Vahl) Sweet, 1827 (cd_nom 614949)
+- Pycnocomon rutifolium (Vahl) Hoffmanns. & Link, 1825 (cd_nom 116475)
+- Scabiosa baetica Boiss., 1838 (cd_nom 121322)
+- Scabiosa divaricata Lam., 1792 (cd_nom 999400)
+- Scabiosa rutifolia Vahl, 1791 (cd_nom 121395)
+- Scabiosa urceolata Desf., 1798 (cd_nom 999397)
+- Tereiphas rutifolia (Vahl) Raf., 1838 (cd_nom 125912)
+- Tereiphas urceolata (Desf.) Raf., 1838 (cd_nom 125913)

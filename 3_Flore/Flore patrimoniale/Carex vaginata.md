@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Carex curvirostra Hartm., 1832 (cd_nom 88451)
+- Carex mielichhoferi Sm., 1828 (cd_nom 88681)
+- Carex panicea subsp. vaginata (Tausch) Rouy, 1912 (cd_nom 132782)
+- Carex phaeostachya Sm., 1828 (cd_nom 88773)
+- Carex saltuensis L.H.Bailey, 1889 (cd_nom 88848)
+- Carex scotica Spreng., 1826 (cd_nom 88864)
+- Carex smithii Tausch, 1821 (cd_nom 88874)
+- Carex sparsiflora (Wahlenb.) Steud., 1840 (cd_nom 88880)
+- Carex sudetica Opiz, 1826 (cd_nom 88902)
+- Carex tetanica Rchb., 1830 (cd_nom 88914)

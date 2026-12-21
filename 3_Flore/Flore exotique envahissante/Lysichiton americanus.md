@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le lysichiton américain peut envahir des milieux humides naturels ou semi-naturels, former des populations denses et entrer en compétition avec les espèces indigènes (pour la lumière et l'occupation de l'espace). Cependant, l'établissement de cette espèce dans un nouveau site est lent et peut prendre plusieurs décennies.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le lysichiton américain n'a pas d'impacts sur les activités économiques en Europe, excepté le coût des opérations de gestion pour limiter sa prolifération ou son installation.
-**Aspects positifs** : **D'après la bibliographie : **Le lysichiton américain est une plante très appréciée pour l'ornement en Europe (avant d'être interdite de commercialisation en 2016). C'est également une plante médicinale. Elle est toxique consommée crue, mais peut être consommée cuite ou séchée.
+**Impacts écologiques** : **D'après la bibliographie:** Le lysichiton américain peut envahir des milieux humides naturels ou semi-naturels, former des populations denses et entrer en compétition avec les espèces indigènes (pour la lumière et l'occupation de l'espace). Cependant, l'établissement de cette espèce dans un nouveau site est lent et peut prendre plusieurs décennies.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le lysichiton américain n'a pas d'impacts sur les activités économiques en Europe, excepté le coût des opérations de gestion pour limiter sa prolifération ou son installation.
+**Aspects positifs** : **D'après la bibliographie:** Le lysichiton américain est une plante très appréciée pour l'ornement en Europe (avant d'être interdite de commercialisation en 2016). C'est également une plante médicinale. Elle est toxique consommée crue, mais peut être consommée cuite ou séchée.
 
 **Gestion** :
 - **Prévention** : Éviter d'acheter cette espèce pour l'ornement. De toute manière, le lysichiton américain est désormais inscrit sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -82,9 +82,9 @@ Le lysichiton américain peut également être contrôlé par **arrachage mécan
 - **Sussex Wildlife Trust., 2011.** American Skunk Cabbage (*Lysichiton americanus*). Sussex Wildlife Trust, 2 p.
 - **Val'hor, 2020. ***Lysichiton americanus* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020).
 
-**Citation recommandée** : **CBNMed, 2021.** Lysichiton americanus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Lysichiton americanus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=610602)
 

@@ -41,3 +41,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Anblatum tournefortii G.Don, 1838 (cd_nom 82364)
+- Clandestina penduliflora Lam., 1779 (cd_nom 91826)
+- Clandestina squamaria (L.) Le Grand, 1887 (cd_nom 91828)
+- Lathraea anblatum L., 1754 (cd_nom 105144)
+- Lathraea simplex Gray, 1821 (cd_nom 105147)
+- Squamaria orobanche Scop., 1771 (cd_nom 124732)

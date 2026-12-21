@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Geranium caeruleum Moench, 1794 (cd_nom 100035)
+- Geranium divaricatum auct. non Ehrh., 1792, sensu Loisel., 1828 (cd_nom 100054)

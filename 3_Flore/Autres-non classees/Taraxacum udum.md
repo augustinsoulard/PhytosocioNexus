@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Taraxacum crassiceps G.E.Haglund ex Soest, 1959 (cd_nom 125555)
+- Taraxacum divulsifolium Soest, 1964 (cd_nom 125576)
+- Taraxacum laeticolorifrons G.E.Haglund ex Soest, 1965 (cd_nom 125641)
+- Taraxacum neo-aellenii Soest, 1965 (cd_nom 125671)

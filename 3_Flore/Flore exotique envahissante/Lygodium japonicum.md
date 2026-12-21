@@ -21,7 +21,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Prévention ; Pyrénées : Prévention ; Méd. Occ. : Prévention ; Méd. PACA : Absente ; Massif Central : Prévention ; Alpine : Absente
 
 **Description** :
-- ** Port** : fougère grimpante rhizomateuse.
+- **Port** : fougère grimpante rhizomateuse.
 
 **Milieux** : **Berges et ripisylves ; Forêts et maquis ; Marais, tourbières, tufières ; Milieux anthropiques**
 **Type de reproduction / propagation** : La fougère grimpante du Japon se reproduit par spores qui sont dispersées par le vent ou par les activités humaines (véhicules, vêtements, coupes forestières). Elle présente un fort taux d'auto-fécondation, mais la fécondation croisée est également possible. Les spores peuvent rester viables 2 ans. La fougère grimpante du Japon peut également se multiplier par croissance des rhizomes.
@@ -30,10 +30,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** ***S*** ***O*** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La fougère grimpante du Japon peut former des stations denses, recouvrir les sols ou grimper sur des arbustes ou des arbres jusqu'à 30 m de hauteur. Elle entre en compétition avec les espèces indigènes pour la lumière et peut, par exclusion compétitive, les impacter. Ce changement de végétation peut entrainer le déplacement de la faune indigène. Elle menace notamment des espèces végétales patrimoniales (rares et menacées).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La fougère grimpante du Japon peut envahir des plantations de pins et des rizières. De plus, elle favorise la propagation des incendies vers la canopée et peut augmenter leur intensité.
-**Aspects positifs** : **D'après la bibliographie : **La fougère grimpante du Japon est utilisée comme plante médicinale, ornementale, comestible, insecticide, ou encore pour le tissage, la vannerie ou les pratiques religieuses.
+**Impacts écologiques** : **D'après la bibliographie:** La fougère grimpante du Japon peut former des stations denses, recouvrir les sols ou grimper sur des arbustes ou des arbres jusqu'à 30 m de hauteur. Elle entre en compétition avec les espèces indigènes pour la lumière et peut, par exclusion compétitive, les impacter. Ce changement de végétation peut entrainer le déplacement de la faune indigène. Elle menace notamment des espèces végétales patrimoniales (rares et menacées).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La fougère grimpante du Japon peut envahir des plantations de pins et des rizières. De plus, elle favorise la propagation des incendies vers la canopée et peut augmenter leur intensité.
+**Aspects positifs** : **D'après la bibliographie:** La fougère grimpante du Japon est utilisée comme plante médicinale, ornementale, comestible, insecticide, ou encore pour le tissage, la vannerie ou les pratiques religieuses.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** la fougère grimpante du Japon en milieux naturels et semi-naturels, et ne pas la rejeter dans la nature. Cette espèce est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêtés ministériels** du 14 février 2018 puis du 10 mars 2020 portant mise à jour de la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -64,8 +64,8 @@ La fougère grimpante du Japon est une espèce réglementée dans certains État
 - **Texas Invasive Species Institute, 2014**. Japanese climbing fern [en ligne]. Disponible sur : http://www.tsusinvasives.org/home/database/lygodium-japonicum (page consultée le 27/05/20)
 - **Val'hor, 2020**. *Lygodium japonicum *[en ligne]. Code de conduite plantes envahissantes. https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020).
 
-**Citation recommandée** : **CBNMed, 2021**. **Lygodium japonicum** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Lygodium japonicum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=20000589)

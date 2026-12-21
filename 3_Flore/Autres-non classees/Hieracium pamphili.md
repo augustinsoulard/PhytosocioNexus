@@ -31,3 +31,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium monnieri subsp. tephrobium Zahn, 1921 (cd_nom 135930)
+- Hieracium pamphili Arv.-Touv., 1888 (cd_nom 102304)
+- Hieracium villosiceps subsp. pamphili (Arv.-Touv.) Nägeli & Peter, 1886 (cd_nom 136489)
+- Hieracium villosum subsp. pamphili (Arv.-Touv.) Bonnier, 1924 (cd_nom 136497)

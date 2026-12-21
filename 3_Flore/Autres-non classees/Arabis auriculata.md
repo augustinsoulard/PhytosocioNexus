@@ -36,3 +36,23 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Abasicarpon patulum (Weinm.) Andrz. ex Rchb., 1828 (cd_nom 79316)
+- Arabis aspera All., 1789 (cd_nom 161152)
+- Arabis auriculata subsp. parvisiliquosa Morante & Uribe-Ech., 1984 (cd_nom 131532)
+- Arabis auriculata var. dasycarpa (Andrz.) Rouy & Foucaud, 1893 (cd_nom 143714)
+- Arabis auriculata var. puberula W.D.J.Koch, 1844 (cd_nom 143715)
+- Arabis cadmea Boiss., 1849 (cd_nom 83295)
+- Arabis dasycarpa Andrz., 1821 (cd_nom 83317)
+- Arabis malinvaldiana Rouy & Coincy, 1893 (cd_nom 83349)
+- Arabis patula (Ehrh.) Weinm., 1810 (cd_nom 83364)
+- Arabis provincialis Gand., 1880 (cd_nom 83379)
+- Arabis recta Vill., 1788 (cd_nom 83386)
+- Arabis rigida Wallr., 1840 (cd_nom 83391)
+- Arabis seringeana Gand., 1880 (cd_nom 83405)
+- Arabis sinaica Boiss., 1849 (cd_nom 83407)
+- Crucifera auriculata (Lam.) E.H.L.Krause, 1902 (cd_nom 93328)
+- Turrita auriculata (Lam.) Bubani, 1901 (cd_nom 127992)
+- Turritis auriculata (Lam.) Fourr., 1868 (cd_nom 128005)
+- Turritis patula Ehrh., 1792 (cd_nom 128022)

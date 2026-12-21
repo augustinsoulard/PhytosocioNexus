@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Taraxacum officinale subsp. leucospermum (Jord.) P.Fourn., 1940 (cd_nom 141528)

@@ -38,3 +38,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cyclamen clusii Lindl., 1827 (cd_nom 93696)
+- Cyclamen europaeum auct. non L., 1753 (cd_nom 93697)
+- Cyclamen litorale Lindl., 1840 (cd_nom 93703)
+- Cyclamen orbiculare Mill., 1768 (cd_nom 93706)
+- Cyclamen orbiculatum sensu Clairv., 1811 (cd_nom 93707)
+- Cyclamen purpurascens subsp. purpurascens Mill., 1768 (cd_nom 133581)
+- Cyclaminus europaeus sensu Scop., 1771 (cd_nom 93716)

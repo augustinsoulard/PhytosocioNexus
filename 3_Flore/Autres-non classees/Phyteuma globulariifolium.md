@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Phyteuma parviflorum Mutel, 1836 (cd_nom 935284)
+- Phyteuma pauciflorum L., 1753 (cd_nom 113393)

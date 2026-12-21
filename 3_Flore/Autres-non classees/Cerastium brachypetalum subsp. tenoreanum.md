@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Cerastium tenoreanum Ser., 1824 (cd_nom 90106)

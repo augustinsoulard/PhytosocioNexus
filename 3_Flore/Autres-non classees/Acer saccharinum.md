@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acer dasycarpum Ehrh., 1789 (cd_nom 79741)
+- Acer eriocarpum Michx., 1803 (cd_nom 79745)
+- Acer palliderubrum Weston, 1775 (cd_nom 79774)
+- Argentacer saccharinum (L.) Small, 1933 (cd_nom 83713)
+- Saccharodendron saccharinum (L.) Nieuwl., 1914 (cd_nom 1077698)
+- Sacchrosphendamnus saccharinus (L.) Nieuwl., 1914 (cd_nom 119775)

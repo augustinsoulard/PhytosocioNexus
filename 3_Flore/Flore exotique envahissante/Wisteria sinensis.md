@@ -49,3 +49,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Apios chinensis (Sims) Spreng., 1826 (cd_nom 83178)
+- Glycine sinensis Sims, 1819 (cd_nom 100423)
+- Phaseoloides floribundum Kuntze, 1891 (cd_nom 113061)
+- Wisteria consequana G.Don, 1830 (cd_nom 130115)

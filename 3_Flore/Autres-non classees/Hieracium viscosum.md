@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium ramosissimum subsp. viscosum (Arv.-Touv.) Rouy, 1905 (cd_nom 136312)
+- Hieracium viscosum subsp. lactucoides (Arv.-Touv.) Zahn, 1916 (cd_nom 136510)
+- Hieracium viscosum subsp. pseudoramosissimum Zahn (cd_nom 136513)
+- Hieracium viscosum subsp. viscosum Arv.-Touv., 1876 (cd_nom 162629)

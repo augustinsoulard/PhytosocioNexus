@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 6
+
+## Synonymes
+- Viscum abietis (Wiesb.) Fritsch, 1922 (cd_nom 129905)
+- Viscum album subsp. abietis Janch., 1942 (cd_nom 142439)
+- Viscum album var. abietis (Wiesb.) P.Fourn., 1935 (cd_nom 152605)
+- Viscum album var. abietis (Wiesb.) Rouy, 1910 (cd_nom 152606)
+- Viscum album var. abietis (Wiesb.) Rchb.f., 1903 (cd_nom 152607)
+- Viscum album var. austriacum (Wiesb.) Beck, 1892 (cd_nom 152608)
+- Viscum austriacum var. abietis Wiesb., 1884 (cd_nom 152613)
+- Viscum laxum subsp. abietis (Wiesb.) O.Schwarz, 1949 (cd_nom 142446)

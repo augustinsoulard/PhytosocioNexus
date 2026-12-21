@@ -20,3 +20,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
+
+## Synonymes
+- Agrostis ericetorum Préaub. & Bouvet, 1899 (cd_nom 80627)
+- Agrostis rubra subsp. ericetorum (Préaub. & Bouvet) Rouy, 1913 (cd_nom 154685)
+- Agrostis vulgaris var. ericetorum Le Gall, 1852 (cd_nom 143016)

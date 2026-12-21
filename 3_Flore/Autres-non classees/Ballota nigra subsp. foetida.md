@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Ballota alba L., 1755 (cd_nom 85494)
+- Ballota alba var. borealis (Schweigg.) Nyman, 1881 (cd_nom 1036829)
+- Ballota borealis Schweigg., 1812 (cd_nom 85495)
+- Ballota nigra subsp. meridionalis auct. non (Bég.) Bég., 1909 (cd_nom 132061)
+- Ballota nigra var. foetida Vis., 1847 (cd_nom 144228)
+- Ballota nigra var. meridionalis auct. non Bég., 1903 (cd_nom 144229)
+- Marrubium ballota E.H.L.Krause, 1903 (cd_nom 107380)

@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 7
+
+## Synonymes
+- Saxifraga ajugifolia auct. non L., 1755, sensu Lapeyr., 1801 (cd_nom 120968)
+- Saxifraga ajugifolia var. aitonis Haw., 1821 (cd_nom 154536)
+- Saxifraga ajugifolia var. fimbriata Ser., 1830 (cd_nom 154537)
+- Saxifraga ajugifolia var. mauberneana (H.J.Coste & Soulié) Engl. & Irmsch., 1916 (cd_nom 154538)
+- Saxifraga axillaris auct. non Kit., 1864, sensu Dulac, 1867 (cd_nom 120983)
+- Saxifraga chamaepityfolia Bubani, 1899 (cd_nom 121006)

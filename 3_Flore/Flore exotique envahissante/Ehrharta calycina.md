@@ -27,10 +27,10 @@ sources:
 **Type de reproduction / propagation** : L'ehrharte pérenne se reproduit principalement par graines qui sont disséminées par le vent, l'eau, les animaux ou les activités humaines (véhicules, machines agricoles, sols contaminés, etc.). La pollinisation est généralement croisée, mais l'auto-pollinisation est également possible. Elle produit de nombreuses graines (environ 75 000 graines/m²) qui ont un fort taux de germination. Elle peut aussi se reproduire de manière occasionnelle par fragmentation des rhizomes ou en s'enracinant aux nœuds.
 **Type(s) biologique** : Hémicryptophyte
 
-**Impacts écologiques** : **D'après la bibliographie : **L'ehrharte pérenne peut former des stations denses et évincer la végétation indigène, surtout dans des milieux perturbés, et réduire la diversité spécifique de la flore et la faune. Son potentiel d'invasion menace des espèces patrimoniales en Californie et en Australie. Les communautés arbustives peuvent être transformées en communautés herbacées suite à invasion biologique par cette espèce. Elle peut également changer les propriétés physiques et hydrologiques des sols et les cycles des nutriments, notamment en augmentant le taux d'accumulation de matière organique.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'ehrharte pérenne favorise (et est favorisée par) les incendies.
-**Aspects positifs** : **D'après la bibliographie : **L'ehrharte pérenne est parfois utilisée comme fourrage et pour la revégétalisation des sols.
+**Impacts écologiques** : **D'après la bibliographie:** L'ehrharte pérenne peut former des stations denses et évincer la végétation indigène, surtout dans des milieux perturbés, et réduire la diversité spécifique de la flore et la faune. Son potentiel d'invasion menace des espèces patrimoniales en Californie et en Australie. Les communautés arbustives peuvent être transformées en communautés herbacées suite à invasion biologique par cette espèce. Elle peut également changer les propriétés physiques et hydrologiques des sols et les cycles des nutriments, notamment en augmentant le taux d'accumulation de matière organique.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'ehrharte pérenne favorise (et est favorisée par) les incendies.
+**Aspects positifs** : **D'après la bibliographie:** L'ehrharte pérenne est parfois utilisée comme fourrage et pour la revégétalisation des sols.
 
 **Gestion** :
 - **Prévention** : La prévention et la détection précoce des nouvelles populations sont les stratégies les plus efficaces.
@@ -64,8 +64,8 @@ Le **champignon pathogène** *Tilletia ehrhartae* est actuellement étudié comm
 - **Roye C. L., 2004.** Plant Assessment Form *Ehrharta calycina *[en ligne]. California Invasive Plant Council. Disponible sur : https://www.cal-ipc.org/plants/paf/ehrharta-calycina-plant-assessment-form/ (page consulté le 24/04/20)
 - **Val'hor, 2020.** *Ehrharta calycina *[en ligne]. Code de conduite plantes envahissantes. Disponible  sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Ehrharta calycina [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur :http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Ehrharta calycina* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur :http://www.invmed.fr
 **Auteurs CBNMed** : MLB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=20000586)

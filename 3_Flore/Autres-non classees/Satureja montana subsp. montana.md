@@ -34,3 +34,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Satureja brevis Jord. & Fourr., 1866 (cd_nom 120889)
+- Satureja flexuosa Jord. & Fourr., 1866 (cd_nom 120896)
+- Satureja ovalifolia Huter, Porta & Rigo, 1907 (cd_nom 120911)
+- Satureja petraea Jord. & Fourr., 1866 (cd_nom 120913)
+- Satureja provincialis Jord. & Fourr., 1866 (cd_nom 120916)
+- Satureja pyrenaica Jord. & Fourr., 1868 (cd_nom 120917)
+- Satureja rigidula Jord. & Fourr., 1866 (cd_nom 120918)
+- Saturiastrum petraeum (Jord. & Fourr.) Fourr., 1869 (cd_nom 120927)

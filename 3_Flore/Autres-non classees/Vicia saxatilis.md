@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus ciliatus Guss., 1826 (cd_nom 105176)
+- Lathyrus saxatilis (Vent.) Vis., 1852 (cd_nom 105257)
+- Menkenia saxatilis (Vent.) Bubani, 1899 (cd_nom 108015)
+- Orobus saxatilis Vent., 1803 (cd_nom 111750)
+- Vicia tricuspidata Steven, 1856 (cd_nom 129330)

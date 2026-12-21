@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus cyprius Rech.f., 1949 (cd_nom 105183)

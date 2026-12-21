@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Valeriana alpina Bubani, 1899 (cd_nom 128379)
+- Valeriana amoena Salisb., 1796 (cd_nom 128380)
+- Valeriana bijuga Simonk., 1878 (cd_nom 128385)
+- Valeriana heterophylla Baumg., 1816 (cd_nom 128403)
+- Valeriana intermedia Vahl, 1805 (cd_nom 128407)
+- Valeriana montana subsp. tripteris (L.) Čelak., 1871 (cd_nom 142060)
+- Valeriana montana subsp. tripteris (L.) Bonnier & Layens, 1894 (cd_nom 142061)
+- Valeriana tripteris subsp. occidentalis E.Walther, 1949 (cd_nom 142075)
+- Valeriana tripteris var. hoppei Rchb. (cd_nom 152343)

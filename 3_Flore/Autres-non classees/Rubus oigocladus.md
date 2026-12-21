@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus lejeunei sensu Gren. & Godr., 1848 (cd_nom 620519)

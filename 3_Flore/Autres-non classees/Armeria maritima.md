@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Armeria vulgaris var. maritima (Mill.) T. Marsson, 1869 (cd_nom 521646)
+- Armeria vulgaris var. maritima (Mill.) Hartm., 1820 (cd_nom 1020995)
+- Armeria vulgaris var. maritima (Mill.) Mert. & W.D.J. Koch, 1826 (cd_nom 1020996)
+- Statice armeria subsp. maritima (Mill.) P.Fourn., 1937 (cd_nom 141421)
+- Statice maritima Mill., 1768 (cd_nom 124909)

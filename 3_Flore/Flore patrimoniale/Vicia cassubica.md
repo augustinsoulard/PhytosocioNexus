@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cracca cassubica (L.) Opiz, 1852 (cd_nom 92756)
+- Ervilia cassubica (L.) Schur, 1853 (cd_nom 97083)
+- Ervum cassubicum (L.) Peterm., 1838 (cd_nom 97094)
+- Vicia abbreviata C.A.Mey., 1831 (cd_nom 129096)
+- Vicia frutescens Gilib., 1782 (cd_nom 129174)
+- Vicia gerardi Jacq., 1775 (cd_nom 129178)
+- Vicia militans Crantz, 1769 (cd_nom 129236)
+- Vicia monosperma K.Koch, 1841 (cd_nom 129246)
+- Vicia multiflora Pollich, 1777 (cd_nom 129250)
+- Vicia rigida Herbich, 1836 (cd_nom 129294)
+- Vicilla cassubica (L.) Schur, 1866 (cd_nom 129348)

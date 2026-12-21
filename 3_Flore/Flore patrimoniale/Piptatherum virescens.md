@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Milium paradoxum var. virescens (Trin.) Fiori, 1907 (cd_nom 148736)
+- Milium scopolianum Soy.-Will., 1829 (cd_nom 108553)
+- Milium virescens (Trin.) Borbás, 1878 (cd_nom 108559)
+- Oryzopsis paradoxa subsp. virescens (Trin.) K.Richt., 1890 (cd_nom 138488)
+- Oryzopsis virescens (Trin.) Beck, 1890 (cd_nom 111800)
+- Piptatherum arisitense H.J.Coste, 1897 (cd_nom 113720)
+- Urachne virescens Trin., 1820 (cd_nom 128244)

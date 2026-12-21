@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orobus nissolia (L.) Döll, 1843 (cd_nom 111740)

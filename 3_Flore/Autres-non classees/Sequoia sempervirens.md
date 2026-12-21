@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Gigantabies taxifolia J.Nelson, 1866 (cd_nom 100251)
+- Schubertia sempervirens (D.Don) Spach, 1841 (cd_nom 121596)
+- Taxodium sempervirens D.Don, 1824 (cd_nom 614188)

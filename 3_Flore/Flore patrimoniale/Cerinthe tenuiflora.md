@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Cerinthe glabra proles tenuiflora (Bertol.) Rouy, 1908 (cd_nom 152970)
+- Cerinthe glabra subsp. tenuiflora (Bertol.) Domac, 1972 (cd_nom 133176)
+- Cerinthe glabra subsp. tenuiflora (Bertol.) Rouy, 1927 (cd_nom 133177)
+- Cerinthe glabra var. tenuifolia (Bertol.) P.Fourn., 1937 (cd_nom 145442)

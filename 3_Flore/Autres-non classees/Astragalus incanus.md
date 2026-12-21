@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Podochrea incana (L.) Fourr., 1868 (cd_nom 114460)
+- Proselias incanus (L.) Steven, 1832 (cd_nom 115973)
+- Tragacantha incana (L.) Kuntze, 1891 (cd_nom 126978)

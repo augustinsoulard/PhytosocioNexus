@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cytisus ardoinoi var. sauzeanus (Burnat & Briq.) P.Fourn., 1936 (cd_nom 145883)
+- Cytisus sauzeanus Burnat & Briq., 1894 (cd_nom 94163)
+- Genista ardoinoi proles sauzeana (Burnat & Briq.) Rouy, 1897 (cd_nom 153246)

@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Asperula allionii Baumg., 1816 (cd_nom 84293)
+- Hexaphylla allionii P.Caputo & Del Guacchio, 2020 (cd_nom 1076911)

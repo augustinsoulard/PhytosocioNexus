@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium pallidum (Bory) Link, 1841 (cd_nom 84427)
+- Dryopteris villarsii subsp. pallida (Bory) Heywood, 1964 (cd_nom 133988)
+- Nephrodium pallidum Bory, 1832 (cd_nom 109558)
+- Nephrodium rigidum subsp. pallidum (Bory) Arcang., 1882 (cd_nom 138059)
+- Polystichum pallidum (Bory) Tod., 1866 (cd_nom 115070)

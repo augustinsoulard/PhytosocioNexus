@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Anacamptis longicornu (Poir.) R.M.Bateman, Pridgeon & M.W.Chase, 1997 (cd_nom 82284)
+- Herorchis longicornu (Poir.) D.Tyteca & E.Klein, 2008 (cd_nom 718992)
+- Orchis longicornis Poir., 1798 (cd_nom 110906)
+- Orchis longicornu Poir., 1789 (cd_nom 110907)
+- Orchis morio subsp. longicornu (Poir.) R.C.V.Douin, 1931 (cd_nom 138403)

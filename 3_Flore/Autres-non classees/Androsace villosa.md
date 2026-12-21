@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Androsace articulata Schur, 1866 (cd_nom 82485)
+- Androsace koso-poljanskii Ovcz., 1952 (cd_nom 82508)
+- Androsace odoratissima Schreb., 1766 (cd_nom 82520)
+- Androsace olympica Boiss., 1844 (cd_nom 82521)
+- Androsace penicillata Schott, Nyman & Kotschy, 1854 (cd_nom 82525)
+- Androsace phrygia Gand., 1918 (cd_nom 82527)
+- Androsace villosa subsp. villosa L., 1753 (cd_nom 131382)
+- Aretia villosa (L.) Bubani, 1897 (cd_nom 83700)
+- Primula villosa auct. non Wulfen, 1778, sensu (L.) Lam., 1779 (cd_nom 115920)

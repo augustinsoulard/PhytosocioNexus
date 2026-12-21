@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Schizostylis coccinea Backh. & Harv. ex Hook., 1864 (cd_nom 121517)

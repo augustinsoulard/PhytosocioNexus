@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Echium biebersteinii (Lacaita) Dobrocz., 1981 (cd_nom 95744)
+- Echium italicum var. biebersteinii Lacaita, 1919 (cd_nom 146316)

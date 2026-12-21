@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Bromus sabulosus Guss., 1827 (cd_nom 86743)
+- Bromus sardous Spreng., 1827 (cd_nom 86744)
+- Bromus stipoides L., 1771 (cd_nom 86764)
+- Cutandia incrassata Benth. ex Trab., 1895 (cd_nom 93661)
+- Festuca incrassata Salzm. ex Loisel., 1828 (cd_nom 98297)
+- Festuca stipoides (L.) Desf., 1798 (cd_nom 98556)
+- Loretia incrassata auct. non (Lam.) Duval-Jouve, 1880 (cd_nom 106617)
+- Vulpia incrassata (Salzm. ex Loisel.) Parl., 1841 (cd_nom 130013)
+- Vulpia incrassata Steud., 1840 (cd_nom 130014)
+- Vulpia stipoides (L.) Dumort., 1824 (cd_nom 130041)
+- Vulpiella incrassata (Salzm. ex Loisel.) Burollet, 1927 (cd_nom 130048)
+- Vulpiella tenuis auct. non (Tineo) Kerguélen, 1977 (cd_nom 130052)

@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Adonis anomala Wallr., 1822 (cd_nom 80213)
+- Adonis caudata Steven, 1848 (cd_nom 80219)
+- Adonis citrina auct. non Hoffm., 1800, sensu DC., 1817 (cd_nom 161196)
+- Adonis flammea f. flammea Jacq., 1776 (cd_nom 613768)
+- Adonis flammea f. straminea (Beck) Riedl, 1963 (cd_nom 613769)
+- Adonis flammea proles involucrata S.Pons ex Rouy & Foucaud, 1893 (cd_nom 152651)
+- Adonis flammea subsp. flammea Jacq., 1776 (cd_nom 618667)
+- Adonis flammea subsp. polypetala (Lange) C.H.Steinb., 1974 (cd_nom 130852)
+- Adonis flammea var. anomala (Wallr.) Beck, 1890 (cd_nom 1078531)
+- Adonis flammea var. citrina sensu Bonnier, 1912 (cd_nom 161197)
+- Adonis flammea var. pallida Gren., 1847 (cd_nom 142596)
+- Adonis flammea var. pallida W.D.J.Koch., 1835 (cd_nom 1078530)
+- Adonis flammea var. polypetala Lange, 1865 (cd_nom 162030)
+- Adonis flammea var. straminea Beck, 1890 (cd_nom 932359)

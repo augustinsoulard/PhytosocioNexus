@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Atropa physalodes L., 1753 (cd_nom 85155)
+- Atropa physaloides L., 1767 (cd_nom 716867)
+- Calydermos erosus Ruiz & Pav., 1799 (cd_nom 87550)
+- Physalis daturifolia Lam., 1786 (cd_nom 113323)
+- Physalis peruviana Mill., 1768 (cd_nom 113330)
+- Physalis spectabilis Salisb., 1796 (cd_nom 113331)

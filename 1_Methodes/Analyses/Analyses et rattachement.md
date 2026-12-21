@@ -15,7 +15,7 @@ Ainsi, nous disposons de **plusieurs outils pour effectuer des rattachements phy
 - HABREF avec le PVF2
 - Clefs d'identification des syntaxons
 - Les méthodes statistiques multivariées avec des classifications (ex CAH) et des ordinations (ex AFC)
-- [[index|PhytosocioNexus]]
+- [[home|PhytosocioNexus]]
 
 D'anciennes méthodes de tri de tableaux (diagonalisation) existent, mais ces méthodes sont trop subjectives et doivent être évitées pour faire des rapprochements entre relevés.
 

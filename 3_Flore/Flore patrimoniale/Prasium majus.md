@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Prasium creticum Rchb. ex Gand., 1916 (cd_nom 115799)
+- Prasium majus subsp. neglectum Bég. & Vacc., 1913 (cd_nom 139351)
+- Prasium majus var. creticum Rchb. ex Nyman, 1881 (cd_nom 1036936)
+- Prasium majus var. minus (L.) Nyman, 1881 (cd_nom 1036937)
+- Prasium minus L., 1753 (cd_nom 115802)
+- Stachys major (L.) Bartolucci & Peruzzi, 2014 (cd_nom 1036935)

@@ -15,3 +15,7 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Hylocomium schreberii (Willd. ex Brid.) De Not. (cd_nom 6102)
+- Hypnum schreberi Willd. ex Brid., 1801 (cd_nom 6103)

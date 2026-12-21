@@ -41,3 +41,10 @@ Floraison : mai-août
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asclepias nigra L., 1753 (cd_nom 84246)
+- Cynanchum nigrum (L.) Pers., 1805 (cd_nom 975212)
+- Vincetoxicum atrum Jord. & Fourr., 1866 (cd_nom 129473)
+- Vincetoxicum melanthum Jord. & Fourr., 1866 (cd_nom 129480)
+- Vincetoxicum nigrum var. atrum (Jord. & Fourr.) Rouy, 1908 (cd_nom 152481)

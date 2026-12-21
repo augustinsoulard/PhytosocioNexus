@@ -35,3 +35,6 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Caulinia indica Willd., 1801 (cd_nom 1050495)

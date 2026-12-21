@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Solenotus baionensis (Loisel.) Steven, 1832 (cd_nom 614981)
+- Solenotus bayonnensis (Loisel.) Steven, 1832 (cd_nom 124152)
+- Tragacantha baionensis (Loisel.) Kuntze, 1891 (cd_nom 126968)

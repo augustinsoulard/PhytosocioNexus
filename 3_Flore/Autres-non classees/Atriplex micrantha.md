@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Atriplex heterosperma Bunge, 1852 (cd_nom 85073)
+- Atriplex hortensis subsp. heterosperma (Bunge) Meijden, 1968 (cd_nom 131945)

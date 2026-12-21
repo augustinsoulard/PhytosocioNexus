@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium epimedium subsp. crepididens Zahn, 1916 (cd_nom 135645)
+- Hieracium intybellifolium Arv.-Touv. ex Briq., 1897 (cd_nom 102080)
+- Hieracium juraniforme subsp. juranigenum Zahn, 1906 (cd_nom 135785)

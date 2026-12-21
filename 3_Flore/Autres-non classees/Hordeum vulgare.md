@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Frumentum hordeum E.H.L.Krause, 1898 (cd_nom 98991)
+- Frumentum sativum E.H.L.Krause, 1898 (cd_nom 98996)
+- Hordeum sativum subsp. vulgare (L.) K.Richt., 1890 (cd_nom 136678)
+- Triticum vulgare (L.) Salisb., 1796 (cd_nom 127837)

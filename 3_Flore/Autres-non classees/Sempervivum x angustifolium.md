@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Sempervivum x flahaultii Gaut., 1898 (cd_nom 620665)
+- Sempervivum x heerianum Brügger, 1880 (cd_nom 122512)

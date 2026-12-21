@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Y
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Iris lutescens subsp. subbiflora (Brot.) D.A.Webb & Chater, 1978 (cd_nom 160434)

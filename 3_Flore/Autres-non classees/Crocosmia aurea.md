@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Tritonia aurea Pappe ex Hook., 1847 (cd_nom 159965)

@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum asarifolium Salisb., 1796 (cd_nom 83020)
+- Antirrhinum asarina L., 1753 (cd_nom 83021)
+- Asarina lobelii Quer, 1762 (cd_nom 84228)
+- Orontium asarina (L.) Pers., 1806 (cd_nom 111766)

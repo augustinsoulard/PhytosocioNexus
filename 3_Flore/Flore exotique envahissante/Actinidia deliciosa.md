@@ -47,3 +47,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Actinidia chinensis auct. non Planch., 1847 (cd_nom 80139)
+- Actinidia chinensis var. deliciosa (A.Chev.) A.Chev., 1941 (cd_nom 142580)
+- Actinidia latifolia var. deliciosa A.Chev., 1940 (cd_nom 154235)

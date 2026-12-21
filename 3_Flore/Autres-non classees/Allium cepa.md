@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Allium ascalonicum auct. non L., 1759 p.p. (cd_nom 81320)
+- Allium cepaeiforme G.Don, 1827 (cd_nom 81340)
+- Allium esculentum Salisb., 1796 (cd_nom 81370)
+- Allium salota Dostál, 1984 (cd_nom 81503)
+- Cepa alba P.Renault, 1804 (cd_nom 89903)
+- Cepa pallens P.Renault, 1804 (cd_nom 89909)
+- Cepa rubra P.Renault, 1804 (cd_nom 89911)
+- Kepa esculenta Raf., 1837 (cd_nom 104472)
+- Porrum cepa (L.) Rchb., 1830 (cd_nom 115189)

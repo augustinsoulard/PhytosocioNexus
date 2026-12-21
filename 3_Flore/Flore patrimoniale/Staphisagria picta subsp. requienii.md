@@ -41,3 +41,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Delphinium moschatum Soleirol ex Nyman, 1878 (cd_nom 976120)
+- Delphinium pictum subsp. requienii (DC.) Arcang., 1882 (cd_nom 133783)
+- Delphinium pictum subsp. requienii (DC.) C. Blanché & Molero, 1985 (cd_nom 133784)
+- Delphinium requienii DC., 1815 (cd_nom 94600)
+- Staphisagria requienii (DC.) Spach, 1838 (cd_nom 719161)
+- Staphysagria requienii (DC.) Spach, 1838 (cd_nom 1079515)

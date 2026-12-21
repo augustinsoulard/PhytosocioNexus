@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus asphodeloides (Gouan) Godr. & Gren., 1848 (cd_nom 105165)
+- Lathyrus lacaitae Czefr., 1965 (cd_nom 105208)
+- Lathyrus pannonicus auct. non (Jacq.) Garcke, 1863 (cd_nom 105240)
+- Lathyrus pannonicus subsp. asphodeloides (Gouan) Bässler, 1966 (cd_nom 137140)
+- Lathyrus pannonicus subsp. collinus (J.Ortmann) Soó (cd_nom 811209)
+- Lathyrus pannonicus subsp. hispanicus (Lacaita) Bässler (cd_nom 137141)
+- Lathyrus pannonicus subsp. longestipulatus M.Laínz, 1961 (cd_nom 137142)
+- Orobus asphodeloides Gouan, 1773 (cd_nom 111720)
+- Orobus hispanicus Lacaita, 1928 (cd_nom 111733)

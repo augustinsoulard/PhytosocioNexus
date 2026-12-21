@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fumaria asepala (Boiss.) A.K.Jacks. & Turrill (cd_nom 99049)
+- Fumaria asepala Boiss., 1867 (cd_nom 619502)
+- Fumaria diffusa Moench, 1802 (cd_nom 99073)
+- Fumaria glauca Jord., 1852 (cd_nom 99081)
+- Fumaria leucantha Viv., 1824 (cd_nom 99092)
+- Fumaria minima Pugsley, 1937 (cd_nom 99102)
+- Fumaria parviflora subsp. leucantha (Viv.) Bonnier, 1912 (cd_nom 134781)
+- Fumaria parviflora subsp. microsepala Cadevall, 1905 (cd_nom 134782)
+- Fumaria parviflora var. glauca (Jord.) Rouy & Foucaud, 1893 (cd_nom 147211)
+- Fumaria sicula Pison, 1816 (cd_nom 99126)
+- Fumaria tenuifolia G.Gaertn., B.Mey. & Scherb., 1801 (cd_nom 99134)
+- Fumaria tenuisecta Syme, 1863 (cd_nom 99135)
+- Fumaria vaillantii subsp. parviflora (Lam.) Corb., 1894 (cd_nom 134791)

@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lamium vulgatum var. album (L.) Benth., 1834 (cd_nom 1036552)

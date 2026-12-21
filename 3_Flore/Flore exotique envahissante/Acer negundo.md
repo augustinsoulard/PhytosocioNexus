@@ -49,12 +49,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J **F** **M** ***A*** M J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : il est noté une compétition avec le saule blanc (*Salix alba*) sans véritable exclusion.
+**Impacts écologiques** : **Local:** En région PACA : il est noté une compétition avec le saule blanc (*Salix alba*) sans véritable exclusion.
 
-**D'après la bibliographie : **L'érable negundo est susceptible d'altérer la structure et la composition floristique des forêts alluviales relictuelles. Ses capacités de reproduction végétative conduisent à sa domination dans les forêts alluviales. Il remplace les bois tendres par des bois durs en milieu alluvial dans les communautés pionnières (Muller, 2004). Les peuplements denses peuvent conduire à une réduction de la diversité des strates herbacées et arborées, mais ces changements sont souvent la conséquence d'une modification de la dynamique des cours d'eau (Fried, 2012). Attention! les changements sont souvent liés à une modification préalable de la dynamique des cours d'eau.
-**Impacts sanitaires** : **D'après la bibliographie : **Le pollen d'*Acer negundo* peut déclencher des allergies (Ribeiro, 2009).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **A l’échelle nationale, *Acer negundo* peut nuire aux activités liées à la sylviculture (notamment en forêt alluviale) en freinant, voir en empêchant la régénération naturelle des ligneux (Lévy, 2015).
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est commercialisée et utilisée dans les aménagements pour ses qualités ornementales.
+**D'après la bibliographie:** L'érable negundo est susceptible d'altérer la structure et la composition floristique des forêts alluviales relictuelles. Ses capacités de reproduction végétative conduisent à sa domination dans les forêts alluviales. Il remplace les bois tendres par des bois durs en milieu alluvial dans les communautés pionnières (Muller, 2004). Les peuplements denses peuvent conduire à une réduction de la diversité des strates herbacées et arborées, mais ces changements sont souvent la conséquence d'une modification de la dynamique des cours d'eau (Fried, 2012). Attention! les changements sont souvent liés à une modification préalable de la dynamique des cours d'eau.
+**Impacts sanitaires** : **D'après la bibliographie:** Le pollen d'*Acer negundo* peut déclencher des allergies (Ribeiro, 2009).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** A l’échelle nationale, *Acer negundo* peut nuire aux activités liées à la sylviculture (notamment en forêt alluviale) en freinant, voir en empêchant la régénération naturelle des ligneux (Lévy, 2015).
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est commercialisée et utilisée dans les aménagements pour ses qualités ornementales.
 
 **Gestion** :
 - **Prévention** : Proscrire les coupes forestières et préserver les ripisylves permet de maintenir une couverture végétale peu favorable au développement de l'érable négundo. Cette espèce est en effet favorisée en pleine lumière.
@@ -114,8 +114,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Valberg S. J., Sponseller B. T., Hegeman A. D., Earing J., Bender J.B., Martinson K. L., Patterson S.E. & Sweetman L., 2013.** Seasonal pasture myopathy / atypical myopathy in North America associated with ingestion of hypoglycin A within seeds of the box elder tree. Equine veterinary journal, 45(4) : 419-426.
 - **Vernin P., 2011.** Évaluation de quatre méthodes de lutte contre une espèce invasive : l’érable negundo, *Acer negundo*. Université Metz Paul Verlaine, Rapport de stage Licence 3, 29 p. + annexes.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Acer negundo* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : EK, MR, PB, MH, KD, CC, CS* *Révisions : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Acer negundo* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, MR, PB, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=79766)
 
@@ -137,3 +138,16 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Acer fauriei H.Lév. & Vaniot, 1906 (cd_nom 79746)
+- Acer nuttallii (Nieuwl.) Lyon, 1930 (cd_nom 79768)
+- Acer orizabense (Rydb.) Standl., 1923 (cd_nom 79773)
+- Negundo aceroides Moench, 1794 (cd_nom 109477)
+- Negundo fraxinifolium Nutt., 1818 (cd_nom 109478)
+- Negundo nuttallii (Nieuwl.) Rydb., 1913 (cd_nom 109479)
+- Negundo orizabense Rydb., 1913 (cd_nom 109480)
+- Negundo trifoliatum Raf., 1833 (cd_nom 109481)
+- Negundo virginianum Medik., 1799 (cd_nom 109482)
+- Rulac negundo (L.) Hitchc., 1894 (cd_nom 119416)
+- Rulac nuttallii Nieuwl., 1911 (cd_nom 119417)

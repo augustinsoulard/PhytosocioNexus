@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium jaccardii Zahn, 1898 (cd_nom 102088)
+- Hieracium lachenalii subsp. acuminatum (Jord.) Zahn, 1921 (cd_nom 154806)
+- Hieracium lachenalii subsp. jaccardii (Zahn) Zahn (cd_nom 154817)
+- Hieracium nemophilum Jord. ex Boreau, 1857 (cd_nom 102243)
+- Hieracium strumosum (Ley ex W.R.Linton) Ley, 1909 (cd_nom 102584)
+- Hieracium vulgatum subsp. acuminatum (Jord.) Sudre, 1902 (cd_nom 136517)
+- Hieracium vulgatum subsp. interaquense Zahn, 1916 (cd_nom 136535)
+- Hieracium vulgatum subsp. jaccardii (Zahn) Zahn, 1898 (cd_nom 136537)
+- Hieracium vulgatum subsp. mollibasis Zahn, 1921 (cd_nom 136540)
+- Hieracium vulgatum subsp. plurisinuatum Zahn, 1921 (cd_nom 136544)

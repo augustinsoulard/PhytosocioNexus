@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus sabulosus Sudre, 1899 (cd_nom 119315)
+- Rubus x acheruntinus Ten., 1833 (cd_nom 719140)
+- Rubus x amplifoliatus Sudre, 1898 (cd_nom 119393)
+- Rubus x assurgens Boulay & Bouvet ex Lefèvre, 1877 (cd_nom 160376)

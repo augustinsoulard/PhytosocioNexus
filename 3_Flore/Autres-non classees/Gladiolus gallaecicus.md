@@ -34,3 +34,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Gladiolus illyricus auct. non W.D.J.Koch, 1837 p.p. (cd_nom 100272)

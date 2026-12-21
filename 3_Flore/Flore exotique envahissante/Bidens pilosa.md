@@ -49,3 +49,24 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens abortiva Schumach. & Thonn., 1827 (cd_nom 85936)
+- Bidens arenaria Gand., 1875 (cd_nom 1014780)
+- Bidens californica DC., 1836 (cd_nom 85944)
+- Bidens hirsuta Nutt., 1841 (cd_nom 85961)
+- Bidens leucantha var. pilosa (L.) Griseb., 1866 (cd_nom 765744)
+- Bidens pilosa f. indivisa Sherff (cd_nom 765745)
+- Bidens pilosa f. minor (Blume) Sherff (cd_nom 455793)
+- Bidens pilosa f. pilosa L., 1753 (cd_nom 455794)
+- Bidens pilosa var. dubia Schulz, 1911 (cd_nom 631862)
+- Bidens pilosa var. minor (Blume) Sherff, 1925 (cd_nom 452569)
+- Bidens pilosa var. pilosa L., 1753 (cd_nom 144288)
+- Bidens pilosa var. puberula Sch.Bip. (cd_nom 455117)
+- Bidens sundaica Blume, 1826 (cd_nom 452571)
+- Bidens sundaica var. minor Blume, 1826 (cd_nom 452572)
+- Bidens viciosoi Pau, 1908 (cd_nom 85988)
+- Ceratocephala pilosa (L.) Cass., 1817 (cd_nom 90183)
+- Coreopsis coronata L., 1763 (cd_nom 721804)
+- Kerneria dubia Cass., 1822 (cd_nom 104490)
+- Kerneria tetragona Moench, 1794 (cd_nom 104492)

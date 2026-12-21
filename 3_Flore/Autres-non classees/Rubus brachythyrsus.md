@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus chaerophyllus subsp. brachythyrsus (Sudre) Sudre, 1908 (cd_nom 620510)

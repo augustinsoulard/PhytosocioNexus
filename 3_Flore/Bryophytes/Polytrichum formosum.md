@@ -15,3 +15,7 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polytrichastrum formosum (Hedw.) G.L.Sm., 1971 (cd_nom 433976)
+- Polytrichum attenuatum Menzies ex Brid., 1801 (cd_nom 787718)

@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Drosera americana Willd., 1809 (cd_nom 95435)
+- Drosera foliosa Elliott, 1817 (cd_nom 95437)
+- Drosera intermedia var. americana (Willd.) DC., 1824 (cd_nom 773465)
+- Drosera media E.H.L.Krause, 1902 (cd_nom 95441)
+- Rorella intermedia (Hayne) Nieuwl., 1915 (cd_nom 117930)

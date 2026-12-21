@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Callitriche aquatica subsp. truncata (Guss.) Bonnier, 1921 (cd_nom 132432)
+- Callitriche autumnalis subsp. truncata (Guss.) Arcang., 1882 (cd_nom 154750)
+- Callitriche cruciata Lebel, 1863 (cd_nom 618963)
+- Callitriche graminea Link, 1820 (cd_nom 618965)
+- Callitriche hermaphrodita subsp. truncata (Guss.) Jahand. & Maire, 1932 (cd_nom 154751)
+- Callitriche palustris var. truncata (Guss.) Fiori, 1926 (cd_nom 618964)

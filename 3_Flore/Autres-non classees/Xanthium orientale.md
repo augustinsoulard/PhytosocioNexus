@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Xanthium albinum (Widder) Scholz & Sukopp, 1960 (cd_nom 130476)
+- Xanthium albinum subsp. albinum (Widder) Scholz & Sukkop, 1960 (cd_nom 142492)
+- Xanthium macrocarpum DC., 1815 (cd_nom 130483)
+- Xanthium riparium Itzigs. & Hertsch, 1854 (cd_nom 130488)
+- Xanthium riparium var. albinum Widder, 1923 (cd_nom 152633)

@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Dianthus furcatus subsp. geminiflorus (Loisel.) Tutin, 1963 (cd_nom 133841)
+- Dianthus seguieri subsp. geminiflorus (Loisel.) Bonnier, 1913 (cd_nom 133870)
+- Dianthus seguieri subsp. geminiflorus (Loisel.) Malag. (cd_nom 133871)

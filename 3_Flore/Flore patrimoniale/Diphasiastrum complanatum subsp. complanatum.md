@@ -32,3 +32,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Diphasium anceps (Asch. & Graebn.) Á.Löve & D.Löve, 1958 (cd_nom 95063)
+- Diphasium wallrothii H.P. Fuchs, 1963 (cd_nom 95068)
+- Lycopodium anceps Wallr., 1840 (cd_nom 106999)
+- Lycopodium complanatum subsp. anceps Asch. & Graebn., 1896 (cd_nom 137534)
+- Lycopodium complanatum subsp. complanatum L., 1753 (cd_nom 788963)
+- Lycopodium complanatum var. anceps (Asch. & Graebn.) P.Fourn., 1934 (cd_nom 148466)
+- Lycopodium complanatum var. canadense Vict., 1925 (cd_nom 772796)

@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera altissima (L.) E.H.L.Krause, 1902 (cd_nom 93317)
+- Hesperis altissima (L.) Kuntze, 1891 (cd_nom 101436)
+- Norta altissima (L.) Britton, 1913 (cd_nom 109698)
+- Pachypodium pannonicum (Jacq.) Endl., 1836 (cd_nom 112013)
+- Sisymbrium hungaricum Lumn., 1791 (cd_nom 123838)
+- Sisymbrium oliveriana DC., 1821 (cd_nom 161162)
+- Sisymbrium pannonicum Jacq., 1784 (cd_nom 123867)
+- Sisymbrium sinapios Retz., 1783 (cd_nom 123894)
+- Sisymbrium sinapistrum Crantz, 1769 (cd_nom 123895)

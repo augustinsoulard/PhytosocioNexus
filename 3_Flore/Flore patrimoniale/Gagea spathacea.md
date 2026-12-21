@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Gagea belgica (Lej.) Dumort., 1827 (cd_nom 99163)
+- Ornithogalum belgicum Lej., 1824 (cd_nom 111317)
+- Ornithogalum spathaceum Hayne, 1797 (cd_nom 162313)
+- Ornithoxanthum spathaceum (Hayne) Link, 1829 (cd_nom 111441)
+- Stellaster spathaceus (Hayne) Kuntze, 1891 (cd_nom 125073)

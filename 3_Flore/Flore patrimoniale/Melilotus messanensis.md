@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Melilota messanensis (L.) Medik., 1787 (cd_nom 107882)
+- Melilotus siculus (L.) B.D.Jacks., 1895 (cd_nom 107964)
+- Melilotus striata Moench, 1794 (cd_nom 107966)
+- Sertula messanensis (L.) Kuntze, 1891 (cd_nom 122978)
+- Trifolium messanense L., 1771 (cd_nom 127384)
+- Trifolium siculum L., 1753 (cd_nom 127476)
+- Trifolium siculum Turra, 1765 (cd_nom 127477)
+- Trigonella sicula (Turra) Rabaute & Coulot, 2013 (cd_nom 788829)

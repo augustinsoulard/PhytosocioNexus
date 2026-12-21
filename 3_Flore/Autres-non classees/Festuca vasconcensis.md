@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca duriuscula var. glabra Laterr., 1829 (cd_nom 146709)
+- Festuca ovina subsp. vasconcensis Markgr.-Dann., 1975 (cd_nom 134592)

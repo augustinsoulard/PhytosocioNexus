@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Ion tricolor (L.) Medik., 1787 (cd_nom 103666)
+- Jacea tricolor (L.) Opiz, 1839 (cd_nom 103980)
+- Mnemion tricolor (L.) Spach, 1836 (cd_nom 108664)

@@ -50,3 +50,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus ascendens Loisel., 1810 (cd_nom 81961)
+- Amaranthus blitum subsp. ascendens (Loisel.) Schübl. & G.Martens, 1834 (cd_nom 131284)
+- Amaranthus blitum var. ascendens (Loisel.) DC., 1813 (cd_nom 884174)
+- Amaranthus flexuosus Ambrosi, 1857 (cd_nom 81987)
+- Amaranthus lividus proles ascendens (Loisel.) Thell., 1914 (cd_nom 884176)
+- Amaranthus lividus subsp. ascendens (Loisel.) Wacht., 1934 (cd_nom 131301)
+- Amaranthus lividus var. ascendens (Loisel.) Hayw. & Druce, 1919 (cd_nom 884177)
+- Euxolus ascendens (Loisel.) H.Hara, 1938 (cd_nom 884178)
+- Euxolus lividus var. oblongifolius Moq., 1849 (cd_nom 978977)
+- Euxolus viridis var. ascendens (Loisel.) Moq., 1849 (cd_nom 884175)
+- Galliaria adscendens (Loisel.) Bubani, 1897 (cd_nom 1009248)
+- Galliaria ascendens (Loisel.) Bubani, 1897 (cd_nom 99626)

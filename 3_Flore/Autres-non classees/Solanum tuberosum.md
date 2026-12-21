@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Lycopersicon tuberosum (L.) Mill., 1768 (cd_nom 106992)
+- Parmentiera edulis Raf., 1840 (cd_nom 112424)
+- Solanum esculentum Neck., 1768 (cd_nom 124038)
+- Solanum goniocalyx Juz. & Bukasov, 1929 (cd_nom 636704)
+- Solanum immite Dunal, 1852 (cd_nom 124056)

@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Senecio helenitis subsp. helenitis (L.) Schinz & Thell., 1908 (cd_nom 161062)

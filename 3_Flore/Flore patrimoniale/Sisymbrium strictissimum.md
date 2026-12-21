@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cheirinia strictissima (L.) Link, 1822 (cd_nom 90651)
+- Crucifera strictissima (L.) E.H.L.Krause, 1902 (cd_nom 93420)
+- Norta strictissima (L.) Schur, 1866 (cd_nom 109700)
+- Sisymbrium nitidulum Lag. ex Spreng., 1825 (cd_nom 123862)

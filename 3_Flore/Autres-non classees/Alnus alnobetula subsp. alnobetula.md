@@ -38,3 +38,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Alnaster viridis (Chaix) Spach, 1841 (cd_nom 81562)
+- Alnobetula viridis (Chaix) Schur, 1853 (cd_nom 618719)
+- Alnus alpina Borkh., 1800 (cd_nom 81564)
+- Alnus brembana Rota, 1835 (cd_nom 81565)
+- Alnus microphylla Arv.-Touv., 1879 (cd_nom 81572)
+- Alnus ovata (Schrank) G.Lodd., 1826 (cd_nom 771500)
+- Alnus viridis (Chaix) DC., 1805 (cd_nom 81579)
+- Alnus viridis subsp. viridis (Chaix) DC., 1805 (cd_nom 161568)
+- Alnus viridis var. brembana (Rota) Nyman, 1881 (cd_nom 143297)
+- Alnus viridis var. pumila Ces., 1863 (cd_nom 143299)
+- Alnus viridis var. viridis (Chaix) DC., 1805 (cd_nom 161569)
+- Betula ovata Schrank, 1789 (cd_nom 85899)
+- Betula viridis Chaix, 1785 (cd_nom 85911)
+- Duschekia viridis Opiz, 1852 (cd_nom 95637)
+- Semidopsis viridis (Chaix) Zumagl., 1849 (cd_nom 122412)

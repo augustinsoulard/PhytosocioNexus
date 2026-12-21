@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Hymenophyllum peltatum auct. non (Poir.) Desv., 1827 (cd_nom 929344)
+- Hymenophyllum unilaterale auct. non Bory, 1810 (cd_nom 103174)

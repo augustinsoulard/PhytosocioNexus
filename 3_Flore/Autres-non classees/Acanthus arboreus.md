@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Blepharis arborea (Forssk.) Spreng., 1825 (cd_nom 994494)

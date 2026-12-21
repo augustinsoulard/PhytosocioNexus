@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Clandestina pallidiflora Martrin-Donos, 1864 (cd_nom 91825)
+- Clandestina rectiflora Lam., 1779 (cd_nom 91827)
+- Lathraea clandestina var. pallidiflora (Martrin-Donos) Rouy, 1909 (cd_nom 148068)

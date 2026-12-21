@@ -37,3 +37,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula bononiensis subsp. lychnitis (Hornem.) A.DC., 1830 (cd_nom 132472)
+- Campanula bononiensis subsp. simplex (DC.) A.DC., 1830 (cd_nom 132473)
+- Campanula bononiensis var. simplex (DC.) Steud., 1821 (cd_nom 145007)
+- Campanula cana Simonk., 1887 (cd_nom 87614)
+- Campanula lychnitis Hornem., 1813 (cd_nom 87674)
+- Campanula simplex DC., 1805 (cd_nom 87726)
+- Campanula thaliana Wallr., 1822 (cd_nom 87739)
+- Cenekia simplex Opiz, 1852 (cd_nom 89503)
+- Drymocodon bononiense (L.) Fourr., 1869 (cd_nom 95464)

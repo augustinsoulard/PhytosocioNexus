@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Erodium cicutarium subsp. jacquinianum (Fisch., C.A. Mey. & Avé-Lall.) Briq., 1912 (cd_nom 134240)
+- Erodium cicutarium subsp. jacquinianum (Fisch., C.A.Mey. & Avé-Lall.) Ball, 1878 (cd_nom 134241)
+- Erodium cicutarium subsp. salzmannii (Delile) Batt., 1888 (cd_nom 134247)
+- Erodium jacquinianum Fisch., C.A.Mey. & Avé-Lall., 1844 (cd_nom 96910)
+- Erodium jacquinianum proles tenuisectum (Godr. & Gren.) Rouy, 1897 (cd_nom 153131)
+- Erodium malacitanum Amo, 1873 (cd_nom 96918)
+- Erodium staphylinum Bertol., 1850 (cd_nom 96945)
+- Erodium tenuisectum Godr. & Gren., 1847 (cd_nom 96948)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ruscus hypoglossum auct. non L., 1753 (cd_nom 119700)
+- Ruscus hypoglossum subsp. hypophyllum (L.) Arcang., 1882 (cd_nom 155057)
+- Ruscus hypoglossum var. hypophyllum (L.) P.Fourn., 1935 (cd_nom 154527)
+- Ruscus lugubris Salisb., 1796 (cd_nom 119703)

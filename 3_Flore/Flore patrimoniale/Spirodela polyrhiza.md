@@ -42,3 +42,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lemna major Griff., 1851 (cd_nom 105429)
+- Lemna maxima Blatt. & Hallb., 1921 (cd_nom 105430)
+- Lemna orbicularis Kit. ex Schult., 1814 (cd_nom 105434)
+- Lemna orbiculata Roxb., 1814 (cd_nom 105435)
+- Lemna orbiculata Roxb., 1832 (cd_nom 1048242)
+- Lemna polyrhiza L., 1753 (cd_nom 105438)
+- Lemna thermalis P. Beauv. ex Nutt., 1818 (cd_nom 105440)
+- Lemna thermalis P.Beauv., 1816 (cd_nom 1048241)
+- Lenticula polyrhiza (L.) Lam., 1779 (cd_nom 614960)
+- Spirodela atropurpurea Friche-Joset & Montandon, 1856 (cd_nom 124705)
+- Spirodela maxima (Blatt. & Hallb.) McCann, 1942 (cd_nom 124706)

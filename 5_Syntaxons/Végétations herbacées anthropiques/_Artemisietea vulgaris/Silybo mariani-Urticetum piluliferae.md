@@ -12,7 +12,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
-**Syn.** : Urtico piluliferae - Silybetum mariani Braun-Blanq. in Braun-Blanq. et al. 1936. Physionomie : 
 
 **Description** : Végétation herbacée haute et dense mais d’extension souvent réduite (taches ou linéaires), dominée par de robustes espèces vivaces monocarpiques ([[Silybum marianum]], [[Carduus tenuiflorus]]), exhubérante au printemps mais se désséchant rapidement au cours de l’été. La composante thérophytique peut être assez développée et riche en espèces des [[Sisymbrietea officinalis]] (en particulier des  Chenopodietalia muralis).  
 
@@ -23,8 +22,6 @@ sources:
 **Chorologie BdR** : Végétation fréquente en plaine de la Crau et présence ponctuelle potentielle dans toutes les plaines du département. 
 
 ## D'après Braun-Blanquet (1952)
-
-**Syn.** : Silybetum mariani Br.-Bl. 1931
 
 Dans les stations où s'accumulent les débris végétaux, dans les lieux rudéraux, sur les décombres, autour des fermes languedociennes, des habitations et des murs provençaux s'installe un groupement voisin des deux précédents, mais un peu moins nitrophile et surtout moins visité par l'homme.
 
@@ -42,3 +39,7 @@ Dans les stations où s'accumulent les débris végétaux, dans les lieux rudér
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Silybo%20mariani-Urticetum%20piluliferae.png)
+
+## Synonymes
+- Urtico piluliferae - Silybetum mariani Braun-Blanq. in Braun-Blanq. et al. 1936. Physionomie :
+- Silybetum mariani Br.-Bl. 1931 (d'après Braun-Blanquet (1952))

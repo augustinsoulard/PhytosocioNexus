@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Lepidium campestre subsp. pratense (F.W.Schultz) Bonnier & Layens, 1894 (cd_nom 137218)
+- Lepidium longeracemosum Sennen, 1936 (cd_nom 105643)
+- Lepidium pratense (F.W.Schultz) Billot, 1852 (cd_nom 105664)

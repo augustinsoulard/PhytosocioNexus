@@ -38,3 +38,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Camelina caucasica (Sinskaya) Vasilenko, 1939 (cd_nom 87571)
+- Camelina glabrata (DC.) N.W.Zinger, 1909 (cd_nom 87575)
+- Camelina sagittata Moench, 1794 (cd_nom 87582)
+- Camelina sativa subsp. sagittata Walthers, 1802 (cd_nom 132469)
+- Camelina sativa subsp. sativa (L.) Crantz (cd_nom 132470)
+- Camelina sativa subsp. zingeri (Mirek) Smejkal, 1991 (cd_nom 935206)
+- Camelina sativa var. caucasica Sinskaya, 1928 (cd_nom 618973)
+- Camelina sativa var. glabrata DC., 1824 (cd_nom 618974)
+- Camelina sativa var. zingeri Mirek, 1981 (cd_nom 935207)
+- Chamaelinum sativum (L.) Host, 1831 (cd_nom 90445)
+- Crucifera camelina E.H.L.Krause, 1902 (cd_nom 93339)
+- Dorella oleifera Bubani, 1901 (cd_nom 95203)
+- Linostrophum sativum (L.) Schrank, 1792 (cd_nom 106264)
+- Moenchia arvensis Bernh. ex Hoffm., 1804 (cd_nom 108701)
+- Moenchia sativa (L.) Roth, 1788 (cd_nom 108708)
+- Myagrum sativum L., 1753 (cd_nom 108952)

@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anchusa laxiflora DC., 1805 (cd_nom 82381)
+- Borago laxiflora (DC.) Fisch., 1812 (cd_nom 86155)
+- Borago laxiflora Poir., 1810 (cd_nom 1026614)
+- Buglossites laxiflorus (DC.) Moris & De Not., 1859 (cd_nom 86889)
+- Buglossites laxiflorus (DC.) Moris, 1845 (cd_nom 1026593)
+- Campanula pygmaea DC., 1805 (cd_nom 87706)

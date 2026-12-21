@@ -1,7 +1,7 @@
 ---
 tags:
   - ordre
-syntaxon_superieur: "[[Montio fontanae-cardaminetea amarae]]"
+syntaxon_superieur: "[[Montio fontanae-Cardaminetea amarae]]"
 syntaxon_inferieur:
 especes_indicatrices:
 date_maj: 2026-06-15

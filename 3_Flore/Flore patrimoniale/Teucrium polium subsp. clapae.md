@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Teucrium polium var. clapae (S.Puech) O.Bolòs & Vigo, 1995 (cd_nom 1032014)

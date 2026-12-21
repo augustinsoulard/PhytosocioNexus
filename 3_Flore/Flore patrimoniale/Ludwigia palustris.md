@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Dantia palustris (L.) Des Moul., 1855 (cd_nom 94408)
+- Isnardia nitida (Michx.) Poir., 1813 (cd_nom 103827)
+- Isnardia palustris L., 1753 (cd_nom 103828)
+- Ludwigia apetala Walter, 1788 (cd_nom 106741)
+- Ludwigia nitida Michx., 1803 (cd_nom 106746)
+- Ludwigia repens Sw., 1788 (cd_nom 106749)
+- Quadricosta palustris (L.) Dulac, 1867 (cd_nom 116632)

@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Chlorocrepis staticifolia (All.) Griseb., 1853 (cd_nom 90928)
+- Hieracioides staticifolia (All.) Moench, 1802 (cd_nom 101576)
+- Hieracium staticifolium All., 1773 (cd_nom 102572)

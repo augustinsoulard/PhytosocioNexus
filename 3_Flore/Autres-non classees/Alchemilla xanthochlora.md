@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla acutiformis S.E.Fröhner, 1993 (cd_nom 81026)
+- Alchemilla fageti S.E.Fröhner, 1998 (cd_nom 717057)
+- Alchemilla flavicoma Buser ex Schröt., 1904 (cd_nom 618706)
+- Alchemilla irregularis Alechin, 1937 (cd_nom 81109)
+- Alchemilla pratensis (F.W.Schmidt) Opiz, 1852 (cd_nom 81145)
+- Alchemilla pratensis auct. non (F.W.Schmidt) Opiz, 1838 (cd_nom 618704)
+- Alchemilla rhododendrophila Buser, 1903 (cd_nom 81154)
+- Alchemilla rugulosa S.E.Fröhner, 1996 (cd_nom 717067)
+- Alchemilla vulgaris auct. non L., 1753, sensu auct. plur. (cd_nom 618703)
+- Alchemilla vulgaris subsp. pratensis sensu Gams, 1923 (cd_nom 131122)
+- Alchemilla vulgaris subsp. xanthochlora (Rothm.) O.Bolòs & Vigo, 1974 (cd_nom 131134)
+- Alchemilla vulgaris var. flavicoma (Buser ex Schröt.) Schinz & Keller (cd_nom 618705)
+- Alchemilla vulgaris var. pratensis F.W.Schmidt, 1794 (cd_nom 143212)
+- Alchemilla vulgaris var. rhododendrophila (Buser) E.G.Camus, 1900 (cd_nom 143214)
+- Alchemilla vulgaris var. xanthochlora (Rothm.) O.Bolòs & Vigo, 1974 (cd_nom 618707)

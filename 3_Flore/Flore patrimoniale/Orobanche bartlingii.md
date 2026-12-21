@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche alsatica var. libanotidis (Rupr.) Beck, 1890 (cd_nom 984970)
+- Orobanche leucantha subsp. banatica Nyman, 1881 (cd_nom 154970)
+- Orobanche libanotidis Rupr., 1845 (cd_nom 111590)
+- Orobanche malinskyana Rouy ex Genty, 1952 (cd_nom 111606)

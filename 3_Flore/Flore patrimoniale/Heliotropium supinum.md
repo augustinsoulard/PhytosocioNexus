@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Heliotropium hirsutum E.D.Clarke, 1813 (cd_nom 101146)
+- Heliotropium malabaricum Retz., 1786 (cd_nom 101148)

@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pastinaca lucida sensu Gren. & Godr., 1848 (cd_nom 621716)

@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaemelum tanacetum E.H.L.Krause, 1905 (cd_nom 90477)
+- Chrysanthemum tanacetum Karsch, 1853 (cd_nom 963755)
+- Chrysanthemum vulgare (L.) Bernh., 1800 (cd_nom 91083)
+- Pyrethrum vulgare (L.) Boiss., 1875 (cd_nom 116525)
+- Tanacetum elatum Salisb., 1796 (cd_nom 125462)
+- Tanacetum officinarum Crantz, 1766 (cd_nom 125466)
+- Tanacetum vulgare f. crispum (L.) Fernald, 1936 (cd_nom 620887)
+- Tanacetum vulgare f. vulgare L., 1753 (cd_nom 935126)

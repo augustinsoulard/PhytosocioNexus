@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus obvallatus Boulay & Gillot, 1877 (cd_nom 811077)
+- Rubus obvallatus Boulay & Gillot, 1874 (cd_nom 811084)

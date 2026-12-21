@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Coeloglossum diphyllum (Link) Fiori & Paol., 1898 (cd_nom 92094)
+- Digomphotis cordata Raf., 1837 (cd_nom 95002)
+- Gymnadenia diphylla (Link) Link, 1829 (cd_nom 100609)
+- Habenaria diphylla (Link) T. Durand & Schinz, 1894 (cd_nom 718983)
+- Herminium cordatum Lindl., 1833 (cd_nom 101314)
+- Orchis cordata Willd., 1805 (cd_nom 110832)
+- Orchis diphylla (Link) Samp., 1913 (cd_nom 110842)
+- Peristylus cordatus Lindl., 1835 (cd_nom 112715)
+- Platanthera diphylla (Link) Rchb.f., 1851 (cd_nom 114013)
+- Satyrium diphyllum Link, 1799 (cd_nom 120937)

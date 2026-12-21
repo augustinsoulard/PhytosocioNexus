@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Abama ossifraga (L.) DC., 1805 (cd_nom 79315)
+- Anthericum ossifragum L., 1753 (cd_nom 82905)
+- Anthericum palustre Salisb., 1796 (cd_nom 82906)
+- Narthecium anthericoides Hoppe ex Mert. & W.D.J. Koch, 1823 (cd_nom 109367)
+- Narthecium burnatii Sennen, 1927 (cd_nom 1052533)
+- Narthecium gautieri Sennen, 1927 (cd_nom 619989)
+- Narthecium palustre Bubani, 1902 (cd_nom 109373)
+- Tofieldia ossifraga (L.) Chaub., 1853 (cd_nom 126803)

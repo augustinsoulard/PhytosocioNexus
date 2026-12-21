@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rosa x tredecimarboreum Buser ex R.Keller, 1931 (cd_nom 118839)

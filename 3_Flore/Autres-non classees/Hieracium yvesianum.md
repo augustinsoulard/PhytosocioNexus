@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium jordanii subsp. yvesianum (Arv.-Touv.) Zahn, 1921 (cd_nom 135783)

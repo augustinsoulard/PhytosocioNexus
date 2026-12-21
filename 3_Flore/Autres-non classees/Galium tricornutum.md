@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Galium borbonicum Cordem., 1895 (cd_nom 708210)
+- Galium tricorne auct. non Stokes, 1787 (cd_nom 99565)
+- Galium tricorne var. microcarpum Gren., 1850 (cd_nom 147335)
+- Valantia triflora auct. non Lam., 1779 (cd_nom 1077074)

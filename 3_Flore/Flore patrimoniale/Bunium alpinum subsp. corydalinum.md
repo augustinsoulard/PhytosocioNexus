@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Bunium alpinum auct. non Waldst. & Kit., 1805 (cd_nom 86981)
+- Bunium corydalinum DC., 1830 (cd_nom 86989)
+- Bunium petraeum Loisel., 1828 (cd_nom 86999)
+- Carum alpinum subsp. corydalinum (DC.) Arcang., 1882 (cd_nom 154766)

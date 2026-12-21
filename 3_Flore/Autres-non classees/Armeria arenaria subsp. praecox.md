@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Armeria plantaginea subsp. praecox (Jord.) Nyman, 1881 (cd_nom 131676)
+- Armeria plantaginea var. praecox (Jord.) Cariot & St.-Lag., 1889 (cd_nom 143811)
+- Armeria praecox Jord., 1877 (cd_nom 83841)
+- Armeria rigida proles praecox (Jord.) Rouy, 1908 (cd_nom 152772)

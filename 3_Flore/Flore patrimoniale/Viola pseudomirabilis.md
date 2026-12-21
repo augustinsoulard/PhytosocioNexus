@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Viola mirabilis subsp. pseudomirabilis (H.J.Coste) P.Fourn., 1936 (cd_nom 142352)

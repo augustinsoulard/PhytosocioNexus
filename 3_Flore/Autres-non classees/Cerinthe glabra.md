@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Cerinthe aspera auct. non Roth, 1797, sensu Gaudin, 1828 (cd_nom 90246)

@@ -34,3 +34,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Agropyron junceiforme (Á.Löve & D.Löve) Á.Löve & D.Löve, 1948 (cd_nom 80470)
+- Agropyron junceum subsp. boreoatlanticum Simonet & Guin., 1938 (cd_nom 130897)
+- Agropyron junceum var. megastachyum (Fr.) Pérez Lara, 1886 (cd_nom 142721)
+- Elymus farctus subsp. boreoatlanticus (Simonet & Guin.) Melderis, 1978 (cd_nom 134070)
+- Elytrigia junceiformis Á.Löve & D.Löve, 1948 (cd_nom 96036)
+- Thinopyrum junceiforme (Á.Löve & D.Löve) Á.Löve, 1980 (cd_nom 126316)
+- Triticum junceum var. megastachyum Fr., 1852 (cd_nom 955787)
+- Triticum litoreum Brot., 1827 (cd_nom 127763)

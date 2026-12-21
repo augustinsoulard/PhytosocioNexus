@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bulbocastanum linnaei var. nanum (Cariot) Rouy & E.G.Camus, 1901 (cd_nom 144827)

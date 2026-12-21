@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Caryophyllata officinalis Moench, 1794 (cd_nom 89275)
+- Caryophyllata urbana (L.) Scop., 1771 (cd_nom 89278)
+- Caryophyllata vulgaris Lam., 1779 (cd_nom 89279)
+- Geum caryophyllata Gilib., 1782 (cd_nom 100193)
+- Geum hederifolium C.C.Gmel., 1806 (cd_nom 100200)
+- Geum hirtum Wahlb., 1824 (cd_nom 100202)
+- Geum mengelii Sennen, 1927 (cd_nom 100206)
+- Geum roylei Wall., 1829 (cd_nom 100217)
+- Geum rubifolium Lej., 1831 (cd_nom 100218)
+- Geum salvatoris Sennen, 1927 (cd_nom 100219)
+- Geum sordidum Salisb., 1796 (cd_nom 100220)
+- Geum urbanum var. platylobum Rouy & E.G.Camus, 1900 (cd_nom 147427)
+- Geum urbanum var. stenolobum Rouy & E.G.Camus, 1900 (cd_nom 147428)
+- Streptilon odoratum Raf., 1840 (cd_nom 125224)

@@ -21,3 +21,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus serpens subsp. rivularis (P.J.Müll. & Wirtg.) Nyman, 1878 (cd_nom 140281)

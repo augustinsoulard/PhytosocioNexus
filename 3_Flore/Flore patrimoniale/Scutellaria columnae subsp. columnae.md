@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cassida racemosa Moench, 1794 (cd_nom 89298)
+- Scutellaria peregrina L., 1753 (cd_nom 122076)

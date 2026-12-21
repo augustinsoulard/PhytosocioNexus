@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bernhardia helvetica (L.) Gray, 1821 (cd_nom 1042472)
+- Diplostachyum helveticum (L.) P.Beauv., 1805 (cd_nom 95099)
+- Heterophyllium helveticum (L.) Börner, 1912 (cd_nom 101507)
+- Lycopodioides helveticum (L.) Kuntze, 1891 (cd_nom 106996)
+- Lycopodium helveticum L., 1753 (cd_nom 107011)
+- Lycopodium radicans Schrank, 1789 (cd_nom 107019)
+- Selaginella mariesii Baker, 1883 (cd_nom 122307)
+- Stachygynandrum helveticum (L.) P.Beauv. ex J.St.-Hil., 1805 (cd_nom 1042475)

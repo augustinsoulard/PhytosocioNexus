@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Evaiezoa aizoides (L.) Raf., 1837 (cd_nom 97873)
+- Leptasea aizoides (L.) Haw., 1821 (cd_nom 105721)
+- Saxifraga aizoides var. autumnalis (L.) Nyman, 1878 (cd_nom 151204)
+- Saxifraga aizoides var. autumnalis (L.) Engl. & Irmsch. (cd_nom 620598)
+- Saxifraga aizoidioides Miégev., 1865 (cd_nom 120966)
+- Saxifraga alpina Salisb., 1796 (cd_nom 120972)
+- Saxifraga atrorubens Bertol., 1813 (cd_nom 120979)
+- Saxifraga autumnalis L., 1753 (cd_nom 120981)
+- Saxifraga crocea Gaudin, 1818 (cd_nom 121026)
+- Saxifraga van-brutiae Small, 1898 (cd_nom 121206)

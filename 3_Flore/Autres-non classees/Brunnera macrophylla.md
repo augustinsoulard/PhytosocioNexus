@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Anchusa myosotidiflora Lehm., 1818 (cd_nom 948402)
+- Brunnera myosotidiflora (Lehm.) Steven, 1851 (cd_nom 948403)
+- Myosotis macrophylla Adams, 1805 (cd_nom 160072)

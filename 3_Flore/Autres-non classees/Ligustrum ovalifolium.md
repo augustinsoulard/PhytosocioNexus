@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ligustrum californicum hort. (cd_nom 105958)
+- Ligustrum medium Franch. & Sav., 1878 (cd_nom 105961)

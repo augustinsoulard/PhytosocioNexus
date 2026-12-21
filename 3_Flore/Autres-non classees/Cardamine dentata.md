@@ -37,3 +37,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Cardamine dentata subsp. nasturtiifolium (Schur) P.Fourn., 1928 (cd_nom 132553)
+- Cardamine dentata subsp. palustris (Wimm. & Grab.) P.Fourn., 1928 (cd_nom 132554)
+- Cardamine dentata var. palustris (Wimm. & Grab.) Khatri, 1986 (cd_nom 145066)
+- Cardamine fossicola Godet, 1869 (cd_nom 87917)
+- Cardamine fragmentosa Pénzes & Vida, 1967 (cd_nom 87918)
+- Cardamine grandiflora Hallier, 1866 (cd_nom 87921)
+- Cardamine paludosa Knaf, 1846 (cd_nom 87954)
+- Cardamine palustris (Wimm. & Grab.) Peterm., 1846 (cd_nom 87956)
+- Cardamine pratensis proles dentata (Schult.) Rouy & Foucaud, 1893 (cd_nom 152894)
+- Cardamine pratensis subsp. dentata (Schult.) Čelak., 1875 (cd_nom 132561)
+- Cardamine pratensis subsp. paludosa (Knaf) Čelak., 1870 (cd_nom 132565)
+- Cardamine pratensis subsp. palustris (Wimm. & Grab.) Janch., 1958 (cd_nom 132566)
+- Cardamine pratensis var. palustris Wimm. & Grab., 1829 (cd_nom 618985)
+- Cardamine stolonifera Tausch, 1832 (cd_nom 87975)

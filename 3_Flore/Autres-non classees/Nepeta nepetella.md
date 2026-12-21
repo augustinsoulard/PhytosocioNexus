@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Cataria nepetella (L.) Moench, 1794 (cd_nom 89345)
+- Cataria tenuifolia Bubani, 1897 (cd_nom 89348)
+- Glechoma nepetella (L.) Kuntze, 1891 (cd_nom 100318)
+- Nepeta humilis Salisb., 1796 (cd_nom 109525)
+- Nepeta lanceolata subsp. nepetella (L.) Bonnier & Layens, 1894 (cd_nom 138049)

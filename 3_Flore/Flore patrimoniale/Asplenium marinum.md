@@ -40,3 +40,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium marinum var. major Link, 1841 (cd_nom 143994)
+- Asplenium marinum var. minor Link, 1841 (cd_nom 143996)
+- Trichomanes maritimum Bubani, 1902 (cd_nom 127172)

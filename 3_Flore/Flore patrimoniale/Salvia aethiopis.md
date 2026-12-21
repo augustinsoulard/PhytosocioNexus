@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aethiopis vera Fourr., 1869 (cd_nom 80354)
+- Salvia kochiana Kunze, 1847 (cd_nom 120653)
+- Salvia lanata Stokes, 1812 (cd_nom 120656)
+- Salvia leuconeura Boiss., 1859 (cd_nom 120660)
+- Sclarea aethiopis (L.) Mill., 1768 (cd_nom 121813)
+- Sclarea lanata Moench, 1794 (cd_nom 121816)

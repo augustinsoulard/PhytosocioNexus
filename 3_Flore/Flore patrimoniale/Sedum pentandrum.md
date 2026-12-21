@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : EN
+
+## Synonymes
+- Sedum villosum subsp. pentandrum (DC.) Alejandre, M.J.Escal., García-López & Mateo, 2011 (cd_nom 612568)
+- Sedum villosum var. pentandrum DC., 1815 (cd_nom 159955)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Corbularia gigas Haw., 1831 (cd_nom 718942)
+- Narcissus bulbocodium subsp. citrinus (Baker) Fern.Casas, 1982 (cd_nom 137970)
+- Narcissus bulbocodium var. citrinus Baker, 1880 (cd_nom 148844)

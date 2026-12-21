@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Epipactis provincialis Aubenas & Robatsch, 1996 (cd_nom 96470)

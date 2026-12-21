@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium glanduliferum subsp. leucopsis (Arv.-Touv.) Nägeli & Peter, 1889 (cd_nom 135722)
+- Hieracium glanduliferum subsp. subnivale (Gren.) Nägeli & Peter, 1889 (cd_nom 135724)
+- Hieracium leucopsis Arv.-Touv., 1888 (cd_nom 102157)
+- Hieracium piliferum subsp. leucopsis (Arv.-Touv.) Zahn (cd_nom 136114)
+- Hieracium piliferum var. subnivale (Gren.) P.Fourn., 1940 (cd_nom 147686)
+- Hieracium subnivale proles leucopsis (Arv.-Touv.) Rouy, 1905 (cd_nom 153335)

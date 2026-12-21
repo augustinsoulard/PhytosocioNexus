@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Iberis linifolia auct. non L., 1759, sensu P.Silva, 1993 (cd_nom 136818)
+- Iberis linifolia subsp. intermedia (Guers.) Kerguélen, 1993 (cd_nom 136817)
+- Iberis soyeri subsp. intermedia (Guers.) Bonnier & Layens, 1894 (cd_nom 136833)

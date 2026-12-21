@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium dipsaceum Thuill., 1799 (cd_nom 127293)
+- Trifolium longistipulatum Loisel., 1828 (cd_nom 127370)
+- Trifolium maritimum subsp. panormitanum (C.Presl) Bonnier & Layens, 1894 (cd_nom 141869)
+- Trifolium marsicum Ten., 1831 (cd_nom 127380)
+- Trifolium oblongifolium Ser., 1825 (cd_nom 127408)
+- Trifolium panormitanum C.Presl, 1826 (cd_nom 127424)
+- Trifolium squarrosum subsp. squarrosum L., 1753 (cd_nom 141913)
+- Trifolium squarrosum var. majus Rouy, 1899 (cd_nom 152234)
+- Trifolium squarrosum var. minus Rouy, 1899 (cd_nom 152235)

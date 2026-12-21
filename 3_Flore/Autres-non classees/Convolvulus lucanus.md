@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Calystegia lucana (Ten.) G.Don, 1838 (cd_nom 87565)
+- Calystegia silvatica subsp. disjuncta Brummitt, 1996 (cd_nom 1003816)

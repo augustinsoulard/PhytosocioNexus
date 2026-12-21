@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Chenopodium augustanum All., 1773 (cd_nom 90690)
+- Chenopodium camphoratifolium Pourr., 1788 (cd_nom 90703)
+- Chenopodium sericeum Vitman, 1789 (cd_nom 90807)
+- Kochia prostrata (L.) Schrad., 1809 (cd_nom 104590)
+- Kochia sanguinea Willk., 1890 (cd_nom 104592)
+- Kochia suffruticulosa Less., 1834 (cd_nom 104595)
+- Salsola prostrata L., 1753 (cd_nom 120603)
+- Salsola toseffii Urum., 1903 (cd_nom 120615)

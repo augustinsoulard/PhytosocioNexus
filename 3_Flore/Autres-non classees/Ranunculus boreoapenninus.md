@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Ranunculus elisae Gamisans, 1992 (cd_nom 117010)

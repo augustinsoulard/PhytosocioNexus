@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Androsace alpina Gaudin, 1828 (cd_nom 82477)
+- Androsace bryoides subsp. pubescens (DC.) Arcang., 1882 (cd_nom 131363)
+- Aretia pubescens (DC.) Loisel., 1806 (cd_nom 83696)

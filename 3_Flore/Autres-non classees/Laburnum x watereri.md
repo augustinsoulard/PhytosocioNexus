@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Cytisus x watereri Wettst., 1891 (cd_nom 94186)
+- Laburnum x vossii hort. (cd_nom 104722)

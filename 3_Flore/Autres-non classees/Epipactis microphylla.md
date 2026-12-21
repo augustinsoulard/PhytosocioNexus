@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Epipactis latifolia subsp. microphylla (Ehrh.) Bonnier & Layens, 1894 (cd_nom 134153)
+- Helleborine microphylla (Ehrh.) Schinz & Thell., 1909 (cd_nom 101169)
+- Serapias microphylla Ehrh., 1789 (cd_nom 122818)

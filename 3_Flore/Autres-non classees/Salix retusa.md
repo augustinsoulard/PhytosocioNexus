@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Salix bichetii Gand., 1875 (cd_nom 119957)
+- Salix elongatula Gand., 1881 (cd_nom 120031)
+- Salix iserensis Gand., 1875 (cd_nom 120078)
+- Salix kitaibeliana Willd., 1806 (cd_nom 120082)
+- Salix odontophylla Gand., 1881 (cd_nom 120149)
+- Salix retusa proles kitaibeliana (Willd.) Rouy, 1910 (cd_nom 153941)
+- Salix retusa var. angustifolia Payot (cd_nom 151116)
+- Salix retusa var. kitaibeliana (Willd.) Rchb., 1849 (cd_nom 151117)
+- Vimen retusa (L.) Raf., 1838 (cd_nom 129460)

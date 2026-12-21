@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Doronicum caucasicum M.Bieb., 1808 (cd_nom 95214)
+- Doronicum cordatum K.Koch, 1852 (cd_nom 95219)
+- Doronicum eriorhizon Guss., 1846 (cd_nom 95223)

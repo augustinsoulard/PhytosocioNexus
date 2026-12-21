@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Apseudathyrium reichsteinii (Schneller & Rasbach) Xia Wan & Li Bing Zhang, 2022 (cd_nom 1043025)
+- x Schnellerathyrium reichsteinii (Schneller & Rasbach) Hong M. Liu, Schuettp. & H. Schneid., 2020 (cd_nom 1043028)

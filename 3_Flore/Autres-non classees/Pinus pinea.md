@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Pinus fastuosa Salisb., 1796 (cd_nom 113661)
+- Pinus sativa Lam., 1779 (cd_nom 113700)

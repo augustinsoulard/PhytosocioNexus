@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Adenocarpus complicatus auct. non (L.) J.Gay, 1836, sensu P.Fourn., 1936 (cd_nom 142583)
+- Adenocarpus complicatus subsp. intermedius (DC.) Cout., 1913 (cd_nom 130821)
+- Adenocarpus complicatus subsp. lainzii Castrov., 1982 (cd_nom 130822)
+- Adenocarpus intermedius DC., 1815 (cd_nom 80160)
+- Adenocarpus intermedius proles complicatus sensu Rouy & Foucaud, 1897 (cd_nom 152650)
+- Adenocarpus parvifolius DC., 1815 (cd_nom 80161)
+- Adenocarpus telonensis subsp. complicatus sensu Bonnier & Layens, 1894 (cd_nom 130827)
+- Cytisus parvifolius Lam., 1786 (cd_nom 1017098)

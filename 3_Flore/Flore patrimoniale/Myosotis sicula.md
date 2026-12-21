@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Myosotis debilis Pomel, 1874 (cd_nom 109014)
+- Myosotis gussonei Jan, 1831 (cd_nom 1003567)
+- Myosotis micrantha Guss., 1827 (cd_nom 109055)
+- Myosotis palustris subsp. sicula (Guss.) Bonnier & Layens, 1894 (cd_nom 137926)
+- Myosotis pusilla subsp. sicula (Guss.) P.Fourn., 1928 (cd_nom 137929)
+- Myosotis pusilla subsp. sicula (Guss.) R.C.V.Douin, 1926 (cd_nom 137930)
+- Myosotis sicula subsp. virgata (Bég.) R.Schust., 1967 (cd_nom 137946)
+- Myosotis sicula var. virgata Bég., 1904 (cd_nom 996373)

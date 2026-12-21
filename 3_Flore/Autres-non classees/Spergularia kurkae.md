@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Spergula echinosperma auct. non (Čelak.) E.H.L.Krause, 1901 (cd_nom 717558)
+- Spergula kurkae (F.Dvořák) B.Bock, 2012 (cd_nom 717564)
+- Spergularia echinosperma auct. non (Čelak.) Asch. & Graebn., 1893 (cd_nom 124557)

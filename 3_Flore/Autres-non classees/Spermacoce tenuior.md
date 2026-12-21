@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : A
+
+## Synonymes
+- Spermacoce tenuior auct. non L., 1753, sensu Rendle, 1936 (cd_nom 637901)
+- Spermococe tenuior L., 1753 (cd_nom 124593)

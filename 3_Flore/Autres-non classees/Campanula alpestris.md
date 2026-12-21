@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula allionii Vill., 1779 (cd_nom 87603)
+- Campanula cenisia All., 1785 (cd_nom 87617)

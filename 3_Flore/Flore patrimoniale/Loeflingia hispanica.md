@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Illecebrum spurium Loefl., 1758 (cd_nom 103535)
+- Loeflingia hispanica subsp. hispanica L., 1753 (cd_nom 137396)
+- Loeflingia prostrata Moench, 1794 (cd_nom 106447)

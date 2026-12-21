@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla colorata var. vetteri (Buser) Malag., 1975 (cd_nom 143162)
+- Alchemilla pubescens var. vetteri (Buser) Briq., 1899 (cd_nom 143187)
+- Alchemilla splendens proles vetteri (Buser) E.G.Camus, 1900 (cd_nom 152674)
+- Alchemilla splendens var. vetteri (Buser) P.Fourn., 1936 (cd_nom 143191)
+- Alchemilla vetteri Buser, 1894 (cd_nom 81189)
+- Alchemilla vulgaris var. vetteri (Buser) Fiori, 1896 (cd_nom 143219)

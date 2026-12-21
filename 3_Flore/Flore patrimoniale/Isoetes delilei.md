@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Isoetes setacea auct. non Lam., 1789 (cd_nom 103846)

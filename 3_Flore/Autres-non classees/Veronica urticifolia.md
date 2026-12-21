@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cardia latifolia Dulac, 1867 (cd_nom 88025)
+- Veronica latifolia auct. non L., 1753, sensu P.Fourn. (cd_nom 128901)
+- Veronica maxima auct. non Mill., 1768 (cd_nom 128917)
+- Veronicella urticifolia (Jacq.) Fourr., 1869 (cd_nom 129065)

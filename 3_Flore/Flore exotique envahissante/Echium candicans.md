@@ -51,3 +51,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Echium fastuosum J. Jacq., 1813 (cd_nom 621538)

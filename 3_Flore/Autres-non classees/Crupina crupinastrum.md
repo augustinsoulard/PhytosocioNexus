@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea crupina var. maculata Pers., 1807 (cd_nom 145309)
+- Centaurea crupinastrum Moris, 1843 (cd_nom 89571)
+- Centaurea pseudocrupina Mutel, 1846 (cd_nom 89678)
+- Crupina crupinastrum proles morisii Rouy, 1905 (cd_nom 153029)
+- Crupina crupinastrum proles visianus Rouy, 1905 (cd_nom 153030)
+- Crupina crupinastrum subsp. morisii (Rouy) P.Fourn., 1940 (cd_nom 133546)
+- Crupina crupinastrum var. subinclusa Rouy, 1905 (cd_nom 145775)
+- Crupina maculata Grande, 1907 (cd_nom 93444)
+- Crupina morisii Boreau, 1849 (cd_nom 93445)
+- Crupina pseudocrupina (Mutel) Walp., 1849 (cd_nom 93447)
+- Crupina vulgaris subsp. crupinastrum (Moris) Batt., 1889 (cd_nom 133548)

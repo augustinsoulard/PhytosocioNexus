@@ -21,3 +21,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus hirtus proles insolatus (P.J.Müll.) Boulay, 1900 (cd_nom 153901)
+- Rubus hirtus subsp. insolatus (P.J.Müll.) Nyman, 1878 (cd_nom 140222)
+- Rubus subcordatus H.E.Weber, 1989 (cd_nom 717512)

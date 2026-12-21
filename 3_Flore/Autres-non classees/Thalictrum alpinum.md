@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Thalictrum suspensum Greene, 1910 (cd_nom 126222)

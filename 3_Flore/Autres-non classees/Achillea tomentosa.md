@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alitubus tomentosus (L.) Dulac, 1867 (cd_nom 81283)
+- Chamaemelum tomentosum (L.) E.H.L.Krause, 1905 (cd_nom 90479)
+- Millefolium tomentosum (L.) Fourr., 1869 (cd_nom 108565)

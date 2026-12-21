@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium lactucaceum Froel., 1838 (cd_nom 159702)
+- Hieracium racemosum subsp. racemosum Waldst. & Kit. ex Willd., 1803 (cd_nom 162589)
+- Hieracium tenuifolium Host, 1831 (cd_nom 102639)

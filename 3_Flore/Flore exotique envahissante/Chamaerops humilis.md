@@ -52,3 +52,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaeriphes major Gaertn., 1788 (cd_nom 90521)

@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ligusticum corsicum J.Gay, 1832 (cd_nom 105922)
+- Ligusticum corsicum var. corsicum J.Gay, 1832 (cd_nom 148194)
+- Ligusticum corsicum var. mufraricciae Gamisans, 1977 (cd_nom 148195)
+- Meum corsicum (J.Gay) Bertol., 1839 (cd_nom 108456)
+- Mutellina corsica var. corsica (J.Gay) Reduron, Pimenov & M.V.Leonov, 1997 (cd_nom 148807)
+- Mutellina corsica var. mufraricciae (Gamisans) Reduron, Pimenov & M.V.Leonov, 1997 (cd_nom 148808)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium segureum subsp. segureum Arv.-Touv., 1886 (cd_nom 162605)

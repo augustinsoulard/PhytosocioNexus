@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hypechusa tricolor (Sebast. & Mauri) Alef., 1860 (cd_nom 103223)
+- Vicia loiseaui (Alleiz.) Fridl., 2009 (cd_nom 613625)
+- Vicia melanops var. loiseaui Alleiz., 1958 (cd_nom 621578)
+- Vicia melanops var. melanops Sibth. & Sm., 1813 (cd_nom 613624)
+- Vicia pichleri Huter, 1905 (cd_nom 129273)
+- Vicia tricolor Sebast. & Mauri, 1818 (cd_nom 129329)

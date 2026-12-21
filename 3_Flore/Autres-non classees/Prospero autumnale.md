@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthericum autumnale (L.) Scop., 1771 (cd_nom 82893)
+- Genlisa autumnalis (L.) Raf., 1840 (cd_nom 99851)
+- Hyacinthus autumnalis (L.) E.H.L.Krause, 1906 (cd_nom 103063)
+- Ornithogalum autumnale (L.) Lam., 1779 (cd_nom 111316)
+- Prospero autumnale var. autumnale (L.) Speta, 1982 (cd_nom 613580)
+- Scilla autumnalis L., 1753 (cd_nom 121603)
+- Scilla autumnalis var. autumnalis L., 1753 (cd_nom 151294)
+- Scilla dumetorum Balansa ex Baker, 1873 (cd_nom 121615)
+- Scilla gallica Tod., 1872 (cd_nom 121620)
+- Scilla holzmannia Heldr., 1898 (cd_nom 121623)
+- Stellaris autumnalis (L.) Bubani, 1902 (cd_nom 125053)

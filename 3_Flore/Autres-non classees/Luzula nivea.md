@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Juncoides nivea (Nathh.) Kuntze, 1891 (cd_nom 104093)
+- Juncus niveus L., 1759 (cd_nom 104279)
+- Juncus niveus Nathh., 1756 (cd_nom 789090)

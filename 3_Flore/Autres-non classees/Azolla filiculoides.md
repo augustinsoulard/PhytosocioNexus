@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Azolla arbuscula Desv., 1827 (cd_nom 966818)
+- Azolla bonariensis Bertol., 1861 (cd_nom 966821)
+- Azolla caroliniana Willd., 1810 (cd_nom 618863)
+- Azolla densa Desv., 1827 (cd_nom 966820)
+- Azolla filiculoides subsp. filiculoides Lam., 1783 (cd_nom 1031128)
+- Azolla magellanica Willd., 1810 (cd_nom 618862)
+- Azolla microphylla Kaulf., 1824 (cd_nom 162284)
+- Azolla squamosa Molina, 1810 (cd_nom 966816)
+- Salvinia azolla Raddi, 1825 (cd_nom 966817)

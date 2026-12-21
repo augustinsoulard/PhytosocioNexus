@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga lingulata proles cochlearis (Rchb.) Rouy & E.G.Camus, 1901 (cd_nom 153959)
+- Saxifraga lingulata subsp. cochlearis (Rchb.) Bonnier, 1921 (cd_nom 140646)
+- Saxifraga lingulata subsp. cochlearis P.Fourn., 1936 (cd_nom 140647)

@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Cistus x costei E.G.Camus, 1888 (cd_nom 91747)
+- Cistus x laurifolioides H.Lév., 1915 (cd_nom 91762)
+- Cistus x pechii Pourr. ex Rouy & Foucaud, 1895 (cd_nom 91779)

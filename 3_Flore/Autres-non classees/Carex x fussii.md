@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carex x belezeae H.Lév. & Vaniot, 1902 (cd_nom 88975)
+- Vignea x fussii (Simonk.) Soják, 1980 (cd_nom 129417)

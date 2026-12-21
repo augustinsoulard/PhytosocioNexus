@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca cinerea subsp. pallens (Host) Stohr, 1960 (cd_nom 134498)
+- Festuca duriuscula var. pallens (Host) Mutel, 1837 (cd_nom 146728)
+- Festuca glauca subsp. pallens (Host) K.Richt., 1890 (cd_nom 134530)
+- Festuca glauca var. pallens (Host) Nyman, 1882 (cd_nom 146803)
+- Festuca ovina subvar. pallens (Host) Hack., 1882 (cd_nom 968150)
+- Festuca ovina var. pallens (Host) Chenevard, 1910 (cd_nom 146895)

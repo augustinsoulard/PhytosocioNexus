@@ -22,3 +22,11 @@ date_maj: "2026-11-26"
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Protection** : régionale
 * **Intérêt patrimonial PACA** : TRES FORT
+
+## Synonymes
+- Hesperis parviflora DC., 1805 (cd_nom 161189)
+- Hesperis pumila Poir., 1813 (cd_nom 101471)
+- Hesperis ramosissima Desf., 1799 (cd_nom 101474)
+- Malcolmia parviflora (DC.) DC., 1821 (cd_nom 107189)
+- Maresia ramosissima (Desf.) F.Dvořák, 1969 (cd_nom 107352)
+- Wilckia parviflora (DC.) Halácsy, 1895 (cd_nom 130102)

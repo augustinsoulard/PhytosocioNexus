@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus montanus sensu P.Fourn., 1936 (cd_nom 84871)
+- Oxytropis amethystina Arv.-Touv., 1873 (cd_nom 111973)
+- Oxytropis montana subsp. occidentalis (Asch. & Graebn.) Braun-Blanq., 1921 (cd_nom 138519)
+- Oxytropis montana var. occidentalis Asch. & Graebn. (cd_nom 620078)
+- Oxytropis neglecta subsp. occidentalis (Asch. & Graebn.) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 138523)

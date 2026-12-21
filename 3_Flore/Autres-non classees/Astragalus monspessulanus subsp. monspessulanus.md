@@ -30,3 +30,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus atticus Hausskn., 1893 (cd_nom 84799)
+- Astragalus chaubardii Bunge, 1868 (cd_nom 84814)
+- Astragalus chlorocyaneus Boiss. & Reut., 1849 (cd_nom 84816)
+- Astragalus cossonii Bunge, 1868 (cd_nom 84823)
+- Astragalus declinatus Salisb., 1796 (cd_nom 84829)
+- Astragalus macedonicus Heldr. & Charrel, 1892 (cd_nom 84863)
+- Astragalus praecox Baumg., 1816 (cd_nom 84886)
+- Astragalus vandasii Velen., 1894 (cd_nom 84917)
+- Astragalus wulfenii subsp. atticus Nyman, 1878 (cd_nom 154717)

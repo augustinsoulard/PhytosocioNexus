@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Syringa angustifolia Salisb., 1796 (cd_nom 924190)
+- Syringa chinensis Willd., 1796 (cd_nom 1019226)

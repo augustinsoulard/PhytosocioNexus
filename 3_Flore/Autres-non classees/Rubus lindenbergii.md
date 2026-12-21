@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rubus bifrons subsp. lindenbergii (P.J.Müll. & Lefèvre) Nyman, 1879 (cd_nom 140185)

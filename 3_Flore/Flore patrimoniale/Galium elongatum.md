@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Galium maximum Moris, 1827 (cd_nom 99463)
+- Galium palustre subsp. elongatum (C.Presl) Lange, 1869 (cd_nom 134900)
+- Galium palustre var. constrictum (Chaub.) Duby, 1830 (cd_nom 147292)
+- Galium palustre var. elatior Gaudin, 1828 (cd_nom 147293)
+- Galium palustre var. lanceolatum Uechtr., 1822 (cd_nom 147294)

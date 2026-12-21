@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Artemisia lavandulifolia Salisb., 1796 (cd_nom 83997)
+- Artemisia maritima subsp. caerulescens (L.) Guin., 1982 (cd_nom 131727)
+- Artemisia rubella Moench, 1794 (cd_nom 84030)
+- Seriphidium caerulescens (L.) Soják, 1983 (cd_nom 122901)

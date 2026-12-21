@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Teucrium commune var. linearifolium Rouy, 1909 (cd_nom 1032005)
+- Teucrium pseudohyssopus Schreb., 1773 (cd_nom 126024)
+- Teucrium teuthrion Schreb., 1773 (cd_nom 126039)

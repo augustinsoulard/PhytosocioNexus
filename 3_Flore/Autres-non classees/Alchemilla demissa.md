@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla coriacea var. demissa (Buser) Malag., 1975 (cd_nom 143163)
+- Alchemilla semisecta Buser, 1894 (cd_nom 81163)
+- Alchemilla vulgaris subsp. demissa (Buser) O.Bolòs & Vigo, 1974 (cd_nom 131103)
+- Alchemilla vulgaris subsp. semisecta (Buser) Gams (cd_nom 131125)
+- Alchemilla vulgaris var. demissa E.G.Camus, 1900 (cd_nom 143196)
+- Alchemilla vulgaris var. demissa (Buser) Briq., 1899 (cd_nom 143197)

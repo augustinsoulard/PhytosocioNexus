@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arabis albida J.Jacq., 1815 (cd_nom 83274)
+- Arabis albida Stev. (cd_nom 618794)
+- Arabis alpina hort. (cd_nom 83278)
+- Arabis alpina subsp. caucasica (Willd. ex Schltdl.) Briq., 1913 (cd_nom 131529)
+- Arabis billardierei DC., 1821 (cd_nom 83291)
+- Arabis flaviflora Bunge, 1858 (cd_nom 83323)
+- Arabis thyrsoidea Sm., 1813 (cd_nom 83419)
+- Arabis viscosa DC., 1821 (cd_nom 83425)
+- Crucifera albida E.H.L.Krause, 1902 (cd_nom 93314)

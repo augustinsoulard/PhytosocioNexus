@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Althenia barrandonii Duval-Jouve, 1872 (cd_nom 81868)
+- Althenia filiformis subsp. barrandonii (Duval-Jouve) Nyman, 1882 (cd_nom 131261)
+- Althenia filiformis var. barrandonii (Duval-Jouve) García-Mur. & Talavera, 1986 (cd_nom 143409)
+- Althenia filiformis var. filiformis Petit, 1829 (cd_nom 143410)

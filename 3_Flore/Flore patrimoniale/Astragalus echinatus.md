@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus cristatus Gouan, 1773 (cd_nom 84824)
+- Astragalus pentaglottis L., 1771 (cd_nom 84883)
+- Astragalus stenorrhinus Pau, 1929 (cd_nom 84907)
+- Glottis echinata (Murray) Medik., 1787 (cd_nom 100366)
+- Glottis pentaglottis (L.) Medik., 1787 (cd_nom 100368)

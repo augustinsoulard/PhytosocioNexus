@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Lathyrus jordanii (Ten.) Ces., Pass. & Gibelli, 1883 (cd_nom 105207)
+- Orobus jordanii Ten., 1826 (cd_nom 111736)

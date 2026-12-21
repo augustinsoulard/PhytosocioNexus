@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Bupleurum falcatum subsp. corsicum (Coss. & Kralik) Rouy & E.G.Camus, 1901 (cd_nom 132338)

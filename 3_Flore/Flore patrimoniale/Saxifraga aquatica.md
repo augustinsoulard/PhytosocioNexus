@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Saxifraga adscendens auct. non L., 1753, sensu Bonnier & Layens, 1894 (cd_nom 120961)
+- Saxifraga adscendens auct. non L., 1753, sensu Gren. & Godr., 1848 (cd_nom 620599)
+- Saxifraga aquatica var. aprica Gren. & Godr., 1848 (cd_nom 151214)
+- Saxifraga petraea auct. non L., 1759, sensu Gouan, 1773 (cd_nom 121147)

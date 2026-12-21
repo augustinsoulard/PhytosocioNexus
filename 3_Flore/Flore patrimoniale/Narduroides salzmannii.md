@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Brachypodium salzmannii (Boiss.) Nyman, 1855 (cd_nom 86302)
+- Catapodium salzmannii (Boiss.) Boiss., 1884 (cd_nom 89339)
+- Festuca salzmannii (Boiss.) Coss., 1851 (cd_nom 98521)
+- Nardurus salzmannii Boiss., 1844 (cd_nom 109355)
+- Triticum filiforme Salzm. ex Willk., 1861 (cd_nom 127733)

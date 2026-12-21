@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Angelica paniculata Lam., 1783 (cd_nom 82729)
+- Imperatoria nodiflora Lam., 1779 (cd_nom 103577)
+- Laserpitium verticillatum Waldst. & Kit., 1805 (cd_nom 105098)
+- Ligusticum nodiflorum All., 1773 (cd_nom 105939)
+- Magdaris nodiflora (All.) Raf., 1840 (cd_nom 107137)
+- Silerium nodiflorum (All.) Raf., 1840 (cd_nom 123698)
+- Smyrnium nodiflorum (All.) All., 1785 (cd_nom 124001)

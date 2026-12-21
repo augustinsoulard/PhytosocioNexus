@@ -49,3 +49,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Iris florentina auct. non L., 1759 (cd_nom 930342)
+- Iris pallida auct. non Lam., 1789 (cd_nom 103764)

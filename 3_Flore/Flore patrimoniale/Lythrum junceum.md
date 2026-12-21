@@ -38,3 +38,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Lythrum flexuosum auct. non Lag., 1816 (cd_nom 160396)
+- Lythrum graefferi Ten., 1815 (cd_nom 107102)
+- Lythrum gussonei C.Presl, 1822 (cd_nom 107103)
+- Lythrum meonanthum Link ex Steud., 1821 (cd_nom 107112)

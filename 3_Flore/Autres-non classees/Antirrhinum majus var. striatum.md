@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum huetii Reut., 1854 (cd_nom 83048)
+- Antirrhinum intermedium Debeaux, 1873 (cd_nom 83052)
+- Antirrhinum latifolium subsp. intermedium (Debeaux) Nyman, 1881 (cd_nom 131496)
+- Antirrhinum latifolium var. striatum DC., 1815 (cd_nom 932077)
+- Antirrhinum majus subsp. striatum (DC.) Rothm., 1954 (cd_nom 1020883)
+- Antirrhinum majus var. huetii (Reut.) Rouy, 1909 (cd_nom 143657)
+- Antirrhinum majus var. intermedium (Debeaux) Rouy, 1909 (cd_nom 143658)
+- Antirrhinum siculum auct. non Mill., 1768 (cd_nom 957798)

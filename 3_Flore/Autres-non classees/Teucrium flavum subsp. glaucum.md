@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Chamaedrys glauca Jord. & Fourr., 1866 (cd_nom 90425)
+- Teucrium flavum proles glaucum (Jord. & Fourr.) Rouy, 1909 (cd_nom 154072)
+- Teucrium flavum var. glaucum (Jord. & Fourr.) P. Fourn., 1937 (cd_nom 152094)
+- Teucrium flavum var. glaucum (Jord. & Fourr.) Nyman, 1881 (cd_nom 1031981)
+- Teucrium glaucum (Jord. & Fourr.) Bég., 1906 (cd_nom 1031982)

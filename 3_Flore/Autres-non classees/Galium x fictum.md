@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Asperugalium fictum (E.G.Camus) P.Fourn., 1939 (cd_nom 130180)

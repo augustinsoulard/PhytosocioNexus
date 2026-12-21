@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Juncus alpinus auct. non Vill., 1787 (cd_nom 619769)
+- Juncus anceps auct. non Laharpe, 1827 (cd_nom 984740)
+- Juncus mucroniflorus Clairv., 1811 (cd_nom 104260)
+- Verojuncus alpinoarticulatus (Chaix) Záv.Drábk. & Proćków, 2023 (cd_nom 1052244)

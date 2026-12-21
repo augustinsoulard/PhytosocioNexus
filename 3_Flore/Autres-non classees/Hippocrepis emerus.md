@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla emerus L., 1753 (cd_nom 92517)
+- Coronilla florida Salisb., 1796 (cd_nom 92519)
+- Coronilla pauciflora Lam., 1779 (cd_nom 92531)
+- Emerus alpestris Scheele, 1843 (cd_nom 96060)
+- Emerus major Mill., 1768 (cd_nom 96061)

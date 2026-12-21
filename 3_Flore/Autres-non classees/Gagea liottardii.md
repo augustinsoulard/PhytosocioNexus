@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Gagea fistulosa auct. non Ker Gawl., 1816, sensu I.Richardson (cd_nom 99177)
+- Gagea fistulosa Duby (cd_nom 162402)
+- Gagea fistulosa var. bulbifera Cariot & St.-Lag., 1889 (cd_nom 147220)
+- Gagea fragifera (Vill.) E.Bayer & G.López, 1989 (cd_nom 99180)
+- Gagea liottardii var. laevipes Jaccard (cd_nom 147221)
+- Gagea mirabilis Grossh., 1935 (cd_nom 99188)
+- Gagea pygmaea Salisb., 1806 (cd_nom 99195)
+- Gagea samojedorum Grossh., 1935 (cd_nom 99199)
+- Ornithogalum liottardii Sternb., 1818 (cd_nom 111349)
+- Ornithogalum minimum var. fragiferum Vill., 1787 (cd_nom 111339)
+- Ornithoxanthum liottardii (Sternb.) Link, 1829 (cd_nom 111436)
+- Stellaster liottardii (Sternb.) Kuntze, 1891 (cd_nom 125069)

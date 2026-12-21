@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Salix lapponum subsp. ceretana P.Monts., 1950 (cd_nom 140458)

@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 6
+
+## Synonymes
+- Erica x tetralixioides H. Lév., 1917 (cd_nom 96704)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Juncoides nutans (Vill.) Kuntze, 1891 (cd_nom 104094)
+- Juncus nutans Vill., 1786 (cd_nom 104281)
+- Juncus pediformis Chaix, 1785 (cd_nom 104294)
+- Luzula nutans (Vill.) Duval-Jouve, 1863 (cd_nom 106847)

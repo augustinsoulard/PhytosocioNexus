@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Jasminum viminale Salisb., 1796 (cd_nom 104044)
+- Jasminum vulgatius Lam., 1779 (cd_nom 104045)

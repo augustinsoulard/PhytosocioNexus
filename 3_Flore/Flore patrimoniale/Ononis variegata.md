@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Anonis variegata (L.) Lam., 1779 (cd_nom 789126)
+- Bugranopsis variegata (L.) Pomel, 1874 (cd_nom 86907)
+- Ononis aphylla Lam., 1785 (cd_nom 110159)
+- Ononis aphylla var. erioclada DC., 1825 (cd_nom 789364)
+- Ononis euphrasiifolia sensu Willk., 1877 (cd_nom 789127)

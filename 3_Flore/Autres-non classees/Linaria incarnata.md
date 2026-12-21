@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Antirrhinum incarnatum Vent., 1798 (cd_nom 83051)
+- Linaria bipartita auct. non (Vent.) Willd., 1822 (cd_nom 619862)

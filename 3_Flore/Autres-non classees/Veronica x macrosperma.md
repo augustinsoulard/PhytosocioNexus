@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Veronica x vollmannii C.Schust., 1905 (cd_nom 129057)

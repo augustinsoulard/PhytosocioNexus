@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Chondrosea mutata (L.) Haw., 1821 (cd_nom 90987)
+- Evaiezoa mutata (L.) Raf., 1837 (cd_nom 97884)
+- Saxifraga hybrida L., 1759 (cd_nom 121082)
+- Saxifraga mutata subsp. mutata L., 1762 (cd_nom 140660)
+- Saxifraga transsilvanica Fuss, 1866 (cd_nom 121199)

@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asterophyllum galium K.F.Schimp. & Spenn., 1829 (cd_nom 84775)
+- Galium bracteolatum Sennen, 1927 (cd_nom 979739)
+- Galium floridum Salisb., 1796 (cd_nom 99424)
+- Galium glabratum Klokov, 1961 (cd_nom 99426)
+- Galium luteum Lam., 1779 (cd_nom 99459)
+- Galium luteum var. brachycarpum (DC.) Cariot & St.-Lag., 1889 (cd_nom 147276)
+- Galium luteum var. trachyphyllum (DC.) Cariot & St.-Lag., 1889 (cd_nom 147277)
+- Galium minimum Gilib., 1782 (cd_nom 99468)
+- Galium minutum L., 1753 (cd_nom 99472)
+- Galium officinale Gaterau, 1789 (cd_nom 99489)
+- Galium verum var. depressum Briq. & Cavill., 1915 (cd_nom 147339)
+- Rubia vera (L.) Baill., 1880 (cd_nom 118922)

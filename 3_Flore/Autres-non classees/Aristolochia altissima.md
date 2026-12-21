@@ -23,3 +23,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aristolochia sempervirens subsp. altissima (Desf.) Greuter, 1977 (cd_nom 131629)

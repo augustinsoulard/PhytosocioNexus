@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium alpinum subsp. bocconei (Griseb.) Bonnier, 1924 (cd_nom 135368)
+- Hieracium bocconei subsp. cornense Zahn (cd_nom 619631)
+- Hieracium cornense (Zahn) P.D.Sell & C.West, 1976 (cd_nom 101857)
+- Hieracium hispidum Fr., 1848 (cd_nom 619615)

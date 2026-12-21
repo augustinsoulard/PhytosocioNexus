@@ -38,3 +38,29 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Chondrilla pulchra (L.) Lam., 1779 (cd_nom 90961)
+- Crepis cichorioides Gand., 1875 (cd_nom 93025)
+- Crepis cylindrica St.-Lag. ex Cariot, 1889 (cd_nom 93030)
+- Crepis deloynei Gand., 1875 (cd_nom 93033)
+- Crepis hispanica Pau, 1887 (cd_nom 93060)
+- Crepis lapsanifolia Rchb., 1831 (cd_nom 93078)
+- Crepis oxyphylla Gand., 1875 (cd_nom 93100)
+- Crepis pulcherrima Grossh., 1920 (cd_nom 93113)
+- Crepis pulchra subsp. turkestanica Babc., 1941 (cd_nom 133514)
+- Crepis valentina Pau, 1887 (cd_nom 93153)
+- Crepis vendeana Gand., 1875 (cd_nom 93156)
+- Crepis youngiformis K.Koch, 1844 (cd_nom 93166)
+- Hieracioides pulchrum (L.) Kuntze, 1891 (cd_nom 101570)
+- Idianthes pulchra (L.) Desv., 1827 (cd_nom 103513)
+- Intybellia pulchra (L.) Monnier, 1829 (cd_nom 103586)
+- Lapsana pulchra (L.) Vill., 1788 (cd_nom 105027)
+- Phaecasium lampsanoides Cass., 1826 (cd_nom 112917)
+- Phaecasium pulchrum (L.) Rchb.f., 1859 (cd_nom 112918)
+- Prenanthes hieraciifolia Willd., 1803 (cd_nom 115809)
+- Prenanthes paniculata Moench, 1794 (cd_nom 115811)
+- Prenanthes pulchra (L.) DC., 1805 (cd_nom 115812)
+- Prenanthes viscosa Baumg., 1816 (cd_nom 115817)
+- Sclerophyllum pulchrum (L.) Gaudin, 1829 (cd_nom 121871)
+- Youngia kochiana Ledeb., 1846 (cd_nom 130575)

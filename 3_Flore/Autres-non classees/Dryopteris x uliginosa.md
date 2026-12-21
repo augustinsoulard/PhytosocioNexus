@@ -34,3 +34,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Aspidium cristatum subsp. uliginosum (A.Braun ex Döll) Nyman, 1884 (cd_nom 131798)
+- Aspidium spinulosum var. tauschii Čelak., 1867 (cd_nom 131801)
+- Aspidium spinulosum var. uliginosum A.Braun ex Döll, 1843 (cd_nom 143971)
+- Dryopteris x laschii E.Walter, 1939 (cd_nom 95615)
+- Dryopteris x tauschii (Čelak.) Domin, 1936 (cd_nom 95624)
+- Lastrea cristata subsp. uliginosa (A.Braun ex Döll) Hayw., 1872 (cd_nom 137109)
+- Lastrea spinulosa var. uliginosa (A.Braun ex Döll) H.C.Watson & Dennes, 1850 (cd_nom 148067)
+- Lastrea uliginosa (A.Braun ex Döll) Newman, 1849 (cd_nom 105141)
+- Lophodium uliginosum (A.Braun ex Döll) Newman, 1851 (cd_nom 106611)
+- Nephrodium cristatum var. uliginosum (A.Braun ex Döll) Baker, 1867 (cd_nom 1044279)
+- Nephrodium x uliginosum (A.Braun ex Döll) Rouy, 1913 (cd_nom 109571)
+- Polystichum x uliginosum (A.Braun ex Döll) P.Fourn., 1934 (cd_nom 115089)

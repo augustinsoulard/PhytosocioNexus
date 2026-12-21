@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Anteriorchis coriophora (L.) E.Klein & Strack, 1989 (cd_nom 82806)
+- Herorchis coriophora (L.) D.Tyteca & E.Klein, 2008 (cd_nom 718990)
+- Orchis coreosmus St.-Lag., 1880 (cd_nom 110833)
+- Orchis coriophora L., 1753 (cd_nom 110834)

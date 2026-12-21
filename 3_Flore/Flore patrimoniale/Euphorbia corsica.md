@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Euphorbia myrsinites auct. non L., 1753 (cd_nom 97586)
+- Euphorbia rigida Loisel., 1827 (cd_nom 97643)
+- Tithymalus corsicus (Req.) Soják, 1972 (cd_nom 126726)

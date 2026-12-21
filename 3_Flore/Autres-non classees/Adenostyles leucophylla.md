@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Adenostyles candidissima Cass., 1830 (cd_nom 80186)
+- Adenostyles hybrida (Vill.) DC., 1836 (cd_nom 80188)
+- Adenostyles petasites subsp. hybrida (Vill.) Arcang., 1882 (cd_nom 130837)
+- Adenostyles tomentosa (Vill.) Schinz & Thell., 1907 (cd_nom 618666)
+- Adenostyles villarsii Rouy, 1903 (cd_nom 944671)
+- Cacalia leucophylla Willd., 1803 (cd_nom 87153)
+- Cacalia leucophylla var. hybrida (Vill.) Steud., 1821 (cd_nom 144873)
+- Cacalia tomentosa Vill., 1779 (cd_nom 87158)
+- Cacalia tomentosa var. hybrida (Vill.) Cariot & St.-Lag., 1889 (cd_nom 144874)
+- Cacalia tomentosa var. hybrida Vill., 1786 (cd_nom 162391)

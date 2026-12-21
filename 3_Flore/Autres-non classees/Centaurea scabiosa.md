@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acosta scabiosa (L.) Á.Löve & D.Löve, 1961 (cd_nom 80103)
+- Centaurea spinulescens Gand., 1875 (cd_nom 89715)
+- Colymbada scabiosa (L.) Holub, 1972 (cd_nom 92211)
+- Cyanus scabiosa (L.) Moench, 1794 (cd_nom 93679)
+- Jacea scabiosa (L.) Lam., 1779 (cd_nom 103976)
+- Menomphalus scabiosa (L.) Pomel, 1874 (cd_nom 108020)
+- Sagmen jaceoides Hill, 1762 (cd_nom 119864)
+- Sagmen scabiosa (L.) Hill, 1762 (cd_nom 119865)

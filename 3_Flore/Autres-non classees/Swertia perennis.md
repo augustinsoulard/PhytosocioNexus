@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Blepharaden perennis (L.) Dulac, 1867 (cd_nom 86103)
+- Gentiana palustris All., 1785 (cd_nom 99915)
+- Gentiana paniculata Lam., 1779 (cd_nom 99918)

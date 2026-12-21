@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aparinanthus muralis (L.) Fourr., 1868 (cd_nom 83130)
+- Galium minimum Roem. & Schult., 1818 (cd_nom 99469)
+- Galium murale subsp. litardierei Bouchard, 1963 (cd_nom 134896)
+- Sherardia muralis L., 1753 (cd_nom 123167)
+- Valantia rupestris Lam., 1779 (cd_nom 128371)

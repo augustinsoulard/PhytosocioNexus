@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Anacharis alsinastrum Bab. ex Planch., 1849 (cd_nom 82293)
+- Anacharis canadensis (Michx.) Planch., 1849 (cd_nom 82295)
+- Apalanthe schweinitzii Planch., 1848 (cd_nom 83104)
+- Serpicula canadensis (Michx.) Eaton, 1833 (cd_nom 122905)
+- Serpicula occidentalis Pursh, 1814 (cd_nom 122906)
+- Serpicula verticillata Rostk. & W.L.E. Schmidt, 1824 non L.f., 1782 (cd_nom 122907)
+- Udora occidentalis W.D.J. Koch, 1838 (cd_nom 128105)

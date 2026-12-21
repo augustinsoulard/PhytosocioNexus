@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine falcata Griseb., 1843 (cd_nom 81727)
+- Alsine frutescens Simonk., 1887 (cd_nom 81732)
+- Alsine serbica Formánek, 1897 (cd_nom 81785)
+- Alsine setacea (Thuill.) Mert. & W.D.J.Koch, 1831 (cd_nom 81787)
+- Arenaria heteromalla Pers., 1805 (cd_nom 83586)
+- Arenaria setacea Thuill., 1799 (cd_nom 83654)
+- Minuartia setacea var. banatica sensu P.Fourn., 1936 (cd_nom 619945)

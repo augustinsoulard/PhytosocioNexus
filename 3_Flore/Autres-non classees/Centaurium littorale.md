@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurium vulgare Rafn, 1800 (cd_nom 89861)
+- Chironia gerardi G. Gaertn., B. Mey. & Scherb., 1799 (cd_nom 90886)
+- Chironia littoralis Turner, 1805 (cd_nom 90889)
+- Erythraea linariifolia auct. non (Lam.) Pers., 1805, sensu Reichard, 1901 (cd_nom 619055)
+- Erythraea littoralis (Turner) Fr., 1814 (cd_nom 97303)
+- Erythraea tenuifolia subsp. littoralis (Turner) R.C.V.Douin, 1924 (cd_nom 154914)

@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Brathys gentianoides (L.) Spach, 1836 (cd_nom 86467)
+- Hypericum nudicaule Walter, 1788 (cd_nom 103306)
+- Hypericum sarothra Michx., 1803 (cd_nom 103325)
+- Sarothra gentianoides L., 1753 (cd_nom 120872)
+- Sarothra hypericoides Nutt., 1818 (cd_nom 120873)

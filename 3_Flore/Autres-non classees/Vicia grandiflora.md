@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cujunia grandiflora (Scop.) Alef., 1861 (cd_nom 93561)
+- Vicia biebersteinii Besser ex M.Bieb., 1819 (cd_nom 129125)
+- Vicia grandiflora subsp. sordida Dostál, 1949 (cd_nom 142203)
+- Vicia grandiflora var. kitaibeliana W.D.J.Koch, 1836 (cd_nom 1042133)
+- Vicia hungarica Heuff., 1858 (cd_nom 129194)
+- Vicia serrata Pant., 1873 (cd_nom 129306)
+- Vicia sordida Waldst. & Kit. ex Willd., 1802 (cd_nom 129311)

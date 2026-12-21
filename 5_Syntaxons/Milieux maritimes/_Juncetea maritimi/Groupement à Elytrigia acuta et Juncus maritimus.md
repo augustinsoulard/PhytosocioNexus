@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Peuplements à Agropyrum pycnanthum sensu Molin. & Tallon 1965 ; Juncetum maritimi agropyretosum sensu Molin & Tallon 1968 ; prairie à Agropyrum glaucum et Dorycnium jordani Tallon 1930a. 
 
 Physionomie : Végétation herbacée vivace assez haute (1 m), peu diversifiée mais au recouvrement total, dominée par [[Elytrigia acuta]] ou [[Juncus maritimus]]. 
 
@@ -28,3 +27,8 @@ Note Catalogue BdR (13) : Végétation à étudier pour éventuellement dégager
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Groupement%20%C3%A0%20Elytrigia%20acuta%20et%20Juncus%20maritimus.png)
+
+## Synonymes
+- Peuplements à Agropyrum pycnanthum sensu Molin. & Tallon 1965
+- Juncetum maritimi agropyretosum sensu Molin & Tallon 1968
+- prairie à Agropyrum glaucum et Dorycnium jordani Tallon 1930a

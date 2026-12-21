@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Borago hortensis L., 1754 (cd_nom 86154)

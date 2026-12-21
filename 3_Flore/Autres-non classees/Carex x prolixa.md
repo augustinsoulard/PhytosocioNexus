@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carex x stagnalis L.C.Lamb., 1911 (cd_nom 89101)

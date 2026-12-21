@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carex brevifolia Host, 1809 (cd_nom 88392)
+- Carex cristata Clairv., 1811 (cd_nom 88447)
+- Carex ferruginea subsp. ferruginea Scop., 1772 (cd_nom 132700)
+- Carex ferruginea subsp. kerneri (Kohts) Schinz & R.Keller, 1905 (cd_nom 132701)
+- Carex ferruginea var. spadicea W.D.J.Koch, 1844 (cd_nom 145158)
+- Carex kerneri Kohts, 1870 (cd_nom 88602)
+- Carex mielichhoferi Schkuhr, 1806 (cd_nom 88680)
+- Carex rigida Schrank, 1789 (cd_nom 88832)
+- Carex scopoliana Willd., 1805 (cd_nom 88862)
+- Carex scopolii Gaudin, 1811 (cd_nom 88863)
+- Carex spadicea auct. non Roth, 1789, sensu DC., 1805 (cd_nom 88876)
+- Edritria ferruginea (Scop.) Raf., 1840 (cd_nom 95815)

@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Emergente ; Massif Central :  ; Alpine : Prévention
 
 **Description** :
-- ** Port** : herbacée vivace à longues tiges rampantes d'où partent des rameaux ascendants. Forme des tapis.
+- **Port** : herbacée vivace à longues tiges rampantes d'où partent des rameaux ascendants. Forme des tapis.
 
 **Milieux** : **Berges et ripisylves ; Forêts et maquis ; Milieux anthropiques**
 
@@ -42,12 +42,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M ***A*** **M** **J** ***J*** A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : L'éphémère de Rio est dynamique là où elle s'est établie. Rudérale sur le territoire, elle colonise ponctuellement les milieux humides et perturbés.
+**Impacts écologiques** : **Local:** En région PACA : L'éphémère de Rio est dynamique là où elle s'est établie. Rudérale sur le territoire, elle colonise ponctuellement les milieux humides et perturbés.
 
-**D'après la bibliographie : **D'après la bibliographie, l'éphémère de Rio a un impact significatif sur la biodiversité. Elle forme de denses tapis qui empêchent la régénération de la végétation indigène en étouffant les plantules. Elle augmente la vitesse de décomposition de la litière et modifie le cycle des nutriments. En Nouvelle-Zélande, elle a un impact sur la flore des sous-bois en empêchant le recrutement des espèces forestières.
-**Impacts sanitaires** : **D'après la bibliographie : **Certains chiens (et humains) peuvent développer des réactions allergiques par contact à l'éphémère de Rio.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les impacts sur les cultures sont faibles, par contre l'éphémère de Rio peut avoir un impact négatif sur la production forestière en empêchant la régénération des ligneux.
-**Aspects positifs** : **D'après la bibliographie : **L'éphémère de Rio est une plante d'intérieur facile d'entretien et très appréciée.
+**D'après la bibliographie:** D'après la bibliographie, l'éphémère de Rio a un impact significatif sur la biodiversité. Elle forme de denses tapis qui empêchent la régénération de la végétation indigène en étouffant les plantules. Elle augmente la vitesse de décomposition de la litière et modifie le cycle des nutriments. En Nouvelle-Zélande, elle a un impact sur la flore des sous-bois en empêchant le recrutement des espèces forestières.
+**Impacts sanitaires** : **D'après la bibliographie:** Certains chiens (et humains) peuvent développer des réactions allergiques par contact à l'éphémère de Rio.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les impacts sur les cultures sont faibles, par contre l'éphémère de Rio peut avoir un impact négatif sur la production forestière en empêchant la régénération des ligneux.
+**Aspects positifs** : **D'après la bibliographie:** L'éphémère de Rio est une plante d'intérieur facile d'entretien et très appréciée.
 
 **Gestion** :
 - **Prévention** : **Ne pas introduire ou disséminer** l'éphémère de Rio en milieu naturel ou semi-naturel.
@@ -62,7 +62,7 @@ Cette espèce est aussi intolérante au gel et craint la sécheresse.
 
 Le **coléoptère *Noelema ogloblini***, un prédateur naturel de l'éphémère de Rio au Brésil, a été introduit en 2011 en Nouvelle-Zélande comme agent de lutte biologique. Son efficacité a été démontrée sous serre. Deux autres coléoptères (*Lema basicostata* et *Noelema abbreviata*) et un champignon (*Kordyana* sp.) ont également été relachés en Nouvelle-Zélande.
 - **Gestion des déchets** : Tous les rémanents doivent être évacués avec précaution lors des chantiers d'arrachage car chaque fragment d'1 cm peut donner un nouveau plant. **L'incinération **est une méthode efficace de gestion des déchets. **L'enfouissement des rémanents **est possible s'il n'est pas superficiel.
-- **Précautions** : Ne** pas broyer les rémanents **(et enlever l'ensemble des fragments).
+- **Précautions** : Ne **pas broyer les rémanents **(et enlever l'ensemble des fragments).
 - **Commentaires** : En conditions favorables, la production de biomasse de cette plante peut atteindre 3 tonnes/ha/an.
 
 **Sources bibliographiques** :
@@ -76,9 +76,9 @@ Le **coléoptère *Noelema ogloblini***, un prédateur naturel de l'éphémère 
 - **Silva V., Figueiredo E., Smith G.F., 2015**. Alien succulents naturalised and cultivated on the central west coast of Portugal. *Bradleya,* 33: 58-81.
 - **UF/IFAS, 2017**. *Tradescantia fluminensis *[en igne]. Center for Aquatic and Invasive Plants. Disponible sur :  https://plants.ifas.ufl.edu/plant-directory/tradescantia-fluminensis/ (page consultée le 06/10/2017)
 
-**Citation recommandée** : **CBNMed, 2021**. ***Tradescantia fluminensis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, AC, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, AC, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Tradescantia fluminensis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, AC, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=126954)
 
@@ -100,3 +100,8 @@ Le **coléoptère *Noelema ogloblini***, un prédateur naturel de l'éphémère 
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Tradescantia albiflora Kunth, 1843 (cd_nom 126946)
+- Tradescantia mundula Kunth, 1843 (cd_nom 126956)
+- Tradescantia myrtifolia hort. (cd_nom 126957)

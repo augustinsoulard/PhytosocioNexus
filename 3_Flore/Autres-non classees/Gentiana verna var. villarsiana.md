@@ -22,3 +22,11 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Calathiana delphinensis (Beauverd) Holub, 1974 (cd_nom 87374)
+- Calathiana verna subsp. delphinensis (Beauverd) Holub, 1998 (cd_nom 132415)
+- Gentiana delphinensis Beauverd, 1934 (cd_nom 99882)
+- Gentiana pumila auct. non Jacq., 1762, sensu H.J.Coste, 1903 (cd_nom 99927)
+- Gentiana pumila subsp. delphinensis (Beauverd) P.Fourn., 1938 (cd_nom 135040)
+- Gentiana verna subsp. delphinensis (Beauverd) Kunz, 1971 (cd_nom 135044)

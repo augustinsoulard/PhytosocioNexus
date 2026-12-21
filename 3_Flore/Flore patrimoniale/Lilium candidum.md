@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lilium candidum var. peregrinum Baker, 1871 (cd_nom 148201)
+- Lilium peregrinum Mill., 1768 (cd_nom 105990)

@@ -38,3 +38,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Asprella flexuosa Dulac, 1867 (cd_nom 84613)
+- Asprella oryzoides (L.) Lam., 1791 (cd_nom 84615)
+- Ehrhartia clandestina Weber, 1780 (cd_nom 95825)
+- Homalocenchrus oryzoides (L.) Pollich, 1776 (cd_nom 102924)
+- Leersia australis R.Br., 1810 (cd_nom 105399)
+- Leersia hexandra auct. non Sw., 1788 (cd_nom 789087)
+- Leersia oryzoides var. inclusa (Wiesb. ex Baen.) Rouy, 1913 (cd_nom 148116)
+- Leersia oryzoides var. patens (Wiesb. ex Baen.) Rouy, 1913 (cd_nom 148117)
+- Leersia oryzoides var. purpurascens N.H.F.Desp., 1838 (cd_nom 148118)
+- Leersia sayanuka Ohwi, 1938 (cd_nom 105401)
+- Oryza clandestina A.Braun, 1864 (cd_nom 111789)
+- Oryza clandestina var. inclusa Wiesb. ex Baen., 1897 (cd_nom 149126)
+- Oryza clandestina var. patens Wiesb. ex Baen., 1897 (cd_nom 149127)
+- Oryza oryzoides (L.) Dalla Torre & Sarnth., 1906 (cd_nom 111791)
+- Oryza oryzoides (L.) Brand, 1905 (cd_nom 619821)
+- Phalaris oryzoides L., 1753 (cd_nom 113013)

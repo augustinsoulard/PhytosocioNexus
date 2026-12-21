@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carex gynobasis var. occultata Gennari, 1867 (cd_nom 145190)
+- Carex halleriana proles mabilliana Rouy, 1912 (cd_nom 152924)
+- Carex halleriana subsp. corsica (Mabille) Cif. & Giacom., 1950 (cd_nom 132733)
+- Carex halleriana var. corsica Mabille, 1867 (cd_nom 145191)
+- Carex halleriana var. occultata (Gennari) Foucaud & Simon, 1898 (cd_nom 145193)
+- Carex halleriana var. peduncularis Rouy, 1912 (cd_nom 145194)

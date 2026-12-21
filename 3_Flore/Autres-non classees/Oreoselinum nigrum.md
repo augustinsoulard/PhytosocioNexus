@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Angelica oreoselinum (L.) M.Hiroe, 1979 (cd_nom 82724)
+- Athamanta divaricata Gilib., 1782 (cd_nom 84965)
+- Athamanta divaricata Salisb., 1796 (cd_nom 84966)
+- Athamanta oreoselinum L., 1753 (cd_nom 84974)
+- Cervaria oreoselinum (L.) Gaudin, 1828 (cd_nom 90276)
+- Oreoselinum legitimum M.Bieb., 1819 (cd_nom 111249)
+- Peucedanum orbiculare Dulac, 1867 (cd_nom 112870)
+- Peucedanum oreoselinum (L.) Moench, 1794 (cd_nom 112871)
+- Peucedanum oreoselinum var. angulatum DC., 1830 (cd_nom 149306)
+- Selinum oreoselinum Crantz, 1767 (cd_nom 122371)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
+
+## Synonymes
+- Hieracium lachenalii subsp. aurulentum (Jord. ex Boreau) Zahn, 1921 (cd_nom 154809)
+- Hieracium vulgatum subsp. aurulentum (Jord. ex Boreau) Zahn, 1921 (cd_nom 136521)

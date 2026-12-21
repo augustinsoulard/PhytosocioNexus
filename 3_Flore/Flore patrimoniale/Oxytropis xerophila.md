@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Oxytropis halleri subsp. velutina (Schur) O.Schwarz, 1949 (cd_nom 138515)
+- Oxytropis halleri subsp. villoso-sericea (Shuttlew.) Bech. (cd_nom 620081)
+- Oxytropis velutina Schur, 1866 (cd_nom 112000)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Absinthium officinale Brot., 1804 (cd_nom 79671)
+- Absinthium vulgare Lam., 1779 (cd_nom 79677)
+- Artemisia absinthium var. inspida Stechm. (cd_nom 772387)
+- Artemisia pendula Salisb., 1796 (cd_nom 84019)
+- Artemisia rhaetica Brügger, 1886 (cd_nom 84028)

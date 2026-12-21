@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Humulus americanus Nutt., 1847 (cd_nom 103029)
+- Humulus volubilis Salisb., 1796 (cd_nom 103033)
+- Lupulus communis Gaertn., 1788 (cd_nom 106804)
+- Lupulus humulus Mill., 1768 (cd_nom 106805)
+- Lupulus scandens Lam., 1779 (cd_nom 106806)

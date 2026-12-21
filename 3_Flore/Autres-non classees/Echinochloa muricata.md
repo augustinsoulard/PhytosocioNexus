@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Echinochloa crus-galli var. michauxii House, 1923 (cd_nom 146292)
+- Echinochloa crus-galli var. muricata (P.Beauv.) Farw., 1920 (cd_nom 146301)
+- Echinochloa muricata subsp. muricata (P.Beauv.) Fernald, 1915 (cd_nom 134007)
+- Echinochloa muricata var. ludoviciana Wiegand, 1921 (cd_nom 146304)
+- Echinochloa pungens (Poir.) Rydb., 1931 (cd_nom 95684)
+- Echinochloa pungens var. coarctata Fernald & Griscom, 1935 (cd_nom 146308)
+- Echinochloa pungens var. ludoviciana (Wiegand) Fernald & Griscom, 1935 (cd_nom 146309)
+- Oplismenus muricatus (P.Beauv.) Kunth, 1829 (cd_nom 110728)
+- Panicum muricatum Michx., 1803 (cd_nom 112201)
+- Panicum pungens Poir., 1816 (cd_nom 112226)
+- Setaria muricata P.Beauv., 1812 (cd_nom 123135)

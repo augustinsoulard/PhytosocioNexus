@@ -49,3 +49,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Covola verticillata (L.) Medik., 1791 (cd_nom 92749)
+- Hemisphace verticillata (L.) Opiz, 1852 (cd_nom 101248)
+- Horminum verticillatum (L.) Mill., 1768 (cd_nom 103016)
+- Sphacopsis verticillata (L.) Briq., 1891 (cd_nom 124594)

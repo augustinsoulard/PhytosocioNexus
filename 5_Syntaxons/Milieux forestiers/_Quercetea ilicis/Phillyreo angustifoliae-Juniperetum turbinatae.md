@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Oleo - Lentiscetum provinciale juniperetosum sensu Molin. ; Quercetum galloprovinciale Braun-Blanq. (1915) 1936 juniperetosum (Tallon 1931) Braun-Blanq. 1951.
 
 
 **Description :** Végétation arbustive à arborescente haute de 5-8 m, plus ou moins dense, structurée par Juniperus phoenicea subsp. turbinata accompagné de Phillyrea angustifolia et Pistacia lentiscus. Pinus pinea peut localement coiffer le groupement en Petite Camargue. La strate arbustive est composée d'arbustes sclérophylles formant un taillis dense.
@@ -26,3 +25,7 @@ Précision dynamique : Cette végétation représente le stade final d'évolutio
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Phillyreo%20angustifoliae-Juniperetum%20turbinatae.png)
+
+## Synonymes
+- Oleo - Lentiscetum provinciale juniperetosum sensu Molin
+- Quercetum galloprovinciale Braun-Blanq. (1915) 1936 juniperetosum (Tallon 1931) Braun-Blanq. 1951

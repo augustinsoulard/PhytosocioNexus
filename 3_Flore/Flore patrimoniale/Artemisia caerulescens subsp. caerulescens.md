@@ -33,3 +33,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Artemisia caerulescens subsp. sipontina (Ten.) Nyman, 1879 (cd_nom 131710)
+- Artemisia caerulescens var. penduliflora Mabille (cd_nom 162451)
+- Artemisia palmata Lam., 1783 (cd_nom 84013)
+- Artemisia sipontina Ten., 1838 (cd_nom 84043)

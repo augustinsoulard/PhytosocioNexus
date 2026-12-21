@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Lotus argenteus Salisb., 1796 (cd_nom 106637)
+- Lotus commutatus Guss., 1828 (cd_nom 106650)
+- Lotus creticus subsp. commutatus Batt., 1889 (cd_nom 137454)
+- Lotus creticus subsp. commutatus Arcang., 1882 (cd_nom 137455)
+- Lotus creticus subsp. commutatus (Guss.) Ball, 1878 (cd_nom 137456)
+- Lotus cytisoides subsp. conradiae Gamisans, 1992 (cd_nom 137460)
+- Lotus salzmannii Boiss. & Reut., 1852 (cd_nom 106710)
+- Lotus varians Desv., 1814 (cd_nom 106725)

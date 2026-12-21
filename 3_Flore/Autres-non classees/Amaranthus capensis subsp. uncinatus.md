@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Amaranthus dinteri var. uncinatus Thell., 1913 (cd_nom 154278)

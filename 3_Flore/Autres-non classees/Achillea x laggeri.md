@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Achillea x atratoides H.Lév., 1915 (cd_nom 79943)
+- Achillea x laggeri Sch.Bip. ex Asch., 1873 (cd_nom 79951)
+- Ptarmica nana subsp. laggeri (Sch.Bip. ex Asch.) Nyman, 1879 (cd_nom 139466)

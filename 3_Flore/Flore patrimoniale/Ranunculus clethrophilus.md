@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ranunculus aurimontanus (Briq.) Guin. & R.Vilm., 1978 (cd_nom 116938)
+- Ranunculus geraniifolius var. aurimontanus Briq., 1910 (cd_nom 150464)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Antirrhinum gracile Pers., 1806 (cd_nom 83043)
+- Antirrhinum pellicerianum L., 1753 (cd_nom 83071)
+- Antirrhinum violaceum Salisb., 1796 (cd_nom 83092)
+- Linaria ciliata Dulac, 1867 (cd_nom 106160)
+- Linaria pelisseriana var. gracilis (Pers.) Rouy, 1909 (cd_nom 148216)

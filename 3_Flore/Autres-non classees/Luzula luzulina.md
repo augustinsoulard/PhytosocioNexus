@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Juncoides luzulina (Vill.) Kuntze, 1891 (cd_nom 104091)
+- Juncus flavescens Host, 1805 (cd_nom 619887)
+- Juncus luzulinus Vill., 1787 (cd_nom 104242)
+- Luzula flavescens (Host) Gaudin, 1811 (cd_nom 106827)
+- Luzula flavescens var. murrea P.Fourn., 1935 (cd_nom 148447)
+- Luzula hostii Desv., 1808 (cd_nom 162381)
+- Luzula murrea P.Fourn. (cd_nom 160003)
+- Nemorinia flavescens (Host) Fourr., 1869 (cd_nom 109489)

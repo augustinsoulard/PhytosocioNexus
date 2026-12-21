@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Geum x pyrenaicoides H.Lév., 1917 (cd_nom 100233)
+- Geum x timbalianum Rouy & E.G.Camus, 1900 (cd_nom 100238)

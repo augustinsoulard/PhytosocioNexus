@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Echium albereanum Naudin & Debeaux, 1878 (cd_nom 95738)
+- Echium collinum Salisb., 1796 (cd_nom 95747)
+- Echium italicum subsp. albereanum (Naudin & Debeaux) Greuter & Burdet, 1984 (cd_nom 134020)
+- Echium ramosum Gaterau, 1789 (cd_nom 95781)
+- Isoplesion italicum (L.) Raf., 1838 (cd_nom 103913)

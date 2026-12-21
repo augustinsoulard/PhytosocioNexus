@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Bulbocodium revelierei (Jord. & Fourr.) Kuntze, 1891 (cd_nom 86944)
+- Romulea insularis auct. non Sommier, 1898 (cd_nom 117900)
+- Romulea requienii var. revelierei (Jord. & Fourr.) Rouy, 1912 (cd_nom 150605)
+- Trichonema revelierei (Jord. & Fourr.) Marsilly, 1872 (cd_nom 1051004)

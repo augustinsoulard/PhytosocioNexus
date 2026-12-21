@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Muscipula portensis (L.) Fourr., 1868 (cd_nom 108914)
+- Silene anastomosans Lag., 1816 (cd_nom 123386)
+- Silene bicolor Thore, 1803 (cd_nom 123410)
+- Silene bolivarii Pau, 1921 (cd_nom 123414)
+- Silene polyphylla L., 1753 (cd_nom 123595)

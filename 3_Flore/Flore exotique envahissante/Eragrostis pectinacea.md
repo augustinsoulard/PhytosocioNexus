@@ -51,3 +51,25 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Eragrostis brizoides Schult., 1824 (cd_nom 96581)
+- Eragrostis cognata Steud., 1854 (cd_nom 96587)
+- Eragrostis nigricans (Kunth) Steud., 1854 (cd_nom 160818)
+- Eragrostis nuttaliana Steud., 1840 (cd_nom 96617)
+- Eragrostis pectinacea (Michx.) Steud., 1854 (cd_nom 160858)
+- Eragrostis pectinacea var. pectinacea (Michx.) Nees, 1841 (cd_nom 741207)
+- Eragrostis pensylvanica Scheele, 1844 (cd_nom 96625)
+- Eragrostis pilosa var. pectinacea (Michx.) Heynh., 1846 (cd_nom 146449)
+- Eragrostis purshii var. delicatula Munro ex Scribn., 1883 (cd_nom 619386)
+- Eragrostis refracta (Mühl.) Scribn., 1894 (cd_nom 160819)
+- Eragrostis subatra Jedwabn., 1924 (cd_nom 160820)
+- Eragrostis unionis Steud., 1854 (cd_nom 96642)
+- Poa diandra Schrad., 1838 (cd_nom 619387)
+- Poa eragrostis Elliott, 1816 (cd_nom 619384)
+- Poa nigricans Kunth, 1816 (cd_nom 619388)
+- Poa nuttallii Kunth, 1829 (cd_nom 114302)
+- Poa pectinacea Michx., 1803 (cd_nom 114318)
+- Poa pilosa Muhl., 1817 (cd_nom 114325)
+- Poa refracta Muhl., 1813 (cd_nom 619385)
+- Poa tenella Nutt., 1818 (cd_nom 114403)

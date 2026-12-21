@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chrysanthemum cinerariifolium (Trevir.) Vis., 1847 (cd_nom 91030)
+- Chrysanthemum turraeanum Vis., 1826 (cd_nom 91080)
+- Pyrethrum cinerariifolium Trevir., 1820 (cd_nom 116502)
+- Pyrethrum elongatum Duch., 1858 (cd_nom 116505)

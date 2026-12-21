@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Association à Hordeum murinum sensu Molin. 1936.
 
 **Description :** Végétation herbacée plutôt basse, de recouvrement variable dominée au début du printemps par Asphodelus fistulosus avant que les graminées ne se développent complètement.
 
@@ -23,3 +22,6 @@ Chorologie BdR (13) : Environs du port du Frioul, zones urbaines de Marseille (N
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Asphodelo%20fistulosi-Hordeetum%20leporini.png)
+
+## Synonymes
+- Association à Hordeum murinum sensu Molin. 1936

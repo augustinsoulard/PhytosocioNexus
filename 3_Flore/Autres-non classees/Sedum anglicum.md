@@ -34,3 +34,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Sedum anglicum subsp. anglicum Huds., 1778 (cd_nom 140853)
+- Sedum anglicum subsp. pyrenaicum (Lange) Laínz, 1963 (cd_nom 140854)
+- Sedum hudsonianum Lange, 1857 (cd_nom 122184)
+- Sedum pyrenaicum Lange, 1857 (cd_nom 122234)

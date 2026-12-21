@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 9
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Spartina anglica C.E.Hubb., 1978 (cd_nom 124425)
+- Spartina x townsendii var. anglica (C.E.Hubb.) Lambinon & Maquet, 1983 (cd_nom 151969)

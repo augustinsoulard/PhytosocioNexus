@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium sericeum Benth., 1832 (cd_nom 96259)
+- Epilobium x hybridum Schur, 1866 (cd_nom 96355)
+- Epilobium x intermedium Ruhmer (cd_nom 96360)
+- Epilobium x subhirsutum Gennari, 1851 (cd_nom 96416)

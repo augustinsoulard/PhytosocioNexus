@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scorzonera asphodeloides Wallr., 1815 (cd_nom 121938)
+- Scorzonera glastifolia Willd., 1803 (cd_nom 121955)
+- Scorzonera hispanica proles glastifolia (Willd.) Rouy, 1908 (cd_nom 153967)
+- Scorzonera hispanica subsp. glastifolia (Willd.) Arcang., 1882 (cd_nom 140809)
+- Scorzonera hispanica var. asphodeloides (Wallr.) DC., 1838 (cd_nom 151338)
+- Scorzonera hispanica var. glastifolia (Willd.) W.D.J.Koch, 1838 (cd_nom 151339)

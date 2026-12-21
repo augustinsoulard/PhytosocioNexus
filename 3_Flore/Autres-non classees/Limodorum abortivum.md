@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Centrosis abortiva (L.) Sw., 1829 (cd_nom 89894)
+- Jonorchis abortiva (L.) Beck, 1890 (cd_nom 104059)
+- Lequeetia violacea Bubani, 1902 (cd_nom 105755)
+- Orchis abortiva L., 1753 (cd_nom 110787)

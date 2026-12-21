@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Anemanthus ranunculoides (L.) Fourr., 1868 (cd_nom 82587)
+- Anemonanthea ranunculoides (L.) Gray, 1822 (cd_nom 82590)
+- Anemone lutea Lam., 1779 (cd_nom 82629)
+- Anemone nemorosa subsp. ranunculoides (L.) Ces., 1844 (cd_nom 1079953)
+- Anemone ranunculiflora St.-Lag., 1880 (cd_nom 82655)
+- Anemone ranunculoides subsp. europaea Korsh., 1892 (cd_nom 131409)
+- Anemone ranunculoides subsp. ranunculoides L., 1753 (cd_nom 131410)
+- Anemone ranunculoides subsp. wockeana (Asch. & Graebn.) Hegi, 1912 (cd_nom 957562)
+- Anemone ranunculoides var. wockeana Asch. & Graebn., 1898 (cd_nom 1079952)
+- Anemonoides ranunculoides (L.) Holub, 1973 (cd_nom 82687)
+- Pulsatilla ranunculoides (L.) Schrank, 1789 (cd_nom 116455)

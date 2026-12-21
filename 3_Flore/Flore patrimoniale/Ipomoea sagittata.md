@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Convolvulus sagittifolius Michx., 1803 (cd_nom 92351)
+- Convolvulus wheleri Vahl, 1791 (cd_nom 92368)
+- Ipomoea diversifolia Didr., 1854 (cd_nom 103681)

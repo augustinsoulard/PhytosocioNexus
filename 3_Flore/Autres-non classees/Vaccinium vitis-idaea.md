@@ -35,3 +35,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Myrtillus exigua Bubani, 1899 (cd_nom 109173)
+- Rhodococcum minus (Lodd., G. Lodd. & W. Lodd.) Avrorin, 1958 (cd_nom 117672)
+- Rhodococcum vitis-idaea (L.) Avrorin, 1958 (cd_nom 117673)
+- Vaccinium ellipticum F. Gérard, 1890 (cd_nom 620993)
+- Vaccinium jesoense Miq., 1863 (cd_nom 128342)
+- Vaccinium nemorosum Salisb., 1796 (cd_nom 128346)
+- Vaccinium punctatum Lam., 1779 (cd_nom 128349)
+- Vaccinium punctatum var. ellipticum Rouy, 1908 (cd_nom 152326)
+- Vaccinium punctifolium Stokes, 1812 (cd_nom 128350)
+- Vaccinium rubrum Dulac, 1867 (cd_nom 128351)
+- Vaccinium vitis-idaea [rang non précisé] majus Lodd., G.Lodd. & W.Lodd., 1816 (cd_nom 152329)
+- Vaccinium vitis-idaea [rang non précisé] minus Lodd., G.Lodd. & W.Lodd., 1825 (cd_nom 620992)
+- Vaccinium vitis-idaea subsp. minus (Lodd., G.Lodd. & W.Lodd.) Hultén, 1937 (cd_nom 142049)
+- Vaccinium vitis-idaea subsp. vitis-idaea L., 1753 (cd_nom 142050)
+- Vitis-idaea punctata Moench, 1794 (cd_nom 129946)
+- Vitis-idaea punctifolia Gray, 1821 (cd_nom 129947)

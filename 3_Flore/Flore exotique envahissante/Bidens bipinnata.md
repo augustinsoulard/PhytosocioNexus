@@ -50,3 +50,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bidens bipinnatus L. (cd_nom 85941)
+- Bidens chinensis Willd., 1803 (cd_nom 85947)
+- Bidens decomposita Wall., 1829 (cd_nom 85952)
+- Bidens wallichii DC., 1836 (cd_nom 85990)
+- Kerneria bipinnata (L.) Godr. & Gren., 1850 (cd_nom 104489)

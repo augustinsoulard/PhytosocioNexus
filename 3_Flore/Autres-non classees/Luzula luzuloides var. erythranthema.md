@@ -35,3 +35,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Luzula albida var. cuprina Rochel, 1828 (cd_nom 148444)
+- Luzula albida var. erythranthema Wallr., 1822 (cd_nom 148445)
+- Luzula albida var. rubella Hoppe ex Wender., 1839 (cd_nom 106855)
+- Luzula albida var. rubella Hoppe ex Mert. & W.D.J.Koch, 1826 (cd_nom 148446)
+- Luzula angustifolia subsp. rubella (Hoppe ex Mert. & W.D.J.Koch) K.Richt., 1890 (cd_nom 137483)
+- Luzula cuprina Rochel ex Schult., 1814 (cd_nom 106824)
+- Luzula luzuloides subsp. cuprina (Rochel ex Asch. & Graebn.) Chrtek & Křísa, 1974 (cd_nom 137501)
+- Luzula luzuloides subsp. rubella (Hoppe ex Mert. & W.D.J.Koch) Holub, 1983 (cd_nom 137503)
+- Luzula luzuloides subsp. tenacissima Vivant, 1979 (cd_nom 137504)
+- Luzula nemorosa var. cuprina Rochel ex Asch. & Graebn., 1904 (cd_nom 148453)
+- Luzula rubella Hoppe ex Gaudin, 1828 (cd_nom 106856)

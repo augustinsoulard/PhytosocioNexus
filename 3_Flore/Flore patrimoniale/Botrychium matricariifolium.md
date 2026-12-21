@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Botrychium lunaria subsp. matricariifolium (A.Braun ex Döll) Hartm., 1846 (cd_nom 132174)
+- Botrychium lunaria var. matricariifolium A.Braun ex Döll, 1843 (cd_nom 144310)
+- Botrychium neglectum Alph.Wood, 1847 (cd_nom 86190)
+- Botrychium ramosum (Roth) Asch. ex P. Fourn., 1934 (cd_nom 86193)
+- Botrychium ramosum (Roth) Asch., 1864 (cd_nom 161021)
+- Botrychium tenellum Ångstr., 1854 (cd_nom 86201)
+- Osmunda lunaria var. matricariifolia Retz., 1779 (cd_nom 149132)
+- Osmunda ramosa Roth, 1788 (cd_nom 111814)

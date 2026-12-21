@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Anisophyllum humifusum (Willd.) Klotzsch & Garcke, 1860 (cd_nom 82763)
+- Chamaesyce humifusa (Willd.) Prokh., 1937 (cd_nom 90531)
+- Euphorbia polygonisperma Godr. & Gren., 1855 (cd_nom 97620)
+- Euphorbia pseudochamaesyce Fisch. & C.A.Mey., 1843 (cd_nom 97627)

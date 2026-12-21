@@ -40,3 +40,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Alsine tenuifolia subsp. viscosa (Schreb.) Nyman, 1878 (cd_nom 131255)
+- Alsine viscosa Schreb., 1771 (cd_nom 81801)
+- Alsinella viscosa (Schreb.) Hartm., 1823 (cd_nom 81817)
+- Arenaria pentandra Dufour, 1821 (cd_nom 83629)
+- Arenaria viscosa (Schreb.) Fr., 1828 (cd_nom 83681)
+- Minuartia hybrida subsp. viscosa (Schreb.) Jauzein, 1995 (cd_nom 137825)
+- Minuartia piskemovii Klokov, 1952 (cd_nom 108611)
+- Minuartia tenuifolia subsp. viscosa (Schreb.) Briq., 1910 (cd_nom 137852)
+- Minuartia viscosa (Schreb.) Schinz & Thell., 1907 (cd_nom 108623)

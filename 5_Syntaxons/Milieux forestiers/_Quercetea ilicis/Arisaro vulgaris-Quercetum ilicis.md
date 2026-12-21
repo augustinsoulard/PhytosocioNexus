@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Lauro - Quercetum ilicis sensu Barbero & Loisel 1983.
 
 
 **Description :** Végétation arborescente fermée, structurée par Quercus ilex, associant parfois Pinus halepensis. Les strates arbustive et herbacée montrent généralement des recouvrements très faibles, ne comprenant que quelques espèces tolérant l'ombre.
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Forêt très marginale dans le département, présente uni
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Arisaro%20vulgaris-Quercetum%20ilicis.png)
+
+## Synonymes
+- Lauro - Quercetum ilicis sensu Barbero & Loisel 1983

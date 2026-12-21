@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium compositum subsp. calvaricum Zahn, 1923 (cd_nom 135551)
+- Hieracium compositum subsp. catalaunicum (Arv.-Touv. & Gaut.) Zahn, 1923 (cd_nom 135552)
+- Hieracium neocerinthe subsp. compositum (Lapeyr.) Bonnier, 1924 (cd_nom 136011)
+- Hieracium neocerinthe subsp. regale (Arv.-Touv.) Bonnier, 1924 (cd_nom 136013)
+- Hieracium regale Arv.-Touv., 1886 (cd_nom 102457)

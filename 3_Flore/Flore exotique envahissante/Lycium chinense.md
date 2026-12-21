@@ -50,3 +50,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Jasminoides rhombifolia Moench, 1794 (cd_nom 104031)
+- Lycium chinense subsp. rhombifolium (Moench) Thell., 1912 (cd_nom 137528)
+- Lycium chinense var. ovatum (Loisel.) C.K.Schneid., 1911 (cd_nom 148460)
+- Lycium halimifolium var. lanceolatum (Veill.) C.K.Schneid., 1911 (cd_nom 148461)
+- Lycium halimifolium var. subglobosum (Dunal) C.K.Schneid., 1911 (cd_nom 148462)
+- Lycium lanceolatum Veill., 1830 (cd_nom 106972)
+- Lycium megistocarpum Dunal, 1852 (cd_nom 106974)
+- Lycium ovatum Loisel., 1830 (cd_nom 106976)
+- Lycium rhombifolium (Moench) Dippel, 1888 (cd_nom 106977)
+- Lycium sinense auct. non Lam. (cd_nom 106980)
+- Lycium subglobosum Dunal, 1852 (cd_nom 106981)
+- Teremis turbinata Raf., 1838 (cd_nom 125915)

@@ -24,3 +24,8 @@ auteurs:
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Protection** : régionale
 * **Intérêt patrimonial PACA** : FORT
+
+## Synonymes
+- Milium scabrum Rich., 1809 (cd_nom 108551)
+- Milium vernale proles scabrum (Rich.) Rouy, 1913 (cd_nom 153497)
+- Milium vernale var. scabrum (Rich.) Cout., 1913 (cd_nom 148737)

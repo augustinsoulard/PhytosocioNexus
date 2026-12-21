@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Silene crassicaulis Willk. & Costa, 1859 (cd_nom 123456)
+- Silene italica subsp. nemoralis (Waldst. & Kit.) Nyman, 1878 (cd_nom 141163)
+- Silene italica var. crassicaulis Burnat & Barbey (cd_nom 161648)
+- Silene italica var. tomentosa Rouy & Foucaud, 1896 (cd_nom 151804)
+- Silene jundzillii Zapał., 1911 (cd_nom 123516)
+- Silene nemoralis var. pedemontana Burnat & Barbey, 1882 (cd_nom 151808)
+- Silene nemoralis var. platypetala Griseb., 1843 (cd_nom 151809)

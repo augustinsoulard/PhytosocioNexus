@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus godronii subsp. winteri (P.J.Müll. ex Focke) P.Fourn., 1928 (cd_nom 140208)
+- Rubus hedycarpus proles winteri (P.J.Müll. ex Focke) Boulay, 1900 (cd_nom 153898)
+- Rubus hedycarpus subsp. winteri P.J.Müll. ex Focke, 1877 (cd_nom 140220)
+- Rubus pubescens subsp. winteri (P.J.Müll. ex Focke) Nyman, 1878 (cd_nom 140260)

@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Silene graminea auct. non Vis. ex Rchb., 1844 (cd_nom 123497)
+- Silene vallesia proles graminea sensu Rouy & Foucaud, 1896 (cd_nom 154018)
+- Silene vallesia subsp. graminea auct. non (Vis. ex Rchb.) Nyman, 1878 (cd_nom 141199)
+- Silene vallesia var. graminea sensu Godr., 1848 (cd_nom 151836)

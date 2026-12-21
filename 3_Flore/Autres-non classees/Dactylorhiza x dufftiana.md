@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x approximata Rouy, 1912 (cd_nom 111029)
+- Orchis x dufftiana M.Schulze, 1894 (cd_nom 111075)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Spartio juncei - Clematidetum vitalbae R. J. Loisel 1976 nom. ined. 
 
 Physionomie : Végétation arbustive (jusqu’à 2.5 m) dense, généralement dominée par [[Spartium junceum]] où s’enchevêtrent fréquemment des lianes et en particulier [[Clematis vitalba]]. La strate herbacée est d'un recouvrement variable : perte progressive des espèces héliophiles du [[Brachypodion phoenicoidis]] avec la maturation de la communauté arbustive. 
 
@@ -26,3 +25,6 @@ Précision dynamique : Colonisée par [[Pinus halepensis]], cette végétation �
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Spartio%20juncei-Clematidetum%20vitalbae.png)
+
+## Synonymes
+- Spartio juncei - Clematidetum vitalbae R. J. Loisel 1976 nom. ined

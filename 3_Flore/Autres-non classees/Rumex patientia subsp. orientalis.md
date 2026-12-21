@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Rumex lonaczewskii Klokov, 1952 (cd_nom 119526)
+- Rumex orientalis Bernh. ex Schult.f., 1830 (cd_nom 119553)

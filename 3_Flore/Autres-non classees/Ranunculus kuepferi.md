@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Ranunculus pyrenaeus subsp. kuepferi (Greuter & Burdet) J.-M.Tison, 2010 (cd_nom 620404)
+- Ranunculus pyrenaeus var. plantagineus sensu Bonnier (cd_nom 161122)

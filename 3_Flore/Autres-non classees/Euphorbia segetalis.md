@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Esula segetalis (L.) Haw., 1812 (cd_nom 97383)
+- Keraselma segetalis (L.) Raf., 1838 (cd_nom 104480)
+- Tithymalus cinerascens Moench, 1794 (cd_nom 126725)
+- Tithymalus leptophyllus Bubani, 1897 (cd_nom 126745)
+- Tithymalus segetalis (L.) Lam., 1779 (cd_nom 126772)
+- Tithymalus segetalis (L.) Hill, 1768 (cd_nom 1009445)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Aspidium munitum Kaulf., 1824 (cd_nom 1038884)

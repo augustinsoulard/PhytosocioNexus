@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Anemone scherfelii Ullep., 1887 (cd_nom 82661)
+- Preonanthus scherfelii (Ullep.) Skalický, 1985 (cd_nom 115821)
+- Pulsatilla alba auct. non Rchb., 1832, sensu Tutin, 1964 (cd_nom 116439)
+- Pulsatilla alba auct. non Rchb., 1832, sensu Akeroyd, 1993 (cd_nom 620369)
+- Pulsatilla alpina var. alba sensu P.Fourn., 1936 (cd_nom 150337)

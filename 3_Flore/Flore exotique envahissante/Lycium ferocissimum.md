@@ -26,7 +26,7 @@ sources:
 - **Port** : arbrisseau épineux, à épines axillaires fortes et vulnérantes.
 - **Feuilles** : entières, obovales à elliptiques, alternes, subsessiles ou avec un pétiole très court, à limbe charnu, vert vif souvent brillant.
 
-**Milieux** : ****
+**Milieux** : 
 **Type de reproduction / propagation** : Le Lyciet féroce se reproduit de manière sexuée par graines. La pollinisation est réalisée par les insectes. Les plantes âgées de 2 ans ou plus produisent des graines. Chaque plante peut produire des centaines voire des milliers de fruits par an, et chaque fruit contient plusieurs dizaines de graines.
 
 Ses fruits sont dispersés par les animaux qui les consomment (endozoochorie). Les graines peuvent également être dispersées par l'eau et les activités humaines. Les graines peuvent germer toute l'année, mais germent surtout au printemps et en automne. Elles présentent un taux de germination de 60 à 80 % entre 5°C et 25°C à la lumière. Les graines sont relativement tolérantes au sel.
@@ -34,12 +34,12 @@ Ses fruits sont dispersés par les animaux qui les consomment (endozoochorie). L
 Le Lyciet féroce se reproduit également de manière asexuée par des drageons, à partir de fragments de racines ou de tiges, et rejette de souche.
 **Type(s) biologique** : Nanophanérophyte
 
-**Impacts écologiques** : **Local : **La première station de Lyciet féroce a été découverte en France métropolitaine fin 2019, dans le département de l'Aude. Située au lieu-dit « La Corrège » à Leucate, il forme une grande population en haie avec une hauteur de 5 m au bord d’une piste cyclable, régulièrement faucardée et rejetant abondamment par drageonnement. Des arbustes de différentes tailles allant de 50 cm à 2-3 mètres sont disséminés. Un total de 700 individus a été recensé sur une surface de 74 ha. Les populations pourraient à moyen terme atteindre les habitats d’intérêts à proximité (dunes naturelles) où elles auraient un impact plus fort.
+**Impacts écologiques** : **Local:** La première station de Lyciet féroce a été découverte en France métropolitaine fin 2019, dans le département de l'Aude. Située au lieu-dit « La Corrège » à Leucate, il forme une grande population en haie avec une hauteur de 5 m au bord d’une piste cyclable, régulièrement faucardée et rejetant abondamment par drageonnement. Des arbustes de différentes tailles allant de 50 cm à 2-3 mètres sont disséminés. Un total de 700 individus a été recensé sur une surface de 74 ha. Les populations pourraient à moyen terme atteindre les habitats d’intérêts à proximité (dunes naturelles) où elles auraient un impact plus fort.
 
-**D'après la bibliographie : **Le Lyciet féroce est particulièrement envahissant dans les zones côtières, les dunes et les bords de cours d'eau. En Australie, la formation de fourrés de Lyciet féroce sur les dunes élimine la flore indigène et modifie la qualité de l’habitat pour la reproduction et la nidification de certains oiseaux. Il peut également blesser la faune sauvage, et servir d'abri pour des espèces de faune exotiques envahissantes.
-**Impacts sanitaires** : **D'après la bibliographie : **Les épines du Lyciet féroce sont robustes et persistantes, elles peuvent blesser les humains et crever les pneus de véhicule (dans le cas où des rameaux cassés se trouvent au sol). Contrairement aux lyciets produisant des baies de Goji (*L. barbarum, L. chinense*), les baies de *L. ferocissimum* sont toxiques (risque exacerbé par l’engouement autour de l’utilisation des baies de Goji).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le Lyciet féroce peut envahir des bords de routes, des voies ferrées, des pâturages peu gérés ou dégradés. Il produit des barrières épineuses denses impénétrables. Il n'est pas comestible (voir toxique) pour le bétail et ses épines peuvent blesser les animaux domestiques. Il peut être vecteur de certaines maladies des Solanacées cultivées.
-**Aspects positifs** : **D'après la bibliographie : **Les lyciets sont souvent plantés en haies. Les animaux sauvages consomment les fruits des lyciets.
+**D'après la bibliographie:** Le Lyciet féroce est particulièrement envahissant dans les zones côtières, les dunes et les bords de cours d'eau. En Australie, la formation de fourrés de Lyciet féroce sur les dunes élimine la flore indigène et modifie la qualité de l’habitat pour la reproduction et la nidification de certains oiseaux. Il peut également blesser la faune sauvage, et servir d'abri pour des espèces de faune exotiques envahissantes.
+**Impacts sanitaires** : **D'après la bibliographie:** Les épines du Lyciet féroce sont robustes et persistantes, elles peuvent blesser les humains et crever les pneus de véhicule (dans le cas où des rameaux cassés se trouvent au sol). Contrairement aux lyciets produisant des baies de Goji (*L. barbarum, L. chinense*), les baies de *L. ferocissimum* sont toxiques (risque exacerbé par l’engouement autour de l’utilisation des baies de Goji).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le Lyciet féroce peut envahir des bords de routes, des voies ferrées, des pâturages peu gérés ou dégradés. Il produit des barrières épineuses denses impénétrables. Il n'est pas comestible (voir toxique) pour le bétail et ses épines peuvent blesser les animaux domestiques. Il peut être vecteur de certaines maladies des Solanacées cultivées.
+**Aspects positifs** : **D'après la bibliographie:** Les lyciets sont souvent plantés en haies. Les animaux sauvages consomment les fruits des lyciets.
 
 **Gestion** :
 - **Prévention** : **Eviter de planter** le Lyciet féroce, et ne pas le rejeter dans la nature. L'espèce est nouvelle en France, des prospections peuvent être réalisées afin de réaliser une **détection précoce**. Toute nouvelle observation doit être signalée au CBNMed.
@@ -74,9 +74,9 @@ Le Lyciet féroce se régénère rapidement à la suite d'un **incendie** ou d'u
 - **Podda L., Santo A., Puddu S., Biagini L., Bacchetta G., 2015**. Germination ecophysiology of three invasive Solanaceae species in Sardinia (Italy). *II International Plant Science Conference. 110th Congresso della Società Botanica Italiana. Pavia, Italy*.
 - **Victoria State Government. 2020**. African boxthorn (*Lycium ferocissimum*). Agriculture Victoria. [En ligne] http://vro.agriculture.vic.gov.au/dpi/vro/vrosite.nsf/pages/weeds_shrubs_african_boxthorn (consulté le 3/03/2022)
 
-**Citation recommandée** : **CBNMed, 2022**. **Lycium ferocissimum** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr * *Auteurs CBNMed : MLB, KD, MH, CC, CS*,* MF* *Révision : 2022*
-**Auteurs CBNMed** : MLB, KD, MH, CC, CS*,* MF* *Révision : 2022*
-**Révision** : 2022*
+**Citation recommandée** : **CBNMed, 2022**. *Lycium ferocissimum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS, MF
+**Révision** : 2022
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=966301)
 

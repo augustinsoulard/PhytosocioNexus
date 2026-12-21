@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca alpina subsp. briquetii (St.-Yves) Markgr.-Dann., 1976 (cd_nom 134481)
+- Festuca alpina var. briquetii (St.-Yves) Gamisans, 1974 (cd_nom 146624)
+- Festuca ovina var. briquetii St.-Yves, 1922 (cd_nom 146907)
+- Festuca vizzavonae sensu Markgr.-Dann., 1980 (cd_nom 98610)

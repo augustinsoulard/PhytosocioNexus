@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Arctium lanuginosum Lam., 1779 (cd_nom 83498)
+- Berardia subacaulis Vill., 1779 (cd_nom 85760)
+- Onopordum rotundifolium All., 1785 (cd_nom 110267)
+- Vilaria subacaulis (Vill.) Guett., 1779 (cd_nom 129431)

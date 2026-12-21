@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Vimen repens (L.) Raf., 1838 (cd_nom 129459)

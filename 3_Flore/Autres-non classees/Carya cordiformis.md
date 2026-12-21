@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Carya amara Nutt., 1818 (cd_nom 610677)
+- Carya amara (F.Michx.) Nutt. ex Elliott, 1824 (cd_nom 995179)
+- Juglans amara F.Michx., 1810 (cd_nom 995180)
+- Juglans cordiformis Wangenh., 1787 (cd_nom 995182)

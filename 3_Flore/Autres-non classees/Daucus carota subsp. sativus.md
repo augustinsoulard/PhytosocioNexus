@@ -35,3 +35,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carota sativa Rupr., 1860 (cd_nom 89193)
+- Carota sylvestris Rupr., 1869 (cd_nom 89194)
+- Daucus carota Mill., 1768 (cd_nom 94504)
+- Daucus carota 'Sativus' (cd_nom 707816)
+- Daucus carota subsp. sativus (Hoffm.) Arcang., 1882 (cd_nom 133743)
+- Daucus carota subsp. sativus (DC.) Thell. (cd_nom 456843)
+- Daucus carota var. sativus DC., 1830 (cd_nom 456036)
+- Daucus carota var. sativus Hoffm., 1791 (cd_nom 707950)
+- Daucus sativus (Hoffm.) hort. ex Pass., 1852 (cd_nom 94546)

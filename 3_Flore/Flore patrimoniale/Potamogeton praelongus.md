@@ -41,3 +41,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Potamogeton flexicaulis Dethard., 1809 (cd_nom 115254)
+- Potamogeton lucens Weber, 1780 (cd_nom 115271)
+- Potamogeton praelongus var. angustifolius Rouy, 1912 (cd_nom 150034)
+- Potamogeton praelongus var. brevifolius Čelak., 1886 (cd_nom 150035)
+- Potamogeton praelongus var. ellipticifolius Rouy, 1912 (cd_nom 150036)
+- Potamogeton praelongus var. magninii Rouy, 1912 (cd_nom 150037)
+- Potamogeton praelongus var. stipularis Rouy, 1912 (cd_nom 150038)

@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hermodactylus bispathaceus Sweet, 1832 (cd_nom 619757)
+- Hermodactylus longifolius Sweet, 1838 (cd_nom 101390)
+- Hermodactylus repens Sweet, 1838 (cd_nom 101391)
+- Hermodactylus tuberosus (L.) Salisb., 1812 (cd_nom 101392)
+- Hermodactylus tuberosus subsp. longifolius (Sweet) K.Richt., 1890 (cd_nom 135309)
+- Iris bispathacea (Sweet) Spach, 1846 (cd_nom 103713)
+- Iris longifolia (Sweet) Spach, 1846 (cd_nom 103747)

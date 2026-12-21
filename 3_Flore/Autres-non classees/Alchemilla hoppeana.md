@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alchemilla alpina var. hoppeana Rchb., 1832 (cd_nom 618697)

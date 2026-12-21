@@ -35,3 +35,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Digitaria aequiglumis var. laetevirens (Mez) Henrard, 1950 (cd_nom 146173)
+- Digitaria campestris Henrard, 1934 (cd_nom 94971)
+- Digitaria debilis sensu P.Fourn., 1934 (cd_nom 94976)
+- Digitaria laetevirens Mez, 1921 (cd_nom 94986)
+- Panicum aequiglume Hack. & Arechav., 1894 (cd_nom 112087)
+- Panicum aequiglume var. tenerrimum Arechav., 1894 (cd_nom 149153)
+- Panicum debile auct. non Desf., 1798, sensu Phil. (cd_nom 112127)
+- Panicum debile var. aequiglume (Hack. & Arechav.) Hack., 1904 (cd_nom 149169)
+- Panicum ramosum Arechav., 1894 (cd_nom 112230)
+- Panicum tridactylum Phil., 1896 (cd_nom 112248)
+- Syntherisma aequiglumis (Hack. & Arechav.) Hitchc., 1909 (cd_nom 125379)

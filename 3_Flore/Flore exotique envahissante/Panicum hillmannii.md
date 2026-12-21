@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : plante annuelle dressée ou en touffes fasciculées.
+- **Port** : plante annuelle dressée ou en touffes fasciculées.
 - **Confusions possibles** : avec les autres panics (7 espèces en France méditerranéenne continentale, tous exotiques sauf *Panicum repens*) dont la détermination est délicate. Il est très proche de **P. capillare **(certains auteurs considèrent** Panicum hillmannii **comme une sous-espèce de** P. capillare**). *P. hillmannii* aurait les fleurs fertiles plus foncées et à cicatrice basale en forme de lune remontant dechaque côté de plus de 0,3 mm.
 
 **Milieux** : **Berges et ripisylves ; Milieux anthropiques**
@@ -43,9 +43,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Aucun impact écologique n'est recensé actuellement dans les milieux naturels.
-**Impacts sanitaires** : **D'après la bibliographie : **D'après la bibliographie, le panic de Hillman serait toxique pour les kangourous (les impacts sanitaires sur le bétail n'est pas connu à ce jour).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le panic de Hillman est une adventice des champs de maïs en Europe.
+**Impacts écologiques** : **D'après la bibliographie:** Aucun impact écologique n'est recensé actuellement dans les milieux naturels.
+**Impacts sanitaires** : **D'après la bibliographie:** D'après la bibliographie, le panic de Hillman serait toxique pour les kangourous (les impacts sanitaires sur le bétail n'est pas connu à ce jour).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le panic de Hillman est une adventice des champs de maïs en Europe.
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion du panic de Hillman** : ne pas accepter de recevoir de la terre dont on ignore la provenance.
@@ -62,7 +62,8 @@ sources:
 - **Király G., Alegro A., 2015**. Re-evaluation of the *Panicum capillare* complex (Poaceae) in Croatia. *Acta Botanica Croatica*, 74: 173-179.
 - **Verloove F., 2001**. A revision of the genus *Panicum* (Poaceae, Paniceae) in Belgium. *Systematics and Geography of Plants* 53-72.
 - **Verloove F., 2011**. *Panicum hillmanii *[en ligne]. Manual of the Alien Plants of Belgium. Disponible sur : http://alienplantsbelgium.be/content/panicum-hillmanii (page consultée le 13/02/2020)
-- *Auteurs CBNMed : MLB, KD, MH, CC, CS Révision : 2021*
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=112160)
 
@@ -84,3 +85,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Panicum capillare subsp. hillmanii (Chase) Freckmann & Lelong, 2002 (cd_nom 789278)

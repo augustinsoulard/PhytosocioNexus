@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium bauhinii Schult., 1809 (cd_nom 101698)
+- Hieracium bauhinii subsp. bauhinii Schult., 1809 (cd_nom 162517)
+- Hieracium bauhinii subsp. heotinum (Nägeli & Peter) Zahn (cd_nom 135424)
+- Hieracium bauhinii subsp. hispidissimum Rehm. (cd_nom 135425)
+- Hieracium bauhinii subsp. polyanthemum (Nägeli & Peter) Zahn (cd_nom 135427)
+- Hieracium bauhinii subsp. spathuligerum (Nägeli & Peter) Zahn (cd_nom 135428)
+- Hieracium magyaricum Nägeli & Peter, 1885 (cd_nom 102195)
+- Hieracium magyaricum subsp. polyanthemum Nägeli & Peter (cd_nom 619612)
+- Hieracium praealtum subsp. bauhinii (Schult.) Petunn. (cd_nom 619611)
+- Pilosella bauhinii (Schult.) Arv.-Touv., 1881 (cd_nom 113510)
+- Pilosella bauhinii subsp. magyarica (Peter) S.Braüt., 2012 (cd_nom 719282)

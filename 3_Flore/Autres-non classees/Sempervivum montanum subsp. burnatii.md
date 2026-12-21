@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Sempervivum montanum var. burnatii (Wettst. ex Hayek) Praeger, 1932 (cd_nom 613604)

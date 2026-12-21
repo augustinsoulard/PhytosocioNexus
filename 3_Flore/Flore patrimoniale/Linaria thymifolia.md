@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum glaucum Thore, 1803 (cd_nom 83042)
+- Antirrhinum thymifolium Vahl, 1791 (cd_nom 83088)

@@ -21,3 +21,6 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium lansicum Arv.-Touv., 1873 (cd_nom 102127)

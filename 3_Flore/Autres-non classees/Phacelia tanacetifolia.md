@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Phacelia tanacetifolia var. cinerea Brand, 1912 (cd_nom 149311)
+- Phacelia tanacetifolia var. pseudodistans Brand, 1913 (cd_nom 149312)
+- Phacelia tripinnata hort. ex Fisch., C.A. Mey. & Avé-Lall., 1846 (cd_nom 112916)

@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Armeria alliacea var. littorifuga (Bernis) O.Bolòs & Vigo, 1979 (cd_nom 143786)
+- Armeria canescens subsp. littorifuga (Bernis) Malag., 1968 (cd_nom 154709)
+- Armeria foucaudii Beck, 1898 (cd_nom 83822)
+- Armeria majellensis auct. non Boiss., 1848 (cd_nom 83830)
+- Armeria maritima subvar. littorifuga Bernis, 1955 (cd_nom 152769)
+- Statice majellensis auct. non (Boiss.) F.T.Hubb. ex L.H.Bailey, 1916, sensu P.Fourn., 1937 (cd_nom 124908)

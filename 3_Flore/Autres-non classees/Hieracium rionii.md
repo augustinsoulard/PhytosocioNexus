@@ -30,3 +30,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium bifidum subsp. amoenobium Zahn, 1916 (cd_nom 135435)
+- Hieracium bifidum subsp. nicaeanum Zahn, 1921 (cd_nom 135452)
+- Hieracium bifidum subsp. nicaeense Zahn, 1916 (cd_nom 135453)
+- Hieracium caesioides subsp. bordigherae Zahn, 1921 (cd_nom 135494)
+- Hieracium caesioides subsp. diamantense Zahn, 1921 (cd_nom 135495)
+- Hieracium caesioides subsp. pectinatifrons Zahn, 1916 (cd_nom 135500)
+- Hieracium caesioides subsp. rionii (Gremli) Zahn, 1916 (cd_nom 135503)
+- Hieracium caesioides subsp. supraglauciforme Zahn, 1916 (cd_nom 135505)
+- Hieracium pellitum subsp. prasinelloides Zahn, 1921 (cd_nom 136097)

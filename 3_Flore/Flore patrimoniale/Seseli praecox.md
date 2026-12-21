@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Seseli bocconei subsp. praecox Gamisans, 1972 (cd_nom 141037)

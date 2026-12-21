@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium x kochianum M.Loehr, 1842 (cd_nom 91526)
+- Cirsium x laciniatum Döll, 1843 (cd_nom 91529)
+- Cirsium x palatinum Sch.Bip. ex Döll, 1843 (cd_nom 91552)

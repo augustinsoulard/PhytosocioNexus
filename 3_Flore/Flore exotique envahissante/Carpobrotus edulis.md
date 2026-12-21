@@ -41,18 +41,18 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : les impacts des griffes de sorcière ont été bien étudiés sur l'île de Bagaud (Parc national de Port-Cros, Var). Elles provoquent une diminution très nette de l’abondance et de la richesse des plantes indigènes, une modification des propriétés du sol et une restructuration des réseaux de pollinisateurs indigènes. Cette espèce représente une menace forte pour des espèces rares et menacées des écosystèmes littoraux méditerranéens comme le statice nain (*Limonium pseudominutum*) ou encore la romulée de Florent (*Romulea florentii*).
+**Impacts écologiques** : **Local:** En région PACA : les impacts des griffes de sorcière ont été bien étudiés sur l'île de Bagaud (Parc national de Port-Cros, Var). Elles provoquent une diminution très nette de l’abondance et de la richesse des plantes indigènes, une modification des propriétés du sol et une restructuration des réseaux de pollinisateurs indigènes. Cette espèce représente une menace forte pour des espèces rares et menacées des écosystèmes littoraux méditerranéens comme le statice nain (*Limonium pseudominutum*) ou encore la romulée de Florent (*Romulea florentii*).
 
-**D'après la bibliographie : **Les espèces du genre *Carpobrotus* figurent parmi les plantes introduites les plus problématiques et induisent de forts impacts négatifs sur la biodiversité à l'échelle locale et mondiale, se propageant dans des habitats naturels qui hébergent des taxons végétaux rares et endémiques tels que les îles et écosystèmes méditerranéens.
+**D'après la bibliographie:** Les espèces du genre *Carpobrotus* figurent parmi les plantes introduites les plus problématiques et induisent de forts impacts négatifs sur la biodiversité à l'échelle locale et mondiale, se propageant dans des habitats naturels qui hébergent des taxons végétaux rares et endémiques tels que les îles et écosystèmes méditerranéens.
 
 Les griffes de sorcière engendrent une diminution très nette de l’abondance et de la richesse des plantes indigènes, jusqu’à la disparition de certains groupes fonctionnels et / ou formes de vie (thérophytes, hémicryptophytes et chaméphytes) du fait de leur forte capacité d’exclusion compétitive (Levine *et al*., 2003). Les propriétés du sol sont modifiées (Vilà *et al*., 2006) par la production d'une litière lentement dégradable qui séquestre l’azote et perturbe les activités microbiennes du sol. Le réseau de pollinisateurs indigènes est restructuré (Morales & Traveset, 2009), se traduisant par une diminution des visites pollinisatrices (hyménoptères) pour les plantes indigènes telles que *Lotus cytisoides* et *Senecio leucanthemifolius* subsp. *crassifolius*.
 
 De plus, *Carpobrotus edulis* peut également favoriser les populations d'insectes herbivores généralistes, telles que les cicadellidés et les aphidés (Homoptera), au détriment des herbivores spécialistes ou des détritivores fouisseurs (Braschi, 2021). L’espèce modifie ainsi les réseaux trophiques des écosystèmes envahis en provoquant une réduction de l’abondance et une modification de la composition d’assemblages des consommateurs secondaires, pouvant induire un relâchement de la pression de prédation sur les consommateurs primaires.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique connu actuellement.
-**Aspects positifs** : **Local : **En région PACA et Occitanie : c'est une espèce plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson, 2010).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique connu actuellement.
+**Aspects positifs** : **Local:** En région PACA et Occitanie : c'est une espèce plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson, 2010).
 
-**D'après la bibliographie : **Les fruits sont riches en eau et en énergie et peuvent être consommés par les petits mammifères. Cette plante permet aussi d'offrir un gite à quelques espèces (reptiles par exemple).
+**D'après la bibliographie:** Les fruits sont riches en eau et en énergie et peuvent être consommés par les petits mammifères. Cette plante permet aussi d'offrir un gite à quelques espèces (reptiles par exemple).
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce.
@@ -105,9 +105,9 @@ D’Antonio (1993) propose de limiter l’expansion de la griffe de sorcière pa
 - **Vila M., Tessier M., Suehs C.M., Brundu G., Carta L., Galanidis A., Lambdon P., Manca M., Médail F., Moragues E., Traveset A., Troumbis A.Y. & Hulme P., 2006.** Local and regional assessments of the impacts of plant invaders on vegetation structure and soil properties of Mediterranean islands. Journal of Biogeography, 33: 853-861.
 - **Weber E, 2003.** Invasive plant species of the world – a reference guided to environmental weeds. CABI Publishing. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Carpobrotus edulis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Carpobrotus edulis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, MR, LF, PS, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=89212)
 
@@ -129,3 +129,7 @@ D’Antonio (1993) propose de limiter l’expansion de la griffe de sorcière pa
 * **Salinité** : 3
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Abryanthemum edule (L.) Rothm., 1941 (cd_nom 79660)
+- Mesembryanthemum edule L., 1759 (cd_nom 108393)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium inuloides subsp. rossetianum Zahn, 1923 (cd_nom 135776)
+- Hieracium lycopifolium subsp. pseudeminens Zahn, 1905 (cd_nom 135899)
+- Hieracium lycopifolium subsp. sabaudifolium Zahn, 1916 (cd_nom 135900)
+- Hieracium lycopifolium subsp. vallisiacum (Fr.) Rouy, 1905 (cd_nom 135902)

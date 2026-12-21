@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Hutchinsia alpina subsp. brevicaulis (Spreng.) Arcang., 1882 (cd_nom 136699)
+- Hutchinsia brevicaulis Spreng., 1825 (cd_nom 103039)
+- Hutchinsia brevicaulis Hoppe ex Sturm (cd_nom 161558)
+- Noccaea brevicaulis (Spreng.) Rchb., 1832 (cd_nom 109669)
+- Pritzelago alpina subsp. brevicaulis (Spreng.) Greuter & Burdet, 1985 (cd_nom 139402)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : groupement à Catapodium loliaceum et Myosotis pusilla Tallon 1930 ; ass. à Scleropoa loliacea et Statice echioides Braun-Blanq. 1931 ; ass. à Scleropoa loliacea et Statice echioides Soroceanu 1936 ; ass. à Catapodium loliaceum et Myosotis pusilla Molin. & Tallon 1968.
 
 **Description :** Végétation annuelle plutôt vernale, rase et d'extension souvent réduite.
 
@@ -25,3 +24,9 @@ Le positionnement de cette association dans la classe pose problème et les esp�
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Staticetum%20echioidis.png)
+
+## Synonymes
+- groupement à Catapodium loliaceum et Myosotis pusilla Tallon 1930
+- ass. à Scleropoa loliacea et Statice echioides Braun-Blanq. 1931
+- ass. à Scleropoa loliacea et Statice echioides Soroceanu 1936
+- ass. à Catapodium loliaceum et Myosotis pusilla Molin. & Tallon 1968

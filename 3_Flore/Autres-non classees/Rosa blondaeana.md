@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Rosa tomentella subsp. blondaeana (Ripart ex Déségl.) Nyman, 1878 (cd_nom 140137)

@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla flaccida Buser, 1903 (cd_nom 81077)
+- Alchemilla lunaria auct. non S.E.Fröhner, 1997 (cd_nom 81122)
+- Alchemilla palmata var. flaccida (Buser) Soó & Palitz, 1936 (cd_nom 154271)
+- Alchemilla palmata var. tenuis (Buser) Soó & Palitz, 1936 (cd_nom 154273)
+- Alchemilla rubristipula Buser, 1898 (cd_nom 81155)
+- Alchemilla tenuis Buser, 1894 (cd_nom 81178)
+- Alchemilla vulgaris subsp. heteropoda (Buser) Gams, 1923 (cd_nom 131109)
+- Alchemilla vulgaris subsp. tenuis (Buser) Murr, 1923 (cd_nom 131130)
+- Alchemilla vulgaris var. flaccida (Buser) R.Keller ex Schinz & Thell., 1914 (cd_nom 143200)
+- Alchemilla vulgaris var. flaccida (Buser) R.Keller, 1908 (cd_nom 143201)
+- Alchemilla vulgaris var. heteropoda (Buser) P.Fourn., 1936 (cd_nom 143207)

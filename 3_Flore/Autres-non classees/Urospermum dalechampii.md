@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arnopogon dalechampii (L.) Willd., 1803 (cd_nom 83886)
+- Tragopogon bicolor Moench, 1794 (cd_nom 126999)
+- Tragopogon dalechampii L., 1753 (cd_nom 127003)
+- Tragopogon laetus Salisb., 1796 (cd_nom 127014)
+- Tragopogon verticillatus Lam., 1779 (cd_nom 127041)
+- Tragopogonodes dalechampii (L.) Kuntze, 1891 (cd_nom 127048)

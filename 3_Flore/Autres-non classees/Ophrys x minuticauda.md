@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ophrys x ouritensis Guitt., 1961 (cd_nom 110673)

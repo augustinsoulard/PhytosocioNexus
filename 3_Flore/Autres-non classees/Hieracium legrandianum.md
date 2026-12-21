@@ -30,3 +30,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium bubanianum Arv.-Touv. & Gaut., 1898 (cd_nom 611258)
+- Hieracium cordatum subsp. adenocerinthe (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135559)
+- Hieracium cordatum subsp. legrandianum (Arv.-Touv.) Zahn, 1921 (cd_nom 135561)
+- Hieracium cordatum subsp. myagrifolium (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135562)
+- Hieracium myagrifolium Arv.-Touv. & Gaut., 1897 (cd_nom 102239)

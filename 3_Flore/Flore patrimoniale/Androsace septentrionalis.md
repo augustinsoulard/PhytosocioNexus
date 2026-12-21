@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Androsace arguta Greene, 1899 (cd_nom 82484)
+- Androsace brevifolia Vill., 1787 (cd_nom 82486)
+- Androsace gormani Greene, 1899 (cd_nom 82502)
+- Androsace linearis Graham, 1829 (cd_nom 82513)
+- Androsace multiflora Lam., 1779 (cd_nom 82518)
+- Primula septentrionalis (L.) Kuntze, 1891 (cd_nom 115910)

@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Symphytum orientale auct. non L., 1753 (cd_nom 125356)
+- Symphytum tauricum auct. non Willd., 1799, sensu H.J.Coste, 1903 (cd_nom 125363)
+- Symphytum violaceum auct. non Gaterau, 1789, sensu Gatereau, 1789 (cd_nom 1048569)

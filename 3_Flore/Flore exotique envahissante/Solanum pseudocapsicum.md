@@ -49,3 +49,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pseudocapsicum undulatifolium Moench, 1794 (cd_nom 116195)
+- Solanum capsicastrum Link ex Schauer, 1833 (cd_nom 124022)
+- Solanum diflorum Vell., 1829 (cd_nom 124032)
+- Solanum hyemale Salisb., 1796 (cd_nom 124054)
+- Solanum pseudocapsicum var. diflorum (Vell.) Bitter, 1917 (cd_nom 151906)
+- Solanum pseudocapsicum var. pseudocapsicum L., 1753 (cd_nom 954019)
+- Solanum uniflorum Vell., 1829 (cd_nom 124129)

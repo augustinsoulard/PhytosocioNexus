@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cineraria congesta R.Br., 1821 (cd_nom 91234)
+- Cineraria palustris (L.) L., 1763 (cd_nom 91248)
+- Cineraria palustris subsp. congesta (R.Br.) Nyman, 1879 (cd_nom 133297)
+- Othonna palustris L., 1753 (cd_nom 111846)
+- Senecio arcticus Rupr., 1846 (cd_nom 122547)
+- Senecio congestus (R.Br.) DC., 1838 (cd_nom 122577)
+- Senecio congestus var. palustris (L.) Hyl., 1945 (cd_nom 151485)
+- Senecio kalmii Less., 1831 (cd_nom 122640)
+- Senecio palustris (L.) Hook., 1834 (cd_nom 122679)
+- Senecio tubicaulis Mansf., 1940 (cd_nom 122738)
+- Tephroseris palustris subsp. congestus (R.Br.) Holub, 1974 (cd_nom 141551)

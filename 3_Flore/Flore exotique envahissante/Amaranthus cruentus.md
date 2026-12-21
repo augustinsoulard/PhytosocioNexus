@@ -50,3 +50,14 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus hybridus proles paniculatus (L.) Thell., Asch. & Graebn., 1914 (cd_nom 992402)
+- Amaranthus hybridus subsp. cruentus (L.) Thell., 1912 (cd_nom 131295)
+- Amaranthus hybridus subsp. paniculatus (L.) Hejný, 1950 (cd_nom 131299)
+- Amaranthus hybridus var. cruentus (L.) Mansf., 1959 (cd_nom 992411)
+- Amaranthus hybridus var. paniculatus (L.) P.Fourn., 1936 (cd_nom 143444)
+- Amaranthus hybridus var. paniculatus (L.) Thell., 1912 (cd_nom 452458)
+- Amaranthus paniculatus L., 1763 (cd_nom 82010)
+- Amaranthus sanguineus L., 1763 (cd_nom 82019)
+- Amaranthus speciosus Sims, 1821 (cd_nom 82021)

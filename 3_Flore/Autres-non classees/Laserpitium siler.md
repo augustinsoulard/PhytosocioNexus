@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lacellia montana Bubani, 1899 (cd_nom 104726)
+- Laserpitium montanum Lam., 1779 (cd_nom 105079)
+- Laserpitium siler subsp. siler L., 1753 (cd_nom 137108)
+- Laserpitium siler var. platypterum Schmidely, 1884 (cd_nom 148057)
+- Siler lancifolium Moench, 1794 (cd_nom 123695)
+- Siler montanum Crantz, 1767 (cd_nom 123696)

@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Convolvulus besseri Spreng., 1825 (cd_nom 92305)
+- Convolvulus gerardi Roem. & Schult., 1819 (cd_nom 92321)
+- Convolvulus humilis Salisb., 1796 (cd_nom 92323)
+- Convolvulus intermedius Loisel., 1809 (cd_nom 92326)
+- Convolvulus lineatus var. besseri (Spreng.) Rouy, 1908 (cd_nom 145674)
+- Convolvulus lineatus var. gerardi (Roem. & Schult.) Rouy, 1908 (cd_nom 145675)
+- Convolvulus lineatus var. intermedius (Loisel.) Duby, 1828 (cd_nom 145676)
+- Convolvulus spicifolius Desr., 1792 (cd_nom 92359)

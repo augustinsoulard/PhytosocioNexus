@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aragallus campestris (L.) Greene, 1897 (cd_nom 83461)
+- Astragalus campestris L., 1753 (cd_nom 84809)
+- Astragalus campestris var. sordidus sensu P.Fourn., 1936 (cd_nom 144033)
+- Astragalus uralensis sensu Vill., 1786 (cd_nom 84916)
+- Oxytropis campestris subsp. alpina (Ten.) Wettst., 1892 (cd_nom 138505)
+- Oxytropis campestris subsp. linnaeana Hyl. (cd_nom 138507)
+- Oxytropis campestris subsp. oblongifolia Hazsl. ex Jáv., 1925 (cd_nom 138508)
+- Oxytropis campestris subsp. scotica Jalas, 1950 (cd_nom 138509)
+- Spiesia campestris (L.) Kuntze, 1891 (cd_nom 124609)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga aquatica subsp. capitata (Lapeyr.) Nyman, 1879 (cd_nom 140598)
+- Saxifraga x borderei Rouy & E.G.Camus, 1901 (cd_nom 121221)

@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Carex abnormis (Rouy) Prain, 1921 (cd_nom 88312)
+- Carex abnormis Rouy, 1912 (cd_nom 619010)
+- Carex bracteata Suter, 1802 (cd_nom 88390)
+- Carex juncifolia J.F.Gmel., 1791 (cd_nom 88601)
+- Edritria mucronata (All.) Raf., 1840 (cd_nom 95817)
+- Vignantha mucronata (All.) Schur, 1866 (cd_nom 129358)
+- Vignea mucronata (All.) Rchb., 1830 (cd_nom 129392)

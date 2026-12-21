@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Achillea cuneifolia Lam., 1783 (cd_nom 79880)
+- Achillea erba-rotta var. haussknechtiana (Asch.) Vacc., 1909 (cd_nom 142528)
+- Achillea haussknechtiana Asch., 1873 (cd_nom 79895)
+- Achillea moschata var. haussknechtiana (Asch.) Fiori, 1903 (cd_nom 142540)
+- Santolina cuneifolia (Lam.) Baill., 1882 (cd_nom 120787)

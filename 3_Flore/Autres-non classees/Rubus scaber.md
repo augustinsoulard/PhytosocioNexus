@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus pallidus subsp. scaber (Weihe) Nyman, 1878 (cd_nom 140251)
+- Rubus tereticaulis var. miostylus (Boulay) O.Bolòs & Vigo, 1974 (cd_nom 620530)

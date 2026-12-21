@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Carpobrotus chilensis auct. non (Molina) N.E.Br., 1928 (cd_nom 789063)
+- Mesembryanthemum glaucescens Haw., 1812 (cd_nom 108397)

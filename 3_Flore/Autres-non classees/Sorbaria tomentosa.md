@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Basilima lindleyana (Wall. ex Lindl.) Kuntze, 1891 (cd_nom 85623)
+- Schizonotus tomentosus Lindl., 1830 (cd_nom 121516)
+- Sorbaria aitchisonii (Hemsl.) Hemsl. ex Rehder, 1901 (cd_nom 124293)
+- Sorbaria aitchisonii Hemsl., 1900 (cd_nom 620777)
+- Sorbaria lindleyana (Wall. ex Lindl.) Maxim., 1879 (cd_nom 124299)
+- Sorbaria tomentosa var. angustifolia (Wenz.) Rahn, 1989 (cd_nom 151936)
+- Spiraea lindleyana Wall. ex Lindl., 1845 (cd_nom 124653)
+- Spiraea sorbifolia var. angustifolia Wenz. (cd_nom 620778)

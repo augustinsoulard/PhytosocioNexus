@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Briza aspera Knapp, 1804 (cd_nom 86479)
+- Briza deltoidea Burm.f., 1768 (cd_nom 86484)
+- Briza minor var. virens (L.) Delastre, 1842 (cd_nom 144431)
+- Briza minor var. virens Gray, 1821 (cd_nom 144432)
+- Briza tremula var. minor (L.) Koeler, 1802 (cd_nom 144433)
+- Briza virens L., 1762 (cd_nom 86502)
+- Briza virens var. minor (L.) Chaub., 1838 (cd_nom 144434)

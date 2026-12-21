@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis montana subsp. hispanica (Degen & Hervier) Cullen, 1968 (cd_nom 957782)
+- Anthyllis montana var. hispanica Degen & Hervier, 1905 (cd_nom 957783)
+- Pogonitis montana (L.) Fourr., 1869 (cd_nom 114477)
+- Vulneraria montana (L.) Scop., 1772 (cd_nom 129985)

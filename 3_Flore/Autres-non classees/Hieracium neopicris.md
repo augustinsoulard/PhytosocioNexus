@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium chamaepicris Arv.-Touv., 1897 (cd_nom 101803)
+- Hieracium conyzoides Arv.-Touv., 1894 (cd_nom 101851)
+- Hieracium neopicris subsp. conyzoides (Arv.-Touv.) Zahn, 1921 (cd_nom 136015)
+- Hieracium neopicris subsp. neopicris Arv.-Touv., 1881 (cd_nom 162567)
+- Hieracium neopicris subsp. stenopicris Arv.-Touv. & Sennen, 1898 (cd_nom 136016)
+- Hieracium ochroleucum proles neopicris (Arv.-Touv.) Rouy, 1905 (cd_nom 153324)
+- Hieracium violletianum Jeanb. & Timb.-Lagr., 1879 (cd_nom 102702)
+- Schlagintweitia chamaepicris (Arv.-Touv.) Greuter (cd_nom 811148)

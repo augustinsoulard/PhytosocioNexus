@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Smilax rubra Willd., 1809 (cd_nom 123993)
+- Tamus communis L., 1753 (cd_nom 125447)
+- Tamus communis subsp. cretica (L.) Nyman, 1882 (cd_nom 141504)
+- Tamus communis var. smilacifolia (Jullien ex Boreau) Rouy, 1912 (cd_nom 152075)
+- Tamus cordifolia Stokes, 1812 (cd_nom 125448)
+- Tamus cretica L., 1753 (cd_nom 125449)
+- Tamus edulis Lowe, 1833 (cd_nom 621640)
+- Tamus racemosa Gouan, 1764 (cd_nom 125451)
+- Tamus smilacifolia Jullien ex Boreau, 1857 (cd_nom 125452)

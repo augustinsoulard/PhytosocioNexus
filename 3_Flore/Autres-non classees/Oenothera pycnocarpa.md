@@ -34,3 +34,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Oenothera biennis var. pycnocarpa (G.F.Atk. & Bartlett) Wiegand, 1924 (cd_nom 161031)
+- Oenothera chicaginensis de Vries ex Renner, 1933 (cd_nom 109916)
+- Oenothera chicagoensis Renner ex Cleland & Blakeslee, 1930 (cd_nom 109917)

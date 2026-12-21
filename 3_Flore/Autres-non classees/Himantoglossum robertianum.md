@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aceras longibracteatum Rchb.f., 1850 (cd_nom 79822)
+- Barlia longibracteata Parl., 1858 (cd_nom 85600)
+- Barlia longibracteata var. gallica (Lindl.) Rouy, 1912 (cd_nom 144249)
+- Barlia longibracteata var. sicula Rouy, 1912 (cd_nom 144250)
+- Barlia robertiana (Loisel.) Greuter, 1967 (cd_nom 85601)
+- Himantoglossum longibracteatum Schltr., 1914 (cd_nom 102798)
+- Loroglossum longibracteatum Moris ex Ardoino, 1867 (cd_nom 106624)
+- Orchis fragrans Ten., 1811 (cd_nom 110856)
+- Orchis longibracteata Biv., 1806 (cd_nom 110904)
+- Orchis longibracteata var. gallica Lindl., 1835 (cd_nom 149034)
+- Orchis longibracteata var. sicula Lindl., 1835 (cd_nom 149035)
+- Orchis robertiana Loisel., 1807 (cd_nom 110972)

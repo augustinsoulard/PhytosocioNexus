@@ -32,3 +32,7 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Opuntia subulata (Muehlenpf.) Engelm., 1883 (cd_nom 610569)
+- Pereskia subulata Muehlenpf., 1845 (cd_nom 934695)

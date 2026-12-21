@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Juncus articulatus subsp. striatus (Schousb. ex E.Mey.) R.C.V.Douin, 1931 (cd_nom 136917)
+- Juncus asper Sauzé & Maillard, 1864 (cd_nom 104127)
+- Juncus striatus var. asper (Sauzé & Maillard) Nyman, 1882 (cd_nom 1051709)
+- Phylloschoenus striatus (Schousb. ex E. Mey.) Fourr., 1869 (cd_nom 113316)
+- Verojuncus striatus (Schousb. ex E.Mey.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052324)

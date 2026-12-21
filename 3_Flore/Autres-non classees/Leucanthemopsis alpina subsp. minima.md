@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Chrysanthemum alpinum var. cunaeifolium Vierh. (cd_nom 619838)
+- Chrysanthemum alpinum var. minimum (Vill.) W.D.J.Koch (cd_nom 619839)
+- Chrysanthemum minimum (Vill.) Vill., 1786 (cd_nom 91058)
+- Leucanthemopsis alpina var. minima (Vill.) O.Bolòs & Vigo, 1988 (cd_nom 613546)
+- Leucanthemopsis minima (Vill.) Marchi, 1980 (cd_nom 105766)
+- Leucanthemopsis minima var. cuneifolia (Murr) Marchi, 1979 (cd_nom 719346)
+- Leucanthemopsis minima var. minima (Vill.) Marchi, 1980 (cd_nom 621606)
+- Leucanthemum alpinum var. cuneifolium Murr., 1896 (cd_nom 719347)
+- Leucanthemum minimum Vill., 1779 (cd_nom 105802)
+- Matricaria minima (Vill.) Desr., 1792 (cd_nom 107462)
+- Pyrethrum minimum (Vill.) DC., 1805 (cd_nom 116511)
+- Pyrethrum tomentosum Clairv., 1811 (cd_nom 116523)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Gladiolus collinus Salisb., 1796 (cd_nom 100265)
+- Gladiolus communis subsp. byzantinus sensu A.P.Ham., 1976 (cd_nom 619541)
+- Gladiolus communis subsp. communis L., 1753 (cd_nom 135082)
+- Gladiolus germanicus Jord., 1903 (cd_nom 619540)
+- Gladiolus neglectus Schult., 1809 (cd_nom 619539)

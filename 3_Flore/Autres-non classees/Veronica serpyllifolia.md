@@ -37,3 +37,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cardia multiflora Dulac, 1867 (cd_nom 88027)
+- Veronica alpestris Schur, 1851 (cd_nom 128788)
+- Veronica bungabecca Janka, 1873 (cd_nom 128819)
+- Veronica capensis Burm.f., 1768 (cd_nom 128826)
+- Veronica integerrima Beck, 1887 (cd_nom 128890)
+- Veronica lucida Schur, 1852 (cd_nom 128910)
+- Veronica microphylla Kit., 1814 (cd_nom 128921)
+- Veronica neglecta F.W.Schmidt, 1793 (cd_nom 128925)
+- Veronica nummulariifolia Thuill. (cd_nom 621011)
+- Veronica pratensis Bubani, 1897 (cd_nom 128972)
+- Veronica ruderalis Vahl, 1804 (cd_nom 128992)
+- Veronica serpyllifolia var. nummulariifolia (Thuill.) Rouy, 1909 (cd_nom 152412)
+- Veronica serpyllifolia var. nummularioides Lecoq & Lamotte, 1847 (cd_nom 152413)
+- Veronica villosiuscula Krock., 1790 (cd_nom 129038)
+- Veronica wolffiana Schur, 1853 (cd_nom 129039)
+- Veronicastrum serpyllifolium (L.) Fourr., 1869 (cd_nom 129063)

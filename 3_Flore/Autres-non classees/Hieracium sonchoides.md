@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium cerinthoides subsp. pullatum (Arv.-Touv.) Bonnier, 1924 (cd_nom 135519)
+- Hieracium coriaceum Scheele ex Willk. & Lange, 1865 (cd_nom 101855)
+- Hieracium juranum subsp. pullatum (Arv.-Touv.) Greuter, 2007 (cd_nom 719255)
+- Hieracium laricense Timb.-Lagr. & Gaut., 1885 (cd_nom 102130)
+- Hieracium longifolium Lam. (cd_nom 619690)
+- Hieracium medioximum Jord. ex Boreau, 1857 (cd_nom 102200)
+- Hieracium mougeotii subsp. pullatum (Arv.-Touv.) Rouy, 1905 (cd_nom 135946)
+- Hieracium mougeotii subsp. sonchoides (Arv.-Touv.) Rouy, 1905 (cd_nom 135948)
+- Hieracium oliverianum Arv.-Touv. & Gaut., 1897 (cd_nom 102289)
+- Hieracium pullatum Arv.-Touv., 1886 (cd_nom 102430)
+- Hieracium sonchoides subsp. sonchoides Arv.-Touv., 1876 (cd_nom 162607)

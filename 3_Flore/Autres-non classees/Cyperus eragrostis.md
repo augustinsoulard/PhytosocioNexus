@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Chlorocyperus eragrostis (Lam.) Rikli, 1895 (cd_nom 90929)
+- Cyperus buchananii Kirk, 1878 (cd_nom 93903)
+- Cyperus compressus Jacq., 1777 (cd_nom 93911)
+- Cyperus declinatus Moench, 1794 (cd_nom 1030545)
+- Cyperus gracilis Buchanan, 1871 (cd_nom 93940)
+- Cyperus lutescens Phil., 1896 (cd_nom 93968)
+- Cyperus monandrus Roth, 1797 (cd_nom 93975)
+- Cyperus ochrocephalus Steud., 1842 (cd_nom 93985)
+- Cyperus prionotropis Steud., 1842 (cd_nom 93999)
+- Cyperus serrulatus S. Watson, 1882 (cd_nom 94015)
+- Cyperus vegetus Willd., 1797 (cd_nom 94032)

@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Echinops cirsiifolius K.Koch, 1851 (cd_nom 95698)
+- Echinops macedonicus Formánek, 1894 (cd_nom 95702)
+- Echinops major St.-Lag., 1889 (cd_nom 95703)
+- Echinops maximus Siev., 1796 (cd_nom 95704)
+- Echinops multiflorus Lam., 1779 (cd_nom 95706)
+- Echinops setaceofimbriatus (Andrae) Simonk., 1887 (cd_nom 95711)
+- Echinops viscosus Rchb., 1832 (cd_nom 95715)
+- Echinopus major Bubani, 1899 (cd_nom 95719)
+- Echinopus sphaerocephalus (L.) Scop., 1772 (cd_nom 95722)
+- Sphaerocephalus multiflorus Kuntze, 1891 (cd_nom 124596)

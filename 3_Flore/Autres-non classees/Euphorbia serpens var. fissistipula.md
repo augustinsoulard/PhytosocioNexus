@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Chamaesyce serpens var. fissistipula (Thell.) Hügin, 1998 (cd_nom 619436)
+- Euphorbia serpens subsp. fissistipula (Thell.) Verloove & Lambinon, 2011 (cd_nom 984515)

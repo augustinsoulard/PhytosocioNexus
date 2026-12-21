@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Clinopodium montanum (L.) Kuntze, 1891 (cd_nom 91909)
+- Satureja trifida Moench, 1794 (cd_nom 120920)
+- Saturiastrum montanum (L.) Fourr., 1869 (cd_nom 120926)

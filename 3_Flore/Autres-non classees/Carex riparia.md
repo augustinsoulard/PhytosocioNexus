@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carex crassa Ehrh., 1789 (cd_nom 88445)
+- Carex exaltata Peterm., 1844 (cd_nom 88501)
+- Carex plumbea (Wahlenb.) Willd., 1805 (cd_nom 88778)
+- Carex rufa Lam., 1779 (cd_nom 88842)
+- Trasus riparius (Curtis) Gray, 1821 (cd_nom 127111)

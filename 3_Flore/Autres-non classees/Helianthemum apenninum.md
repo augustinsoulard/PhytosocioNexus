@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cistus apenninus L., 1753 (cd_nom 91636)
+- Cistus polifolius L., 1753 (cd_nom 1002087)
+- Helianthemum apenninum subsp. lazarei Raynaud, 1998 (cd_nom 135168)
+- Helianthemum polifolium (L.) Mill., 1768 (cd_nom 100972)
+- Helianthemum polifolium subsp. apenninum (L.) Corb., 1894 (cd_nom 135237)

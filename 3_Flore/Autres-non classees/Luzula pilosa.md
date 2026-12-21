@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Juncoides pilosa (L.) Kuntze, 1891 (cd_nom 104096)
+- Juncus cymosus Schrank, 1789 (cd_nom 104163)
+- Juncus luzula Krock., 1787 (cd_nom 104241)
+- Juncus pilosus L., 1753 (cd_nom 104296)
+- Juncus pilosus subsp. albus Ehrh., 1787 (cd_nom 136950)
+- Juncus pilosus subsp. maximus Ehrh., 1782 (cd_nom 136951)
+- Juncus vernalis Reichard, 1778 (cd_nom 104372)
+- Luciola pilosa (L.) Sm., 1824 (cd_nom 106737)
+- Luzula vernalis (Reichard) DC., 1805 (cd_nom 106866)
+- Nemorinia vernalis (Reichard) Fourr., 1869 (cd_nom 109491)

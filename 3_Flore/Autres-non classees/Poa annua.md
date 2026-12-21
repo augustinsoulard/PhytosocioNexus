@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aira pumila Pursh, 1814 (cd_nom 80915)
+- Catabrosa pumila (Pursh) Roem. & Schult., 1817 (cd_nom 89321)
+- Poa annua var. aquatica Asch., 1864 (cd_nom 149592)
+- Poa humilis Lej., 1811 (cd_nom 114242)

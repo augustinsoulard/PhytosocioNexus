@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Cuscuta gronovii subsp. gronovii Willd. ex Schult., 1820 (cd_nom 612450)
+- Cuscuta vulgivaga Engelm., 1842 (cd_nom 93658)

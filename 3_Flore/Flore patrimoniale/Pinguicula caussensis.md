@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Pinguicula longifolia subsp. caussensis Casper, 1962 (cd_nom 138819)
+- Pinguicula longifolia subsp. caussensis Casper, 1966 (cd_nom 1014804)

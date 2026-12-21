@@ -38,3 +38,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Carex corsicana Link, 1827 (cd_nom 88443)
+- Carex helvetica Schleich. ex Kunth, 1837 (cd_nom 88566)
+- Carex pallidior Degl. ex Loisel., 1828 (cd_nom 88749)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Plumbago angustifolia Spach, 1838 (cd_nom 114076)
+- Plumbago breviflora Gand., 1880 (cd_nom 114078)
+- Plumbago floribunda Gand., 1880 (cd_nom 114081)
+- Plumbago purpurea Salisb., 1796 (cd_nom 114083)
+- Plumbago undulata Moench, 1802 (cd_nom 114084)

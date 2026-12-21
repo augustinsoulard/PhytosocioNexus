@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Linum bellidifolium Gand., 1875 (cd_nom 106282)
+- Linum glandulosum auct. non Moench, 1794, sensu Bonnier & Layens, 1894 (cd_nom 106297)
+- Linum rochelianum Gand., 1875 (cd_nom 106333)
+- Xantholinum campanulatum (L.) Rchb., 1837 (cd_nom 130494)

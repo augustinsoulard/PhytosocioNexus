@@ -34,3 +34,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Oreochloa blanka Deyl, 1946 (cd_nom 111231)
+- Oreochloa disticha f. elegans Sennen, 1927 (cd_nom 153570)
+- Oreochloa elegans (Sennen) A.W.Hill, 1933 (cd_nom 111234)
+- Sesleria disticha auct. non (Wulfen) Pers., 1805 (cd_nom 123077)

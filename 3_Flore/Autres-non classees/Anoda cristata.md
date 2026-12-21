@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Anoda brachyantha Rchb., 1824 (cd_nom 82774)
+- Anoda dilleniana Cav., 1785 (cd_nom 82776)
+- Anoda hastata Cav., 1785 (cd_nom 82777)
+- Sida cristata L., 1753 (cd_nom 123187)

@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Limonium ramosissimum subsp. siculum Pignatti, 1971 (cd_nom 137307)
+- Statice glomerata Tausch, 1828 (cd_nom 124894)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Reseda alba auct. non L., 1753 (cd_nom 160322)
+- Reseda alba subsp. maritima (Müll.Arg.) Maire, 1976 (cd_nom 139853)
+- Reseda alba var. maritima Müll.Arg., 1857 (cd_nom 150553)
+- Reseda hookeri Guss., 1855 (cd_nom 117449)

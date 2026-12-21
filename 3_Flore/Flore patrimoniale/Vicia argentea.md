@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Vicia canescens subsp. argentea (Lapeyr.) O.Bolòs & Vigo, 1984 (cd_nom 154909)

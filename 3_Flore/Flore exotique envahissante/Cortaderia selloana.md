@@ -43,18 +43,18 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **Local : **Plusieurs observations à Peymeinade (06), Mandelieu (06), Vaugrenier (06) ou encore Puget-sur-Argens (83) montrent un l’impact direct des feuilles à bords coupants sur les Odonates, qui se retrouvent sectionnés suite à des contacts avec les feuilles d'herbe de la pampa (Stein-Deffarges & Deffarges, 2024)
+**Impacts écologiques** : **Local:** Plusieurs observations à Peymeinade (06), Mandelieu (06), Vaugrenier (06) ou encore Puget-sur-Argens (83) montrent un l’impact direct des feuilles à bords coupants sur les Odonates, qui se retrouvent sectionnés suite à des contacts avec les feuilles d'herbe de la pampa (Stein-Deffarges & Deffarges, 2024)
 
-**D'après la bibliographie : **L’herbe de la pampa est une plante hautement compétitive qui colonise rapidement les milieux ouverts des marais arrière-littoraux et les pelouses dunaires. Elle représente une menace pour ces milieux souvent fragiles abritant un nombre important d’espèces menacées. Sa croissance rapide et l’accumulation d’une biomasse aérienne et souterraine importante lui permettent de capter la lumière, l’humidité et les nutriments au détriment des autres plantes, plus petites et moins compétitives. Son installation peut aboutir à la formation de peuplements denses, souvent impénétrables qui contribuent à la disparition des espèces indigènes. Elle a ainsi un impact sur la structure et la composition des communautés végétales, dont elle diminue la biodiversité (FCBN, 2009).
+**D'après la bibliographie:** L’herbe de la pampa est une plante hautement compétitive qui colonise rapidement les milieux ouverts des marais arrière-littoraux et les pelouses dunaires. Elle représente une menace pour ces milieux souvent fragiles abritant un nombre important d’espèces menacées. Sa croissance rapide et l’accumulation d’une biomasse aérienne et souterraine importante lui permettent de capter la lumière, l’humidité et les nutriments au détriment des autres plantes, plus petites et moins compétitives. Son installation peut aboutir à la formation de peuplements denses, souvent impénétrables qui contribuent à la disparition des espèces indigènes. Elle a ainsi un impact sur la structure et la composition des communautés végétales, dont elle diminue la biodiversité (FCBN, 2009).
 
 L'herbe de la pampa a un impact sur le fonctionnement des écosystèmes : elle diminue la teneur en azote et augmente le risque d'incendie.
-**Impacts sanitaires** : **D'après la bibliographie : **Les fleurs de l’herbe de la pampa peuvent provoquer des allergies en été. Les feuilles sont particulièrement coupantes et peuvent occasionner des sérieuses blessures notamment lors de la manipulation de la plante en vue de la contrôler.
-**Impacts sur les activités humaines** : **Local : **Dans le sud de la France, en zones pâturées, des coupures qui ont tendance à s’enflammer (abcès) ont été observées sur la bouche des animaux.
+**Impacts sanitaires** : **D'après la bibliographie:** Les fleurs de l’herbe de la pampa peuvent provoquer des allergies en été. Les feuilles sont particulièrement coupantes et peuvent occasionner des sérieuses blessures notamment lors de la manipulation de la plante en vue de la contrôler.
+**Impacts sur les activités humaines** : **Local:** Dans le sud de la France, en zones pâturées, des coupures qui ont tendance à s’enflammer (abcès) ont été observées sur la bouche des animaux.
 
-**D'après la bibliographie : **L'herbe de la pampa augmente le risque d'incendie avec ses tiges et feuilles sèches hautement inflammables (FCBN, 2009).
-**Aspects positifs** : **Local : **En région PACA et Occitanie : c'est une espèce cultivée et plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson 2010).
+**D'après la bibliographie:** L'herbe de la pampa augmente le risque d'incendie avec ses tiges et feuilles sèches hautement inflammables (FCBN, 2009).
+**Aspects positifs** : **Local:** En région PACA et Occitanie : c'est une espèce cultivée et plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson 2010).
 
-**D'après la bibliographie : **L'herbe de la pampa est un bon fourrage pour le bétail. Les principaux usages sont l'ornementation et l’aménagement des jardins et des parcs (FCBN, 2009).
+**D'après la bibliographie:** L'herbe de la pampa est un bon fourrage pour le bétail. Les principaux usages sont l'ornementation et l’aménagement des jardins et des parcs (FCBN, 2009).
 
 **Gestion** :
 - **Prévention** : Ne pas utiliser cette espèce pour l'ornement : cette espèce est désormais **réglementée** en France métropolitaine. Il est ainsi interdit de l'introduire dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -123,9 +123,9 @@ L'herbe de la pampa, de par sa taille et ses feuilles très coupantes, nécessit
 - **UICN France, 2015.** Les espèces exotiques envahissantes sur les sites d’entreprises. Livret 2 : Identifier et gérer les principales espèces, Paris, France, 96 p.
 - **Val'hor, 2020.** *Cortaderia selloana* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2025**. ***Cortaderia selloana* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : EK, MR, MLB, LF, KD, MH, CC*, CS, MF *Révision : 2025*
-**Révision** : 2025*
+**Citation recommandée** : **CBNMed, 2025**. *Cortaderia selloana* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, MR, MLB, LF, KD, MH, CC, CS, MF
+**Révision** : 2025
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=92572)
 
@@ -147,3 +147,15 @@ L'herbe de la pampa, de par sa taille et ses feuilles très coupantes, nécessit
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Arundo dioeca Spreng., 1825 (cd_nom 84172)
+- Arundo dioica Spreng., 1825 (cd_nom 619163)
+- Arundo selloana Schult. & Schult.f., 1827 (cd_nom 84216)
+- Cortaderia argentea (Nees) Stapf, 1897 (cd_nom 92569)
+- Cortaderia dioica Speg., 1902 (cd_nom 92570)
+- Cortaderia rudiuscula Stapf, 1897 (cd_nom 92571)
+- Gynerium argenteum Nees, 1829 (cd_nom 100664)
+- Gynerium dioicum (Spreng.) Dallière, 1874 (cd_nom 100665)
+- Gynerium purpureum Carrière, 1866 (cd_nom 100666)
+- Moorea argentea (Nees) Lem., 1854 (cd_nom 108800)

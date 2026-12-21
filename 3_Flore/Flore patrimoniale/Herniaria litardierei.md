@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Herniaria latifolia subsp. litardierei Gamisans, 1981 (cd_nom 135323)

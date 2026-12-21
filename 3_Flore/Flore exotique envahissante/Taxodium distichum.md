@@ -51,3 +51,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Cuprespinnata disticha (L.) J.Nelson, 1866 (cd_nom 93569)
+- Cupressus disticha L., 1753 (cd_nom 93573)
+- Cupressus laeta Salisb., 1796 (cd_nom 93581)
+- Schubertia disticha (L.) Mirb., 1825 (cd_nom 121594)

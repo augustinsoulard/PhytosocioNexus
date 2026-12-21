@@ -23,3 +23,8 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Intérêt patrimonial PACA** : MODERE
+
+## Synonymes
+- Colutea arborescens proles brevialata (Lange) Rouy, 1899 (cd_nom 153016)
+- Colutea arborescens subsp. gallica Browicz, 1963 (cd_nom 133408)
+- Colutea arborescens var. brevialata (Lange) P.Fourn., 1936 (cd_nom 145660)

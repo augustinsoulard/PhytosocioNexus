@@ -37,3 +37,22 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lychnitis nigra (L.) Fourr., 1869 (cd_nom 106961)
+- Thapsus niger (L.) Raf., 1838 (cd_nom 126253)
+- Verbascum alopecurus Thuill., 1799 (cd_nom 128531)
+- Verbascum alpinum Turra, 1780 (cd_nom 128533)
+- Verbascum cordifolium Stokes, 1812 (cd_nom 128559)
+- Verbascum hinkei Friv., 1836 (cd_nom 128588)
+- Verbascum hybridum Lej., 1811 (cd_nom 128589)
+- Verbascum nigrum subsp. alopecuros (Thuill.) Schübl. & G.Martens, 1834 (cd_nom 142095)
+- Verbascum nitidum var. alopecuros Wirtg., 1857 (cd_nom 152361)
+- Verbascum nitidum var. cuspidatum Wirtg., 1857 (cd_nom 152362)
+- Verbascum nitidum var. parisiense Wirtg., 1857 (cd_nom 152364)
+- Verbascum nitidum var. thyrsoideum (Host) Rouy, 1909 (cd_nom 152365)
+- Verbascum orchideum Host, 1827 (cd_nom 128622)
+- Verbascum parisiense Thuill., 1799 (cd_nom 128626)
+- Verbascum pseudonigrum Bogenh., 1841 (cd_nom 128631)
+- Verbascum thyrsoideum Host, 1827 (cd_nom 128661)
+- Verbascum wierzbickii Heuff., 1858 (cd_nom 128670)

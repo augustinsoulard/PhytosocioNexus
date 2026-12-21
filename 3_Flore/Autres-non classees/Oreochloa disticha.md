@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Cynosurus distichus (Wulfen) Hoffm., 1800 (cd_nom 93862)
+- Poa disticha Wulfen, 1781 (cd_nom 114181)
+- Sesleria disticha (Wulfen) Pers., 1805 (cd_nom 123076)
+- Sesleria disticha var. flavescens Brügger ex Asch. & Graebn., 1900 (cd_nom 151613)
+- Sesleria sphaerocephala Clairv., 1811 (cd_nom 123085)

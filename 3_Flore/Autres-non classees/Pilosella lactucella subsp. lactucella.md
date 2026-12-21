@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium lactucella subsp. lactucella Wallr., 1822 (cd_nom 135815)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Bidentetum tripartiti sensu Molinier 1950, 1981.
 
 **Description :** Végétation dense, au recouvrement presque total, dominée par [[Bidens tripartita]], formant des linéaires ou des taches suivant les dépressions naturelles ou artificielles du sol.
 
@@ -33,3 +32,6 @@ Note (13) : il manque des relevés récents pour confirmer le groupement identif
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Groupement%20%C3%A0%20Bidens%20tripartita%20et%20Persicaria%20mitis.png)
+
+## Synonymes
+- Bidentetum tripartiti sensu Molinier 1950, 1981

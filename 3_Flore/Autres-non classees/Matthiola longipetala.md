@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Cheiranthus longipetalus Vent., 1803 (cd_nom 718936)
+- Matthiola oxyceras DC., 1821 (cd_nom 107497)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à Arrhenatherum et Narcissus poeticus Braun-Blanq. 1931 ; Arrhenatheretum elatioris Arènes 1929.
 
 **Description :** Végétation herbacée vivace haute, assez diversifiée et remarquablement pauvre en thérophytes, formant une prairie dominée par les graminées vivaces et en particulier par Arrhenatherum elatius ou Bromopsis erecta. Narcissus poeticus peut éventuellement marquer par sa floraison le groupement au début du printemps.
 
@@ -25,3 +24,7 @@ Les communautés des Bouches-du-Rhône montrent une composition floristique rela
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Gaudinio%20fragilis-Arrhenatheretum%20elatioris.png)
+
+## Synonymes
+- ass. à Arrhenatherum et Narcissus poeticus Braun-Blanq. 1931
+- Arrhenatheretum elatioris Arènes 1929

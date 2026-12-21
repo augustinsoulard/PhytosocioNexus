@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anisoderis rhoeadifolia (M.Bieb.) Fisch. & C.A.Mey., 1838 (cd_nom 82761)
+- Barkhausia byzantina DC., 1838 (cd_nom 85568)
+- Barkhausia rhoeadifolia (M.Bieb.) M.Bieb., 1819 (cd_nom 85590)
+- Barkhausia rodigioides Sch.Bip. ex Tchich., 1860 (cd_nom 85591)
+- Crepis nemetzii Rech.f., 1938 (cd_nom 93095)
+- Crepis nestmeiri F.Herm. & Degen, 1933 (cd_nom 93096)
+- Crepis rhoeadifolia M.Bieb., 1808 (cd_nom 93123)
+- Crepis stribnyi Velen., 1891 (cd_nom 93136)

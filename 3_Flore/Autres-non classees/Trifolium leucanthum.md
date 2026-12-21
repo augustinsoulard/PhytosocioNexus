@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Trifolium dipsaceum subsp. leucanthum (M.Bieb.) Gibelli & Belli, 1889 (cd_nom 141848)
+- Trifolium leucotrichum Petrovič, 1882 (cd_nom 127363)
+- Trifolium obscurum Guss., 1821 (cd_nom 127409)

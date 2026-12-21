@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Viola calaminaria (Ging.) Lej., 1824 (cd_nom 159943)
+- Viola lutea var. calaminaria (Ging.) Lej. & Courtois (cd_nom 161006)
+- Viola lutea var. multicaulis W.D.J.Koch (cd_nom 161007)
+- Viola sudetica var. calaminaria Ging., 1824 (cd_nom 162423)
+- Viola tricolor proles calaminaria (Ging.) Bonnier (cd_nom 161597)

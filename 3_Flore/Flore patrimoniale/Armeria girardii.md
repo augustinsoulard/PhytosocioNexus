@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Armeria juncea Girard, 1844 (cd_nom 83826)
+- Armeria maritima var. girardii Bernis, 1953 (cd_nom 143800)
+- Armeria setacea Delile ex Nyman, 1881 (cd_nom 952636)
+- Statice littoralis subsp. juncea P.Fourn., 1937 (cd_nom 154983)

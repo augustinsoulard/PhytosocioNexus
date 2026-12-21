@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Viola cenisia subsp. valderia (All.) Bonnier & Layens, 1894 (cd_nom 142326)
+- Viola cenisia var. vestita Gren. & Godr., 1848 (cd_nom 621039)
+- Viola gracilis subsp. valderia (All.) Nyman, 1878 (cd_nom 155078)

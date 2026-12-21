@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Crocosmia crocata (L.) Planch., 1852 (cd_nom 93197)
+- Freesea mineatolateritia Eckl., 1827 (cd_nom 98957)
+- Freesia mineatolateritia Eckl. (cd_nom 614957)
+- Gladiolus crocatus (L.) Pers., 1805 (cd_nom 100268)
+- Ixia crocata L., 1762 (cd_nom 103930)
+- Ixia iridifolia D.Delaroche, 1766 (cd_nom 103932)
+- Tritonia miniata Ker Gawl., 1802 (cd_nom 127848)
+- Tritonixia crocata (L.) Klatt, 1882 (cd_nom 127851)
+- Tritonixia miniata (Ker Gawl.) Klatt, 1882 (cd_nom 127852)

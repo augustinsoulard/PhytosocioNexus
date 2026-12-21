@@ -19,3 +19,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Directive Habitats** : CDH2
 * **Protection** : nationale
+
+## Synonymes
+- Buxbaumia indusiata Brid., 1826 (cd_nom 3886)

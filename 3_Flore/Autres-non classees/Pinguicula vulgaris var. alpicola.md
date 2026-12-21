@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Pinguicula vulgaris proles alpicola (Rchb.) Rouy, 1909 (cd_nom 153633)

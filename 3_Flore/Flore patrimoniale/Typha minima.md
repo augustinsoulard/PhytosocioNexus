@@ -38,3 +38,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Typha gracilis Jord., 1849 (cd_nom 128071)
+- Typha juncifolia Friche-Joset & Montandon, 1856 (cd_nom 128075)
+- Typha lugdunensis P.Chabert, 1850 (cd_nom 128079)
+- Typha martinii Jord., 1850 (cd_nom 128082)
+- Typha minima subsp. gracilis (Ducommun) K.Richt., 1890 (cd_nom 142013)
+- Typha minima subsp. lugdunensis (P.Chabert) Rouy, 1912 (cd_nom 142015)
+- Typha minima subsp. martinii (Jord.) Rouy, 1912 (cd_nom 142016)
+- Typha minima subsp. minima Funck, 1794 (cd_nom 142017)
+- Typha minima var. gracilis Ducommun, 1869 (cd_nom 152292)
+- Typha minima var. martinii (Jord.) P.Fourn., 1934 (cd_nom 152293)
+- Typha minor Sm., 1804 (cd_nom 128086)

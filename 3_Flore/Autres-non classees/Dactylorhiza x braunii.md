@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dactylorhiza x braunii Soó, 1962 (cd_nom 94297)
+- Orchis x braunii Halácsy, 1881 (cd_nom 111047)

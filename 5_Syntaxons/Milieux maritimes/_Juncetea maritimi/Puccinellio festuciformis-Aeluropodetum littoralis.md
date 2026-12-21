@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Salicornietum fruticosae Braun-Blanq. 1928 sous-ass. aeluropodetosum Molin. & Tallon 1970. 
 
 Physionomie : Végétation herbacée vivace plutôt basse, d’extension spatiale généralement modérée, prenant souvent l’aspect d’un gazon dense, caractérisée par la dominance d’[[Aeluropus littoralis]]. 
 
@@ -26,3 +25,6 @@ Précision dynamique : Généralement en contact avec le [[Statico bellidifoliae
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Puccinellio%20festuciformis-Aeluropodetum%20littoralis.png)
+
+## Synonymes
+- Salicornietum fruticosae Braun-Blanq. 1928 sous-ass. aeluropodetosum Molin. & Tallon 1970

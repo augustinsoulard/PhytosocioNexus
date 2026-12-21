@@ -32,3 +32,7 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Drosanthemum floribundum auct. non (Haw.) Schwantes, 1927 (cd_nom 994564)
+- Mesembryanthemum hispidum L., 1753 (cd_nom 719062)

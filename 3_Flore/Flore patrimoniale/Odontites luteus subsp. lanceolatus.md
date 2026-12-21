@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphrasia lanceolata Gaudin, 1829 (cd_nom 162408)
+- Euphrasia lutea proles lanceolata (Gaudin) Rouy, 1909 (cd_nom 153158)
+- Odontites lanceolatus (Gaudin) Rchb., 1832 (cd_nom 109834)
+- Odontites lanceolatus subsp. lanceolatus (Gaudin) Rchb., 1832 (cd_nom 138123)
+- Odontites ruber subsp. lanceolatus (Gaudin) Bonnier & Layens, 1894 (cd_nom 138128)
+- Orthanthella lanceolata (Gaudin) Rauschert, 1983 (cd_nom 162409)

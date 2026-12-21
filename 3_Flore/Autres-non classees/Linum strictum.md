@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cathartolinum alternum (Pers.) Rchb., 1837 (cd_nom 89353)
+- Cathartolinum spicatum (Pers.) Rchb., 1844 (cd_nom 89357)
+- Cathartolinum strictum (L.) Rchb., 1844 (cd_nom 161735)
+- Chrysolinum strictum (L.) Fourr., 1868 (cd_nom 91113)
+- Linum gallicum subsp. strictum (L.) Bonnier, 1913 (cd_nom 137371)
+- Linum inaequale C.Presl, 1822 (cd_nom 106302)
+- Linum sessiliflorum Lam., 1792 (cd_nom 106337)
+- Linum strictum subsp. spicatum (Pers.) Nyman, 1878 (cd_nom 137381)
+- Linum strictum subsp. strictum L., 1753 (cd_nom 137382)
+- Linum strictum var. alternum Pers., 1805 (cd_nom 619870)
+- Linum strictum var. cymosum Gren., 1848 (cd_nom 148254)
+- Linum strictum var. paniculatum Rouy, 1897 (cd_nom 619871)
+- Linum strictum var. spicatum Pers., 1805 (cd_nom 148256)
+- Linum strictum var. strictum L., 1753 (cd_nom 922994)

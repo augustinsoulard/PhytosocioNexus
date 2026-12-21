@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Lolium rigidum var. subteres Maire & Weiller, 1941 (cd_nom 148358)

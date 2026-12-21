@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anagallis arvensis subsp. caerulea Hartm., 1846 (cd_nom 131329)
+- Anagallis arvensis subsp. foemina (Mill.) Schinz & Thell., 1907 (cd_nom 131331)
+- Anagallis caerulea Schreb., 1771 (cd_nom 82323)
+- Anagallis caerulea auct. non L., 1759 (cd_nom 621633)
+- Anagallis foemina Mill., 1768 (cd_nom 82329)
+- Lysimachia arvensis subsp. caerulea (Hartm.) B.Bock (cd_nom 612637)

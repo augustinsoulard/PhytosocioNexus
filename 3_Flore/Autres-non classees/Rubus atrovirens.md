@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus schnedleri H.E.Weber, 1989 (cd_nom 717509)

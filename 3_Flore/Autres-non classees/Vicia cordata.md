@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Vicia communis proles cordata (Wulfen ex Hoppe) Rouy, 1899 (cd_nom 154194)
+- Vicia sativa subsp. cordata (Wulfen ex Hoppe) Batt., 1889 (cd_nom 142227)

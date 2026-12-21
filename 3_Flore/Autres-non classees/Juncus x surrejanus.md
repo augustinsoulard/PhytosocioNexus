@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Juncus x montserratensis auct. non Marcet, 1947 (cd_nom 717282)
+- Juncus x pratensis Hoppe ex Buchenau, 1890 (cd_nom 104387)

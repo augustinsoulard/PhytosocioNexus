@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Esula pithyusa (L.) Haw., 1812 (cd_nom 97376)
+- Esula pithyusa (L.) Fourr., 1869 (cd_nom 1009531)
+- Euphorbia cupanii auct. non Guss. ex Bertol., 1842 (cd_nom 944897)
+- Tithymalus acutifolius Lam., 1779 (cd_nom 126710)
+- Tithymalus pithyusa (L.) Scop., 1771 (cd_nom 126760)

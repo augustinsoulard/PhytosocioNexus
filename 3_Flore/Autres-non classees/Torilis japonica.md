@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthriscus vulgaris Bernh., 1800 (cd_nom 82957)
+- Caucalis anthriscus Gaterau, 1789 (cd_nom 89372)
+- Caucalis anthriscus (L.) Huds., 1762 (cd_nom 89373)
+- Caucalis aspera Lam., 1779 (cd_nom 89375)
+- Caucalis aspersa Savi, 1798 (cd_nom 89376)
+- Caucalis elata D.Don, 1825 (cd_nom 89390)
+- Caucalis japonica Houtt., 1777 (cd_nom 89400)
+- Caucalis scabra Delarbre, 1800 (cd_nom 89422)
+- Selinum torilis E.H.L.Krause, 1904 (cd_nom 122401)
+- Tordylium anthriscus L., 1753 (cd_nom 126828)
+- Tordylium verecundum Salisb., 1796 (cd_nom 126843)
+- Torilis anthriscus (L.) C.C.Gmel., 1805 (cd_nom 126844)
+- Torilis convexa Dulac, 1867 (cd_nom 126849)
+- Torilis persica Boiss. & Buhse, 1860 (cd_nom 126866)
+- Torilis praetermissa Hance, 1866 (cd_nom 126867)
+- Torilis rubella Moench, 1794 (cd_nom 126871)
+- Torilis stricta Wibel, 1799 (cd_nom 126873)

@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Onosma arenaria subsp. arenaria auct. non Waldst. & Kit., 1812 (cd_nom 937897)
+- Onosma arenaria subsp. elegantissima (Braun-Blanq.) Kerguélen, 1994 (cd_nom 138233)
+- Onosma arenaria var. elegantissima Braun-Blanq., 1917 (cd_nom 148968)

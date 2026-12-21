@@ -38,3 +38,27 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Aracium cydoniifolium (Vill.) D.Dietr., 1847 (cd_nom 83456)
+- Hieracium aronicifolium Arv.-Touv., 1888 (cd_nom 101648)
+- Hieracium ciliolatum J.Serres, 1856 (cd_nom 101822)
+- Hieracium cydoniifolium Vill., 1779 (cd_nom 101884)
+- Hieracium cydoniifolium subsp. aronicifolium (Arv.-Touv.) Zahn, 1921 (cd_nom 135581)
+- Hieracium cydoniifolium subsp. cydoniifolium Vill., 1779 (cd_nom 162530)
+- Hieracium cydoniifolium subsp. epileion Zahn, 1905 (cd_nom 135584)
+- Hieracium cydoniifolium subsp. litigiosum (Arv.-Touv.) Zahn, 1921 (cd_nom 135586)
+- Hieracium elongatum Willd. ex Froel., 1838 (cd_nom 101929)
+- Hieracium epileion (Zahn) Prain, 1913 (cd_nom 717235)
+- Hieracium interjectum Beck, 1884 (cd_nom 102075)
+- Hieracium litigiosum Arv.-Touv., 1888 (cd_nom 102163)
+- Hieracium pyrenaeum subsp. valdepilosum (Vill.) Bonnier, 1924 (cd_nom 136276)
+- Hieracium trelodianum Arv.-Touv., 1904 (cd_nom 102655)
+- Hieracium valdepilosum subsp. calvulum Nägeli & Peter, 1886 (cd_nom 136473)
+- Hieracium valdepilosum subsp. interjectum (Beck) Zahn, 1921 (cd_nom 136474)
+- Hieracium valdepilosum subsp. oligophyllum Nägeli & Peter, 1886 (cd_nom 136475)
+- Hieracium valdepilosum subsp. pseudoelongatum Nägeli & Peter, 1886 (cd_nom 136476)
+- Hieracium valdepilosum subsp. raphiolepium Nägeli & Peter, 1889 (cd_nom 136477)
+- Hieracium valdepilosum subsp. subsinuatum Nägeli & Peter, 1886 (cd_nom 136479)
+- Hieracium valdepilosum subsp. subvaldepilosum Zahn, 1901 (cd_nom 136480)
+- Hieracium valdepilosum subsp. valdepilosum Vill., 1779 (cd_nom 162624)

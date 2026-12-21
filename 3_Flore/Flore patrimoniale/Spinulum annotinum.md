@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 6
+
+## Synonymes
+- Lepidotis annotina (L.) P.Beauv., 1805 (cd_nom 105693)
+- Lycopodium annotinum L., 1753 (cd_nom 107000)
+- Lycopodium juniperifolium Lam., 1779 (cd_nom 107014)

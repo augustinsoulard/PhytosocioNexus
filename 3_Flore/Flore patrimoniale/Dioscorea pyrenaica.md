@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Borderea pyrenaica (Bubani & Bordère ex Gren.) Miégev., 1866 (cd_nom 86162)
+- Dioscorea pyrenaica Bubani, 1864 (cd_nom 619275)

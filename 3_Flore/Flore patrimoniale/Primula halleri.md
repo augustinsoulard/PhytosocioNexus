@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aleuritia longiflora (All.) Opiz, 1839 (cd_nom 81245)
+- Primula farinosa subsp. longiflora (All.) Bonnier & Layens, 1894 (cd_nom 139368)
+- Primula longiflora All., 1785 (cd_nom 115890)

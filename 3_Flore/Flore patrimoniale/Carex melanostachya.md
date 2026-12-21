@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Carex ledebourii Boiss. & Buhse, 1860 (cd_nom 88619)
+- Carex nutans Host, 1801 (cd_nom 88726)
+- Carex sulcata Schur, 1866 (cd_nom 88903)

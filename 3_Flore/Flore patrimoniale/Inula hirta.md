@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aster hirtus (L.) Scop., 1772 (cd_nom 84664)
+- Helenium hirtum (L.) Kuntze, 1891 (cd_nom 100869)
+- Inula ensiformis Gand., 1875 (cd_nom 103619)
+- Inula hirsuta Gueldenst., 1791 (cd_nom 103630)
+- Inula hirta var. angustifolia St.-Lag., 1889 (cd_nom 147846)
+- Inula hirta var. oblongifolia Beck, 1881 (cd_nom 147847)
+- Inula involucrata Kalen., 1837 (cd_nom 103632)
+- Inula melanolepidea Kalen., 1845 (cd_nom 103638)
+- Jacobaea hirta (L.) Merino (cd_nom 103993)
+- Pulicaria hirta (L.) J.Presl & C.Presl, 1819 (cd_nom 116395)
+- Ulina hirta (L.) Opiz, 1852 (cd_nom 128139)

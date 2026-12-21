@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Geranium columbinum var. diffusum Picard, 1837 (cd_nom 100051)
+- Geranium pallidum Salisb., 1796 (cd_nom 100111)

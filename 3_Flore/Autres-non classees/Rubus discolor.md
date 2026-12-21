@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Rubus fruticosus subsp. discolor (Weihe & Nees) Syme, 1864 (cd_nom 140196)
+- Rubus villicaulis subsp. discolor (Weihe & Nees) Čelak., 1875 (cd_nom 140310)

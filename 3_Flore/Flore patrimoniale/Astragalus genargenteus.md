@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
+
+## Synonymes
+- Astragalus genargenteus subsp. genargenteus Moris, 2006 (cd_nom 612618)
+- Astragalus sirinicus subsp. genargenteus (Moris) Arcang., 1882 (cd_nom 154716)

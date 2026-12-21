@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Carex bullockiana Nelmes, 1959 (cd_nom 88402)
+- Carex contigua subsp. pairae (F.W.Schultz) Degen, 1936 (cd_nom 132671)
+- Carex loliacea Schkuhr, 1801 (cd_nom 619018)
+- Carex muricata auct. non L., 1753 p.p. (cd_nom 88705)
+- Carex muricata subsp. lamprocarpa Čelak., 1879 (cd_nom 132753)
+- Carex muricata subsp. pairae (F.W.Schultz) Čelak., 1881 (cd_nom 132757)
+- Carex virens auct. non Lam., 1792, sensu Hoppe, 1835 (cd_nom 88945)
+- Vignea muricata subsp. lamprocarpa (Čelak.) Soják, 1980 (cd_nom 142260)

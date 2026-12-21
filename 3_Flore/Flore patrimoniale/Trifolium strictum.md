@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Paramesus strictus (L.) C.Presl, 1832 (cd_nom 112395)
+- Trifolium laevigatum Poir., 1789 (cd_nom 127354)
+- Trifolium laevigatum var. minus Rouy, 1899 (cd_nom 152183)

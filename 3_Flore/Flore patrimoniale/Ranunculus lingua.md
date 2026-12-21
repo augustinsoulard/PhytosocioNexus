@@ -40,3 +40,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Flammula lingua (L.) Fourr., 1868 (cd_nom 98733)
+- Ranunculus lingua var. hirsutus N.H.F.Desp., 1838 (cd_nom 150481)
+- Ranunculus longifolius Lam., 1779 (cd_nom 117100)

@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Leontodon gymnanthus Link, 1835 (cd_nom 996201)
+- Taraxacum dens-leonis subsp. gymnanthum (Link) R.C.V.Douin, 1923 (cd_nom 141507)

@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla glaberrima var. flexicaulis (Buser) E.G.Camus, 1900 (cd_nom 143169)

@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Leucanthemum ircutianum subsp. cantabricum (Sennen) Vogt, 1991 (cd_nom 137246)

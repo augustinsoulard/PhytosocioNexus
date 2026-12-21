@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Viola ambigua Waldst. & Kit., 1805 (cd_nom 159882)
+- Viola ambigua subsp. thomasiana (Songeon & E.P.Perrier) P.Fourn., 1936 (cd_nom 155076)
+- Viola hirta proles thomasiana (Songeon & E.P.Perrier) Rouy & Foucaud, 1896 (cd_nom 154662)
+- Viola hirta subsp. thomasiana (Songeon & E.P.Perrier) Bonnier, 1913 (cd_nom 142342)
+- Viola thomasiana subsp. helvetica W.Becker, 1909 (cd_nom 142403)

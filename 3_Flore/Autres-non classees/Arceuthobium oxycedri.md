@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Arceuthobium juniperi Bubani, 1897 (cd_nom 83486)
+- Arceuthobium juniperorum Chatenier, 1904 (cd_nom 83487)
+- Arceuthobium juniperorum A.Reyn., 1919 (cd_nom 162365)
+- Arceuthobium salicorniiforme Chatenier, 1904 (cd_nom 83489)
+- Razoumofskya caucasica Hoffm., 1808 (cd_nom 117415)
+- Razoumofskya oxycedri (DC.) F.W.Schultz, 1853 (cd_nom 117416)
+- Viscum oxycedri DC., 1805 (cd_nom 129909)

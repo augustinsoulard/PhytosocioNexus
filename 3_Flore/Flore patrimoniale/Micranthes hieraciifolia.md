@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Evaiezoa hieraciifolia (Waldst. & Kit. ex Willd.) Raf., 1837 (cd_nom 97882)
+- Saxifraga hieraciifolia Waldst. & Kit. ex Willd., 1799 (cd_nom 121074)
+- Saxifraga hieraciifolia Waldst. & Kit., 1802 (cd_nom 121075)
+- Saxifraga plantaginifolia Hook., 1824 (cd_nom 121151)
+- Saxifraga racemosa (Townson) Simonk., 1887 (cd_nom 121167)

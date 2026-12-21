@@ -38,3 +38,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lilium angustifolium Mill., 1768 (cd_nom 105977)
+- Lilium rubrum Lam., 1779 (cd_nom 105994)
+- Lilium rubrum var. pomponium (L.) P.Fourn., 1935 (cd_nom 148203)

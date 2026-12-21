@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Galium asperum subsp. jordanii (Loret & Barrandon) P.Fourn., 1938 (cd_nom 134865)
+- Galium collinum Jord., 1846 (cd_nom 99400)
+- Galium commune subsp. jordanii (Loret & Barrandon) Rouy, 1903 (cd_nom 134870)
+- Galium commune var. collinum Rouy, 1903 (cd_nom 147254)
+- Galium commune var. implexum (Jord.) Rouy, 1903 (cd_nom 147257)
+- Galium commune var. intertextum (Jord.) Loret & Barrandon, 1876 (cd_nom 147258)
+- Galium commune var. timeroyi (Jord.) Loret & Barrandon, 1876 (cd_nom 147260)
+- Galium implexum Jord., 1846 (cd_nom 99442)
+- Galium intertextum Jord., 1846 (cd_nom 99446)
+- Galium jordanii Loret & Barrandon, 1876 (cd_nom 99447)
+- Galium pumilum subsp. jordanii (Loret & Barrandon) Braun-Blanq., 1933 (cd_nom 134916)
+- Galium scabridum Jord., 1846 (cd_nom 99531)

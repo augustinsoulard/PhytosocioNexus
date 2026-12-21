@@ -43,16 +43,16 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **Local : **En région Corse : la jacinthe d’eau affectionne les eaux douces calmes ou à faible débit, les plans d’eau, canaux ou bras morts de rivière. L’espèce peut supporter de fortes variations du niveau d’eau et une large gamme de pH (10 à 4). Elle a été repérée sur la commune de Figari (Corse-du-Sud) où elle a fait l'objet d'une mesure de gestion (arrachage manuel de l'ensemble des plants observés sur site) permettant une éradication totale de la population (sans repousses observées depuis).
+**Impacts écologiques** : **Local:** En région Corse : la jacinthe d’eau affectionne les eaux douces calmes ou à faible débit, les plans d’eau, canaux ou bras morts de rivière. L’espèce peut supporter de fortes variations du niveau d’eau et une large gamme de pH (10 à 4). Elle a été repérée sur la commune de Figari (Corse-du-Sud) où elle a fait l'objet d'une mesure de gestion (arrachage manuel de l'ensemble des plants observés sur site) permettant une éradication totale de la population (sans repousses observées depuis).
 
-**D'après la bibliographie : ***Eichhornia crassipes* forme des peuplements très denses qui empêchent le passage de la lumière et les échanges gazeux. Ceux-ci entrent aussi en putréfaction et créent des conditions anaérobiques. Sa présence provoque une augmentation des pertes d’eau à travers l’évapotranspiration, une altération physico-­chimique du milieu, une eutrophisation des eaux et une accélération de la sédimentation.
+**D'après la bibliographie:** *Eichhornia crassipes* forme des peuplements très denses qui empêchent le passage de la lumière et les échanges gazeux. Ceux-ci entrent aussi en putréfaction et créent des conditions anaérobiques. Sa présence provoque une augmentation des pertes d’eau à travers l’évapotranspiration, une altération physico-­chimique du milieu, une eutrophisation des eaux et une accélération de la sédimentation.
 
 Les tapis de jacinthe d'eau monopolisent la lumière et les nutriments de la colonne d'eau, ce qui empêche la croissance des autres macrophytes et du phytoplancton. Les études divergent sur les impacts de la jacinthe d'eau sur les communautés d'invertébrés et de poissons : certaines montrent que la jacinthe d'eau réduit leurs populations, et d'autres qu'elle augmente leur abondance et leur diversité en créant de nouveaux habitats. Les communautés d'oiseaux aquatiques sont favorisées lorsque leurs proies (poissons et invertébrées) le sont. Il semblerait qu'il existe un seuil à partir duquel le recouvrement par la jacinthe d'eau a un effet négatif sur les communautés animales. Par ailleurs, la jacinthe d'eau favorise certaines espèces exotiques envahissantes (notamment la tortue de Floride).
-**Impacts sanitaires** : **D'après la bibliographie : **Certaines espèces de larves de moustique prospèrent dans l’environnement créé par la présence de la jacinthe d’eau. Une corrélation entre la bilharziose et la jacinthe d’eau a été établie. Le type brughian de la filariose, responsable de la filariose lymphatique en Afrique du Sud a été entièrement lié à la présence de la jacinthe d'eau (Dagno *et al.*, 2007).
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***Eichhornia crassipes* a un impact sur la qualité de l'eau potable, elle nuit aux activités nautiques (navigation et pêche) et à l'agriculture, en particulier la riziculture et la production piscicole.
+**Impacts sanitaires** : **D'après la bibliographie:** Certaines espèces de larves de moustique prospèrent dans l’environnement créé par la présence de la jacinthe d’eau. Une corrélation entre la bilharziose et la jacinthe d’eau a été établie. Le type brughian de la filariose, responsable de la filariose lymphatique en Afrique du Sud a été entièrement lié à la présence de la jacinthe d'eau (Dagno *et al.*, 2007).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *Eichhornia crassipes* a un impact sur la qualité de l'eau potable, elle nuit aux activités nautiques (navigation et pêche) et à l'agriculture, en particulier la riziculture et la production piscicole.
 
 La jacinthe d'eau est considérée comme l'une des plantes exotiques aquatiques les plus envahissantes au monde, elle est présente dans une centaine de pays. Elle est particulièrement problématique en Asie du sud-est, dans le sud-est des États-Unis, en Afrique centrale et de l'ouest, et en Amérique centrale (EPPO, 2008 ; Villamagna & Murphy, 2010).
-**Aspects positifs** : **D'après la bibliographie : **Lorsque la jacinthe d'eau ne dépasse pas un certain recouvrement, elle constitue un bon habitat pour certaines espèces d'invertébrés et de poissons (Villamagna & Murphy, 2010).
+**Aspects positifs** : **D'après la bibliographie:** Lorsque la jacinthe d'eau ne dépasse pas un certain recouvrement, elle constitue un bon habitat pour certaines espèces d'invertébrés et de poissons (Villamagna & Murphy, 2010).
 
 La jacinthe d'eau fait l'objet de nombreuses tentatives de valorisation, notamment comme compost, biofertilisant, aliment pour animaux, pour la phytoépuration (métaux lourds) et le traitement des eaux usées, pour la production de biogaz, mais aussi dans l'industrie du papier, les panneaux de construction, le briquetage du charbon de bois, l'industrie des meubles, la vannerie, les filets de pêche et les cordes. La plupart de ces valorisations ne sont pas commercialement viables (EPPO, 2008 ; FCBN, 2009 ; Sotolu, 2013).
 
@@ -128,9 +128,9 @@ Il est important de ne pas prendre en compte uniquement les coûts des méthodes
 - **Val'hor, 2020.** *Eichhornia crassipes* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Villamagna A.M. & Murphy B.R., 2010.** Ecological and socio-economic impacts of invasive water hyacinth (*Eichhornia crassipes*): a review. *Freshwater Biology*, 55: 282–298.
 
-**Citation recommandée** : **CBNMed, 2021.** Pontederia crassipes [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021.** *Pontederia crassipes* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, MR, MLB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=454932)
 
@@ -152,3 +152,16 @@ Il est important de ne pas prendre en compte uniquement les coûts des méthodes
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Eichhornia crassicaulis Schltdl., 1862 (cd_nom 95828)
+- Eichhornia crassipes (Mart.) Solms, 1883 (cd_nom 95829)
+- Eichhornia speciosa Kunth, 1843 (cd_nom 95830)
+- Heteranthera formosa Miq., 1843 (cd_nom 764703)
+- Piaropus crassipes (Mart.) Raf., 1837 (cd_nom 113429)
+- Piaropus crassipes (Mart.) Britton, 1893 (cd_nom 926054)
+- Piaropus mesomelas Raf., 1837 (cd_nom 635739)
+- Piaropus tricolor Raf., 1837 (cd_nom 113430)
+- Piaropus undulatus Raf., 1838 (cd_nom 113431)
+- Pontederia azurea herb.Cub. ex Schult.f., 1830 (cd_nom 635950)
+- Pontederia azurea auct. non Sw., 1788, sensu Hook., 1829 (cd_nom 1011649)

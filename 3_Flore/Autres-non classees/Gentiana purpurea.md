@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Coilantha purpurea (L.) Borkh., 1796 (cd_nom 92104)
+- Gentiana purpurea var. asinii Briq. (cd_nom 147404)
+- Gentiana purpurea var. nana Griseb., 1838 (cd_nom 147405)
+- Pneumonanthe purpurea (L.) F.W.Schmidt, 1793 (cd_nom 114096)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Fumaria insignis (Pugsley) Fritsch, 1922 (cd_nom 99087)
+- Fumaria judaica var. insignis Pugsley, 1919 (cd_nom 147198)

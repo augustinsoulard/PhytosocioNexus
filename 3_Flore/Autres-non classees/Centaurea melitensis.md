@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Calcitrapa conferta Moench, 1794 (cd_nom 87393)
+- Calcitrapa melitensis (L.) Dum.Cours., 1811 (cd_nom 87402)
+- Calcitrapa melitensis (L.) Soják, 1972 (cd_nom 87403)
+- Calcitrapa sessiliflora Lam., 1779 (cd_nom 87408)
+- Centaurea apula Lam., 1785 (cd_nom 89523)
+- Centaurea sessiliflora Lam., 1779 (cd_nom 89706)
+- Seridia melitensis (L.) Sweet, 1826 (cd_nom 122889)
+- Solstitiaria melitensis (L.) Hill, 1762 (cd_nom 124216)
+- Triplocentron melitense (L.) Cass., 1828 (cd_nom 127617)

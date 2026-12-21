@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ambrosina maculata Ucria, 1796 (cd_nom 82096)
+- Ambrosina nervosa Lam., 1783 (cd_nom 82097)

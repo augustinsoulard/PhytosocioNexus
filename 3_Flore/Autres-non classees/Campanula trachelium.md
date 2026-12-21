@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula trachelium subsp. urticifolia (F.W.Schmidt) Schübl. & G.Martens, 1834 (cd_nom 132530)
+- Campanula trachelium var. dasycarpa Gren. & Godr., 1850 (cd_nom 145051)
+- Campanula trachelium var. parviflora V.Rastetter, 1966 (cd_nom 987580)
+- Campanula urticifolia F.W.Schmidt, 1793 (cd_nom 87745)
+- Drymocodon trachelium (L.) Fourr., 1869 (cd_nom 95467)

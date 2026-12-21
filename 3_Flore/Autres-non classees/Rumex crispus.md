@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lapathum crispum (L.) Scop., 1771 (cd_nom 104950)
+- Rumex conglomeratus auct. non Murray, 1770, sensu auct. plur. (cd_nom 651357)

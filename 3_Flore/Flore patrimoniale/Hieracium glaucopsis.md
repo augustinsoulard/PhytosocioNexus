@@ -31,3 +31,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium ferrarianum Belli, 1904 (cd_nom 101966)
+- Hieracium saxetanum subsp. glaucopsis (Gren.) Nyman, 1879 (cd_nom 154824)

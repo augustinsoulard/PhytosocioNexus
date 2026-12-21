@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Melilotus procumbens Besser, 1821 (cd_nom 107954)
+- Trigonella besseriana Ser., 1825 (cd_nom 127553)
+- Trigonella procumbens (Besser) Rchb., 1826 (cd_nom 127572)

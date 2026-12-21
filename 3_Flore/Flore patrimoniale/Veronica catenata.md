@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Veronica anagallis-aquatica proles aquatica (Nyman) Rouy, 1909 (cd_nom 154181)
+- Veronica anagallis-aquatica subsp. aquatica Nyman, 1890 (cd_nom 142132)
+- Veronica anagallis-aquatica subsp. pallidiflora Čelak., 1881 (cd_nom 142134)
+- Veronica aquatica Bernh., 1834 (cd_nom 128798)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asterocephalus simplex (Desf.) Spreng., 1825 (cd_nom 84760)
+- Scabiosa simplex Desf., 1798 (cd_nom 121400)
+- Scabiosa stellata proles simplex (Desf.) Rouy, 1903 (cd_nom 153962)
+- Scabiosa stellata subsp. simplex (Desf.) Cout., 1913 (cd_nom 140742)
+- Scabiosa stellata var. simplex (Desf.) Coult., 1823 (cd_nom 151286)

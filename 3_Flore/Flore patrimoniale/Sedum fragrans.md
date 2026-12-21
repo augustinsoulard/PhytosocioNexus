@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Sedum alsinifolium auct. non All., 1785 (cd_nom 122108)

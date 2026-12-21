@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Asphodelus albus var. arrondeaui (J.Lloyd) Rouy, 1910 (cd_nom 143949)
+- Asphodelus arrondeaui J.Lloyd, 1876 (cd_nom 84340)
+- Asphodelus macrocarpus var. arrondeaui (Lloyd) Z.Díaz & Valdés, 1996 (cd_nom 143954)

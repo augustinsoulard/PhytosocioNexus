@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Achillea camphorata Gilib., 1782 (cd_nom 79872)
+- Achillea corymbifera S.G.Gmel., 1774 (cd_nom 79876)
+- Achillea cylindrica Poir., 1810 (cd_nom 79882)
+- Achillea debreceniensis Rapaics, 1916 (cd_nom 79883)
+- Achillea eridania Bertol., 1854 (cd_nom 79888)
+- Achillea nobilis var. delphinensis Rouy, 1903 (cd_nom 142541)
+- Achillea subnobilis Prodán, 2010 (cd_nom 79932)
+- Millefolium nobile (L.) Fourr., 1869 (cd_nom 108563)
+- Santolina nobilis (L.) Baill., 1882 (cd_nom 120796)

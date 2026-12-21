@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Carex godefrinii Soy.-Will., 1805 (cd_nom 88542)
+- Carex leptostachys Ehrh. ex L.f., 1782 (cd_nom 88628)
+- Trasus strigosus (Huds.) Gray, 1821 (cd_nom 127112)

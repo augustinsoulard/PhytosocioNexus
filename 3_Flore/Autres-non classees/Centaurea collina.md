@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Calcitrapa collina (L.) Lam., 1779 (cd_nom 87392)
+- Centaurea centauroides auct. non L., 1753, sensu Gouan, 1762 (cd_nom 89550)
+- Centaurea cicutifolia Hornem., 1815 (cd_nom 89551)
+- Centaurea collina subsp. collina L., 1753 (cd_nom 132884)
+- Colymbada collina (L.) Holub, 1972 (cd_nom 92209)
+- Setachna collina (L.) Dulac, 1867 (cd_nom 123093)

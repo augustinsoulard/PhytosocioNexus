@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Symphytum ibericum auct. non Steven, 1851 (cd_nom 996269)

@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alchemilla arvensis subsp. floribunda (Murb.) Maire, 1980 (cd_nom 131064)
+- Alchemilla arvensis var. algeriensis Batt., 1910 (cd_nom 143159)
+- Alchemilla arvensis var. floribunda (Murb.) Fiori, 1924 (cd_nom 143160)
+- Alchemilla cornucopioides var. algeriensis (Batt.) Maire, 1931 (cd_nom 154270)
+- Alchemilla floribunda Murb., 1900 (cd_nom 81080)
+- Aphanes arvensis subsp. floribunda (Murb.) Maire (cd_nom 131508)
+- Aphanes cornucopioides var. glabrata Batt., 1888 (cd_nom 143679)

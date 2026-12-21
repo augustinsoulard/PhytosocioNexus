@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caucalis platycarpos L., 1759 (cd_nom 89416)
+- Orlaya daucoides auct. non (L.) Greuter, 1967 (cd_nom 111296)
+- Orlaya intermedia Boiss., 1844 (cd_nom 111298)
+- Orlaya kochii Heywood, 1961 (cd_nom 111299)
+- Orlaya topaliana Beauverd, 1937 (cd_nom 111303)

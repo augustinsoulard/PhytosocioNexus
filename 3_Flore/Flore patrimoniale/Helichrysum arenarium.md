@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cyttarium arenarium (L.) Peterm., 1838 (cd_nom 94188)
+- Gnaphalium arenarium L., 1753 (cd_nom 100440)
+- Gnaphalium elichrysum Pall., 1776 (cd_nom 100458)
+- Gnaphalium graveolens Henning, 1823 (cd_nom 100467)
+- Gnaphalium stoechas Walther, 1802 (cd_nom 100511)
+- Helichrysum arenarium (L.) DC., 1805 (cd_nom 161856)
+- Helichrysum arenarium subsp. arenarium (L.) Moench, 1794 (cd_nom 135252)
+- Helichrysum buchtornense DC., 1838 (cd_nom 101069)
+- Helichrysum corymbiforme Opperman ex Katina, 1952 (cd_nom 101074)
+- Helichrysum tanaiticum P.A.Smirn., 1940 (cd_nom 101104)
+- Stoechas citrina Gueldenst., 1787 (cd_nom 125208)

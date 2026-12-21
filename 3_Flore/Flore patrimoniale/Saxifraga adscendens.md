@@ -39,3 +39,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Ponista oregonensis Raf., 1837 (cd_nom 115094)
+- Saxifraga adscendens subsp. adscendens L., 1753 (cd_nom 140597)
+- Saxifraga adscendens var. bellardii Sternb., 1831 (cd_nom 151202)
+- Saxifraga adscendens var. lutea Hartm. (cd_nom 151203)
+- Saxifraga bellardii All., 1785 (cd_nom 120986)
+- Saxifraga controversa Sternb., 1810 (cd_nom 121019)
+- Saxifraga linnaei Boiss., 1856 (cd_nom 121105)
+- Saxifraga oregonensis (Raf.) A.Nelson, 1906 (cd_nom 121133)
+- Saxifraga petraea auct. non L., 1759, sensu Gren., 1848 (cd_nom 620597)
+- Saxifraga ramosissima Schur, 1866 (cd_nom 121168)
+- Saxifraga tridactylites subsp. adscendens (L.) A.Blytt, 1904 (cd_nom 140695)
+- Saxifraga tridactylites subsp. bellardii (All.) Arcang., 1882 (cd_nom 140696)
+- Saxifraga tridactylites subsp. controversa (Sternb.) Arcang., 1882 (cd_nom 140697)

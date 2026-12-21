@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lychnitis pulverulenta (Vill.) Fourr., 1869 (cd_nom 106962)
+- Thapsus floccosus (Waldst. & Kit.) Raf., 1838 (cd_nom 126250)
+- Thapsus pulverulentus (Vill.) Raf., 1838 (cd_nom 126255)
+- Verbascum acutifolium Halácsy, 1898 (cd_nom 128525)
+- Verbascum floccosum Waldst. & Kit., 1802 (cd_nom 128575)
+- Verbascum floccosum var. heterophyllum Rouy, 1909 (cd_nom 152355)
+- Verbascum haemorrhoidale Aiton, 1789 (cd_nom 128586)
+- Verbascum heterophyllum Moretti, 1822 (cd_nom 128587)
+- Verbascum laxiflorum C.Presl, 1822 (cd_nom 128596)
+- Verbascum pulvinatum Thuill., 1799 (cd_nom 128635)

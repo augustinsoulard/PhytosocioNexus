@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium fontanum (L.) Sw., 1801 (cd_nom 84410)
+- Asplenium lanceolatum subsp. fontanum (L.) Rouy, 1913 (cd_nom 131821)
+- Asplenium lanceolatum subsp. fontanum (L.) P. Fourn., 1934 (cd_nom 131822)
+- Athyrium fontanum (L.) Roth, 1799 (cd_nom 85002)
+- Polypodium fontanum L., 1753 (cd_nom 114963)

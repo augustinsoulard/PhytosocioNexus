@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Carex enervis Dulac, 1867 (cd_nom 88497)
+- Carex gilva Casseb. & Theob., 1824 (cd_nom 88537)
+- Caricina brizoides (L.) St.-Lag., 1889 (cd_nom 89123)
+- Vignea brizoides (L.) Rchb., 1830 (cd_nom 129367)

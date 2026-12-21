@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Potamogeton acutifolius Hornem., 1822 (cd_nom 115227)
+- Potamogeton complanatus Willd., 1809 (cd_nom 115239)
+- Potamogeton cuspidatus Schrad., 1824 (cd_nom 115247)
+- Potamogeton laticaule Wahlenb., 1824 (cd_nom 115267)
+- Potamogeton zosterifolius Schumach., 1801 (cd_nom 115386)

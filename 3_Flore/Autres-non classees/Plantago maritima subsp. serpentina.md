@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Plantago aspera Gaudin, 1828 (cd_nom 113814)
+- Plantago bidentata Murith, 1810 (cd_nom 113817)
+- Plantago halleri Rapin, 1827 (cd_nom 113869)
+- Plantago maritima auct. non L., 1753 (cd_nom 620183)
+- Plantago serpentina All., 1773 (cd_nom 113961)
+- Plantago serpentina Vill., 1779 (cd_nom 161940)
+- Plantago strictissima L., 1756 (cd_nom 113973)

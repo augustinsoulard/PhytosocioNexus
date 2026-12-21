@@ -35,3 +35,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Melica caricina d’Urv., 1822 (cd_nom 789157)
+- Melica ciliata auct. non L., 1753, sensu Gren. & Godr., 1856 (cd_nom 621087)
+- Melica ciliata subsp. transsilvanica (Schur) Nyman, 1882 (cd_nom 137725)
+- Melica ciliata var. transsilvanica (Schur) Hack., 1882 (cd_nom 148642)
+- Melica ciliata var. varia Ledeb., 1829 (cd_nom 148644)
+- Melica lobata Schur, 1866 (cd_nom 107864)
+- Melica transsilvanica Schur, 1866 (cd_nom 107878)
+- Melica transsilvanica subsp. transsilvanica Schur, 1866 (cd_nom 137733)
+- Melica transsilvanica var. phonolitica Podp., 1907 (cd_nom 148661)

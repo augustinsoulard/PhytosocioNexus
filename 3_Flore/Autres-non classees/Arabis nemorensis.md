@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Arabis nemorensis subsp. nemorensis Rchb., 1832 (cd_nom 719220)

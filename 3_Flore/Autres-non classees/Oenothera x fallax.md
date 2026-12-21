@@ -21,3 +21,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Oenothera x albivelutina Renner, 1942 (cd_nom 109976)
+- Oenothera x cantabrigiana B.M.Davis, 1940 (cd_nom 109978)
+- Oenothera x fallax Rostański, 1965 (cd_nom 109981)
+- Oenothera x velutirubata Renner, 1942 (cd_nom 109987)

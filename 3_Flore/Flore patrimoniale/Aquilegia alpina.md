@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Aquilegia montana Sternb., 1818 (cd_nom 951931)

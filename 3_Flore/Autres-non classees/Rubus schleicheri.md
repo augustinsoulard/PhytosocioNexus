@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus glandulosus subsp. schleicheri Berher, 1887 (cd_nom 140206)
+- Rubus glandulosus subsp. schleicheri (Weihe ex Tratt.) Čelak., 1875 (cd_nom 140207)
+- Rubus hirtus subsp. schleicheri (Weihe ex Tratt.) P.Fourn., 1936 (cd_nom 140227)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Scleranthus alpestris Hayek, 1908 (cd_nom 121822)
+- Scleranthus annuus subsp. alpestris (Hayek) Graebn., 1919 (cd_nom 140780)
+- Scleranthus biennis (Reut.) Braun-Blanq. & W.Koch (cd_nom 121824)
+- Scleranthus biennis Reut., 1854 (cd_nom 620645)
+- Scleranthus polycarpos L., 1756 (cd_nom 121840)

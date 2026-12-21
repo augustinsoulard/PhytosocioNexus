@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Polygonum x convolvuloides Brügger, 1886 (cd_nom 619451)

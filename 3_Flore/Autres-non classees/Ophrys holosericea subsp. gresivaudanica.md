@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ophrys gresivaudanica O.Gerbaud, 2002 (cd_nom 161955)

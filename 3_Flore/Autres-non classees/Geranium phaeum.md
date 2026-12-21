@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Geranium austriacum Wiesb., 1901 (cd_nom 100026)
+- Geranium fuscum L., 1767 (cd_nom 100065)
+- Geranium lividum L'Hér., 1789 (cd_nom 100083)
+- Geranium montanum Bubani, 1901 (cd_nom 100105)
+- Geranium patulum Vill., 1786 (cd_nom 100116)
+- Geranium phaeum [rang non précisé] lividum (L'Hér.) Pers., 1807 (cd_nom 147413)
+- Geranium phaeum subsp. austriacum Hayek, 1909 (cd_nom 1012800)
+- Geranium phaeum var. lividum (L'Hér.) DC., 1824 (cd_nom 147412)
+- Geranium phaeum var. patulum (Vill.) Cariot & St.-Lag., 1889 (cd_nom 147414)
+- Geranium phaeum var. phaeum L., 1753 (cd_nom 147415)
+- Geranium planipetalum Chaix, 1785 (cd_nom 100125)
+- Geranium subcoeruleum Dick. ex Schleich., 1800 (cd_nom 100158)

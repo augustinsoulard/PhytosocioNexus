@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x boudieri E.G.Camus, 1891 (cd_nom 111045)
+- x Orchidactyla boudieri (E.G. Camus) Borsos & Soó, 1966 (cd_nom 130369)

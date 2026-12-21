@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Digitalis australis Ten., 1822 (cd_nom 621325)
+- Digitalis micrantha Roth, 1821 (cd_nom 94948)
+- Digitalis micrantha Roth ex Schweigg., 1812 (cd_nom 611107)

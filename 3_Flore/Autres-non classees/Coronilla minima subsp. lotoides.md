@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla fruticans Jord., 1852 (cd_nom 92520)
+- Coronilla heterophylla Sennen, 1926 (cd_nom 92523)
+- Coronilla lotoides W.D.J.Koch, 1839 (cd_nom 92526)
+- Coronilla minima var. australis Cariot & St.-Lag., 1889 (cd_nom 145685)
+- Coronilla minima var. fruticans (Jord.) Burnat, 1896 (cd_nom 145688)
+- Coronilla minima var. lotoides (W.D.J.Koch) W.D.J.Koch, 1846 (cd_nom 145689)
+- Coronilla minima var. major Hornung, 1823 (cd_nom 145690)

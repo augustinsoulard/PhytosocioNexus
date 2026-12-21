@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Ittnera najas C.C. Gmel., 1808 (cd_nom 103920)
+- Najas latior F. Muell. ex K. Schum., 1894 (cd_nom 109211)

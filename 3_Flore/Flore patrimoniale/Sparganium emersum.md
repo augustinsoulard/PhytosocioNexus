@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Sparganium angustifolium subsp. emersum (Rehmann) Brayshaw, 1985 (cd_nom 773688)
+- Sparganium chlorocarpum Rydb., 1909 (cd_nom 771978)
+- Sparganium emersum subsp. emersum Rehmann, 1871 (cd_nom 718415)
+- Sparganium simplex Huds., 1778 (cd_nom 124418)
+- Sparganium simplex subsp. emersum (Rehman) K.Richt., 1890 (cd_nom 141340)
+- Sparganium simplex var. fluitans Gren. & Godr., 1856 (cd_nom 151961)
+- Sparganium simplex var. longissimum Fr., 1868 (cd_nom 151962)

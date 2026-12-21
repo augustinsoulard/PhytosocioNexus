@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Agrostis pyrenaica Pourr., 1788 (cd_nom 80718)
+- Agrostis rupestris subsp. pyrenaica (Pourr.) Dostál, 1984 (cd_nom 130971)
+- Agrostis vidalii Sennen, 1927 (cd_nom 80794)

@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus candollei Moretti, 1824 (cd_nom 88087)
+- Carduus decandollei Moretti (cd_nom 88107)
+- Carduus intricatus Rchb.f., 1853 (cd_nom 88131)
+- Carduus litigiosus subsp. horridissimus (Briq. & Cavill.) Franco, 1975 (cd_nom 132597)
+- Carduus litigiosus subsp. litigiosus Nocca & Balb., 1821 (cd_nom 132598)
+- Carduus litigiosus var. horridissimus Briq. & Cavill., 1931 (cd_nom 145101)
+- Carduus litigiosus var. intricatus Fiori, 1904 (cd_nom 145102)
+- Carduus litigiosus var. obesus Briq. & Cavill., 1931 (cd_nom 145103)
+- Carduus litigiosus var. spinosior Rouy, 1905 (cd_nom 145104)
+- Carduus sanctae-balmae Loisel., 1827 (cd_nom 88199)

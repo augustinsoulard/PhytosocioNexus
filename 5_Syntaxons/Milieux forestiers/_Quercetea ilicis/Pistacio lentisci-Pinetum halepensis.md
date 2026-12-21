@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Pistacio lentisci - Pinetum halepensis Rivas Mart. et al. 2011 syn. syntax. ; Querco - Pinetum halepensis Loisel 1971 p.p.
 
 
 **Description :** Végétation arborescente, plus ou moins haute selon l'exposition aux vents et aux embruns, parfois anémomorphosée, montrant une strate haute peu dense dominée par Pinus halepensis et une strate arbustive assez diversifiée riche en espèces xéro-thermophiles. Quercus ilex, lorsqu'il est présent, reste généralement arbustif et peu abondant.
@@ -28,3 +27,7 @@ Le Querco - Pinetum halepensis Loisel 1971 est une association complexe qui selo
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Pistacio%20lentisci-Pinetum%20halepensis.png)
+
+## Synonymes
+- Pistacio lentisci - Pinetum halepensis Rivas Mart. et al. 2011 syn. syntax
+- Querco - Pinetum halepensis Loisel 1971 p.p

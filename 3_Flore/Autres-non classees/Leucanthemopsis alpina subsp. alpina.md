@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Leucanthemopsis alpina var. alpina (L.) Heywood, 1975 (cd_nom 154431)

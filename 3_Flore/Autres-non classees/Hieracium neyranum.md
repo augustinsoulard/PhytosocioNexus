@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium arrectum Gren. ex Zahn, 1906 (cd_nom 101651)
+- Hieracium arrectum subsp. neyranum (Arv.-Touv.) Zahn, 1906 (cd_nom 135401)
+- Hieracium neyraeanum Arv.-Touv., 1888 (cd_nom 161958)

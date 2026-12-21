@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carex gynomane Bertol., 1806 (cd_nom 88558)
+- Carex linkii Willd. ex Schkuhr, 1806 (cd_nom 88634)
+- Carex longiseta Brot., 1804 (cd_nom 88647)
+- Carex olyssiponensis Steud., 1855 (cd_nom 88736)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium x michaletii Rouy, 1905 (cd_nom 91537)

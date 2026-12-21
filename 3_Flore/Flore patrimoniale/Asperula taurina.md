@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Asperula nemoralis Salisb., 1796 (cd_nom 84315)
+- Asperula taurina var. intermedia Rouy, 1903 (cd_nom 143946)
+- Asperula taurina var. longifolia Rouy, 1903 (cd_nom 143947)
+- Asperula trinervia Lam., 1779 (cd_nom 84332)
+- Blepharostemma taurinum (L.) Fourr., 1868 (cd_nom 86105)

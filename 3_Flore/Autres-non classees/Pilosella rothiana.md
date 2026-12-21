@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium rothianum Wallr., 1822 (cd_nom 611267)
+- Pilosella calodon auct. non (Tausch ex Peter) Soják, 1971 (cd_nom 719099)

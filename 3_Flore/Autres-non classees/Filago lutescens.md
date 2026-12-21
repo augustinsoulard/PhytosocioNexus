@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Filago apiculata G.E. Sm. ex Bab., 1851 (cd_nom 98668)
+- Filago apiculata G.E. Sm., 1846 (cd_nom 161866)
+- Filago apiculata G.E. Sm. ex Bab., 1848 (cd_nom 984526)
+- Filago canescens subsp. apiculata Corb., 1894 (cd_nom 134670)
+- Filago germanica auct. non (L.) L., 1759 (cd_nom 98679)
+- Filago germanica subsp. apiculata W.R.Hayw., 1872 (cd_nom 134672)
+- Filago germanica subsp. lutescens (Jord.) Nyman, 1879 (cd_nom 134676)
+- Filago germanica var. lutescens (Jord.) Gren. & Godr. (cd_nom 619484)
+- Filago germanica var. virescens Wimm. & Grab., 1829 (cd_nom 147095)
+- Filago iodolepis Bréb., 1879 (cd_nom 979500)
+- Filago pyramidata subsp. lutescens (Jord.) O.Bolòs & Vigo, 1983 (cd_nom 134685)

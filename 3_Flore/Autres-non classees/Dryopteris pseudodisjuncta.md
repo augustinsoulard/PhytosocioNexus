@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Dryopteris affinis subsp. pseudodisjuncta (Tavel ex Fraser-Jenk.) Fraser-Jenk., 1996 (cd_nom 161071)
+- Dryopteris affinis var. pseudodisjuncta Tavel ex Fraser-Jenk., 1983 (cd_nom 621252)

@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Arabis glabra (L.) Bernh., 1800 (cd_nom 83327)
+- Arabis perfoliata Lam., 1783 (cd_nom 83368)
+- Crucifera turritis E.H.L.Krause, 1902 (cd_nom 93431)
+- Erysimum glastifolium Crantz, 1769 (cd_nom 97210)
+- Psilarabis glabra (L.) Fourr., 1868 (cd_nom 116219)
+- Sisymbrium simplicissimum Lapeyr., 1813 (cd_nom 123893)
+- Turritis perfoliata Neck., 1768 (cd_nom 1012272)
+- Turritis stricta Host, 1831 (cd_nom 128035)

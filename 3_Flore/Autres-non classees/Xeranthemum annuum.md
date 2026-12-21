@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea dubia S.G.Gmel., 1784 (cd_nom 89585)
+- Xeranthemum inodorum Moench, 1794 (cd_nom 130522)
+- Xeranthemum ornatum Cass., 1829 (cd_nom 130524)

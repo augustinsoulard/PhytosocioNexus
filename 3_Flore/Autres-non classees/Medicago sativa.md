@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Medica sativa (L.) Mill., 1768 (cd_nom 107552)
+- Medica sativa Lam., 1779 (cd_nom 107553)

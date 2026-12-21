@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurium minus subsp. rumelicum (Velen.) Zeltner, 1970 (cd_nom 133039)
+- Centaurium umbellatum subsp. rumelicum (Velen.) Ronniger, 1916 (cd_nom 133053)
+- Erythraea centaurium subsp. rumelica Velen., 1894 (cd_nom 134338)

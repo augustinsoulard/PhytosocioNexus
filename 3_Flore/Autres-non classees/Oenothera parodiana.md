@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Oenothera argentinae var. heterotricha Kloos & Thell. (cd_nom 950451)
+- Oenothera humifusa auct. non Nutt., 1818 (cd_nom 950448)
+- Oenothera parodiana subsp. parodiana Munz, 1933 (cd_nom 160397)

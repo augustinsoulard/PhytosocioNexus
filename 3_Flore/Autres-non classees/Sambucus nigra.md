@@ -35,3 +35,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Sambucus laciniata (L.) Mill., 1768 (cd_nom 120716)
+- Sambucus nigra 'Laciniata' (cd_nom 718856)
+- Sambucus nigra 'Viridis' (cd_nom 718857)
+- Sambucus nigra f. alba (Weston) Rehder, 1949 (cd_nom 719402)
+- Sambucus nigra f. chlorocarpa (Hayne) Geerinck, 2001 (cd_nom 620591)
+- Sambucus nigra var. alba Weston, 1770 (cd_nom 151152)
+- Sambucus nigra var. chlorocarpa Hayne, 1822 (cd_nom 1006961)
+- Sambucus nigra var. decussata Gillot, 1883 (cd_nom 151153)
+- Sambucus nigra var. dimorphophylla Rouy, 1903 (cd_nom 151154)
+- Sambucus nigra var. laciniata L., 1753 (cd_nom 151155)
+- Sambucus nigra var. nigra L., 1753 (cd_nom 151156)
+- Sambucus nigra var. virescens Cariot & St.-Lag., 1889 (cd_nom 151158)
+- Sambucus nigra var. viridis Weston, 1770 (cd_nom 151159)
+- Sambucus virescens Desf., 1809 (cd_nom 120723)
+- Sambucus vulgaris Neck., 1768 (cd_nom 120724)
+- Sambucus vulgaris Lam., 1779 (cd_nom 120725)

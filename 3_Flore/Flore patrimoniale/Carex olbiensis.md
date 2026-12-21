@@ -41,3 +41,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Carex ardoiniana De Not., 1848 (cd_nom 88348)

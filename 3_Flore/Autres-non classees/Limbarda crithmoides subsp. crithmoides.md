@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Inula crithmoides subsp. crithmoides L., 1753 (cd_nom 136845)

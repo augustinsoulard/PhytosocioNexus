@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurea dubia subsp. nigrescens (Willd.) Hayek, 1918 (cd_nom 132892)
+- Centaurea jacea subsp. nigrescens (Willd.) Čelak., 1871 (cd_nom 132912)
+- Centaurea pratensis subsp. nigrescens (Willd.) P.Fourn., 1940 (cd_nom 132992)
+- Jacea nigrescens (Willd.) Soják, 1972 (cd_nom 103970)
+- Setachna nigrescens (Willd.) Dulac, 1867 (cd_nom 123099)

@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Calicotome infesta (C.Presl) Guss., 1986 (cd_nom 621508)
+- Calicotome intermedia (Salzm. ex Steud.) C.Presl (cd_nom 621509)
+- Calicotome spinosa subsp. infesta (C.Presl) Burnat (cd_nom 612423)
+- Calicotome spinosa var. fontqueri Pau (cd_nom 621512)
+- Calicotome spinosa var. ponsgueraui Pau (cd_nom 621510)
+- Calicotome villosa subsp. intermedia (Salzm. ex Steud.) Maire (cd_nom 621511)

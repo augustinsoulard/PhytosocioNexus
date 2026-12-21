@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cataria nuda (L.) Moench, 1794 (cd_nom 89346)
+- Glechoma nuda (L.) Kuntze, 1891 (cd_nom 100320)

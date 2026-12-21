@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Phlomis ventosa St.-Lag., 1880 (cd_nom 113245)

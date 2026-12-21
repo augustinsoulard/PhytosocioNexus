@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Pulmonaria angustifolia subsp. tuberosa sensu P.Fourn., 1937 (cd_nom 139491)
+- Pulmonaria tuberosa auct. non Schrank, 1818 (cd_nom 116428)
+- Pulmonaria vulgaris subsp. montana (Lej.) Graber, 1924 (cd_nom 1026314)

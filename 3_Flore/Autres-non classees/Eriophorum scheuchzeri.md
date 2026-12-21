@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 9
+
+## Synonymes
+- Eriophorum capitatum Host, 1801 (cd_nom 96846)
+- Eriophorum chamissonis Ledeb., 1829 (cd_nom 96847)
+- Eriophorum medium Andersson, 1857 (cd_nom 96853)

@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Juncus fasciculatus Schousb. ex E. Mey., 1822 (cd_nom 1051227)
+- Verojuncus tingitanus (Maire & Weiller) Záv.Drábk. & Proćków, 2023 (cd_nom 1052394)

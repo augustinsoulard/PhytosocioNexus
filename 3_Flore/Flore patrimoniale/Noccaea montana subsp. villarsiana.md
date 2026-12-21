@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Thlaspi montanum proles villarsianum (Jord.) Rouy & Foucaud, 1895 (cd_nom 154656)
+- Thlaspi montanum var. villarsianum (Jord.) P.Fourn., 1936 (cd_nom 154592)
+- Thlaspi villarsianum Jord., 1864 (cd_nom 126406)

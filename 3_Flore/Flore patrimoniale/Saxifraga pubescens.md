@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga nervosa subsp. pubescens (Pourr.) Bonnier & Layens, 1894 (cd_nom 140665)
+- Saxifraga pubescens subsp. pourretiana Engl. & Irmsch., 1916 (cd_nom 140680)
+- Saxifraga pubescens subsp. pubescens Pourr., 1788 (cd_nom 140681)

@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scorzonera alpina Hoppe, 1828 (cd_nom 121936)
+- Scorzonera graminifolia All., 1785 (cd_nom 1042081)
+- Scorzonera grandiflora Lapeyr., 1813 (cd_nom 121956)

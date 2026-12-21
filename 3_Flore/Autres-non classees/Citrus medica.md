@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Citrus fragrans Salisb., 1796 (cd_nom 91805)
+- Citrus medica var. sarcodactylis (Hoola van Nooten) Swingle, 1914 (cd_nom 894435)
+- Citrus sarcodactylis Hoola van Nooten, 1863 (cd_nom 894436)

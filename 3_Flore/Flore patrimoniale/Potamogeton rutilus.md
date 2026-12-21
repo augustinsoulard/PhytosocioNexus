@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : W
 * **Liste rouge nationale** : RE
 * **Protection** : nationale
+
+## Synonymes
+- Potamogeton caespitosus Nolte, 1877 (cd_nom 620313)
+- Potamogeton rutilus subsp. caespitosus Nyman, 1880 (cd_nom 139214)

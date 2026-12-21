@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys aestivalis J.M. Mathé & Melki, 1994 (cd_nom 110328)
+- Ophrys gresivaudanica auct. non O.Gerbaud, 2002 (cd_nom 1053215)
+- Ophrys holosericea subsp. gresivaudanica auct. non (O.Gerbaud) Kreutz, 2004 (cd_nom 1053216)
+- Ophrys juliana Kerguélen, 1994 (cd_nom 110415)
+- Ophrys santonica J.M.Mathé & Melki, 1994 (cd_nom 110465)
+- Ophrys sardoa (H.Baumann, Giotta, Künkele, R.Lorenz & Piccitto) Paulus & Gack, 1999 (cd_nom 719083)
+- Ophrys scolopax subsp. conradiae (Melki & Deschâtres) H.Baumann, Giotta, Künkele, R.Lorenz & Piccitto, 1995 (cd_nom 138325)
+- Ophrys scolopax subsp. santonica (J.M.Mathé & Melki) R.Engel & P.Quentin, 1996 (cd_nom 138326)
+- Ophrys scolopax subsp. sardoa H.Baumann, Giotta, Künkele, R.Lorenz & Piccitto, 1995 (cd_nom 719278)

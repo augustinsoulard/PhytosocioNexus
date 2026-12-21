@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Chelidonium hybridum L., 1753 (cd_nom 90667)
+- Chelidonium violaceum Lam., 1779 (cd_nom 90674)
+- Glaucium hybridum (L.) Dum.Cours., 1811 (cd_nom 968216)
+- Glaucium trivalve Moench, 1794 (cd_nom 100298)
+- Glaucium violaceum (Lam.) Juss., 1789 (cd_nom 100299)
+- Papaver bivalve (DC.) Günther, 1975 (cd_nom 112291)
+- Roemeria bivalvis DC., 1821 (cd_nom 117875)
+- Roemeria hybrida subsp. tenuifolia (Pamp.) Maire, 1967 (cd_nom 139979)
+- Roemeria latiloba Fedde, 1909 (cd_nom 117877)
+- Roemeria tenuifolia Pamp., 1919 (cd_nom 117879)
+- Roemeria violacea Medik., 1792 (cd_nom 117880)

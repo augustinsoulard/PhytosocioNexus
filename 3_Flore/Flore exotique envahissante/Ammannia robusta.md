@@ -34,3 +34,7 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Ammannia coccinea subsp. robusta (Heer & Regel) Koehne, 1881 (cd_nom 160303)
+- Ammannia sanguinolenta subsp. robusta (Heer & Regel) Koehne, 1877 (cd_nom 160304)

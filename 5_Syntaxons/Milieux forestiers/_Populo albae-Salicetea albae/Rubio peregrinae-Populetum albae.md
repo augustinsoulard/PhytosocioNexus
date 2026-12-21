@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Rubio peregrinae - Populetum albae Varèse 1994.
 
 
 **Description :** Végétation arborescente forestière, dominée par Populus alba et Populus nigra subsp. neapolitana, associant parfois Fraxinus angustifolia, Ulmus minor ou Quercus pubescens. La strate arbustive est dominée par Cornus sanguinea et Ligustrum vulgare et la strate herbacée plutôt pauvre avec un fort recouvrement des ronces.
@@ -26,3 +25,6 @@ Précision dynamique : Evolution potentielle théorique vers une chênaie-ormaie
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Rubio%20peregrinae-Populetum%20albae.png)
+
+## Synonymes
+- Rubio peregrinae - Populetum albae Varèse 1994

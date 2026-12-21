@@ -32,3 +32,6 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Oxalis bowiei Herb., 1833 (cd_nom 111867)

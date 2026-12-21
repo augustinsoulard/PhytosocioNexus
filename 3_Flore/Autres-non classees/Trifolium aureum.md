@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chrysaspis aurea (Pollich) Greene, 1897 (cd_nom 91086)
+- Chrysaspis candollei Desv., 1818 (cd_nom 91089)
+- Trifolium agrarium L., 1753 (cd_nom 127210)
+- Trifolium badium Puccin. (cd_nom 127236)
+- Trifolium campestre C.C.Gmel., 1808 (cd_nom 127258)
+- Trifolium fuscum Desv., 1828 (cd_nom 127315)
+- Trifolium soldeanum Barnola, 1919 (cd_nom 127480)
+- Trifolium strepens Crantz, 1769 (cd_nom 127494)

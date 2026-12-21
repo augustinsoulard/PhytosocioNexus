@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polygonum mite var. condensatum F.W.Schultz, 1845 (cd_nom 149945)
+- Polygonum x bitense F.W.Schultz (cd_nom 160318)
+- Polygonum x condensatum (F.W.Schultz) F.W.Schultz, 1848 (cd_nom 114901)

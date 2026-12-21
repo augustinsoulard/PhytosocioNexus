@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Veronica bodardii Jord. & Fourr., 1866 (cd_nom 128814)
+- Veronica cuneata Guss., 1855 (cd_nom 128841)
+- Veronica cymbalaria subsp. cymbalaria Bodard, 1798 (cd_nom 1020511)
+- Veronica cymbalaria var. fallacina (Jord. & Fourr.) Rouy, 1909 (cd_nom 152397)
+- Veronica cymbalaria var. longipes (Jord. & Fourr.) Rouy, 1909 (cd_nom 152398)
+- Veronica cymbalariifolia Vahl, 1804 (cd_nom 128843)
+- Veronica fallacina Jord. & Fourr., 1866 (cd_nom 128862)
+- Veronica glandulifera Freyn, 1876 (cd_nom 128875)
+- Veronica longipes Jord. & Fourr., 1866 (cd_nom 128908)

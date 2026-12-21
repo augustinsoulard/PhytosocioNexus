@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Ganymedes triandrus (L.) Haw., 1819 (cd_nom 1048195)

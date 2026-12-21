@@ -38,3 +38,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Anagallidastrum exiguum Bubani, 1897 (cd_nom 82319)
+- Anagallis centunculus Afzel., 1785 (cd_nom 82326)
+- Anagallis minima (L.) E.H.L.Krause, 1901 (cd_nom 82335)
+- Anagallis pusilla Salisb., 1796 (cd_nom 82342)
+- Centunculus lanceolatus Michx., 1803 (cd_nom 89898)
+- Centunculus minimus L., 1753 (cd_nom 89899)
+- Centunculus simplex Hornem., 1818 (cd_nom 89902)
+- Micropyxis exigua Lunell, 1916 (cd_nom 108520)

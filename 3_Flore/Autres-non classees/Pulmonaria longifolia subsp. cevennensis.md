@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Pulmonaria cevennensis (Bolliger) Landolt, 2010 (cd_nom 996042)

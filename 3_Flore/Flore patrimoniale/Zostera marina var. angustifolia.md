@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Zostera angustifolia (Hornem.) Rchb., 1844 (cd_nom 130670)
+- Zostera hornemanniana Tutin, 1936 (cd_nom 130671)
+- Zostera marina proles angustifolia (Hornem.) Asch. & Graebn., 1907 (cd_nom 154229)
+- Zostera marina proles hornemannii Rouy, 1912 (cd_nom 154230)
+- Zostera marina subsp. hornemanniana (Tutin) Rothm., 1963 (cd_nom 142514)
+- Zostera marina var. angustifolia (Hornem.) P.Fourn. (cd_nom 621061)

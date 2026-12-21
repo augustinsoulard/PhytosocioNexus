@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Drosocarpium fimbriatum (Lam.) Fourr., 1868 (cd_nom 95446)
+- Hypericum alpinum Vill., 1786 (cd_nom 103242)
+- Hypericum androsaemifolium Vill., 1779 (cd_nom 103244)
+- Hypericum fimbriatum Lam., 1797 (cd_nom 103278)
+- Hypericum fimbriatum var. androsaemifolium (Vill.) St.-Lag., 1889 (cd_nom 147793)
+- Hypericum fimbriatum var. androsaemifolium (Vill.) Choisy, 1824 (cd_nom 1014160)

@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Melampyrum aestivale Ronniger & Schinz, 1909 (cd_nom 107783)
+- Melampyrum alpestre Pers., 1806 (cd_nom 107784)
+- Melampyrum intermedium E.P.Perrier & Songeon, 1894 (cd_nom 107791)
+- Melampyrum nemorosum proles intermedium (E.P.Perrier & Songeon) Rouy, 1909 (cd_nom 153486)
+- Melampyrum sylvaticum subsp. aestivale (Ronniger) Soó, 1927 (cd_nom 137707)
+- Melampyrum sylvaticum subsp. aestivale P.Fourn., 1937 (cd_nom 137708)
+- Melampyrum sylvaticum subsp. carpathicum P.Fourn., 1937 (cd_nom 137709)
+- Melampyrum sylvaticum subsp. carpathicum (Schult.) Soó, 1927 (cd_nom 137710)
+- Melampyrum sylvaticum subsp. subsilvaticum (Schinz & Ronniger) Soó, 1927 (cd_nom 137711)

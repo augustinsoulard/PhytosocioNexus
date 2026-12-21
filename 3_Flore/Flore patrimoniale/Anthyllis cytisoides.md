@@ -38,3 +38,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis gracilis Salisb., 1796 (cd_nom 82977)
+- Vulneraria gracilis Bubani, 1899 (cd_nom 129982)
+- Zenopogon cytisoides (L.) Link, 1831 (cd_nom 130629)

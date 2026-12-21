@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Ruta divaricata Salzm., 1821 (cd_nom 119714)

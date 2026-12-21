@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Capnoides albida (DC.) Bernh. ex Steud., 1840 (cd_nom 87794)
+- Corydalis capnoides var. albida DC., 1821 (cd_nom 1020442)
+- Corydalis lutea subsp. ochroleuca sensu Bonnier, 1912 (cd_nom 161256)
+- Corydalis ochroleuca auct. non W.D.J.Koch, 1831 (cd_nom 92592)
+- Pseudo-fumaria ochroleuca auct. non (W.D.J.Koch) Holub, 1983 (cd_nom 985131)

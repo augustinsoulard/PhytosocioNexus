@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Grossularia alpestris Bubani, 1899 (cd_nom 100585)
+- Grossularia insipida Rupr., 1860 (cd_nom 100587)
+- Liebichia alpina (L.) Opiz, 1852 (cd_nom 105901)
+- Ribes alpinum var. pumilum Lindl., 1830 (cd_nom 150586)
+- Ribes dioicum Moench, 1794 (cd_nom 117758)
+- Ribes lucidum Kit., 1864 (cd_nom 117765)
+- Ribes pallidigemmum Simonk., 1909 (cd_nom 117769)
+- Ribes scopolii Rchb. ex K. Koch, 1853 (cd_nom 117778)
+- Ribes x paui Blanca, 1994 (cd_nom 117797)
+- Ribes x varoi Blanca, 1994 (cd_nom 117799)
+- x Ribularia paui (Blanca) Holub, 1998 (cd_nom 130457)

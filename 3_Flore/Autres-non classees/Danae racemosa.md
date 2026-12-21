@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Danae laurus Medik., 1787 (cd_nom 611219)
+- Ruscus racemosus L., 1753 (cd_nom 160114)

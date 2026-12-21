@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Sisymbrium balearicum Porta, 1887 (cd_nom 123805)
+- Sisymbrium erysimoides subsp. vilaenadalis (Sennen) Sennen, 1929 (cd_nom 141246)
+- Sisymbrium erysimoides var. erysimoides Desf., 1799 (cd_nom 620737)
+- Sisymbrium erysimoides var. ovalifolium Christ (cd_nom 620736)
+- Sisymbrium rigidulum Lag., 1816 (cd_nom 123886)
+- Sisymbrium vilaenadalis Sennen, 1929 (cd_nom 620735)

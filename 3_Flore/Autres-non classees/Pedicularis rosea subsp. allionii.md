@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Pedicularis allionii Rchb.f., 1862 (cd_nom 112567)
+- Pedicularis rosea auct. non Ten. ex Benth., 1846 (cd_nom 112594)
+- Pedicularis rosea proles allionii (Rchb.f.) Rouy, 1909 (cd_nom 153609)

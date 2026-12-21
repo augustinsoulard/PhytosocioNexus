@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Buphthalmum grandiflorum L., 1753 (cd_nom 87005)
+- Buphthalmum salicifolium subsp. grandiflorum (L.) Arcang., 1882 (cd_nom 132331)
+- Buphthalmum salicifolium subsp. grandiflorum (L.) Bonnier & Layens, 1894 (cd_nom 132332)
+- Buphthalmum succisifolium Brittinger, 1841 (cd_nom 87013)

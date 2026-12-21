@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 3
+
+## Synonymes
+- Galeopsis ladanum proles reuteri (Rchb.f.) Rouy, 1909 (cd_nom 153237)
+- Galeopsis ladanum subsp. reuteri (Rchb.f.) Nyman, 1881 (cd_nom 134831)

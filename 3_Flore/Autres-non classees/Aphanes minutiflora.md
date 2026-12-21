@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Alchemilla cornucopioides auct. non (Lag.) Roem. & Schult., 1818 (cd_nom 81061)
+- Alchemilla microcarpa var. bonifaciensis Buser, 1913 (cd_nom 143178)
+- Alchemilla minutiflora Azn., 1899 (cd_nom 81128)
+- Aphanes bonifaciensis (Buser) Holub, 1970 (cd_nom 83161)
+- Aphanes microcarpa var. bonifaciensis (Buser) Gamisans, 1985 (cd_nom 143680)
+- Aphanes microcarpa var. bonifaciensis Buser, 1913 (cd_nom 143681)

@@ -16,3 +16,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : E
 * **Liste rouge nationale** : VU
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
+
+## Synonymes
+- Alyssum montanum var. rhodanense (Jord. & Fourr.) Rouy & Foucaud, 1895 (cd_nom 143432)

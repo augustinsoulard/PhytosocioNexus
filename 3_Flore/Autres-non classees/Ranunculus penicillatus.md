@@ -34,3 +34,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 8
+
+## Synonymes
+- Ranunculus aquatilis subsp. marizii Cout., 1913 (cd_nom 139626)
+- Ranunculus cambricus A.Benn. ex Druce, 1893 (cd_nom 116961)
+- Ranunculus penicillatus subsp. penicillatus (Dumort.) Bab., 1874 (cd_nom 139775)
+- Ranunculus penicillatus var. penicillatus (Dumort.) Bab., 1874 (cd_nom 150508)

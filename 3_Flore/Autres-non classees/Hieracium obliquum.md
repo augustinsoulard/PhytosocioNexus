@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hieracium boreale proles obliquum (Jord.) Rouy, 1905 (cd_nom 153294)
+- Hieracium boreale subsp. obliquum (Jord.) Sudre, 1907 (cd_nom 135478)
+- Hieracium lactescens Rouy, 1905 (cd_nom 102110)
+- Hieracium laurinum subsp. lactescens (Rouy) Zahn, 1923 (cd_nom 135878)
+- Hieracium sabaudum subsp. obliquum (Jord.) Zahn, 1923 (cd_nom 136349)

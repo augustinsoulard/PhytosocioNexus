@@ -37,3 +37,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chrysanthemum graminifolium subsp. burnatii (Briq. & Cavill.) Guin., 1982 (cd_nom 133266)

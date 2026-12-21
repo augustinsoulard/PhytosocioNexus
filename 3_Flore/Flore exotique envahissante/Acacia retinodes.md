@@ -49,9 +49,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J **F** **M** **A** **M** **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : ***Acacia retinodes* peut former des peuplements denses qui empêchent le développement des espèces indigènes (Invasoras, 2020). Il produit une litière importante riche en azote, ce qui favorise les changements de composition du sol.
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le coût des mesures de gestion de l'espèce peut être élevé (Invasoras, 2020).
+**Impacts écologiques** : **D'après la bibliographie:** *Acacia retinodes* peut former des peuplements denses qui empêchent le développement des espèces indigènes (Invasoras, 2020). Il produit une litière importante riche en azote, ce qui favorise les changements de composition du sol.
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le coût des mesures de gestion de l'espèce peut être élevé (Invasoras, 2020).
 
 **Gestion** :
 - **Prévention** : La plantation de l'espèce doit être évitée.
@@ -82,9 +82,9 @@ La lutte chimique est inutile, l’épaisse cuticule diminue considérablement l
 - **Jacquemin D., 1997.** Mimosas pour le Climat Méditerranéen. Une étude du genre *Acacia.* Editions Champflour. 127 p.
 - **Tison J., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen de Porquerolles, Naturalia publications (ed.), Turriers, 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Acacia retinodes [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Acacia retinodes* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, PB, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=79707)
 
@@ -106,3 +106,7 @@ La lutte chimique est inutile, l’épaisse cuticule diminue considérablement l
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Acacia confluens Maiden & Blakely, 1927 (cd_nom 79688)
+- Acacia provincialis A.Camus, 1927 (cd_nom 79705)

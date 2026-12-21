@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Agathryon balticum subsp. pyrenaeum (Timb.-Lagr. & Jeanb.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052366)
+- Juncus arcticus subsp. pyrenaeus (Timb.-Lagr. & Jeanb.) R.C.V.Douin, 1931 (cd_nom 136912)
+- Juncus balticus auct. non Willd., 1809, sensu H.J.Coste, 1906 (cd_nom 104134)
+- Juncus pyrenaeus Timb.-Lagr. & Jeanb., 1883 (cd_nom 104305)

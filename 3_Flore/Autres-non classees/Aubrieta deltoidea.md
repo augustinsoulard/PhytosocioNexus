@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alyssum deltoideum L., 1763 (cd_nom 81898)
+- Aubrieta graeca Griseb., 1843 (cd_nom 85171)
+- Aubrieta integrifolia Fisch. & C.A.Mey., 1854 (cd_nom 85172)
+- Aubrieta intermedia Boiss., 1854 (cd_nom 85173)
+- Crucifera aubrieta E.H.L.Krause, 1902 (cd_nom 93327)
+- Draba hesperidifolia Lam., 1786 (cd_nom 95320)
+- Vesicaria deltoidea (L.) Poir., 1808 (cd_nom 129066)

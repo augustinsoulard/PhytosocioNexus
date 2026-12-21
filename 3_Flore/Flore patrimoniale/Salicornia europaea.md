@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Salicornia europaea subsp. herbacea (L.) O.Schwarz, 1949 (cd_nom 140433)
+- Salicornia europaea var. herbacea L., 1753 (cd_nom 151057)
+- Salicornia herbacea (L.) L., 1762 (cd_nom 119884)

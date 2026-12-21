@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster cernuus (L.) Winckler (cd_nom 84643)
+- Carpesium ciliatum Wall., 1831 (cd_nom 89196)
+- Carpesium glossophylloides Nakai, 1915 (cd_nom 89197)
+- Carpesium spathiforme Hosok., 1932 (cd_nom 89198)
+- Carpesium taquetii H.Lév., 1910 (cd_nom 89199)
+- Conyzodes cernuum (L.) Kuntze, 1891 (cd_nom 92411)
+- Ponaea cernua (L.) Bubani, 1899 (cd_nom 115091)

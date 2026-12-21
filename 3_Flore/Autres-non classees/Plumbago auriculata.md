@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Plumbagidium auriculatum (Lam.) Spach, 1841 (cd_nom 114075)
+- Plumbago capensis Thunb., 1794 (cd_nom 114079)

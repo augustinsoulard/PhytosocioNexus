@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Osyris mediterranea Bubani, 1897 (cd_nom 111841)

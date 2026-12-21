@@ -43,16 +43,16 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J A **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le pennisetum hérissé, par son fort développement pouvant impacter des espèces locales, est considéré comme envahissant en Australie et Tasmanie. En Australie, cette espèce exotique envahissante occupe principalement une végétation dégradée en bordure de route et peut se propager dans les prairies, lisières, le long des ruisseaux et des berges des rivières et en particulier dans les zones plus sèches (zones côtières).
+**Impacts écologiques** : **D'après la bibliographie:** Le pennisetum hérissé, par son fort développement pouvant impacter des espèces locales, est considéré comme envahissant en Australie et Tasmanie. En Australie, cette espèce exotique envahissante occupe principalement une végétation dégradée en bordure de route et peut se propager dans les prairies, lisières, le long des ruisseaux et des berges des rivières et en particulier dans les zones plus sèches (zones côtières).
 
 En France, l'espèce est introduite pour l’ornement et largement utilisée dans les aménagements paysagers publics. L'espèce est naturalisée en région méditerranéenne et est susceptible de se propager plus massivement avec le réchauffement climatique. Ses populations sont donc à surveiller (Fried, 2012).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les individus matures ne sont pas comestibles pour le bétail : le pennisetum hérissé est donc favorisé dans les systèmes surpâturés. L'espèce tend donc à réduire la qualité des pâtures (en entrant en compétition avec les espèces pâturées ce qui conduit à la dominance du pennisetum hérissé).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les individus matures ne sont pas comestibles pour le bétail : le pennisetum hérissé est donc favorisé dans les systèmes surpâturés. L'espèce tend donc à réduire la qualité des pâtures (en entrant en compétition avec les espèces pâturées ce qui conduit à la dominance du pennisetum hérissé).
 
 Le fort développement de cette espèce en zone balnéaire peut aussi impacter les activités de loisir.
 
 L'espèce est connue pour être un contaminant de la laine.
-**Aspects positifs** : **D'après la bibliographie : **Cette graminée est très appréciée dans les bouquets secs et est vendue comme plante ornementale de jardins, étant une excellente vivace de terrain sec, en région pas trop froide.
+**Aspects positifs** : **D'après la bibliographie:** Cette graminée est très appréciée dans les bouquets secs et est vendue comme plante ornementale de jardins, étant une excellente vivace de terrain sec, en région pas trop froide.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce.
@@ -70,9 +70,9 @@ L'espèce est connue pour être un contaminant de la laine.
 - **Invasive Species South Africa, 2018**. Feathertop *Pennisetum villosum* [en ligne]. South Africa government. Disponible sur : http://www.invasives.org.za/legislation/item/300-feathertop-pennisetum-villosum (page consultée le 03/05/18).
 - **Weeds of Australia, 2011**. *Cenchrus longisetus* (Longstyle Feather Grass) [en ligne]. Australia government. Disponible sur : https://profiles.ala.org.au/opus/weeds-australia/profile/Cenchrus%20longisetus (page consultée le 21/05/2021)
 
-**Citation recommandée** : **CBNMed, 2021**. Cenchrus longisetus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Cenchrus longisetus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=717122)
 
@@ -94,3 +94,8 @@ L'espèce est connue pour être un contaminant de la laine.
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Cenchrus villosus (R.Br. ex Fresen.) Kuntze, 1898 (cd_nom 89501)
+- Pennisetum longistylum hort., 1863 (cd_nom 112658)
+- Pennisetum villosum R.Br. ex Fresen., 1837 (cd_nom 112667)

@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaedrys flava (L.) Moench, 1794 (cd_nom 90424)
+- Teucrium majus Bubani, 1897 (cd_nom 126004)

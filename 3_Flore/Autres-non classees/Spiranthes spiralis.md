@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 2
+
+## Synonymes
+- Epipactis spiralis (L.) Crantz, 1769 (cd_nom 96479)
+- Helleborine spiralis (L.) Bernh., 1800 (cd_nom 101177)
+- Ibidium spirale (L.) Salisb. ex Small, 1913 (cd_nom 103512)
+- Neottia spiralis (L.) Sw., 1805 (cd_nom 993960)
+- Ophrys autumnalis Balb., 1801 (cd_nom 110353)
+- Ophrys spiralis L., 1753 (cd_nom 110478)
+- Satyrium spirale (L.) Hoffm., 1800 (cd_nom 120947)
+- Serapias spiralis (L.) Scop., 1772 (cd_nom 122834)
+- Spiranthes autumnalis (Balb.) Rich., 1817 (cd_nom 124700)
+- Spiranthes autumnalis var. major Rouy, 1912 (cd_nom 152011)
+- Spiranthes spiralis (L.) K.Koch, 1849 (cd_nom 162401)
+- Tussaca autumnalis (Balb.) Desv., 1818 (cd_nom 128037)

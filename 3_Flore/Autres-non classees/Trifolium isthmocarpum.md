@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium isthmocarpum proles jaminianum (Boiss.) Rouy, 1899 (cd_nom 154152)
+- Trifolium isthmocarpum subsp. isthmocarpum Brot., 1816 (cd_nom 141863)
+- Trifolium isthmocarpum subsp. jaminianum (Boiss.) Murb., 1897 (cd_nom 141864)
+- Trifolium jaminianum Boiss., 1856 (cd_nom 127351)
+- Trifolium rouxii Gren., 1858 (cd_nom 1012254)

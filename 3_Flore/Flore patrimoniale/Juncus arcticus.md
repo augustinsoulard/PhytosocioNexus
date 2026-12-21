@@ -41,3 +41,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Agathryon arcticum (Willd.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052353)

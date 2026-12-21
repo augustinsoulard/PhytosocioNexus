@@ -35,3 +35,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Crataegus grata Salisb., 1796 (cd_nom 92855)
+- Malus acerba Mérat, 1812 (cd_nom 107201)
+- Malus communis subsp. acerba (Mérat) Bonnier & Layens, 1894 (cd_nom 137557)
+- Malus communis subsp. sylvestris (Mill.) Dippel, 1893 (cd_nom 137558)
+- Malus sylvestris subsp. acerba (Mérat) Mansf., 1940 (cd_nom 137559)
+- Malus sylvestris subsp. sylvestris (L.) Mill., 1768 (cd_nom 159941)
+- Pyrus acerba (Mérat) DC., 1825 (cd_nom 116554)
+- Pyrus malus proles acerba (Mérat) Rouy & E.G.Camus, 1901 (cd_nom 153779)
+- Pyrus malus subsp. acerba (Mérat) Syme, 1864 (cd_nom 139548)
+- Pyrus malus subsp. sylvestris (L.) Schübl. & G.Martens, 1834 (cd_nom 139551)
+- Pyrus malus var. sylvestris L., 1753 (cd_nom 150382)
+- Pyrus sylvestris Gray, 1821 (cd_nom 116611)

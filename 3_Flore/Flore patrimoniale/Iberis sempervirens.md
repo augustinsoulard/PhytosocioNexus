@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Aethionema longistylum Post, 1888 (cd_nom 80345)
+- Biauricularia sempervirens (L.) Bubani, 1901 (cd_nom 85933)
+- Iberis arbuscula Spach, 1838 (cd_nom 103418)
+- Iberis garrexiana All., 1773 (cd_nom 103448)
+- Iberis sempervirens subsp. garrexiana (All.) Nyman, 1878 (cd_nom 136830)
+- Iberis sempervirens subsp. sempervirens L., 1753 (cd_nom 136832)
+- Iberis serrulata Vis., 1850 (cd_nom 103495)

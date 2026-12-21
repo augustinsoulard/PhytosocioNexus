@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Natrix rotundifolia (L.) Moench, 1794 (cd_nom 109453)
+- Ononis glandulifera Weinm., 1810 (cd_nom 110192)
+- Ononis latifolia Asso, 1784 (cd_nom 110198)
+- Ononis rotundifolia var. articulata DC., 1825 (cd_nom 789354)
+- Ononis rotundifolia var. orbiculata Rouy, 1897 (cd_nom 789355)
+- Ononis tribracteata DC., 1805 (cd_nom 789123)
+- Ononis tribracteolata Link, 1831 (cd_nom 789122)

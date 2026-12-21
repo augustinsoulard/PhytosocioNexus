@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Potentilla heidenreichii Zimmeter, 1884 (cd_nom 115507)
+- Potentilla varians Moench, 1794 (cd_nom 115690)

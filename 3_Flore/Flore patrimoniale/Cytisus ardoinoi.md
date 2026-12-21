@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Cytisus ardoinii E. Fourn., 1866 (cd_nom 924526)
+- Cytisus ardoinoanus Chatenier, 1910 (cd_nom 975236)
+- Genista ardoinoi (E.Fourn.) Rouy, 1897 (cd_nom 99724)

@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Vicia angustifolia subsp. segetalis (Thuill.) Nyman, 1878 (cd_nom 154907)
+- Vicia communis var. linearis Lange, 1865 (cd_nom 152428)
+- Vicia communis var. segetalis (Thuill.) Rouy, 1899 (cd_nom 152435)
+- Vicia cuneata sensu Godr., 1849 (cd_nom 129149)
+- Vicia melanocarpa Hussenot, 1836 (cd_nom 129232)
+- Vicia sallei Timb.-Lagr., 1867 (cd_nom 129297)
+- Vicia sativa subsp. sallei (Timb.-Lagr.) Kerguélen, 1994 (cd_nom 142235)
+- Vicia sativa subsp. segetalis (Thuill.) Čelak., 1875 (cd_nom 142237)
+- Vicia sativa var. sallei (Timb.-Lagr.) Burnat, 1892 (cd_nom 152470)
+- Vicia sativa var. segetalis (Thuill.) Ser., 1825 (cd_nom 152472)
+- Vicia timbalii Loret, 1876 (cd_nom 129326)

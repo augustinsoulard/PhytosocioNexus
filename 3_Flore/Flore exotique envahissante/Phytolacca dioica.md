@@ -49,3 +49,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Phytolacca populifolia Salisb., 1796 (cd_nom 113422)
+- Pircunia dioica (L.) Moq., 1849 (cd_nom 113737)

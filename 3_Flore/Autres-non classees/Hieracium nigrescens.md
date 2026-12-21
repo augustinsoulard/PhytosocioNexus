@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium nigrescens subsp. nigrescens Willd., 1803 (cd_nom 162568)

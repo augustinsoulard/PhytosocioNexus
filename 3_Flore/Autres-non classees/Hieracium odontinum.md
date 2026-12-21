@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium symphytaceum subsp. odontinum (Arv.-Touv.) Zahn, 1916 (cd_nom 136419)

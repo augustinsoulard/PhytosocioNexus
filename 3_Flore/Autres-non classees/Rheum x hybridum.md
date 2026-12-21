@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Rheum collinianum Baill., 1883 (cd_nom 1006663)
+- Rheum rhaponticum auct. non L., 1753 (cd_nom 117582)
+- Rheum x cultorum Thorsrud & Reisaeter, 1948 (cd_nom 117584)
+- Rheum x rhabarbarum L., 1753 (cd_nom 161412)

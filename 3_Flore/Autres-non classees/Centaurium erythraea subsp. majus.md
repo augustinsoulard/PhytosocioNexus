@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurium erythraea subsp. grandiflorum auct. non (Pers.) Melderis, 1972 p.p. (cd_nom 133029)
+- Centaurium majus (Hoffmanns. & Link) Ronniger, 1916 (cd_nom 89846)
+- Centaurium minus subsp. majus (Hoffmanns. & Link) O.Schwarz, 1949 (cd_nom 133038)
+- Centaurium umbellatum subsp. grandiflorum auct. non (Hoffmanns. & Link) Ronniger, 1916, sensu P.Fourn., 1938 (cd_nom 133050)
+- Centaurium umbellatum subsp. majus (Hoffmanns. & Link) Ronniger, 1916 (cd_nom 133051)
+- Erythraea boissieri Willk., 1852 (cd_nom 97286)
+- Erythraea centaurium subsp. major (Hoffmanns. & Link) Rouy, 1908 (cd_nom 134337)
+- Erythraea major Hoffmanns. & Link, 1820 (cd_nom 97304)

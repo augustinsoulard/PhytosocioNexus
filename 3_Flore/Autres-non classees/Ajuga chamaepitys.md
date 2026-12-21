@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ajuga chamaepitys subsp. chamaepitys (L.) Schreb., 1773 (cd_nom 131033)
+- Ajuga trifida (Dumort.) Dulac, 1867 (cd_nom 80993)
+- Bugula arvensis Gray, 1822 (cd_nom 86911)
+- Bugula chamaepitys (L.) Scop., 1771 (cd_nom 86912)
+- Bulga chamaepitys (L.) Kuntze, 1891 (cd_nom 86952)
+- Chamaepitys trifida Dumort., 1827 (cd_nom 90502)
+- Chamaepitys vulgaris Link, 1829 (cd_nom 90503)
+- Teucrium arvense Salisb., 1796 (cd_nom 125971)
+- Teucrium chamaepitys L., 1753 (cd_nom 125982)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Rhamzogia mercieri (Briq.) W.Vent, 1962 (cd_nom 117117)

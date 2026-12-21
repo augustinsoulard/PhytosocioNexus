@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Diphasium complanatum (L.) Rothm., 1944 (cd_nom 95065)
+- Lycopodium complanatum L., 1753 (cd_nom 107004)

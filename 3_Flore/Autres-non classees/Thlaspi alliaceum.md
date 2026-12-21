@@ -21,3 +21,8 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Crucifera thlaspoides E.H.L.Krause, 1902 (cd_nom 93428)
+- Lepidium cristatum Lapeyr., 1813 (cd_nom 105611)
+- Thlaspi oliveri Engl., 1893 (cd_nom 126375)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium onosmoides subsp. microglossoides Zahn, 1921 (cd_nom 136057)
+- Hieracium ramosissimum subsp. conringiifolium (Arv.-Touv.) Zahn, 1906 (cd_nom 136308)
+- Hieracium ramosissimum subsp. lactucifolium (Arv.-Touv.) Rouy, 1905 (cd_nom 136310)
+- Hieracium rhodanicum Arv.-Touv., 1913 (cd_nom 102462)

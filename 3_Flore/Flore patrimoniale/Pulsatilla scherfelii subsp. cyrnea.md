@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Anemone alpina subsp. millefoliata auct. non (Bertol.) Rouy & Foucaud, 1893, sensu Rouy & Foucaud, 1893 (cd_nom 1079970)
+- Anemone scherfelii subsp. cyrnea (Gamisans) B.Bock & J.-M.Tison, 2012 (cd_nom 718209)
+- Pulsatilla alpina f. corsicana Schwegler, 1957 (cd_nom 1080035)
+- Pulsatilla alpina subsp. cyrnea Gamisans, 1977 (cd_nom 139516)
+- Pulsatilla alpina var. millefoliata auct. non (Bertol.) P.Fourn., 1936, sensu P.Fourn., 1936 (cd_nom 1079969)

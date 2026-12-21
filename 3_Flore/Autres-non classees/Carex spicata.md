@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carex contigua Hoppe, 1835 (cd_nom 88441)
+- Carex muricata auct. non L., 1753, sensu Guin. & R.Vilm., 1978 p.p. (cd_nom 88704)
+- Carex muricata subsp. contigua (Hoppe) Moravec (cd_nom 132748)
+- Carex muricata subsp. macrocarpa Neuman, 1901 (cd_nom 132756)
+- Vignea spicata (Huds.) Soják, 1980 (cd_nom 129405)

@@ -36,3 +36,25 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera irio (L.) E.H.L.Krause, 1902 (cd_nom 93370)
+- Descurainia irio (L.) Webb, 1836 (cd_nom 94643)
+- Hesperis iriodes (Boiss.) Kuntze, 1891 (cd_nom 101454)
+- Hesperis maxima Kuntze, 1891 (cd_nom 101461)
+- Irio ruderalis Fourr., 1868 (cd_nom 103698)
+- Norta irio (L.) Britton, 1913 (cd_nom 109699)
+- Phryne laxata Bubani, 1901 (cd_nom 113283)
+- Sisymbrium austriacum subsp. multisiliquosum (Hoffm.) Rouy & Foucaud, 1895 (cd_nom 141241)
+- Sisymbrium erysimastrum Lam., 1779 (cd_nom 123822)
+- Sisymbrium filiforme Dulac, 1867 (cd_nom 123825)
+- Sisymbrium glabrum Willd. ex Schltdl., 1813 (cd_nom 123831)
+- Sisymbrium heteromallum E.Fourn., 1865 (cd_nom 123835)
+- Sisymbrium irio var. xerophila E.Fourn., 1865 (cd_nom 151866)
+- Sisymbrium irioides Boiss., 1842 (cd_nom 123842)
+- Sisymbrium latifolium Gray, 1821 (cd_nom 123847)
+- Sisymbrium multisiliquosum Hoffm., 1796 (cd_nom 123856)
+- Sisymbrium ramulosum Poir., 1817 (cd_nom 123881)
+- Sisymbrium reboudianum Verl., 1857 (cd_nom 123882)
+- Sisymbrium subhastatum Hook.f. & Thomson, 1861 (cd_nom 123901)
+- Sisymbrium waltheri Crantz, 1769 (cd_nom 123923)

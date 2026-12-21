@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium articulatum var. fastigiatum (Rchb.) Litard. (cd_nom 148207)
+- Limonium calanchicola Erben, 2002 (cd_nom 457839)
+- Statice articulata Loisel., 1807 (cd_nom 124855)

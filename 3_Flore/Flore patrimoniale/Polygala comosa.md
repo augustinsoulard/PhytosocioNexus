@@ -40,3 +40,25 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Polygala angustata Schur, 1866 (cd_nom 114529)
+- Polygala brachycoma Jord. (cd_nom 114535)
+- Polygala comosa subsp. comosa Schkuhr, 1796 (cd_nom 139047)
+- Polygala comosa subsp. lejeunei (Boreau) Nyman, 1878 (cd_nom 139048)
+- Polygala comosa subsp. provincialis (Rouy & Foucaud) P.Fourn., 1936 (cd_nom 139050)
+- Polygala comosa var. lejeunei (Boreau) Chodat, 1893 (cd_nom 149894)
+- Polygala comosa var. litigiosa Le Grand, 1873 (cd_nom 149895)
+- Polygala gariodiana Jord. & Fourr. ex Verl., 1872 (cd_nom 114555)
+- Polygala lejeunei Boreau, 1849 (cd_nom 114562)
+- Polygala nicaeensis subsp. gariodiana (Jord. & Fourr. ex Verl.) Chodat, 1889 (cd_nom 139053)
+- Polygala podolica DC., 1824 (cd_nom 114580)
+- Polygala provincialis Le Grand (cd_nom 161150)
+- Polygala vulgaris proles gariodiana (Jord. & Fourr.) Rouy & Foucaud, 1896 (cd_nom 153666)
+- Polygala vulgaris proles lejeunei (Boreau) Rouy & Foucaud, 1896 (cd_nom 153664)
+- Polygala vulgaris proles lejeunei (Boreau) Bonnier (cd_nom 161620)
+- Polygala vulgaris subsp. comosa (Schkuhr) Čelak., 1875 (cd_nom 139060)
+- Polygala vulgaris subsp. provincialis Rouy & Foucaud, 1896 (cd_nom 139071)
+- Polygala vulgaris var. grandiflora Rouy & Foucaud, 1896 (cd_nom 149902)
+- Polygala wolfgangiana Besser ex Szafer, Kulcz. & Pawl., 1924 (cd_nom 114596)
+- Polygala wolfgangiana Besser ex Ledeb., 1842 (cd_nom 929283)

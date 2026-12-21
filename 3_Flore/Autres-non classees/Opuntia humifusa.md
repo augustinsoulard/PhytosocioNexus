@@ -34,3 +34,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Cactus humifusus Raf., 1820 (cd_nom 87172)
+- Opuntia compressa auct. non J.F.Macbr., 1922 (cd_nom 996907)
+- Opuntia fuscoatra Engelm., 1857 (cd_nom 110759)
+- Opuntia intermedia Salm-Dyck, 1850 (cd_nom 110765)
+- Opuntia nana Vis., 1850 (cd_nom 110774)
+- Opuntia pumila Vierh. & Hand.-Mazz. (cd_nom 110778)
+- Opuntia rafinesquei Engelm., 1857 (cd_nom 110779)
+- Opuntia vulgaris auct. non Mill., 1768 (cd_nom 110784)
+- Opuntia vulgaris subsp. rafinesquei (Engelm.) P.Fourn., 1936 (cd_nom 138364)

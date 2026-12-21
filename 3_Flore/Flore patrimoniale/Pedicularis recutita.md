@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Pedicularis obsoleta Crantz, 1769 (cd_nom 112588)

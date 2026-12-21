@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium multiflorum Desf., 1798 (cd_nom 81442)
+- Allium rotundum subsp. acutiflorum (Loisel.) R.C.V.Douin, 1929 (cd_nom 131189)
+- Allium rotundum subsp. multiflorum (Desf.) Rouy, 1910 (cd_nom 131192)
+- Allium rotundum var. multiflorum (Desf.) P.Fourn., 1935 (cd_nom 143267)
+- Allium rotundum var. multiflorum (Desf.) Nyman, 1882 (cd_nom 161003)

@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche amethystea subsp. amethystea Thuill., 1799 (cd_nom 138456)
+- Orobanche attica Reut., 1847 (cd_nom 111469)
+- Orobanche eryngii Duby, 1828 (cd_nom 111535)
+- Orobanche eryngii-campestris F.W.Schultz, 1830 (cd_nom 111536)
+- Orobanche eryngiophya St.-Lag., 1889 (cd_nom 111537)
+- Orobanche knappii Pant., 1874 (cd_nom 111578)

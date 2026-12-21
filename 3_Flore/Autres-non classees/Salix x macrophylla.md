@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Salix attenuata A.Kern., 1860 (cd_nom 119949)
+- Salix x dendroides A.Kern. & J.Kern., 1890 (cd_nom 120338)
+- Salix x macrophylla Janch., 1956 (cd_nom 120438)

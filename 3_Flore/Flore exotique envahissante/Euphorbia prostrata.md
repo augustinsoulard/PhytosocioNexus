@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Anisophyllum prostratum (Aiton) Haw., 1812 (cd_nom 82767)
+- Chamaesyce prostrata (Aiton) Small, 1903 (cd_nom 90540)
+- Euphorbia callitrichoides Kunth, 1817 (cd_nom 97470)
+- Euphorbia trichogona Bertol., 1844 (cd_nom 633586)

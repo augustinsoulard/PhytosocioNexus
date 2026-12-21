@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Cucubalus saxatilis Lam., 1779 (cd_nom 93516)
+- Oncerum rupestre (L.) Dulac, 1867 (cd_nom 110091)
+- Silene kaulfussii Spreng., 1815 (cd_nom 123518)
+- Silene rupestris L., 1753 (cd_nom 123623)
+- Silene rupestris var. alpestris Willd. ex Nyman, 1878 (cd_nom 1002940)
+- Silene rupestris var. major Rouy & Foucaud, 1896 (cd_nom 151832)
+- Silene rupestris var. micrantha Rchb., 1844 (cd_nom 151833)

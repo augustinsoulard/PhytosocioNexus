@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex claviformis Hoppe, 1833 (cd_nom 88430)
+- Carex glauca proles claviformis (Hoppe) Rouy, 1912 (cd_nom 152918)
+- Carex glauca var. claviformis (Hoppe) Boeck, 1877 (cd_nom 145174)

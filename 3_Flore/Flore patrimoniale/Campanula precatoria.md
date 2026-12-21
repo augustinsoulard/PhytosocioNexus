@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula lanceolata auct. non Lapeyr., 1813 (cd_nom 997222)
+- Campanula lanceolata subsp. precatoria (Timb.-Lagr.) H.Marcailhou & Marcailhou, 1907 (cd_nom 132488)

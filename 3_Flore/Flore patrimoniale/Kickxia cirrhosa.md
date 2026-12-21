@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum cirrhosum L., 1771 (cd_nom 83029)
+- Elatine cirrhosa (L.) Fourr., 1869 (cd_nom 95852)
+- Elatine tenuis Moench, 1802 (cd_nom 95876)
+- Elatinoides cirrhosa (L.) Wettst., 1891 (cd_nom 95882)
+- Linaria cirrhosa (L.) Willd., 1809 (cd_nom 106161)

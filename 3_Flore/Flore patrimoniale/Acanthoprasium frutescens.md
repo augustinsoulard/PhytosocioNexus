@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Ballota frutescens (L.) J.Woods, 1850 (cd_nom 85498)
+- Ballota spinosa Link, 1829 (cd_nom 85505)
+- Beringeria frutescens (L.) Rchb., 1831 (cd_nom 85782)
+- Moluccella frutescens L., 1753 (cd_nom 108741)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Vicia morisiana Jord. ex Boreau, 1857 (cd_nom 129247)
+- Vicia sativa subsp. macrocarpa (Moris) Arcang., 1882 (cd_nom 142231)
+- Vicia sativa var. macrocarpa Moris, 1827 (cd_nom 152468)

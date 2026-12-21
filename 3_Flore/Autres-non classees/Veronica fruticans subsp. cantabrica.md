@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : S
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
+
+## Synonymes
+- Veronica cantabrica (M.Laínz) Aedo, 1994 (cd_nom 611317)

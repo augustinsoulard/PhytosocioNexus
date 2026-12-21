@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Achillea montana Schleich. ex DC., 1838 (cd_nom 618649)
+- Achillea pyrenaica Sibth. ex Godr., 1850 (cd_nom 79922)
+- Achillea pyrenaica Sibth. ex DC., 1805 (cd_nom 161880)
+- Alitubus pyrenaicus (Sibth. ex Godr.) Dulac, 1867 (cd_nom 81282)
+- Ptarmica vulgaris subsp. pyrenaica (Sibth. ex Godr.) Nyman, 1879 (cd_nom 139467)

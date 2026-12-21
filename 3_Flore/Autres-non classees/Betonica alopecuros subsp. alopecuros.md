@@ -34,3 +34,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Betonica alopecuros subsp. godronii (Rouy) M.Laínz, 1973 (cd_nom 718212)
+- Betonica alopecuros subsp. jacquinii (Godr.) O.Schwarz, 1949 (cd_nom 1032096)
+- Betonica alopecuros var. jacquinii (Godr.) Nyman, 1881 (cd_nom 1032095)
+- Betonica jacquinii Godr., 1853 (cd_nom 1032094)
+- Stachys alopecuros proles godronii Rouy, 1909 (cd_nom 154048)
+- Stachys alopecuros subsp. alopecuros (L.) Benth., 1834 (cd_nom 141397)
+- Stachys alopecuros subsp. godronii (Rouy) Merxm., 1952 (cd_nom 141398)
+- Stachys alopecuros subsp. jacquinii (Gren. & Godr.) Vollm., 1914 (cd_nom 1032097)

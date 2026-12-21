@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Pinguicula corsica var. coerulescens Briq., 1905 (cd_nom 718816)
+- Pinguicula corsica var. corsica Bernard & Gren ex Gren., 1853 (cd_nom 718817)
+- Pinguicula corsica var. pallidula Briq., 1905 (cd_nom 718818)
+- Pinguicula leptoceras subsp. corsica (Bernard & Gren. ex Gren.) Nyman, 1881 (cd_nom 138818)
+- Pinguicula vulgaris subsp. corsica (Bernard & Gren. ex Gren.) Arcang., 1882 (cd_nom 138822)

@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Asparagus amarus DC., 1813 (cd_nom 84267)
+- Asparagus levinae Klokov, 1927 (cd_nom 84275)
+- Asparagus marinus Rchb., 1848 (cd_nom 84276)
+- Asparagus officinalis var. maritimus L., 1753 (cd_nom 143930)
+- Asparagus scaber Brign., 1810 (cd_nom 84284)

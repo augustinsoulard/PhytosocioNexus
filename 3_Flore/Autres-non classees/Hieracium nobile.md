@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium adansonianum Arv.-Touv. & Gaut., 1904 (cd_nom 101590)
+- Hieracium bartlingii Scheele, 1862 (cd_nom 101694)
+- Hieracium gedrense Arv.-Touv. & Gaut., 1898 (cd_nom 611261)
+- Hieracium heterospermum Arv.-Touv., 1888 (cd_nom 102049)
+- Hieracium pyrenaeum Rouy, 1905 (cd_nom 102438)
+- Hieracium pyrenaicum Jord., 1849 (cd_nom 102439)
+- Hieracium pyrenaicum subsp. bartlingii (Scheele) Zahn, 1923 (cd_nom 136277)
+- Hieracium pyrenaicum subsp. ibericum Zahn, 1923 (cd_nom 136279)
+- Hieracium pyrenaicum subsp. nobile (Gren.) Nyman, 1879 (cd_nom 136281)

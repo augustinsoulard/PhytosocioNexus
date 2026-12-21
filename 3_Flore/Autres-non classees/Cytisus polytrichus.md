@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaecytisus hirsutus subsp. polytrichus (M.Bieb.) Ponert, 1973 (cd_nom 133209)
+- Chamaecytisus polytrichus (M.Bieb.) Rothm., 1944 (cd_nom 90419)
+- Cytisus alpestris Schur, 1866 (cd_nom 160493)
+- Cytisus bosniacus Beck, 1887 (cd_nom 160494)
+- Cytisus demissus Boiss., 1872 (cd_nom 94112)
+- Cytisus hirsutus subsp. polytrichus (M.Bieb.) Hayek, 1926 (cd_nom 133639)
+- Cytisus hirsutus var. polytrichus (M.Bieb.) P.Fourn., 1936 (cd_nom 145890)
+- Cytisus prostratus Scop., 1772 (cd_nom 160506)
+- Genista hirta proles notarisii Rouy, 1897 (cd_nom 153247)
+- Genista hirta proles scopolii Rouy, 1897 (cd_nom 153248)

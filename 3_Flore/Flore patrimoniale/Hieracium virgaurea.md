@@ -33,3 +33,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium ageratoides Fr., 1862 (cd_nom 101601)
+- Hieracium racemosum subsp. virgaurea Zahn, 1923 (cd_nom 136295)
+- Hieracium racemosum subsp. virgaurea (Coss.) Belli, 1897 (cd_nom 136296)

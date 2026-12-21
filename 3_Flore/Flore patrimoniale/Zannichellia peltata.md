@@ -37,3 +37,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Zannichellia palustris subsp. peltata (Bertol.) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 789285)
+- Zannichellia palustris var. peltata (Bertol.) P.Fourn., 1935 (cd_nom 152645)

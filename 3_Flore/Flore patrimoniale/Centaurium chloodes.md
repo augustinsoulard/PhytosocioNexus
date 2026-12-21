@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurium confertum (Pers.) Ronniger, 1916 (cd_nom 89838)
+- Centaurium vulgare subsp. chloodes (Brot.) P.Fourn., 1938 (cd_nom 154772)
+- Erythraea chloodes (Brot.) Gren., 1853 (cd_nom 97291)
+- Erythraea conferta Pers., 1805 (cd_nom 97293)
+- Erythraea tenuifolia subsp. conferta (Pers.) R.C.V.Douin, 1924 (cd_nom 154913)
+- Gentiana chloodes Brot., 1804 (cd_nom 99875)

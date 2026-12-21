@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Buphthalmum speciosum Schreb., 1766 (cd_nom 87011)
+- Corvisartia caucasica Loudon, 1830 (cd_nom 92575)
+- Inula caucasica Pers., 1807 (cd_nom 103602)
+- Molpadia suaveolens Cass., 1824 (cd_nom 108740)
+- Telekia cordifolia DC., 1836 (cd_nom 125836)
+- Telekia ovata K.Koch, 1850 (cd_nom 125837)

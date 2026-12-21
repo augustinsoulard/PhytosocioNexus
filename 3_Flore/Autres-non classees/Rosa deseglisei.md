@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rosa arcana Déségl., 1876 (cd_nom 118012)
+- Rosa corymbifera subsp. deseglisei (Boreau) Stohr, 1977 (cd_nom 140058)
+- Rosa imitata Déségl., 1873 (cd_nom 118248)
+- Rosa schmalhauseniana Chrshan., 1954 (cd_nom 118489)
+- Rosa segobricensis Pau, 1889 (cd_nom 118494)
+- Rosa trichoidea Déségl., 1876 (cd_nom 118562)
+- Rosa vaulxiana Moutin, 1890 (cd_nom 118572)
+- Rosa x collina var. deseglisei (Boreau) Dumort., 1867 (cd_nom 150927)
+- Rosa x dumetorum subsp. deseglisei (Boreau) Stoj. & Stef. (cd_nom 140167)

@@ -35,3 +35,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Biscutella apetala Walter, 1788 (cd_nom 86014)
+- Carara didyma (L.) Britton, 1913 (cd_nom 87888)
+- Cochlearia humifusa Michx., 1803 (cd_nom 92046)
+- Coronopus didymus (L.) Sm., 1800 (cd_nom 92550)
+- Coronopus incisus Hornem., 1813 (cd_nom 92551)
+- Coronopus pinnatifidus Dulac, 1867 (cd_nom 92553)
+- Coronopus pinnatus Hornem., 1813 (cd_nom 92554)
+- Crucifera pinnatifida (DC.) E.H.L.Krause, 1902 (cd_nom 93395)
+- Crucifera senebiera E.H.L.Krause, 1902 (cd_nom 93414)
+- Lepidium americanum Vell., 1829 (cd_nom 105598)
+- Lepidium anglicum Huds., 1778 (cd_nom 105599)
+- Lepidium bonariense auct. non L., 1753, sensu Mill., 1768 (cd_nom 614962)
+- Lepidium bonariensis sensu Mill. (cd_nom 105605)
+- Lepidium prostratum Savi, 1802 (cd_nom 105666)
+- Nasturtiolum castratum Medik., 1792 (cd_nom 109389)
+- Senebiera didyma (L.) Pers., 1806 (cd_nom 122531)
+- Senebiera incisa Willd., 1809 (cd_nom 122532)
+- Senebiera pinnatifida DC., 1799 (cd_nom 122533)
+- Senebiera supina Thore, 1803 (cd_nom 122536)

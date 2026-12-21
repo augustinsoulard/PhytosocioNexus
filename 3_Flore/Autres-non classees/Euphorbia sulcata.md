@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Esula sulcata (Lens ex Loisel.) Fourr., 1869 (cd_nom 97385)
+- Tithymalus sulcatus (Lens ex Loisel.) Bubani, 1897 (cd_nom 126778)

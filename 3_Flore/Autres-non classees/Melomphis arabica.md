@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Caruelia arabica (L.) Parl., 1854 (cd_nom 89243)
+- Myanthe arabica (L.) Salisb., 1866 (cd_nom 108959)
+- Ornithogalum arabicum L., 1753 (cd_nom 111312)

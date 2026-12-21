@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Sparganium neglectum Beeby, 1885 (cd_nom 124414)
+- Sparganium ramosum subsp. neglectum (Beeby) Neuman, 1889 (cd_nom 141338)

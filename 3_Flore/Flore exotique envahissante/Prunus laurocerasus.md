@@ -40,14 +40,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M ***A*** **M** **J** J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : ***Prunus laurocerasus* est capable de former des peuplements denses gênant la régénération naturelle, en particulier au niveau des ripisylves. Cette espèce entre en compétition avec les espèces indigènes, notamment pour la ressource spatiale, de par l'ombrage qu'elle engendre. De plus, les formations de peuplements denses issus de reproduction sexuée (graines fertiles) et asexuée (rejets de souche, drageonnement, marcottage) conduisent généralement à l’envahissement de zones de sous-bois.
+**Impacts écologiques** : **D'après la bibliographie:** *Prunus laurocerasus* est capable de former des peuplements denses gênant la régénération naturelle, en particulier au niveau des ripisylves. Cette espèce entre en compétition avec les espèces indigènes, notamment pour la ressource spatiale, de par l'ombrage qu'elle engendre. De plus, les formations de peuplements denses issus de reproduction sexuée (graines fertiles) et asexuée (rejets de souche, drageonnement, marcottage) conduisent généralement à l’envahissement de zones de sous-bois.
 
 En Suisse, une expérience a montré que l'élévation du taux de CO2 dans l'atmosphère est susceptible d'augmenter son taux de croissance et de renforcer son expansion dans les forêts.
-**Impacts sanitaires** : **Local : **En région PACA : aucun cas d'incident grave n'est actuellement connu en région, les risques d'accident en cas de consommation alimentaire ont peu de conséquences pour l'humain.
+**Impacts sanitaires** : **Local:** En région PACA : aucun cas d'incident grave n'est actuellement connu en région, les risques d'accident en cas de consommation alimentaire ont peu de conséquences pour l'humain.
 
-**D'après la bibliographie : **Ses feuilles et ses fruits (les graines, pas la pulpe) sont toxiques pour l'homme - mais surtout pour les animaux (domestiques et d'élevage) - mais seulement en cas de lésion de ces éléments (Vuillemenot, 2022). Les feuilles sont vénéneuses et contiennent de l'acide cyanhydrique.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'espèce est recensée comme une "mauvaise herbe agricole" au niveau mondial (GCW, 2021). Des cas d'intoxication mortelle chez des bovins (fatal pour une vache si les feuilles sont broutées en grande quantité) et des ovins (Bruneton, 2005 *in* Vuillemenot, 2022). Le risque est faible cependant que ces animaux aient accès à des parcs et des jardins.
-**Aspects positifs** : **D'après la bibliographie : **Cette espèce fut autrefois utilisée comme plante médicinale. Elle a désormais de la valeur économique : le laurier-cerise est très largement utilisé pour l’ornementation depuis le XVIe siècle et très fréquemment planté en haies.
+**D'après la bibliographie:** Ses feuilles et ses fruits (les graines, pas la pulpe) sont toxiques pour l'homme - mais surtout pour les animaux (domestiques et d'élevage) - mais seulement en cas de lésion de ces éléments (Vuillemenot, 2022). Les feuilles sont vénéneuses et contiennent de l'acide cyanhydrique.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'espèce est recensée comme une "mauvaise herbe agricole" au niveau mondial (GCW, 2021). Des cas d'intoxication mortelle chez des bovins (fatal pour une vache si les feuilles sont broutées en grande quantité) et des ovins (Bruneton, 2005 *in* Vuillemenot, 2022). Le risque est faible cependant que ces animaux aient accès à des parcs et des jardins.
+**Aspects positifs** : **D'après la bibliographie:** Cette espèce fut autrefois utilisée comme plante médicinale. Elle a désormais de la valeur économique : le laurier-cerise est très largement utilisé pour l’ornementation depuis le XVIe siècle et très fréquemment planté en haies.
 
 **Gestion** :
 - **Prévention** : Éviter de planter du laurier-cerise en milieux naturels et semi-naturels. En prévention de son installation durable, il faut **tailler les plants avant la fructification**.
@@ -75,9 +75,9 @@ Plus d'informations : http://especes-exotiques-envahissantes.fr/espece/prunus-la
 - **Ragot R., 2001**. Répartition des plantes protégées dans la région de Quimper, Conservatoire Botanique National de Brest.
 - **Vuillemenot M., 2022**. État des lieux des espèces végétales exotiques envahissantes ou potentiellement envahissantes problématiques pour la santé humaine en Franche-Comté (hors ambroisies) [en ligne]. Conservatoire botanique national de Franche-Comté – Observatoire régional de invertébrés, 27 p. + annexes. Disponible sur : http://cbnfc-ori.org/sites/cbnfc-ori.org/files/documentaton/files/471_rapport_eee_enjeu_sanitaire_2022_web_0.pdf
 
-**Citation recommandée** : **CBNMed & CBNPMP, 2021**. Prunus laurocerasus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : KD, MH, CC, CS
-**Auteurs CBNMed** : KD, MH, CC, CS Auteurs CBNPMP : Vanina Agache, Jérôme Dao* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed & CBNPMP, 2021**. *Prunus laurocerasus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : KD, MH, CC, CS Auteurs CBNPMP : Vanina Agache, Jérôme Dao
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=116089)
 
@@ -99,3 +99,11 @@ Plus d'informations : http://especes-exotiques-envahissantes.fr/espece/prunus-la
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cerasus laurocerasus (L.) Loisel., 1812 (cd_nom 90157)
+- Cerasus laurocerasus (L.) Dum.Cours., 1802 (cd_nom 934303)
+- Laurocerasus officinalis M.Roem., 1847 (cd_nom 105293)
+- Laurocerasus vulgaris Carrière, 1877 (cd_nom 105294)
+- Padus laurocerasus (L.) Mill., 1768 (cd_nom 112019)
+- Prunus grandifolia Salisb., 1796 (cd_nom 116080)

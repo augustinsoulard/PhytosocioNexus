@@ -22,3 +22,10 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Phyteuma globulariifolium subsp. rupicola (Braun-Blanq.) O.Bolòs & Vigo, 1983 (cd_nom 138752)
+- Phyteuma pauciflorum subsp. pedemontanum (Rich.Schulz) P.Fourn., 1939 (cd_nom 154854)
+- Phyteuma pauciflorum subsp. pedemontanum (Rich.Schulz) Beauverd, 1918 (cd_nom 154855)
+- Phyteuma pedemontanum Rich.Schulz, 1904 (cd_nom 113394)
+- Phyteuma rupicola Braun-Blanq., 1945 (cd_nom 113400)

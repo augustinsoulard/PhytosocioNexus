@@ -38,3 +38,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Lemma quadrifolia (L.) Desr., 1792 (cd_nom 105422)
+- Marsilea europaea Desv., 1827 (cd_nom 107403)
+- Marsilea quadrifoliata L., 1763 (cd_nom 107408)
+- Marsilea vulgaris Bubani, 1902 (cd_nom 107410)
+- Spheroidia quadrifoliata Dulac, 1867 (cd_nom 124602)
+- Zaluzianskia marsiloides Neck., 1775 (cd_nom 130590)
+- Zaluzianskia quadrifolia (L.) Kuntze, 1891 (cd_nom 130591)
+- Zaluzianskya quadrifolia (L.) Kuntze, 1891 (cd_nom 1045902)

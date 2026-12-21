@@ -36,3 +36,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Calamintha hederacea (L.) Scop., 1771 (cd_nom 87342)
+- Chamaecissos hederaceus (L.) Nieuwl. & Lunell, 1916 (cd_nom 90407)
+- Chamaeclema hederacea (L.) Moench, 1794 (cd_nom 90410)
+- Glechoma borealis Salisb., 1796 (cd_nom 100306)
+- Glechoma bulgarica Borbás, 1893 (cd_nom 100307)
+- Glechoma hederacea [rang non précisé] micrantha (Boenn. ex Rchb.) P.Fourn., 1937 (cd_nom 147441)
+- Glechoma hederacea subsp. glabriuscula (Neilr.) Gams, 1927 (cd_nom 135092)
+- Glechoma hederacea subsp. hederacea L., 1753 (cd_nom 161378)
+- Glechoma hederacea var. glabriuscula Neilr., 1859 (cd_nom 1031807)
+- Glechoma hederacea var. hederacea L., 1753 (cd_nom 772784)
+- Glechoma hederacea var. micrantha (Boenn. ex Rchb.) Nyman, 1881 (cd_nom 147440)
+- Glechoma hederacea var. micrantha Moric., 1820 (cd_nom 772785)
+- Glechoma heterophylla Opiz, 1824 (cd_nom 100311)
+- Glechoma longicaulis Dulac, 1867 (cd_nom 100315)
+- Glechoma magna Mérat, 1812 (cd_nom 100316)
+- Glechoma micrantha Boenn. ex Rchb., 1831 (cd_nom 619547)
+- Glechoma rotundifolia Raf., 1813 (cd_nom 100321)
+- Nepeta glechoma Benth., 1834 (cd_nom 109519)
+- Nepeta hederacea (L.) Trevis., 1842 (cd_nom 109524)

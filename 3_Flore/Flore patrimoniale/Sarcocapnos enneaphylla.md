@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Corydalis enneaphylla (L.) DC., 1815 (cd_nom 92586)
+- Fumaria enneaphylla L., 1753 (cd_nom 99075)
+- Sarcocapnos sanmiguelii Sennen & Gonzalo, 1929 (cd_nom 120841)

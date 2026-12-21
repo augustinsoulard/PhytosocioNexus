@@ -34,3 +34,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Ctenopteris vulgaris (L.) Newman, 1846 (cd_nom 93479)
+- Polypodium boreale Salisb., 1796 (cd_nom 114939)
+- Polypodium vulgare subsp. vulgare L., 1753 (cd_nom 159932)
+- Polypodium vulgare var. auritum Willd., 1810 (cd_nom 114935)
+- Polypodium vulgare var. auritum Willd. ex Rey-Pailh., 1895 (cd_nom 968993)
+- Polypodium vulgare var. auritum Willd. ex Wallr., 1831 (cd_nom 1046376)

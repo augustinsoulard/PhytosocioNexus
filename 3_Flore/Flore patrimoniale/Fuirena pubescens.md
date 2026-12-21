@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Carex poiretii J.F.Gmel., 1791 (cd_nom 88779)
+- Carex pubescens Poir., 1789 (cd_nom 88799)
+- Isolepis pubescens (Poir.) Roem. & Schult., 1817 (cd_nom 103888)
+- Scirpus pubescens (Poir.) Lam., 1791 (cd_nom 121770)

@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga groenlandica subsp. pentadactylis (Lapeyr.) Bonnier & Layens, 1894 (cd_nom 140641)
+- Saxifraga obtusifida D.Don, 1821 (cd_nom 121130)
+- Saxifraga pentadactylis var. capitellata Ser., 1830 (cd_nom 151250)
+- Saxifraga pentadactylis var. corymbosa Ser., 1830 (cd_nom 151251)
+- Saxifraga pentadactylis var. laxiflora Ser., 1830 (cd_nom 151252)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Linosyris divaricata (Jan ex Mert. & W.D.J.Koch) Kuntze, 1891 (cd_nom 106266)
+- Thesium divaricatum Jan ex Mert. & W.D.J.Koch, 1826 (cd_nom 126294)
+- Thesium divaricatum proles glaucum (J.Serres) Rouy, 1910 (cd_nom 154654)
+- Thesium divaricatum subsp. vandasii Rohlena (cd_nom 155064)
+- Thesium divaricatum var. glaucum (J.Serres) P.Fourn., 1935 (cd_nom 154589)
+- Thesium glaucum J.Serres, 1857 (cd_nom 126296)
+- Thesium nevadense Willk., 1861 (cd_nom 126308)

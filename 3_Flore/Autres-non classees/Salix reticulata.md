@@ -38,3 +38,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Chamitea reticulata (L.) A.Kern., 1860 (cd_nom 90549)
+- Nectusion reticulata (L.) Raf., 1838 (cd_nom 109475)
+- Salix blepharophylla Gand., 1882 (cd_nom 119962)
+- Salix blepharostachya Gand., 1881 (cd_nom 119963)
+- Salix calceoloides Gand., 1881 (cd_nom 119971)
+- Salix cyclophylla Gand., 1881 (cd_nom 120007)
+- Salix davidiana Gand., 1881 (cd_nom 120011)
+- Salix delphinensis Gand., 1881 (cd_nom 120014)
+- Salix incompta Gand., 1881 (cd_nom 120071)
+- Salix iodocarpa Gand., 1881 (cd_nom 120075)
+- Salix micromegas Gand., 1881 (cd_nom 120124)
+- Salix myrioblephara Gand., 1881 (cd_nom 120134)
+- Salix orbicularis Andersson, 1868 (cd_nom 120154)
+- Salix reticulata var. sericea Gaudin, 1830 (cd_nom 151114)
+- Salix reticulata var. subrotunda Ser., 1815 (cd_nom 151115)
+- Salix subdentosa Gand., 1881 (cd_nom 120232)

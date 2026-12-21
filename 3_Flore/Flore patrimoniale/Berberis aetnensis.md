@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Berberis boissieri C.K.Schneid., 1905 (cd_nom 85764)
+- Berberis vulgaris subsp. aetnensis (C.Presl) Rouy & Foucaud, 1893 (cd_nom 132108)
+- Berberis vulgaris var. aetnensis (C. Presl) Regel, 1873 (cd_nom 144263)
+- Berberis vulgaris var. aetnensis (C.Presl) Hook.f. & Thomson, 1872 (cd_nom 1024645)

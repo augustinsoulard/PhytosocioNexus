@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Brassica richeri Vill., 1779 (cd_nom 86431)
+- Brassicella richeri (Vill.) O.E.Schulz, 1916 (cd_nom 86466)
+- Erucastrum richeri (Vill.) Link, 1829 (cd_nom 97079)
+- Rhynchosinapis richeri (Vill.) Heywood, 1963 (cd_nom 117729)

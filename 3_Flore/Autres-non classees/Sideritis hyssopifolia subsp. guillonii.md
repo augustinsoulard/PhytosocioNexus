@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Sideritis brachystachys Gand., 1889 (cd_nom 123209)
+- Sideritis guillonii Timb.-Lagr., 1872 (cd_nom 123244)
+- Sideritis guillonii subsp. guillonii Timb.-Lagr., 1872 (cd_nom 162658)
+- Sideritis hyssopifolia auct. non L., 1753, sensu J.Lloyd, 1854 (cd_nom 1037094)
+- Sideritis peyrei subsp. guillonii (Timb.-Lagr.) Coulomb, 2000 (cd_nom 141098)
+- Sideritis scordioides var. guillonii (Timb.-Lagr.) Briq., 1893 (cd_nom 151752)
+- Stachys guillonii (Timb.-Lagr.) Soldano, Peruzzi & Bartolucci, 2014 (cd_nom 1037092)

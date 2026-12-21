@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Eleusine coracana subsp. africana (Kenn.-O'Byrne) Hilu & de Wet, 1994 (cd_nom 789266)
+- Eleusine indica subsp. africana (Kenn.-O'Byrne) S.M.Phillips, 1972 (cd_nom 134064)
+- Eleusine indica var. sandaensis Vanderyst, 1920 (cd_nom 146337)

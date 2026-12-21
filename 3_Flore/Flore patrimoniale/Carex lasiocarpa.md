@@ -42,3 +42,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex filiformis auct. non L., 1753, sensu Gooden., 1794 (cd_nom 88507)
+- Carex splendida Willd., 1787 (cd_nom 88887)

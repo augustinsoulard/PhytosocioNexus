@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Anacamptis x gymnadenia Rouy, 1913 (cd_nom 82292)
+- Gymnadenia x anacamptis F.Wilms, 1868 (cd_nom 100620)
+- x Gymnanacamptis aschersonii E.G. Camus, 1908 (cd_nom 619564)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium confusum subsp. densissimum Pignatti, 1953 (cd_nom 137295)
+- Limonium neocastellonense Fern.Casas, 1983 (cd_nom 106089)
+- Limonium ramosissimum subsp. tommasinii Pignatti, 1971 (cd_nom 137308)

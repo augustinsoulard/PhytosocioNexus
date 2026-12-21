@@ -21,3 +21,7 @@ date_maj: "2026-11-26"
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
+
+## Synonymes
+- Scilla umbellata Ramond, 1800 (cd_nom 121663)
+- Scilla verna auct. non Huds., 1778 (cd_nom 790038)

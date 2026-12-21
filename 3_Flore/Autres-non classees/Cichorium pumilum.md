@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Cichorium divaricatum Schousb., 1800 (cd_nom 91164)
+- Cichorium endivia subsp. divaricatum (Schousb.) P.D.Sell, 1976 (cd_nom 133283)
+- Cichorium endivia subsp. pumilum (Jacq.) Cout., 1913 (cd_nom 133285)
+- Cichorium intybus subsp. divaricatum (Schousb.) Bonnier & Layens, 1894 (cd_nom 133287)
+- Cichorium intybus subsp. pumilum (Jacq.) Ball, 1878 (cd_nom 133292)
+- Cichorium minimum Port., 1824 (cd_nom 91170)

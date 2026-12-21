@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Anchusa barrelieri (All.) Vitman, 1790 (cd_nom 82372)
+- Buglossum barrelieri All., 1785 (cd_nom 162298)

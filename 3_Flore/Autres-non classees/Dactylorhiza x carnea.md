@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dactylorhiza x claudiopolitana (Simonk.) Borsos & Soó, 1961 (cd_nom 94299)
+- Orchis x ambigua var. claudiopolitana Simonk. (cd_nom 619218)
+- Orchis x carnea E.G.Camus ex Fourcy, 1891 (cd_nom 111053)

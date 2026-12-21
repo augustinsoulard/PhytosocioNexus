@@ -31,3 +31,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Solanum auriculatum Aiton, 1789 (cd_nom 709197)

@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Stachys albereana Neyraut & Debeaux, 1891 (cd_nom 124737)
+- Stachys cassia auct. non (Boiss.) Boiss., 1854 (cd_nom 1036872)
+- Stachys cretica subsp. salviifolia (Ten.) Rech.f., 1937 (cd_nom 141404)
+- Stachys germanica subsp. albereana (Neyraut & Debeaux) O.Bolòs & Vigo, 1983 (cd_nom 141405)
+- Stachys germanica subsp. italica sensu P.Fourn., 1937 (cd_nom 141407)
+- Stachys germanica subsp. salviifolia (Ten.) Gams, 1927 (cd_nom 612362)
+- Stachys italica auct. non Mill., 1768 (cd_nom 124779)
+- Stachys salviifolia Ten., 1811 (cd_nom 124808)

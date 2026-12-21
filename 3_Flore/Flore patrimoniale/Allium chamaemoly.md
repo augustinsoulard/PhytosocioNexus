@@ -38,3 +38,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium columnae Bubani, 1902 (cd_nom 81349)
+- Nectaroscordum chamaemoly (L.) Galasso & Banfi, 2011 (cd_nom 1041046)
+- Saturnia cernua Maratti, 1822 (cd_nom 120928)
+- Saturnia chamaemoly (L.) Salisb., 1866 (cd_nom 1041045)
+- Saturnia etrusca Jord. & Fourr., 1866 (cd_nom 120929)
+- Saturnia viridula Jord. & Fourr., 1866 (cd_nom 120930)

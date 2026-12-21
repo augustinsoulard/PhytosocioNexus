@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea conifera L., 1753 (cd_nom 89561)
+- Leuzea conifera (L.) DC., 1805 (cd_nom 105855)

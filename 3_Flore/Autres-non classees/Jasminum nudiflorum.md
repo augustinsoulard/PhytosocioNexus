@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Jasminum angulare Bunge, 1833 (cd_nom 104034)
+- Jasminum sieboldianum Blume, 1850 (cd_nom 104042)

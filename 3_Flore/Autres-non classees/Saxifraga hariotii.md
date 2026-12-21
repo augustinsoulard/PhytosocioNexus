@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga moschata subsp. hariotii (Luizet & Soulié) P.Fourn., 1936 (cd_nom 140655)

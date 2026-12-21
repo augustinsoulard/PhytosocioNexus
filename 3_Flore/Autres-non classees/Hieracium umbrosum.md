@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium murorum subsp. umbrosum (Jord.) Bonnier, 1924 (cd_nom 136006)
+- Hieracium papyraceum sensu H.J.Coste, 1903 (cd_nom 102308)
+- Hieracium silvicola Jord., 1849 (cd_nom 102547)
+- Hieracium subalpinum Arv.-Touv., 1888 (cd_nom 619713)
+- Hieracium umbrosum subsp. umbrosum Jord., 1848 (cd_nom 162622)

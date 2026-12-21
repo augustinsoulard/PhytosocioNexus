@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Cardia nummularia (Gouan) Dulac, 1867 (cd_nom 88028)
+- Veronica irregularis Lapeyr., 1813 (cd_nom 128892)
+- Veronica nummulariaefolia Gouan (cd_nom 128933)

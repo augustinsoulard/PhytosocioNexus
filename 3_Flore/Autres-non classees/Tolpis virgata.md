@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Calodonta azorica Nutt., 1841 (cd_nom 87504)
+- Crepis altissima Balb., 1804 (cd_nom 92998)
+- Crepis ambigua Balb., 1805 (cd_nom 92999)
+- Crepis virgata Desf., 1790 (cd_nom 93160)
+- Drepania ambigua (Balb.) DC., 1813 (cd_nom 95426)
+- Schmidtia ambigua (DC.) Cass., 1827 (cd_nom 121536)
+- Tolpis altissima (Balb.) Pers., 1807 (cd_nom 126810)
+- Tolpis quadriradiata K.Koch, 1850 (cd_nom 126819)
+- Tolpis sexaristata Biv., 1809 (cd_nom 126820)

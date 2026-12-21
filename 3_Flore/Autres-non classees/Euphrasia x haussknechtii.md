@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Euphrasia x murbeckii Wettst., 1896 (cd_nom 97846)
+- Euphrasia x reuteri Wettst., 1896 (cd_nom 97847)

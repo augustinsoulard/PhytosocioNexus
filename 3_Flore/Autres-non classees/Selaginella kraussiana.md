@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Didiclis kraussiana (Kunze) Rothm., 1944 (cd_nom 94931)
+- Lycopodium kraussianum Kunze, 1844 (cd_nom 107015)
+- Selaginella azorica Baker, 1883 (cd_nom 122303)
+- Selaginella hortensis Mett., 1856 (cd_nom 959449)

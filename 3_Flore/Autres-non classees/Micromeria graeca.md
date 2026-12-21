@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Clinopodium graecum (L.) Kuntze, 1891 (cd_nom 1031564)
+- Satureja graeca L., 1753 (cd_nom 120898)

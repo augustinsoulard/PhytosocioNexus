@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Himantoglossum parviflorum Spreng., 1826 (cd_nom 102799)
+- Neotinea ustulata f. aestivalis (Kümpel) P.Delforge, 2009 (cd_nom 719398)
+- Neotinea ustulata subsp. aestivalis (Kümpel) Jacquet & Scappat., 2003 (cd_nom 162138)
+- Neotinea ustulata var. aestivalis (Kümpel) Tali, M.F.Fay & R.M.Bateman, 2006 (cd_nom 718722)
+- Neotinea ustulata var. ustulata (L.) R.M.Bateman, Pridgeon & M.W.Chase, 1997 (cd_nom 162137)
+- Odontorchis ustulata (L.) D.Tyteca & E.Klein, 2008 (cd_nom 719076)
+- Orchis amoena Crantz, 1769 (cd_nom 110794)
+- Orchis imbricata Vest, 1824 (cd_nom 110883)
+- Orchis parviflora Willd., 1805 (cd_nom 110952)
+- Orchis ustulata L., 1753 (cd_nom 111012)
+- Orchis ustulata subsp. aestivalis (Kümpel) Kümpel & Mrkvicka, 1990 (cd_nom 138428)
+- Orchis ustulata subsp. ustulata L., 1753 (cd_nom 138429)
+- Orchis ustulata var. aestivalis Kümpel, 1988 (cd_nom 621264)

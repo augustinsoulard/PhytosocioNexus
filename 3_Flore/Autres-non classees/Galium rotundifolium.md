@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Aparine rotundifolia (L.) Delarbre, 1800 (cd_nom 83138)
+- Galium scabrum auct. non L., 1753 (cd_nom 99532)
+- Trichogalium rotundifolium (L.) Fourr., 1868 (cd_nom 1077055)

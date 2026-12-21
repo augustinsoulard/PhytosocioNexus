@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Erigeron acris var. glabratus Neilr., 1859 (cd_nom 146466)
+- Erigeron droebachensis O.F.Müll., 1782 (cd_nom 96755)
+- Erigeron macrophyllus Herbich, 1853 (cd_nom 811223)

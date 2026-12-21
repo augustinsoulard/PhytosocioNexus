@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Crucifera rotundifolia (L.) E.H.L.Krause, 1902 (cd_nom 93407)
+- Hutchinsia rotundifolia (L.) W.T.Aiton, 1812 (cd_nom 103051)
+- Iberidella rotundifolia (L.) Hook., 1869 (cd_nom 103412)
+- Iberis repens Lam., 1779 (cd_nom 103483)
+- Iberis rotundifolia L., 1753 (cd_nom 103487)
+- Lepidium rotundifolium (L.) Clairv., 1811 (cd_nom 105670)
+- Noccaea rotundifolia subsp. intermedia F.K.Mey., 1973 (cd_nom 138099)
+- Noccaea rotundifolia subsp. rotundifolia (L.) Moench, 1802 (cd_nom 138100)
+- Thlaspi cepaeifolium subsp. rotundifolium (L.) Greuter & Burdet, 1985 (cd_nom 154851)
+- Thlaspi repens Maire, 1945 (cd_nom 126386)
+- Thlaspi rotundifolium (L.) Gaudin, 1829 (cd_nom 126389)

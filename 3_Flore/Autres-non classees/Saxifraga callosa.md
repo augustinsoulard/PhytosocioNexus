@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Evaiezoa callosa (Sm.) Raf., 1837 (cd_nom 97877)
+- Saxifraga australis Moric., 1820 (cd_nom 120980)
+- Saxifraga callosa subsp. callosa Sm., 1791 (cd_nom 140603)
+- Saxifraga callosa var. australis (Moric.) D.A.Webb, 1987 (cd_nom 151217)
+- Saxifraga callosa var. callosa Sm., 1791 (cd_nom 151218)
+- Saxifraga lingulata Bellardi, 1793 (cd_nom 121104)
+- Saxifraga lingulata var. australis (Moric.) Engl., 1872 (cd_nom 151240)
+- Saxifraga longifolia subsp. lingulata (Bellardi) Bonnier & Layens, 1894 (cd_nom 140650)

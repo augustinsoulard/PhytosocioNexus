@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Rajania quinata Thunb. ex Houtt., 1779 (cd_nom 1014285)

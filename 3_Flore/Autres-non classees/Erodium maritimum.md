@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Erodium bocconei Viv., 1825 (cd_nom 96885)
+- Erodium maritimum var. bocconei (Viv.) Rouy, 1897 (cd_nom 154363)
+- Erodium maritimum var. bocconei (Viv.) P. Fourn., 1936 (cd_nom 154364)
+- Geranium maritimum L., 1759 (cd_nom 100098)
+- Geranium maritimum Burm.f., 1759 (cd_nom 1013203)

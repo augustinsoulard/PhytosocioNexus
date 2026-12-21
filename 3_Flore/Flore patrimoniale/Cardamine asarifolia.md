@@ -41,3 +41,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 7
+
+## Synonymes
+- Cardamine asarifolia var. diversifolia DC., 1821 (cd_nom 145065)

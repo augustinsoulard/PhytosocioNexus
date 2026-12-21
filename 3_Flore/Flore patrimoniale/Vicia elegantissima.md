@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cracca elegantissima (Shuttlew. ex Rouy) Cadevall & Sallent, 1919 (cd_nom 92760)
+- Vicia villosa subsp. elegantissima (Shuttlew. ex Rouy) G.Bosc & Kerguélen, 1987 (cd_nom 142252)
+- Vicia villosa var. brevipes Willk. (cd_nom 152478)

@@ -33,3 +33,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Aquilegia alpina subsp. pyrenaica (DC.) Bonnier, 1912 (cd_nom 131514)
+- Aquilegia pyrenaica subsp. pyrenaica DC., 1805 (cd_nom 131515)
+- Aquilina pyrenaea Bubani, 1901 (cd_nom 83269)

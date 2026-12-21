@@ -40,3 +40,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cicendia candollei (Bastard) Griseb., 1838 (cd_nom 91131)
+- Cicendia pusilla (Lam.) Griseb., 1838 (cd_nom 91133)
+- Cicendiola vaillantii Bubani, 1897 (cd_nom 91135)
+- Erythraea vaillantii Chevall., 1827 (cd_nom 97319)
+- Exaculum candollei Bastard, 1812 (cd_nom 162387)
+- Exaculum pusillum var. candollei (Bastard) Rouy, 1908 (cd_nom 146610)
+- Exacum pusillum (Lam.) DC., 1805 (cd_nom 619447)
+- Gentiana pusilla Lam., 1788 (cd_nom 99930)
+- Microcala pusilla (Lam.) G.Don, 1837 (cd_nom 108488)

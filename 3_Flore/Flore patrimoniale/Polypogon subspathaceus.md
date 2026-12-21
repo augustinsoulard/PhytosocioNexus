@@ -38,3 +38,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Polypogon maritimus subsp. subspathaceus (Req.) K.Richt., 1890 (cd_nom 139157)
+- Polypogon maritimus var. longipes Boiss., 1884 (cd_nom 149961)
+- Polypogon maritimus var. subspathaceus (Req.) Duby, 1828 (cd_nom 149964)
+- Polypogon monspeliensis subsp. subspathaceus (Req.) P.Fourn., 1934 (cd_nom 139160)
+- Polypogon monspeliensis subsp. subspathaceus (Req.) Rouy, 1913 (cd_nom 139161)
+- Polypogon monspeliensis var. subspathaceus (Req.) Mutel, 1837 (cd_nom 149976)

@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Chylogala serrata (L.) Fourr., 1869 (cd_nom 91130)
+- Esula serrata (L.) Haw., 1812 (cd_nom 97384)
+- Tithymalus serratus (L.) Hill, 1768 (cd_nom 126775)

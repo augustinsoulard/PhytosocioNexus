@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Epilobium acutum Dulac, 1867 (cd_nom 96122)
+- Epilobium matthiaei F.W.Schultz, 1848 (cd_nom 96200)
+- Epilobium montanoalsinifolium F.W.Schultz, 1854 (cd_nom 96206)
+- Epilobium montanoanagallidifolium F.W.Schultz, 1854 (cd_nom 96207)
+- Epilobium montanum subsp. duriaei (Godr.) Bonnier & Layens, 1894 (cd_nom 134118)
+- Epilobium origanifolium Kirschl., 1836 (cd_nom 96223)

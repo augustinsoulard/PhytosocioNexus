@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Actinomeris alternifolia (L.) DC., 1836 (cd_nom 80143)
+- Actinomeris oppositifolia Fresen., 1836 (cd_nom 80144)
+- Actinomeris squarrosa Nutt., 1818 (cd_nom 80145)
+- Coreopsis alternifolia L., 1753 (cd_nom 92437)
+- Ridan alternifolia (L.) Kuntze, 1891 (cd_nom 117819)

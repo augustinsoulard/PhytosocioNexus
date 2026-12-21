@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Acanthus longifolius var. hungaricus Borbás, 1893 (cd_nom 789387)

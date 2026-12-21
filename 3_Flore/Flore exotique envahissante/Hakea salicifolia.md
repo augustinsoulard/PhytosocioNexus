@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : petit arbre buissonant.
+- **Port** : petit arbre buissonant.
 - **Feuilles **: étroitement elliptiques, 100 mm de long pour 20 mm de large.
 - **Tige** : tronc lisse et gris.
 - **Fleurs** : blanches, petites, nombreuses et regroupées à l'aisselle des feuilles. Floraison en mars-avril.
@@ -47,9 +47,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F **M** **A** M J J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'espèce est en capacité de former des peuplements denses qui mettent en péril la flore indigène. Cette espèce s'établit dans les forêt ouvertes, étant dépendante de la lumière. Les incendies conduisent à la libération massive de graines et stimulent leur germination, ce qui conduit à des populations de semis denses. La végétation indigène est ainsi rapidement étouffée.
-**Impacts sanitaires** : **D'après la bibliographie : ***Hakea salicifolia* est une espèce très inflammable qui tend à amplifier le risque incendie, menaçant la sécurité des biens et des personnes.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact sur les activités humaines n'est mentionné à ce jour.
+**Impacts écologiques** : **D'après la bibliographie:** L'espèce est en capacité de former des peuplements denses qui mettent en péril la flore indigène. Cette espèce s'établit dans les forêt ouvertes, étant dépendante de la lumière. Les incendies conduisent à la libération massive de graines et stimulent leur germination, ce qui conduit à des populations de semis denses. La végétation indigène est ainsi rapidement étouffée.
+**Impacts sanitaires** : **D'après la bibliographie:** *Hakea salicifolia* est une espèce très inflammable qui tend à amplifier le risque incendie, menaçant la sécurité des biens et des personnes.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact sur les activités humaines n'est mentionné à ce jour.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce.
@@ -105,9 +105,9 @@ Dans tous les cas, un suivi sur plusieurs années est nécessaire après une int
 - **Invasoras, 2020**. *Hakea salicifolia* [en ligne]. Disponible sur : https://invasoras.pt/pt/planta-invasora/hakea-salicifolia (page consultée le 26/04/2021)
 - **Weber E., 2003**. *Invasive plant species of the world – a reference guide to environmental weeds.* CABI Publishing. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Hakea salicifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Hakea salicifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : PB, MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=100712)
 
@@ -129,3 +129,10 @@ Dans tous les cas, un suivi sur plusieurs années est nécessaire après une int
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Conchium salicifolium (Vent.) C.F.Gaertn., 1807 (cd_nom 92227)
+- Conchium salignum (Andrews) Donn ex Sm., 1807 (cd_nom 92228)
+- Embothrium salicifolium Vent., 1800 (cd_nom 96058)
+- Embothrium salignum Andrews, 1802 (cd_nom 96059)
+- Hakea saligna (Andrews) Knight, 1809 (cd_nom 100713)

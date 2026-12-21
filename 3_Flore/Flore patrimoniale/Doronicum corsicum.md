@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Arnica corsica Loisel., 1807 (cd_nom 83870)
+- Aronicum corsicum (Loisel.) DC., 1838 (cd_nom 83900)
+- Senecio corsicus (Loisel.) Sch.Bip., 1845 (cd_nom 122581)

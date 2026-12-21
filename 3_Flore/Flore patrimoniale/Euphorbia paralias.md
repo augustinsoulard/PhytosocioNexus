@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Esula paralias (L.) Haw., 1812 (cd_nom 97374)
+- Esula paralias (L.) Fourr., 1869 (cd_nom 1009466)
+- Euphorbia malacitana Pau, 1941 (cd_nom 97573)
+- Tithymalus maritimus Lam., 1779 (cd_nom 126748)
+- Tithymalus paralias (L.) Hill, 1768 (cd_nom 126757)

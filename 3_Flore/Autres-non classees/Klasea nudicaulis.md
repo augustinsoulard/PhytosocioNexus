@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Calcitrapa nudicaulis (L.) Lam., 1779 (cd_nom 87406)
+- Centaurea nudicaulis L., 1759 (cd_nom 620677)
+- Serratula albarracinensis Pau, 1887 (cd_nom 122936)
+- Serratula eliasii Sennen, 1930 (cd_nom 122950)
+- Serratula glauca Bubani, 1899 (cd_nom 122951)
+- Serratula heterophylla subsp. nudicaulis (L.) Bonnier & Layens, 1894 (cd_nom 141022)
+- Serratula nudicaulis (L.) DC., 1805 (cd_nom 122963)

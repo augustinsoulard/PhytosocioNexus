@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carduncellus monspelliensium All., 1785 (cd_nom 88053)
+- Carduncellus vulgaris Loudon, 1830 (cd_nom 88054)
+- Carthamodes carduncellus (L.) Kuntze, 1891 (cd_nom 89219)
+- Cnicus longifolius Lam., 1779 (cd_nom 91976)
+- Kentrophyllum monspelliensium (All.) Ces., Pass. & Gibelli, 1886 (cd_nom 104467)
+- Onobroma monspeliense Spreng., 1826 (cd_nom 110100)

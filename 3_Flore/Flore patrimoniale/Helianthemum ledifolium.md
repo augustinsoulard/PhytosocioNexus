@@ -39,3 +39,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 2
+
+## Synonymes
+- Cistus ledifolius L., 1753 (cd_nom 91686)
+- Cistus niloticus L., 1771 (cd_nom 161578)
+- Helianthemum ledifolium subsp. ledifolium (L.) Mill., 1768 (cd_nom 135199)
+- Helianthemum ledifolium subsp. niloticum (L.) Losa & Rivas Goday, 1974 (cd_nom 135200)
+- Helianthemum niloticum (L.) Desf., 1804 (cd_nom 100952)
+- Helianthemum niloticum (L.) Pers., 1806 (cd_nom 100953)
+- Helianthemum ulmeticum Pau, 1918 (cd_nom 101000)
+- Helianthemum villosum Thibaud ex Pers., 1806 (cd_nom 1041792)

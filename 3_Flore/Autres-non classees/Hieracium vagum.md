@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium anatolicum Freyn & Sint., 1894 (cd_nom 101622)
+- Hieracium croceostylum Pugsley, 1948 (cd_nom 101873)
+- Hieracium nemorosum Dierb., 1819 (cd_nom 102246)
+- Hieracium sabaudum subsp. praticola (Sudre) Zahn, 1923 (cd_nom 136351)
+- Hieracium sabaudum subsp. subrectum (Jord. ex Boreau) Zahn (cd_nom 136358)
+- Hieracium sabaudum subsp. vagum (Jord.) Zahn, 1906 (cd_nom 136361)
+- Hieracium subquercetorum Pugsley, 1948 (cd_nom 102604)

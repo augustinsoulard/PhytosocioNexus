@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Linosyris humifusa (DC.) Kuntze, 1891 (cd_nom 106267)
+- Thesium divaricatum var. humifusum (DC.) A.DC., 1857 (cd_nom 152119)
+- Thesium linophyllon var. humifusum (DC.) Duby, 1828 (cd_nom 152120)

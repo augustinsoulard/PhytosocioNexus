@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Esula platyphyllos (L.) Haw., 1812 (cd_nom 97377)
+- Euphorbia coderiana DC., 1815 (cd_nom 97479)
+- Euphorbia flavopurpurea Willk., 1875 (cd_nom 146582)
+- Euphorbia platyphyllos subsp. platyphyllos L., 1753 (cd_nom 134402)
+- Tithymalus platyphyllos (L.) Hill, 1768 (cd_nom 126761)

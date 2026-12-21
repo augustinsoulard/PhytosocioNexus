@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caucalis maxima (L.) Vest, 1806 (cd_nom 89408)
+- Heracleum tordylium Spreng., 1813 (cd_nom 101303)
+- Tordylium grande Salisb., 1796 (cd_nom 126831)
+- Tordylium magnum Brot., 1804 (cd_nom 126836)
+- Tordylium maximum var. naudinianum Debeaux, 1878 (cd_nom 152146)
+- Tordylium officinale L., 1753 (cd_nom 126840)

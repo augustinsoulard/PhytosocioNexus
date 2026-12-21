@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Carex compressa Kit. ex Willd., 1805 (cd_nom 88438)
+- Carex linearis Clairv., 1811 (cd_nom 88633)
+- Carex scheuchzeri Gaudin, 1804 (cd_nom 88857)
+- Carex strigosa All., 1785 (cd_nom 88892)
+- Carex tenuis Host, 1801 (cd_nom 88912)
+- Carex vallesiana Suter, 1802 (cd_nom 88934)

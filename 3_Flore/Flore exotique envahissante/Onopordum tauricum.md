@@ -50,3 +50,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Onopordum elatum Sm., 1813 (cd_nom 110251)
+- Onopordum virens DC., 1815 (cd_nom 110272)
+- Onopordum viscosum Spreng., 1826 (cd_nom 110274)

@@ -19,3 +19,9 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Riccia arvensis Austin, 1870 (cd_nom 787857)
+- Riccia minutissima Steph., 1898 (cd_nom 787867)
+- Riccia pusilla Warnst., 1896 (cd_nom 787872)
+- Riccia subcrispula Warnst., 1903 (cd_nom 787874)

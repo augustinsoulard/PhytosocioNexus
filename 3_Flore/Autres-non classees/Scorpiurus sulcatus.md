@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Scorpiurus muricatus subsp. sulcatus (L.) Thell., 1912 (cd_nom 160127)

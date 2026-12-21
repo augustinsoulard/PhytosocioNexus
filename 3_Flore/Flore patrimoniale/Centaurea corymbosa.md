@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Acosta corymbosa (Pourr.) Holub, 1974 (cd_nom 80093)
+- Centaurea maculosa subsp. corymbosa (Pourr.) R.C.V.Douin, 1923 (cd_nom 132931)
+- Centaurea paniculata subsp. corymbosa (Pourr.) Arènes, 1951 (cd_nom 161130)

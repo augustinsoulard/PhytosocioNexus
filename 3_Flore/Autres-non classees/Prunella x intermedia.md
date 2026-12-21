@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Prunella alba var. violacea Opiz, 1853 (cd_nom 1042008)
+- Prunella pinnatifida Pers., 1806 (cd_nom 116005)
+- Prunella x hybrida Knaf, 1864 (cd_nom 116020)
+- Prunella x timbalii E.G.Camus (cd_nom 116024)

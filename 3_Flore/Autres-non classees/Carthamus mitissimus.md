@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carduncellus mitissimus (L.) DC., 1805 (cd_nom 88052)
+- Carthamodes mitissimus (L.) Kuntze, 1891 (cd_nom 89220)
+- Carthamus humilis Lam., 1785 (cd_nom 89230)
+- Cnicus mitissimus (L.) Lam., 1779 (cd_nom 91977)
+- Onobroma mitissimum (L.) Spreng., 1826 (cd_nom 110099)

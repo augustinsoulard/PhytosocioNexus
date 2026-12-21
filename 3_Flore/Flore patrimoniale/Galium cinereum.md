@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Galium lucidum subsp. cinereum (All.) Bonnier, 1922 (cd_nom 134878)
+- Galium lucidum subsp. cinereum O.Bolòs & Vigo, 1983 (cd_nom 134879)
+- Galium mollugo subsp. cinereum (All.) Rouy, 1903 (cd_nom 134884)
+- Galium pallidum C.Presl, 1822 (cd_nom 99493)

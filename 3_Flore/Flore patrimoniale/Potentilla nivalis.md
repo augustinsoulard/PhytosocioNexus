@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Potentilla caulescens subsp. nivalis (Lapeyr.) Arcang., 1882 (cd_nom 139256)
+- Potentilla caulescens var. nivalis (Lapeyr.) Ser., 1825 (cd_nom 150084)
+- Potentilla integrifolia Lapeyr., 1813 (cd_nom 115529)
+- Potentilla lanata (Lange) Zimmeter, 1884 (cd_nom 115538)
+- Potentilla lanata auct. non Lam., 1779, sensu P.Fourn., 1936 (cd_nom 115539)
+- Potentilla lupinoides Willd., 1799 (cd_nom 115547)
+- Potentilla lupinoides subsp. integrifolia (Lapeyr.) Tratt., 1824 (cd_nom 139298)
+- Potentilla lupinoides var. integrifolia (Lapeyr.) Nestl., 1816 (cd_nom 150135)
+- Potentilla lupinoides var. nivalis (Lapeyr.) Pers., 1806 (cd_nom 150136)
+- Potentilla nivalis var. integrifolia (Lapeyr.) DC., 1815 (cd_nom 150141)
+- Potentilla nivalis var. intermedia (Jord.) Rouy & E.G.Camus, 1900 (cd_nom 150142)
+- Potentilla valderia var. lupinoides (Willd.) Poir., 1804 (cd_nom 150177)
+- Potentilla valderia var. nivalis (Lapeyr.) Poir., 1804 (cd_nom 150178)
+- Trichothalamus lupinoides (Willd.) Spreng., 1818 (cd_nom 127200)

@@ -29,7 +29,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Prévention ; Pyrénées : Absente ; Méd. Occ. : Alerte ; Méd. PACA : Alerte ; Massif Central : Prévention ; Alpine : Absente
 
 **Description** :
-- ** Port** : herbe vivace très vigoureuse, à port cespiteux, formant des touffes en forme de fontaine, à racines fasciculées.
+- **Port** : herbe vivace très vigoureuse, à port cespiteux, formant des touffes en forme de fontaine, à racines fasciculées.
 
 **Milieux** : **Milieux agricoles ; Milieux anthropiques ; Prairies, pelouses sèches et garrigues**
 
@@ -39,10 +39,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** **O** **N** **D**
 
-**Impacts écologiques** : **D'après la bibliographie : **En Australie et en Nouvelle-Zélande, le stipe grêle forme des stations monospécifiques denses, qui évincent par exclusion compétitive les populations d'espèces indigènes présentes dans les milieux envahis en empêchant la croissance des plantules, principalement dans les prairies.
-**Impacts sanitaires** : **D'après la bibliographie : **Le stipe grêle forme des stations denses dans les zones sèches, augmentant le risque d'incendie. Le feu favorise ses semences.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le stipe grêle a une forte teneur en fibre et une faible valeur nutritionnelle : il n'est pas comestible pour le bétail et forme des boulettes indigestes qui peuvent se coincer dans leur ventre. S'ils sont forcés d'en manger en trop grande quantité, ils peuvent perdre du poids voire même en mourir. Il peut devenir dominant sous une forte pression de pâturage (d’autres espèces plus appétentes).
-**Aspects positifs** : **Local : **En région Occitanie : Si elle a été appréciée pour végétaliser initialement les espaces verts pour son côté esthétique et résistant à la sécheresse, les nombreux re-semis spontanés en font actuellement une contrainte pour les jardiniers en entrainant des désherbages manuels supplémentaires.
+**Impacts écologiques** : **D'après la bibliographie:** En Australie et en Nouvelle-Zélande, le stipe grêle forme des stations monospécifiques denses, qui évincent par exclusion compétitive les populations d'espèces indigènes présentes dans les milieux envahis en empêchant la croissance des plantules, principalement dans les prairies.
+**Impacts sanitaires** : **D'après la bibliographie:** Le stipe grêle forme des stations denses dans les zones sèches, augmentant le risque d'incendie. Le feu favorise ses semences.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le stipe grêle a une forte teneur en fibre et une faible valeur nutritionnelle : il n'est pas comestible pour le bétail et forme des boulettes indigestes qui peuvent se coincer dans leur ventre. S'ils sont forcés d'en manger en trop grande quantité, ils peuvent perdre du poids voire même en mourir. Il peut devenir dominant sous une forte pression de pâturage (d’autres espèces plus appétentes).
+**Aspects positifs** : **Local:** En région Occitanie : Si elle a été appréciée pour végétaliser initialement les espaces verts pour son côté esthétique et résistant à la sécheresse, les nombreux re-semis spontanés en font actuellement une contrainte pour les jardiniers en entrainant des désherbages manuels supplémentaires.
 
 **Gestion** :
 - **Prévention** : **La prévention** reste aujourd'hui la seule action efficace permettant d'éviter que l'espèce ne s'établisse pas durablement en milieu naturel.
@@ -68,9 +68,9 @@ Le stipe grêle produit beaucoup de graines, il faut donc impérativement **réa
 - **Simons A. (coord.), 2018**. Invasive Plant Spotlight: *Nassella tenuissima* (Mexican feathergrass) [en ligne]. Plant Right. Disponible sur :  https://plantright.org/invasive/stipanassella-tenuissima/ (page consultée le 06/03/2018)
 - **Verloove F., 2005**. A synopsis of *Jarava* Ruiz & Pav. and *Nassella* E. Desv. (*Stipa* L. s.l.) (*Poaceae: Stipeae*) in southwestern Europe. *Candollea, *60: 97-117.
 
-**Citation recommandée** : ** CBNMed, 2021.** Nassella tenuissima [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Nassella tenuissima* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=161809)
 
@@ -79,3 +79,6 @@ Le stipe grêle produit beaucoup de graines, il faut donc impérativement **réa
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Stipa tenuissima Trin., 1836 (cd_nom 161810)

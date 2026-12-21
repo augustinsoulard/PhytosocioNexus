@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cathartolinum gallicum Rchb., 1837 (cd_nom 161734)
+- Chrysolinum gallicum Fourr., 1868 (cd_nom 91112)
+- Linum aureum Waldst. & Kit., 1805 (cd_nom 106279)
+- Linum gallicum L., 1762 (cd_nom 106296)
+- Linum procumbens Gaterau, 1789 (cd_nom 106328)
+- Numisaureum petiolatum Raf., 1837 (cd_nom 109725)

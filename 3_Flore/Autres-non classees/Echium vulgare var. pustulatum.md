@@ -34,3 +34,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Echium hispanicum Asso, 1781 (cd_nom 95756)
+- Echium pustulatum Sibth. ex Sm., 1806 (cd_nom 95778)
+- Echium tuberculatum auct. non Hoffmanns. & Link, 1811 (cd_nom 160509)
+- Echium vulgare proles pustulatum (Sibth. ex Sm.) Rouy, 1908 (cd_nom 153101)
+- Echium vulgare subsp. pustulatum (Sibth. ex Sm.) Bonnier & Layens, 1894 (cd_nom 134030)
+- Echium vulgare subsp. pustulatum (Sibth. ex Sm.) Em. Schmid & Gams, 1927 (cd_nom 1025841)
+- Echium vulgare var. tuberculatum sensu Gaut., 1897 (cd_nom 1025842)

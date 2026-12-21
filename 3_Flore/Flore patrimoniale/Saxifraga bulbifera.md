@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga bulbifera var. pseudogranulata Lacaita (cd_nom 620602)
+- Saxifraga granulata proles russii (C.Presl) Rouy & E.G.Camus, 1901 (cd_nom 153958)
+- Saxifraga granulata subsp. russoi (C.Presl) P.Fourn., 1936 (cd_nom 140639)
+- Saxifraga pseudogranulata (Lacaita) Fen., 1966 (cd_nom 121157)
+- Saxifraga russoi C.Presl, 1822 (cd_nom 121180)
+- Saxifraga veronicifolia Pers., 1805 (cd_nom 121209)
+- Saxifraga vivipara Vest, 1820 (cd_nom 121210)

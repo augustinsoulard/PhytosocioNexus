@@ -36,3 +36,28 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Chaetonychia paronychia (L.) Samp., 1913 (cd_nom 90390)
+- Ferriera mediterranea Bubani, 1901 (cd_nom 98008)
+- Illecebrum argenteum (Lam.) Pourr., 1788 (cd_nom 103520)
+- Illecebrum italicum Vill., 1801 (cd_nom 103524)
+- Illecebrum maritimum Vill., 1801 (cd_nom 103527)
+- Illecebrum mauritanicum Schult., 1819 (cd_nom 103528)
+- Illecebrum paronychia L., 1753 (cd_nom 103530)
+- Paronychia argentea subsp. argentea Lam., 1779 (cd_nom 138609)
+- Paronychia argentea var. angustifolia (DC.) Chaudhri, 1968 (cd_nom 149261)
+- Paronychia argentea var. argentea Lam., 1779 (cd_nom 149262)
+- Paronychia argentea var. rotundata (DC.) Chaudhri, 1968 (cd_nom 149263)
+- Paronychia carpetana Pau, 1895 (cd_nom 112432)
+- Paronychia cuatrecasii Sennen, 1929 (cd_nom 112433)
+- Paronychia cuatrecasii Sennen, 1936 (cd_nom 112434)
+- Paronychia glomerata Moench, 1794 (cd_nom 112440)
+- Paronychia hispanica Poir., 1804 (cd_nom 112443)
+- Paronychia hispanica var. rotundata DC., 1804 (cd_nom 149264)
+- Paronychia italica (Vill.) Schult., 1819 (cd_nom 112446)
+- Paronychia mauritanica (Schult.) Rothm. & Q.J.P.Silva, 1939 (cd_nom 112450)
+- Paronychia nitida Gaertn., 1791 (cd_nom 112451)
+- Paronychia pubescens DC., 1805 (cd_nom 112454)
+- Paronychia saguntina Pau, 1914 (cd_nom 112456)
+- Plottzia paronychia (L.) Samp., 1914 (cd_nom 114070)

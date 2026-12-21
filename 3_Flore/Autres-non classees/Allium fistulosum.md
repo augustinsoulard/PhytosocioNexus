@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium cepa subsp. fistulosum (L.) R.C.V.Douin, 1929 (cd_nom 131156)
+- Cepa fistulosa (L.) Gray, 1822 (cd_nom 1040994)
+- Cepa ventricosa Moench, 1794 (cd_nom 89915)
+- Phyllodolon fistulosum (L.) Salisb., 1866 (cd_nom 113309)

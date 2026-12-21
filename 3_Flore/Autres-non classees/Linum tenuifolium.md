@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Cathartolinum tenuifolium (L.) Rchb., 1837 (cd_nom 89358)
+- Leucolinum tenuifolium (L.) Fourr., 1868 (cd_nom 105842)
+- Linum biforme subsp. tenuifolium (L.) Bonnier & Layens, 1894 (cd_nom 137369)
+- Linum cilicicum Fenzl, 1860 (cd_nom 106289)

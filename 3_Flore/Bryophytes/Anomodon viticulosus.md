@@ -15,3 +15,6 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Neckera viticulosa Hedw., 1801 (cd_nom 787478)

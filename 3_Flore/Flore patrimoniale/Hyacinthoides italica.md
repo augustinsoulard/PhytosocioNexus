@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Endymion italicus (L.) Chouard, 1930 (cd_nom 96083)
+- Hyacinthus italicus (L.) E.H.L.Krause, 1906 (cd_nom 103073)
+- Ornithogalum spicatum Gaterau, 1789 (cd_nom 111377)
+- Scilla bertolonii Duby, 1827 (cd_nom 121605)
+- Scilla byzantina Poir., 1805 (cd_nom 121608)
+- Scilla italica L., 1753 (cd_nom 121627)
+- Scilla pallida Salisb., 1796 (cd_nom 121642)
+- Scilla purpurea Mill., 1768 (cd_nom 121648)
+- Somera italica (L.) Salisb., 1866 (cd_nom 124218)

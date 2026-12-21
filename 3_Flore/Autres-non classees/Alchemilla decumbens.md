@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla vulgaris var. decumbens (Buser) E.G.Camus, 1900 (cd_nom 143195)

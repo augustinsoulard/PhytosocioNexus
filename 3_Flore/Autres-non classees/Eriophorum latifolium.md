@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Eriophorum depauperatum Arv.-Touv., 1871 (cd_nom 96849)
+- Eriophorum polystachion subsp. latifolium (Hoppe) Bonnier & Layens, 1894 (cd_nom 134229)
+- Eriophorum pubescens Sm., 1824 (cd_nom 96857)
+- Plumaria latifolia (Hoppe) Bubani, 1902 (cd_nom 114073)

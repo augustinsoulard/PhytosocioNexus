@@ -33,3 +33,11 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Hibiscus arborescens Gaterau, 1789 (cd_nom 101535)
+- Hibiscus floridus Salisb., 1796 (cd_nom 101536)
+- Hibiscus rhombifolius Cav., 1787 (cd_nom 101540)
+- Ketmia arborea Moench, 1794 (cd_nom 104495)
+- Ketmia syriaca (L.) Scop., 1771 (cd_nom 104496)
+- Ketmia syrorum Medik., 1787 (cd_nom 104497)

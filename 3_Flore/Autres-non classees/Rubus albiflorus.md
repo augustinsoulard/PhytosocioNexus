@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus macrophyllus subsp. albiflorus (Boulay & Lucand) Boulay, 1900 (cd_nom 140235)

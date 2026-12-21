@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Tithymalus polygalifolius (Boiss. & Reut.) Soják, 1972 (cd_nom 159872)

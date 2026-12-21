@@ -39,3 +39,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Angelica carvifolia (L.) Vill., 1779 (cd_nom 82707)
+- Angelica carvifolia (L.) Spreng., 1813 (cd_nom 82708)
+- Athamanta carvifolia (L.) Weber, 1780 (cd_nom 84959)
+- Carvi sulcatum Bernh., 1800 (cd_nom 89268)
+- Laserpitium selinoides Scop., 1771 (cd_nom 105090)
+- Ligusticum carvifolium (L.) Caruel, 1889 (cd_nom 105917)
+- Selinum angulatum Lam., 1779 (cd_nom 122316)
+- Selinum membranaceum Vill., 1807 (cd_nom 122358)
+- Selinum pseudocarvifolia All., 1785 (cd_nom 122388)
+- Selinum tenuifolium Salisb., 1796 (cd_nom 122400)
+- Seseli carvifolia L., 1753 (cd_nom 123009)

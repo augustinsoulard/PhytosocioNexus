@@ -32,3 +32,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Scrophularia oblongifolia var. oblongifolia Loisel., 1827 (cd_nom 613681)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crepis stellata Ball, 1873 (cd_nom 93135)
+- Crepis taraxacifolia subsp. stellata (Ball) Batt., 1889 (cd_nom 133525)

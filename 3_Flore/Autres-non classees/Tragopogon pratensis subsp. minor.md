@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Tragopogon minor Mill., 1768 (cd_nom 127022)
+- Tragopogon minor Fr., 1828 (cd_nom 162455)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Adoxa moschata Dulac, 1867 (cd_nom 80242)
+- Adoxa moschatellina var. inodora Falc. ex C.B.Clarke, 1880 (cd_nom 80241)
+- Adoxa tuberosa Gray, 1821 (cd_nom 80244)
+- Moscatella adoxa Scop., 1771 (cd_nom 108830)
+- Moschatellina adoxa All., 1785 (cd_nom 108834)
+- Moschatellina fumariifolia Gilib. ex Bubani, 1900 (cd_nom 108835)
+- Moschatellina tetragona Moench, 1794 (cd_nom 108836)

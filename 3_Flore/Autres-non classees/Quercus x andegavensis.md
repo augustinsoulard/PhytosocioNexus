@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Quercus x andegavensis var. rechinii (Hy) Rouy, 1910 (cd_nom 1010303)
+- Quercus x henriquesii Franco & Vasc., 1954 (cd_nom 116820)
+- Quercus x rechinii Hy, 1896 (cd_nom 116841)
+- Quercus x subandegavensis A.Camus, 1935 (cd_nom 116773)
+- Quercus x tavaresii Samp., 1910 (cd_nom 116783)

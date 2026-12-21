@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus onobrychis subsp. hypoglottis (L.) Bonnier & Layens, 1894 (cd_nom 131919)
+- Astragalus onobrychis subsp. hypoglottis sensu Bonnier, 1914 (cd_nom 131920)
+- Astragalus onobrychis subsp. purpureus (Lam.) Bonnier & Layens, 1894 (cd_nom 131922)
+- Astragalus onobrychis subsp. purpureus Bonnier, 1913 (cd_nom 131923)
+- Astragalus phacaceus Arv.-Touv., 1871 (cd_nom 84884)
+- Astragalus pulchellus Salisb., 1796 (cd_nom 84889)
+- Astragalus purpureus Lam., 1783 (cd_nom 84890)
+- Hypoglottis purpurea (Lam.) Fourr., 1868 (cd_nom 103390)
+- Solenotus purpureus (Lam.) Steven, 1832 (cd_nom 124153)
+- Tragacantha hypoglottis (L.) Kuntze, 1891 (cd_nom 126977)

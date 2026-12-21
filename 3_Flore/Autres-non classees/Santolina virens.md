@@ -21,3 +21,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Santolina chamaecyparissus subsp. viridis Rouy, 1903 (cd_nom 140566)
+- Santolina rosmarinifolia var. viridis (Rouy) Guinea, 1970 (cd_nom 1020259)
+- Santolina viridis Willd., 1803 (cd_nom 120809)

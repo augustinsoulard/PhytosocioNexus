@@ -32,3 +32,8 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Centaurea caespitosa Cirillo, 1788 (cd_nom 89540)
+- Centaurea corsica Gand., 1875 (cd_nom 89566)
+- Centaurea sphaerocephala subsp. corsica (Gand.) Nyman, 1879 (cd_nom 133009)

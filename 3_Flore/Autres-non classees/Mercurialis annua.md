@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Mercurialis annua subsp. annua L., 1753 (cd_nom 137797)
+- Mercurialis annua var. camberiensis Chabert, 1881 (cd_nom 991124)
+- Mercurialis ciliata C.Presl, 1822 (cd_nom 108353)
+- Synema annuum (L.) Dulac, 1867 (cd_nom 125377)

@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Galium linifolium Mill., 1768 (cd_nom 1041766)
+- Galium mucronatum Lam., 1788 (cd_nom 99478)
+- Galium sylvaticum subsp. aristatum (L.) Rouy, 1903 (cd_nom 134941)

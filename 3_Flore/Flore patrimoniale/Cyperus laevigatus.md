@@ -24,3 +24,14 @@ auteurs:
 * **Liste rouge régionale PACA** : RE
 * **Indicatrice zone humide** : Oui
 * **Intérêt patrimonial PACA** : MAJEUR
+
+## Synonymes
+- Acorellus laevigatus (L.) Palla, 1907 (cd_nom 159512)
+- Cyperus acuminatus Roxb. ex C.B.Clarke, 1884 (cd_nom 93891)
+- Cyperus cossyrensis Tineo, 1844 (cd_nom 93914)
+- Cyperus junciformis Desf., 1798 (cd_nom 93957)
+- Cyperus laevigatus var. albidus Boeckeler (cd_nom 708432)
+- Cyperus lateralis Forssk., 1775 (cd_nom 93963)
+- Cyperus mucronatus Rottb., 1773 (cd_nom 93978)
+- Juncellus laevigatus (L.) C.B.Clarke, 1893 (cd_nom 104084)
+- Pycreus laevigatus (L.) Nees, 1836 (cd_nom 116482)

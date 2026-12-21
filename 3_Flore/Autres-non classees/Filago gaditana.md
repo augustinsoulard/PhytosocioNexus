@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Evax asterisciflora f. ramosissima Mariz, 1891 (cd_nom 621740)
+- Evax pygmaea subsp. ramosissima (Mariz) R.Fern. & Nogueira, 1971 (cd_nom 134472)
+- Filago pygmaea subsp. ramosissima (Mariz) R.Fern. & I.Nogueira, 1971 (cd_nom 612469)

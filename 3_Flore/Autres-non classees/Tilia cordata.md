@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Tilia betulifolia Hoffm. ex Bayer, 1862 (cd_nom 126625)
+- Tilia europaea subsp. parvifolia Ehrh., 1780 (cd_nom 155073)
+- Tilia microphylla Vent., 1800 (cd_nom 126641)
+- Tilia parvifolia Ehrh. ex Hoffm., 1791 (cd_nom 126648)
+- Tilia sylvestris Desf., 1804 (cd_nom 126657)
+- Tilia sylvestris Desf. ex Loisel., 1806 (cd_nom 126658)
+- Tilia sylvestris Desf. ex Bonnier & Layens, 1894 (cd_nom 126659)
+- Tilia ulmifolia Scop., 1771 (cd_nom 126663)

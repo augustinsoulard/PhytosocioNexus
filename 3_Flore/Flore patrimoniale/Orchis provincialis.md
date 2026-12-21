@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Androrchis provincialis (Balb. ex Lam. & DC.) D.Tyteca & E.Klein, 2008 (cd_nom 718891)
+- Orchis cyrilli Ten., 1812 (cd_nom 110840)
+- Orchis laeta Steinh., 1838 (cd_nom 110891)
+- Orchis leucostachys Griseb., 1846 (cd_nom 110901)
+- Orchis pallens subsp. provincialis (Balb. ex DC.) Bonnier & Layens, 1894 (cd_nom 138407)
+- Orchis provincialis subsp. provincialis Balb. ex DC., 1806 (cd_nom 138418)
+- Orchis provincialis var. cyrnea (Briq.) Rouy, 1912 (cd_nom 149053)
+- Orchis provincialis var. yvesii (Briq.) Rouy, 1912 (cd_nom 149054)

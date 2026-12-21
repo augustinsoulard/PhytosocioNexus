@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cruciata verticillata Gilib., 1782 (cd_nom 93310)
+- Ericala cruciata (L.) G.Don, 1838 (cd_nom 96714)
+- Ericoila cruciata (L.) Borkh., 1796 (cd_nom 96729)
+- Gentiana cruciata subsp. cruciata L., 1753 (cd_nom 135031)
+- Gentianella cruciata (L.) Moench, 1802 (cd_nom 99984)
+- Hippion cruciatum (L.) F.W.Schmidt, 1793 (cd_nom 102811)
+- Tretorhiza cruciata (L.) Delarbre, 1800 (cd_nom 127119)

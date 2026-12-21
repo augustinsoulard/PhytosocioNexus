@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lagopus glaber Bernh., 1800 (cd_nom 104820)
+- Triphylloides rubens (L.) Moench, 1794 (cd_nom 127612)

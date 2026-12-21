@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Apargia tuberosa (L.) Willd., 1803 (cd_nom 83127)
+- Leontodon tuberosus subsp. olivieri (DC.) Holmboe, 1914 (cd_nom 137210)
+- Picris tuberosa (L.) All., 1785 (cd_nom 113499)
+- Thrincia grumosa Brot., 1804 (cd_nom 126426)
+- Thrincia hispida subsp. tuberosa (L.) R.C.V.Douin, 1923 (cd_nom 141682)
+- Thrincia nudicaulis subsp. tuberosa (L.) P.Fourn., 1940 (cd_nom 141685)
+- Thrincia tuberosa (L.) DC., 1805 (cd_nom 126439)

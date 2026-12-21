@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Aegilops x loretii (K.Richt.) Husn., 1899 (cd_nom 80308)
+- Triticum x loretii K.Richt., 1890 (cd_nom 127843)

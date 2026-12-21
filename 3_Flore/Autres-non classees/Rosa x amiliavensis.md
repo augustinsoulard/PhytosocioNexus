@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rosa pouzinii subsp. nonhispida (Christ) Arcang., 1882 (cd_nom 140105)

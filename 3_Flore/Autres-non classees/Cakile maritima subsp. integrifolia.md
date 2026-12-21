@@ -34,3 +34,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cakile edentula Jord., 1864 (cd_nom 87193)
+- Cakile maritima auct. non Scop., 1772, sensu Vasc. (cd_nom 132372)
+- Cakile maritima proles edentula sensu Rouy & Foucaud, 1895 (cd_nom 152871)
+- Cakile maritima var. edentula sensu P.Fourn., 1936 (cd_nom 144876)
+- Cakile maritima var. integrifolia Hornem., 1821 (cd_nom 144877)
+- Cakile monosperma Lange, 1864 (cd_nom 87198)
+- Cakile serapionis J.Lloyd & Foucaud (cd_nom 87202)
+- Pteroneurum bipinnatum Rchb., 1832 (cd_nom 116291)

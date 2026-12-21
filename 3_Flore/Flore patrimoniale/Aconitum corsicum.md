@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Aconitum napellus subsp. corsicum (Gáyer) W.Seitz, 1969 (cd_nom 130784)
+- Aconitum pyramidale var. corsicum (Gáyer) P.Fourn., 1936 (cd_nom 142566)

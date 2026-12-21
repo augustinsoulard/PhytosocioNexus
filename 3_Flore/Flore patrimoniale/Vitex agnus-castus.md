@@ -39,3 +39,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Vitex agnus Stokes, 1812 (cd_nom 129913)
+- Vitex integra Medik., 1782 (cd_nom 129915)
+- Vitex latifolia Mill., 1768 (cd_nom 129916)
+- Vitex lupinifolia Salisb., 1796 (cd_nom 129917)
+- Vitex robusta Lebas, 1869 (cd_nom 129918)
+- Vitex verticillata Lam., 1779 (cd_nom 129919)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Viola x babiogorensis Zapał., 1914 (cd_nom 129746)
+- Viola x dubia Fouill., 1886 (cd_nom 129774)
+- Viola x longicornis Borbás, 1890 (cd_nom 129809)

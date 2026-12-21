@@ -40,10 +40,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : ***Elodea canadensis* forme des peuplements denses colonisant la totalité des milieux aquatiques, entraînant des anoxies périodiques et une diminution de l'intensité lumineuse disponible pour les plantes présentes sous l'eau. Elle gêne l'écoulement des eaux et accélère la sédimentation, augmentant l'envasement et l'eutrophisation. Ces herbiers monospécifiques contribuent à réduire la biodiversité floristique et faunistique indigènes aquatiques (FCBN, 2012).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***Elodea canadensis* nuit aux activités nautiques (navigation et pêche) et peut obstruer les tuyaux d’adduction des industries et d'irrigation.
-**Aspects positifs** : **D'après la bibliographie : ***Elodea canadensis* constitue une très bonne ressource alimentaire pour l'avifaune aquatique herbivore et un excellent habitat pour les invertébrés. Elle est vendue comme plante d'aquarium aux vertus oxygénantes.
+**Impacts écologiques** : **D'après la bibliographie:** *Elodea canadensis* forme des peuplements denses colonisant la totalité des milieux aquatiques, entraînant des anoxies périodiques et une diminution de l'intensité lumineuse disponible pour les plantes présentes sous l'eau. Elle gêne l'écoulement des eaux et accélère la sédimentation, augmentant l'envasement et l'eutrophisation. Ces herbiers monospécifiques contribuent à réduire la biodiversité floristique et faunistique indigènes aquatiques (FCBN, 2012).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *Elodea canadensis* nuit aux activités nautiques (navigation et pêche) et peut obstruer les tuyaux d’adduction des industries et d'irrigation.
+**Aspects positifs** : **D'après la bibliographie:** *Elodea canadensis* constitue une très bonne ressource alimentaire pour l'avifaune aquatique herbivore et un excellent habitat pour les invertébrés. Elle est vendue comme plante d'aquarium aux vertus oxygénantes.
 
 **Gestion** :
 - **Prévention** : **Sensibiliser** les acteurs de l'environnement à la reconnaissance de l'espèce et aux moyens de gestion efficaces. Ne **pas introduire** cette espèce dans le milieu naturel.
@@ -88,9 +88,9 @@ La réduction des nutriments présents dans l'eau (phosphore et azote) ne permet
 - **Val'hor, 2020.** *Elodea canadensis* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Zehnsdorf A., Hussnerb A., Eismannc F., Rönicked H. & Melzer A., 2015.** Management options of invasive *Elodea nuttallii* and *Elodea canadensis*. *Limnologica*, 51: 110–117. Disponible sur : [https://www.sciencedirect.com/science/article/pii/S0075951115000146/pdfft?md5=65b16720d25e3adad4e3dd4ea6c2ccc9&pid=1-s2.0-S0075951115000146-main.pdf](https://www.sciencedirect.com/science/article/pii/S0075951115000146/pdfft?md5=65b16720d25e3adad4e3dd4ea6c2ccc9&pid=1-s2.0-S0075951115000146-main.pdf) (page consultée le 20/11/2023)
 
-**Citation recommandée** : **CBNMed, 2021**. Elodea canadensis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : LF, EK, MR, MLB, MH, KD, CC, CS, LT Révision : 2023*
+**Citation recommandée** : **CBNMed, 2021**. *Elodea canadensis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS, LT
-**Révision** : 2023*
+**Révision** : 2023
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=95980)
 
@@ -112,3 +112,12 @@ La réduction des nutriments présents dans l'eau (phosphore et azote) ne permet
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Anacharis alsinastrum Bab. ex Planch., 1849 (cd_nom 82293)
+- Anacharis canadensis (Michx.) Planch., 1849 (cd_nom 82295)
+- Apalanthe schweinitzii Planch., 1848 (cd_nom 83104)
+- Serpicula canadensis (Michx.) Eaton, 1833 (cd_nom 122905)
+- Serpicula occidentalis Pursh, 1814 (cd_nom 122906)
+- Serpicula verticillata Rostk. & W.L.E. Schmidt, 1824 non L.f., 1782 (cd_nom 122907)
+- Udora occidentalis W.D.J. Koch, 1838 (cd_nom 128105)

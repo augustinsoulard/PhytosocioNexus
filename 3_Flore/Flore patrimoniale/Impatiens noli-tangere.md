@@ -39,3 +39,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Balsamina lutea Delarbre, 1800 (cd_nom 85510)
+- Balsamina noli-tangere (L.) Scop., 1771 (cd_nom 85511)
+- Impatiens lutea Lam., 1779 (cd_nom 103550)
+- Impatiens palustris Pers., 1805 (cd_nom 103555)
+- Impatiens palustris Gray, 1821 (cd_nom 103556)
+- Impatiens penduliflora St.-Lag., 1880 (cd_nom 103558)

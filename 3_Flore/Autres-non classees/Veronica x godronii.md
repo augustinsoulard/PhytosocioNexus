@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Veronica x montanoides H.Lév., 1917 (cd_nom 129050)

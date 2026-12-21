@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aconitum burnatii subsp. burnatii Gáyer, 1909 (cd_nom 130760)
+- Aconitum delphinense Gáyer, 1909 (cd_nom 80017)
+- Aconitum divergens subsp. burnatii (Gáyer) W.Seitz, 1969 (cd_nom 154674)
+- Aconitum napellus subsp. burnatii (Gáyer) J.-M.Tison, 2010 (cd_nom 618651)
+- Aconitum napellus var. burnatii (Gáyer) P.Fourn., 1936 (cd_nom 142559)
+- Aconitum pyramidale var. delphinense (Gáyer) P.Fourn., 1936 (cd_nom 142567)

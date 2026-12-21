@@ -42,3 +42,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Doronicum macrophyllum Fisch., 1812 (cd_nom 95233)
+- Doronicum orphanidis Boiss., 1875 (cd_nom 95238)

@@ -58,20 +58,20 @@ Fructification : septembre-octobre
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : ***Pyracantha coccinea* est signalé comme exotique envahissante dans les zones forestières du Texas (États-Unis), en entrant en compétition avec les espèces locales.
+**Impacts écologiques** : **D'après la bibliographie:** *Pyracantha coccinea* est signalé comme exotique envahissante dans les zones forestières du Texas (États-Unis), en entrant en compétition avec les espèces locales.
 
 En France, *Pyracantha coccinea* entre aussi en compétition avec les espèces indigènes et peut impacter des espèces rares et menacées, notamment en formant des végétations épineuses impénétrables et impactant le développement des germinations d'espèces indigènes.
-**Impacts sanitaires** : **D'après la bibliographie : **Les épines du buisson ardent peuvent légèrement blesser.
+**Impacts sanitaires** : **D'après la bibliographie:** Les épines du buisson ardent peuvent légèrement blesser.
 
 Les baies du buisson ardent sont toxiques pour l'Homme si elles sont ingérées en quantité. En effet, elles peuvent causer des problèmes gastro-intestinaux (aussi chez les chiens) ainsi que des risques de nausées, de vomissements et de douleurs abdominales. Les espèces de *Pyracantha* sont donc considérées comme ayant une toxicité relativement faible, due aux faibles proportions de glycosides cyanogéniques présents dans leurs fruits (Cortinovis & Caloni, 2013).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les espèces de *Pyracantha* sont des hôtes d'*Erwinia amylovora*, la bactérie qui cause le feu bactérien et affecte gravement les cultures de pommes et de poires (Csurhes *et al.*, 2016). Il existe cependant des variétés horticoles résistantes à cette maladie bactérienne.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les espèces de *Pyracantha* sont des hôtes d'*Erwinia amylovora*, la bactérie qui cause le feu bactérien et affecte gravement les cultures de pommes et de poires (Csurhes *et al.*, 2016). Il existe cependant des variétés horticoles résistantes à cette maladie bactérienne.
 
 Le buisson ardent peut également entraver le mouvement des animaux (au pâturage par exemple) et des personnes.
 
 Il peut augmenter le risque d'incendie : la litière s'enflamme lentement et, bien que la propagation des flammes soit faible, elle peut brûler longtemps (Ganteaume *et al.*, 2013).
 
 Leur propagation non contrôlée le long des axes routiers limite la visibilité routière et augmente de manière non négligeable le coût d'entretien de la voirie.
-**Aspects positifs** : **D'après la bibliographie : **Le buisson ardent est apprécié pour ses fleurs parfumées, ses baies décoratives et son feuillage persistant. Sa structure très dense et ses épines les rendent très utiles pour la création de haies infranchissables.
+**Aspects positifs** : **D'après la bibliographie:** Le buisson ardent est apprécié pour ses fleurs parfumées, ses baies décoratives et son feuillage persistant. Sa structure très dense et ses épines les rendent très utiles pour la création de haies infranchissables.
 
 L'espèce attire certains insectes pollinisateurs comme les abeilles et les papillons. Les fruits sont une importante source de nourriture pour les oiseaux pendant l'hiver.
 
@@ -98,9 +98,9 @@ De même, les tiges coupées renaissent et les graines germent facilement dans l
 - **Sirot B., 2019.** Buisson ardent – *Pyracantha coccinea* (Rosacées). Conservatoire d’espaces naturels Languedoc Roussillon, life + lag'nature. 2 p.
 - **Tela Botanica, 2016.** *Pyracantha coccinea* M.Roem. [en ligne]. Disponible sur : http://www.tela-botanica.org/bdtfx-nn-54118-synthese(page consultée le 18/04/2016).
 
-**Citation recommandée** : **CBNMed, 2021.** Pyracantha coccinea [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021.** *Pyracantha coccinea* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, KD, MH, CC
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=116485)
 
@@ -122,3 +122,16 @@ De même, les tiges coupées renaissent et les graines germent facilement dans l
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cotoneaster pyracanthus (L.) Spach, 1834 (cd_nom 92696)
+- Crataegus pauciflora (Poir.) Pers., 1806 (cd_nom 92888)
+- Crataegus pyracantha (L.) Medik., 1793 (cd_nom 161110)
+- Gymnopyrenium pyracantha (L.) Dulac, 1867 (cd_nom 100656)
+- Mespilus pauciflora Poir., 1798 (cd_nom 108431)
+- Mespilus pyracantha L., 1753 (cd_nom 108435)
+- Mespilus pyracantha var. pauciflora (Poir.) Dum. Cours., 1811 (cd_nom 148713)
+- Oxyacantha amygdalifolia Bubani, 1899 (cd_nom 111934)
+- Pyracantha coccinea var. pauciflora (Poir.) Dippel, 1893 (cd_nom 150355)
+- Pyracantha pauciflora (Poir.) M. Roem., 1847 (cd_nom 116486)
+- Timbalia pyracantha (L.) Clos, 1871 (cd_nom 126689)

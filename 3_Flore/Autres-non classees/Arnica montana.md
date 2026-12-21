@@ -37,3 +37,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Aliseta plantaginea Raf., 1837 (cd_nom 81250)
+- Arnica helvetica Loudon, 1830 (cd_nom 83872)
+- Arnica montana subsp. atlantica A.Bolòs, 1948 (cd_nom 131687)
+- Arnica montana var. alternifolia Cariot & St.-Lag., 1889 (cd_nom 143813)
+- Arnica montana var. angustifolia Duby (cd_nom 143814)
+- Arnica montana var. atlantica (A.Bolòs) B.Bock, 2012 (cd_nom 718648)
+- Arnica montana var. montana L., 1753 (cd_nom 131688)
+- Arnica petiolata Schur, 1866 (cd_nom 83875)
+- Cineraria cernua Thore, 1803 (cd_nom 91232)
+- Doronicum arnica Desf., 1804 (cd_nom 95208)
+- Doronicum montanum (L.) Lam., 1786 (cd_nom 95235)
+- Doronicum oppositifolium Lam., 1786 (cd_nom 95236)
+- Senecio arnica E.H.L.Krause, 1905 (cd_nom 122549)

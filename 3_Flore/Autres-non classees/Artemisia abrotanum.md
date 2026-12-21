@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Artemisia abrotanifolia Salisb., 1796 (cd_nom 83931)
+- Artemisia angustifolia Gray, 1821 (cd_nom 83937)
+- Artemisia elatior Klokov, 1962 (cd_nom 83966)
+- Artemisia herbacea Ehrh. ex Willd., 1803 (cd_nom 83980)
+- Artemisia humilis Mill., 1768 (cd_nom 83983)
+- Artemisia paniculata Lam., 1783 (cd_nom 84016)
+- Artemisia procera Willd., 1803 (cd_nom 84022)
+- Artemisia proceriformis Krasch., 1936 (cd_nom 84023)

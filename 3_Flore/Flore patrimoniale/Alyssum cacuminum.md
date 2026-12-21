@@ -22,3 +22,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : NT
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
+
+## Synonymes
+- Alyssum cuneifolium auct. non Ten., 1815 p.p. (cd_nom 937905)

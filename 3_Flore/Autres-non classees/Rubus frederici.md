@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus laetus A.Beek, 1980 (cd_nom 119172)
+- Rubus nitidiformis auct. non Sudre, 1906 (cd_nom 621503)

@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium anisocladum Jord. ex Boreau, 1857 (cd_nom 101629)
+- Hieracium sylvaticum sensu Gren. & Godr., 1850 (cd_nom 619718)
+- Hieracium vulgatum subsp. friesii Tourlet, 1908 (cd_nom 136532)
+- Hieracium vulgatum subsp. vulgatum Fr., 1819 (cd_nom 162631)

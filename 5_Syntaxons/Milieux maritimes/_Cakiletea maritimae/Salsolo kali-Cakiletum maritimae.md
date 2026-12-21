@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Salsolo - Cakiletum aegyptiacae Costa & Mansanet 1981.
 
 Physionomie : Végétation annuelle clairsemée, généralement d’extension linéaire ou ponctuelle, toujours peu étendue, s’exprimant à la fin de l’été de manière fugace et variable selon les années, dominée par [[Cakile maritima subsp. maritima]], parfois par [[Kali australis]]. 
 
@@ -27,3 +26,6 @@ Précision dynamique : Végétation pionnière sans évolution potentielle dans 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Salsolo%20kali-Cakiletum%20maritimae.png)
+
+## Synonymes
+- Salsolo - Cakiletum aegyptiacae Costa & Mansanet 1981

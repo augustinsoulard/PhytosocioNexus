@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Calcitrapa iberica (Trevir. ex Spreng.) Schur, 1866 (cd_nom 160350)
+- Leucantha iberica (Trevir. ex Spreng.) Á.Löve & D.Löve, 1961 (cd_nom 160351)

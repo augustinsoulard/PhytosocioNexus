@@ -27,3 +27,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Hedera helix subsp. maroccana (McAll.) Fennane, 2005 (cd_nom 969532)

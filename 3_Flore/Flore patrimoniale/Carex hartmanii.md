@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex buxbaumii subsp. hartmanii (Cajander) Domin, 1935 (cd_nom 132662)
+- Carex emasculata V.I.Krecz., 1935 (cd_nom 88496)
+- Carex hartmannii Cajander, 1935 (cd_nom 608123)
+- Carex polygama subsp. hartmanii (Cajander) Domin, 1935 (cd_nom 132791)

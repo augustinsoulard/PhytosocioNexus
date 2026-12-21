@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Cleome hassleriana Chodat, 1898 (cd_nom 91896)
+- Cleome spinosa auct. non Jacq., 1760 (cd_nom 899360)

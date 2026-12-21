@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Aspidium aculeatum subsp. lonchitis (L.) Bonnier & Layens, 1894 (cd_nom 131797)
+- Aspidium asperum Gray, 1822 (cd_nom 84394)
+- Aspidium lonchitis (L.) Sw., 1801 (cd_nom 84418)
+- Dryopteris lonchitis (L.) Kuntze, 1891 (cd_nom 95576)
+- Hypopeltis lonchitis (L.) Tod., 1866 (cd_nom 1045174)
+- Polypodium lonchitis L., 1753 (cd_nom 114981)

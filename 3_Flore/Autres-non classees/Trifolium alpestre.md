@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium alpestre subsp. lanigerum (Ser.) Stoj. & Stef., 1948 (cd_nom 141831)
+- Trifolium alpestre var. alpestre L., 1763 (cd_nom 152154)
+- Trifolium alpestre var. lanigerum Ser., 1825 (cd_nom 152155)
+- Trifolium alpestre var. villosum Čelak., 1875 (cd_nom 152156)
+- Triphylloides nervosa Moench, 1794 (cd_nom 127609)

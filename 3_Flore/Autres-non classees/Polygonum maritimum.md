@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Polygonum glaucum Nutt., 1818 (cd_nom 114734)
+- Polygonum littorale Loret & Barrandon, 1876 (cd_nom 114770)
+- Polygonum parviflorum Schott, 1818 (cd_nom 114815)

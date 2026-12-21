@@ -39,3 +39,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arachnites bombyliflorus (Link) Tod., 1842 (cd_nom 83442)
+- Ophrys bombyliifera Willd., 1805 (cd_nom 110361)

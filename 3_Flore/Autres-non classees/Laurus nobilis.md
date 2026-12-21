@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Laurus vulgaris Duhamel, 1755 (cd_nom 105296)

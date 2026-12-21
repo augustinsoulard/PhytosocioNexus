@@ -22,3 +22,10 @@ auteurs:
 * **Indigénat (TAXREF v18)** : X
 * **Liste rouge nationale** : EX
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Gnaphalium neglectum Soy.-Will., 1837 (cd_nom 100486)
+- Logfia neglecta (Soy.-Will.) Holub, 1976 (cd_nom 106452)
+- Logfia soyeri (Godr.) F.Gérard, 1889 (cd_nom 106453)
+- Oglifa neglecta (Soy.-Will.) Rchb.f. (cd_nom 619486)
+- Oglifa soyeri Godr., 1843 (cd_nom 109992)

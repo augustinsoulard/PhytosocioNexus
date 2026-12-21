@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Scilla azurea Goldb., 1817 (cd_nom 121604)
+- Scilla monanthos K.Koch, 1849 (cd_nom 121635)
+- Scilla rosenii K.Koch, 1849 (cd_nom 121651)
+- Scilla siberica Haw., 1804 (cd_nom 121653)

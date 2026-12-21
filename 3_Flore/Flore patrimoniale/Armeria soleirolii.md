@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Armeria leucocephala subsp. soleirolii (Duby) Arcang., 1882 (cd_nom 131652)
+- Armeria leucocephala var. soleirolii (Duby) Boiss., 1848 (cd_nom 143797)
+- Statice soleirolii Duby, 1830 (cd_nom 124934)

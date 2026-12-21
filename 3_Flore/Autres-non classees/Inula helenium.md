@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster helenium (L.) Scop., 1772 (cd_nom 84662)
+- Aster officinalis All., 1785 (cd_nom 84686)
+- Corvisartia helenium (L.) Mérat, 1812 (cd_nom 92576)
+- Helenium grandiflorum Gilib., 1782 (cd_nom 100866)
+- Helenium officinale Kuntze, 1891 (cd_nom 100875)
+- Inula anthelminthica Salisb., 1796 (cd_nom 103591)
+- Inula grandiflora Gray, 1821 (cd_nom 103623)
+- Inula helenium subsp. helenium L., 1753 (cd_nom 136848)

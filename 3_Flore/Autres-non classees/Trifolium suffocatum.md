@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amoria suffocata (L.) Soják, 1980 (cd_nom 82159)
+- Micrantheum suffocatum (L.) C.Presl, 1831 (cd_nom 108486)
+- Microphyton suffocatum (L.) Fourr., 1868 (cd_nom 108512)
+- Trifolium costei Sennen, 1916 (cd_nom 127282)

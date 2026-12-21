@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rumex acutus auct. non L., 1753 (cd_nom 119431)
+- Rumex x khekii Rech.f., 1923 (cd_nom 119651)

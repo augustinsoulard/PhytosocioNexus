@@ -21,3 +21,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Rubus argenteus Weihe & Nees, 1825 (cd_nom 118960)
+- Rubus silvaticus subsp. rhombifolius (Weihe ex Boenn.) Tourlet, 1908 (cd_nom 140288)
+- Rubus villicaulis subsp. rhombifolius (Boenn.) Nyman, 1878 (cd_nom 140313)

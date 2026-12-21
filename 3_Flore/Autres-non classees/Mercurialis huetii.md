@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Mercurialis annua proles huetii (Hanry) Rouy, 1910 (cd_nom 153495)
+- Mercurialis annua subsp. huetii (Hanry) Nyman, 1881 (cd_nom 137798)
+- Mercurialis annua subsp. huetii (Hanry) Lange, 1877 (cd_nom 137799)
+- Mercurialis annua var. huetii (Hanry) Loret & Barrandon, 1876 (cd_nom 148701)
+- Mercurialis annua var. huetii (Hanry) Müll.Arg., 1866 (cd_nom 1009734)
+- Mercurialis tarraconensis Sennen, 1926 (cd_nom 108366)

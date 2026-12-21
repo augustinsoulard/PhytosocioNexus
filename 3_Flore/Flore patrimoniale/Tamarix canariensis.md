@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Intérêt patrimonial PACA** : MODERE
+
+## Synonymes
+- Tamarix gallica auct. non L., 1753 (cd_nom 125425)
+- Tamarix gallica var. canariensis (Willd.) Ehrenb., 1827 (cd_nom 152074)

@@ -39,3 +39,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cicendiola filiformis (L.) Bubani, 1897 (cd_nom 91134)
+- Exacum filiforme (L.) Willd., 1798 (cd_nom 97905)
+- Franquevillia minima Gray, 1821 (cd_nom 98905)
+- Gentiana filiformis L., 1753 (cd_nom 99887)
+- Hippion filiforme (L.) F.W.Schmidt, 1796 (cd_nom 102812)
+- Microcala filiformis (L.) Hoffmanns. & Link, 1820 (cd_nom 108487)

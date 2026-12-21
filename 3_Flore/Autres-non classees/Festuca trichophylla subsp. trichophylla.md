@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Festuca benearcensis Gand., 1891 (cd_nom 98101)
+- Festuca iberica auct. non (Hack.) K.Richt., 1890 (cd_nom 98292)
+- Festuca iberica subsp. subscabra (Hack.) K.Richt., 1890 (cd_nom 134537)
+- Festuca lithogenes Gand., 1891 (cd_nom 98341)
+- Festuca lugdunensis Gand., 1891 (cd_nom 98354)
+- Festuca mediterranea Gand., 1891 (cd_nom 98363)
+- Festuca obata Gand., 1891 (cd_nom 98413)
+- Festuca pseudotrichophylla auct. non Patzke, 1964, sensu Markgr.-Dann., 1980 (cd_nom 98471)
+- Festuca rubra subvar. subscabra Hack., 1882 (cd_nom 154618)
+- Festuca rubra var. iberica sensu P.Fourn., 1934 (cd_nom 146975)
+- Festuca rubra var. uliginosa Schur, 1866 (cd_nom 147008)
+- Festuca violacea var. iberica sensu P.Fourn., 1934 (cd_nom 147073)

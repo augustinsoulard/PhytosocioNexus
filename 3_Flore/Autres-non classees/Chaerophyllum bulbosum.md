@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Chaerophyllum bulbosum subsp. bulbosum L., 1753 (cd_nom 133196)
+- Chaerophyllum bulbosum subsp. tenuissimum Velen. (cd_nom 133197)
+- Chaerophyllum bulbosum var. caucasicum Fisch. ex Hoffm., 1814 (cd_nom 619095)
+- Chaerophyllum caucasicum (Fisch. ex Hoffm.) Schischk., 1950 (cd_nom 90332)
+- Chaerophyllum laevigatum Vis., 1850 (cd_nom 90341)
+- Chaerophyllum rapaceum Alef., 1866 (cd_nom 90349)
+- Myrrhis bulbosa (L.) Spreng., 1813 (cd_nom 109155)
+- Polgidon bulbosum (L.) Raf., 1840 (cd_nom 114488)
+- Scandix bulbosa (L.) Roth, 1788 (cd_nom 121434)

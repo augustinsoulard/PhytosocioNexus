@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Athamanta panacifolia Hoffmanns. & Link, 1824 (cd_nom 84976)
+- Cachrys pastinacea Lam., 1783 (cd_nom 87164)
+- Magydaris tomentosa W.D.J.Koch, 1829 (cd_nom 107153)

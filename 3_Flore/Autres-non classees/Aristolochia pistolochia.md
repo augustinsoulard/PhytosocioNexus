@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aristolochia fasciculata Lam., 1779 (cd_nom 83780)
+- Aristolochia polyrrhiza Bubani, 1897 (cd_nom 83792)
+- Pistolochia latifolia Raf., 1838 (cd_nom 113756)

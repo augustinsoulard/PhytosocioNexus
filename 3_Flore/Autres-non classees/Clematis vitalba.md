@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Clematis bellojocensis Gand., 1875 (cd_nom 91857)
+- Clematis crenata Jord., 1855 (cd_nom 91863)
+- Clematis dumosa Gand., 1875 (cd_nom 91864)
+- Clematis dumosa Salisb., 1796 (cd_nom 91865)
+- Clematis odontophylla Gand., 1875 (cd_nom 91875)
+- Clematis pilosa Dulac, 1867 (cd_nom 91878)
+- Clematis scandens Borkh., 1803 (cd_nom 91881)
+- Clematis sepium Lam., 1779 (cd_nom 91883)
+- Clematis transiens Gand., 1875 (cd_nom 91885)
+- Clematis vitalba f. crenata (Jord.) O.Bolòs & Vigo (cd_nom 619129)
+- Clematis vitalba var. crenata (Jord.) Rouy & Foucaud, 1893 (cd_nom 145633)
+- Clematis vitalba var. integrata DC., 1817 (cd_nom 145634)
+- Clematis vitalba var. taurica Besser ex Rouy & Foucaud, 1893 (cd_nom 145635)
+- Clematitis vitalba (L.) Moench, 1794 (cd_nom 91893)

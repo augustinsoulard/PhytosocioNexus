@@ -38,3 +38,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amellus officinalis Gaterau, 1789 (cd_nom 82112)
+- Aster amelloides Besser, 1821 (cd_nom 84625)
+- Aster collinus Salisb., 1796 (cd_nom 84644)
+- Aster elegans Nees, 1832 (cd_nom 84650)
+- Aster pseudoamellus Wender., 1831 (cd_nom 84693)
+- Aster scepusiensis Kit., 1864 (cd_nom 84709)
+- Aster tinctorius Wallr., 1840 (cd_nom 84719)
+- Kalimares amellus (L.) Raf., 1837 (cd_nom 104450)

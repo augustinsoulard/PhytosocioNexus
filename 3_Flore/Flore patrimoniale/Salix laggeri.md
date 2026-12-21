@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Salix albicans (Bonjean ex Ser.) Schleich. (cd_nom 119916)
+- Salix albicans Bonjean ex Ser., 1904 (cd_nom 620573)
+- Salix grandifolia var. albicans Bonjean ex Ser., 1815 (cd_nom 151088)
+- Salix pubescens Schleich., 1815 (cd_nom 120184)
+- Salix pubescens Schleich. ex A.Kern. & J.Kern., 1865 (cd_nom 120185)

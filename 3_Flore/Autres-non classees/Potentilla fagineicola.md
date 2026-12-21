@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Potentilla chrysantha subsp. fagineicola (Lamotte) O.Bolòs & Vigo, 1974 (cd_nom 620325)
+- Potentilla heptaphylla subsp. fagineicola (Lamotte) P.Fourn., 1936 (cd_nom 139284)

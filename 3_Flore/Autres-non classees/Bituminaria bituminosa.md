@@ -36,3 +36,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aspalthium bituminosum (L.) Fourr., 1868 (cd_nom 84261)
+- Aspalthium frutescens Medik., 1787 (cd_nom 84262)
+- Bipontinia bituminosa (L.) Alef., 1866 (cd_nom 86010)
+- Bituminaria bituminosa var. palaestina (Gouan) R.Jahn, 1995 (cd_nom 618879)
+- Dorychnium angustifolium Moench, 1794 (cd_nom 95257)
+- Dorychnium rotundifolium Moench, 1802 (cd_nom 95258)
+- Lotodes bituminosa (L.) Kuntze, 1891 (cd_nom 106627)
+- Psoralea bituminosa L., 1753 (cd_nom 116229)
+- Psoralea bituminosa subsp. latifolia (Moris) Arcang., 1882 (cd_nom 139464)
+- Psoralea bituminosa subsp. plumosa (Rchb.) Nyman, 1878 (cd_nom 139465)
+- Psoralea bituminosa var. plumosa (Rchb.) P.Fourn., 1936 (cd_nom 150319)
+- Psoralea foetida C.Presl, 1822 (cd_nom 116231)
+- Psoralea palaestina Gouan, 1773 (cd_nom 116233)
+- Psoralea plumosa Rchb., 1832 (cd_nom 116234)
+- Rhyncodium bituminosum (L.) J.Presl, 1845 (cd_nom 117734)
+- Rhyncodium palaestinum (Gouan) J.Presl, 1845 (cd_nom 117735)

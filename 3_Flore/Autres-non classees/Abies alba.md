@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 5
+
+## Synonymes
+- Abies alba subsp. alba Mill., 1768 (cd_nom 130692)
+- Abies pardei Gaussen, 1929 (cd_nom 79346)
+- Abies pectinata DC., 1805 (cd_nom 79347)
+- Abies taxifolia Desf., 1804 (cd_nom 79351)
+- Picea pectinata Loudon, 1838 (cd_nom 113441)
+- Pinus pectinata Lam., 1779 (cd_nom 113687)
+- Pinus picea L., 1753 (cd_nom 113688)

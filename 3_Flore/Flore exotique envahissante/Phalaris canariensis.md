@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Phalaris avicularis Salisb., 1796 (cd_nom 112977)
+- Phalaris canariensis var. nigra Stokes, 1812 (cd_nom 149339)
+- Phalaris canariensis var. subcylindrica Thell., 1911 (cd_nom 149340)
+- Phalaris ovata Moench, 1794 (cd_nom 113014)

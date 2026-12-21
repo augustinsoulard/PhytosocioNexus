@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurea sempervirens L., 1753 (cd_nom 89703)
+- Centaurea sordida Salisb., 1796 (cd_nom 89712)
+- Cheirolophus lanceolatus Cass., 1828 (cd_nom 90654)
+- Cyanus hastatus Moench, 1794 (cd_nom 93670)
+- Ptosimopappus sempervirens (L.) Boiss., 1845 (cd_nom 116336)
+- Sagmen sempervirens (L.) Hill, 1762 (cd_nom 119866)

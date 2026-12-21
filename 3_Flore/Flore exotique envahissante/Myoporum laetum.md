@@ -33,3 +33,7 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Myoporum insulare auct. non R.Br., 1810 (cd_nom 108978)
+- Myoporum tenuifolium auct. non G.Forst., 1786 (cd_nom 1077981)

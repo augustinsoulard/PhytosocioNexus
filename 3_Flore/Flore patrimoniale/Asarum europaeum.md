@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asarum caucasicum (Duch.) N.Busch, 1909 (cd_nom 618823)
+- Asarum europaeum subsp. caucasicum (Duch.) Soó, 1966 (cd_nom 131751)
+- Asarum europaeum subsp. europaeum L., 1753 (cd_nom 131752)
+- Asarum europaeum var. caucasicum Duch., 1864 (cd_nom 143928)
+- Asarum europaeum var. intermedium C.A. Mey., 1831 (cd_nom 162335)
+- Asarum europaeum var. intermedium C.A.Mey. ex Domin, 1911 (cd_nom 1024346)
+- Asarum intermedium (C.A.Mey. ex Domin.) Grossh., 1930 (cd_nom 84232)
+- Asarum lucidum Salisb., 1796 (cd_nom 84233)
+- Asarum officinale Moench, 1794 (cd_nom 84234)
+- Asarum renifolium Stokes, 1812 (cd_nom 84235)
+- Asarum rotundifolium St.-Lag., 1889 (cd_nom 84236)

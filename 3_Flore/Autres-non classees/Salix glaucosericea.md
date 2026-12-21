@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Salix bourdinii Gand., 1881 (cd_nom 119966)
+- Salix brigantiaca Gand., 1881 (cd_nom 119969)
+- Salix glauca auct. non L., 1753 (cd_nom 120046)
+- Salix pugetii Gand., 1881 (cd_nom 120186)
+- Salix sericea Chaix, 1785 (cd_nom 120216)
+- Salix sericea Vill., 1789 (cd_nom 120217)

@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Orobus atropurpureus Desf., 1798 (cd_nom 111721)
+- Orobus siculus Raf., 1810 (cd_nom 111753)

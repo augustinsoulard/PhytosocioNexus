@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys bertolonii subsp. catalaunica (O.Danesch & E.Danesch) R.Soca, 2001 (cd_nom 159481)
+- Ophrys bertolonii subsp. magniflora (Melki & Geniez) R.Soca, 2001 (cd_nom 159483)
+- Ophrys bertolonii var. catalaunica (O.Danesch & E.Danesch) D.Tyteca & B.Tyteca, 1984 (cd_nom 621357)
+- Ophrys bertoloniiformis subsp. catalaunica H.Baumann & Künkele, 1986 (cd_nom 154945)
+- Ophrys magniflora Melki & Geniez, 1992 (cd_nom 110426)
+- Ophrys x pseudobertolonii subsp. catalaunica (O.Danesch & E.Danesch) H.Baumann & Künkele, 1986 (cd_nom 138322)

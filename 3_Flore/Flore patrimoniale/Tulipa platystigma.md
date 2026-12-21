@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tulipa didieri subsp. platystigma (Jord.) Nyman, 1882 (cd_nom 141996)
+- Tulipa praecox var. platystigma (Jord.) R.C.V.Douin, 1929 (cd_nom 152288)

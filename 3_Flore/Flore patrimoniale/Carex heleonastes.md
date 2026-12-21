@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex carltoniana Dewey, 1835 (cd_nom 88413)
+- Carex marina Dewey, 1836 (cd_nom 88661)
+- Vignea heleonastes (Ehrh. ex L.f.) Rchb., 1830 (cd_nom 129386)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Peucedanum officinale subsp. paniculatum (Loisel.) Frey, 1989 (cd_nom 138668)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Fragaria collina subsp. hagenbachiana (Láng ex W.D.J.Koch) Nyman, 1878 (cd_nom 134697)
+- Fragaria vesca var. hagenbachiana (Láng ex W.D.J.Koch) Cariot & St.-Lag., 1889 (cd_nom 147137)
+- Fragaria x praestabilis Beck, 1892 (cd_nom 98877)

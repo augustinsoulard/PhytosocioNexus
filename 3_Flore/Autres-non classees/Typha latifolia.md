@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Massula latifolia (L.) Dulac, 1867 (cd_nom 107432)
+- Typha ambigua Rohrb., 1869 (cd_nom 128059)
+- Typha bethulona Costa, 1864 (cd_nom 128063)
+- Typha caspica Pobed., 1949 (cd_nom 128065)
+- Typha elongata Pauquy, 1831 (cd_nom 128068)
+- Typha intermedia Schur, 1851 (cd_nom 128073)
+- Typha media Bubani, 1902 (cd_nom 128083)
+- Typha media DC., 1827 (cd_nom 789153)
+- Typha palustris Bubani, 1902 (cd_nom 128089)
+- Typha pendula Fisch. ex Sond., 1851 (cd_nom 128090)
+- Typha spathulaefolia Kronf., 1887 (cd_nom 128092)

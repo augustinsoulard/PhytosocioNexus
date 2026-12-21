@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Verbena scaberrima Cham., 1832 (cd_nom 128760)
+- Verbena venosa Gillies & Hook., 1830 (cd_nom 128765)

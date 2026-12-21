@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Ligusticum austriacum L., 1753 (cd_nom 105912)
+- Ligusticum gmelinii Vill., 1779 (cd_nom 105932)
+- Physospermum gussonei Lag., 1821 (cd_nom 113347)
+- Pleurospermum grandiflorum Wender., 1846 (cd_nom 114064)
+- Selinum pleurospermum E.H.L.Krause, 1904 (cd_nom 122383)
+- Thysselinum grandiflorum Moench, 1794 (cd_nom 126612)

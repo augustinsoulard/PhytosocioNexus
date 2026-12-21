@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cotoneaster applanatus Duthie, 1906 (cd_nom 92637)
+- Cotoneaster dielsianus var. dielsianus E.Pritz. ex Diels, 1900 (cd_nom 993870)
+- Cotoneaster dielsianus var. elegans Rehder & E.H.Wilson, 1912 (cd_nom 145718)
+- Cotoneaster elegans (Rehder & E.H.Wilson) Flinck & B.Hylmö, 1962 (cd_nom 92655)
+- Cotoneaster splendens Flinck & B.Hylmö, 1964 (cd_nom 92706)
+- Cotoneaster vilmorinianus G.Klotz, 1972 (cd_nom 993859)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Epipactis x liestalensis A.Camus, 1929 (cd_nom 96429)

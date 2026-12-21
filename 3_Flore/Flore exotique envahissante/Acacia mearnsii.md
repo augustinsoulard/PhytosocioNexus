@@ -48,3 +48,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Acacia decurrens auct. non (J.C.Wendl.) Willd., 1805 (cd_nom 922762)
+- Acacia mollissima auct. non Willd., 1809 (cd_nom 79702)

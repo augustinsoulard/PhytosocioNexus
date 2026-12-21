@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Festuca cernua Schult., 1814 (cd_nom 98138)
+- Festuca pulchella Schrad., 1806 (cd_nom 98475)
+- Festuca rhomboidea Kit., 1864 (cd_nom 98500)
+- Schedonorus pulchellus (Schrad.) P.Beauv., 1812 (cd_nom 121480)

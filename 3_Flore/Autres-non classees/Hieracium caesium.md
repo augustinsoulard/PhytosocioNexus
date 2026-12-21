@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium murorum subsp. caesium (Fr.) Bonnier, 1924 (cd_nom 135959)
+- Hieracium vulgatum var. caesium Fr., 1819 (cd_nom 147691)

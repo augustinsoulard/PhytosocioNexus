@@ -31,3 +31,10 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Bromus erectus subsp. longiflorus (Willd. ex Spreng.) Arcang., 1882 (cd_nom 132250)
+- Bromus erectus var. longiflorus (Willd. ex Spreng.) Ces., Pass. & Gibelli, 1867 (cd_nom 144507)
+- Bromus erectus var. longiflorus (Willd. ex Spreng.) Parl., 1850 (cd_nom 144508)
+- Bromus erectus var. macrostachys Godr., 1856 (cd_nom 144509)
+- Bromus longiflorus Willd. ex Spreng., 1815 (cd_nom 86661)

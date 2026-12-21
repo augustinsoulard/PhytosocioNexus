@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Alchemilla alpina subsp. alpina L., 1753 (cd_nom 131050)
+- Alchemilla brachyclada Buser, 1906 (cd_nom 81048)
+- Alchemilla viridicans Rothm., 1934 (cd_nom 81191)

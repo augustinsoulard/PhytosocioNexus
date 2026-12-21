@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Gagea burnatii A.Terracc., 1904 (cd_nom 99168)
+- Gagea escarelii Arènes & Bouchard, 1952 (cd_nom 99174)
+- Gagea lutea subsp. burnatii (A.Terracc.) Laínz (cd_nom 134800)
+- Gagea pusilla subsp. burnatii (A.Terracc.) Guin., 1978 (cd_nom 154937)

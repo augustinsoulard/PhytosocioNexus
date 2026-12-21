@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Hydrocotyle peltata Salisb., 1796 (cd_nom 103136)
+- Hydrocotyle pleiantha Ces., 1837 (cd_nom 103137)
+- Hydrocotyle vulgaris subsp. pleiantha (Ces.) Nyman, 1879 (cd_nom 136709)
+- Hydrocotyle vulgaris subsp. pleiantha (Ces.) Arcang., 1882 (cd_nom 616627)

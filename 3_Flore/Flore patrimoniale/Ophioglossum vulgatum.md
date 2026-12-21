@@ -39,3 +39,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Ophioglossum ovatum Salisb., 1796 (cd_nom 110309)
+- Ophioglossum spicatum Stokes, 1812 (cd_nom 110312)

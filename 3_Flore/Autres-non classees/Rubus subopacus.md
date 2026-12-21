@@ -21,3 +21,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus nitidus var. subopacus Sudre ex Bouvet (cd_nom 719365)

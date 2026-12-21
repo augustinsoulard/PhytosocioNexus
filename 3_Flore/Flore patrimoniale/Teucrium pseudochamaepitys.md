@@ -39,3 +39,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaedrys nissoliana (L.) Raf., 1837 (cd_nom 90431)
+- Teucrium mauritanum L., 1753 (cd_nom 1031941)
+- Teucrium nissolianum L., 1753 (cd_nom 126011)
+- Teucrium pseudochamaepitys var. nissolianum (L.) Nyman, 1881 (cd_nom 1031940)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Geranium aconitifolium L'Hér., 1792 (cd_nom 100012)
+- Geranium alpestre Chaix, 1785 (cd_nom 100017)
+- Geranium striatum sensu Clairv., 1811 (cd_nom 100156)
+- Geranium sylvaticum subsp. rivulare (Vill.) Rouy, 1897 (cd_nom 135073)

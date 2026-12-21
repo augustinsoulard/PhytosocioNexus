@@ -15,3 +15,8 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Jungermannia trilobata L., 1753 (cd_nom 787375)
+- Mastigobryum trilobatum (L.) Nees (cd_nom 770479)
+- Pleuroschisma trilobatum (L.) Dumort., 1831 (cd_nom 787707)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Achyrophorus robertia Sch.Bip., 1845 (cd_nom 79986)
+- Hypochaeris taraxacoides (Loisel.) O.Hoffm., 1893 (cd_nom 103381)
+- Robertia taraxacoides (Loisel.) DC., 1815 (cd_nom 117834)
+- Serriola taraxacoides Loisel., 1807 (cd_nom 619746)

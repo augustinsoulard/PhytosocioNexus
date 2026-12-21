@@ -50,3 +50,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus clusii Pollini, 1816 (cd_nom 84821)
+- Hedysarum collinum Salisb., 1796 (cd_nom 100831)
+- Hedysarum onobrychis L., 1753 (cd_nom 100845)
+- Onobrychis decumbens Wallr., 1840 (cd_nom 110116)
+- Onobrychis glabra Desv., 1814 (cd_nom 110120)
+- Onobrychis pallens Láng, 1822 (cd_nom 110125)
+- Onobrychis sativa Lam., 1779 (cd_nom 110128)
+- Onobrychis spicata Moench, 1794 (cd_nom 110133)
+- Onobrychis viciifolia subsp. sativa Thell., 1912 (cd_nom 138175)
+- Onobrychis viciifolia subsp. sativa P.Fourn., 1936 (cd_nom 138176)
+- Onobrychis viciifolia subsp. viciifolia Scop., 1772 (cd_nom 612523)
+- Onobrychis vulgaris Gueldenst., 1791 (cd_nom 110141)

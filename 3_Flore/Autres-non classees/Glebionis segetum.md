@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Chamaemelum segetum (L.) E.H.L.Krause, 1905 (cd_nom 90475)
+- Chrysanthemum laciniatum Gilib., 1782 (cd_nom 91051)
+- Chrysanthemum segetale Salisb., 1796 (cd_nom 91072)
+- Chrysanthemum segetum L., 1753 (cd_nom 91073)
+- Chrysanthemum segetum var. integrifolium Beaufils ex N.H.F.Desp., 1838 (cd_nom 145528)
+- Matricaria segetum (L.) Schrank, 1789 (cd_nom 107476)
+- Pyrethrum segetum (L.) Moench, 1794 (cd_nom 116517)
+- Xanthophtalmum segetum (L.) Sch.Bip., 1844 (cd_nom 130496)

@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lupinus eximius Burtt Davy, 1895 (cd_nom 106771)
+- Lupinus propinquus Greene, 1893 (cd_nom 106791)

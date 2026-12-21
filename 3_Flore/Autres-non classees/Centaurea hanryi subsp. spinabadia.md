@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Centaurea bubanii Timb.-Lagr., 1879 (cd_nom 89538)
+- Centaurea coerulescens auct. non Willd., 1803 (cd_nom 89556)
+- Centaurea hanryi subsp. isernii (Willk.) Smythies, 1986 (cd_nom 719225)
+- Centaurea isernii Willk., 1865 (cd_nom 961089)
+- Centaurea paniculata subsp. coerulescens sensu P.Fourn., 1940 (cd_nom 132959)
+- Centaurea paniculata subsp. coerulescens sensu Rouy, 1905 (cd_nom 132960)
+- Centaurea paniculata subsp. coerulescens sensu Rouy, 1904 (cd_nom 132961)
+- Centaurea spinabadia Bubani ex Timb.-Lagr., 1879 (cd_nom 89714)

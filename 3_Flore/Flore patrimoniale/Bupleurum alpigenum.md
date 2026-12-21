@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Bupleurum brassicaefolium Arv.-Touv., 1873 (cd_nom 792121)
+- Bupleurum brassicifolium Arv.-Touv., 1873 (cd_nom 87030)
+- Bupleurum falcatum subsp. alpigenum (Jord. & Fourr.) Nyman, 1879 (cd_nom 132336)
+- Bupleurum falcatum var. alpigenum (Jord. & Fourr.) Rouy & E.G.Camus, 1901 (cd_nom 144835)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Leucojum longifolium (J.Gay ex M.Roem.) Gren., 1855 (cd_nom 105835)
+- Leucojum trichophyllum Salis (cd_nom 105839)

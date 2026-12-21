@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Eremocallis glomerata Gray, 1821 (cd_nom 96651)
+- Erica botuliformis Salisb., 1802 (cd_nom 96662)
+- Erica glomerata Salisb., 1796 (cd_nom 96676)
+- Erica tetralix var. anandra Coss. & Germ., 1861 (cd_nom 146463)
+- Erica tetralix var. parviflora Chevall., 1827 (cd_nom 146464)
+- Ericodes tetralix (L.) Kuntze, 1891 (cd_nom 96726)
+- Tetralix septentrionalis E.Mayer, 1839 (cd_nom 125960)

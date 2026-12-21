@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anchusa arvensis subsp. orientalis (L.) Nordh., 1940 (cd_nom 131343)
+- Anchusa orientalis (L.) Rchb.f., 1858 (cd_nom 82392)
+- Anchusa ovata Lehm., 1818 (cd_nom 82394)
+- Lycopsis arvensis subsp. orientalis (L.) Kusn., 1911 (cd_nom 137540)
+- Lycopsis micrantha Ledeb., 1820 (cd_nom 107031)
+- Lycopsis taurica Steven, 1857 (cd_nom 107035)

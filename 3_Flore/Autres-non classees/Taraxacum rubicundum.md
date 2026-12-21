@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Taraxacum epirense Soest, 1966 (cd_nom 125584)
+- Taraxacum epirense f. badioroseum Soest (cd_nom 811145)
+- Taraxacum erythrospermum subsp. rubicundum Dahlst., 1905 (cd_nom 141518)

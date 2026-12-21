@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Adonanthe pyrenaica (DC.) Spach, 1838 (cd_nom 80207)
+- Adonis distortoides (Bonnier) A.W.Hill, 1938 (cd_nom 161332)
+- Adonis pyrenaica proles alpina Rouy & Foucaud, 1895 (cd_nom 152652)
+- Adonis pyrenaica var. alpina (Rouy & Foucaud) P.Fourn., 1936 (cd_nom 142597)
+- Adonis pyrenaica var. distortoides Bonnier, 1912 (cd_nom 161210)
+- Chrysocyathus pyrenaicus (DC.) Chrtek & Slavíková, 1978 (cd_nom 91111)
+- Cosmarium pyrenaicum (DC.) Dulac, 1867 (cd_nom 92622)

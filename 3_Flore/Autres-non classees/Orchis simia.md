@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orchis militaris subsp. simia (Lam.) Bonnier & Layens, 1894 (cd_nom 138401)

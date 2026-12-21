@@ -19,3 +19,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Directive Habitats** : CDH2
 * **Protection** : nationale
+
+## Synonymes
+- Orthotrichum rogeri var. rogeri Brid. (cd_nom 788338)

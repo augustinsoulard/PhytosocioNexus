@@ -36,3 +36,23 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Dryopteris affinis subsp. affinis (Lowe) Fraser-Jenk., 1979 (cd_nom 133968)
+- Dryopteris affinis subsp. cluthensis A.R.Church, 2019 (cd_nom 1038780)
+- Dryopteris affinis subsp. paleaceolobata (T.Moore) Fraser-Jenk., 2007 (cd_nom 1044055)
+- Dryopteris affinis subsp. punctata Fraser-Jenk., 2007 (cd_nom 1038814)
+- Dryopteris affinis var. affinis (Lowe) Fraser-Jenk., 1979 (cd_nom 718684)
+- Dryopteris affinis var. azorica Fraser-Jenk., 1980 (cd_nom 1038775)
+- Dryopteris affinis var. disjuncta (Fomin) Fraser-Jenk., 1980 (cd_nom 718685)
+- Dryopteris affinis var. paleaceolobata (T. Moore) Fraser-Jenk., 1996 (cd_nom 1044057)
+- Dryopteris affinis var. paleaceolobata (T.Moore) Fraser-Jenk., 2021 (cd_nom 1047047)
+- Dryopteris affinis var. punctata Oberh. & Tavel ex Fraser-Jenk., 1980 (cd_nom 1038840)
+- Dryopteris affinis var. splendens (Ehrler ex Bech.) Fraser-Jenk., 1980 (cd_nom 1038826)
+- Dryopteris borreri subsp. resendeana (Res.-Pinto) Malag., 1978 (cd_nom 133976)
+- Dryopteris borreri subvar. splendens Ehrler ex Bech., 1950 (cd_nom 1038835)
+- Dryopteris paleacea f. disjuncta Fomin, 1911 (cd_nom 719395)
+- Dryopteris pseudomas (Woll.) Holub & Pouzar, 1967 (cd_nom 95587)
+- Dryopteris resendeana Res.-Pinto, 1969 (cd_nom 95590)
+- Lastrea filix-mas var. paleaceolobata T.Moore, 1857 (cd_nom 1044056)
+- Lastrea pseudomas Woll., 1855 (cd_nom 105133)

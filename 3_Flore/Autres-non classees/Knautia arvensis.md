@@ -36,3 +36,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anisodens arvensis (L.) Dulac, 1867 (cd_nom 82759)
+- Knautia arvensis subsp. arvensis (L.) Coult., 1828 (cd_nom 137000)
+- Knautia arvensis subsp. polymorpha (F.W.Schmidt) O.Schwarz, 1949 (cd_nom 137006)
+- Knautia arvensis subsp. pratensis Rouy, 1903 (cd_nom 137007)
+- Knautia arvensis var. arvensis (L.) Coult., 1828 (cd_nom 613537)
+- Knautia cousturieri Sennen, 1927 (cd_nom 983963)
+- Knautia indivisa Boreau, 1857 (cd_nom 104536)
+- Knautia ligerina Tourlet, 1903 (cd_nom 104542)
+- Knautia pannonica Heuff., 1856 (cd_nom 104547)
+- Knautia subscaposa auct. non Boiss. & Reut., 1852, sensu P.Fourn., 1939 (cd_nom 104555)
+- Scabiosa arvensis L., 1753 (cd_nom 121314)
+- Scabiosa hirsuta Lapeyr., 1813 (cd_nom 121353)
+- Scabiosa montana Mill., 1768 (cd_nom 121377)
+- Scabiosa polymorpha F.W.Schmidt, 1794 (cd_nom 121387)
+- Succisa sylvatica Walther, 1802 (cd_nom 125306)
+- Trichera arvensis (L.) Schrad., 1818 (cd_nom 127133)

@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Allostelites maximus auct. non Börner, 1912 (cd_nom 81559)
+- Equisetum hippuris Bubani, 1902 (cd_nom 96522)
+- Equisetum majus Garsault ex Schinz & Thell., 1909 (cd_nom 96527)
+- Equisetum majus Garsault, 1767 (cd_nom 1045485)
+- Equisetum maximum auct. non Lam., 1779 (cd_nom 619337)

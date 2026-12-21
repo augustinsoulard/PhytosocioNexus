@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Euphrasia glutinosa M.Bieb., 1808 (cd_nom 620001)
+- Macrosyringion glutinosum (M.Bieb.) Rothm., 1943 (cd_nom 107132)
+- Odontites ixodes Boiss., 1846 (cd_nom 109832)

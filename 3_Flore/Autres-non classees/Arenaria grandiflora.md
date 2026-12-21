@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine grandiflora (L.) Crantz, 1766 (cd_nom 81741)
+- Cernohorskya grandiflora (L.) Á.Löve & D.Löve, 1974 (cd_nom 90266)

@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alectorolophus burnatii (Chabert) Sterneck, 1901 (cd_nom 81209)
+- Alectorolophus grandiflorus var. burnatii (Chabert) Rouy, 1909 (cd_nom 143222)
+- Rhinanthus major var. burnatii Chabert, 1899 (cd_nom 150576)

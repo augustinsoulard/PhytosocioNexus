@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella alpestris Waldst. & Kit., 1807 (cd_nom 971195)
+- Biscutella alpicola Jord., 1864 (cd_nom 161840)
+- Biscutella laevigata proles oreites (Jord.) Rouy & Foucaud, 1895 (cd_nom 152839)
+- Biscutella laevigata subsp. longifolia (Vill.) Rouy & Foucaud, 1895 (cd_nom 132156)
+- Biscutella longifolia Vill., 1779 (cd_nom 86050)
+- Biscutella oreites Jord., 1864 (cd_nom 162075)
+- Biscutella saxatilis var. leiocarpa Rouy & Foucaud, 1895 (cd_nom 144292)

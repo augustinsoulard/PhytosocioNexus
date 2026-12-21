@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga fagonii Bubani, 1899 (cd_nom 121050)
+- Saxifraga groenlandica Gren. & Godr., 1848 (cd_nom 620624)
+- Saxifraga melaena Boiss., 1856 (cd_nom 121111)
+- Saxifraga pubescens subsp. iratiana (F.W.Schultz) Engl. & Irmsch., 1916 (cd_nom 140679)

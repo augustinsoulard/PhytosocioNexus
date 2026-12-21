@@ -30,7 +30,7 @@ sources:
 - **Port** : plante grimpante, peu velue, géophyte vivace à tubercule.
 - **Confusions possibles** : en France, il n'y a pas de risque de confusion avec d'autres espèces.
 
-**Milieux** : ****
+**Milieux** : 
 
 **Type de reproduction / propagation** : Plante rarement fertile dans les zones où elle a été introduite, l'Anrédère à feuilles en cœur se reproduit principalement de manière végétative par ses nombreux tubercules (aériens et souterrains), ainsi que par ses rhizomes et fragments de tiges. Les tubercules peuvent notamment être dispersés par barochorie, par l'eau et par les activités humaines. Les tubercules aériens peuvent survivre plusieurs années dans la canopée après que les tiges aient été coupées, et sont capables de donner de nouvelles plantes. Cette espèce est pollinisée par les insectes.
 
@@ -40,9 +40,9 @@ Bien que son nom commun fasse référence à Madère, l'Anrédère à feuilles e
 **Phénologie** :
 - **Floraison** : J F M A M J J A **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'Anrédère à feuilles en cœur peut envahir des forêts, bords de cours d'eau, fruticées, zones côtières et lieux anthropisés. Elle présente des capacités de croissance végétative importantes, lui permettant de recouvrir la végétation autochtone très rapidement et de coloniser de vastes surfaces. Elle étouffe, bloque l’accès à la lumière et limite la germination des espèces indigènes. Dans les zones tropicales, son poids important peut provoquer la chute des arbres sur lesquels elle grimpe.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'Anrédère à feuilles en cœur peut envahir les cultures de café. Elle peut être toxique pour le bétail.
-**Aspects positifs** : **D'après la bibliographie : **L'Anrédère à feuilles en cœur est utilisée comme plante ornementale, médicinale et alimentaire. En Australie, certains animaux indigènes la consomment.
+**Impacts écologiques** : **D'après la bibliographie:** L'Anrédère à feuilles en cœur peut envahir des forêts, bords de cours d'eau, fruticées, zones côtières et lieux anthropisés. Elle présente des capacités de croissance végétative importantes, lui permettant de recouvrir la végétation autochtone très rapidement et de coloniser de vastes surfaces. Elle étouffe, bloque l’accès à la lumière et limite la germination des espèces indigènes. Dans les zones tropicales, son poids important peut provoquer la chute des arbres sur lesquels elle grimpe.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'Anrédère à feuilles en cœur peut envahir les cultures de café. Elle peut être toxique pour le bétail.
+**Aspects positifs** : **D'après la bibliographie:** L'Anrédère à feuilles en cœur est utilisée comme plante ornementale, médicinale et alimentaire. En Australie, certains animaux indigènes la consomment.
 
 **Gestion** :
 - **Prévention** : **Ne pas planter** l'anrédère à feuilles en cœur, **ne pas la rejeter** dans la nature. Des recherches concernant la **détection** par drônes de cette espèce sont menées en Afrique du Sud.
@@ -66,8 +66,9 @@ Bien que son nom commun fasse référence à Madère, l'Anrédère à feuilles e
 - **Starr F., Starr K., Loope L. 2003.** *Anredera cordifolia*. Haleakala field station United States, Geological Survey Biological Resources Division: 1-6. **Vivian-Smith G., Lawson B.E., Turnbull I., Downey P.O. 2007.** The biology of Australian weeds. 46. *Anredera cordifolia* (Ten.) Steenis. *Plant Protection Quarterly*, 22: 2-10.
 - **Webb H.J., Harrington K.C. 2005.** Control strategies for Madeira vine (*Anredera cordifolia*). *New Zealand plant protection*, 58: 169-173. **Zhang X., Wei H., Zhao Z., Liu J., Zhang Q., Zhang X., Gu W. 2020.** The global potential distribution of invasive plants: *Anredera cordifolia* under climate change and human activity based on random forest models. *Sustainability*, 12: 1491.
 
-**Citation recommandée** : **CBNMed, 2023**. Anredera cordifolia [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : [https://invmed.fr](http://www.invmed.fr)* *Auteurs CBNMed : MLB, MF* *Rédaction : 2023*
-**Auteurs CBNMed** : MLB, MF* *Rédaction : 2023*
+**Citation recommandée** : **CBNMed, 2023**. *Anredera cordifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : [https://invmed.fr](http://www.invmed.fr)
+**Auteurs CBNMed** : MLB, MF
+**Rédaction** : 2023
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=446987)
 
@@ -76,3 +77,8 @@ Bien que son nom commun fasse référence à Madère, l'Anrédère à feuilles e
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Boussingaultia baselloides auct. non Kunth, 1825, sensu P.Fourn., 1936 (cd_nom 86217)
+- Boussingaultia cordifolia Ten., 1853 (cd_nom 86218)
+- Boussingaultia gracilis Miers, 1864 (cd_nom 86219)

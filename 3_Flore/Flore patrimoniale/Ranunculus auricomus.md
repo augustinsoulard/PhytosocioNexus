@@ -17,3 +17,6 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Statut ZNIEFF PACA** : D
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
+
+## Synonymes
+- Ranunculus variifolius Salisb., 1796 (cd_nom 117266)

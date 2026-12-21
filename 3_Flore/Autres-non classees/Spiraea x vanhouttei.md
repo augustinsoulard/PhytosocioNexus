@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Spiraea aquilegiifolia var. vanhouttei Briot, 1866 (cd_nom 154580)
+- Spiraea x vanhouttei Zabel, 1884 (cd_nom 124698)

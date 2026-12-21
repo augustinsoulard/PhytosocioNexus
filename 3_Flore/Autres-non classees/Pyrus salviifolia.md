@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Pyrus amygdaliformis subsp. salviifolia (DC.) Bonnier & Layens, 1894 (cd_nom 139532)
+- Pyrus communis subsp. salviifolia (DC.) Gams (cd_nom 139546)
+- Pyrus nivalis var. salviifolia (DC.) Rouy & E.G.Camus, 1901 (cd_nom 150383)

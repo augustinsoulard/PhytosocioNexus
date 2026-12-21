@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cylichnanthus ciliatus Dulac, 1867 (cd_nom 93743)
+- Dianthus asper Willd., 1809 (cd_nom 159630)
+- Silene seguieri (Vill.) E.H.L.Krause, 1901 (cd_nom 123634)

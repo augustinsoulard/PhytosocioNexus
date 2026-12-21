@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à Holoschoenus vulgaris Molin. & Tallon 1950 nom. inval. (art. 3b) ; Holoschoenetum sensu Molin. p.p.
 
 
 **Description :** Végétation herbacée vivace dense au recouvrement total, haute de 1.5-2 m, d'extension variable, dominée par de grandes herbes (Scirpoides holoschoenus, Dorycnium rectum, Eupatorium cannabinum).
@@ -24,3 +23,7 @@ Chorologie BdR (13) : Crau humide, marais des Baux-de-Provence, marais annexes d
 Précision dynamique : Évolution possible vers une végétation arborescente du Populion albae.
 
 En France méditerranéenne continentale, une certaine ambiguïté autour des « Holoschoenetum » a longtemps semé la confusion. Les relevés de l'"Holoschoenetum" de Molinier (1948) et Molinier & Tallon (1950) relèvent bien de la présente alliance. Cette végétation est bien différente, malgré la dominance de quelques espèces communes, de celle relevant du Cirsio monspessulani - Holoschoenetum vulgaris Braun-Blanq. ex Tchou 1948 (= association à Holoschoenus vulgaris et Cirsium monspessulanum de Nègre (1950)) des environs de la Sainte-Victoire.
+
+## Synonymes
+- ass. à Holoschoenus vulgaris Molin. & Tallon 1950 nom. inval. (art. 3b)
+- Holoschoenetum sensu Molin. p.p

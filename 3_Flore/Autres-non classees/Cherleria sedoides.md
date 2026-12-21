@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine canaliculata Dulac, 1867 (cd_nom 81711)
+- Alsine cherleri Gren., 1847 (cd_nom 81714)
+- Alsine cherleria Fenzl, 1833 (cd_nom 81715)
+- Alsine cherleria Fenzl, 1840 (cd_nom 81716)
+- Alsine sedoides (L.) Kitt., 1844 (cd_nom 81782)
+- Arenaria cherleria Ardoino, 1867 (cd_nom 83560)
+- Arenaria sedoides (L.) Druce, 1927 (cd_nom 1000327)
+- Cherleria caespitosa Lam., 1779 (cd_nom 90861)
+- Cherleria sediforme Cariot & St.-Lag., 1889 (cd_nom 90862)
+- Cherleria sediforme var. corollata Cariot & St.-Lag., 1889 (cd_nom 145498)
+- Minuartia sedoides (L.) Hiern, 1899 (cd_nom 108616)

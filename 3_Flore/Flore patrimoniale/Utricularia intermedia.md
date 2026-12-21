@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Lentibularia intermedia (Hayne) Nieuwl. & Lunell, 1917 (cd_nom 771725)
+- Utricularia grafiana W.D.J.Koch, 1847 (cd_nom 128310)
+- Utricularia media Schumach., 1801 (cd_nom 1012276)

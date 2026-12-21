@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus thyrsiflorus subsp. phyllostachys (P.J.Müll.) Asch. & Graebn., 1902 (cd_nom 140296)
+- Rubus thyrsoideus subsp. phyllostachys (P.J.Müll.) H.Marcailhou & A.Marcailhou, 1902 (cd_nom 140300)

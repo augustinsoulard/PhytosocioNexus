@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Helosciadietum nodiflori Braun-Blanq. 1931
 
 **Description :** Végétation herbacée vivace basse, au recouvrement généralement fort, dominée par [[Helosciadium nodiflorum]], [[Berula erecta]] accompagnés de [[Nasturtium officinale]].
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Crau humide.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Helosciadetum%20nodiflori.png)
+
+## Synonymes
+- Helosciadietum nodiflori Braun-Blanq. 1931

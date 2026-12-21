@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Nephromedia radiata (L.) Kostel., 1844 (cd_nom 109572)
+- Trigonella radiata (L.) Boiss., 1872 (cd_nom 127575)

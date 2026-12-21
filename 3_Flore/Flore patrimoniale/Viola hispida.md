@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Mnemion hirsutum Spach, 1836 (cd_nom 108660)
+- Viola hispida subsp. rothomagensis (Thuill.) P.Fourn., 1928 (cd_nom 142344)
+- Viola rothomagensis Desf., 1804 (cd_nom 129672)
+- Viola rothomagensis Thuill., 1799 (cd_nom 1078607)
+- Viola tricolor subsp. rothomagensis sensu Rouy & Foucaud, 1896 (cd_nom 142428)
+- Viola tricolor subsp. rothomagensis Bonnier (cd_nom 161596)

@@ -51,3 +51,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lapsana cappadocica Bornm., 1944 (cd_nom 105016)
+- Lapsana communis subsp. ramosissima Rech.f., 1943 (cd_nom 137098)
+- Lapsana glandulosa Freyn & Sint., 1892 (cd_nom 105020)
+- Lapsana intermedia M.Bieb., 1808 (cd_nom 105022)
+- Lapsana peduncularis Boiss., 1875 (cd_nom 105025)
+- Lapsana ramosissima Boiss. & Heldr., 1849 (cd_nom 105029)

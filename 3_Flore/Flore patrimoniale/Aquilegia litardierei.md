@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Aquilegia bernardi var. minor Litard., 1909 (cd_nom 143690)

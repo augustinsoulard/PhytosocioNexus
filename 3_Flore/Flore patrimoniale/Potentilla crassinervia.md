@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Potentilla crassinervia var. glabriuscula Salis, 1847 (cd_nom 150097)
+- Potentilla crassinervia var. glauca Mutel, 1834 (cd_nom 150098)
+- Potentilla crassinervia var. viscosa Rouy & E.G.Camus, 1900 (cd_nom 150099)

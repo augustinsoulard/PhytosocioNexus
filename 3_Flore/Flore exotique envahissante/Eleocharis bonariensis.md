@@ -50,3 +50,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Chaetocyperus bonariensis (Nees) Nees, 1834 (cd_nom 90384)
+- Eleocharis amphibia Durieu, 1858 (cd_nom 95890)
+- Eleocharis oxyneura Durieu, 1855 (cd_nom 95920)
+- Scirpus amphibius Bonnier & Layens, 1894 (cd_nom 121681)
+- Scirpus bonariensis (Nees) Kuntze, 1891 (cd_nom 121692)
+- Scirpus striatulus (Desv.) H.J.Coste, 1906 (cd_nom 121789)

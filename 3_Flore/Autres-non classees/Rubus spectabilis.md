@@ -22,3 +22,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Parmena spectabilis (Pursh) Greene, 1906 (cd_nom 112423)
+- Rubus franciscanus Rydb., 1913 (cd_nom 811105)
+- Rubus spectabilis var. franciscanus (Rydb.) J.T.Howell, 1948 (cd_nom 811135)
+- Rubus stenopetalus Cham., 1822 (cd_nom 119347)

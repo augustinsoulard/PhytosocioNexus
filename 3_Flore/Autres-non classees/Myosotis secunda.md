@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Myosotis cespitosa subsp. repens (G.Don ex Hook.) P.Fourn., 1928 (cd_nom 137905)
+- Myosotis dumortieri Thielens, 1868 (cd_nom 109022)
+- Myosotis palustris proles prostrata Rouy, 1908 (cd_nom 153508)
+- Myosotis palustris subsp. repens (G.Don ex Hook.) Nyman, 1881 (cd_nom 137925)
+- Myosotis palustris var. dumortieri (Thielens) Rouy, 1908 (cd_nom 148817)
+- Myosotis palustris var. repens G.Don ex Hook., 1821 (cd_nom 1027028)
+- Myosotis repens (G. Don ex Hook.) G. Don, 1837 (cd_nom 109085)
+- Myosotis repens (G. Don ex Hook.) Hook., 1834 (cd_nom 1027029)
+- Myosotis scorpioides subsp. repens (G.Don ex Hook.) P.Fourn., 1937 (cd_nom 137943)
+- Myosotis secunda subsp. secunda Al.Murray, 1836 (cd_nom 137944)

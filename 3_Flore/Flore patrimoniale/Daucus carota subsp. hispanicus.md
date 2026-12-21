@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Daucus gingidium subsp. gummifer (All.) Onno, 1936 (cd_nom 133753)
+- Daucus gingidium subsp. hispanicus (Gouan) O.Bolòs & Vigo, 1974 (cd_nom 133754)
+- Daucus gummifer All., 1773 (cd_nom 94518)
+- Daucus hispanicus Gouan, 1773 (cd_nom 94520)
+- Daucus hispidus Moench, 1794 (cd_nom 94522)
+- Daucus hispidus sensu Gren. & Godr., 1848 (cd_nom 619250)

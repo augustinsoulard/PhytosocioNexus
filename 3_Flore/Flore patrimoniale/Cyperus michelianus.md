@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cyperus michelianus (L.) Link, 1827 (cd_nom 93973)
+- Cyperus michelianus subsp. michelianus (L.) Delile, 1813 (cd_nom 133612)
+- Dichostylis micheliana (L.) Nees, 1834 (cd_nom 94921)
+- Isolepis micheliana (L.) Roem. & Schult., 1817 (cd_nom 619201)
+- Scirpus michelianus L., 1753 (cd_nom 121750)

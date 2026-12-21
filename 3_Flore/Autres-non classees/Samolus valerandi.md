@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Samolus aquaticus Lam., 1779 (cd_nom 120727)
+- Samolus bracteatus Stokes, 1812 (cd_nom 120728)
+- Samolus caulescens Willd. ex Roem. & Schult., 1819 (cd_nom 120729)
+- Samolus geniculatus Dulac, 1867 (cd_nom 120730)
+- Samolus parviflorus Raf., 1818 (cd_nom 120731)

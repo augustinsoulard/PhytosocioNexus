@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium crocatum subsp. crocatum Fr., 1846 (cd_nom 162528)
+- Hieracium zinserlingianum Üksip, 1959 (cd_nom 102789)

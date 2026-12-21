@@ -21,3 +21,9 @@ auteurs:
 * **Statut ZNIEFF PACA** : D
 * **Indicatrice zone humide** : Oui
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Arundo donax subsp. plinii (Turra) Mateo & Figuerola, 1987 (cd_nom 618822)
+- Arundo pliniana Turra, 1780 (cd_nom 84204)
+- Calamagrostis plinii (Turra) J.F.Gmel., 1791 (cd_nom 87271)
+- Donax plinii (Turra) K.Koch, 1873 (cd_nom 95197)

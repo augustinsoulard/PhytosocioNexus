@@ -31,3 +31,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Ephedra atlantica Andr., 1931 (cd_nom 96099)
+- Ephedra equisetiformis Webb & Berthel., 1847 (cd_nom 96102)
+- Ephedra equisetiformis subsp. nebrodensis (Tineo ex Guss.) Bonnier & Layens, 1894 (cd_nom 134105)
+- Ephedra major subsp. villarsii (Godr. & Gren.) P.Fourn., 1934 (cd_nom 134107)
+- Ephedra nebrodensis Tineo ex Guss., 1844 (cd_nom 96110)
+- Ephedra nebrodensis subsp. nebrodensis Tineo ex Guss., 1844 (cd_nom 937895)
+- Ephedra scoparia Lange, 1861 (cd_nom 96113)
+- Ephedra villarsii Godr. & Gren., 1855 (cd_nom 96114)

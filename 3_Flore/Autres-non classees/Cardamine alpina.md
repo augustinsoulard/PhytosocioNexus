@@ -19,3 +19,8 @@ date_maj: "2026-11-26"
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Arabis bellidioides sensu Lam. (cd_nom 83288)
+- Cardamine bellidifolia All., 1785 (cd_nom 161151)
+- Cardamine bellidifolia subsp. alpina (Willd.) B.M.G.Jones, 1964 (cd_nom 132551)

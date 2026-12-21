@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Acetosa alpina (L.) Moench, 1794 (cd_nom 79829)
+- Lapathum alpinum (L.) Lam., 1779 (cd_nom 104941)
+- Lapathum alpinum sensu Lam., 1779 (cd_nom 104942)
+- Lapathum montanum Bubani, 1897 (cd_nom 104959)
+- Lapathum rotundifolium Friche-Joset & Montandon, 1856 (cd_nom 104967)
+- Rheum rhaponticum auct. non L., 1753, sensu Delarbre, 1800 (cd_nom 117580)
+- Rumex iseriensis Gand., 1875 (cd_nom 119514)
+- Rumex maximus Campd., 1819 (cd_nom 119535)
+- Rumex pseudoalpinus Höfft, 1826 (cd_nom 119565)

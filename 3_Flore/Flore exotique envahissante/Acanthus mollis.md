@@ -39,3 +39,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acanthus latifolius hort., 1867 (cd_nom 79719)
+- Acanthus lusitanicus hort., 1867 (cd_nom 79720)
+- Acanthus mollis subsp. mollis L., 1753 (cd_nom 130696)
+- Acanthus spinosissimus Host, 1831 (cd_nom 79722)
+- Acanthus spinulosus Host, 1831 (cd_nom 79724)

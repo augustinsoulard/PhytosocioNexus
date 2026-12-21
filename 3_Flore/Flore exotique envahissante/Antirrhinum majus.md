@@ -51,3 +51,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum grandiflorum Stokes, 1812 (cd_nom 83044)
+- Antirrhinum majus subsp. majus L., 1753 (cd_nom 131499)
+- Antirrhinum murale Salisb., 1796 (cd_nom 83063)
+- Antirrhinum vulgare Bubani, 1897 (cd_nom 83094)
+- Termontis racemosa Raf., 1840 (cd_nom 125917)

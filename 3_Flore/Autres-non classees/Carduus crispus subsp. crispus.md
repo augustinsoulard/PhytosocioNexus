@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carduus inclinans Stokes, 1796 (cd_nom 88129)

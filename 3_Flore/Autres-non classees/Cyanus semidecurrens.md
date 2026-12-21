@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea carniolica K.Koch, 1848 (cd_nom 89546)
+- Centaurea intermedia Cariot, 1872 (cd_nom 89615)
+- Centaurea montana subsp. semidecurrens (Jord.) O.Bolòs, Masalles & Vigo, 1988 (cd_nom 132941)
+- Centaurea montana var. axillarioides Loret & Barrandon, 1876 (cd_nom 145316)
+- Centaurea montana var. axillarioides Loret, 1865 (cd_nom 145317)
+- Centaurea montana var. incana Neilr., 1846 (cd_nom 145319)
+- Centaurea semidecurrens Jord., 1847 (cd_nom 89701)
+- Centaurea triumfetti subsp. semidecurrens (Jord.) Dostál, 1976 (cd_nom 133018)

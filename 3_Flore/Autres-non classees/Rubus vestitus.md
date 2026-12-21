@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus diversifolius Lindl., 1829 (cd_nom 1006752)
+- Rubus vestitus var. roseiflorus Boulay, 1900 (cd_nom 151006)

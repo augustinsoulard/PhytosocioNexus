@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Ophrys tenthredinifera var. ficalhoana J.A.Guim., 1887 (cd_nom 110387)
+- Ophrys tenthredinifera var. ficalhoana J.A. Guim. ex F.M. Vázquez, 2009 (cd_nom 719362)
+- Ophrys tenthredinifera var. ronda Schltr., 1983 (cd_nom 719363)

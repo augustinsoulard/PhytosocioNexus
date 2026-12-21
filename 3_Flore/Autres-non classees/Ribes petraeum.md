@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Grossularia petraea (Wulfen) Bubani, 1899 (cd_nom 100589)
+- Ribes bullatum Otto & A.Dietr., 1842 (cd_nom 117754)
+- Ribes carpaticum Kit. ex Schult., 1814 (cd_nom 117755)

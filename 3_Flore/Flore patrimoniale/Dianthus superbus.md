@@ -41,3 +41,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Caryophyllus superbus (L.) Moench, 1794 (cd_nom 89288)
+- Cylichnanthus plumarius Dulac, 1867 (cd_nom 93747)
+- Dianthus fimbriatus Lam., 1779 (cd_nom 94737)
+- Dianthus fimbriatus subsp. superbus (L.) Bonnier & Layens, 1894 (cd_nom 133837)
+- Dianthus superbus subsp. autumnalis Oberd., 1979 (cd_nom 133884)
+- Dianthus superbus subsp. silvestris Čelak., 1875 (cd_nom 612460)
+- Diosanthos superbum (L.) Bubani, 1901 (cd_nom 95042)
+- Silene superba (L.) E.H.L.Krause, 1901 (cd_nom 123652)

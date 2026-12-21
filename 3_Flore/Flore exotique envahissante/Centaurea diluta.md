@@ -49,3 +49,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Calcitrapa diluta (Aiton) Holub, 1973 (cd_nom 87394)
+- Calcitrapa subspinosa Moench, 1802 (cd_nom 87412)
+- Centaurea algeriensis Coss. & Durieu, 1852 (cd_nom 89513)
+- Centaurea elongata Schousb., 1800 (cd_nom 89590)

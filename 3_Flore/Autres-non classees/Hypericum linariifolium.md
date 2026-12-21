@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hypericum humifusum subsp. linariifolium (Vahl) Rouy & Foucaud, 1896 (cd_nom 136741)
+- Hypericum humifusum subsp. linariifolium (Vahl) Rouy, 1892 (cd_nom 136742)
+- Hypericum linariifolium subsp. obtusisepalum (Cout.) Samp., 1909 (cd_nom 136745)
+- Hypericum linariifolium var. obtusisepalum Cout., 1895 (cd_nom 1014153)

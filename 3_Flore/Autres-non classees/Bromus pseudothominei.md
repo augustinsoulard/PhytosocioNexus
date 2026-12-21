@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Bromus hordeaceus subsp. pseudothominei (P.Sm.) H.Scholz, 1970 (cd_nom 132263)

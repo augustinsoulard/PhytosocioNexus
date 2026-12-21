@@ -21,3 +21,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus hirtus proles nigricatus (P.J.Müll. & Lefèvre) Boulay, 1900 (cd_nom 153902)
+- Rubus hirtus subsp. nigricatus (P.J.Müll. & Lefèvre) Sudre, 1913 (cd_nom 140226)

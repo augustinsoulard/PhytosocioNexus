@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium alpinum subsp. glanduliferum (Hoppe) Bonnier & Layens, 1894 (cd_nom 135369)
+- Hieracium glanduliferum subsp. glanduliferum Hoppe, 1815 (cd_nom 162544)
+- Hieracium glanduliferum subsp. hololeptum Nägeli & Peter, 1889 (cd_nom 135721)
+- Hieracium glanduliferum var. calvescens Fr. (cd_nom 619645)
+- Hieracium piliferum proles glanduliferum (Hoppe) Rouy, 1905 (cd_nom 153326)
+- Hieracium piliferum var. glanduliferum (Hoppe) P.Fourn., 1940 (cd_nom 147685)

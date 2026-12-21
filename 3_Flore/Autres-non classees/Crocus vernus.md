@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crocus acutiflorus Seidl, 1825 (cd_nom 93201)
+- Crocus albiflorus Kit. ex Schult., 1814 (cd_nom 93202)
+- Crocus appendiculatus A. Kern. ex Maw, 1878 (cd_nom 93204)
+- Crocus caeruleus Weston, 1771 (cd_nom 93216)
+- Crocus heuffelianus subsp. albiflorus (Kit. ex Schult.) Nyman, 1882 (cd_nom 133537)
+- Crocus pygmaeus Lojac., 1909 (cd_nom 93259)
+- Crocus sativus var. vernus L., 1753 (cd_nom 145767)
+- Crocus vernus subsp. albiflorus (Kit. ex Schult.) Ces., 1844 (cd_nom 133542)
+- Crocus vilmae Fiala, 1890 (cd_nom 93285)

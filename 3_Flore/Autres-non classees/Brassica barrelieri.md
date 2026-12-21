@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Brassica laevigata Lag., 1805 (cd_nom 161028)
+- Brassica sabularia Brot., 1800 (cd_nom 161029)
+- Diplotaxis barrelieri (L.) DC., 1821 (cd_nom 161026)
+- Sisymbrium barrelieri L., 1763 (cd_nom 161027)

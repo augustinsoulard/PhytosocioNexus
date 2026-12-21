@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Centaurea heleniifolia (Godr. & Gren.) Fritsch, 1897 (cd_nom 89611)
+- Centaurea rhapontica subsp. heleniifolia (Godr.) Arcang., 1882 (cd_nom 132997)
+- Centaurea scariosa proles heleniifolia (Godr.) Rouy, 1905 (cd_nom 152962)
+- Leuzea rhapontica subsp. heleniifolia (Godr. & Gren.) Holub, 1973 (cd_nom 137274)
+- Rhaponticum scariosum proles heleniifolium (Godr. & Gren.) P.Fourn., 1940 (cd_nom 154648)
+- Rhaponticum scariosum subsp. heleniifolium (Godr. & Gren.) Nyman, 1879 (cd_nom 139884)
+- Rhaponticum scariosum subsp. lyratum (DC.) Hayek, 1928 (cd_nom 159807)
+- Stemmacantha heleniifolia (Godr.) Dittrich, 1984 (cd_nom 125090)

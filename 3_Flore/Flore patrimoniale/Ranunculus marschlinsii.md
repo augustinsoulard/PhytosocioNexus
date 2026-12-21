@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Ranunculus demissus subsp. marschlinsii (Steud.) Nyman, 1878 (cd_nom 139692)
+- Ranunculus marschlinsii var. grandiflorus Gren., 1847 (cd_nom 150484)
+- Ranunculus tenellus Salis, 1834 (cd_nom 117248)

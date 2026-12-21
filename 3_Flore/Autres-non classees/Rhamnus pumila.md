@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Atadinus pumilus (Turra) Hauenschild, 2016 (cd_nom 1076349)
+- Forgeruxia repens auct. non Raf., 1838 (cd_nom 1077049)
+- Oreoherzogia pumila (Turra) W.Vent, 1962 (cd_nom 111238)
+- Rhamnus alpina subsp. pumila (Turra) O.Bolòs & Vigo, 1974 (cd_nom 139874)

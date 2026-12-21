@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus corbariensis Timb.-Lagr. & Thévenau, 1874 (cd_nom 88102)
+- Carduus malacitanus Boiss. & Reut., 1852 (cd_nom 88149)
+- Carduus pycnocephalus subsp. sardous (DC.) Batt., 1889 (cd_nom 132619)
+- Carduus pycnocephalus subsp. tenuiflorus (Curtis) Batt., 1889 (cd_nom 132620)
+- Carduus sardous DC., 1838 (cd_nom 88200)
+- Carduus tenuiflorus subsp. sardous (DC.) Gamisans, Piquemal & Schlüssel, 2004 (cd_nom 811025)
+- Carduus tenuiflorus var. corbariensis (Timb.-Lagr. & Thévenau) Rouy, 1905 (cd_nom 145111)
+- Carduus tenuiflorus var. peduncularis N.H.F.Desp., 1838 (cd_nom 145112)

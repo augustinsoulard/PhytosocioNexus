@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche angustisepala F.W.Schultz, 1843 (cd_nom 111457)
+- Orobanche canescens Spruner, 1843 (cd_nom 111491)
+- Orobanche cyamophya St.-Lag., 1889 (cd_nom 111525)
+- Orobanche grandiflora Chaub., 1838 (cd_nom 111557)
+- Orobanche pelargonii Caldesi, 1880 (cd_nom 111625)
+- Orobanche pruinosa Lapeyr., 1818 (cd_nom 111634)
+- Orobanche segetum Spruner, 1843 (cd_nom 111673)
+- Orobanche speciosa DC., 1815 (cd_nom 111678)
+- Orobanche viciaefabae F.W.Schultz, 1830 (cd_nom 111706)

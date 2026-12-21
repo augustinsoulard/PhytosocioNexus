@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Astrocarpa spathulifolia Revelière ex Boreau, 1857 (cd_nom 84950)
+- Reseda sesamoides var. spathulata Moris, 1837 (cd_nom 150564)
+- Sesamoides canescens var. spathulata (Moris) Litard., 1948 (cd_nom 151582)
+- Sesamoides canescens var. spathulata (Moris) Gamisans, 1985 (cd_nom 151583)
+- Sesamoides purpurascens subsp. spathulata (Moris) Lambinon & Kerguélen, 1988 (cd_nom 141030)

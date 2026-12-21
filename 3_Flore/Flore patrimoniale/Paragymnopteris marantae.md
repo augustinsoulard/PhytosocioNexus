@@ -38,3 +38,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Acrostichum marantae L., 1753 (cd_nom 80126)
+- Ceterach marantae (L.) DC., 1805 (cd_nom 90290)
+- Cheilanthes marantae (L.) Domin, 1915 (cd_nom 90588)
+- Gymnogramma marantae (L.) Mett., 1856 (cd_nom 100648)
+- Gymnopteris marantae (L.) Ching, 1965 (cd_nom 100655)
+- Hemionitis marantae (L.) Christenh., 2018 (cd_nom 959280)
+- Notholaena marantae (L.) Desv., 1813 (cd_nom 109705)
+- Notholaena squamosa St.-Lag., 1889 (cd_nom 109707)
+- Paraceterach marantae (L.) R.M.Tryon, 1986 (cd_nom 112389)
+- Polypodium marantae (L.) Hoffm., 1796 (cd_nom 982415)
+- Polystichum marantae (L.) Roth, 1799 (cd_nom 115062)

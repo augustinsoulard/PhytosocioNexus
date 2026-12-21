@@ -41,3 +41,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Androsace elongata subsp. breistrofferi (Charpin & Greuter) Molero & J.M.Monts., 1983 (cd_nom 131373)
+- Androsace elongata subsp. elongata L., 1763 (cd_nom 131374)
+- Androsace elongata var. breistrofferi Charpin & Greuter, 1970 (cd_nom 143513)
+- Androsace occidentalis Pursh, 1814 (cd_nom 162349)
+- Aretia elongata (L.) Bubani, 1897 (cd_nom 83692)
+- Primula nana Kuntze, 1891 (cd_nom 115898)

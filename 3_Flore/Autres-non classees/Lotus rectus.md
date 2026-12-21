@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Bonjeanea recta (L.) Rchb., 1832 (cd_nom 86151)
+- Dorycnium rectum (L.) Ser., 1825 (cd_nom 95281)
+- Lotus glomeratus Lam., 1779 (cd_nom 106672)
+- Ortholotus rectus (L.) Fourr., 1868 (cd_nom 111773)

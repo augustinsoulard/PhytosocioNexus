@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Sedum stoloniferum S.G.Gmel., 1774 (cd_nom 968801)

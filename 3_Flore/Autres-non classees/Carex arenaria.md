@@ -34,3 +34,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Carex arenaria var. arenaria L., 1753 (cd_nom 618997)
+- Carex arenaria var. prostrata De Langhe, 1971 (cd_nom 618996)
+- Carex arenaria var. remota T.Marsson, 1869 (cd_nom 145121)
+- Carex intermedia d'Urv., 1822 (cd_nom 88595)
+- Carex witheringii Gray, 1821 (cd_nom 88960)
+- Vignea arenaria (L.) Rchb., 1830 (cd_nom 129363)

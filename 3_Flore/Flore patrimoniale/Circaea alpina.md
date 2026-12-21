@@ -42,3 +42,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 5
+
+## Synonymes
+- Carlostephania minor Bubani, 1899 (cd_nom 89187)
+- Circaea cordifolia Stokes, 1812 (cd_nom 91257)
+- Circaea lutetiana subsp. alpina (L.) H.Lév., 1898 (cd_nom 133300)
+- Circaea minor Lam., 1779 (cd_nom 91260)
+- Regmus alpinus (L.) Dulac, 1867 (cd_nom 117422)

@@ -41,3 +41,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Amarenus patens (Schreb.) C.Presl, 1832 (cd_nom 82056)
+- Chrysaspis patens (Schreb.) Hendrych, 1976 (cd_nom 91094)
+- Trifolium auratum Chevall., 1827 (cd_nom 127232)
+- Trifolium aureum auct. non Pollich, 1777, sensu Thuill., 1799 (cd_nom 127234)
+- Trifolium chrysanthum Gaudin, 1829 (cd_nom 127270)
+- Trifolium lupulina Bellynck, 1755 (cd_nom 127373)
+- Trifolium parisiense DC., 1815 (cd_nom 127426)
+- Trifolium parisiense var. pygmaeum Ser., 1825 (cd_nom 152199)
+- Trifolium patens var. pygmaeum (Ser.) Rouy, 1899 (cd_nom 152200)
+- Trifolium procumbens auct. non L., 1753, sensu Loisel., 1807 (cd_nom 127443)
+- Trifolium spadiceum auct. non L., 1755, sensu Dubois, 1803 (cd_nom 127481)
+- Trifolium speciosum Margot & Reut., 1840 (cd_nom 127485)

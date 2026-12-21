@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alchemilla alpina var. grossidens (Buser) E.G.Camus, 1900 (cd_nom 143154)
+- Alchemilla hoppeana subsp. grossidens (Buser) Gams, 1923 (cd_nom 131080)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Calamintha grandiflora (L.) Moench, 1794 (cd_nom 87341)
+- Faucibarba grandiflora (L.) Dulac, 1867 (cd_nom 97980)
+- Melissa grandiflora L., 1753 (cd_nom 107985)
+- Satureja grandiflora (L.) Scheele, 1843 (cd_nom 120900)
+- Thymus grandiflorus (L.) Scop., 1771 (cd_nom 126524)

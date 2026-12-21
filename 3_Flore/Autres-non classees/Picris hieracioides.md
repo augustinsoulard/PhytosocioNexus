@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Apargia hieracioides (L.) Willd., 1803 (cd_nom 83114)
+- Crepis hieracioides (L.) Lam., 1779 (cd_nom 93058)
+- Hedypnois hieracioides (L.) Huds., 1778 (cd_nom 100804)
+- Helminthia pratensis Chevall., 1827 (cd_nom 101208)

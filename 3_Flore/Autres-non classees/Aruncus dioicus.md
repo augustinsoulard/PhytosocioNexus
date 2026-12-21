@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Actaea dioica Walter, 1788 (cd_nom 80135)
+- Aruncus barba-caprae Fourr., 1868 (cd_nom 84133)
+- Aruncus capribarba Wender., 1846 (cd_nom 84134)
+- Aruncus silvester Kostel. ex Opiz, 1852 (cd_nom 84136)
+- Aruncus silvester Kostel., 1844 (cd_nom 84137)
+- Aruncus vulgaris Raf., 1838 (cd_nom 84138)
+- Astilbe aruncus (L.) Trevis., 1855 (cd_nom 84782)
+- Spiraea aruncus L., 1753 (cd_nom 124622)
+- Spiraea paniculata St.-Lag., 1880 (cd_nom 124661)
+- Ulmaria aruncus (L.) Hill, 1768 (cd_nom 128141)

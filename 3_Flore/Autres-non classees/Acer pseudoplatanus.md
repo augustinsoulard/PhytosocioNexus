@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acer dittrichii Ortmann, 1852 (cd_nom 79743)
+- Acer latifolium Bubani, 1901 (cd_nom 79757)
+- Acer majus Gray, 1821 (cd_nom 79760)
+- Acer montanum Lam., 1779 (cd_nom 79764)
+- Acer procerum Salisb., 1796 (cd_nom 79782)
+- Acer pseudoplatanus f. albovariegatum (Hayne ex Loudon) Schwer., 1893 (cd_nom 613762)
+- Acer pseudoplatanus f. aureovariegatum Schwer., 1893 (cd_nom 613763)
+- Acer pseudoplatanus f. pseudoplatanus L., 1753 (cd_nom 613765)
+- Acer pseudoplatanus f. purpurascens Pax, 1886 (cd_nom 613764)
+- Acer pseudoplatanus f. purpureum (Loudon) Rehder (cd_nom 621377)
+- Acer pseudoplatanus var. albovariegatum Hayne ex Loudon, 1838 (cd_nom 933213)
+- Acer sericeum Schwer., 1894 (cd_nom 79790)
+- Acer villosum C.Presl, 1822 (cd_nom 79800)

@@ -42,3 +42,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dracontocephalum austriacum (L.) St.-Lag., 1889 (cd_nom 1031640)
+- Dracontocephalum laciniatum St.-Lag., 1889 (cd_nom 95403)
+- Ruyschiana laciniata Mill., 1768 (cd_nom 119728)
+- Zornia partita Moench, 1802 (cd_nom 130668)

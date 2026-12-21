@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dianthus sylvestris subsp. longicaulis auct. non (Ten.) Greuter & Burdet, 1982 p.p. (cd_nom 1000839)

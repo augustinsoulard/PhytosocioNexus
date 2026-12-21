@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Herniaria ciliata auct. non Bab., 1836, sensu H.J.Coste, 1902 (cd_nom 101401)
+- Herniaria maritima auct. non Link, 1799, sensu P.Fourn., 1936 (cd_nom 101419)

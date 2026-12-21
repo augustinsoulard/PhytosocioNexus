@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla infravalesiaca (Buser) Rothm., 1962 (cd_nom 81106)
+- Alchemilla infravallesia (Buser) Rothm., 1962 (cd_nom 897220)
+- Alchemilla splendens f. infravalesiaca Buser (cd_nom 618700)

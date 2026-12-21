@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Scorzonera austriaca var. angustifolia Vis., 1847 (cd_nom 151330)
+- Scorzonera austriaca var. latifolia Vis., 1847 (cd_nom 151331)
+- Scorzonera austriaca var. oblongifolia Vis., 1847 (cd_nom 151332)
+- Scorzonera glabra Rupr., 1846 (cd_nom 121953)
+- Scorzonera latifolia Vis., 1847 (cd_nom 121964)
+- Scorzonera ruprechtiana Lipsch. & Krasch., 1935 (cd_nom 121979)

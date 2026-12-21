@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x fruticulosa Lacroix, 1860 (cd_nom 120376)
+- Salix x lutescens A.Kern. & J.Kern., 1860 (cd_nom 120436)

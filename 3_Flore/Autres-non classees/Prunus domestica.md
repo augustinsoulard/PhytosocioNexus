@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Druparia prunus Clairv., 1811 (cd_nom 95453)
+- Prunus ballotta Lamotte, 1877 (cd_nom 116044)
+- Prunus cereola Poir., 1804 (cd_nom 116055)
+- Prunus communis Huds., 1778 (cd_nom 116059)
+- Prunus communis subsp. domestica (L.) Syme, 1864 (cd_nom 139426)
+- Prunus communis var. domestica (L.) Huds., 1778 (cd_nom 150271)
+- Prunus oeconomica var. domestica (L.) Borkh., 1790 (cd_nom 150287)
+- Prunus sativa subsp. domestica (L.) Rouy & E.G.Camus, 1900 (cd_nom 139451)
+- Prunus spinosa subsp. domestica (L.) H.Groves & J.Groves, 1904 (cd_nom 139454)

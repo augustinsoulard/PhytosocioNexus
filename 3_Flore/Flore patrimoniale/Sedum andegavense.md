@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Crassula andegavensis DC., 1815 (cd_nom 92786)
+- Sedum andegavense (DC.) DC., 1828 (cd_nom 1004516)
+- Sedum caespitosum var. andegavense (DC.) Rivas Goday & Bellot, 1945 (cd_nom 151378)
+- Sedum rubens subsp. andegavense (DC.) Bonnier & Layens, 1894 (cd_nom 140874)

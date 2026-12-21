@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Barbarea vulgaris subsp. sicula (C.Presl & J.Presl) Bonnier (cd_nom 161175)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pulmonaria confusa (Rouy) P.Fourn., 1937 (cd_nom 116414)
+- Pulmonaria officinalis subsp. saccharata (Mill.) Arcang., 1882 (cd_nom 139505)
+- Pulmonaria tuberosa proles confusa Rouy, 1908 (cd_nom 153773)

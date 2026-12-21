@@ -11,7 +11,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
-Syn. : Quercetum ilicis galloprovincialis Braun-Blanq. 1931 ; Quercetum galloprovincialis Braun-Blanq. ex Molin. 1934.
 
 
 **Description :** Végétation arborescente plus ou moins fermée, structurée par Quercus ilex, associant généralement Pinus halepensis, parfois Quercus pubescens, formant des taillis peu élevés (< 10 m). La couverture arborescente n'est pas totalement jointive et permet la présence d'une strate arbustive conséquente, riche en espèces sclérophylles, et d'une strate herbacée.
@@ -45,3 +44,7 @@ Par rapport aux données bibliographiques, les communautés ardéchoises s’ins
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Viburno%20tini-Quercetum%20ilicis.png)
+
+## Synonymes
+- Quercetum ilicis galloprovincialis Braun-Blanq. 1931
+- Quercetum galloprovincialis Braun-Blanq. ex Molin. 1934

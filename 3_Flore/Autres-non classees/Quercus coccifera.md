@@ -35,3 +35,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Quercus arcuata Kotschy ex A. DC., 1864 (cd_nom 620383)
+- Quercus calliprinos Webb, 1838 (cd_nom 1010573)
+- Quercus calliprinos var. arcuata A.DC., 1864 (cd_nom 1010574)
+- Quercus coccifera subsp. arcuata (A.DC.) Tomas., 1975 (cd_nom 139559)
+- Quercus coccifera subsp. kryptocarpa Svent. & Marcet, 1945 (cd_nom 139561)
+- Quercus coccifera subsp. mesto (Boiss.) Nyman, 1881 (cd_nom 139562)
+- Quercus coccifera subsp. pseudococcifera (Desf.) Arcang., 1882 (cd_nom 139563)
+- Quercus fenzlii Kotschy, 1860 (cd_nom 116692)
+- Quercus mesto Boiss., 1842 (cd_nom 116728)
+- Quercus pentadactyla Bosc, 1807 (cd_nom 116743)
+- Quercus pseudococcifera Desf., 1799 (cd_nom 116747)
+- Quercus rigida Willd., 1805 (cd_nom 116758)

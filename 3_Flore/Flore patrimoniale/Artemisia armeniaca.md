@@ -24,3 +24,6 @@ auteurs:
 * **Statut ZNIEFF PACA** : D
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Intérêt patrimonial PACA** : FORT
+
+## Synonymes
+- Artemisia insipida auct. non Vill., 1779 (cd_nom 984441)

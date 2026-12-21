@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis bonjeanii Beck, 1896 (cd_nom 82966)
+- Anthyllis dillenii subsp. vulnerarioides (All.) Asch. & Graebn., 1908 (cd_nom 131464)
+- Anthyllis vulneraria proles vulnerarioides (All.) Rouy, 1897 (cd_nom 152746)
+- Anthyllis vulneraria subsp. multifolia (W.Becker) O.Bolòs & Vigo, 1974 (cd_nom 131481)
+- Anthyllis vulneraria var. allionii DC., 1825 (cd_nom 951924)
+- Anthyllis vulneraria var. villosa Cariot & St.-Lag., 1889 (cd_nom 143651)
+- Anthyllis vulnerarioides (All.) Rchb., 1832 (cd_nom 83000)
+- Anthyllis vulnerarioides subsp. multifolia W.Becker (cd_nom 618779)
+- Astragalus vulnerarioides All., 1785 (cd_nom 84924)

@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Herniaria incana subsp. latifolia (Lapeyr.) Bonnier & Layens, 1894 (cd_nom 135322)
+- Herniaria latifolia subsp. latifolia Lapeyr., 1813 (cd_nom 160943)
+- Herniaria pyrenaica J.Gay, 1832 (cd_nom 101422)

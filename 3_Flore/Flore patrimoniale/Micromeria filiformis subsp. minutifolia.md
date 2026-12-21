@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Micromeria filiformis auct. non (Aiton) Benth., 1834 (cd_nom 108503)
+- Satureja cordata subsp. minutifolia (L.Chodat) Greuter & Burdet, 1985 (cd_nom 154928)
+- Satureja filiformis auct. non (Aiton) Nyman, 1855, sensu P.Fourn., 1938 (cd_nom 120895)
+- Satureja filiformis var. minutifolia L.Chodat, 1923 (cd_nom 151199)

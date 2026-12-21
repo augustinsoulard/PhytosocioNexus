@@ -32,3 +32,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 7
+
+## Synonymes
+- Dianthus seguieri subsp. vigoi (M.Laínz) O.Bolòs, 1990 (cd_nom 133876)

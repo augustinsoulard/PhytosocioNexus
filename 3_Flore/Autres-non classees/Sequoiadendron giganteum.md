@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Gigantabies wellingtoniana J. Nelson, 1866 (cd_nom 100252)
+- Sequoia gigantea (Lindl.) Decne., 1854 (cd_nom 122783)
+- Sequoia washingtoniana Sudw., 1897 (cd_nom 122786)
+- Sequoia wellingtonia Seem., 1855 (cd_nom 122787)
+- Taxodium giganteum (L.) Kellogg & Behr, 1873 (cd_nom 125812)
+- Taxodium washingtonium C. Winslow, 1854 (cd_nom 125815)
+- Wellingtonia gigantea Lindl., 1853 (cd_nom 130079)

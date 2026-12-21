@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Cistanche phelypaea auct. non (L.) Cout., 1913 (cd_nom 91622)
+- Cistanche phelypaea subsp. lutea (Desf.) Fern.Casas & Laínz, 1983 (cd_nom 133351)
+- Cistanche tinctoria f. lutea (Desf.) Beck, 1930 (cd_nom 1044069)
+- Phelypaea lutea Desf., 1799 (cd_nom 113120)

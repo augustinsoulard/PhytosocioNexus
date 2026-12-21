@@ -18,3 +18,11 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Viola tricolor proles hortensis (DC. ex Ging.) Rouy & Foucaud, 1896 (cd_nom 154213)
+- Viola tricolor subsp. hortensis Corb., 1894 (cd_nom 142412)
+- Viola tricolor var. hortensis DC. ex Ging., 1824 (cd_nom 152574)
+- Viola x hortensis Lam. (cd_nom 621459)
+- Viola x perennis Vilm., 1865 (cd_nom 129832)
+- Viola x wittrockiana Gams ex Kappert, 1932 (cd_nom 610002)

@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Botrys chamaedryoides Fourr., 1869 (cd_nom 86210)
+- Chamaedrys botrys (L.) Moench, 1794 (cd_nom 90423)
+- Chamaedrys laciniata Gray, 1822 (cd_nom 90426)
+- Monochilon bipinnatifidus Dulac, 1867 (cd_nom 108757)
+- Scorodonia botrys (L.) Ser., 1830 (cd_nom 121908)
+- Teucrium chamaedryoides (Fourr.) Bubani, 1897 (cd_nom 125980)
+- Teucrium collinum Salisb., 1796 (cd_nom 125984)
+- Trixago botrys (L.) Raf., 1837 (cd_nom 127855)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys scolopax subsp. corbariensis (J.Samuel & J.-M.Lewin) Kreutz, 2005 (cd_nom 1053213)

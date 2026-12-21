@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Carlina x acauloides H.Lév., 1915 (cd_nom 89181)
+- Carlina x vayredae Gaut. ex Rouy, 1903 (cd_nom 89185)

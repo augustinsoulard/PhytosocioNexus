@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys aveyronensis (J.J. Wood) H. Baumann & Künkele, 1986 (cd_nom 110355)
+- Ophrys sphegodes subsp. aveyronensis J.J.Wood, 1983 (cd_nom 138332)

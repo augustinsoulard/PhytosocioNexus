@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Vicia biflora subsp. cinerea (M.Bieb.) Maire, 1932 (cd_nom 142186)
+- Vicia cinerea M.Bieb., 1819 (cd_nom 129141)
+- Vicia gracilis Banks & Sol., 1794 (cd_nom 129184)
+- Vicia griffithii Baker, 1876 (cd_nom 129187)
+- Vicia monantha subsp. cinerea (M.Bieb.) Maire, 1940 (cd_nom 142215)
+- Vicia syriaca Weinm., 1810 (cd_nom 129320)
+- Vicia villosa subsp. monantha (Retz.) O.Bolòs & Vigo, 1974 (cd_nom 142254)

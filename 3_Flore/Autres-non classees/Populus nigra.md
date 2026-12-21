@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Populus bisattenuata Dode, 1905 (cd_nom 115116)
+- Populus elaverensis Dode, 1905 (cd_nom 1006331)
+- Populus europaea Dode, 1905 (cd_nom 115125)
+- Populus flexibilis Dode, 1905 (cd_nom 115128)
+- Populus hudsonica F.Michx., 1813 (cd_nom 115138)
+- Populus mulleriana Dode, 1905 (cd_nom 115143)
+- Populus scythica Dode, 1905 (cd_nom 115151)
+- Populus thevestina Dode, 1905 (cd_nom 115155)
+- Populus tschoudiana Dode, 1905 (cd_nom 115159)
+- Populus vaillantiana Dode, 1905 (cd_nom 115160)
+- Populus versicolor Salisb., 1796 (cd_nom 115162)

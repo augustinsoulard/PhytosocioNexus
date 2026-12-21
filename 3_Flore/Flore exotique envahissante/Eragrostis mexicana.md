@@ -49,3 +49,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Eragrostis glandulosa L.H.Harv, 1954 (cd_nom 160800)
+- Eragrostis limbata E.Fourn. ex Hemsl., 1885 (cd_nom 96607)
+- Eragrostis mexicana subsp. mexicana (Hornem.) Link, 1827 (cd_nom 134178)
+- Eragrostis neomexicana Vasey ex L.H.Dewey, 1894 (cd_nom 96615)
+- Poa mexicana Hornem., 1815 (cd_nom 114281)

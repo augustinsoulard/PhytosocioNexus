@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaedrys polium (L.) Raf., 1837 (cd_nom 90435)
+- Monochilon tomentosus Dulac, 1867 (cd_nom 108762)
+- Teucrium commune subsp. polium (L.) Rouy, 1909 (cd_nom 1032000)

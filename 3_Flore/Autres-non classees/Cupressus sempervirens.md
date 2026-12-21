@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cupressus conoidea Spadoni, 1826 (cd_nom 93572)
+- Cupressus fastigiata DC., 1815 (cd_nom 619189)
+- Cupressus horizontalis Mill., 1768 (cd_nom 93579)
+- Cupressus lugubris Salisb., 1796 (cd_nom 93583)
+- Cupressus pyramidalis O. Targ. Tozz., 1810 (cd_nom 93589)
+- Cupressus sempervirens f. horizontalis (Mill.) Voss, 1896 (cd_nom 619188)
+- Cupressus sempervirens var. horizontalis (Mill.) Gordon & Glend., 1858 (cd_nom 145795)
+- Cupressus sempervirens var. horizontalis (Mill.) G.Don, 1830 (cd_nom 1040614)
+- Cupressus sempervirens var. pyramidalis Nyman, 1882 (cd_nom 145796)
+- Cupressus umbilicata Parl., 1860 (cd_nom 93592)

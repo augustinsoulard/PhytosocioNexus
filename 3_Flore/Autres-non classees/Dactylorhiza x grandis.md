@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dactylorhiza x mortonii (Druce) Soó, 1962 (cd_nom 94344)
+- Orchis x grandis Druce, 1926 (cd_nom 111100)
+- Orchis x mortonii Druce, 1929 (cd_nom 111158)

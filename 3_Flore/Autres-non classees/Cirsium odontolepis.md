@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Cirsium eriophorum subsp. odontolepis Gaut., 1912 (cd_nom 133317)
+- Cirsium eriophorum subsp. odontolepis (Boiss. ex DC.) Rouy, 1904 (cd_nom 133318)
+- Cirsium eriophorum subsp. odontolepis Cadevall, 1905 (cd_nom 133319)
+- Cirsium eriophorum subsp. odontolepis Rouy, 1905 (cd_nom 133320)

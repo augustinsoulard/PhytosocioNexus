@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lychnitis sinuata (L.) Fourr., 1869 (cd_nom 106963)
+- Verbascum ceccarinianum Boiss. & Heldr., 1879 (cd_nom 128553)
+- Verbascum gadarense Post, 1893 (cd_nom 128577)
+- Verbascum gileadense Post, 1888 (cd_nom 128580)
+- Verbascum rotundatum Jahand. & Maire, 1925 (cd_nom 128641)
+- Verbascum scabrum C.Presl, 1826 (cd_nom 128648)
+- Verbascum sinuatum var. subalatum Rouy, 1909 (cd_nom 152372)

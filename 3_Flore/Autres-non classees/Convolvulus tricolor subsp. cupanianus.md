@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Y
+
+## Synonymes
+- Convolvulus cupanianus Tod., 1863 (cd_nom 92313)

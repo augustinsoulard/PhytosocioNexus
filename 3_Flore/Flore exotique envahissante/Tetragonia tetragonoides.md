@@ -42,12 +42,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** ***A*** ***S*** ***O*** N D
 
-**Impacts écologiques** : **Local : **En région PACA : la tétragone cornue produit des populations denses et recouvrantes, ce qui peut poser problème lorsque l'envahissement se produit dans des milieux de dunes et de falaises rocheuses ou en écosystème insulaire (qui sont des milieux fragiles abritant une biodiversité parfois endémique et menacée).
+**Impacts écologiques** : **Local:** En région PACA : la tétragone cornue produit des populations denses et recouvrantes, ce qui peut poser problème lorsque l'envahissement se produit dans des milieux de dunes et de falaises rocheuses ou en écosystème insulaire (qui sont des milieux fragiles abritant une biodiversité parfois endémique et menacée).
 
-**D'après la bibliographie : **La tétragone cornue peut former des populations denses en milieux naturels ou semi-naturels et entrer en compétition avec la végétation indigène.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **La tétragone cornue - aussi dénommée épinard de Nouvelle-Zélande - est une plante alimentaire (comestible) et potentiellement médicinale.
+**D'après la bibliographie:** La tétragone cornue peut former des populations denses en milieux naturels ou semi-naturels et entrer en compétition avec la végétation indigène.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** La tétragone cornue - aussi dénommée épinard de Nouvelle-Zélande - est une plante alimentaire (comestible) et potentiellement médicinale.
 
 **Gestion** :
 - **Prévention** : La **prévention** de son introduction en milieux naturels et semi-naturels (et la détection précoce de nouvelles populations) sont les stratégies les plus efficaces permettant d'éviter son installation. Il est recommandé d'éviter de planter la tétragone cornue en milieux naturels et semi-naturels (et de ne pas la rejeter dans la nature).
@@ -68,9 +68,9 @@ Si la plante n'est pas en fruits, les déchets verts issus de gestion peuvent ê
 - **Chimera C., 2011**. *Tetragonia tetragonioides.* Pacific Island Ecosystems at Risk, 8 p.
 - **GT IBMA, 2016**. *Tetragonia tetragonioides* [en ligne]. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France, OFB. Disponible sur : http://especes-exotiques-envahissantes.fr/espece/tetragonia-tetragonioides/ (page consultée le 3/07/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Tetragonia tetragonoides [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Tetragonia tetragonoides* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=125935)
 
@@ -92,3 +92,13 @@ Si la plante n'est pas en fruits, les déchets verts issus de gestion peuvent ê
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Demidovia tetragonoides Pall., 1781 (cd_nom 94608)
+- Tetragonia cornuta Moench, 1794 (cd_nom 125931)
+- Tetragonia cornuta Gaertn., 1791 (cd_nom 614189)
+- Tetragonia expansa Murray, 1783 (cd_nom 125932)
+- Tetragonia expansa var. cornuta (Gaertn.) Endl., 1833 (cd_nom 830414)
+- Tetragonia halimifolia G.Forst., 1786 (cd_nom 125933)
+- Tetragonia japonica Thunb., 1784 (cd_nom 125934)
+- Tetragonia tetragonioides (Pall.) Kuntze, 1891 (cd_nom 445376)

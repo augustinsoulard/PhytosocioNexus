@@ -29,3 +29,7 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Cactus cylindricus Lam., 1786 (cd_nom 87168)
+- Opuntia cylindrica (Lam.) DC., 1828 (cd_nom 110755)

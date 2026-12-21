@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Paeonia corallina proles ovatifolia sensu Rouy & Foucaud, 1893 (cd_nom 153587)
+- Paeonia corallina proles russoi sensu Rouy & Foucaud, 1893 (cd_nom 153588)
+- Paeonia corallina proles triternata sensu Rouy & Foucaud, 1893 (cd_nom 160561)
+- Paeonia corallina subsp. russoi sensu Nyman, 1878 (cd_nom 138529)
+- Paeonia corallina var. russoi sensu P.Fourn., 1936 (cd_nom 149150)
+- Paeonia glabrescens Jord., 1903 (cd_nom 160565)
+- Paeonia mascula subsp. russoi auct. non (Biv.) Cullen & Heywood, 1964 (cd_nom 138533)
+- Paeonia russoi auct. non Biv., 1818 (cd_nom 112049)

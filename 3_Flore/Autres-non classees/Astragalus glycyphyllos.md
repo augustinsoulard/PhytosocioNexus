@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus rotundifolius J.Presl & C.Presl, 1819 (cd_nom 84894)
+- Tragacantha glycyphyllos (L.) Kuntze, 1891 (cd_nom 614984)

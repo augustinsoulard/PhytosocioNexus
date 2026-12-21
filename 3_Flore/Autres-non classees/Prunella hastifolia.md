@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Prunella grandiflora subsp. hastifolia (Brot.) Breistr., 1974 (cd_nom 139404)
+- Prunella grandiflora subsp. pyrenaica (Godr.) A.Bolòs & O.Bolòs, 1950 (cd_nom 139405)
+- Prunella grandiflora var. pyrenaica Godr., 1853 (cd_nom 1030498)
+- Prunella pyrenaica Philippe, 1859 (cd_nom 116006)
+- Prunella tournefortii Timb.-Lagr., 1866 (cd_nom 116011)
+- Prunella vulgaris subsp. hastifolia (Brot.) R.C.V.Douin, 1927 (cd_nom 139411)

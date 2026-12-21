@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Cirsium monspessulanum var. ferox Coss., 1849 (cd_nom 145580)
+- Cirsium paniculatum Porta, 1891 (cd_nom 91384)
+- Cirsium valdespinulosum (Sennen) Sennen, 1930 (cd_nom 91424)

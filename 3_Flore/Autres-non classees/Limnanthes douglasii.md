@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Floerkea douglasii (R.Br.) Baill., 1874 (cd_nom 98746)
+- Limnanthes sulphurea Loudon, 1855 (cd_nom 106007)

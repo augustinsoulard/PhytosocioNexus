@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Leontodon nudicaulis auct. non Banks ex Lowe, 1831 (cd_nom 619834)
+- Leontodon psilocalyx (Lag. ex Rchb.) Mérat, 1831 (cd_nom 984412)
+- Leontodon saxatilis subsp. crassifolius (Welw. ex Mariz) P.Silva, 1987 (cd_nom 619833)
+- Thrincia psilocalyx Lag. ex Rchb., 1830 (cd_nom 984413)
+- Thrincia saxatilis (Lam.) Stankov, 1949 (cd_nom 126437)

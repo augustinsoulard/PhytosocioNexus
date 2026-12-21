@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : E
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
+
+## Synonymes
+- Lamium gevorense auct. non (Gómez Hern.) Gómez Hern. & A.Pujadas, 2005 (cd_nom 719035)

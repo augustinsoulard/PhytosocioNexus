@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Monochilon reptans Dulac, 1867 (cd_nom 108760)
+- Polium pyrenaicum (L.) Mill., 1768 (cd_nom 114496)
+- Teucrium pyrenaicum subsp. guarense P.Monts., 1981 (cd_nom 985244)
+- Teucrium pyrenaicum subsp. pyrenaicum L., 1753 (cd_nom 141579)
+- Teucrium reptans Pourr., 1788 (cd_nom 126030)

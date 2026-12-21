@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium alatum Dulac, 1867 (cd_nom 84460)
+- Asplenium saxatile Salisb., 1796 (cd_nom 84523)
+- Asplenium subrotundum St.-Lag., 1889 (cd_nom 84531)
+- Asplenium trichomanes var. incisocrenatum Christ, 1900 (cd_nom 144012)
+- Asplenium trichomanes var. incisum T.Moore, 1855 (cd_nom 144013)
+- Asplenium trichomanes var. umbrosum Milde, 1867 (cd_nom 144017)
+- Asplenium trichomanoides L., 1767 (cd_nom 1042494)
+- Asplenium umbrosum (Milde) M. Goldschm., 1901 (cd_nom 84537)
+- Phyllitis rotundifolia Moench, 1794 (cd_nom 113298)
+- Trichomanes callitriche Bubani, 1902 (cd_nom 127167)

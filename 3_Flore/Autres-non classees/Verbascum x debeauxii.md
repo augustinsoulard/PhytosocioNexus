@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x debeauxii Gaut., 1898 (cd_nom 128683)

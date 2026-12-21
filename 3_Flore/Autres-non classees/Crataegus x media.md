@@ -34,3 +34,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crataegus oxyacantha var. deltoxyacantha Pénzes (cd_nom 145737)
+- Crataegus x deltoxyacantha (Pénzes) Baranec, 1986 (cd_nom 92929)
+- Crataegus x intermixta Beck, 1890 (cd_nom 92938)
+- Crataegus x ovalis auct. non Kit., 1864 (cd_nom 92952)
+- Mespilus oxyacantha var. laciniata Wallr., 1822 (cd_nom 148712)
+- Oxyacantha x media (Bechst.) M.Roem., 1847 (cd_nom 111946)

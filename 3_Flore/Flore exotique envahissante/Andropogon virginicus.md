@@ -30,3 +30,6 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Andropogon virginicus L., 1753 (cd_nom 610708)

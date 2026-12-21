@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hieracium billyanum de Retz, 1974 (cd_nom 101713)
+- Hieracium eglandulosum Sudre, 1915 (cd_nom 984739)
+- Hieracium hypeuryum subsp. heteromelanum Zahn, 1923 (cd_nom 136603)
+- Pilosella eglandulosa (Sudre) Mateo, 2006 (cd_nom 984738)
+- Pilosella heteromelana (Zahn) Mateo, 2006 (cd_nom 719101)
+- Pilosella hypeurya auct. non (Peter) Soják, 1971 (cd_nom 951784)

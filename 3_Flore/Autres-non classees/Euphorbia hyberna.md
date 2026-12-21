@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Esula hyberna (L.) Haw., 1812 (cd_nom 97369)
+- Euphorbia hibernica Spreng., 1826 (cd_nom 619431)
+- Euphorbia hyberna subsp. hyberna L., 1753 (cd_nom 134392)
+- Tithymalus hybernus (L.) Hill, 1768 (cd_nom 126743)

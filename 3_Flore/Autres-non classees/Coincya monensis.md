@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Brassica monensis (L.) Huds., 1778 (cd_nom 159569)
+- Brassicella monensis (L.) O.E.Schulz, 1916 (cd_nom 159565)
+- Sisymbrium monense L., 1753 (cd_nom 123854)

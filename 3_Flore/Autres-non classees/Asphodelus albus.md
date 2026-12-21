@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Asphodelus ramosus subsp. albus (Mill.) Baker, 1876 (cd_nom 637602)
+- Asphodelus simplex Pers., 1805 (cd_nom 1049817)

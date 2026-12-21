@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Calappa capitata (Mart.) Kuntze, 1891 (cd_nom 618797)
+- Cocos capitata Mart., 1826 (cd_nom 160103)
+- Syagrus capitata (Mart.) Glassman, 1970 (cd_nom 125321)

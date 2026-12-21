@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Sisyrinchium anceps Cav., 1788 (cd_nom 123925)
+- Sisyrinchium bermudiana auct. non L., 1753, sensu H.J.Coste, 1905 p.p. (cd_nom 123927)
+- Sisyrinchium bermudiana subsp. angustifolium (Mill.) P.Fourn., 1935 (cd_nom 141254)
+- Sisyrinchium gramineum Lam., 1785 (cd_nom 123930)
+- Sisyrinchium graminoides E.P.Bicknell, 1896 (cd_nom 123931)
+- Sisyrinchium mucronatum Michx., 1803 (cd_nom 161936)
+- Sisyrinchium sylvestre Mill. ex Chaz., 1785 (cd_nom 123936)

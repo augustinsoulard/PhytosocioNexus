@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Allosorus x ibericus (Rasbach & Reichst.) Rumsey, 2014 (cd_nom 717724)
+- Cheilanthes x iberica Rasbach & Reichst., 1982 (cd_nom 90595)

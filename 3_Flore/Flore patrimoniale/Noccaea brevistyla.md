@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Hutchinsia brevistyla DC., 1821 (cd_nom 103040)
+- Hutchinsia pygmaea Viv., 1825 (cd_nom 103049)
+- Noccaea brevistyla subsp. rivalis (C.Presl) F.K.Mey., 2006 (cd_nom 954790)
+- Thlaspi brevistylum (DC.) Mutel, 1834 (cd_nom 126337)
+- Thlaspi pygmaeum (Viv.) Jord., 1864 (cd_nom 126385)
+- Thlaspi rivale auct. non C.Presl, 1822, sensu Moris, 1837 (cd_nom 126388)
+- Thlaspi rivale C.Presl, 1822 (cd_nom 954788)
+- Thlaspi rivale subsp. brevistylum (DC.) Nyman, 1878 (cd_nom 141673)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Danthonia decipiens Á. Löve & D. Löve, 1975 (cd_nom 94401)
+- Danthonia decumbens subsp. decipiens O. Schwarz & Bässler, 1964 (cd_nom 133719)

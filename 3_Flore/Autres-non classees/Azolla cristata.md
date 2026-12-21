@@ -20,3 +20,12 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Azolla caroliniana auct. non Willd., 1810 (cd_nom 85468)
+- Azolla filiculoides subsp. cristata (Kaulf.) Fraser-Jenk., 2012 (cd_nom 966822)
+- Azolla mexicana C. Presl, 1845 (cd_nom 85470)
+- Azolla mexicana Schltdl. & Cham., 1830 (cd_nom 1046460)
+- Azolla mexicana Schltdl. & Cham. ex Kunze, 1845 (cd_nom 1046461)
+- Azolla microphylla auct. non Kaulf., 1824 (cd_nom 966812)
+- Azolla portoricensis Spreng., 1827 (cd_nom 966813)

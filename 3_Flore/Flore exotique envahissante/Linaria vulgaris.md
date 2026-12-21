@@ -51,3 +51,18 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Antirrhinum commune Lam., 1779 (cd_nom 83030)
+- Antirrhinum glandulosum Lej., 1813 (cd_nom 83041)
+- Antirrhinum linaria L., 1753 (cd_nom 83056)
+- Antirrhinum linarioides L., 1763 (cd_nom 83057)
+- Antirrhinum ochroleucum Salisb., 1796 (cd_nom 83065)
+- Linaria acutiloba Fisch. ex Rchb., 1827 (cd_nom 106140)
+- Linaria angustifolia Wender., 1846 (cd_nom 106147)
+- Linaria intermedia Schur, 1859 (cd_nom 106181)
+- Linaria prostrata Boenn., 1824 (cd_nom 106209)
+- Linaria quadrifolia Hance, 1871 (cd_nom 106211)
+- Linaria vulgaris subsp. monspessulana sensu P.Fourn. (cd_nom 161546)
+- Linaria vulgaris subsp. vulgaris Mill., 1768 (cd_nom 137349)
+- Linaria vulgaris var. glandulosa Chav., 1833 (cd_nom 148237)

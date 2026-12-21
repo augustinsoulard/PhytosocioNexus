@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Mnemion cornutum (L.) Spach, 1836 (cd_nom 108656)
+- Viola calcarata var. pyrenaica L., 1753 (cd_nom 152512)
+- Viola cornuta var. micrantha Lange, 1878 (cd_nom 152529)
+- Viola cornuta var. parvistipula Lange, 1878 (cd_nom 152530)
+- Viola rolandii Sennen, 1917 (cd_nom 129670)

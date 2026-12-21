@@ -49,3 +49,18 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Chryseis californica (Cham.) Hook. & Arn., 1841 (cd_nom 91096)
+- Chryseis compacta Lindl., 1837 (cd_nom 91097)
+- Chryseis crocea Lindl., 1837 (cd_nom 91098)
+- Chryseis hypecoides Torr. & A.Gray, 1840 (cd_nom 91099)
+- Chryseis tenuifolia Torr. & A.Gray, 1840 (cd_nom 91100)
+- Eschscholzia cornuta Greene, 1905 (cd_nom 97347)
+- Eschscholzia cucullata Greene, 1894 (cd_nom 97348)
+- Eschscholzia douglasii auct. non Walp., 1842, sensu P.Fourn., 1936 (cd_nom 97349)
+- Eschscholzia glauca Greene, 1900 (cd_nom 97350)
+- Eschscholzia maritima Greene, 1900 (cd_nom 97351)
+- Eschscholzia menziesiana Greene, 1905 (cd_nom 97352)
+- Eschscholzia peninsularis Greene, 1900 (cd_nom 97353)
+- Omonoia californica (Cham.) Raf., 1837 (cd_nom 110066)

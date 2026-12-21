@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis erinacea L., 1753 (cd_nom 82974)
+- Erinacea hispanica Bubani, 1899 (cd_nom 96830)
+- Erinacea pungens Boiss., 1840 (cd_nom 96831)

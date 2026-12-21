@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Phalaris paradoxa var. intacta Coss. & Durieu, 1855 (cd_nom 149351)
+- Phalaris praemorsa Lam., 1779 (cd_nom 113021)
+- Phalaris sibthorpii Griseb., 1846 (cd_nom 113028)

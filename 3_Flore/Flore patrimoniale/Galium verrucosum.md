@@ -40,3 +40,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aparine tricornis Fourr., 1868 (cd_nom 1077081)
+- Aparine verrucosa (Huds.) Moench, 1794 (cd_nom 83142)
+- Galium saccharatum All., 1785 (cd_nom 99527)
+- Galium tricorne Stokes, 1787 (cd_nom 1006260)
+- Galium vaillantii var. halophilum Ponzo, 1912 (cd_nom 147337)
+- Galium valantia Weber ex F.H.Wigg., 1780 (cd_nom 99575)
+- Galium verrucosum subsp. halophilum (Ponzo) Lambinon, 1997 (cd_nom 134952)
+- Galium verrucosum var. halophilum (Ponzo) Natali & Jeanm., 1988 (cd_nom 147338)
+- Galium verrucosum var. verrucosum Huds., 1767 (cd_nom 134953)
+- Valantia aparine L., 1753 (cd_nom 128358)
+- Valantia saccharata Poir., 1808 (cd_nom 128372)
+- Valantia saccharata C.C. Gmel., 1808 (cd_nom 1077077)
+- Valantia tricornis Roth, 1802 (cd_nom 128374)
+- Valantia triflora Lam., 1779 (cd_nom 128375)

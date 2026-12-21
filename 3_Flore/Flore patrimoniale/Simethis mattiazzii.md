@@ -37,3 +37,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Anthericum bicolor Desf., 1798 (cd_nom 82894)
+- Anthericum ericetorum Bergeret, 1803 (cd_nom 82899)
+- Anthericum mattiazzii Vand., 1771 (cd_nom 82904)
+- Anthericum planifolium L., 1771 (cd_nom 82907)
+- Bulbine planifolia (L.) Spreng., 1825 (cd_nom 86918)
+- Hemierium planifolium (L.) Raf., 1837 (cd_nom 101244)
+- Morgagnia bicolor (Desf.) Bubani, 1902 (cd_nom 108804)
+- Phalangium bicolor (Desf.) DC., 1808 (cd_nom 620732)
+- Phalangium planifolium (L.) Pers., 1805 (cd_nom 112962)
+- Pogonella planifolia (L.) Salisb., 1866 (cd_nom 114474)
+- Pubilaria bicolor (Desf.) Raf., 1837 (cd_nom 116342)
+- Pubilaria mattiazzii (Vand.) Samp., 1936 (cd_nom 116343)
+- Simethis bicolor (Desf.) Kunth, 1843 (cd_nom 123707)
+- Simethis planifolia (L.) Gren. & Godr., 1855 (cd_nom 123709)

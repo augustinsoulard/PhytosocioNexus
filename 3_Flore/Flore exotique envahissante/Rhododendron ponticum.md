@@ -41,13 +41,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : ***Rhododendron ponticum* menace la biodiversité et les habitats naturels. Son fort ombrage crée une accumulation de litière, entraînant une disparition des populations de flore indigène herbacée, en particulier les bryophytes. Elle empêche la germination des ligneux indigènes de par son couvert très dense et permanent (CABI, 2019).
+**Impacts écologiques** : **D'après la bibliographie:** *Rhododendron ponticum* menace la biodiversité et les habitats naturels. Son fort ombrage crée une accumulation de litière, entraînant une disparition des populations de flore indigène herbacée, en particulier les bryophytes. Elle empêche la germination des ligneux indigènes de par son couvert très dense et permanent (CABI, 2019).
 
 Une fois que *Rhododendron ponticum* a été retiré d'une zone, une étude de Maclean *et al.* (2017) a montré que la composition de la communauté végétale du sous-étage ne revient pas à l'état d'avant l'invasion biologique, même des décennies après l'élimination de l'espèce. La conclusion générale de l'étude indique que les communautés végétales indigènes n'ont montré aucun signe de retour aux conditions d'avant l'invasion jusqu'à trente ans après l'élimination de *R. ponticum* (Kimber, 2017).
-**Impacts sanitaires** : **D'après la bibliographie : **Le nectar de *Rhododendron ponticum* est toxique pour l'homme et les petits mammifères (souris et chats) (CABI, 2019).
+**Impacts sanitaires** : **D'après la bibliographie:** Le nectar de *Rhododendron ponticum* est toxique pour l'homme et les petits mammifères (souris et chats) (CABI, 2019).
 Il semblerait également que le miel de cette espèce soit toxique pour l'homme (Kimber, 2017).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement, mis à part son coût de gestion qui impacte fortement l'économie (CABI, 2019).
-**Aspects positifs** : **D'après la bibliographie : **Cet arbuste est cultivé pour son apport esthétique et l'intérêt qu'il fournit comme abri pour la faune.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement, mis à part son coût de gestion qui impacte fortement l'économie (CABI, 2019).
+**Aspects positifs** : **D'après la bibliographie:** Cet arbuste est cultivé pour son apport esthétique et l'intérêt qu'il fournit comme abri pour la faune.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** cette espèce en milieux naturels et semi-naturels.
@@ -70,9 +70,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Muller S., (coord.), 2004**. Plantes invasives en France: état des connaissances et propositions d'actions. Collections Patrimoines Naturels (Vol. 62), *Publications Scientifiques du Muséum national d'histoire naturelle*, Paris. 168 p.
 - **Shaw M., 1984**.* Rhododendron ponticum*, ecological reasons for the success of an alien species in Britain and features that may assist in its control. *Aspects of Applied Biology*, 5 : 231-242
 
-**Citation recommandée** : ** CBNMed, 2021.** Rhododendron ponticum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Rhododendron ponticum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=117692)
 
@@ -93,3 +93,13 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Azalea lancifolia Kuntze, 1891 (cd_nom 85460)
+- Hymenanthes pontica (L.) H.F.Copel., 1943 (cd_nom 103165)
+- Rhododendron baeticum Boiss. & Reut., 1856 (cd_nom 117677)
+- Rhododendron lancifolium Moench, 1794 (cd_nom 117686)
+- Rhododendron myrtifolium G.Lodd. ex Bosse, 1829 (cd_nom 117689)
+- Rhododendron ponticum subsp. baeticum (Boiss. & Reut.) Hand.-Mazz., 1909 (cd_nom 139954)
+- Rhododendron ponticum subsp. ponticum L., 1762 (cd_nom 139955)
+- Rhododendron speciosum Salisb., 1796 (cd_nom 117695)

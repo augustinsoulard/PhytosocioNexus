@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fumaria capreolata subsp. flabellata (Gasp.) Arcang., 1882 (cd_nom 134763)
+- Fumaria gasparrinii Bubani, 1901 (cd_nom 99080)

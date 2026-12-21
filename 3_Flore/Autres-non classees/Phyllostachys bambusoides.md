@@ -22,3 +22,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Phyllostachys reticulata K.Koch, 1873 (cd_nom 719098)

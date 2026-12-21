@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Onopordum acanthium subsp. horridum (Viv.) P.Fourn., 1940 (cd_nom 138221)
+- Onopordum acanthophorum Gand., 1876 (cd_nom 110245)
+- Onopordum ferox Rouy, 1897 (cd_nom 110255)
+- Onopordum illyricum subsp. ferox (Rouy) P.Fourn., 1940 (cd_nom 138227)
+- Onopordum illyricum subsp. horridum (Viv.) Franco, 1975 (cd_nom 138229)
+- Onopordum macracanthum Ces., Pass. & Gibelli (cd_nom 110261)
+- Onopordum mandraliscae Lojac., 1903 (cd_nom 110262)
+- Onopordum tauricum subsp. horridum (Viv.) Negodi, 1927 (cd_nom 138231)

@@ -34,3 +34,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Anisophyllum maculatum (L.) Haw., 1812 (cd_nom 82764)
+- Chamaesyce jovetii (Huguet) Holub, 1973 (cd_nom 90532)
+- Chamaesyce maculata (L.) Small, 1903 (cd_nom 90533)
+- Chamaesyce supina (Raf.) Möldenke, 1939 (cd_nom 90542)
+- Euphorbia depressa Torr., 1819 (cd_nom 97495)
+- Euphorbia depressa Torr. ex Spreng., 1827 (cd_nom 97496)
+- Euphorbia jovetii Huguet, 1971 (cd_nom 97553)
+- Euphorbia supina Raf., 1817 (cd_nom 97681)
+- Tithymalus maculatus (L.) Moench, 1794 (cd_nom 126747)

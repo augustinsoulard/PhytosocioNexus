@@ -29,3 +29,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium canescens Griseb., 1852 (cd_nom 101773)
+- Hieracium porrectum subsp. adenodon Zahn, 1921 (cd_nom 136176)
+- Hieracium porrectum subsp. porrectum Fr., 1848 (cd_nom 162584)

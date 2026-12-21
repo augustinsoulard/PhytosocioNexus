@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Calathiana schleicheri (Vacc.) Holub, 1973 (cd_nom 87378)
+- Gentiana bavarica subsp. terglouensis sensu P.Fourn., 1938 (cd_nom 135015)
+- Gentiana imbricata auct. non Froel., 1796 (cd_nom 984570)
+- Gentiana terglouensis subsp. schleicheri (Vacc.) Tutin, 1971 (cd_nom 135042)
+- Gentiana verna f. schleicheri Vacc., 1911 (cd_nom 153258)
+- Gentiana verna subsp. schleicheri (Vacc.) O.Bolòs & Vigo, 1995 (cd_nom 160213)

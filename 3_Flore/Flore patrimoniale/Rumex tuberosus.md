@@ -25,3 +25,6 @@ auteurs:
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Protection** : nationale
 * **Intérêt patrimonial PACA** : MAJEUR
+
+## Synonymes
+- Acetosa tuberosa (L.) Chaz., 1789 (cd_nom 79847)

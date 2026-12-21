@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Eupatorium adenophorum Spreng., 1826 (cd_nom 97432)
+- Eupatorium glandulosum Kunth, 1820 (cd_nom 97439)
+- Eupatorium pasadenense Parish, 1900 (cd_nom 97443)

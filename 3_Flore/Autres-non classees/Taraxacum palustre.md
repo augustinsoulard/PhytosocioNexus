@@ -39,3 +39,23 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Hedypnois paludosa Scop., 1772 (cd_nom 100809)
+- Leontodon liveus All., 1785 (cd_nom 105506)
+- Leontodon lividus Waldst. & Kit., 1803 (cd_nom 105507)
+- Leontodon palustris Lyons, 1763 (cd_nom 105513)
+- Leontodon taraxacum subsp. palustris (Lyons) Schübl. & G.Martens, 1834 (cd_nom 137209)
+- Taraxacum commutatum Jord., 1852 (cd_nom 125549)
+- Taraxacum dens-leonis subsp. palustre (Willd.) R.C.V.Douin, 1923 (cd_nom 141511)
+- Taraxacum gremlii Appel ex Nägeli & Wehrli, 1890 (cd_nom 125618)
+- Taraxacum lanceolatum Poir., 1804 (cd_nom 125645)
+- Taraxacum limnanthes subsp. limnanthemoides Soest, 1946 (cd_nom 154829)
+- Taraxacum limnanthes subsp. limnanthoides Soest, 1965 (cd_nom 154830)
+- Taraxacum officinale proles lanceolatum (Poir.) Rouy, 1905 (cd_nom 154062)
+- Taraxacum officinale proles palustre (Lyons) Rouy, 1905 (cd_nom 154066)
+- Taraxacum officinale subsp. paludosum (Scop.) Schinz & Thell., 1914 (cd_nom 141531)
+- Taraxacum officinale subsp. palustre (Lyons) Hartm., 1846 (cd_nom 141532)
+- Taraxacum paludosum (Scop.) Schltdl. ex Crép., 1866 (cd_nom 125685)
+- Taraxacum palustre DC., 1805 (cd_nom 161887)
+- Taraxacum scorzonera Rchb., 1831 (cd_nom 125748)

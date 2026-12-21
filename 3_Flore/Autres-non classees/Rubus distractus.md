@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus distractus P.J.Müll., 1861 (cd_nom 119049)
+- Rubus hirtus f. menkei Weihe ex Metsch (cd_nom 719401)
+- Rubus menkei subsp. distractus (P.J.Müll. ex Wirtg.) Boulay, 1900 (cd_nom 140239)
+- Rubus radula subsp. menkei (Weihe ex Metsch) Corb., 1894 (cd_nom 140266)

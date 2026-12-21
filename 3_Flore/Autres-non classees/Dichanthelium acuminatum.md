@@ -35,3 +35,25 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Dichanthelium acuminatum subsp. implicatum (Scribn.) Freckmann & Lelong, 2002 (cd_nom 789265)
+- Dichanthelium acuminatum subsp. lindheimeri (Nash) Freckmann & Lelong, 2002 (cd_nom 789306)
+- Dichanthelium acuminatum var. acuminatum (Sw.) Gould & C.A.Clark, 1979 (cd_nom 146163)
+- Dichanthelium acuminatum var. implicatum (Scribn.) Gould & C.A.Clark, 1979 (cd_nom 146164)
+- Dichanthelium acuminatum var. lindheimeri (Nash) Gould & C.A.Clark, 1978 (cd_nom 613507)
+- Dichanthelium implicatum (Scribn.) Kerguélen, 1979 (cd_nom 94909)
+- Dichanthelium meridionale (Ashe) Freckmann, 1978 (cd_nom 94910)
+- Panicum acuminatum Sw., 1788 (cd_nom 619267)
+- Panicum albemarlense Ashe, 1899 (cd_nom 112088)
+- Panicum auburne Ashe, 1900 (cd_nom 112098)
+- Panicum austromontanum Ashe, 1900 (cd_nom 112099)
+- Panicum earlii Nash, 1899 (cd_nom 112131)
+- Panicum filiculme Ashe, 1898 (cd_nom 112140)
+- Panicum implicatum Scribn., 1898 (cd_nom 112168)
+- Panicum leucothrix Nash, 1897 (cd_nom 112181)
+- Panicum lindheimeri Nash, 1897 (cd_nom 978443)
+- Panicum meridionale Ashe, 1898 (cd_nom 112193)
+- Panicum microphyllum Ashe, 1898 (cd_nom 112194)
+- Panicum parvispiculum Nash, 1897 (cd_nom 112211)
+- Panicum unciphyllum Trin., 1826 (cd_nom 112252)

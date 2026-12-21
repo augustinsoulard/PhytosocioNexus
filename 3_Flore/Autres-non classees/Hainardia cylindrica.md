@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Lepturus cylindricus (Willd.) Trin., 1820 (cd_nom 105748)
+- Lepturus cylindricus var. asperulus Maire, 1942 (cd_nom 148152)
+- Lepturus cylindricus var. gracilis (Coss. & Durieu) A.Camus, 1923 (cd_nom 148153)
+- Lepturus subulatus (Savi) Kunth, 1829 (cd_nom 105753)
+- Lolium cylindricum (Willd.) Asch. & Graebn., 1902 (cd_nom 106472)
+- Monerma cylindrica (Willd.) Coss. & Durieu, 1855 (cd_nom 108749)
+- Monerma cylindrica var. gracilis Coss. & Durieu, 1855 (cd_nom 148790)
+- Monerma monandra P.Beauv., 1812 (cd_nom 108750)
+- Monerma subulata (Savi) P.Beauv., 1812 (cd_nom 108751)
+- Ophiuros cylindricus (Willd.) P.Beauv., 1812 (cd_nom 110318)
+- Ophiuros subulatus (Savi) Link, 1829 (cd_nom 110323)
+- Rottboellia adscendens Brot., 1804 (cd_nom 118886)
+- Rottboellia cylindrica Willd., 1797 (cd_nom 118887)
+- Rottboellia subulata Savi, 1806 (cd_nom 118893)

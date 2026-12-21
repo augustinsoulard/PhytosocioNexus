@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rosa x cottetii Puget ex Cottet, 1875 (cd_nom 118656)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Briza elatior Sm., 1808 (cd_nom 618902)
+- Briza media var. elatior (Sm.) Griseb., 1852 (cd_nom 144416)
+- Briza media var. major Peterm., 1846 (cd_nom 144421)

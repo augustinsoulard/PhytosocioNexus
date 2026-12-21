@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Carex baldensis auct. non L., 1755, sensu Vill., 1787 (cd_nom 88372)
+- Carex foetida var. lobata (Vill.) Steud., 1821 (cd_nom 145167)
+- Carex lobata Vill., 1787 (cd_nom 88642)
+- Carex villarsii Schkuhr, 1806 (cd_nom 88943)
+- Caricina foetida (All.) St.-Lag., 1889 (cd_nom 89130)
+- Vignea foetida (All.) Rchb., 1830 (cd_nom 129383)

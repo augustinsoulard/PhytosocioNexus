@@ -49,3 +49,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Acacia horrida auct. non Willd., 1806 (cd_nom 79694)
+- Acacia karroo Hayne, 1827 (cd_nom 447337)

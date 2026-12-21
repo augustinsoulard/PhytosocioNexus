@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Pulmonaria affinis proles alpestris (Lamotte) Rouy, 1908 (cd_nom 153771)
+- Pulmonaria affinis subsp. alpestris (Lamotte) P.Fourn., 1937 (cd_nom 139487)
+- Pulmonaria alpestris Lamotte, 1881 (cd_nom 116408)
+- Pulmonaria officinalis auct. non L., 1753 (cd_nom 116423)
+- Pulmonaria officinalis subsp. affinis (Jord.) R.C.V.Douin, 1926 (cd_nom 139501)
+- Pulmonaria saccharata auct. non Mill., 1768, sensu Gren. & Godr., 1850 (cd_nom 620364)
+- Pulmonaria saccharata subsp. affinis (Jord.) Nyman, 1881 (cd_nom 139506)

@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Lasemia coccinea Raf., 1837 (cd_nom 105054)
+- Salvia grahamii Benth., 1830 (cd_nom 120644)
+- Salvia neurepia Fernald, 1900 (cd_nom 120674)

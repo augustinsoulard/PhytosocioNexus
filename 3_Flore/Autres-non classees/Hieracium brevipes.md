@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium praecox subsp. subvernum Touton (cd_nom 136230)
+- Hieracium praecox subsp. vernum (Sauzé & Maillard) Zahn, 1921 (cd_nom 136233)

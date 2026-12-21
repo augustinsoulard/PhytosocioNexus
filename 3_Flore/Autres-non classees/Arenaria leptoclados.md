@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Arenaria cantabrica Amo, 1873 (cd_nom 83552)
+- Arenaria leptoclados subsp. minutiflora (Loscos) P.Monts., 1981 (cd_nom 131599)
+- Arenaria minutiflora Loscos, 1877 (cd_nom 83613)
+- Arenaria serpyllifolia subsp. leptoclados (Rchb.) Nyman, 1878 (cd_nom 131605)
+- Arenaria serpyllifolia subsp. minutiflora (Loscos) H.Lindb., 1932 (cd_nom 131609)
+- Arenaria serpyllifolia subsp. tenuior (Mert. & W.D.J.Koch) Arcang., 1882 (cd_nom 131611)
+- Arenaria serpyllifolia var. leptoclados Rchb., 1842 (cd_nom 143772)
+- Arenaria serpyllifolia var. macrocarpa Godr. (cd_nom 159888)
+- Arenaria serpyllifolia var. tenuior Mert. & W.D.J. Koch, 1831 (cd_nom 1000140)
+- Arenaria tenuior (Mert. & W.D.J.Koch) Gürke, 1899 (cd_nom 83667)
+- Arenaria zozii Kleopow, 1939 (cd_nom 83684)

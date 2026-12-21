@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lavatera africana Mill., 1768 (cd_nom 105337)
+- Lavatera althaeifolia Mill., 1768 (cd_nom 105338)
+- Lavatera grandiflora Lam., 1779 (cd_nom 105346)
+- Lavatera pseudotrimestris Rouy ex Cout., 1893 (cd_nom 105358)
+- Lavatera rigoi Porta, 1887 (cd_nom 105360)
+- Lavatera rosea Medik., 1787 (cd_nom 105361)
+- Lavatera trimestris L., 1753 (cd_nom 105371)
+- Stegia lavatera DC., 1805 (cd_nom 124953)
+- Stegia trimestris (L.) Risso, 1844 (cd_nom 124954)
+- Stegia trimestris (L.) Luque & Devesa, 1986 (cd_nom 124955)

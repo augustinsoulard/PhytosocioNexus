@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Ciminalis clusii (E.P.Perrier & Songeon) Holub, 1973 (cd_nom 91212)
+- Gentiana acaulis subsp. clusii (E.P. Perrier & Songeon) R.C.V. Douin, 1924 (cd_nom 135004)
+- Gentiana acaulis subsp. clusii (E.P.Perrier & Songeon) Kusn., 1894 (cd_nom 1010819)
+- Gentiana acaulis var. vulgaris Neilr., 1851 (cd_nom 1010822)
+- Gentiana clusii subsp. clusii E.P.Perrier & Songeon, 1853 (cd_nom 135027)
+- Gentiana clusii subsp. costei Braun-Blanq., 1919 (cd_nom 135029)
+- Gentiana clusii subsp. pyrenaica Vivant, 1978 (cd_nom 135030)
+- Gentiana coriacea St.-Lag., 1889 (cd_nom 99880)
+- Gentiana firma A.Kern., 1873 (cd_nom 99888)
+- Gentiana vulgaris (Neilr.) Beck, 1887 (cd_nom 99956)

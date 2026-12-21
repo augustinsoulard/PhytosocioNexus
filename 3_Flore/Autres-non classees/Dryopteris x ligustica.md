@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dryopteris x lunensis Gibby, S. Jess. & Marchetti, 1996 (cd_nom 611166)

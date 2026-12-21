@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Plantago montana subsp. atrata (Hoppe) Pilg., 1926 (cd_nom 154971)
+- Plantago saxatilis M.Bieb., 1808 (cd_nom 113952)

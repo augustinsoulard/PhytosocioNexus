@@ -11,7 +11,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
-Syn. : Salicetum elaeagno - daphnoidis (Braun-Blanq. 1940) Moor 1958.
 
 
 **Description :** Végétation arbustive dense dominée par Salix purpurea ou S. elaeagnos parfois accompagnés d'autres espèces arbustives et de jeunes arbres (Populus nigra).
@@ -41,8 +40,6 @@ Le Saponario officinalis-Salicetum purpureae, tel que le définit TCHOU (1948), 
 
 ## D'après Braun-Blanquet (1952)
 
-Syn. : Ass. à Salix purpurea et Salix atrocinerea Br.-Bl. 1931 n. n. ; ass. à Saponaria officinalis et Salix incana Tchou 1947
-
 Cette saulaie arbustive forme la première bande de végétation ligneuse le long des rivières non endiguées et à régime torrentiel, où elle s'établit sur les sables et les graviers meubles et humides. L'extension de ces peuplements, parfois denses, est limitée par le lit souvent inondé du cours d'eau. L'association devient plus ou moins fragmentaire dès qu'on s'approche de la plaine. Assez répandue dans le Midi, elle réapparaît aussi le long des fleuves dans la partie septentrionale de la péninsule ibérique.
 
 Espèces indicatrices (a/b) : association : [[Salix purpurea]] (V/V), [[Salix elaeagnos]] (S. incana) (III/V), [[Lathraea clandestina]] (I) ; alliance (Alneto-Ulmion) : [[Sambucus nigra]] var. (II/II) ; ordre ([[Populetalia albae]]) : [[Brachypodium sylvaticum|Brachypodium silvaticum]] (V/V), [[Alnus glutinosa]] (V/IV), [[Fraxinus oxycarpa]] (V/III), [[Alliaria petiolata|Alliaria officinalis]] (III/IV), [[Ulmus minor|Ulmus campestris]] (IV/II), [[Torilis arvensis]] (V/I), [[Solanum dulcamara]] (III/III), [[Populus alba]] (IV/II), [[Silene baccifera|Cucubalus baccifer]] (III/II), [[Bryonia dioica]] (III/II), [[Euphorbia amygdaloides]] var. (IV/I), [[Humulus lupulus]] (II/III), [[Ficaria verna|Ficaria grandiflora]] (II/I), [[Carex pendula]] (I), [[Pastinaca urens]] (I), [[Circaea lutetiana]] (I) ; tg. Al. [[Galium mollugo]] ssp. dumetorum (V/V), tg. Al. [[Saponaria officinalis]] (V/V), tg. Al. [[Populus nigra]] (III/III), tg. Al. [[Salix alba]] (III/III), tg. Al. [[Rubus caesius]] (III/III), tg. As. [[Iris foetidissima]] (II), tg. As. [[Acer negundo]] (I) ; classe ([[Querceto-Fagetea]]) : [[Clematis vitalba]] (III/IV), [[Cornus sanguinea]] (III), [[Corylus avellana]] (II), [[Rosa canina]] ssp. (I), tg. Al. [[Helleborus foetidus]] (II), tg. As. [[Buxus sempervirens]] (I), tg. Al. [[Coronilla emerus]] (I). Compagnes : [[Rubus ulmifolius]] (IV/IV), [[Ranunculus repens]] (V/II), [[Arctium minus]] (IV/II), [[Mentha rotundifolia]] (III/III), [[Urtica dioica]] (II/III), [[Poa trivialis]] (III/II), [[Dactylis glomerata]] (III/II). Différentielles de la sous-ass. rumicetosum : [[Equisetum arvense]] (V/II), [[Rumex conglomeratus]] (V/II), [[Persicaria lapathifolia]] (V/I), [[Lycopus europaeus]] (IV), [[Scirpoides holoschoenus]] (III), [[Lysimachia vulgaris]] (III), [[Lythrum salicaria]] (III) ; de la sous-ass. salicetosum incanae : [[Calystegia sepium|Convolvulus sepium]] (II/IV), [[Corylus avellana]] (II), [[Chelidonium majus]] (II).
@@ -56,3 +53,8 @@ Sous-unités :
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Saponario%20officinalis-Salicetum%20purpureae.png)
+
+## Synonymes
+- Salicetum elaeagno - daphnoidis (Braun-Blanq. 1940) Moor 1958
+- Ass. à Salix purpurea et Salix atrocinerea Br.-Bl. 1931 n. n (d'après Braun-Blanquet (1952))
+- ass. à Saponaria officinalis et Salix incana Tchou 1947 (d'après Braun-Blanquet (1952))

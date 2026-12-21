@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Campanula eriocarpa M.Bieb., 1808 (cd_nom 87637)
+- Campanula macrantha DC. (cd_nom 87675)
+- Drymocodon latifolium (L.) Fourr., 1869 (cd_nom 95465)
+- Trachelioides latifolia (L.) Opiz, 1839 (cd_nom 126926)

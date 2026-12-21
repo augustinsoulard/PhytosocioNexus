@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga mixta sensu Loret (cd_nom 620603)
+- Saxifraga nervosa subsp. cebennensis (Rouy & E.G.Camus) Bonnier, 1921 (cd_nom 140661)
+- Saxifraga prostiana (Ser.) Luizet, 1912 (cd_nom 121155)
+- Saxifraga pubescens var. prostiana Ser., 1830 (cd_nom 151254)

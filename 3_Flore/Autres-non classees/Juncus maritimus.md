@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Juncastrum maritimum (Lam.) Fourr., 1869 (cd_nom 104083)
+- Juncus arabicus (Asch. & Buchenau) Adamson, 1935 (cd_nom 104122)
+- Juncus broteroi Steud., 1855 (cd_nom 104143)
+- Juncus maritimus var. arabicus Asch. & Buchenau, 1882 (cd_nom 619776)
+- Juncus nevskii Krecz. & Gontsch., 1935 (cd_nom 104274)
+- Juncus paui Sennen, 1925 (cd_nom 104293)
+- Juncus ponticus Steven, 1857 (cd_nom 104299)

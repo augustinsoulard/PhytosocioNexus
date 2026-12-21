@@ -35,3 +35,14 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Amorea platyphylla (Michx.) Delile, 1844 (cd_nom 1022342)
+- Amoreuxia platyphylla (Michx.) Moq., 1827 (cd_nom 1022341)
+- Chenopodium radiatum (Desf.) Schrad., 1809 (cd_nom 90796)
+- Cyclolepis platyphylla (Michx.) Moq., 1834 (cd_nom 93717)
+- Cycloloma atriplicifolium (Spreng.) J.M.Coult., 1894 (cd_nom 93718)
+- Cycloloma platyphyllum (Michx.) Moq., 1840 (cd_nom 93719)
+- Salsola atriplicifolia Spreng., 1801 (cd_nom 120587)
+- Salsola platyphylla Michx., 1803 (cd_nom 619196)
+- Salsola radiata Desf., 1803 (cd_nom 1022314)

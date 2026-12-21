@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Armarintea morisonii Bubani, 1899 (cd_nom 82058)
+- Armarintea trifida (Mill.) Samp., 1914 (cd_nom 82059)
+- Cachrys laevigata Lam., 1783 (cd_nom 87160)
+- Cachrys libanotis Gouan, 1773 (cd_nom 87161)
+- Cachrys morisonii All., 1789 (cd_nom 87163)
+- Cachrys trifida Mill., 1768 (cd_nom 87165)

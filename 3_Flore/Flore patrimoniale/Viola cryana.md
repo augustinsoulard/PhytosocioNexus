@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Viola gracilis subsp. cryana (Gillot) P.Fourn., 1936 (cd_nom 155077)
+- Viola hispida subsp. cryana (Gillot) P.Fourn., 1928 (cd_nom 142343)
+- Viola tricolor proles cryana (Gillot) Rouy & Foucaud, 1896 (cd_nom 154217)

@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cochranea anchusifolia (Poir.) Gürke, 1893 (cd_nom 92080)
+- Heliophytum anchusifolium (Poir.) DC., 1845 (cd_nom 1013959)
+- Heliotropium anchusifolium Poir., 1813 (cd_nom 101134)

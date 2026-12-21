@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Halimium lasianthum (Lam.) Spach, 1836 (cd_nom 100723)
+- Halimium lasianthum subsp. striata (cd_nom 160016)
+- Helianthemum lasianthum (Lam.) Pers., 1806 (cd_nom 1002089)

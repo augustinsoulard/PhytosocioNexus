@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cerefolium sativum (Lam.) Besser, 1809 (cd_nom 90238)
+- Chaerefolium cerefolium (L.) Schinz & Thell., 1909 (cd_nom 90323)
+- Chaerophyllum cerefolium (L.) Crantz, 1767 (cd_nom 90333)
+- Chaerophyllum sativum Lam., 1779 (cd_nom 90351)
+- Scandix cerefolium L., 1753 (cd_nom 121435)
+- Scandix tenuifolia Salisb., 1796 (cd_nom 121457)
+- Selinum cerefolium (L.) E.H.L.Krause, 1904 (cd_nom 122331)

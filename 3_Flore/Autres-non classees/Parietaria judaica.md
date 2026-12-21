@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Parietaria canescens Blume, 1856 (cd_nom 112406)
+- Parietaria diffusa Mert. & W.D.J.Koch, 1823 (cd_nom 112408)
+- Parietaria officinalis subsp. diffusa (Mert. & W.D.J.Koch) Schübl. & G.Martens, 1834 (cd_nom 138602)
+- Parietaria officinalis subsp. diffusa Arcang., 1882 (cd_nom 138603)
+- Parietaria officinalis subsp. judaica (L.) Bég., 1908 (cd_nom 138605)
+- Parietaria officinalis subsp. ramiflora sensu P.Fourn., 1935 (cd_nom 138606)
+- Parietaria punctata Willd., 1806 (cd_nom 112414)
+- Parietaria ramiflora Moench, 1794 (cd_nom 112415)
+- Parietaria vulgaris Hill, 1756 (cd_nom 112417)

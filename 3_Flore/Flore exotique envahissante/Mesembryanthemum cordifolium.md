@@ -31,7 +31,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Absente ; Pyrénées : Absente ; Méd. Occ. : Alerte ; Méd. PACA : Emergente ; Massif Central : Absente ; Alpine : Absente
 
 **Description** :
-- ** Port** : plante rampante.
+- **Port** : plante rampante.
 - **Feuilles **: succulentes, pétiolées, opposées, largement ovales en coeur.
 - **Tige** : rameaux étalés.
 - **Fleurs** : roses ou pourpres, isolées et pédonculées à l'aisselles des feuilles, de 8 à 15 mm, à sépales inégaux. Floraison de mai à octobre.
@@ -46,12 +46,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **Local : **En région PACA : Dans les Alpes-Maritimes, son comportement laisse penser qu'elle a un potentiel envahissant important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
+**Impacts écologiques** : **Local:** En région PACA : Dans les Alpes-Maritimes, son comportement laisse penser qu'elle a un potentiel envahissant important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
 
-**D'après la bibliographie : **Elle forme des tapis denses, quasi monospécifiques, là où elle se naturalise. En Amérique du Nord, l'espèce se substitue à la végétation environnante et grimpe sur les nombreux substrats qu'elle traverse. Elle a été utilisée dans l'aménagement paysager adjacent aux zones riveraines dans l'interface urbaine, de sorte que l'espèce peut facilement se propager et dominer des zones riveraines et humides plus naturelles.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'espèce participe à la modification du paysage, engendrée par des peuplements denses.
-**Aspects positifs** : **D'après la bibliographie : **C'est une plante ornementale très appréciée et commercialisée chez les pépiniéristes et les jardineries.
+**D'après la bibliographie:** Elle forme des tapis denses, quasi monospécifiques, là où elle se naturalise. En Amérique du Nord, l'espèce se substitue à la végétation environnante et grimpe sur les nombreux substrats qu'elle traverse. Elle a été utilisée dans l'aménagement paysager adjacent aux zones riveraines dans l'interface urbaine, de sorte que l'espèce peut facilement se propager et dominer des zones riveraines et humides plus naturelles.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'espèce participe à la modification du paysage, engendrée par des peuplements denses.
+**Aspects positifs** : **D'après la bibliographie:** C'est une plante ornementale très appréciée et commercialisée chez les pépiniéristes et les jardineries.
 
 **Gestion** :
 - **Prévention** : Éviter de le planter.
@@ -77,9 +77,9 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 - **UF (University of Florida), 2017.** Assessment of non-native plants in Florida's natural areas. *Aptenia cordifolia*. Disponible sur : https://assessment.ifas.ufl.edu/site/assets/files/1396/aptenia_cordifolia_wra2017-1.pdf (page consultée le 09/04/2021)
 - **Webb C. J., Sykes W. R. & Garnock-Jones P. J., 1988.** Flora of New Zealand, Volume IV: Naturalised pteridophytes, gymnosperms, dicotyledons. Botany Division, DSIR, Christchurch, 1365 p.
 
-**Citation recommandée** : **CBNMed, 2021.** Mesembryanthemum cordifolium [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Mesembryanthemum cordifolium* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=108389)
 
@@ -101,3 +101,8 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Aptenia cordifolia (L.f.) Schwantes, 1928 (cd_nom 83235)
+- Litocarpus cordifolius (L.f.) L.Bolus, 1926 (cd_nom 106410)
+- Tetracoilanthus cordifolius (L.f.) Rappa & Camarrone, 1954 (cd_nom 125929)

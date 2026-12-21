@@ -51,3 +51,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Oenothera erythrosepala (Borbás) Borbás, 1903 (cd_nom 109923)
+- Oenothera glazioviana f. glazioviana Micheli, 1875 (cd_nom 613798)
+- Oenothera glazioviana f. rubricalyx (R.R.Gates) Lambinon, 2004 (cd_nom 613797)
+- Oenothera glazioviana var. azorica Rostański (cd_nom 718729)
+- Oenothera glazioviana var. glazioviana Micheli, 1875 (cd_nom 718730)
+- Oenothera grandiflora subsp. erythrosepala (Borbás) Á.Löve & D.Löve, 1961 (cd_nom 138153)
+- Oenothera lamarckiana auct. non Ser., 1828 (cd_nom 109934)
+- Oenothera lamarckiana de Vries, 1901 (cd_nom 109935)
+- Oenothera rubricalyx R.R.Gates, 1908 (cd_nom 109957)
+- Oenothera vrieseana H.Lév., 1909 (cd_nom 620010)
+- Onagra erythrosepala Borbás, 1902 (cd_nom 620011)

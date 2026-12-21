@@ -32,3 +32,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster catalaunicus Willk. & Costa, 1859 (cd_nom 621599)

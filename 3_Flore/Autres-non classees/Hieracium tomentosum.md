@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Andryala lanata L., 1759 (cd_nom 82564)
+- Hieracium perrieri Arv.-Touv., 1913 (cd_nom 102331)

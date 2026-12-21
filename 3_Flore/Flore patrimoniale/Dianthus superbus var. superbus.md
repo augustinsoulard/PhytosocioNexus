@@ -32,3 +32,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Dianthus schizopetalus Wallr., 1840 (cd_nom 94821)
+- Dianthus superbus subsp. superbus L., 1755 (cd_nom 133886)
+- Dianthus superbus subsp. typicus Oberd. (cd_nom 619266)
+- Dianthus superbus var. nanus Rouy & Foucaud, 1896 (cd_nom 146152)
+- Dianthus wimmeri Wich., 1854 (cd_nom 94852)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Hypericum sparsiflorum Schur, 1877 (cd_nom 103350)
+- Hypericum x acutoides H. Lév., 1917 (cd_nom 103338)

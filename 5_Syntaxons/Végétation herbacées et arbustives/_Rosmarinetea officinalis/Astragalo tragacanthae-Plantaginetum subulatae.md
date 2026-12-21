@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à [[Plantago subulata]] et [[Astragalus tragacantha]] Molin. 1934. 
 
 **Description :** Végétation herbacée vivace, au recouvrement variable et d’extension spatiale, le plus souvent réduite, remarquable par l’importance prise par les chaméphytes au port en boule compacte caractéristique et en particulier par l’épineuse [[Astragalus tragacantha]]. 
 
@@ -35,3 +34,6 @@ Syn. : Ass. à [[Plantago subulata]] et [[Astragalus tragacantha]] Molin. 1934.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Astragalo%20tragacanthae-Plantaginetum%20subulatae.png)
+
+## Synonymes
+- Ass. à [[Plantago subulata]] et [[Astragalus tragacantha]] Molin. 1934

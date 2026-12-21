@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Arbutus integrifolia Lam., 1783 (cd_nom 1008809)
+- Arbutus serratifolia Lodd., 1822 (cd_nom 83479)

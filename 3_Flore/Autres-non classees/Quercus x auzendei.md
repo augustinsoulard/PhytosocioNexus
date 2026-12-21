@@ -22,3 +22,15 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Quercus agrifolia Batt. & Trab., 1890 (cd_nom 1006530)
+- Quercus coccifera subsp. auzandei (Gren. & Godr.) Batt., 1890 (cd_nom 139560)
+- Quercus comari Albert, 1902 (cd_nom 116809)
+- Quercus denudata Albert, 1902 (cd_nom 116812)
+- Quercus integrata Albert, 1902 (cd_nom 116707)
+- Quercus reynieri Albert, 1902 (cd_nom 116840)
+- Quercus x airensis Franco & Vasc., 1954 (cd_nom 116797)
+- Quercus x auzandri Gren. & Godr., 1856 (cd_nom 116801)
+- Quercus x catalaunica Sennen, 1912 (cd_nom 116808)
+- Quercus x mestoides Reyn., 1902 (cd_nom 116833)

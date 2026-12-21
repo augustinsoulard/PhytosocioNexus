@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cerinthe acuta Moench, 1794 (cd_nom 90243)
+- Cerinthe connivens Clairv., 1811 (cd_nom 90250)
+- Cerinthe glabra Scop. ex Nyman, 1881 (cd_nom 619091)

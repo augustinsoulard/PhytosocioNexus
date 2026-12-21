@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Centranthus angustifolius proles lecoqii (Jord.) Rouy, 1903 (cd_nom 152964)
+- Centranthus angustifolius subsp. lecoqii (Jord.) Nyman, 1879 (cd_nom 133056)
+- Centranthus angustifolius subsp. lecoqii (Jord.) Mateo & Figuerola, 1987 (cd_nom 133057)
+- Centranthus angustifolius var. lecoqii (Jord.) Lange, 1865 (cd_nom 145380)

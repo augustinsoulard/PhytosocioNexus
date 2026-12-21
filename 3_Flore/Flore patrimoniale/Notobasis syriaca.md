@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Carduus obvallatus Salzm., 1821 (cd_nom 88168)
+- Carduus syriacus L., 1753 (cd_nom 88206)
+- Cirsium bracteatum Link, 1834 (cd_nom 91294)
+- Cirsium cynaroides Lam. (cd_nom 91318)
+- Cirsium maculatum Moench, 1794 (cd_nom 91366)
+- Cirsium syriacum (L.) Gaertn., 1791 (cd_nom 91417)
+- Cirsium syriacum var. bracteatum (Link) Rouy, 1905 (cd_nom 145584)
+- Cnicus syriacus (L.) Roth, 1794 (cd_nom 91996)

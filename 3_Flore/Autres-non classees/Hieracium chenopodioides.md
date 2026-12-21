@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium lemovicense Sudre, 1915 (cd_nom 611278)

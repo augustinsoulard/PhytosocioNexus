@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Oreosedum brevifolium (DC.) Grulich, 1984 (cd_nom 111241)
+- Sedum brevifolium var. cineritium Merino, 1905 (cd_nom 1004504)
+- Sedum cineritium (Merino) Merino, 1909 (cd_nom 122142)
+- Sedum dasyphyllum subsp. brevifolium (DC.) Rouy & E.G.Camus, 1901 (cd_nom 140857)
+- Sedum sphaericum Lapeyr., 1813 (cd_nom 122262)

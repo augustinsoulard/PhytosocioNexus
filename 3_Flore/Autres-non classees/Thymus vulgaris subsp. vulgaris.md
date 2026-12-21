@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Thymus ilerdensis González ex Costa, 1877 (cd_nom 126532)
+- Thymus vulgaris subsp. palearensis (O.Bolòs & Vigo) O.Bolòs & Vigo, 1983 (cd_nom 141756)
+- Thymus vulgaris var. capitatus Willk., 1868 (cd_nom 1012241)
+- Thymus vulgaris var. palearensis O.Bolòs & Vigo, 1974 (cd_nom 152140)
+- Thymus vulgaris var. verticillatus Willk., 1868 (cd_nom 1012242)
+- Thymus webbianus Rouy, 1884 (cd_nom 126583)

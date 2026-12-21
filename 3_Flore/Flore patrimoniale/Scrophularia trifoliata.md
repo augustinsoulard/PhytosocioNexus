@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Scrophularia mellifera auct. non Aiton, 1789, sensu Loisel., 1828 (cd_nom 122024)
+- Scrophularia sambucifolia auct. non L., 1753, sensu Duby (cd_nom 122044)
+- Scrophularia trifoliata var. integrifolia Gamisans, 1992 (cd_nom 151353)
+- Scrophularia trifoliata var. trifoliata L., 1759 (cd_nom 151354)

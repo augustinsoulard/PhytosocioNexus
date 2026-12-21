@@ -39,3 +39,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 2
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Juncus alpinoarticulatus subsp. atricapillus (Drejer ex Lange) Reichg., 1964 (cd_nom 619771)
+- Juncus anceps var. atricapillus (Drejer ex Lange) Buchenau, 1883 (cd_nom 147895)
+- Juncus atricapillus Drejer, 1838 (cd_nom 104131)
+- Juncus atricapillus Drejer ex Lange, 1851 (cd_nom 1051753)
+- Phylloschoenus anceps (Laharpe) Fourr., 1869 (cd_nom 113312)
+- Verojuncus anceps (Laharpe) Záv.Drábk. & Proćków, 2023 (cd_nom 1052255)

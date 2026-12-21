@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hyacinthus umbellatus (L.) E.H.L.Krause, 1906 (cd_nom 103094)
+- Ornithogalum affine Boreau, 1857 (cd_nom 966512)
+- Ornithogalum angustifolium Boreau, 1847 (cd_nom 111311)
+- Ornithogalum umbellatum subsp. umbellatum L., 1753 (cd_nom 159931)
+- Ornithogalum umbellatum var. angustifolium (Boreau) Rouy, 1910 (cd_nom 149084)
+- Ornithogalum umbellatum var. angustifolium (Boreau) Gren. & Godr., 1856 (cd_nom 149085)

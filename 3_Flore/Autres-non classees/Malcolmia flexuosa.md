@@ -21,3 +21,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Cheiranthus flexuosus Sm., 1813 (cd_nom 90611)
+- Malcolmia flexuosa subsp. flexuosa (Sm.) Sm., 1831 (cd_nom 137554)
+- Malcolmia maritima auct. non W.T.Aiton, 1812 (cd_nom 946889)
+- Wilckia flexuosa (Sm.) Halácsy, 1895 (cd_nom 130099)

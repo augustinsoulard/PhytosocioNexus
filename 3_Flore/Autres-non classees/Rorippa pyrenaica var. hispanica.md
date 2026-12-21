@@ -34,3 +34,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Nasturtium hispanicum Boiss. & Reut., 1849 (cd_nom 109412)
+- Nasturtium pyrenaicum subsp. hispanicum (Boiss. & Reut.) Nyman, 1878 (cd_nom 138041)
+- Rorippa hispanica (Boiss. & Reut.) Willk., 1880 (cd_nom 117938)
+- Rorippa pyrenaica proles hispanica (Boiss. & Reut.) Rouy & Foucaud, 1895 (cd_nom 153880)
+- Rorippa pyrenaica subsp. hispanica (Boiss. & Reut.) Kerguélen, 1987 (cd_nom 139998)
+- Rorippa stylosa subsp. hispanica (Boiss. & Reut.) Kerguélen, 1993 (cd_nom 139999)

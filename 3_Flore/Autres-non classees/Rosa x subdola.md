@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rosa x anisopoda Christ ex Gremli, 1881 (cd_nom 118615)
+- Rosa x formosula Gren., 1875 (cd_nom 118677)
+- Rosa x hyana Préaub. & Bouvet, 1899 (cd_nom 118698)

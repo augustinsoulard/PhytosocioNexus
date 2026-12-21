@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Heracleum acutifolium Arv.-Touv., 1872 (cd_nom 101260)
+- Heracleum alpinum subsp. juranum (Genty) Rouy & E.G.Camus, 1901 (cd_nom 135282)
+- Heracleum dissectum Ledeb., 1829 (cd_nom 101275)
+- Heracleum juranum Genty, 1887 (cd_nom 101282)
+- Heracleum palmatum Arv.-Touv., 1871 (cd_nom 101290)
+- Heracleum sphondylium subsp. alpinum (L.) Bonnier & Layens, 1894 (cd_nom 135292)
+- Heracleum sphondylium subsp. juranum (Genty) Thell. (cd_nom 135300)
+- Sphondylium alpinum (L.) Scop. ex Caruel, 1889 (cd_nom 124603)

@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Clematis chinensis Osbeck, 1771 (cd_nom 91861)
+- Clematis erecta All., 1785 (cd_nom 91866)
+- Clematis lathyrifolia Besser ex Rchb., 1832 (cd_nom 161750)
+- Clematis recta proles lathyrifolia (Besser ex Rchb.) Bonnier (cd_nom 161751)
+- Clematitis recta (L.) Moench, 1794 (cd_nom 91892)

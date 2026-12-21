@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Hieracium breviscapum DC., 1815 (cd_nom 101738)
+- Hieracium candollei Monnier, 1829 (cd_nom 101772)
+- Hieracium glaciale subsp. pumilum Nyman, 1879 (cd_nom 135713)
+- Hieracium pumilum Lapeyr., 1813 (cd_nom 102432)

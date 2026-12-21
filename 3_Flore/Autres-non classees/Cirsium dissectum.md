@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Carduus anglicus Lam., 1785 (cd_nom 88069)
+- Carduus cirsium Mill., 1768 (cd_nom 88098)
+- Carduus dissectus L., 1753 (cd_nom 88109)
+- Carduus pratensis Huds., 1778 (cd_nom 88188)
+- Cirsium anglicum (Lam.) DC., 1805 (cd_nom 91284)
+- Cirsium bulbosum subsp. anglicum (Lam.) Bonnier & Layens, 1894 (cd_nom 133307)
+- Cirsium pratense (Huds.) Druce, 1930 (cd_nom 91391)
+- Cirsium tuberosum proles anglicum (Lam.) Rouy, 1905 (cd_nom 152986)
+- Cirsium tuberosum subsp. anglicum (Lam.) Braun-Blanq., 1923 (cd_nom 133338)
+- Cirsium tuberosum subsp. anglicum P.Fourn., 1940 (cd_nom 133339)
+- Cnicus pratensis (Huds.) Willd., 1803 (cd_nom 91984)

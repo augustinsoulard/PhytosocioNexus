@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Illecebrum cymosum L., 1753 (cd_nom 103522)
+- Paronychia cymosa (L.) DC., 1804 (cd_nom 112435)
+- Paronychia echinata Lam., 1779 (cd_nom 112438)

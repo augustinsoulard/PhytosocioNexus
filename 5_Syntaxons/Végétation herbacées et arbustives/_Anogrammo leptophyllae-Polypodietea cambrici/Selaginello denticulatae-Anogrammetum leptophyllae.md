@@ -13,8 +13,6 @@ sources:
 ---
 ## D'après Braun-Blanquet (1952)
 
-**Syn**. : Ass. à Selaginella denticulata et Grammitis leptophylla Mol. 1937
-
 **Espèces indicatrices** : [[Selaginella denticulata]] (3.3), [[Anogramma leptophylla]] (1.1), [[Asplenium obovatum subsp. billotii]] (1.2).
 
 **Écologie** : association surtout cryptogamique, occupant les pentes des petits talus séparant l'association à Laurentia des associations arbustives. Le sol, plus ou moins pierreux et profond, est toujours humide, sans que l'eau y soit stagnante.
@@ -24,3 +22,6 @@ sources:
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Selaginello%20denticulatae-Anogrammetum%20leptophyllae.png)
+
+## Synonymes
+- Ass. à Selaginella denticulata et Grammitis leptophylla Mol. 1937 (d'après Braun-Blanquet (1952))

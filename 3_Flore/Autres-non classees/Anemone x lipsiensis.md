@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Anemone x seemenii E.G.Camus, 1898 (cd_nom 82682)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Urtica iners Forssk., 1775 (cd_nom 128278)
+- Urtica intermedia Formánek, 1896 (cd_nom 128281)
+- Urtica minor Moench, 1794 (cd_nom 128286)
+- Urtica ovalifolia Stokes, 1812 (cd_nom 128289)
+- Urtica parvula Blume, 1856 (cd_nom 128290)
+- Urtica quadristipulata Dulac, 1867 (cd_nom 128294)
+- Urtica verticillata Vahl, 1790 (cd_nom 128299)

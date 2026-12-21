@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bellevalia pendulina Chiov., 1894 (cd_nom 85712)
+- Hyacinthus trifoliatus Ten., 1829 (cd_nom 103093)

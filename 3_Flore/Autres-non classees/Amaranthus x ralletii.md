@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Amaranthus x kappii Aellen (cd_nom 618737)
+- Amaranthus x ozanonii subsp. ralletii (Contré) Lambinon, 2004 (cd_nom 618736)

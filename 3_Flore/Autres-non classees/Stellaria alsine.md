@@ -37,3 +37,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Alsine uliginosa (Murray) Britton, 1894 (cd_nom 81795)
+- Larbrea aquatica A.St.-Hil., 1815 (cd_nom 105034)
+- Larbrea bracteata Rchb., 1842 (cd_nom 105036)
+- Larbrea uliginosa (Murray) Heldmann, 1837 (cd_nom 105040)
+- Larbrea uliginosa (Murray) Rchb., 1841 (cd_nom 161691)
+- Larbrea uliginosa (Murray) Rchb., 1832 (cd_nom 999926)
+- Stellaria adulterina Focke, 1867 (cd_nom 124964)
+- Stellaria aquatica Pollich, 1776 (cd_nom 161690)
+- Stellaria fontana Wulfen, 1786 (cd_nom 124993)
+- Stellaria glacialis Lagger, 1868 (cd_nom 124995)
+- Stellaria hypericifolia Weber, 1780 (cd_nom 125008)
+- Stellaria lateriflora Krock., 1790 (cd_nom 125010)
+- Stellaria tenella Bellardi ex Colla, 1833 (cd_nom 125041)
+- Stellaria uliginosa Murray, 1770 (cd_nom 125044)
+- Stellaria uliginosa var. alpicola Beck, 1890 (cd_nom 152053)
+- Stellaria uliginosa var. glacialis (Lagger) Burnat, 1892 (cd_nom 152054)
+- Stellaria undulata Thunb., 1784 (cd_nom 125046)

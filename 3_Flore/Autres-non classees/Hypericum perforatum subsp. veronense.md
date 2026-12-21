@@ -36,3 +36,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Hypericum foliosissimum Koidz., 1934 (cd_nom 103280)
+- Hypericum microphyllum Jord., 1855 (cd_nom 103300)
+- Hypericum perforatum subsp. angustifolium (DC.) A.Fröhl., 1911 (cd_nom 136756)
+- Hypericum perforatum subsp. microphyllum (Jord.) Debeaux, 1898 (cd_nom 136758)
+- Hypericum perforatum var. angustifolium DC., 1815 (cd_nom 147805)
+- Hypericum perforatum var. mediterraneum Rouy & Foucaud, 1896 (cd_nom 147807)
+- Hypericum perforatum var. stenophyllum (Opiz) Wimm. & Grab., 1829 (cd_nom 1014103)
+- Hypericum perforatum var. veronense (Schrank) Ces., 1844 (cd_nom 136760)
+- Hypericum perforatum var. veronense (Schrank) Nyman, 1878 (cd_nom 147808)
+- Hypericum perforatum var. veronense (Schrank) P. Fourn., 1936 (cd_nom 147809)
+- Hypericum stenophyllum Opiz, 1825 (cd_nom 103327)
+- Hypericum veronense Schrank, 1811 (cd_nom 103333)

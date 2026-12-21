@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus gnaphaloides Cirillo, 1788 (cd_nom 88124)
+- Chamaepeuce ghaphaloides (Cirillo) DC., 1838 (cd_nom 90500)
+- Cirsium gnaphaloides (Cirillo) Spreng., 1826 (cd_nom 91342)
+- Cnicus chamaepeuce Ten., 1810 (cd_nom 91954)
+- Cnicus gnaphaloides (Cirillo) Willd. ex Spreng., 1826 (cd_nom 160107)

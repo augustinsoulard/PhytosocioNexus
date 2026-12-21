@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chrysanthemum leucanthemum subsp. subglaucum (de Laramb.) Guin., 1982 (cd_nom 133278)
+- Chrysanthemum subglaucum (de Laramb.) Braun-Blanq., 1933 (cd_nom 91077)
+- Leucanthemum candolleanum Martrin-Donos, 1864 (cd_nom 991639)
+- Leucanthemum maximum subp. subglaucum (de Laramb.) Nyman, 1889 (cd_nom 991621)
+- Leucanthemum occitanicum Sudre, 1894 (cd_nom 105805)
+- Leucanthemum vulgare subsp. subglaucum (de Laramb.) Bonnier, 1922 (cd_nom 137269)
+- Leucanthemum vulgare var. subglaucum (de Laramb.) Rouy, 1903 (cd_nom 148188)

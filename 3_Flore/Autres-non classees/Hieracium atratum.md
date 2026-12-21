@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium murorum subsp. atratum (Fr.) Bonnier, 1924 (cd_nom 135957)
+- Hieracium nigrescens subsp. atratum (Fr.) Zahn, 1921 (cd_nom 136017)
+- Hieracium wiesbaurianum subsp. lineatoides Zahn, 1921 (cd_nom 136569)

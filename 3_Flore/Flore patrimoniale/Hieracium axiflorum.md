@@ -15,3 +15,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : VU
+
+## Synonymes
+- Hieracium aphyllum subsp. axiflorum (Arv.-Touv. & Briq.) Zahn, 1921 (cd_nom 135389)

@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Genista nigricans (L.) Scheele, 1843 (cd_nom 979936)
+- Lembotropis nigricans (L.) Griseb., 1843 (cd_nom 105420)

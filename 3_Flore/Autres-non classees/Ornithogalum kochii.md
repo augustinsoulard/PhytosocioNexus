@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ornithogalum orthophyllum subsp. kochii (Parl.) Zahar., 1978 (cd_nom 620056)
+- Ornithogalum umbellatum subsp. kochii (Parl.) Maire & Weiller, 1958 (cd_nom 1049513)

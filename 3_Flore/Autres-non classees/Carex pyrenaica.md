@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Callistachys pyrenaica (Wahlenb.) Heuff., 1844 (cd_nom 87459)
+- Carex acutissima Degl. ex Loisel., 1807 (cd_nom 88319)
+- Carex denudata Lapeyr., 1818 (cd_nom 88464)
+- Carex fontanesiana DC., 1805 (cd_nom 88516)
+- Carex grosseckii Heuff. ex Boott, 1867 (cd_nom 88552)
+- Carex marchandiana Lapeyr. ex Spreng., 1826 (cd_nom 88658)
+- Carex micropoda C.A.Mey., 1831 (cd_nom 88676)
+- Carex micropodioides V.I.Krecz., 1935 (cd_nom 88677)
+- Carex pulicarioides Ramond ex Poir., 1813 (cd_nom 88801)
+- Carex ramondiana DC., 1805 (cd_nom 88810)
+- Heuffelia pyrenaica (Wahlenb.) Opiz, 1845 (cd_nom 101523)
+- Psyllophora pyrenaica (Wahlenb.) Schur, 1866 (cd_nom 116252)

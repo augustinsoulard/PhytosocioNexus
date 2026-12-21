@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Aegilops bicornis auct. non (Forssk.) Jaub. & Spach, 1850 (cd_nom 618669)
+- Aegilops ligustica (Savign.) Coss., 1864 (cd_nom 80283)
+- Aegilops speltoides auct. non Tausch, 1837 (cd_nom 618670)
+- Aegilops speltoides f. ligustica (Savign.) K.Hammer, 1980 (cd_nom 161995)
+- Aegilops speltoides var. ligustica (Savign.) Fiori, 1907 (cd_nom 161994)
+- Agropyron ligusticum Savign., 1847 (cd_nom 160021)
+- Triticum ligusticum (Savign.) Walp., 1852 (cd_nom 161996)

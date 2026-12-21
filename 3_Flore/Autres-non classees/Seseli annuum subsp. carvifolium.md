@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Seseli annuum subsp. carvifolium (Bonnier & Layens) P.Fourn. (cd_nom 141034)
+- Seseli bienne subsp. carvifolium (Vill.) Rouy & E.G.Camus, 1901 (cd_nom 141036)
+- Seseli carvifolium Vill., 1779 (cd_nom 123010)
+- Seseli coloratum var. carvifolium (Vill.) Burnat, 1906 (cd_nom 151589)
+- Seseli montanum subsp. carvifolium Bonnier & Layens, 1894 (cd_nom 141042)

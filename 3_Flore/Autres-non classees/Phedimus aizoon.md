@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Anacampseros aizoon (L.) Haw., 1812 (cd_nom 82219)
+- Sedum aizoon L., 1753 (cd_nom 122103)
+- Sedum maximowiczii Regel, 1866 (cd_nom 122202)
+- Sedum woodwardii N.E.Br., 1912 (cd_nom 122284)

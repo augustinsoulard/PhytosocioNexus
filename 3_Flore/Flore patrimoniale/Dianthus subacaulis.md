@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dianthus furcatus subsp. subacaulis (Vill.) Graebn., 1915 (cd_nom 133844)
+- Dianthus pungens subsp. subacaulis (Vill.) Bernal, M.Laínz, Muñoz Garm. & Pedrol, 1987 (cd_nom 133861)
+- Dianthus subacaulis subsp. subacaulis Vill., 1789 (cd_nom 133882)
+- Dianthus virgineus var. subacaulis (Vill.) Ser., 1824 (cd_nom 146160)

@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acetosa bucephalophora (L.) Fourr., 1869 (cd_nom 79833)
+- Bucephalophora aculeata Pau, 1887 (cd_nom 86852)
+- Lapathum bucephalophorum (L.) Lam., 1779 (cd_nom 104948)
+- Rumex aculeatus L., 1759 (cd_nom 119422)

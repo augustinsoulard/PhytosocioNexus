@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Typha x elata Boreau, 1857 (cd_nom 128099)

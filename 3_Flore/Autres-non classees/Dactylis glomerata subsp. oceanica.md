@@ -33,3 +33,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Dactylis glomerata var. congesta Le Gall, 1852 (cd_nom 145925)

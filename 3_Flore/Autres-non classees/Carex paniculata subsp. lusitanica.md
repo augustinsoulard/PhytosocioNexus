@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex lusitanica Willd., 1805 (cd_nom 88650)
+- Loxotrema lusitanica (Willd.) Raf., 1840 (cd_nom 106732)
+- Vignea paniculata subsp. lusitanica (Willd.) Soják, 1980 (cd_nom 142261)

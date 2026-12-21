@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Seseli glaucum auct. non L., 1753 (cd_nom 123025)
+- Seseli montanum var. glaucum sensu P.Fourn., 1937 (cd_nom 151596)

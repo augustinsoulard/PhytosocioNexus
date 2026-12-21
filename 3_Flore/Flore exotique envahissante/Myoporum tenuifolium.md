@@ -33,3 +33,6 @@ sources:
 * **Indigénat (TAXREF v18)** : Q
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Pogonia integerrima Lag., 1816 (cd_nom 114476)

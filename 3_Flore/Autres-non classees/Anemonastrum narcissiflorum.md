@@ -38,3 +38,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Anemonastrum narcissiflorum subsp. narcissiflorum (L.) Holub, 1973 (cd_nom 965458)
+- Anemone dubia Bellardi, 1792 (cd_nom 82611)
+- Anemone laxa (Ulbr.) Juz., 1937 (cd_nom 82627)
+- Anemone narcissiflora L., 1753 (cd_nom 608022)
+- Anemone narcissiflora f. laxa Ulbr., 1906 (cd_nom 618764)
+- Anemone narcissiflora subsp. europaea Pawł., 1956 (cd_nom 131400)
+- Anemone narcissiflora subsp. narcissiflora L., 1753 (cd_nom 131401)
+- Anemone narcissiflora var. monantha DC., 1817 (cd_nom 143544)
+- Anemone narcissifolia L., 1753 (cd_nom 82636)
+- Anemone narcissifolia subsp. narcissifolia L., 1753 (cd_nom 131402)
+- Anemone umbellata Dulac, 1867 (cd_nom 82668)
+- Anemone umbellata Lam., 1779 (cd_nom 1056304)
+- Anemonidium narcissiflorum (L.) Christenh. & Byng, 2018 (cd_nom 1056300)
+- Homalocarpus narcissiflorus (L.) Schur, 1866 (cd_nom 102923)
+- Pulsatilla narcissiflora (L.) Schrank, 1789 (cd_nom 116451)

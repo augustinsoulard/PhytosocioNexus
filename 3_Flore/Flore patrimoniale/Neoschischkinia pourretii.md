@@ -41,3 +41,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Agrostis anemagrostoides Trin. ex Spreng., 1821 (cd_nom 80568)
+- Agrostis effusa Spreng., 1825 (cd_nom 80622)
+- Agrostis muelleri J.Presl & C.Presl, 1845 (cd_nom 80678)
+- Agrostis pallida DC., 1815 (cd_nom 80690)
+- Agrostis perezii Sennen, 1936 (cd_nom 80700)
+- Agrostis pourretii Willd., 1780 (cd_nom 80706)
+- Agrostis salmantica (Lag.) Kunth, 1829 (cd_nom 80734)
+- Agrostis scabrescens Maire & Sennen, 1933 (cd_nom 80736)
+- Bromidium pourretii (Willd.) Pilg., 1938 (cd_nom 86509)
+- Trichodium salmanticum Lag., 1816 (cd_nom 127158)

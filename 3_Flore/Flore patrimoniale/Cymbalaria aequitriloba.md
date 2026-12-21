@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Antirrhinum aequitrilobum Viv., 1824 (cd_nom 83012)
+- Cymbalaria aequitriloba subsp. aequitriloba (Viv.) A.Chev., 1937 (cd_nom 133586)
+- Cymbalaria aequitriloba subsp. insularis (Rouy) Gamisans, 1985 (cd_nom 133587)
+- Linaria aequitriloba (Viv.) Spreng., 1825 (cd_nom 106141)
+- Linaria aequitriloba subsp. insularis Rouy, 1909 (cd_nom 137318)
+- Linaria insularis (Rouy) Prain, 1913 (cd_nom 106180)

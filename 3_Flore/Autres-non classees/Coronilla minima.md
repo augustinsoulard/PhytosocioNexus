@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ornithopus minimus (L.) Hornem., 1815 (cd_nom 111416)

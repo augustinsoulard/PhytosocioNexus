@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus hedysaroides L., 1753 (cd_nom 84847)
+- Banalia alpina Bubani, 1899 (cd_nom 85522)
+- Hedysarum alpinum auct. non L., 1753, sensu Jacq. (cd_nom 100821)
+- Hedysarum armenium Boiss., 1860 (cd_nom 100823)
+- Hedysarum caucasicum M.Bieb., 1808 (cd_nom 100830)
+- Hedysarum controversum Crantz, 1769 (cd_nom 100833)
+- Hedysarum hedysaroides subsp. hedysaroides (L.) Schinz & Thell., 1913 (cd_nom 135160)
+- Hedysarum obscurum L., 1759 (cd_nom 100843)
+- Hedysarum sibiricum Poir., 1817 (cd_nom 980131)
+- Hedysarum silicii Lakušić, 1982 (cd_nom 100850)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Carex cerina Dumort., 1827 (cd_nom 88418)
+- Carex frisica H.Koch, 1846 (cd_nom 88520)
+- Carex glauca subsp. trinervis (Degl. ex Loisel.) Asch. & Graebn., 1902 (cd_nom 132727)
+- Osculisa trinervis (Degl. ex Loisel.) Raf., 1840 (cd_nom 111803)
+- Vignea cerina (Dumort.) Rchb., 1830 (cd_nom 129369)

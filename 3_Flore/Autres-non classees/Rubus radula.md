@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus callosus Dumort., 1863 (cd_nom 118998)
+- Rubus fruticosus subsp. radula (Weihe ex Boenn.) Syme, 1864 (cd_nom 140198)
+- Rubus radula subsp. cinerascens Čelak., 1875 (cd_nom 140262)

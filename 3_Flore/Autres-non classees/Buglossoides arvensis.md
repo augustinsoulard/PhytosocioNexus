@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aegonychon arvense (L.) Gray, 1821 (cd_nom 80315)
+- Lithospermum arvense L., 1753 (cd_nom 106379)
+- Lithospermum sylvestre Bubani, 1897 (cd_nom 106407)
+- Margarospermum arvense (L.) Decne., 1844 (cd_nom 107357)
+- Rhytispermum arvense (L.) Link, 1829 (cd_nom 117738)

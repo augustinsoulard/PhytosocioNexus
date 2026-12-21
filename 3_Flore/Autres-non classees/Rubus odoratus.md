@@ -21,3 +21,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Bossekia odorata (L.) Greene, 1906 (cd_nom 811098)
+- Rubacer odoratum (L.) Rydb., 1903 (cd_nom 811068)
+- Rubus columbianus (Millsp.) Rydb., 1901 (cd_nom 811047)
+- Rubus odoratus var. columbianus Millsp., 1892 (cd_nom 811071)

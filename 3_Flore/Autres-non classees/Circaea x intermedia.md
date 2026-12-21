@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Circaea alpestris Wallr., 1840 (cd_nom 91255)
+- Circaea alpina subsp. intermedia (Ehrh.) Bonnier & Layens, 1894 (cd_nom 133299)
+- Circaea x ericetorum Martrin-Donos, 1864 (cd_nom 91266)
+- Circaea x intermedia f. alpina Y.Brahy & Hoff, 2021 (cd_nom 1002055)
+- Circaea x intermedia f. intermedia Ehrh., 1789 (cd_nom 1002061)
+- Circaea x intermedia f. lutetiana Y.Brahy & Hoff, 2021 (cd_nom 1002060)
+- Circaea x intermedia var. ericetorum (Martrin-Donos) Rouy & E.G.Camus, 1901 (cd_nom 145535)
+- Circaea x intermedia var. minor Grognot, 1865 (cd_nom 145536)
+- Ocimastrum x intermedium (Ehrh.) Rupr., 1860 (cd_nom 109793)

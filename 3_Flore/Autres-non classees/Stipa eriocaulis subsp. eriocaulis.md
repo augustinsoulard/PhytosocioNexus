@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Stipa eriocaulis subsp. dvorakii (Martinovský & Moraldo) Moraldo & Ricceri, 2003 (cd_nom 985231)
+- Stipa iberica subsp. bolosii Romo, Sierra, Lluis Torres & Cervi, 1998 (cd_nom 789283)
+- Stipa pennata subsp. dvorakii Martinovský & Moraldo, 1980 (cd_nom 985232)

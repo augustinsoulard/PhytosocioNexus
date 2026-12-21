@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x heterophlomos Franch., 1868 (cd_nom 128696)
+- Verbascum x ramigerum subsp. heterophlomos (Franch.) P.Fourn., 1928 (cd_nom 142122)

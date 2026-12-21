@@ -35,3 +35,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Crataegus amygdaliformis (Vill.) Chalon, 1868 (cd_nom 92816)
+- Pyrus amygdaliformis Vill., 1807 (cd_nom 116559)
+- Pyrus amygdaliformis var. oblongifolia (Spach) Nyman, 1879 (cd_nom 150363)
+- Pyrus amygdaloides Link, 1831 (cd_nom 1006528)
+- Pyrus angustifolia Decne., 1835 (cd_nom 116560)
+- Pyrus communis subsp. amygdaliformis (Vill.) Braun-Blanq., 1919 (cd_nom 139538)
+- Pyrus communis var. amygdaliformis (Vill.) Fiori, 1898 (cd_nom 150365)
+- Pyrus cuneifolia Guss., 1826 (cd_nom 116579)
+- Pyrus oblongifolia Spach, 1834 (cd_nom 116595)
+- Pyrus parviflora Desf., 1808 (cd_nom 116596)
+- Pyrus pyrainus Raf., 1814 (cd_nom 116599)
+- Pyrus salviifolia var. amygdaliformis (Vill.) Griseb., 1843 (cd_nom 150385)
+- Pyrus sinaica Thouin, 1815 (cd_nom 116607)

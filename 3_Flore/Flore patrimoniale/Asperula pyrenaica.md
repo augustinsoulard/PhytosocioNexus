@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asperula cynanchica subsp. pyrenaica (L.) Nyman, 1879 (cd_nom 131771)
+- Asperula tinctoria var. pyrenaica (L.) Rouy, 1903 (cd_nom 143948)
+- Cynanchica pyrenaica (L.) P.Caputo & Del Guacchio, 2020 (cd_nom 1076921)
+- Cynanchica pyrenaica subsp. pyrenaica (L.) P.Caputo & Del Guacchio, 2020 (cd_nom 1076932)

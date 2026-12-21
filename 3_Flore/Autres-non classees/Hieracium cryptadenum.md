@@ -24,3 +24,8 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium cryptadenum subsp. cryptadenum Arv.-Touv., 1894 (cd_nom 162529)
+- Hieracium salevense (Rapin ex Fr.) Zahn, 1906 (cd_nom 102486)
+- Hieracium salevense subsp. salevense (Rapin ex Fr.) Zahn, 1906 (cd_nom 162600)

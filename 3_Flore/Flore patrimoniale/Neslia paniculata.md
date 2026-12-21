@@ -22,3 +22,8 @@ date_maj: "2026-11-26"
 * **Liste rouge nationale** : NT
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : MODERE
+
+## Synonymes
+- Alyssum paniculatum Willd., 1809 (cd_nom 161200)
+- Myagrum paniculatum L., 1753 (cd_nom 108946)
+- Vogelia paniculata (L.) Hornem. (cd_nom 619992)

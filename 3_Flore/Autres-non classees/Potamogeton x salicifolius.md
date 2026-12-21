@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Potamogeton x affinis A.Benn., 1889 (cd_nom 115333)
+- Potamogeton x decipiens Nolte ex W.D.J.Koch, 1844 (cd_nom 620314)

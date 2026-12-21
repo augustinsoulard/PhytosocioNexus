@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Festuca durandoi subsp. fontqueri (Rivas Ponce & Cebolla) Llamas, Acedo, Penas & Pérez Morales, 2002 (cd_nom 789295)
+- Festuca paniculata subsp. fontqueri Cebolla & Rivas Ponce, 1988 (cd_nom 134595)

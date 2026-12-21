@@ -33,3 +33,6 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Chamaerops fortunei Hook., 1860 (cd_nom 90523)

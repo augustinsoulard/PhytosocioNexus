@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurea jacea proles dracunculifolia (Dufour) Rouy, 1905 (cd_nom 152945)
+- Centaurea jacea subsp. dracunculifolia (Dufour) A.Bolòs, 1950 (cd_nom 811199)
+- Jacea dracunculifolia (Dufour) Holub, 1972 (cd_nom 103962)

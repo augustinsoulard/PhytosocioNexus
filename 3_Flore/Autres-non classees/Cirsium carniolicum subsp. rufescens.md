@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cirsium carniolicum auct. non Scop., 1772, sensu H.J.Coste, 1903 (cd_nom 91302)
+- Cirsium carniolicum proles rufescens (Ramond ex DC.) Rouy, 1905 (cd_nom 152982)
+- Cirsium rufescens Ramond ex DC., 1805 (cd_nom 91400)
+- Cnicus rufescens (Ramond ex DC.) Loisel., 1807 (cd_nom 91988)

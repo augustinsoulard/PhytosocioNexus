@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 5
+
+## Synonymes
+- Pinus montana auct. non Mill., 1768, sensu Coste, 1906 (cd_nom 161959)
+- Pinus montana proles uncinata (Ramond ex DC.) P. Fourn., 1934 (cd_nom 153638)
+- Pinus montana proles uncinata (Ramond ex DC.) Rouy, 1913 (cd_nom 153639)
+- Pinus montana subsp. uncinata (Ramond ex DC.) Čelak., 1867 (cd_nom 138837)
+- Pinus montana var. humilior Rouy, 1913 (cd_nom 149493)
+- Pinus montana var. rostrata Antoine, 1840 (cd_nom 620162)
+- Pinus montana var. uncinata (Ramond ex DC.) Heer, 1862 (cd_nom 620166)
+- Pinus mughus var. uncinata (Ramond ex DC.) K.Koch, 1840 (cd_nom 620167)
+- Pinus mugo subsp. rostrata (Antoine) A.E.Murray, 1983 (cd_nom 620163)
+- Pinus mugo subsp. uncinata (Ramond ex DC.) Domin, 1935 (cd_nom 138840)
+- Pinus mugo var. rostrata (Antoine) Hoopes, 1941 (cd_nom 620164)
+- Pinus sanguinea Lapeyr., 1813 (cd_nom 113699)
+- Pinus sylvestris var. uncinata (Ramond ex DC.) Loudon, 1838 (cd_nom 620165)

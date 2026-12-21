@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fedia echinata (L.) Mirb., 1804 (cd_nom 97992)
+- Locusta echinata (L.) Delarbre, 1800 (cd_nom 106443)
+- Valeriana echinata L., 1759 (cd_nom 128395)
+- Valerianella soyeri Buch, 1849 (cd_nom 128493)

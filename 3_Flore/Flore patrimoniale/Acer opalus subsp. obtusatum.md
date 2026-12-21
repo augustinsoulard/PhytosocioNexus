@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Acer aetnense (Tineo ex Strobl) Lojac., 1909 (cd_nom 79729)
+- Acer bosniacum Maly, 1906 (cd_nom 79733)
+- Acer italum var. aetnense Tineo ex Strobl, 1885 (cd_nom 161827)
+- Acer obtusatum Waldst. & Kit. ex Willd., 1806 (cd_nom 79769)
+- Acer obtusatum subsp. obtusatum Waldst. & Kit. ex Willd., 1806 (cd_nom 130710)

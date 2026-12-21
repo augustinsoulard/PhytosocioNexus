@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Taraxacum officinale subsp. aquilonare (Hand.-Mazz.) Schinz & Thell., 1914 (cd_nom 141523)

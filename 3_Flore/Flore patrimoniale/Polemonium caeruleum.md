@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Polemonium caeruleum subsp. caucasicum (Busch) Avet., 1969 (cd_nom 139027)
+- Polemonium campanulatum Fr., 1871 (cd_nom 114481)
+- Polemonium caucasicum Busch, 1926 (cd_nom 114482)
+- Polemonium elatum Salisb., 1796 (cd_nom 114483)
+- Polemonium gracile Fisch., 1812 (cd_nom 114484)
+- Polemonium himalayense Baker, 1889 (cd_nom 114485)
+- Polemonium lacteum Lehm., 1825 (cd_nom 114486)
+- Polemonium vulgare Gray, 1821 (cd_nom 114487)

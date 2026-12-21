@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bubania monopetala (L.) Girard, 1848 (cd_nom 86833)
+- Limoniastrum articulatum Moench, 1794 (cd_nom 106036)
+- Limoniastrum monopetalum subsp. monopetalum (L.) Boiss., 1848 (cd_nom 612509)
+- Limoniastrum monopetalum subsp. multiflorum (Bonhomme & P.Fourn.) P.Fourn., 1937 (cd_nom 137286)
+- Limoniastrum multiflorum Bonhomme & P.Fourn., 1937 (cd_nom 106038)
+- Limoniodes monopetalum (L.) Kuntze, 1891 (cd_nom 106039)
+- Limonium siculum Mill., 1768 (cd_nom 106103)
+- Statice monopetala L., 1753 (cd_nom 124912)

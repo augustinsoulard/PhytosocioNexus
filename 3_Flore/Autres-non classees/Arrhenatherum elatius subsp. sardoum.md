@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Arrhenatherum elatius subsp. braunblanqueti P.Monts., 1974 (cd_nom 131691)
+- Arrhenatherum elatius var. sardoum Em.Schmid, 1933 (cd_nom 143841)
+- Arrhenatherum murcicum Sennen, 1932 (cd_nom 83916)
+- Avena elatior var. sardoum (Em.Schmid) Litard., 1949 (cd_nom 144107)

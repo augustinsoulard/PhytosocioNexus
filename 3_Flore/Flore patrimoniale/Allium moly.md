@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium aureum Lam., 1779 (cd_nom 81324)
+- Allium flavum Salisb., 1796 (cd_nom 81374)
+- Cepa moly (L.) Moench, 1794 (cd_nom 89908)
+- Kalabotis moly (L.) Raf., 1837 (cd_nom 104442)
+- Molyza moly (L.) Salisb., 1866 (cd_nom 108743)
+- Nectaroscordum moly (L.) Galasso & Banfi, 2011 (cd_nom 1041061)

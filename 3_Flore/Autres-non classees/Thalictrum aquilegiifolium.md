@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Thalictrum alatum Dulac, 1867 (cd_nom 126067)
+- Tripterium aquilegiifolium (L.) Bercht. & J.Presl, 1823 (cd_nom 127627)

@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Dryopteris x cebennae auct. non Fraser-Jenk., 1977 (cd_nom 95559)

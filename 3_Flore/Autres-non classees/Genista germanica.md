@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cytisus germanicus (L.) Vis., 1852 (cd_nom 94117)
+- Genista germanica var. germanica L., 1753 (cd_nom 147359)
+- Genista heteroacantha Schloss. & Vuk., 1857 (cd_nom 99758)
+- Listera germanica (L.) Fourr., 1868 (cd_nom 106368)
+- Scorpius spinosus Moench, 1794 (cd_nom 121935)
+- Spartium pusillum Salisb., 1796 (cd_nom 124464)
+- Voglera spinosa G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 129974)

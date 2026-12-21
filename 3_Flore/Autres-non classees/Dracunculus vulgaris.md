@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Arum dracunculus L., 1753 (cd_nom 84102)
+- Arum guttatum Salisb., 1796 (cd_nom 84105)
+- Dracunculus creticus Schott, 1860 (cd_nom 95417)
+- Dracunculus major Garsault, 1764 (cd_nom 95419)
+- Dracunculus polyphyllus Blume, 1849 (cd_nom 95424)
+- Dracunculus vulgaris subsp. creticus (Schott) K.Richt., 1890 (cd_nom 133963)

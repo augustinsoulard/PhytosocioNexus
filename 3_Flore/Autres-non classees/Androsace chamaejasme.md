@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Androsace bungeana Schischk. & Bobrov, 1952 (cd_nom 82489)
+- Androsace lehmanniana Spreng., 1817 (cd_nom 82512)
+- Androsace longiscapa K.Koch, 1850 (cd_nom 82514)
+- Androsace villosa Jacq., 1773 (cd_nom 82543)
+- Androsace villosa subsp. chamaejasme (Wulfen) Rouy, 1908 (cd_nom 131381)
+- Primula chamaejasme (Wulfen) Kuntze, 1891 (cd_nom 115849)

@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Moehringia dasyphylla auct. non (Balb.) Gren., 1847, sensu P.Fourn., 1936 (cd_nom 108681)
+- Moehringia muscosa var. intermedia Loisel., 1828 (cd_nom 1000215)
+- Moehringia provincialis Merxm. & Grau, 1967 (cd_nom 108692)

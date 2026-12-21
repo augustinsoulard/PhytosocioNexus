@@ -21,3 +21,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus thyrsiflorus proles aciodontus (P.J.Müll. & Lefèvre) Boulay, 1900 (cd_nom 153917)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Arenaria pentandra (J.Gay) Ardoino, 1867 (cd_nom 83630)
+- Arenaria trinervia subsp. pentandra (J.Gay) Bonnier, 1913 (cd_nom 131615)
+- Moehringia thasia Stoj. & Kitan., 1945 (cd_nom 108697)
+- Moehringia trinervia subsp. pentandra (J.Gay) Nyman, 1878 (cd_nom 137861)

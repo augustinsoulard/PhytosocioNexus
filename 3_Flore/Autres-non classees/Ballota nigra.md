@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Ballota foetida Lam., 1779 (cd_nom 85497)
+- Ballota sordida Salisb., 1796 (cd_nom 85504)
+- Marrubium nigrum (L.) Crantz, 1769 (cd_nom 107392)
+- Marrubium nigrum (L.) Garsault, 1764 (cd_nom 1036824)
+- Stachys ballota Kuntze, 1867 (cd_nom 1036823)

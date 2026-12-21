@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea leucophaea subsp. pallidula Rouy, 1887 (cd_nom 132927)
+- Centaurea urgellensis auct. non Sennen, 1928 (cd_nom 940706)

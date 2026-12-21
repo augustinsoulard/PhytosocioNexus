@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Taraxacum arvernum De Langhe & Soest, 1972 (cd_nom 125506)
+- Taraxacum didymifolium Soest, 1976 (cd_nom 125569)
+- Taraxacum gilvistylum Soest, 1976 (cd_nom 125609)

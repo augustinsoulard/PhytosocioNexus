@@ -35,3 +35,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Characias amygdaloides (L.) Gray, 1821 (cd_nom 90562)
+- Esula amygdaloides (L.) Haw., 1812 (cd_nom 97356)
+- Euphorbia amygdaloides subsp. amygdaloides L., 1753 (cd_nom 134348)
+- Euphorbia amygdaloides subsp. chaixiana (Timb.-Lagr.) Nyman, 1881 (cd_nom 134349)
+- Euphorbia amygdaloides var. ligulata (Chaub.) P. Fourn., 1936 (cd_nom 146560)
+- Euphorbia amygdaloides var. ligulata (Chaub.) Boiss., 1862 (cd_nom 1009408)
+- Euphorbia chaixiana Timb.-Lagr., 1856 (cd_nom 97475)
+- Euphorbia ligulata Chaub., 1830 (cd_nom 97561)
+- Euphorbia nemoralis Salisb., 1796 (cd_nom 97589)
+- Euphorbia sventenii Marcet, 1945 (cd_nom 97682)
+- Euphorbia sylvatica L. ex Bonnier & Layens, 1894 (cd_nom 97446)
+- Euphorbia sylvatica L. ex Jacq., 1776 (cd_nom 159995)
+- Euphorbia sylvatica L., 1753 (cd_nom 162415)
+- Tithymalus amygdaloides (L.) Hill, 1768 (cd_nom 126712)
+- Tithymalus sylvaticus (L.) Bubani, 1897 (cd_nom 126779)
+- Tithymalus sylvaticus (L.) Hill, 1768 (cd_nom 1009396)

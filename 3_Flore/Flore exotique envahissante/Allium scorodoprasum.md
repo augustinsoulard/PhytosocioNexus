@@ -51,3 +51,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Allium arenarium L., 1753 (cd_nom 81318)
+- Allium contortum Stokes, 1812 (cd_nom 81356)
+- Allium margaritaceum Moench, 1802 (cd_nom 81427)
+- Allium neglectum Wender., 1831 (cd_nom 81447)
+- Allium scorodoprasum subsp. scorodoprasum L., 1753 (cd_nom 131207)
+- Ascalonicum scorodoprasum (L.) P.Renault, 1804 (cd_nom 84239)
+- Porrum arenarium (L.) Rchb., 1830 (cd_nom 115188)
+- Porrum scorodoprasum (L.) Rchb., 1830 (cd_nom 115198)

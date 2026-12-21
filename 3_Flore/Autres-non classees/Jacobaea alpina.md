@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cineraria alpina (L.) L., 1763 (cd_nom 91221)
+- Cineraria cordifolia Gouan, 1773 (cd_nom 91235)
+- Senecio alpinus (L.) Scop., 1772 (cd_nom 122543)
+- Senecio cordatus W.D.J.Koch, 1834 (cd_nom 122578)
+- Senecio cordatus subsp. auriculatus (Jacq.) Arcang., 1882 (cd_nom 140936)
+- Senecio cordifolius Clairv., 1811 (cd_nom 122579)
+- Solidago alpina L., 1753 (cd_nom 124156)

@@ -39,3 +39,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Alisma natans L., 1753 (cd_nom 81268)
+- Alisma natans var. reptans Rouy, 1912 (cd_nom 143230)
+- Echinodorus natans (L.) Engelm. ex Asch., 1864 (cd_nom 95693)
+- Elisma natans (L.) Buchenau, 1869 (cd_nom 95978)
+- Luronium natans f. submersum Glück (cd_nom 619884)
+- Nectalisma natans (L.) Fourr., 1869 (cd_nom 619883)

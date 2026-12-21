@@ -22,3 +22,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Brachyapium dichotomum (L.) Maire, 1932 (cd_nom 789185)
+- Pimpinella dichotoma L., 1767 (cd_nom 621727)
+- Tragiopsis dichotoma (L.) Pomel, 1874 (cd_nom 719195)

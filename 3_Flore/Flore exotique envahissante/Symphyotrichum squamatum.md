@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Les asters américains introduits forment des populations denses, excluant la flore présente dans le site envahi par compétition interspécifique et menaçant les milieux humides fragiles comme les mares temporaires par exemple.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'aster écailleux complique la pratique d'activités agro-pastorales si les prairies en sont envahies, de même pour les activités sylvicoles, ces plantes empêchant la colonisation des ligneux. Au stade jeune plant, elles seraient consommées par le bétail mais non au stade adulte, entraînant une perte de qualité fourragère des prairies.
-**Aspects positifs** : **D'après la bibliographie : **Les asters américains présentent des intérêts ornementaux.
+**Impacts écologiques** : **D'après la bibliographie:** Les asters américains introduits forment des populations denses, excluant la flore présente dans le site envahi par compétition interspécifique et menaçant les milieux humides fragiles comme les mares temporaires par exemple.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'aster écailleux complique la pratique d'activités agro-pastorales si les prairies en sont envahies, de même pour les activités sylvicoles, ces plantes empêchant la colonisation des ligneux. Au stade jeune plant, elles seraient consommées par le bétail mais non au stade adulte, entraînant une perte de qualité fourragère des prairies.
+**Aspects positifs** : **D'après la bibliographie:** Les asters américains présentent des intérêts ornementaux.
 
 **Gestion** :
 - **Prévention** : Il est recommandé de ne pas utiliser cette plante pour l'ornement et d'**éviter de la planter**. **Limiter le déplacement de matériel contaminé**, notamment les terres. **Surveiller les zones à risques** de façon à intervenir le plus rapidement possible.
@@ -56,7 +56,7 @@ sources:
 L’**arrachage mécanique** vise à retirer des blocs de racines à la pelle et à la pioche ou à l’aide d’une mini pelle. Il est à réaliser avant la floraison (vers la fin mai) avec un deuxième passage pendant la floraison (vers la mi-août).
 - **Méthodes de contrôle ou d’éradication chimiques** : Il n'y a actuellement aucun retour d'expérience connu sur l'efficacité de l'utilisation de techniques chimiques sur cette espèce. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Autres méthodes de contrôle ou d’éradication** : Quelque soit la méthode - ou la combinaison de méthodes - utilisée(s) pour éradiquer les populations de cette espèce, un résultat satisfaisant ne sera rapidement atteint que si les zones d'actions prioritaires sont définies d'avance, ciblant d'abord les pieds féconds susceptibles de contribuer les premiers à la dispersion de l'espèce, puis les pieds non matures et les pieds les plus jeunes.
-- **Méthodes inefficaces ou inappropriées** : Une seule fauche ne fait que stabiliser la progression de la plante. La **fauche** propage l'aster écailleux ** si celui-ci est en graines**.
+- **Méthodes inefficaces ou inappropriées** : Une seule fauche ne fait que stabiliser la progression de la plante. La **fauche** propage l'aster écailleux **si celui-ci est en graines**.
 - **Gestion des déchets** : Si les résidus de fauche (effectuée hors période de fructification) ne peuvent être exportés, il est possible de les **laisser sécher sur place** en veillant à ne pas faire de trop gros tas pour permettre la dessiccation complète de toutes les tiges.
 - **Précautions** : L'aster écailleux produit des graines, il faut donc impérativement **réaliser les opérations de contrôle avant la maturation des fruits.**
 
@@ -70,9 +70,9 @@ Les années suivantes, il convient de réaliser une surveillance des zones où l
 - **UICN France, 2016**. Les espèces exotiques envahissantes sur les sites d’entreprises. Livret 2 : identifier et gérer les principales espèces. Paris, France, 96 p.
 - **Val'hor 2020.** *Symphyotrichum squamatum* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. ***Symphyotrichum squamatum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : EK, MR, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : EK, MR, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Symphyotrichum squamatum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, MR, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=125333)
 
@@ -95,3 +95,22 @@ Les années suivantes, il convient de réaliser une surveillance des zones où l
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster barcinonensis Sennen, 1914 (cd_nom 84631)
+- Aster divaricatus Baker, 1882 (cd_nom 84647)
+- Aster imbricatus Walp., 1843 (cd_nom 84667)
+- Aster linifolius Griseb., 1791 (cd_nom 84674)
+- Aster moelleri (Phil.) Reiche, 1902 (cd_nom 84681)
+- Aster pseudobarcinonensis Sennen, 1929 (cd_nom 84694)
+- Aster squamatus (Spreng.) Hieron., 1900 (cd_nom 84714)
+- Aster subtropicus Morong, 1893 (cd_nom 84716)
+- Baccharis asteroides Colla, 1835 (cd_nom 85472)
+- Conyza squamata Spreng., 1826 (cd_nom 92399)
+- Conyzanthus squamatus (Spreng.) Tamamsch., 1959 (cd_nom 92407)
+- Erigeron depilis Phil., 1894 (cd_nom 96754)
+- Erigeron semiamplexicaulis Meyen, 1843 (cd_nom 96807)
+- Symphyotrichum subulatum var. squamatum (Spreng.) S.D.Sundb., 2004 (cd_nom 613615)
+- Tripolium conspicuum J.Rémy (cd_nom 127621)
+- Tripolium moelleri Phil., 1894 (cd_nom 127623)
+- Tripolium oliganthum Phil., 1894 (cd_nom 127624)

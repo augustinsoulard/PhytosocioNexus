@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula pulchella Salisb., 1796 (cd_nom 87702)
+- Campanula speculum L., 1753 (cd_nom 1016654)
+- Campanula speculum-veneris L., 1753 (cd_nom 87730)
+- Legousia arvensis Durande, 1782 (cd_nom 105402)
+- Legousia durandei Delarbre, 1800 (cd_nom 105405)
+- Pentagonia speculum (L.) Vent. ex Steud., 1841 (cd_nom 112672)
+- Prismatocarpus speculum (L.) F.W. Schmidt, 1793 (cd_nom 115963)
+- Prismatocarpus speculum (L.) Moench, 1794 (cd_nom 115964)
+- Prismatocarpus speculum (L.) L'Hér., 1789 (cd_nom 1016653)
+- Specularia speculum (L.) A. DC., 1830 (cd_nom 159851)
+- Specularia speculum-veneris (L.) A.DC., 1830 (cd_nom 124489)

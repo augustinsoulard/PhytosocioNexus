@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Cameraria fontana (L.) Moench, 1794 (cd_nom 87595)
+- Claytonia fontana (L.) R.J.Davis, 1945 (cd_nom 771878)
+- Laterifissum rivulare (C.C.Gmel.) Dulac, 1867 (cd_nom 105143)
+- Montia decumbens St.-Lag., 1880 (cd_nom 108783)
+- Montia fontana subsp. rivularis (C.C.Gmel.) Schübl. & G.Martens, 1834 (cd_nom 137884)
+- Montia minor subsp. rivularis (C.C.Gmel.) Berher, 1887 (cd_nom 137887)
+- Montia rivularis C.C.Gmel., 1805 (cd_nom 108795)

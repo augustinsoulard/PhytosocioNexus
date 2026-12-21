@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Cerastium fontanum subsp. macrocarpum auct. non (Schur) Jalas, 1963 (cd_nom 133104)
+- Cerastium fontanum subsp. schurii Borza (cd_nom 133106)
+- Cerastium glanduliferum Schur (cd_nom 159594)
+- Cerastium glanduliferum var. lucorum Schur, 1877 (cd_nom 154318)
+- Cerastium longirostre subsp. lucorum (Schur) Janch., 1854 (cd_nom 154775)
+- Cerastium lucorum (Schur) Möschl, 1973 (cd_nom 90050)
+- Cerastium macrocarpum auct. non Schur, 1866 (cd_nom 159596)
+- Cerastium macrocarpum subsp. lucorum (Schur) Gartner, 1939 (cd_nom 154776)
+- Cerastium vulgatum subsp. lucorum (Schur) Soó, 1951 (cd_nom 154782)

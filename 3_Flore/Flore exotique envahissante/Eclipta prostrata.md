@@ -35,3 +35,31 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Cotula alba L. (cd_nom 708007)
+- Eclipta adpressa Moench, 1802 (cd_nom 95796)
+- Eclipta alba (L.) Hassk., 1848 (cd_nom 452598)
+- Eclipta angustifolia C.Presl, 1845 (cd_nom 95797)
+- Eclipta brachypoda Michx., 1803 (cd_nom 95798)
+- Eclipta dentata Wall., 1831 (cd_nom 95799)
+- Eclipta dichotoma Raf., 1836 (cd_nom 95800)
+- Eclipta erecta L., 1771 (cd_nom 452599)
+- Eclipta erecta var. prostrata (L.) Baker (cd_nom 708008)
+- Eclipta flexuosa Raf., 1836 (cd_nom 95801)
+- Eclipta marginata Boiss., 1875 (cd_nom 95802)
+- Eclipta nutans Raf., 1836 (cd_nom 95803)
+- Eclipta parviflora Wall., 1829 (cd_nom 95804)
+- Eclipta procumbens Michx., 1803 (cd_nom 95805)
+- Eclipta pumila Raf., 1836 (cd_nom 95807)
+- Eclipta punctata L., 1771 (cd_nom 95808)
+- Eclipta simplex Raf., 1836 (cd_nom 95809)
+- Eclipta strumosa Salisb., 1796 (cd_nom 95810)
+- Eclipta sulcata Raf., 1836 (cd_nom 95811)
+- Eclipta tinctoria Raf., 1836 (cd_nom 95812)
+- Eclipta zippeliana Blume, 1826 (cd_nom 95813)
+- Verbesina alba L., 1753 (cd_nom 128767)
+- Verbesina conyzoides Trew, 1763 (cd_nom 128770)
+- Verbesina prostrata L., 1753 (cd_nom 128774)
+- Verbesina pseudoacmella L., 1753 (cd_nom 708006)
+- Wedelia psammophila Poepp. & Endl., 1843 (cd_nom 765869)

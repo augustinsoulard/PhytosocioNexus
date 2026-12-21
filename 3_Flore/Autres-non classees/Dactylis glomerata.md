@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bromus glomeratus (L.) Scop., 1771 (cd_nom 86615)
+- Festuca glomerata (L.) All., 1785 (cd_nom 98260)
+- Limnetis glomerata (L.) Eaton, 1817 (cd_nom 106010)
+- Phalaris glomerata (L.) Gueldenst., 1791 (cd_nom 112999)

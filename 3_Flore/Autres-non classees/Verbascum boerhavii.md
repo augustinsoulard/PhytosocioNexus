@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lychnitis boerhavii (L.) Fourr., 1869 (cd_nom 106959)
+- Verbascum bicolor Badarò, 1824 (cd_nom 128541)
+- Verbascum elongatum Moench, 1794 (cd_nom 128571)
+- Verbascum luteum Mill., 1768 (cd_nom 128601)
+- Verbascum majale DC., 1815 (cd_nom 128605)
+- Verbascum majale var. bicolor (Badarò) Rouy, 1909 (cd_nom 152359)
+- Verbascum majale var. lanceolatum Rouy, 1909 (cd_nom 152360)

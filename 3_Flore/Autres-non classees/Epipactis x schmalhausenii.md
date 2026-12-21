@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Epipactis atrorubens x Epipactis helleborine subsp. orbicularis (cd_nom 611292)

@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex depauperata Hornem., 1806 (cd_nom 88466)
+- Carex mucronata L. ex R.Lesson, 1835 (cd_nom 88694)
+- Carex mucronata Dulac, 1867 (cd_nom 88695)
+- Carex panicea subsp. dalmatica Degen & Lengyel, 1936 (cd_nom 132781)
+- Carex panicea var. hercynica Láng, 1851 (cd_nom 145218)
+- Carex panicea var. microcarpa Sond. ex W.D.J.Koch, 1844 (cd_nom 145219)
+- Trasus paniceus (L.) Gray, 1821 (cd_nom 127106)

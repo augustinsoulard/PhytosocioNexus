@@ -31,3 +31,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Galium trifidum var. trifidum L., 1753 (cd_nom 773341)

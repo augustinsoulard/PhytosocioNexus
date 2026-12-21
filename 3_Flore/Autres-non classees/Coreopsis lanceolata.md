@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chrysomelea lanceolata (L.) Tausch, 1823 (cd_nom 91114)
+- Coreopsis crassifolia Aiton, 1789 (cd_nom 92444)
+- Coreopsoides lanceolata (L.) Moench, 1794 (cd_nom 92454)
+- Leachia crassifolia (Pers.) Cass., 1822 (cd_nom 105382)
+- Leachia lanceolata (L.) Cass., 1822 (cd_nom 105383)
+- Leachia trifoliata Cass., 1822 (cd_nom 105384)

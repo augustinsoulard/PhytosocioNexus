@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Lotea ornithopodioides (L.) Medik., 1787 (cd_nom 106625)
+- Mullaghera compressa Bubani, 1899 (cd_nom 108860)

@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Serapias cordigera subsp. neglecta (De Not.) K.Richt., 1890 (cd_nom 140996)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Silene corsica DC., 1805 (cd_nom 123452)
+- Silene succulenta var. corsica (DC.) Rohrb., 1868 (cd_nom 151835)

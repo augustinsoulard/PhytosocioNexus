@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Heracleum minimum Lam., 1779 (cd_nom 101287)
+- Peucedanum vocontiorum Spreng., 1813 (cd_nom 112891)
+- Wendia minima (Vill.) Bonnier & Layens, 1894 (cd_nom 130080)

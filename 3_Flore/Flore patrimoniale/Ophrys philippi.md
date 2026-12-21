@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys insectifera subsp. philippi (Gren.) Moggr. & Rchb.f., 1869 (cd_nom 616503)
+- Ophrys oestrifera subsp. philippi (Gren.) K.Richt., 1890 (cd_nom 616502)
+- Ophrys scolopax var. philippi (Gren.) Nyman, 1882 (cd_nom 719361)
+- Ophrys x philippi Gren., 1859 (cd_nom 110682)
+- Ophrys x philippi var. maurensis O.Danesch & E.Danesch, 1972 (cd_nom 616969)

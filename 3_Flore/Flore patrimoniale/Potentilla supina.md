@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Chamaephyton supinum (L.) Fourr., 1868 (cd_nom 90501)
+- Comarum flavum Buch.-Ham. ex Roxb., 1814 (cd_nom 92215)
+- Comarum supinum (L.) Alef., 1866 (cd_nom 92218)
+- Fragaria supina (L.) Crantz, 1763 (cd_nom 98859)
+- Tridophyllum supinum (L.) Greene, 1906 (cd_nom 127206)

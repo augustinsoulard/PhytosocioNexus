@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Hypericum officinale Gaterau, 1789 (cd_nom 103311)
+- Hypericum officinarum Crantz, 1763 (cd_nom 103312)
+- Hypericum plasonii Formánek, 1897 (cd_nom 103318)
+- Hypericum vulgare Neck., 1768 (cd_nom 103336)
+- Hypericum vulgare Lam., 1779 (cd_nom 103337)
+- Hypericum vulgare Bubani, 1901 (cd_nom 1014106)

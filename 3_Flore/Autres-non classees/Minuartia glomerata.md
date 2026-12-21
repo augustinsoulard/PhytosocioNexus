@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria glomerata M.Bieb., 1808 (cd_nom 621301)
+- Minuartia glomerata var. glabra Panov, 1973 (cd_nom 159928)

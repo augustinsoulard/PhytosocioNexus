@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria erinacea auct. non Boiss., 1840 (cd_nom 934478)
+- Arenaria tetraquetra auct. non L., 1753 (cd_nom 934487)
+- Arenaria tetraquetra subsp. erinacea sensu Bonnier, 1913 (cd_nom 131613)
+- Gypsophila aggregata L., 1753 (cd_nom 100669)
+- Plinthine aggregata (L.) Rchb., 1842 (cd_nom 114066)

@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Capnoides claviculata (L.) Druce, 1898 (cd_nom 87796)
+- Ceratocapnos claviculata subsp. claviculata (L.) Lidén, 1984 (cd_nom 133164)
+- Corydalis claviculata (L.) DC., 1805 (cd_nom 92582)
+- Corydalis claviculata var. minor Rouy & Foucaud, 1893 (cd_nom 145694)
+- Dissosperma claviculata (L.) Soják, 1986 (cd_nom 95170)
+- Fumaria claviculata L., 1753 (cd_nom 99068)

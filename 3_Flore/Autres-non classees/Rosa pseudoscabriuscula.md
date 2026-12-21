@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rosa tomentosa subsp. pseudoscabriuscula R.Keller, 1931 (cd_nom 719133)

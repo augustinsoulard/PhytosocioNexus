@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Centaurea alpina L., 1753 (cd_nom 89516)
+- Centaurea baldensis Pers., 1806 (cd_nom 89530)
+- Centaurea cornuti Rchb. (cd_nom 89564)

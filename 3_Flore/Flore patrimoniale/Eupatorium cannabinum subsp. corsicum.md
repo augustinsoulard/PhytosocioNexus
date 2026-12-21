@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Eupatorium cannabinum proles corsicum (Req. ex Loisel.) Rouy, 1903 (cd_nom 153144)
+- Eupatorium corsicum Req. ex Loisel., 1827 (cd_nom 97437)
+- Eupatorium soleirolii Loisel., 1827 (cd_nom 97444)

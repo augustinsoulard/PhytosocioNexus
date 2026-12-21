@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
-**Syn**. : Ass. à Isoetes setaceum et Peplis hispidula Br.-Bl. 1931
 
 **Espèces indicatrices** : [[Isoetes setacea]] (V), [[Peplis hispidula]] (V), [[Myosotis sicula]] (V), [[Marsilea strigosa]] (II), [[Exaculum pusillum]] (II), [[Ranunculus lateriflorus]] (I), [[Pilularia minuta]] (I), [[Cardamine parviflora]].
 
@@ -24,3 +23,6 @@ sources:
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Isoetetum%20setaceae.png)
+
+## Synonymes
+- Ass. à Isoetes setaceum et Peplis hispidula Br.-Bl. 1931

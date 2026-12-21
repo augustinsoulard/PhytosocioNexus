@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Rubus glandulosus subsp. hirtus (Waldst. & Kit.) Čelak., 1875 (cd_nom 140203)
+- Rubus gracilicaulis Gremli, 1871 (cd_nom 611502)

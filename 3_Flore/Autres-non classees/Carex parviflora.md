@@ -37,3 +37,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Carex aetheostachya Schkuhr, 1806 (cd_nom 88321)
+- Carex alpina Chatenier (cd_nom 88332)
+- Carex atrata subsp. nigra (All.) Hartm., 1846 (cd_nom 132654)
+- Carex bina Schkuhr, 1801 (cd_nom 88384)
+- Carex nigra All., 1785 (cd_nom 88719)
+- Carex nigra subsp. chlorogona Chatenier, 1911 (cd_nom 132760)
+- Carex nigra var. bina (Schkuhr) Rouy, 1912 (cd_nom 145206)
+- Carex nigra var. chlorogona (Chatenier) Rouy, 1912 (cd_nom 145207)
+- Carex nigra var. pirinensis Acht. (cd_nom 619020)
+- Carex pirinensis (Acht.) Acht., 1957 (cd_nom 88776)
+- Carex saxatilis auct. non L., 1753, sensu Scop., 1772 (cd_nom 88851)
+- Edritria parviflora (Host) Raf., 1840 (cd_nom 95819)

@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cistus angustifolius Salisb., 1796 (cd_nom 91634)
+- Halimium umbellatum (L.) Spach, 1836 (cd_nom 100728)
+- Helianthemum umbellatum (L.) Mill., 1768 (cd_nom 101001)
+- Helianthemum umbellatum var. rubriflorum Chabert, 1871 (cd_nom 147609)
+- Libanotis umbellata (L.) Raf., 1838 (cd_nom 105897)

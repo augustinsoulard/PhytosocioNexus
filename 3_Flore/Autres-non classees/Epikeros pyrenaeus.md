@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Angelica pyrenaea (L.) Spreng., 1813 (cd_nom 82732)
+- Micrangelia pyrenaea (L.) Fourr., 1868 (cd_nom 108483)
+- Mylinum pyrenaeum (L.) Bubani, 1899 (cd_nom 108972)
+- Oreoselinum pyrenaeum (L.) Hoffm., 1814 (cd_nom 111253)
+- Peucedanum pyrenaeum (L.) Loisel. (cd_nom 112880)
+- Selinum lachenalii C.C.Gmel., 1805 (cd_nom 122354)
+- Selinum pyrenaeum (L.) Gouan, 1773 (cd_nom 122390)
+- Seseli pyrenaeum L., 1753 (cd_nom 123051)

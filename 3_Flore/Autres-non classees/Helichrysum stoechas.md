@@ -36,3 +36,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Gnaphalium citrinum Lam., 1779 (cd_nom 100450)
+- Gnaphalium collinum Salisb., 1796 (cd_nom 100452)
+- Gnaphalium stoechas L., 1753 (cd_nom 100510)
+- Helichrysum biterrense H.J.Coste & F.Mouret, 1893 (cd_nom 101066)
+- Helichrysum brachycladum Jord. & Fourr., 1868 (cd_nom 101067)
+- Helichrysum citrinum Bubani, 1899 (cd_nom 101071)
+- Helichrysum collinum Jord. & Fourr., 1868 (cd_nom 101072)
+- Helichrysum decumbens Cambess., 1827 (cd_nom 980221)
+- Helichrysum flexiramum Jord. & Fourr., 1868 (cd_nom 101076)
+- Helichrysum lanuginosum Dulac, 1867 (cd_nom 101081)
+- Helichrysum lutescens Jord. & Fourr., 1868 (cd_nom 101084)
+- Helichrysum maritimum Jord. & Fourr., 1868 (cd_nom 101086)
+- Helichrysum monspeliense Jord. & Fourr., 1868 (cd_nom 101088)
+- Helichrysum olonnense Jord. & Fourr., 1868 (cd_nom 101090)
+- Helichrysum parvulum Jord. & Fourr., 1868 (cd_nom 101092)
+- Helichrysum rigens Jord. & Fourr., 1868 (cd_nom 101097)
+- Helichrysum sabulosum Jord. & Fourr., 1868 (cd_nom 101098)
+- Helichrysum stoechas var. maritimum (Jord. & Fourr.) Rouy, 1903 (cd_nom 619584)
+- Helichrysum syncladum Jord. & Fourr., 1868 (cd_nom 101103)

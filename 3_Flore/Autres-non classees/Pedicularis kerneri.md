@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Pedicularis caespitosa Steininger, 1887 (cd_nom 112572)
+- Pedicularis caespitosa Sieber ex Rchb., 1831 (cd_nom 620109)
+- Pedicularis caespitosa f. magna Steininger, 1887 (cd_nom 162397)
+- Pedicularis caespitosa f. pauciflora Steininger, 1887 (cd_nom 162398)
+- Pedicularis letourneuxii Personnat, 1861 (cd_nom 112585)
+- Pedicularis rhaetica A.Kern., 1883 (cd_nom 112593)
+- Pedicularis rhaetica proles letourneuxii (Personnat) Rouy, 1909 (cd_nom 153608)
+- Pedicularis rhaetica var. letourneuxii (Personnat) P.Fourn., 1937 (cd_nom 149278)
+- Pedicularis rhaetica var. magna (Steininger) Rouy, 1909 (cd_nom 149279)
+- Pedicularis rhaetica var. pauciflora (Steininger) Rouy, 1909 (cd_nom 149280)
+- Pedicularis rostrata auct. non L., 1753 (cd_nom 112597)
+- Pedicularis rostrata L., 1753 (cd_nom 112598)
+- Pedicularis rostrata subsp. letourneuxii (Personnat) Nyman, 1881 (cd_nom 155065)

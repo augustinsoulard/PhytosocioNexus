@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lastila hirsuta (L.) Alef., 1861 (cd_nom 105109)
+- Lathyrus hirtus Lam., 1788 (cd_nom 938683)
+- Lathyrus variegatus Host, 1831 (cd_nom 105278)
+- Pisum hirsutum (L.) E.H.L.Krause, 1901 (cd_nom 113767)

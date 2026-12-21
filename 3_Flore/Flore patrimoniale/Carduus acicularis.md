@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus argentatus subsp. acicularis (Bertol.) Meikle, 1985 (cd_nom 155096)
+- Carduus bicolor Vis., 1847 (cd_nom 88082)
+- Carduus esdraelonicus Boiss., 1849 (cd_nom 88117)
+- Carduus neglectus Ten., 1830 (cd_nom 88163)
+- Carduus rugulosus Guss., 1844 (cd_nom 88197)
+- Carduus sanctae-balmae subsp. acicularis (Bertol.) Bonnier & Layens, 1894 (cd_nom 154757)

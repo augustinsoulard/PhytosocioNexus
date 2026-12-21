@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cardamine baldensis Fritsch, 1922 (cd_nom 87899)
+- Cardamine pinnata (Lam.) W.T.Aiton, 1812 (cd_nom 87962)
+- Crucifera heptaphylla (Vill.) E.H.L.Krause, 1902 (cd_nom 93363)
+- Dentaria canescens Ten. (cd_nom 161319)
+- Dentaria heptaphylla Vill., 1786 (cd_nom 94616)
+- Dentaria pinnata Lam., 1786 (cd_nom 94618)

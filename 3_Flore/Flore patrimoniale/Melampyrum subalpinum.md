@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Melampyrum nemorosum proles subalpinum (Jur.) Rouy, 1909 (cd_nom 153487)
+- Melampyrum nemorosum var. subalpinum Jur., 1857 (cd_nom 947831)

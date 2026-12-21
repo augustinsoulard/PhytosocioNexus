@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Linaria x brebissonii Corb., 1894 (cd_nom 106237)
+- Linaria x confinis Lacroix, 1859 (cd_nom 106239)

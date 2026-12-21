@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dasiphora jacquini Raf., 1840 (cd_nom 94465)
+- Potentilla nebrodensis Strobl ex Zimmeter, 1884 (cd_nom 115565)

@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Abies deodara (Roxb. ex D.Don) Lindl., 1833 (cd_nom 79328)
+- Cedrus deodara var. robusta (C.Lawson) Carrière, 1857 (cd_nom 145287)
+- Cedrus deodara var. viridis Carrière, 1857 (cd_nom 145288)
+- Pinus deodara Roxb. ex D.Don, 1824 (cd_nom 113655)
+- Pinus deodara var. robusta C.Lawson, 1851 (cd_nom 149492)

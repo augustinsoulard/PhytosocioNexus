@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Ranunculastrum gracile Fourr., 1868 (cd_nom 116889)
+- Ranunculus geraniifolius Rouy & Foucaud, 1893 (cd_nom 117040)
+- Ranunculus geraniifolius Pourr., 1788 (cd_nom 161229)
+- Ranunculus geraniifolius proles gracilis Rouy & Foucaud, 1893 (cd_nom 153822)
+- Ranunculus geraniifolius proles montanus (Willd.) Rouy & Foucaud, 1893 (cd_nom 153823)
+- Ranunculus gracilis Schleich., 1815 (cd_nom 162432)
+- Ranunculus montanus subsp. geraniifolius Nyman, 1878 (cd_nom 139736)
+- Ranunculus nivalis Crantz (cd_nom 117138)

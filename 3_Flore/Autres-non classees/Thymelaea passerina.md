@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Daphne passerina (L.) E.H.L.Krause, 1902 (cd_nom 94441)
+- Ligia passerina (L.) Fasano, 1788 (cd_nom 105902)
+- Passerina annua Wikstr., 1818 (cd_nom 112517)
+- Passerina arvensis Ball, 1878 (cd_nom 112518)
+- Passerina stellera Dumort., 1827 (cd_nom 112528)
+- Passerina stellera Ramond ex DC., 1805 (cd_nom 1078233)
+- Passerina tragi Bubani, 1897 (cd_nom 112535)
+- Stellera annua Salisb., 1796 (cd_nom 125074)
+- Stellera passerina L., 1753 (cd_nom 125077)
+- Thymelaea arvensis Lam., 1779 (cd_nom 126459)
+- Thymelaea passerina subsp. passerina (L.) Coss. & Germ., 1859 (cd_nom 160395)

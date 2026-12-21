@@ -39,3 +39,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Adenosepalum tomentosum (L.) Fourr., 1868 (cd_nom 80180)
+- Hypericum carbonellii Sennen & Mauricio, 1936 (cd_nom 103255)
+- Hypericum lusitanicum Poir., 1814 (cd_nom 103297)
+- Hypericum tomentosum subsp. lusitanicum (Poir.) Willk., 1893 (cd_nom 136776)
+- Hypericum tomentosum var. ambiguum Pérez Lara, 1895 (cd_nom 147812)
+- Hypericum tomentosum var. intermedium Coss. ex Lange, 1878 (cd_nom 147813)
+- Hypericum tomentosum var. racemosum Batt. ex Rouy & Foucaud, 1896 (cd_nom 147815)
+- Hypericum tomentosum var. racemosum Batt., 1889 (cd_nom 619744)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Gladiolus refractus Jacq., 1795 (cd_nom 1051102)
+- Nymanina refracta (Jacq.) Kuntze, 1891 (cd_nom 1051101)

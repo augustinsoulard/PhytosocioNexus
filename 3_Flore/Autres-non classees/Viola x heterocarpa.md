@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Viola x schmalhausenii Rouy & Foucaud, 1896 (cd_nom 129847)

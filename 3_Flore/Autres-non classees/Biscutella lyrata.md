@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Biscutella didyma subsp. lyrata (L.) Nyman, 1878 (cd_nom 160997)
+- Biscutella didyma subsp. lyrata (L.) Thell., 1914 (cd_nom 792118)

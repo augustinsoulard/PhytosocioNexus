@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hedysarum herbaceum Lapeyr., 1813 (cd_nom 100840)
+- Hedysarum supinum Chaix ex Vill., 1779 (cd_nom 100852)
+- Onobrychis handel-mazettii Širj., 1925 (cd_nom 110121)
+- Onobrychis sativa subsp. supina (Chaix ex Vill.) Bonnier & Layens, 1894 (cd_nom 138171)
+- Onobrychis sennenii Širj., 1926 (cd_nom 110131)
+- Onobrychis sennenii Širj., 1931 (cd_nom 110132)
+- Onobrychis supina subsp. intermedia (Lecoq & Lamotte) Arcang., 1882 (cd_nom 138172)
+- Onobrychis supina var. intermedia Lecoq & Lamotte, 1847 (cd_nom 148955)

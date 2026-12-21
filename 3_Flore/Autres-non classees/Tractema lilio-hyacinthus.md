@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Ornithogalum squamosum Lam., 1779 (cd_nom 111378)
+- Scilla lilio-hyacinthus L., 1753 (cd_nom 121630)
+- Scilla squamosa Dulac, 1867 (cd_nom 121659)
+- Stellaris squamosa Bubani, 1902 (cd_nom 125064)

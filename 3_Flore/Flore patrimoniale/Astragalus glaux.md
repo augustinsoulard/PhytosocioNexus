@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus capitatus Lam., 1779 (cd_nom 84812)
+- Astragalus clusii Bubani, 1899 (cd_nom 84820)
+- Astragalus granatensis Lange, 1865 (cd_nom 84844)
+- Hypoglottis glaux (L.) Fourr., 1868 (cd_nom 103388)
+- Tragacantha glaux (L.) Kuntze, 1891 (cd_nom 126974)

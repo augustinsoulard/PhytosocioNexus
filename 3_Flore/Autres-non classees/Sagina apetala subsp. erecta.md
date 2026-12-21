@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Sagina apetala var. erecta Hornem., 1834 (cd_nom 999856)
+- Sagina micropetala Rauschert, 1969 (cd_nom 119809)
+- Sagina schiraevskii Tzvelev, 2002 (cd_nom 1014079)

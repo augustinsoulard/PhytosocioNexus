@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Buccaferrea amplexicaulis Bubani, 1902 (cd_nom 86840)
+- Potamogeton bupleuroides Fernald, 1908 (cd_nom 115234)
+- Potamogeton loeselii Honck., 1782 (cd_nom 115268)
+- Potamogeton perfoliatus var. bupleuroides (Fernald) Farw., 1923 (cd_nom 772927)
+- Potamogeton perfoliatus var. densifolius G.Mey., 1836 (cd_nom 150030)
+- Potamogeton serrulatus Schrad. ex Opiz, 1822 (cd_nom 115317)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Chenopodium foetidum Schrad., 1808 (cd_nom 926962)
+- Chenopodium schraderianum Schult., 1820 (cd_nom 90805)

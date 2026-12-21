@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Taraxacum angliciforme Dahlst., 1929 (cd_nom 125498)

@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Caucalis infesta subsp. neglecta Arcang., 1882 (cd_nom 132864)
+- Lappularia neglecta (Roem. & Schult.) Pomel, 1874 (cd_nom 105013)
+- Selinum neglectum (Roem. & Schult.) E.H.L.Krause, 1904 (cd_nom 122364)
+- Torilis arvensis subsp. neglecta Thell., 1926 (cd_nom 141798)
+- Torilis chlorocarpa Spreng., 1825 (cd_nom 126848)
+- Torilis dominici Sennen (cd_nom 126852)
+- Torilis helvetica proles neglecta Rouy & E.G.Camus, 1901 (cd_nom 154144)
+- Torilis neglecta Spreng., 1820 (cd_nom 126863)
+- Torilis radiata Moench, 1794 (cd_nom 126870)
+- Torilis syriaca Boiss. & Blanche, 1856 (cd_nom 126874)

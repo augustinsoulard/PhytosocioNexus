@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium hybridum Savi, 1798 (cd_nom 127338)
+- Trifolium nigrescens subsp. polyanthemum (Ten. ex DC.) Asch. & Graebn., 1907 (cd_nom 141879)
+- Trifolium nigrescens var. gracile Lojac., 1878 (cd_nom 152192)
+- Trifolium nigrescens var. intermedium Rouy, 1899 (cd_nom 152193)
+- Trifolium polyanthemum Ten. ex DC., 1825 (cd_nom 620955)
+- Trifolium vaillantii Ten., 1815 (cd_nom 127513)

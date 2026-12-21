@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla delphinensis Buser, 1906 (cd_nom 81067)
+- Alchemilla strigulosa Buser (cd_nom 81168)
+- Alchemilla vulgaris proles strigosula (Buser) E.G.Camus, 1900 (cd_nom 152678)
+- Alchemilla vulgaris proles strigosula (Buser) Á.Löve & D.Löve, 1974 (cd_nom 160131)
+- Alchemilla vulgaris subsp. strigosula (Buser) Mela & Cajander (cd_nom 131128)

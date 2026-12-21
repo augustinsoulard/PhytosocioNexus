@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Esula tenuifolia (Lam.) Fourr., 1869 (cd_nom 97387)
+- Euphorbia bupleuroides Willd. ex Ledeb., 1850 (cd_nom 1024707)
+- Euphorbia gracilis Loisel., 1807 (cd_nom 97531)
+- Euphorbia leptophylla Vill., 1789 (cd_nom 97558)
+- Euphorbia tenuifolia Lam., 1788 (cd_nom 97686)
+- Tithymalus graminifolius (Vill.) Soják, 1972 (cd_nom 126740)
+- Tithymalus tenuifolius (Lam.) Klotzsch & Garcke, 1860 (cd_nom 126781)

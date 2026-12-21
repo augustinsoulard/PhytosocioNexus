@@ -36,3 +36,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lapathum sanguineum (L.) Moench, 1794 (cd_nom 104968)
+- Lapathum viride (Sibth.) Gray, 1821 (cd_nom 104973)
+- Rumex acutus Curtis, 1780 (cd_nom 119425)
+- Rumex auratus Sm., 1815 (cd_nom 119452)
+- Rumex aureus Höpfner, 1789 (cd_nom 119453)
+- Rumex condylodes M.Bieb., 1808 (cd_nom 119470)
+- Rumex exsanguis Kit. ex Schult., 1814 (cd_nom 119490)
+- Rumex fraternus Gand., 1875 (cd_nom 119492)
+- Rumex glomeratus Ten., 1838 (cd_nom 119498)
+- Rumex integer Gand., 1875 (cd_nom 119511)
+- Rumex microdon Gand., 1875 (cd_nom 119540)
+- Rumex nemorosus auct. non Schrad. ex Willd., 1809, sensu Le Grand, 1887 (cd_nom 620559)
+- Rumex nemorosus subsp. sanguineus (L.) Bonnier & Layens, 1894 (cd_nom 140368)
+- Rumex sanguineus subsp. viridis (Sibth.) Arcang., 1882 (cd_nom 140389)
+- Rumex sanguineus var. sanguineus L., 1753 (cd_nom 613594)
+- Rumex sanguineus var. viridis (Sibth.) W.D.J.Koch (cd_nom 613593)
+- Rumex verticillatus Ucria, 1789 (cd_nom 119607)
+- Rumex viridis Sibth., 1794 (cd_nom 119610)
+- Vibones auratus Raf., 1837 (cd_nom 129075)

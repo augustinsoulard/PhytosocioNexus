@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Aira caryophyllea subsp. armoricana (F.Albers) Kerguélen, 1983 (cd_nom 131011)

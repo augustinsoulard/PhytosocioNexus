@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Spergula pentandra auct. non L., 1753, sensu Rchb., 1832 (cd_nom 124521)
+- Spergula pentandra subsp. morisonii (Boreau) Čelak., 1875 (cd_nom 141357)
+- Spergula vernalis auct. non Willd., 1787 (cd_nom 124537)

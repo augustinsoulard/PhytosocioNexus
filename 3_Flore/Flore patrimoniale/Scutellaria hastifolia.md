@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cassida hastifolia (L.) Scop., 1771 (cd_nom 89295)
+- Scutellaria hastifolia var. roseoalba G.Delaunay, 2009 (cd_nom 620653)

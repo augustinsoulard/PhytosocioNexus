@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Onopordum acaulon subsp. acaulon L., 1763 (cd_nom 138223)
+- Onopordum acaulon subsp. uniflorum (Cav.) Franco, 1975 (cd_nom 138224)
+- Onopordum pyrenaicum DC., 1813 (cd_nom 110265)
+- Onopordum uniflorum Cav., 1791 (cd_nom 110271)

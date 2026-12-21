@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Armeria arenaria subsp. peirescii Baumel, Auda & Médail, 2009 (cd_nom 459327)
+- Armeria filicaulis auct. non (Boiss.) Boiss., 1841, sensu Rouy, 1908 (cd_nom 83821)
+- Armeria filicaulis auct. non (Boiss.) Boiss., 1841, sensu H.J.Coste, 1904 (cd_nom 618807)
+- Armeria littoralis auct. non Hoffmanns. & Link, 1813, sensu H.J.Coste, 1904 (cd_nom 83829)
+- Statice littoralis subsp. filicaulis sensu P.Fourn., 1937 (cd_nom 154982)

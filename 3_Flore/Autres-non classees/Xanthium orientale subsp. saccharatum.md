@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Xanthium saccharatum Wallr., 1842 (cd_nom 130490)

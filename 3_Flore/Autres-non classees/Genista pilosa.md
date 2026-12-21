@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Chamaesparton pilosum (L.) Fourr., 1868 (cd_nom 90527)
+- Cytisus pilosus (L.) Vuk., 1875 (cd_nom 94152)
+- Spartium pilosum (L.) Roth, 1788 (cd_nom 124461)
+- Telinaria pilosa (L.) C.Presl, 1845 (cd_nom 125850)

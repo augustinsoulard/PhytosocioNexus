@@ -21,3 +21,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Bromus carinatus Hook. & Arn., 1841 (cd_nom 896823)
+- Bromus hookerianus Thurb., 1874 (cd_nom 86632)
+- Bromus virens Buckley, 1862 (cd_nom 86801)
+- Ceratochloa grandiflora Hook., 1840 (cd_nom 90194)

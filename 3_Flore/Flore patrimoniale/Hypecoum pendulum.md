@@ -38,3 +38,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chiazospermum pendulum (L.) Turcz. (cd_nom 90869)
+- Hypecoum caucasicum Ledeb., 1841 (cd_nom 103226)
+- Hypecoum parviflorum Kar. & Kir., 1842 (cd_nom 103232)
+- Hypecoum tetragonum Bertol., 1842 (cd_nom 103236)

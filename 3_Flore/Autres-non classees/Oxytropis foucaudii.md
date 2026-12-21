@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Astragalus foucaudi (Gillot) A.W.Hill, 1926 (cd_nom 84838)
+- Astragalus lazicus auct. non Rouy, 1899 (cd_nom 943056)
+- Astragalus lazicus proles foucaudii (Gillot) Rouy, 1899 (cd_nom 154604)
+- Oxytropis lazica sensu H.J.Coste, 1901 (cd_nom 111988)
+- Oxytropis lazica proles foucaudii (Gillot) Rouy, 1899 (cd_nom 153584)

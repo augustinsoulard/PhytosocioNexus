@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Retinispora dubia Carrière, 1867 (cd_nom 117496)
+- Thuja obtusa Moench, 1794 (cd_nom 126448)
+- Thuja procera Salisb., 1796 (cd_nom 126452)

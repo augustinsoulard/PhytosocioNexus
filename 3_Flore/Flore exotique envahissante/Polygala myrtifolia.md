@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : arbuste dressé à port dense et régulier.
+- **Port** : arbuste dressé à port dense et régulier.
 - **Confusions possibles** : peu de risque de confusion, car les autres espèces de polygales (*Polygala* spp.) ne sont pas des arbustes. En feuilles, il peut être confondu avec le myrte (*Myrtus communis*) mais celui-ci a les feuilles opposées.
 
 **Milieux** : **Milieux anthropiques**
@@ -43,11 +43,11 @@ sources:
 **Phénologie** :
 - **Floraison** : ***J*** ***F*** **M** **A** **M** **J** ***J*** ***A*** ***S*** ***O*** ***N*** ***D***
 
-**Impacts écologiques** : **Local : **En région PACA : *Polygala myrtifolia* est présent en forte densité sur l'île du Levant (archipel des îles d'Hyères, Var), ce qui peut impacter la flore indigène par compétition interspécifique.
+**Impacts écologiques** : **Local:** En région PACA : *Polygala myrtifolia* est présent en forte densité sur l'île du Levant (archipel des îles d'Hyères, Var), ce qui peut impacter la flore indigène par compétition interspécifique.
 
-**D'après la bibliographie : **En Australie, le polygale à feuilles de myrte est capable d'envahir des milieux naturels ou semi-naturels, de former des stations denses et de remplacer la végétation indigène. En France, il ne colonise pour l'instant que des milieux perturbés par les activités humaines.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
+**D'après la bibliographie:** En Australie, le polygale à feuilles de myrte est capable d'envahir des milieux naturels ou semi-naturels, de former des stations denses et de remplacer la végétation indigène. En France, il ne colonise pour l'instant que des milieux perturbés par les activités humaines.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** le polygale à feuilles de myrte, **ne pas le rejeter dans la nature** et ne pas accepter de recevoir de la terre dont on ignore la provenance.
@@ -69,9 +69,9 @@ Les graines pouvant être dispersées par le déplacement des machines utilisée
 - **Sweet L., 2016**. *Polygala myrtifolia* Risk Assessment [en ligne]. California Invasive Plant Council.  Disponible sur : https://www.cal-ipc.org/plants/risk/polygala-myrtifolia-risk/ (page consultée le 07/03/2019)
 - **Vitullo D., De Curtis F., Palmieri,D., Lima G., 2014**. Milkwort (*Polygala myrtifolia* L.) decline is caused by *Fusarium oxysporum* and *F. solani* in Southern Italy. *European journal of plant pathology,* 140: 883-886.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Polygala myrtifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, KD, CC, CS **Révision : 2021*
-**Auteurs CBNMed** : MLB, MH, KD, CC, CS **Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Polygala myrtifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=114572)
 
@@ -93,3 +93,7 @@ Les graines pouvant être dispersées par le déplacement des machines utilisée
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Polygala grandiflora G.Lodd., 1827 (cd_nom 1006274)
+- Psychanthus myrtifolius (L.) Raf., 1840 (cd_nom 116236)

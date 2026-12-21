@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Echinochloa microstachya (Wiegand) Rydb., 1931 (cd_nom 95678)
+- Echinochloa muricata subsp. microstachya (Wiegand) Jauzein, 1993 (cd_nom 134006)
+- Panicum scindens Nees ex Steud., 1854 (cd_nom 112240)

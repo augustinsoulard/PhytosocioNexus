@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Celtis acuta Buch.-Ham., 1837 (cd_nom 89467)
+- Celtis caucasica Willd., 1806 (cd_nom 89469)
+- Celtis eriocarpa Decne., 1824 (cd_nom 89470)
+- Celtis excelsa Salisb., 1796 (cd_nom 89471)

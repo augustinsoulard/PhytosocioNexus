@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Silene mollissima auct. non (L.) Pers., 1805, sensu P.Fourn., 1936 (cd_nom 123549)
+- Silene mollissima subsp. velutina (Pourr. ex Loisel.) Maire (cd_nom 154871)
+- Silene salzmannii Otth, 1824 (cd_nom 123625)

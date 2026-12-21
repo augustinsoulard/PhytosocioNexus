@@ -39,3 +39,23 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Pinguicula alba Kuchl. ex Hoppe, 1800 (cd_nom 113606)
+- Pinguicula albiflora Cariot & St.-Lag., 1889 (cd_nom 1014551)
+- Pinguicula albiflora var. villosa Cariot & St.-Lag., 1889 (cd_nom 620156)
+- Pinguicula alpestris Pers., 1805 (cd_nom 113608)
+- Pinguicula alpina subsp. gavei Beauverd, 1905 (cd_nom 985111)
+- Pinguicula alpina var. flavescens (Flörke ex Hoppe) Rouy, 1909 (cd_nom 149482)
+- Pinguicula alpina var. gaveana Beauverd, 1911 (cd_nom 138813)
+- Pinguicula alpina var. gavei (Beauverd) Rouy, 1909 (cd_nom 149483)
+- Pinguicula alpina var. lemaniana Beauverd, 1905 (cd_nom 985114)
+- Pinguicula alpina var. lemaniana Beauverd ex Rouy, 1909 (cd_nom 1014552)
+- Pinguicula alpina var. villosa (Cariot & St.-Lag.) Rouy, 1909 (cd_nom 149484)
+- Pinguicula brachyloba Rchb. ex Dulac, 1867 (cd_nom 113615)
+- Pinguicula flavescens Flörke ex Hoppe, 1800 (cd_nom 113617)
+- Pinguicula gelida Schur, 1866 (cd_nom 113618)
+- Pinguicula hyperborea Gand., 1910 (cd_nom 113622)
+- Pinguicula pallida Turcz., 1849 (cd_nom 113630)
+- Pinguicula purpurea Willd., 1799 (cd_nom 113631)
+- Pinguicula villosa auct. non L., 1753, sensu Vill., 1787 (cd_nom 113637)

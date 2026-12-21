@@ -30,3 +30,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium oreiocephalum subsp. oreiocephalum Zahn, 1921 (cd_nom 162572)
+- Hieracium oreiocephalum subsp. perrierianum Zahn (cd_nom 136065)

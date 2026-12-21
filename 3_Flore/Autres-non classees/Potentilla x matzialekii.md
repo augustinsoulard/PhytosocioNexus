@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Potentilla x aurulenta Gremli, 1870 (cd_nom 115712)
+- Potentilla x moravica Dostál, 1948 (cd_nom 115740)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Valeriana capitata Clairv., 1811 (cd_nom 128389)
+- Valeriana celtica auct. non L., 1753, sensu Vill., 1787 (cd_nom 128390)

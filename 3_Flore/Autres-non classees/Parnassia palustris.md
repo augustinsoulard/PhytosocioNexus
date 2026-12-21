@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Enneadynamis polonorum Bubani, 1901 (cd_nom 96089)
+- Parnassia mucronata Siebold & Zucc., 1843 (cd_nom 112425)
+- Parnassia palustris var. alpina Drude, 1875 (cd_nom 149257)
+- Parnassia palustris var. calycina Rouy & E.G.Camus, 1901 (cd_nom 149258)
+- Parnassia palustris var. condensata Travis & Wheldon (cd_nom 161024)
+- Parnassia palustris var. palustris L., 1753 (cd_nom 620101)
+- Parnassia palustris var. tenuis Wahlenb., 1812 (cd_nom 149259)

@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Solanum rantonnetii Carrière ex Lesc., 1859 (cd_nom 124096)

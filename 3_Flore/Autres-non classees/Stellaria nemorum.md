@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Alsine nemorum (L.) Dumort., 1827 (cd_nom 81763)
+- Alsine nemorum (L.) Schreb., 1771 (cd_nom 161688)
+- Cerastium nemorum (L.) Crantz, 1766 (cd_nom 90062)
+- Hylebia nemorum (L.) Fourr., 1868 (cd_nom 103152)
+- Stellaria nemoralis Salisb., 1796 (cd_nom 125020)

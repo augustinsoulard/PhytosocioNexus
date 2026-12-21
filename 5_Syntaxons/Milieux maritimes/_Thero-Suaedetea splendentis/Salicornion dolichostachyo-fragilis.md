@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
-Syn : Salicornion procumbentis
 
 **Description** : Végétation pionnière d'annuelles crassulescentes (tétraploïdes)
 
@@ -30,3 +29,6 @@ Associations :
 - [[Salicornietum disarticulato-ramosissimae]] Géhu et Géhu-Franck 1976 ; 
 - [[Salicornietum x marshallii]] (Géhu et Géhu-Franck 1979) corr. Géhu et Bioret 1992 ; 
 - [[Spergulario rupicolae-Salicornietum ramosissimae]] Bioret et al. 2001
+
+## Synonymes
+- Salicornion procumbentis

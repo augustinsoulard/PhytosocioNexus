@@ -39,3 +39,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Carex caespitosa Ten., 1827 (cd_nom 88406)
+- Carex comarii H.Lév. & Vaniot, 1902 (cd_nom 88434)
+- Carex davalliana subsp. cyrnea (Briq.) Cif. & Giacom., 1950 (cd_nom 132675)
+- Carex davalliana var. cyrnea Briq., 1910 (cd_nom 145131)
+- Carex frigida var. flavescens Christ, 1885 (cd_nom 145168)
+- Carex frigida var. pyrenaica Christ, 1885 (cd_nom 145169)
+- Carex geniculata Host, 1809 (cd_nom 88534)
+- Carex helvetica Honck., 1792 (cd_nom 88564)
+- Carex pseudofrigida C.B.Clarke, 1908 (cd_nom 88795)
+- Carex spadicea Schkuhr, 1801 (cd_nom 88878)
+- Carex sphaerica Lapeyr., 1813 (cd_nom 88882)
+- Carex variegata Lam., 1792 (cd_nom 88936)

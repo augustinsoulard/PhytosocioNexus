@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Filago filiformis Lam., 1779 (cd_nom 98677)
+- Filago gallica L., 1753 (cd_nom 98678)
+- Filago gallica proles tenuifolia (C.Presl) Rouy, 1903 (cd_nom 153211)
+- Filago gallica subsp. tenuifolia (C.Presl) Arcang., 1882 (cd_nom 134671)
+- Filago gallica var. tenuifolia (C.Presl) P.Fourn., 1939 (cd_nom 147085)
+- Filago tenuifolia C.Presl, 1822 (cd_nom 98703)
+- Gnaphalium gallicum L., 1753 (cd_nom 100463)
+- Logfia subulata Cass., 1823 (cd_nom 106454)
+- Logfia tenuifolia (C.Presl) H.J.Coste, 1903 (cd_nom 106455)
+- Oglifa gallica (L.) Chrtek & Holub, 1963 (cd_nom 109990)
+- Xerotium gallicum (L.) Bluff & Fingerh., 1825 (cd_nom 130534)
+- Xerotium subulatum (Cass.) Dulac, 1867 (cd_nom 130537)

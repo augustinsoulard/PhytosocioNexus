@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Aethionema almijarense Amo & Campo, 1873 (cd_nom 80341)
+- Aethionema banaticum Janka, 1859 (cd_nom 80342)
+- Aethionema gracile DC., 1821 (cd_nom 80344)
+- Aethionema saxatile subsp. saxatile (L.) W.T.Aiton, 1812 (cd_nom 130869)
+- Crucifera aethionema E.H.L.Krause, 1902 (cd_nom 93311)
+- Iberis parviflora Lam., 1789 (cd_nom 103473)
+- Thlaspi saxatile L., 1753 (cd_nom 126396)

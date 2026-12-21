@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Anthriscus neglecta Boiss. & Reut. ex Lange, 1854 (cd_nom 82942)
+- Anthriscus vulgaris var. gymnocarpa Moris, 1843 (cd_nom 143637)

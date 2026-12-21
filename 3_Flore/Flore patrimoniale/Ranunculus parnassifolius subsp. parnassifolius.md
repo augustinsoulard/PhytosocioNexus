@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Ranunculus multiformis Bubani, 1901 (cd_nom 117127)
+- Ranunculus parnassifolius subsp. baudierei Favarger & P.Küpfer (cd_nom 139763)
+- Ranunculus parnassifolius var. parviflorus DC., 1817 (cd_nom 150505)

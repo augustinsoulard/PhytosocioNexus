@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Diphasiastrum complanatum subsp. chamaecyparissus (A.Braun ex Mutel) Kukkonen, 1984 (cd_nom 133901)
+- Diphasium chamaecyparissus (A.Braun ex Mutel) Á.Löve & D.Löve, 1961 (cd_nom 95064)
+- Diphasium complanatum subsp. chamaecyparissus (A.Braun ex Mutel) Kukkonen, 1967 (cd_nom 133904)
+- Diphasium tristachyum (Pursh) Rothm., 1944 (cd_nom 95067)
+- Lycopodium chamaecyparissus A.Braun ex Mutel, 1837 (cd_nom 107001)
+- Lycopodium clavatum var. tristachyum (Pursh) Hook., 1840 (cd_nom 1042453)
+- Lycopodium complanatum proles chamaecyparissus (A.Braun ex Mutel) Rouy, 1913 (cd_nom 153460)
+- Lycopodium complanatum subsp. chamaecyparissus (A.Braun ex Mutel) Milde, 1858 (cd_nom 137535)
+- Lycopodium complanatum subsp. tristachyum (Pursh) Dostál, 1948 (cd_nom 137537)
+- Lycopodium complanatum var. chamaecyparissus (A.Braun ex Mutel) Döll, 1855 (cd_nom 148467)
+- Lycopodium tristachyum Pursh, 1814 (cd_nom 107024)

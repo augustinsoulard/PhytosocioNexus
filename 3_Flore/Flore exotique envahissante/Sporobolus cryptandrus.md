@@ -49,3 +49,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Agrostis cryptandra Torr., 1824 (cd_nom 1015891)

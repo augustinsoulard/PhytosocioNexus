@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis dillenii Schult. ex Steud., 1840 (cd_nom 82973)
+- Anthyllis vulneraria var. subrubens N.H.F.Desp., 1838 (cd_nom 143650)

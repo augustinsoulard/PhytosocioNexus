@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rubus koehleri var. reuteri (Mercier) Boulay, 1900 (cd_nom 150997)

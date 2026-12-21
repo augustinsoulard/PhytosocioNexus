@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ciconium cerinum Sweet, 1822 (cd_nom 91176)
+- Ciconium inquinans (L.) Hoffmanns., 1824 (cd_nom 91181)
+- Geraniospermum inquinans (L.) Kuntze, 1891 (cd_nom 100008)
+- Geranium inquinans L., 1753 (cd_nom 100072)
+- Pelargonium cerinum (Sweet) DC., 1824 (cd_nom 112629)

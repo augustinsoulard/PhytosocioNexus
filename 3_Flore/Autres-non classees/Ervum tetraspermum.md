@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Ervilia tetrasperma (L.) Opiz, 1852 (cd_nom 97089)
+- Vicia agrestis Scheele, 1843 (cd_nom 129099)
+- Vicia gemella Crantz, 1769 (cd_nom 129176)
+- Vicia tetrasperma (L.) Schreb., 1771 (cd_nom 129325)
+- Vicia tetrasperma subsp. tetrasperma (L.) Schreb., 1771 (cd_nom 161310)

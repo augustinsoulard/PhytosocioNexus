@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cyanoseris perennis (L.) Schur, 1853 (cd_nom 93665)
+- Lactuca cichoriifolia DC., 1815 (cd_nom 104746)
+- Lactuca perennis subsp. perennis L., 1753 (cd_nom 137051)
+- Lactuca perennis var. cichoriifolia (DC.) Gren. & Godr., 1850 (cd_nom 148024)
+- Lactuca sonchoides Lapeyr., 1813 (cd_nom 104776)

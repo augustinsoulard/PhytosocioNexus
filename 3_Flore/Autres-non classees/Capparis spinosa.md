@@ -34,3 +34,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Capparis ovata auct. non Desf., 1798 (cd_nom 999129)

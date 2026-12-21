@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Aduseton serpyllifolium (Desf.) Sweet, 1827 (cd_nom 80255)
+- Alyssum alpestre subsp. serpyllifolium (Desf.) Rouy & Foucaud, 1895 (cd_nom 131266)
+- Alyssum mijasense Nyár. (cd_nom 81920)
+- Alyssum pintodasilvae T.R.Dudley, 1986 (cd_nom 81931)
+- Alyssum serpyllifolium subsp. malacitanum Rivas Goday, 1975 (cd_nom 131277)
+- Alyssum serpyllifolium subsp. serpyllifolium Desf., 1799 (cd_nom 131278)
+- Meniocus serpyllifolius (Desf.) Desv., 1815 (cd_nom 108010)
+- Odontarrhena serpyllifolia (Desf.) Jord. & Fourr., 1868 (cd_nom 162069)

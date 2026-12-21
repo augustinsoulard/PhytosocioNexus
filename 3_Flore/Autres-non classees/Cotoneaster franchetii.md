@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Cotoneaster amoenus E.H.Wilson, 1912 (cd_nom 92636)
+- Cotoneaster cinerascens (Rehder) Flinck & B.Hylmö, 1962 (cd_nom 993855)
+- Cotoneaster franchetii var. cinerascens Rehder, 1923 (cd_nom 145719)
+- Cotoneaster franchetii var. sternianus Turrill, 1950 (cd_nom 145720)
+- Cotoneaster mairei H.Lév., 1915 (cd_nom 993858)
+- Cotoneaster sternianus (Turrill) Boom, 1957 (cd_nom 92707)
+- Cotoneaster wardii hort. (cd_nom 92713)

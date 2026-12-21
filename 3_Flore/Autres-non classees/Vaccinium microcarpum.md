@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Oxycoccus microcarpus Turcz. ex Rupr., 1845 (cd_nom 111951)
+- Oxycoccus palustris subsp. microcarpus (Turcz. ex Rupr.) Nyman, 1879 (cd_nom 138502)
+- Oxycoccus quadripetalus subsp. microcarpus (Turcz. ex Rupr.) P. Fourn., 1937 (cd_nom 138503)
+- Oxycoccus quadripetalus subsp. microcarpus (Turcz. ex Rupr.) Schinz & R.Keller, 1923 (cd_nom 138504)
+- Vaccinium oxycoccos subsp. microcarpum (Turcz. ex Rupr.) A.Blytt, 1905 (cd_nom 142046)
+- Vaccinium oxycoccos subsp. microcarpum (Turcz. ex Rupr.) Kitam., 1972 (cd_nom 771381)

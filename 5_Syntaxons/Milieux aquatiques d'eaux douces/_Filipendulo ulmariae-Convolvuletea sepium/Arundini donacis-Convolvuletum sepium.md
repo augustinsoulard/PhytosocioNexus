@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Cynancho acuti - Convolvuletum sepium Tüxen & Oberd. 1958.
 
 
 **Description :** Végétation herbacée vivace formant une mégaphorbiaie linéaire dense, en lisière de grandes herbes dressées (Arundo donax, Phragmites australis) sur lesquelles grimpent des espèces lianescentes (Convolvulus sepium, Cynanchum acutum).
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Marais de l'Audience. Méconnue mais certainement assez r�
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Arundini%20donacis-Convolvuletum%20sepium.png)
+
+## Synonymes
+- Cynancho acuti - Convolvuletum sepium Tüxen & Oberd. 1958

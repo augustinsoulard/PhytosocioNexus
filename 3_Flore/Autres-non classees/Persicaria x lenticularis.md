@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polygonum x lenticulare Hy, 1909 (cd_nom 114911)

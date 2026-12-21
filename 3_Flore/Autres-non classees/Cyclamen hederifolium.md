@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Cyclamen ficariifolium Des Moul. (cd_nom 93698)
+- Cyclamen linariifolium DC., 1805 (cd_nom 93702)
+- Cyclamen neapolitanum Ten., 1815 (cd_nom 93705)
+- Cyclamen vernum Gray, 1821 (cd_nom 93714)

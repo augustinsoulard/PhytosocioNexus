@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Alisma angustifolium Hoppe, 1797 (cd_nom 81251)
+- Alisma brevipes Greene, 1900 (cd_nom 81255)
+- Alisma cordifolium Murray, 1784 (cd_nom 81257)
+- Alisma latifolia Gilib., 1782 (cd_nom 81264)
+- Alisma major Gray, 1821 (cd_nom 81267)
+- Alisma paniculatum Stokes, 1812 (cd_nom 81270)
+- Alisma plantago-aquatica subsp. michaletii Asch. & Graebn., 1897 (cd_nom 131142)
+- Alisma subcordatum Raf., 1808 (cd_nom 81277)
+- Alisma verticillatum Dulac, 1867 (cd_nom 81278)
+- Echinodorus vulgaris Bubani, 1902 (cd_nom 95695)

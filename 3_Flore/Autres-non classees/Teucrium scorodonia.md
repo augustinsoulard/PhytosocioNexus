@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Monochilon cordifolius Dulac, 1867 (cd_nom 108758)
+- Scorodonia heteromalla Moench, 1794 (cd_nom 121910)
+- Scorodonia solitaria Stokes, 1812 (cd_nom 121914)
+- Scorodonia sylvestris Link, 1829 (cd_nom 121913)
+- Scorodonia vulgaris Raf., 1814 (cd_nom 1031939)
+- Teucrium scorodonia subsp. scorodonia L., 1753 (cd_nom 141583)
+- Teucrium sylvestre Lam., 1779 (cd_nom 126038)

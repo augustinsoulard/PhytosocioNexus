@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hermione serotina auct. non (L.) Haw., 1819 (cd_nom 101373)
+- Narcissus obsoletus auct. non (Haw.) Steud., 1841 (cd_nom 717326)
+- Narcissus serotinus auct. non L., 1753 (cd_nom 109304)

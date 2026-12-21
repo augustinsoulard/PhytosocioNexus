@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Arabis brassica (Leers) Rauschert, 1973 (cd_nom 83292)
+- Arabis brassiciformis Wallr., 1822 (cd_nom 83293)
+- Arabis pauciflora (Grimm) Garcke, 1858 (cd_nom 83365)
+- Arabis rigida Dulac, 1867 (cd_nom 83390)
+- Brassica alpina L., 1767 (cd_nom 86334)
+- Caulopsis alpina (L.) Fourr., 1868 (cd_nom 89442)
+- Crucifera pauciflora (Grimm) E.H.L.Krause, 1902 (cd_nom 93390)
+- Erysimum alpinum (L.) Roth, 1788 (cd_nom 97164)
+- Turrita brassiciformis (Wallr.) Bubani, 1901 (cd_nom 127993)
+- Turritis brassica Leers, 1775 (cd_nom 128006)
+- Turritis pauciflora Grimm, 1767 (cd_nom 128023)

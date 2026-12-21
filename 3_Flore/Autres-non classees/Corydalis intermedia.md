@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Bulbocapnos fabacea (Retz.) Kirschl., 1870 (cd_nom 86921)
+- Bulbocapnos fabacea (Retz.) Bernh., 1833 (cd_nom 1020286)
+- Capnites fabaceus (Retz.) Dumort., 1827 (cd_nom 993883)
+- Corydalis bulbosa subsp. fabacea (Retz.) Bonnier & Layens, 1894 (cd_nom 133449)
+- Corydalis fabacea (Retz.) Pers., 1806 (cd_nom 92587)
+- Corydalis fabacea var. integrata Godr., 1843 (cd_nom 621452)
+- Corydalis solida var. integra F.W.Schultz, 1836 (cd_nom 613629)
+- Fumaria bulbosa subsp. intermedia (L.) Ehrh., 1789 (cd_nom 134757)
+- Fumaria bulbosa var. intermedia L., 1753 (cd_nom 147191)
+- Fumaria fabacea Retz., 1795 (cd_nom 99076)
+- Fumaria intermedia (L.) Ehrh., 1791 (cd_nom 161261)
+- Pistolochia intermedia (L.) Bernh., 1800 (cd_nom 113755)

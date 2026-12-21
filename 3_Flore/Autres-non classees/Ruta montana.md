@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ruta graveolens var. montana L., 1753 (cd_nom 151038)
+- Ruta legitima All., 1785 (cd_nom 119719)
+- Ruta sylvestris Mill., 1768 (cd_nom 119724)
+- Ruta tenuifolia Vill., 1779 (cd_nom 119726)

@@ -34,3 +34,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Aster cyaneus Hoffm., 1803 (cd_nom 84646)
+- Aster decurrens hort. (cd_nom 637604)
+- Aster falcidens Burgess, 1903 (cd_nom 84655)
+- Aster geyeri Howell, 1897 (cd_nom 84659)
+- Aster laeviformis Rydb., 1931 (cd_nom 84668)
+- Aster laevis L., 1753 (cd_nom 84670)
+- Aster rubricaulis Lam., 1783 (cd_nom 84703)
+- Diplactis cyanea Raf., 1837 (cd_nom 95082)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Pneumonanthe pannonica (Scop.) F.W.Schmidt, 1793 (cd_nom 114093)

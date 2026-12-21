@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Draba tomentosa subsp. subnivalis (Braun-Blanq.) O.Bolòs & Vigo, 1974 (cd_nom 133950)

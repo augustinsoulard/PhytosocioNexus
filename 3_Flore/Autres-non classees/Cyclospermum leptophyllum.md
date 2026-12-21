@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aethusa leptophylla (Pers.) Spreng., 1813 (cd_nom 80361)
+- Apium ammi (Jacq.) Urb., 1879 (cd_nom 455776)
+- Apium leptophyllum (Pers.) F.Muell. ex Benth., 1867 (cd_nom 83201)
+- Apium tenuifolium Thell., 1926 (cd_nom 83220)
+- Cyclospermum leptophyllum (Pers.) Sprague, 1923 (cd_nom 93724)
+- Helosciadium leptophyllum (Pers.) DC., 1828 (cd_nom 633951)
+- Pimpinella leptophylla Pers., 1805 (cd_nom 113575)
+- Seseli ammi Savi, 1804 (cd_nom 122996)

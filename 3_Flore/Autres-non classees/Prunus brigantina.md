@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Armeniaca brigantiaca (Vill.) Pers., 1806 (cd_nom 83800)
+- Prunus armeniaca subsp. brigantiaca (Vill.) Dippel, 1893 (cd_nom 139416)
+- Prunus brigantiaca Chaix, 1785 (cd_nom 116048)
+- Prunus brigantiaca Vill., 1786 (cd_nom 116049)
+- Prunus brigantiaca var. microcarpa Cariot, 1879 (cd_nom 150253)
+- Prunus brigantiaca var. nicaeensis Bornet ex Burnat, 1896 (cd_nom 150254)
+- Prunus domestica subsp. brigantina (Vill.) Bonnier & Layens, 1894 (cd_nom 139429)

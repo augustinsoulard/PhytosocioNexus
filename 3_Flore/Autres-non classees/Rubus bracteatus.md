@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus genevieri Boreau, 1857 (cd_nom 119102)
+- Rubus radula subsp. genevieri (Boreau) Boulay, 1900 (cd_nom 140265)
+- Rubus radula var. bracteatus (Boreau) Boulay, 1900 (cd_nom 150999)

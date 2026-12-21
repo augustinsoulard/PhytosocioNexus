@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Pyrola concolor Dumort., 1868 (cd_nom 116532)
+- Pyrola discolor Dumort., 1868 (cd_nom 116536)
+- Pyrola rotundifolia var. chloranthoides P. Fourn., 1937 (cd_nom 150361)
+- Pyrola rotundifolia var. rotundifolia L., 1753 (cd_nom 613125)

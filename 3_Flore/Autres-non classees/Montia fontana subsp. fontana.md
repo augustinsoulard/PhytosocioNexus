@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Montia fontana var. fontana L., 1753 (cd_nom 772924)
+- Montia lamprosperma Cham., 1831 (cd_nom 108788)
+- Montia rivularis subsp. lamprosperma (Cham.) Neuman, 1891 (cd_nom 137888)

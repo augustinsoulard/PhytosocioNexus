@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 6
+
+## Synonymes
+- Viscum album subsp. laxum Stoj. & Stef., 1948 (cd_nom 142442)
+- Viscum album subsp. laxum (Boiss. & Reut.) Gremli, 1890 (cd_nom 142443)
+- Viscum album var. laxum (Boiss. & Reut.) Fiek, 1881 (cd_nom 152609)
+- Viscum album var. pini (Wiesb.) Tubeuf, 1923 (cd_nom 152611)
+- Viscum austriacum Wiesb., 1883 (cd_nom 129907)
+- Viscum austriacum subsp. pini (Wiesb.) Janch., 1942 (cd_nom 142445)
+- Viscum austriacum var. pini Wiesb., 1884 (cd_nom 152614)
+- Viscum laxum Boiss. & Reut., 1842 (cd_nom 129908)
+- Viscum laxum subsp. austriacum (Wiesb.) O.Schwarz, 1949 (cd_nom 142447)

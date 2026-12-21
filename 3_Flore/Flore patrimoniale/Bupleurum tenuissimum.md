@@ -38,3 +38,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Agostana tenuissima (L.) Gray, 1821 (cd_nom 80400)
+- Bupleurum columnae Guss., 1827 (cd_nom 87036)
+- Bupleurum pollichii C.C.Gmel., 1805 (cd_nom 87084)
+- Bupleurum tenue Salisb., 1796 (cd_nom 87105)
+- Bupleurum tenuissimum subsp. columnae (Guss.) Nyman, 1879 (cd_nom 132361)
+- Bupleurum tenuissimum subsp. nanum DC., 1805 (cd_nom 132362)
+- Bupleurum tenuissimum subsp. tenuissimum L., 1753 (cd_nom 132363)
+- Bupleurum tenuissimum var. columnae (Guss.) Gren. & Godr., 1848 (cd_nom 144866)
+- Odontites tenuissimus (L.) Spreng., 1813 (cd_nom 614966)
+- Tenoria tenuis Bubani, 1899 (cd_nom 125889)
+- Trachypleurum tenuissimum (L.) Schur, 1866 (cd_nom 126940)
+- Zigara tenuis Raf., 1840 (cd_nom 130648)

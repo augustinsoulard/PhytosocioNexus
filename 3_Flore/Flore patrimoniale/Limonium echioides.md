@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Statice aspera Lam., 1779 (cd_nom 124856)
+- Statice echioides L., 1753 (cd_nom 124886)

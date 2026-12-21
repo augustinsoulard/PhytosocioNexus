@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 4
+
+## Synonymes
+- Cotyledon ramosissima Rothm., 1934 (cd_nom 620656)
+- Cotyledon sediformis Lapeyr., 1813 (cd_nom 92739)
+- Cotyledon sedoides DC., 1808 (cd_nom 92740)
+- Mucizonia sedoides (DC.) D.A.Webb, 1961 (cd_nom 108840)
+- Sedum candolleanum Hämet-Ahti ex G. López, 1995 (cd_nom 122137)
+- Sedum sedoides (DC.) Rothm., 1935 (cd_nom 122255)
+- Sedum sedoides subsp. ramosissimum (Rothm.) Rothm., 1935 (cd_nom 140888)
+- Umbilicus sedoides (DC.) DC., 1828 (cd_nom 128216)
+- Umbilicus sessilis Dulac, 1867 (cd_nom 128217)

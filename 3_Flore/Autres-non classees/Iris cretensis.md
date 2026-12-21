@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Iris unguicularis subsp. cretensis (Janka) A.P.Davis & Jury, 1990 (cd_nom 1050676)

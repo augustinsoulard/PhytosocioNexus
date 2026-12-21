@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Anthemis arvensis var. gerardiana (Jord.) Rouy, 1903 (cd_nom 143559)
+- Anthemis gerardiana Jord., 1849 (cd_nom 82846)
+- Anthemis montana subsp. linnaeana (Godr.) Arcang., 1882 (cd_nom 154698)

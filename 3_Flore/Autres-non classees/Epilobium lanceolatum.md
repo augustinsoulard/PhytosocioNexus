@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Epilobium lanceolatum subsp. lanceolatum Sebast. & Mauri, 1818 (cd_nom 134116)
+- Epilobium montanum subsp. lanceolatum (Sebast. & Mauri) Bonnier & Layens, 1894 (cd_nom 134120)
+- Epilobium nitidum Host, 1827 (cd_nom 96212)
+- Epilobium sparsifolium Dumort., 1827 (cd_nom 96264)

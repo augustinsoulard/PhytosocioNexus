@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Barkhausia nicaeensis (Balb.) Spreng., 1826 (cd_nom 85584)
+- Berinia nicaeensis (Balb.) Sch.Bip., 1866 (cd_nom 85787)
+- Brachyderea nicaeensis (Balb.) Sch.Bip., 1866 (cd_nom 86244)
+- Crepis adenantha Vis., 1830 (cd_nom 92993)
+- Crepis flexuosa Jáv., 1926 (cd_nom 93043)
+- Crepis nicaeensis var. integrifolia Lamotte, 1881 (cd_nom 145759)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga pedemontana sensu Gren. & Godr., 1848 (cd_nom 620623)
+- Saxifraga pedemontana subsp. cervicornis Engl., 1891 (cd_nom 140671)
+- Saxifraga pedemontana subsp. cervicornis (Viv.) Arcang., 1882 (cd_nom 140672)

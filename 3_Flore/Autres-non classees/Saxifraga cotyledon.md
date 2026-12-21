@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga halleri Vest, 1806 (cd_nom 121069)
+- Saxifraga montavoniensis A.Kern., 1890 (cd_nom 121114)
+- Saxifraga multiflora All., 1773 (cd_nom 121116)
+- Saxifraga pyramidalis Lapeyr., 1801 (cd_nom 121161)

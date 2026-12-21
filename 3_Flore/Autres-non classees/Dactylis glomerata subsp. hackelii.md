@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Dactylis capitellata Link, 1827 (cd_nom 94202)
+- Dactylis glomerata subsp. marina (Borrill) Greuter, 1983 (cd_nom 133656)
+- Dactylis glomerata subsp. maritima (Hack.) K.Richt., 1890 (cd_nom 133657)
+- Dactylis glomerata var. hackelii Asch. & Graebn., 1900 (cd_nom 145945)
+- Dactylis glomerata var. maritima (Hack.) Trab., 1895 (cd_nom 145960)
+- Dactylis hispanica var. maritima Hack., 1880 (cd_nom 145992)
+- Dactylis juncinella auct. non Bory ex Boiss., 1844, sensu Rouy, 1913 (cd_nom 94209)
+- Dactylis marina Borrill, 1961 (cd_nom 94212)
+- Dactylis maritima (Hack.) Rivas Mart., 1978 (cd_nom 94214)
+- Dactylis smithii subsp. marina (Borrill) P.F.Parker, 1972 (cd_nom 154988)

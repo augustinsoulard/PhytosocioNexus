@@ -23,3 +23,16 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium balbisianum Arv.-Touv. & Briq., 1899 (cd_nom 101687)
+- Hieracium balbisianum subsp. pseudohumile (Zahn) Greuter, 2008 (cd_nom 968245)
+- Hieracium bauhinii subsp. kerneri (Nägeli & Peter) Gottschl., 1993 (cd_nom 135426)
+- Hieracium cottetii subsp. cottetii Christener, 1870 (cd_nom 162527)
+- Hieracium cottetii subsp. salvanicum Zahn, 1906 (cd_nom 135573)
+- Hieracium cottetii subsp. subhumile Zahn, 1901 (cd_nom 135575)
+- Hieracium kerneri subsp. balbisianum (Arv.-Touv. & Briq.) Zahn, 1921 (cd_nom 135810)
+- Hieracium kerneri subsp. pseudohumile Zahn, 1901 (cd_nom 135811)
+- Hieracium magyaricum subsp. kerneri Nägeli & Peter (cd_nom 619654)
+- Hieracium pseudohumile (Zahn) Prain, 1913 (cd_nom 968248)
+- Hieracium valoddae subsp. strictipilum Zahn, 1905 (cd_nom 136482)

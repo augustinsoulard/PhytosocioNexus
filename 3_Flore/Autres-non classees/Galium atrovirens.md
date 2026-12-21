@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Galium schultesii auct. non Vest, 1821 (cd_nom 99536)
+- Galium sylvaticum var. atrovirens (Lapeyr.) Rouy, 1903 (cd_nom 147323)
+- Galium sylvaticum var. atrovirens (Lapeyr.) Gren., 1850 (cd_nom 1078217)
+- Galium sylvaticum var. pyrenaicum Gren., 1850 (cd_nom 147326)

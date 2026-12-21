@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Cisto salviifolii - Lavanduletum stoechadis Arènes 1929.
 
 **Description :** Végétation vivace plutôt dense dominée par les Cistus spp. associant Lavandula stoechas en strate inférieure.
 
@@ -25,3 +24,6 @@ Les quelques maquis bas à Cistus spp., Lavandula stoechas, Helichrysum stoechas
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Helichryso%20stoechadis-Cistetum%20albidi.png)
+
+## Synonymes
+- Cisto salviifolii - Lavanduletum stoechadis Arènes 1929

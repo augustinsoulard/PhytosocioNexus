@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Cirsium creticum auct. non (Lam.) d'Urv., 1822, sensu Guin. & R.Vilm., 1982 (cd_nom 91315)
+- Cirsium creticum var. triumfetti Lacaita, 1918 (cd_nom 145553)
+- Cirsium longispinum (Jur.) A.Kern., 1888 (cd_nom 91363)
+- Cirsium polyanthemum auct. non (L.) Spreng., 1826 (cd_nom 91390)
+- Cirsium triumfetti (Lacaita) Lacaita, 1918 (cd_nom 91421)
+- Cnicus siculus (DC.) Guss., 1844 (cd_nom 91992)
+- Orthocentron glomeratum Cass., 1825 (cd_nom 111772)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aster montanus (L.) All., 1785 (cd_nom 84682)
+- Helenium montanum (L.) Kuntze, 1891 (cd_nom 100874)
+- Inula argentea Gand., 1875 (cd_nom 103593)
+- Inula beugesiaca Gand., 1875 (cd_nom 103595)
+- Inula calycina (C.Presl) C.Presl, 1826 (cd_nom 103600)
+- Inula villosa L., 1759 (cd_nom 103656)
+- Pulicaria calycina C.Presl, 1822 (cd_nom 116389)

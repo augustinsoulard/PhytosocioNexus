@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hedysarum aequidentatum Sm., 1813 (cd_nom 100820)
+- Hedysarum cristatum Turra, 1765 (cd_nom 100837)
+- Onobrychis aequidentata subsp. foveolata (DC.) Širj., 1925 (cd_nom 138165)
+- Onobrychis cretica Desv., 1814 (cd_nom 110113)
+- Onobrychis foveolata DC., 1825 (cd_nom 110118)
+- Onobrychis scapiformis K.Koch, 1847 (cd_nom 110130)

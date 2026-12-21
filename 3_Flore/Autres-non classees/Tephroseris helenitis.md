@@ -36,3 +36,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Cineraria integrifolia Wallr., 1822 (cd_nom 1019123)
+- Cineraria lanceolata Lam., 1779 (cd_nom 91244)
+- Cineraria spathulifolia C.C.Gmel., 1808 (cd_nom 91252)
+- Othonna helenitis L., 1753 (cd_nom 111844)
+- Senecio helenitis (L.) Schinz & Thell., 1908 (cd_nom 122624)
+- Senecio lanceolatus (Lam.) Gren., 1869 (cd_nom 122646)
+- Senecio spathulifolius (C.C.Gmel.) Griess., 1836 (cd_nom 122722)
+- Senecio spathulifolius (C.C. Gmel.) DC., 1837 (cd_nom 937850)
+- Tephroseris lanceolata (Lam.) Holub, 1973 (cd_nom 125896)
+- Tephroseris spathulifolia (C.C.Gmel.) Rchb. ex Griseb. & Schenk, 1852 (cd_nom 125901)
+- Tephroseris spathulifolia (C.C.Gmel.) Boreau, 1857 (cd_nom 125902)
+- Tephroseris spathulifolia (C.C.Gmel.) Rchb., 1842 (cd_nom 937842)

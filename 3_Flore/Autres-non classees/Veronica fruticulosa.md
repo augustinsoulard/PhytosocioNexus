@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Cardia fruticulosa (L.) Dulac, 1867 (cd_nom 88024)
+- Veronica frutescens Scop., 1771 (cd_nom 128870)
+- Veronica fruticulosa var. serratifolia Rouy, 1909 (cd_nom 152399)
+- Veronica fruticulosa var. viscosa Gren., 1850 (cd_nom 1020533)
+- Veronica rupestris Salisb., 1796 (cd_nom 128994)

@@ -51,3 +51,14 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cytisus jacquinianus Wettst., 1890 (cd_nom 619799)
+- Cytisus laburnum L., 1753 (cd_nom 94128)
+- Cytisus penduliformis Stokes, 1812 (cd_nom 94149)
+- Cytisus pendulus Salisb., 1796 (cd_nom 94151)
+- Genista laburnum (L.) E.H.L.Krause, 1901 (cd_nom 99772)
+- Laburnum anagyroides subsp. anagyroides Medik., 1787 (cd_nom 137048)
+- Laburnum anagyroides subsp. jacquinianum (Wettst.) Asch. & Graebn., 1907 (cd_nom 137049)
+- Laburnum praecox Fuss, 1866 (cd_nom 104718)
+- Laburnum vulgare Bercht. & C.Presl, 1835 (cd_nom 104721)

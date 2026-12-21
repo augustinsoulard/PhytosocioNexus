@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Aira agrostidea (DC.) Loisel., 1810 (cd_nom 80836)
+- Aira lagascae Kunth, 1829 (cd_nom 80890)
+- Aira minuta auct. non L., 1753, sensu Loisel., 1806 (cd_nom 80899)
+- Airopsis agrostidea (DC.) DC., 1815 (cd_nom 80945)
+- Airopsis agrostidea var. caespitosa N.H.F.Desp., 1838 (cd_nom 143138)
+- Airopsis agrostidea var. vivipara N.H.F.Desp., 1838 (cd_nom 143139)
+- Airopsis agrostis Delastre, 1842 (cd_nom 80946)
+- Airopsis candollei Desv., 1808 (cd_nom 80947)
+- Catabrosa agrostidea (DC.) C.Presl, 1826 (cd_nom 89314)
+- Deschampsia agrostidea (DC.) Raspail, 1825 (cd_nom 94622)
+- Poa agrostidea DC., 1806 (cd_nom 114101)

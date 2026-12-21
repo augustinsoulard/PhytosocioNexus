@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Ceratocnemum runcinatum (Lag. ex DC.) Hayek, 1925 (cd_nom 90202)
+- Chamaeplium runcinatum (Lag. ex DC.) Hayek, 1925 (cd_nom 90506)
+- Sisymbrium hirsutum Lag. ex DC., 1821 (cd_nom 123836)
+- Sisymbrium lagascae Amo, 1873 (cd_nom 123845)
+- Sisymbrium runcinatum var. glabrum Coss., 1852 (cd_nom 151871)
+- Sisymbrium runcinatum var. hirsutum (Lag. ex DC.) Coss., 1852 (cd_nom 151872)
+- Sisymbrium runcinatum var. intermedium Rouy & Foucaud, 1895 (cd_nom 151873)
+- Sisymbrium supinum Asso, 1781 (cd_nom 123904)
+- Sisymbrium villosum Lag. ex Spreng., 1825 (cd_nom 123919)

@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Phytolacca decandra L., 1762 (cd_nom 113419)
+- Phytolacca vulgaris Bubani, 1901 (cd_nom 113423)
+- Phytolacca vulgaris Crantz, 1766 (cd_nom 113424)

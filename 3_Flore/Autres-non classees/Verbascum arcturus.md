@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Celsia arcturus (L.) Jacq., 1773 (cd_nom 160908)
+- Celsia horizontalis Moench, 1794 (cd_nom 160909)

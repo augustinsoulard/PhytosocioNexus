@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Utricularia australis auct. non R.Br., 1810 (cd_nom 128307)
+- Utricularia dubia Rosell. ex Ces., Pass. & Gibelli, 1881 (cd_nom 128309)
+- Utricularia jankae Velen., 1886 (cd_nom 128312)
+- Utricularia major Schmidel ex P. Fourn., 1937 (cd_nom 128314)
+- Utricularia major Schmidel, 1771 (cd_nom 620987)
+- Utricularia pollichii F.W.Schultz, 1871 (cd_nom 128319)
+- Utricularia protrusa Hook.f., 1853 (cd_nom 128320)
+- Utricularia vulgaris auct. non L., 1753 (cd_nom 620986)
+- Utricularia vulgaris proles major Rouy, 1909 (cd_nom 154175)
+- Utricularia vulgaris subsp. neglecta (Lehm.) Bonnier & Layens, 1894 (cd_nom 142043)

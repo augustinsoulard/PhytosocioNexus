@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Pulmonaria officinalis proles obscura (Dumort.) Rouy, 1908 (cd_nom 153772)
+- Pulmonaria officinalis subsp. obscura (Dumort.) Murb., 1891 (cd_nom 139504)

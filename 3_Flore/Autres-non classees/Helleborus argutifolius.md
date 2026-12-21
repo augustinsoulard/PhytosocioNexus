@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Helleborus corsicus Willd., 1814 (cd_nom 101185)
+- Helleborus corsicus Willd. ex Mabille, 1867 (cd_nom 101186)
+- Helleborus lividus auct. non Aiton, 1789 (cd_nom 101192)
+- Helleborus lividus subsp. corsicus (Briq.) P.Fourn., 1936 (cd_nom 135273)
+- Helleborus lividus var. integrifolius DC. ex P. Fourn., 1936 (cd_nom 619588)
+- Helleborus lividus var. integrifolius DC., 1805 (cd_nom 1079657)
+- Helleborus trifolius subsp. corsicus Briq., 1910 (cd_nom 155025)

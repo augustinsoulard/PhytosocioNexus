@@ -50,3 +50,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Stachys germanica subsp. lanata R.C.V.Douin, 1927 (cd_nom 141408)
+- Stachys lanata Jacq., 1787 (cd_nom 124783)
+- Stachys taurica Zefir., 1951 (cd_nom 124816)

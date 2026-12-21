@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Viola contempta auct. non Jord., 1852 (cd_nom 614682)
+- Viola x tricoloriformis Gerstl. (cd_nom 129864)

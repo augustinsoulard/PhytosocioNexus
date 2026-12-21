@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Mentha insularis Req. ex Godr., 1853 (cd_nom 1028795)
+- Mentha rotundifolia subsp. insularis (Req.) Arcang., 1894 (cd_nom 137787)
+- Mentha rotundifolia var. insularis (Req.) Briq., 1894 (cd_nom 1028796)
+- Mentha suaveolens subsp. insularis (Req.) Greuter, 1972 (cd_nom 137770)

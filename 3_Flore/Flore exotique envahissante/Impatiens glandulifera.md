@@ -46,16 +46,16 @@ Ces graines peuvent ensuite être transportées par l’eau ou par les activité
 **Phénologie** :
 - **Floraison** : J F M A M ***J*** ***J*** **A** **S** **O** N D
 
-**Impacts écologiques** : **Local : **En région PACA : La balsamine de l’Himalaya menace l'*Impatiens noli-tangere*, une balsamine indigène listée "en danger (EN)" sur la liste rouge des espèces de flore vasculaire menacées en région PACA, et *Stachys palustris*, une épiaire protégée en PACA.
+**Impacts écologiques** : **Local:** En région PACA : La balsamine de l’Himalaya menace l'*Impatiens noli-tangere*, une balsamine indigène listée "en danger (EN)" sur la liste rouge des espèces de flore vasculaire menacées en région PACA, et *Stachys palustris*, une épiaire protégée en PACA.
 
 En région Occitanie : La balsamine de l’Himalaya menace aussi l'*Impatiens noli-tangere*, une balsamine indigène listée "quasi-menacée (NT)" sur la liste rouge des espèces de flore vasculaire menacées en Languedoc-Roussillon, et *Stachys palustris*, une épiaire listée "vulnérable (VU) sur la liste rouge de Languedoc-Roussillon.
 
-**D'après la bibliographie : **La balsamine de l'Himalaya forme des populations denses le long des cours d'eau. Elle peut entraîner une augmentation de l'érosion des berges en hiver lorsqu'elle disparaît.
+**D'après la bibliographie:** La balsamine de l'Himalaya forme des populations denses le long des cours d'eau. Elle peut entraîner une augmentation de l'érosion des berges en hiver lorsqu'elle disparaît.
 
 De plus, elle peut entraîner une baisse de la biodiversité floristique, en particulier des petites espèces héliophiles, avec lesquelles elle entre en compétition. Avec ses fleurs riches en nectar, elle attire de nombreux insectes pollinisateurs au détriment des espèces indigènes, affectant ainsi leur reproduction.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **La balsamine de l'Himalaya était utilisée comme plante ornementale, plante mellifère, et dans des élixirs floraux (fleurs de bac). Désormais, elle est réglementée.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** La balsamine de l'Himalaya était utilisée comme plante ornementale, plante mellifère, et dans des élixirs floraux (fleurs de bac). Désormais, elle est réglementée.
 
 **Gestion** :
 - **Prévention** : Éviter de planter la balsamine de l’Himalaya et de la rejeter en milieu naturel (ou dans des décharges). Cette espèce est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -115,9 +115,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Val'hor, 2020.** *Impatiens glandulifera *[en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Zambettakis C., 2016.** Impatience de l’Himalaya [en ligne]. Conservatoire botanique national de Brest. 4 p. isponible sur : http://www.cbnbrest.fr/site/pdf/Impatience_Himalaya.pdf (page consultée le 21/09/2016).
 
-**Citation recommandée** : **CBNMed, 2021**. Impatiens glandulifera [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Impatiens glandulifera* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : PS, LF, MLB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=103547)
 
@@ -140,3 +140,8 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Balsamina roylei Ser., 1849 (cd_nom 85512)
+- Impatiens glanduligera Lindl., 1840 (cd_nom 103548)
+- Impatiens roylei Walp., 1842 (cd_nom 103559)

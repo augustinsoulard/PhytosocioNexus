@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dryopteris submontana (Fraser-Jenk. & Jermy) Fraser-Jenk., 1977 (cd_nom 95597)
+- Dryopteris villarsii subsp. mindshelkensis (Pavlov) Fraser-Jenk., 1977 (cd_nom 959109)
+- Dryopteris villarsii subsp. submontana Fraser-Jenk. & Jermy, 1977 (cd_nom 133989)
+- Lastrea rigida auct. non (Sw.) C.Presl, 1836 (cd_nom 1044894)
+- Polystichum nivale Miégev., 1873 (cd_nom 115066)

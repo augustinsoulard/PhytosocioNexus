@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Y
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Beta bourgaei Coss., 1849 (cd_nom 85805)
+- Beta vulgaris subsp. macrocarpa (Guss.) Thell., 1912 (cd_nom 132118)

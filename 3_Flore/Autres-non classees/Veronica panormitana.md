@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Y
+
+## Synonymes
+- Veronica cymbalaria subsp. panormitana (Tineo ex Guss.) Nyman, 1881 (cd_nom 142145)

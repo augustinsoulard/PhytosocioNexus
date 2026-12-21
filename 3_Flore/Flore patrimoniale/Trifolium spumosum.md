@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Mistyllus spumosus (L.) C.Presl, 1832 (cd_nom 108647)
+- Trifolium apulum All., 1773 (cd_nom 127224)

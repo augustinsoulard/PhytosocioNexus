@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Rhamnus carpinifolia Pall., 1789 (cd_nom 985395)
+- Zelkova crenata Spach, 1841 (cd_nom 969346)

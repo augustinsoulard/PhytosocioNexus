@@ -21,3 +21,7 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Antennaria carpatica subsp. amphilanata Chrtek & Pouzar, 1985 (cd_nom 612393)
+- Antennaria helvetica Chrtek & Pouzar, 1960 (cd_nom 82797)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ajuga vulgaris subsp. kerneri Rouy, 1909 (cd_nom 131044)
+- Ajuga x kerneri (Rouy) Prain, 1913 (cd_nom 1031815)

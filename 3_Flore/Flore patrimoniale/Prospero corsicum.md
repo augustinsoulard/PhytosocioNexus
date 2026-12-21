@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Scilla autumnalis subsp. corsica (Boullu) Cif. & Giacom., 1950 (cd_nom 140757)
+- Scilla autumnalis var. corsica (Boullu) Rouy, 1910 (cd_nom 151295)
+- Scilla autumnalis var. corsica (Boullu) Briq., 1910 (cd_nom 151296)
+- Scilla corsica Boullu, 1878 (cd_nom 121612)

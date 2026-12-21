@@ -38,3 +38,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Lagopus albicans (L.) Fourr., 1869 (cd_nom 104816)
+- Plantago pallida Salisb., 1796 (cd_nom 113926)
+- Plantago velutina Poir., 1804 (cd_nom 113989)

@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella laevigata proles brevicaulis (Jord.) Rouy & Foucaud, 1895 (cd_nom 152828)

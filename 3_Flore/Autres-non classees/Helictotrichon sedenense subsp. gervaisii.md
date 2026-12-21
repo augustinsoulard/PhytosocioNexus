@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Avena montana var. petricola Sennen & Pau, 1907 (cd_nom 144135)
+- Helictotrichon gervaisii (Romero Zarco) Röser, 1989 (cd_nom 101111)
+- Helictotrichon montanum subsp. planifolium sensu Gervais, 1973 (cd_nom 135259)
+- Helictotrichon planifolium auct. non (Willk.) Holub, 1974, sensu Holub, 1980 (cd_nom 101115)
+- Helictotrichon romero-zarcoi Holub, 1998 (cd_nom 101120)
+- Helictotrichon sedenense subsp. planifolium sensu Kerguélen, 1975 (cd_nom 135264)

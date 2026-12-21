@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scutellaria altissima subsp. commutata (Guss.) Nyman, 1881 (cd_nom 1027672)
+- Scutellaria commutata Guss., 1828 (cd_nom 122066)

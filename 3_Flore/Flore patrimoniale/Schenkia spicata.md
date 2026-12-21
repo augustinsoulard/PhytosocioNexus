@@ -39,3 +39,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurium spicatum (L.) Fritsch, 1907 (cd_nom 89856)
+- Centaurium spicatum var. brachyanthum R.Fernández, 1965 (cd_nom 619063)
+- Centaurium spicatum var. condensatum R.Fernández, 1965 (cd_nom 619062)
+- Centaurodes spicatum (L.) Kuntze, 1891 (cd_nom 89872)
+- Chironia spicata (L.) Willd., 1798 (cd_nom 619064)
+- Erythraea spicata (L.) Pers., 1805 (cd_nom 97314)
+- Gentiana spicata L., 1753 (cd_nom 99945)
+- Hippion spicatum (L.) F.W.Schmidt, 1796 (cd_nom 102820)
+- Libadion spiciferum Bubani, 1897 (cd_nom 105873)

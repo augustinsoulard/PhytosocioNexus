@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Satureja filiformis (Aiton) Nyman, 1855 (cd_nom 619930)
+- Satureja filiformis (Aiton) Mutel, 1836 (cd_nom 1031620)
+- Thymus filiformis Aiton, 1789 (cd_nom 619929)

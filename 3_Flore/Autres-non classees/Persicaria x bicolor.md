@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Persicaria x bicolor subsp. silesiaca (Beck) Chrtek, 1990 (cd_nom 621477)
+- Polygonum x bicolor Borbás, 1878 (cd_nom 114899)
+- Polygonum x silesiacum Beck, 1906 (cd_nom 114917)

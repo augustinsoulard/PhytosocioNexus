@@ -33,3 +33,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Alyssum densiflorum Lange, 1863 (cd_nom 619872)
+- Alyssum halimifolium L., 1753 (cd_nom 81907)
+- Alyssum jonasianum H.J.Coste & Sennen, 1901 (cd_nom 81909)
+- Alyssum maritimum var. densiflorum (Lange) Rouy & Foucaud, 1895 (cd_nom 143424)
+- Lepidium fragrans Willd., 1790 (cd_nom 105626)
+- Lobularia strigulosa (Kunze) Willk., 1880 (cd_nom 106440)
+- Ptilotrichum strigulosum Kunze, 1846 (cd_nom 116333)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Oenothera biennis var. oakesiana A.Gray, 1867 (cd_nom 148946)
+- Oenothera syrticola Bartlett, 1914 (cd_nom 109972)
+- Onagra oakesiana (A.Gray) Britton, 1894 (cd_nom 110080)

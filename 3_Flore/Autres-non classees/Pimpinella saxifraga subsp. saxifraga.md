@@ -36,3 +36,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pimpinella dissecta Retz., 1783 (cd_nom 113564)
+- Pimpinella genevensis Vill., 1787 (cd_nom 113566)
+- Pimpinella magna subsp. dissecta Nyman, 1879 (cd_nom 138799)
+- Pimpinella magna subsp. dissecta (Retz.) Schübl. & G.Martens, 1834 (cd_nom 138800)
+- Pimpinella magna var. dissecta (Retz.) Wallr., 1822 (cd_nom 149470)
+- Pimpinella orientalis Gouan, 1773 (cd_nom 113584)
+- Pimpinella saxifraga f. dissectiformis Weide (cd_nom 621573)
+- Pimpinella saxifraga subsp. dissecta (Retz.) Bonnier & Layens, 1894 (cd_nom 138806)
+- Pimpinella saxifraga subsp. dissecta Bonnier & Layens, 1894 (cd_nom 138807)
+- Pimpinella saxifraga var. dissecta auct. non (Retz.) Beck, 1892 (cd_nom 149476)
+- Pimpinella saxifraga var. dissecta (Retz.) Beck, 1892 (cd_nom 149477)
+- Pimpinella saxifraga var. dissectifolia Wallr., 1822 (cd_nom 613559)
+- Pimpinella saxifraga var. genevensis (Vill.) Loisel., 1827 (cd_nom 149478)
+- Pimpinella saxifraga var. saxifraga L., 1753 (cd_nom 149480)
+- Pimpinella saxifraga var. seseliifolia Rouy & E.G.Camus, 1901 (cd_nom 149481)
+- Pimpinella saxifraga var. tevennensis Buord ex Reduron, 2008 (cd_nom 613560)

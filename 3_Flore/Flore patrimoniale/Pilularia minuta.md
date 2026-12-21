@@ -40,3 +40,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Calamistrum minutum (Durieu ex A.Braun) Kuntze, 1891 (cd_nom 1045961)
+- Pilularia globulifera subsp. minuta (Durieu ex A.Braun) Bonnier & Layens, 1894 (cd_nom 138798)
+- Pilularia minuta Durieu, 1848 (cd_nom 113548)

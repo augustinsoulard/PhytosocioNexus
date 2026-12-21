@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Amoria occidentalis (Coombe) Soják, 1980 (cd_nom 82155)
+- Trifolium repens f. maritimum Corb., 1894 (cd_nom 154161)
+- Trifolium repens subsp. occidentale (Coombe) Laínz, 1974 (cd_nom 141900)

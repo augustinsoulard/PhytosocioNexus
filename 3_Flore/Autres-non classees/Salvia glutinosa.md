@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Drymosphace glutinosa (L.) Opiz, 1852 (cd_nom 95543)
+- Glutinaria glutinosa (L.) Raf., 1837 (cd_nom 100369)
+- Sclarea glutinosa (L.) Mill., 1768 (cd_nom 121815)

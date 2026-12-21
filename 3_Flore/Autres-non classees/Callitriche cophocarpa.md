@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Callitriche longistyla Norman, 1893 (cd_nom 618951)
+- Callitriche palustris subsp. polymorpha (Lönnr.) Emb. & Maire, 1941 (cd_nom 132438)
+- Callitriche platycarpa var. major Kütz., 1832 (cd_nom 618954)
+- Callitriche platycarpa var. minor Kütz., 1832 (cd_nom 618953)
+- Callitriche polymorpha Lönnr., 1854 (cd_nom 87481)
+- Callitriche transsilvanica Schur, 1866 (cd_nom 618952)

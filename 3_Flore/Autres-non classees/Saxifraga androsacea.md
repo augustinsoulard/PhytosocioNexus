@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Evaiezoa androsacea (L.) Raf., 1837 (cd_nom 97874)
+- Saxifraga androsacea var. lanceolata (Kit.) Rouy & E.G.Camus, 1901 (cd_nom 151210)
+- Saxifraga androsacea var. pyrenaica (Scop.) Nyman, 1878 (cd_nom 151211)
+- Saxifraga androsacea var. subacaulis Rouy & E.G.Camus, 1901 (cd_nom 151212)
+- Saxifraga androsacea var. trifida Haw., 1821 (cd_nom 151213)
+- Saxifraga lanceolata Kit., 1864 (cd_nom 121097)
+- Saxifraga multinervis Dulac, 1867 (cd_nom 121117)
+- Saxifraga pyrenaica Scop., 1771 (cd_nom 121163)

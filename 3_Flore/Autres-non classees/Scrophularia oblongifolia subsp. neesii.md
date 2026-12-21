@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Scrophularia alata subsp. neesii (Wirtg.) Čelak., 1871 (cd_nom 155068)
+- Scrophularia alata var. neesii (Wirtg.) Asch., 1866 (cd_nom 154542)
+- Scrophularia neesii Wirtg., 1844 (cd_nom 122027)
+- Scrophularia umbrosa subsp. neesii (Wirtg.) E.Mayer, 1952 (cd_nom 140833)

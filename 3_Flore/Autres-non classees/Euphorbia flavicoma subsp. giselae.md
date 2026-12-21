@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Euphorbia flavicoma subsp. giselae Simon Pall., 1996 (cd_nom 134383)

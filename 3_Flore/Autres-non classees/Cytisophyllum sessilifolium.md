@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cytisus glaber Bubani, 1899 (cd_nom 94118)
+- Cytisus lobelii Tausch, 1838 (cd_nom 94135)
+- Cytisus sessilibus Mill., 1768 (cd_nom 94165)
+- Cytisus sessilifolius L., 1753 (cd_nom 94166)
+- Genista sessilifolia (L.) E.H.L.Krause, 1901 (cd_nom 99816)
+- Genista tabernaemontani Scheele, 1843 (cd_nom 99824)
+- Laburnum sessilifolium (L.) J.Presl, 1846 (cd_nom 104719)
+- Phyllocytisus sessilifolius (L.) Fourr., 1868 (cd_nom 113304)
+- Spartocytisus sessilifolius (L.) Webb & Berthel., 1846 (cd_nom 124477)
+- Spartothamnus sessilifolius (L.) C.Presl, 1845 (cd_nom 124480)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula spicata var. canescens Cariot & St.-Lag., 1889 (cd_nom 145049)
+- Campanula spicata var. compacta Perrier, 1928 (cd_nom 145050)

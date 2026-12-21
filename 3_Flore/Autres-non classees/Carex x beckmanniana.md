@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carex x beckmanniana Figert, 1889 (cd_nom 88973)
+- Carex x diandroides H.Lév., 1918 (cd_nom 88998)
+- Carex x germanica K.Richt., 1890 (cd_nom 89022)
+- Vignea x germanica (K.Richt.) Soják, 1980 (cd_nom 129420)

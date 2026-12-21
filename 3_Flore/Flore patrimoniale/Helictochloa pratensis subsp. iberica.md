@@ -35,3 +35,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Avena mirandana Sennen, 1928 (cd_nom 85305)
+- Avena pratensis subsp. iberica St.-Yves, 1931 (cd_nom 618858)
+- Avena pratensis subsp. vasconica Sennen, 1936 (cd_nom 132000)
+- Avena pratensis var. vasconica Sennen ex St.-Yves (cd_nom 618859)
+- Avenochloa vasconica (Sennen ex St.-Yves) Gervais ex Kerguélen, 1975 (cd_nom 85428)
+- Avenula mirandana (Sennen) Holub, 1976 (cd_nom 85436)
+- Avenula pratensis subsp. iberica (St.-Yves) Romero Zarco, 1984 (cd_nom 132048)
+- Avenula pratensis subsp. iberica (St.-Yves) O.Bolòs & Vigo, 1984 (cd_nom 958308)
+- Avenula pratensis var. iberica (St.-Yves) Romero Zarco, 1984 (cd_nom 144221)
+- Avenula pratensis var. pilosa Romero Zarco, 1984 (cd_nom 144222)
+- Avenula pratensis var. vasconica (Sennen ex St.-Yves) Romero Zarco, 1984 (cd_nom 144223)
+- Avenula vasconica (Sennen ex St.-Yves) Laínz, 1976 (cd_nom 85446)
+- Helictochloa pratensis var. iberica (St.-Yves) Romero Zarco, 2011 (cd_nom 718698)

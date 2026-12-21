@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium lycopifolium subsp. bifrons (Arv.-Touv.) Zahn, 1923 (cd_nom 135896)
+- Hieracium lycopifolium subsp. trichoprenanthes Zahn, 1901 (cd_nom 135901)
+- Hieracium tephrophyllum Arv.-Touv. ex Belli, 1904 (cd_nom 102642)

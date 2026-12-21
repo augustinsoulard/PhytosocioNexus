@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Armeria alliacea subsp. bupleuroides (Godr.) O.Bolòs & Vigo, 1979 (cd_nom 131630)
+- Armeria bupleuroides Godr. & Gren., 1850 (cd_nom 83812)
+- Armeria plantaginea subsp. bupleuroides (Godr. & Gren.) Nyman, 1881 (cd_nom 131673)
+- Armeria plantaginea var. bupleuroides (Godr. & Gren.) Lawr., 1940 (cd_nom 143808)
+- Armeria plantaginea var. leucantha Boiss., 1848 (cd_nom 143809)
+- Armeria rigida proles bupleuroides (Godr. & Gren.) Rouy, 1908 (cd_nom 152771)
+- Armeria rigida var. reducta Rouy, 1902 (cd_nom 143812)

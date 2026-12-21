@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Bulliarda rosea Bubani, 1899 (cd_nom 86958)
+- Bulliarda vaillantii (Willd.) DC., 1801 (cd_nom 86959)
+- Sedum bulliardii E.H.L. Krause, 1902 (cd_nom 122133)
+- Tillaea vaillantii Willd., 1798 (cd_nom 126686)
+- Tillaeastrum vaillantii (Willd.) Britton, 1903 (cd_nom 126688)

@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Cerastium arvense subsp. stenopetalum (Fenzl) Arcang., 1882 (cd_nom 133086)
+- Cerastium soleirolii subsp. stenopetalum (Fenzl) Buschm., 1938 (cd_nom 133151)
+- Cerastium stenopetalum var. nanum Barberis, Bechi & Miceli, 1997 (cd_nom 145424)
+- Cerastium stenopetalum var. stenopetalum Fenzl, 1847 (cd_nom 145425)

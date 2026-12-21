@@ -35,3 +35,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cerasus duerinckii Mert., 1841 (cd_nom 90148)
+- Cerasus obovata L.C.Beck, 1833 (cd_nom 90164)
+- Cerasus virginiana (L.) Michx., 1803 (cd_nom 90175)
+- Padus nana (Du Roi) Borkh., 1797 (cd_nom 112021)
+- Padus rubra Mill., 1768 (cd_nom 112024)
+- Padus virginiana (L.) Borkh., 1797 (cd_nom 112026)
+- Prunus dumosa Salisb., 1796 (cd_nom 116072)
+- Prunus leucocarpa S.Watson, 1888 (cd_nom 116090)
+- Prunus nana Du Roi, 1771 (cd_nom 116100)

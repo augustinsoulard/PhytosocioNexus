@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Carex cousturieri Gand., 1914 (cd_nom 88444)
+- Carex leporina subsp. ovalis (Gooden.) Maire, 1957 (cd_nom 154759)
+- Carex leporina subsp. sicula (Tineo) Nyman, 1882 (cd_nom 154760)
+- Carex ovalis Gooden., 1794 (cd_nom 88742)
+- Carex sicula Tineo, 1846 (cd_nom 619017)
+- Carex tracyi Mack., 1922 (cd_nom 771619)
+- Caricina ovalis (Gooden.) St.-Lag., 1889 (cd_nom 89133)
+- Vignea ovalis (Gooden.) Soják, 1980 (cd_nom 129396)

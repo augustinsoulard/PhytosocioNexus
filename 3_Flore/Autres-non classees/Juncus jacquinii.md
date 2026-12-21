@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Agathryon jacquinii (L.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052388)
+- Juncus atratus Lam., 1789 (cd_nom 104130)
+- Juncus castaneus Clairv., 1811 (cd_nom 104150)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga exarata subsp. lamottei (Luizet) D.A.Webb, 1987 (cd_nom 140626)
+- Saxifraga moschata subsp. lamottei (Luizet) P.Fourn., 1936 (cd_nom 140656)
+- Saxifraga nervosa subsp. lamottei (Luizet) Bonnier, 1921 (cd_nom 140664)

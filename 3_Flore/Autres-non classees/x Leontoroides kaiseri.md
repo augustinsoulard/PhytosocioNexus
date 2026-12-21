@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Leontodon x kaiseri Murr, 1924 (cd_nom 105539)

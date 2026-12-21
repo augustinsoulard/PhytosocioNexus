@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Astrantia major var. biebersteinii (Trautv.) Schmalh., 1895 (cd_nom 613463)
+- Astrantia major var. major L., 1753 (cd_nom 613462)
+- Astrantia ranunculifolia Rchb.f., 1867 (cd_nom 84941)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Pedicularis foliosa subsp. oederi (Vahl) R.C.V.Douin, 1926 (cd_nom 138630)
+- Pedicularis versicolor Wahlenb., 1813 (cd_nom 112603)

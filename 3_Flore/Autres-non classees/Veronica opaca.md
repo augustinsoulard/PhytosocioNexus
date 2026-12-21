@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cochlidiosperma opacum (Fr.) Opiz, 1852 (cd_nom 92074)
+- Veronica agrestis subsp. opaca (Fr.) Bonnier & Layens, 1894 (cd_nom 142127)

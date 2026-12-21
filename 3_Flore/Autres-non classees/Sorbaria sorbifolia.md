@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Basilima sorbifolia (L.) Raf., 1838 (cd_nom 85624)
+- Schizonotus sorbifolius (L.) Lindl. ex Wall., 1829 (cd_nom 121515)
+- Sorbaria alpina Dippel, 1893 (cd_nom 124294)
+- Sorbaria stellipila C.K.Schneid., 1905 (cd_nom 124301)
+- Spiraea pinnata Moench, 1794 (cd_nom 124662)
+- Spiraea sorbifolia L., 1753 (cd_nom 124670)

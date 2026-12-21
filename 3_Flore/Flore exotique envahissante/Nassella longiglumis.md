@@ -27,3 +27,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Stipa longiglumis Phil., 1865 (cd_nom 1002321)

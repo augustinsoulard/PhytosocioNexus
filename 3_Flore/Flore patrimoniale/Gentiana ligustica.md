@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ciminalis ligustica (R.Vilm. & Chopinet) Holub, 1973 (cd_nom 91213)

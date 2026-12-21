@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Carex x brunnescentoides H.Lév., 1917 (cd_nom 88986)

@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bromus commutatus var. agrestis Grantzow, 1880 (cd_nom 621112)
+- Bromus secalinus subsp. decipiens Bomble & H.Scholz, 1999 (cd_nom 132304)

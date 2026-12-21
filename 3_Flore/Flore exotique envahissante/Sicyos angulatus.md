@@ -43,15 +43,15 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **Local : **En région PACA : D'après les données disponibles, l'espèce n'est présente qu'en périphérie de la région dans les forêts alluviales au bord du Rhône. Son impact sur les milieux naturels reste limité à ce jour.
+**Impacts écologiques** : **Local:** En région PACA : D'après les données disponibles, l'espèce n'est présente qu'en périphérie de la région dans les forêts alluviales au bord du Rhône. Son impact sur les milieux naturels reste limité à ce jour.
 
-**D'après la bibliographie : **Formant de grandes draperies grimpantes, le sicyos anguleux recouvre la végétation qu'il prive de lumière. Au Japon, il est décrit envahissant dans les espaces ouverts sur les ripisylves où il concurrence la végétation indigène et réduit la diversité du cortège floristique.
+**D'après la bibliographie:** Formant de grandes draperies grimpantes, le sicyos anguleux recouvre la végétation qu'il prive de lumière. Au Japon, il est décrit envahissant dans les espaces ouverts sur les ripisylves où il concurrence la végétation indigène et réduit la diversité du cortège floristique.
 En République de Corée, des observations de germinations massives attestent jusqu'à 100% de recouvrement de l'espèce au sol pendant la période de croissance.
 
 Les milieux sujets à envahissement sont les ripisylves, les berges et les friches humides sur sols argilo-limoneux.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'espèce est considérée comme adventice des cultures dans son aire d'indigénat comme dans ses zones d’introduction. Elle diminue les rendements des parcelles de maïs et de soja principalement, dont les tiges sont couchées sous le poids de la liane. En Espagne, une campagne d’éradication à été menée sur une surface de 16 000 m² en zone cultivée pour un coût total de 48 720€ (EPPO, 2010).
-**Aspects positifs** : **D'après la bibliographie : **Autrefois utilisé comme porte greffe pour les espèces cultivées de la famille des Cucurbitacées, elle est aussi utilisée comme liane d'ornement.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'espèce est considérée comme adventice des cultures dans son aire d'indigénat comme dans ses zones d’introduction. Elle diminue les rendements des parcelles de maïs et de soja principalement, dont les tiges sont couchées sous le poids de la liane. En Espagne, une campagne d’éradication à été menée sur une surface de 16 000 m² en zone cultivée pour un coût total de 48 720€ (EPPO, 2010).
+**Aspects positifs** : **D'après la bibliographie:** Autrefois utilisé comme porte greffe pour les espèces cultivées de la famille des Cucurbitacées, elle est aussi utilisée comme liane d'ornement.
 
 **Gestion** :
 - **Prévention** : Porter **une attention particulière aux imports de semences nord-américains** (maïs, soja, etc. potentiellement pollués par les graines de sicyos anguleux) vecteur avéré d'une flore adventice exotique.
@@ -60,7 +60,7 @@ Les milieux sujets à envahissement sont les ripisylves, les berges et les frich
 
 La **fauche ou l'arrachage** permet de limiter le développement des espèces annuelles comme le sicyos, à condition d'être effectué avant la fructification. L'opération doit être répétée à chaque vague de germination jusqu'à épuisement du stock semencier contenu dans le sol. L'efficacité de la méthode dépend néanmoins de la taille de la population et de la nature du terrain.
 - **Méthodes de contrôle ou d’éradication chimiques** : D'après la bibliographie, lorsqu'ils sont appliqués au bon moment et dans de bonnes conditions, l'utilisation de certains pesticides serait efficace pour contrôler le développement du sicyos anguleux en milieu agricole (CABI, 2019). **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
-- **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : En milieu agricole, un **couvert d'hiver** permet de limiter l'implantation du sicyos anguleux dans la mesure où une** fauche estivale** est effectuée à plusieurs reprises.
+- **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : En milieu agricole, un **couvert d'hiver** permet de limiter l'implantation du sicyos anguleux dans la mesure où une **fauche estivale** est effectuée à plusieurs reprises.
 
 Aussi, une parcelle colonisée et détruite en conséquence ne doit pas être réutilisée l'année suivante pour une culture d'été mais pour une **culture de printemps**, facilitant de fait les opérations de gestion qu'il pourraient y avoir au moment de la germination en cas de recolonisation de l'espèce.
 
@@ -83,9 +83,9 @@ Les graines s'accrochant aux machines - à travers le déplacement des engins ag
 - **Kil J.H., Kong H.Y., Koh K.S., Kim J.M., 2006**. Magagement of *Sicyos angulata* spread in Korea. *Neobiota, *4th international conference on biological invasions - from ecology to conservation, 184:170
 - **Larché J-F., 2004**. *Sicyos angulatus*, nouvelle adventice du maïs dans le sud-ouest de la France. *Phytoma,* 571:19-22
 
-**Citation recommandée** : **CBNMed, 2021**. Sicyos angulatus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : AC, EK, PS, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : AC, EK, PS, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Sicyos angulatus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : AC, EK, PS, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=721757)
 
@@ -107,3 +107,7 @@ Les graines s'accrochant aux machines - à travers le déplacement des engins ag
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Sicyoides angulata (L.) Medik., 1789 (cd_nom 123181)
+- Sicyos angulata L., 1753 (cd_nom 123182)

@@ -51,3 +51,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Tragopogon leiocarpos Saut., 1857 (cd_nom 127016)
+- Tragopogon shuttleworthii Godet, 1853 (cd_nom 127034)
+- Tragopogon undulatus Thuill., 1799 (cd_nom 127040)

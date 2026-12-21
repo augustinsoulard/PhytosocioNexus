@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla cinerea Buser, 1891 (cd_nom 81054)
+- Alchemilla cuatrecasii J.M.Monts. & Romo, 1984 (cd_nom 81064)
+- Alchemilla flabellata subsp. colorata (Buser) Soó & Palitz, 1936 (cd_nom 131074)
+- Alchemilla hybrida subsp. colorata (Buser) Gams, 1923 (cd_nom 131083)
+- Alchemilla hybrida var. colorata (Buser) R.Keller, 1908 (cd_nom 143176)
+- Alchemilla illyrica Rothm., 1962 (cd_nom 81102)
+- Alchemilla lanuginosa Rothm., 1939 (cd_nom 81114)
+- Alchemilla pubescens var. colorata (Buser) Briq., 1899 (cd_nom 143183)

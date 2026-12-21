@@ -37,3 +37,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium aspreticola Jord. ex Boreau, 1857 (cd_nom 101659)
+- Hieracium murorum proles oblongum (Jord.) Rouy, 1905 (cd_nom 153323)
+- Hieracium murorum subsp. ardranense Zahn, 1921 (cd_nom 135954)
+- Hieracium murorum subsp. aspreticola (Jord. ex Boreau) Zahn, 1921 (cd_nom 135956)
+- Hieracium murorum subsp. graminicolor Zahn, 1921 (cd_nom 135974)
+- Hieracium murorum subsp. microspilon (Jord. ex Sudre) Zahn, 1916 (cd_nom 135981)
+- Hieracium murorum subsp. neosparsum Zahn, 1921 (cd_nom 135983)
+- Hieracium murorum subsp. oblongum (Jord.) Zahn, 1921 (cd_nom 135984)
+- Hieracium murorum subsp. sparsum (Sudre) Zahn (cd_nom 135997)
+- Hieracium murorum subsp. sparsum (Jord.) Zahn, 1916 (cd_nom 611911)
+- Hieracium murorum subsp. stenocranum (Omang) Zahn, 1931 (cd_nom 135999)
+- Hieracium sparsum Jord., 1857 (cd_nom 619668)
+- Hieracium stenocranum Omang, 1910 (cd_nom 619669)
+- Pilosella sparsa (Jord. ex Boreau) F.W.Schultz & Sch.Bip., 1862 (cd_nom 113534)

@@ -37,3 +37,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Viola canina subsp. jordanii (Hanry) Rouy & Foucaud, 1896 (cd_nom 142307)
+- Viola canina var. provincialis Kirschl., 1840 (cd_nom 160286)
+- Viola danubialis Borbás, 1890 (cd_nom 129548)
+- Viola elatior subsp. danubialis (Borbás) Jáv., 1924 (cd_nom 142329)
+- Viola elatior subsp. jordanii (Hanry) Soó, 1951 (cd_nom 142330)
+- Viola elatior var. provincialis Burnat, 1892 (cd_nom 152531)
+- Viola iassensis Rǎvǎrut, 1941 (cd_nom 129592)
+- Viola provincialis (Kirschl.) Burnat, 1906 (cd_nom 129652)
+- Viola vandesii Velen., 1891 (cd_nom 129731)

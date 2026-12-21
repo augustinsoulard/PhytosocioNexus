@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Herorchis papilionacea (L.) D.Tyteca & E.Klein, 2008 (cd_nom 718995)
+- Orchis papilionacea L., 1759 (cd_nom 110949)
+- Vermeulenia papilionacea (L.) Á.Löve & D.Löve, 1972 (cd_nom 128779)

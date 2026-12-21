@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cynoglossum argenteum Lam., 1779 (cd_nom 93824)
+- Pardoglossum cheirifolium (L.) E.Barbier & Mathez, 1973 (cd_nom 112403)

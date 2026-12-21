@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium csikii Kümmerle & András., 1923 (cd_nom 84473)
+- Asplenium csikii Kümmerle & András., 1919 (cd_nom 1042760)
+- Asplenium harovii Godr., 1842 (cd_nom 84491)
+- Asplenium trichomanes f. harovii (Godr.) Milde, 1867 (cd_nom 1042732)
+- Asplenium trichomanes sublusus pachyrachis Christ, 1900 (cd_nom 161303)
+- Asplenium trichomanes var. harovii (Godr.) Luerss., 1889 (cd_nom 144011)
+- Asplenium trichomanes var. pachyrachis (Christ) Rouy, 1913 (cd_nom 144016)

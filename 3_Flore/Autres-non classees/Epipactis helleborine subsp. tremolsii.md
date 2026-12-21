@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Epipactis atropurpurea var. tremolsii (Pau) Schltr., 1928 (cd_nom 719332)
+- Epipactis tremolsii Pau, 1914 (cd_nom 96480)

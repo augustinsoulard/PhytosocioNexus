@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scorpioides elegans Bubani, 1899 (cd_nom 121915)
+- Scorpioides sulcata (L.) Medik., 1787 (cd_nom 121918)
+- Scorpiurus acutifolius Viv., 1824 (cd_nom 121920)
+- Scorpiurus minimus Losinsk., 1948 (cd_nom 121924)
+- Scorpiurus muricatus auct. non L., 1753, sensu P.W.Ball, 1968 (cd_nom 121925)
+- Scorpiurus muricatus subsp. subvillosus (L.) Thell., 1912 (cd_nom 140801)
+- Scorpiurus subvillosus subsp. sulcatus (L.) Bonnier, 1914 (cd_nom 140802)
+- Scorpiurus sulcatus auct. non L., 1753, sensu Sm., 1813 (cd_nom 121930)
+- Scorpiurus sulcatus auct. non L., 1753, sensu Bonnier & Layens, 1894 (cd_nom 121932)

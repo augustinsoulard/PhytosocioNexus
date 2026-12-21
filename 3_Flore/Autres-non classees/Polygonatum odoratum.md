@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Convallaria angulosa Lam., 1779 (cd_nom 92272)
+- Convallaria odorata Mill., 1768 (cd_nom 92285)
+- Convallaria parviflora Poir., 1816 (cd_nom 92286)
+- Convallaria polygonatum L., 1753 (cd_nom 92287)
+- Convallaria rupestris Salisb., 1796 (cd_nom 92290)
+- Polygonatum anceps Moench, 1794 (cd_nom 114603)
+- Polygonatum angulosum Bubani, 1902 (cd_nom 114604)
+- Polygonatum officinale All., 1785 (cd_nom 114613)
+- Polygonatum pruinosum Boiss., 1882 (cd_nom 114614)
+- Polygonatum uniflorum Gilib., 1792 (cd_nom 1006282)
+- Polygonatum vulgare Desf., 1807 (cd_nom 114617)

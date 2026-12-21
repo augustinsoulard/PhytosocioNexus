@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Festuca halleri auct. non All., 1785, sensu Puccin., 1844 (cd_nom 98273)
+- Festuca nigricans Schleich., 1800 (cd_nom 161897)
+- Festuca puccinellii Parl., 1850 (cd_nom 98473)

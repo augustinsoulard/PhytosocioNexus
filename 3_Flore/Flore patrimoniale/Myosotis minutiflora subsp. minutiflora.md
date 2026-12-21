@@ -31,3 +31,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 3
+
+## Synonymes
+- Myosotis aroanica Bornm., 1928 (cd_nom 108995)
+- Myosotis rhodopea Velen., 1893 (cd_nom 109087)

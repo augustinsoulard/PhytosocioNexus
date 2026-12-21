@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Apium luteum (Desf.) Caruel, 1889 (cd_nom 83203)
+- Reutera fontanesii Boiss., 1840 (cd_nom 117498)
+- Reutera lutea (Desf.) Maire, 1938 (cd_nom 349173)
+- Tragoselinum luteum (Desf.) Pomel, 1874 (cd_nom 127053)

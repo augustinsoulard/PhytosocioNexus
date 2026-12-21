@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium amaurophyllum Jeanb. & Timb.-Lagr., 1879 (cd_nom 101613)
+- Hieracium hirsutum sensu Gren. & Godr., 1850 (cd_nom 619693)
+- Hieracium myriophyllum Scheele, 1863 (cd_nom 102240)
+- Hieracium oenotherifolium Arv.-Touv., 1913 (cd_nom 102282)
+- Hieracium pyramidale Arv.-Touv., 1880 (cd_nom 102436)
+- Hieracium racemosum subsp. niveobarbatum (Arv.-Touv. & Gaut.) Zahn (cd_nom 136289)
+- Hieracium racemosum subsp. niveobarbatum Zahn, 1923 (cd_nom 611907)
+- Hieracium rectum Griseb., 1852 (cd_nom 102456)
+- Hieracium rectum Arv.-Touv. & Gaut., 1905 (cd_nom 619694)
+- Hieracium rectum subsp. myriophyllum (Scheele) Zahn, 1923 (cd_nom 136322)
+- Hieracium rectum subsp. patens (Bartl. ex Griseb.) Zahn, 1923 (cd_nom 136324)
+- Hieracium rectum subsp. praerectum (Arv.-Touv. & Gaut.) Zahn, 1905 (cd_nom 136325)
+- Hieracium rectum subsp. rectum Griseb., 1852 (cd_nom 162593)

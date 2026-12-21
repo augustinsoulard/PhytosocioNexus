@@ -33,3 +33,13 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Bromelia bicolor Ruiz & Pav., 1802 (cd_nom 979384)
+- Bromelia joinvillei E.Morren, 1876 (cd_nom 86507)
+- Bromelia pitcairniifolia (Verl.) K.Koch, 1868 (cd_nom 86508)
+- Fascicularia pitcairniifolia (Verl.) Mez, 1896 (cd_nom 97973)
+- Hechtia joinvillei (E.Morren) Rivière, 1871 (cd_nom 100777)
+- Hechtia pitcairniifolia Verl., 1868 (cd_nom 100778)
+- Rhodostachys joinvillei (E.Morren) Benth. & Hook.f., 1883 (cd_nom 117702)
+- Rhodostachys pitcairniifolia (Verl.) Benth. & Hook.f., 1883 (cd_nom 117703)

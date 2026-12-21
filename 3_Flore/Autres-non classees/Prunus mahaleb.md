@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cerasus corymbosa St.-Lag., 1880 (cd_nom 90147)
+- Cerasus mahaleb (L.) Mill., 1768 (cd_nom 90160)
+- Druparia mahaleb Clairv., 1811 (cd_nom 95451)
+- Padellus mahaleb (L.) Vassilcz., 1973 (cd_nom 112014)
+- Padus mahaleb (L.) Borkh., 1797 (cd_nom 112020)
+- Prunus odorata Lam., 1779 (cd_nom 116104)

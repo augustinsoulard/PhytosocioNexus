@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Orobanche brachysepala F.W.Schultz, 1844 (cd_nom 111481)
+- Orobanche cervariae Kirschl. ex Suard, 1843 (cd_nom 111500)
+- Orobanche cervariae Kirschl., 1835 (cd_nom 161979)
+- Orobanche cervariae var. macrosepala (F.W.Schultz) Rouy, 1909 (cd_nom 149095)
+- Orobanche cervariihaerens St.-Lag., 1880 (cd_nom 111501)
+- Orobanche macrosepala F.W.Schultz, 1844 (cd_nom 111603)
+- Orobanche minor subsp. alsatica (Kirschl.) Nyman, 1881 (cd_nom 138467)
+- Orobanche peucedanophya St.-Lag., 1889 (cd_nom 111627)
+- Orobanche strumosa Rogow., 1855 (cd_nom 111682)

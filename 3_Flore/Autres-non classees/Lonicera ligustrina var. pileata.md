@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Caprifolium pileatum (Oliv.) Kuntze, 1891 (cd_nom 998145)
+- Lonicera pileata Oliv., 1887 (cd_nom 106582)
+- Lonicera pileata var. linearis Rehder, 1911 (cd_nom 998147)
+- Lonicera pileata var. pileata Oliv., 1887 (cd_nom 998146)
+- Lonicera tricalysioides C.Y.Wu ex P.S.Hsu & H.J.Wang, 1979 (cd_nom 998148)

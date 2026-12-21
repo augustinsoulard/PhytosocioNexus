@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium ochrospermum Arv.-Touv. & Gaut., 1913 (cd_nom 619699)
+- Hieracium sauzei subsp. ochrospermum (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136371)
+- Hieracium sauzei subsp. sauzei (Arv.-Touv.) Arv.-Touv., 1913 (cd_nom 162601)
+- Hieracium sauzei subsp. subsauzei Zahn, 1921 (cd_nom 136372)

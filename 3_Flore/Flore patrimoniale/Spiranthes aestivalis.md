@@ -42,3 +42,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Ophrys aestiva Balb., 1801 (cd_nom 110326)
+- Ophrys aestivalis Poir., 1798 (cd_nom 110327)

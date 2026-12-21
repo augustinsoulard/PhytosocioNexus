@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria hispida subsp. ligericina (Lecoq & Lamotte) Bonnier & Layens, 1894 (cd_nom 131596)
+- Arenaria hispida subvar. lesurina (Loret) Bonnier, 1913 (cd_nom 131595)
+- Arenaria lesurina Loret, 1862 (cd_nom 83597)

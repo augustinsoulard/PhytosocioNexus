@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Carex rhynchocarpa Heuff., 1833 (cd_nom 88829)

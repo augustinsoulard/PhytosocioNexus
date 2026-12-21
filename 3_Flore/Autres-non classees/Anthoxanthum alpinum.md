@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Anthoxanthum nipponicum Honda, 1926 (cd_nom 82920)
+- Anthoxanthum nipponicum var. furumii Honda, 1926 (cd_nom 143576)
+- Anthoxanthum odoratum subsp. alpinum (Á.Löve & D.Löve) Hultén, 1958 (cd_nom 131443)
+- Anthoxanthum odoratum subsp. alpinum (Á.Löve & D.Löve) B.M.G.Jones & Melderis, 1964 (cd_nom 771264)
+- Anthoxanthum odoratum subsp. nipponicum (Honda) Tzvelev, 1967 (cd_nom 131446)
+- Anthoxanthum odoratum var. alpinum Uechtr., 1822 (cd_nom 143577)
+- Anthoxanthum odoratum var. alpinum Chenevard ex Goiran, 1910 (cd_nom 143578)
+- Anthoxanthum odoratum var. furumii (Honda) Ohwi, 1953 (cd_nom 143586)
+- Anthoxanthum odoratum var. glaberrimum Schur, 1866 (cd_nom 143587)
+- Anthoxanthum odoratum var. glabrescens Čelak., 1867 (cd_nom 143588)
+- Anthoxanthum odoratum var. longiaristatum Čelak., 1867 (cd_nom 143594)

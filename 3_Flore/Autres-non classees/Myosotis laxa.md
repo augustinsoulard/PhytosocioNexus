@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Myosotis palustris var. laxa (Lehm.) A.Gray, 1856 (cd_nom 1027001)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x capnoides A.Kern. & J.Kern., 1869 (cd_nom 120315)

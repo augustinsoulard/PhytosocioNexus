@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla juncea subsp. juncea L., 1753 (cd_nom 133433)
+- Ornithopus junceus (L.) Hornem., 1815 (cd_nom 111412)

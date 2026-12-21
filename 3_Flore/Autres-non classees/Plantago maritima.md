@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Arnoglossum maritimum (L.) Gray, 1821 (cd_nom 83883)
+- Plantaginella maritima (L.) Fourr., 1869 (cd_nom 113799)

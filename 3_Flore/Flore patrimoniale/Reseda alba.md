@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Eresda alba (L.) Spach, 1838 (cd_nom 96654)
+- Tereianthes alba (L.) Raf., 1837 (cd_nom 125907)

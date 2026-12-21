@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium articulatum subsp. dictyocladum sensu P.Fourn., 1937 (cd_nom 137288)
+- Limonium dictyocladum auct. non (Arcang.) Kuntze, 1891 (cd_nom 106060)
+- Limonium fontqueri auct. non (Pau) Llorens, 1984, sensu Kerguélen, 1993 (cd_nom 106074)
+- Limonium oleifolium subsp. dictyocladum auct. non Arcangeli, 1894, sensu Pignatti, 1972 (cd_nom 137303)
+- Statice articulata var. strictissima Salzm., 1821 (cd_nom 152017)
+- Statice dictyoclada auct. non Boiss., 1848, sensu H.J.Coste, 1904 (cd_nom 124879)

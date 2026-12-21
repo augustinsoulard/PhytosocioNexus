@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Morus laciniata Mill., 1768 (cd_nom 108820)
+- Morus scabra Moretti, 1841 (cd_nom 108825)

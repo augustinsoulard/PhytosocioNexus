@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Viola x uechtritziana Borbás, 1890 (cd_nom 129865)

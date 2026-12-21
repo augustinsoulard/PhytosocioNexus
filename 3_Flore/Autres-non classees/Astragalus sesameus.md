@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus mediterraneus Bubani, 1899 (cd_nom 84867)
+- Astragalus seguntinus Pau, 1887 (cd_nom 84896)
+- Astragalus sesameus var. ambiguus Rouy, 1899 (cd_nom 144042)
+- Stella sesamea (L.) Medik., 1787 (cd_nom 124961)
+- Tragacantha sesamea (L.) Kuntze, 1891 (cd_nom 126983)

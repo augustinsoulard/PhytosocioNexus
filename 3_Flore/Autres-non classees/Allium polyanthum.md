@@ -40,3 +40,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium ampeloprasum subsp. polyanthum (Schult. & Schult.f.) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 131152)
+- Allium multiflorum DC., 1815 (cd_nom 81441)
+- Allium porrum subsp. polyanthum (Schult. & Schult.f.) Jauzein & J.-M.Tison, 2005 (cd_nom 719213)

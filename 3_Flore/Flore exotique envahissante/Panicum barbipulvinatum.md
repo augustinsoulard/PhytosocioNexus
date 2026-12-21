@@ -47,3 +47,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Leptoloma barbipulvinata (Nash) Smyth, 1916 (cd_nom 105741)
+- Milium barbipulvinatum (Nash) Lunell, 1915 (cd_nom 108529)
+- Panicum barbipulvinatum var. hirsutipes Suksd., 1923 (cd_nom 149154)
+- Panicum capillare subsp. barbipulvinatum (Nash) Tzvelev, 1968 (cd_nom 138540)
+- Panicum capillare var. occidentale Rydb., 1895 (cd_nom 149157)
+- Panicum elegantulum Suksd., 1927 (cd_nom 112133)
+- Panicum riparium H.Scholz, 2002 (cd_nom 789132)

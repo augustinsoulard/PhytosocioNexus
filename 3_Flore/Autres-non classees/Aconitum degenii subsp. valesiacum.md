@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Aconitum paniculatum subsp. valesiacum (Gáyer) Gáyer, 1912 (cd_nom 154678)
+- Aconitum valesiacum Gáyer, 1909 (cd_nom 80065)
+- Aconitum variegatum subsp. valesiacum (Gáyer) Greuter & Burdet, 1989 (cd_nom 130805)

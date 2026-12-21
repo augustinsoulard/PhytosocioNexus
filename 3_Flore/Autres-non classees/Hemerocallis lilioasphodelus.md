@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hemerocallis flava (L.) L., 1762 (cd_nom 101236)
+- Hemerocallis lilioasphodelus var. flava L., 1753 (cd_nom 619590)
+- Hemerocallis lutea Gaertn., 1790 (cd_nom 101240)

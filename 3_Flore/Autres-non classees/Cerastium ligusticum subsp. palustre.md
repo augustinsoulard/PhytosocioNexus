@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : EN
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Cerastium palustre Moris, 1835 (cd_nom 718934)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amoria angulata (Waldst. & Kit.) C.Presl, 1831 (cd_nom 82147)
+- Trifolium michelianum subsp. angulatum (Waldst. & Kit.) Bonnier & Layens, 1894 (cd_nom 141874)
+- Trifolium pallescens auct. non Schreb., 1804, sensu DC., 1815 (cd_nom 127418)

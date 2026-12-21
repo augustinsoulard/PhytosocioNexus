@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Primula cordifolia Kit., 1864 (cd_nom 115855)
+- Primula coronaria Salisb., 1796 (cd_nom 115856)
+- Primula montana Reut. (cd_nom 115897)
+- Primula officinalis Hill, 1765 (cd_nom 115900)
+- Primula veris subsp. officinalis (L.) Ehrh., 1780 (cd_nom 139386)
+- Primula veris var. officinalis L., 1753 (cd_nom 150240)

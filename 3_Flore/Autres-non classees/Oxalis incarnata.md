@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Oxalis verecunda Salisb., 1796 (cd_nom 111929)
+- Oxys incarnata (L.) Moench, 1794 (cd_nom 111967)

@@ -50,3 +50,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Lilac media Dum.Cours., 1811 (cd_nom 105968)
+- Lilac vulgaris Lam., 1779 (cd_nom 105969)
+- Liliacum album (Weston) P.Renault, 1804 (cd_nom 105970)
+- Liliacum vulgare (L.) P.Renault, 1804 (cd_nom 105971)
+- Syringa latifolia Salisb., 1796 (cd_nom 125388)
+- Syringa rhodopaea Velen., 1922 (cd_nom 125389)
+- Syringa vulgaris var. alba Aiton, 1789 (cd_nom 152068)
+- Syringa vulgaris var. alba Weston, 1770 (cd_nom 934202)
+- Syringa vulgaris var. caerulea Aiton, 1789 (cd_nom 152069)
+- Syringa vulgaris var. purpurea Cariot & St.-Lag., 1889 (cd_nom 152070)
+- Syringa vulgaris var. regia Cariot & St.-Lag., 1889 (cd_nom 152071)
+- Syringa vulgaris var. violacea Aiton, 1789 (cd_nom 152072)

@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aracium praemorsum (L.) D.Dietr., 1847 (cd_nom 83458)
+- Crepis praemorsa Tausch, 1828 (cd_nom 161889)
+- Crepis praemorsa subsp. praemorsa (L.) Walther, 1802 (cd_nom 133513)
+- Crepis racemosa St.-Lag., 1889 (cd_nom 93117)
+- Geracium praemorsum (L.) Rchb., 1828 (cd_nom 100005)
+- Hieracioides praemorsum (L.) Kuntze, 1891 (cd_nom 101569)
+- Hieracium praemorsum L., 1753 (cd_nom 102384)
+- Hieracium setiferum Lam., 1779 (cd_nom 102540)
+- Intybellia praemorsa (L.) Monnier, 1829 (cd_nom 103585)
+- Intybus praemorsus (L.) Fr., 1828 (cd_nom 103588)
+- Soyeria praemorsa (L.) Mutel, 1835 (cd_nom 124403)

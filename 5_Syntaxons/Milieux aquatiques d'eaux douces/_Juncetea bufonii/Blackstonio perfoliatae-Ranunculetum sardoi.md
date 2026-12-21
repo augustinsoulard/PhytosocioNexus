@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Hyperico tomentosi-Deschampsietum mediae Loisel et al. 1990 p.p.
 
 **Description :** Végétation annuelle d'expression plutôt estivale, formant une pelouse rase peu recouvrante et peu diversifiée où [[Ranunculus sardous]] domine.
 
@@ -26,3 +25,6 @@ Précision dynamique : S'observe en tonsure au sein de l'[[Hyperico tomentosi-De
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Blackstonio%20perfoliatae-Ranunculetum%20sardoi.png)
+
+## Synonymes
+- Hyperico tomentosi-Deschampsietum mediae Loisel et al. 1990 p.p

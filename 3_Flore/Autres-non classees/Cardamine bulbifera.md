@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera bulbifera (L.) E.H.L.Krause, 1902 (cd_nom 93334)
+- Dentaria bulbifera L., 1753 (cd_nom 94613)
+- Dentaria bulbifera var. tamariscifolia DC., 1824 (cd_nom 146065)

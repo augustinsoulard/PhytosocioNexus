@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Alliaria alboi Sennen, 1926 (cd_nom 81292)
+- Alliaria matthioli Rupr., 1869 (cd_nom 81293)
+- Alliaria officinalis Andrz. ex M.Bieb., 1819 (cd_nom 81294)
+- Arabis alliaria (L.) Bernh., 1800 (cd_nom 83275)
+- Arabis petiolata M.Bieb., 1808 (cd_nom 83370)
+- Crucifera alliaria (L.) E.H.L.Krause, 1902 (cd_nom 93315)
+- Erysimum alliaceum Salisb., 1796 (cd_nom 97160)
+- Erysimum alliaria L., 1753 (cd_nom 97161)
+- Erysimum cordifolium Stokes, 1812 (cd_nom 97192)
+- Hesperis alliaria (L.) Lam., 1779 (cd_nom 101435)
+- Sisymbrium alliaria (L.) Scop., 1772 (cd_nom 123798)
+- Sisymbrium truncatum Dulac, 1867 (cd_nom 123916)

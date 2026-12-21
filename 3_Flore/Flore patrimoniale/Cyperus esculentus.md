@@ -44,9 +44,9 @@ Le Souchet comestible se reproduit à la fois de manière sexuée par graines (p
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** **O** **N** **D**
 
-**Impacts écologiques** : **D'après la bibliographie : **Le Souchet comestible a une forte capacité de dispersion et peut former des colonies denses, qui évincent la végétation indigène. Il peut envahir des milieux semi-naturels comme les berges de cours d'eau.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le souchet comestible peut envahir de nombreuses cultures. Grâce à une croissance rapide, une reproduction végétative prolifique, une production de composants allélopathiques, une tolérance aux mesures de gestion et une plasticité environnementale, il peut entrer en compétition avec les cultures pour la lumière, l'eau et les nutriments, et réduire leurs rendements. Il semble être plus problématique dans les milieux agricoles que dans les milieux naturels.
-**Aspects positifs** : **D'après la bibliographie : **Le Souchet comestible est une plante alimentaire dont les tubercules sont consommés par les humains (*Cyperus esculentus* var. *sativus*) et par divers animaux. C'est également une plante médicinale.
+**Impacts écologiques** : **D'après la bibliographie:** Le Souchet comestible a une forte capacité de dispersion et peut former des colonies denses, qui évincent la végétation indigène. Il peut envahir des milieux semi-naturels comme les berges de cours d'eau.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le souchet comestible peut envahir de nombreuses cultures. Grâce à une croissance rapide, une reproduction végétative prolifique, une production de composants allélopathiques, une tolérance aux mesures de gestion et une plasticité environnementale, il peut entrer en compétition avec les cultures pour la lumière, l'eau et les nutriments, et réduire leurs rendements. Il semble être plus problématique dans les milieux agricoles que dans les milieux naturels.
+**Aspects positifs** : **D'après la bibliographie:** Le Souchet comestible est une plante alimentaire dont les tubercules sont consommés par les humains (*Cyperus esculentus* var. *sativus*) et par divers animaux. C'est également une plante médicinale.
 
 **Gestion** :
 - **Prévention** : **Ne pas planter** le Souchet comestible, **ne pas le rejeter** dans la nature et **ne pas** **utiliser de terres contaminées**.
@@ -90,9 +90,9 @@ Des **papillons de nuit** (du genre *Bactra*) sont étudiés comme potentiels ag
 - Tal A., Rubin B. 2005. *Cyperus esculentus* L. A new weed in Israel. *Phytoparasitica*, 33: 245-246.
 - Wang G., McGiffen Jr M.E., Ogbuchiekwe E.J. 2008. Crop rotation effects on *Cyperus rotundus* and *C. esculentus* population dynamics in southern California vegetable production. *Weed research*, 48: 420-428.
 
-**Citation recommandée** : **CBNMed, 2024**. **Cyperus esculentus** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr* *Auteurs CBNMed : MLB, LT* *Révision : 2024*
-**Auteurs CBNMed** : MLB, LT* *Révision : 2024*
-**Révision** : 2024*
+**Citation recommandée** : **CBNMed, 2024**. *Cyperus esculentus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr
+**Auteurs CBNMed** : MLB, LT
+**Révision** : 2024
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=93924)
 
@@ -116,3 +116,14 @@ Des **papillons de nuit** (du genre *Bactra*) sont étudiés comme potentiels ag
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Chlorocyperus esculentus (L.) Palla, 1900 (cd_nom 90930)
+- Cyperus aureus Ten., 1829 (cd_nom 93897)
+- Cyperus aureus subsp. esculentus (L.) Nyman, 1882 (cd_nom 133602)
+- Cyperus cubensis Steud., 1855 (cd_nom 632944)
+- Cyperus esculentus subsp. esculentus L., 1753 (cd_nom 133605)
+- Cyperus esculentus var. macrostachya Boeckeler, 1870 (cd_nom 632953)
+- Cyperus pallidus Savi, 1830 (cd_nom 93992)
+- Cyperus tenoreanus Schult. & Schult.f., 1824 (cd_nom 94023)
+- Pycreus esculentus (L.) Hayek, 1932 (cd_nom 116477)

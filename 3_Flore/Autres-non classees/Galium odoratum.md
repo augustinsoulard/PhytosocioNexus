@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Asperula odora Salisb., 1796 (cd_nom 84317)
+- Asperula odorata L., 1753 (cd_nom 84318)
+- Asterophyllum asperula K.F.Schimp. & Spenn., 1829 (cd_nom 84774)
+- Asterophyllum sylvaticum K.F.Schimp. & Spenn., 1829 (cd_nom 84777)
+- Chlorostemma odorata (L.) Fourr., 1868 (cd_nom 90936)

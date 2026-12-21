@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Dracocephalum lancifolium Moench, 1794 (cd_nom 95404)
+- Dracocephalum virginianum L., 1753 (cd_nom 95412)
+- Physostegia virginiana (L.) Benth., 1829 (cd_nom 113352)

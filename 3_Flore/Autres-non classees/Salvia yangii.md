@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Perovskia atriplicifolia Benth., 1848 (cd_nom 610863)
+- Perovskia pamirica Chang Y.Yang & B.Wang, 1987 (cd_nom 1027792)

@@ -51,3 +51,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Biota orientalis (L.) Endl., 1847 (cd_nom 86009)
+- Cupressus thuja O. Targ. Tozz., 1810 (cd_nom 93591)
+- Platycladus strictus Spach, 1841 (cd_nom 114038)
+- Retinispora juniperoides Carrière, 1867 (cd_nom 117497)
+- Thuja acuta Moench, 1794 (cd_nom 126442)
+- Thuja decora Salisb., 1796 (cd_nom 126444)
+- Thuja orientalis L., 1753 (cd_nom 126450)

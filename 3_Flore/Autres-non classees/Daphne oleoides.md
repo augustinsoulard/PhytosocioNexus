@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Daphne alpina auct. non L., 1753, sensu Sm., 1809 (cd_nom 94412)
+- Daphne buxifolia Vahl, 1790 (cd_nom 94418)
+- Daphne glandulosa Bertol., 1819 (cd_nom 94426)
+- Daphne glandulosa Bertol. ex Spreng., 1825 (cd_nom 162425)
+- Daphne jasminea Griseb., 1846 (cd_nom 94429)
+- Daphne lucida Loisel., 1827 (cd_nom 94433)
+- Daphne oleoides proles glandulosa (Bertol.) P.Fourn., 1936 (cd_nom 153054)
+- Daphne oleoides proles glandulosa (Bertol.) Rouy, 1910 (cd_nom 153055)
+- Daphne oleoides var. brachyloba Meisn., 1857 (cd_nom 146030)
+- Daphne oleoides var. buxifolia (Vahl) Keissl., 1898 (cd_nom 146031)
+- Daphne oleoides var. glandulosa (Bertol.) Keissl., 1898 (cd_nom 146032)
+- Daphne oleoides var. jasminea Meisn., 1857 (cd_nom 146033)

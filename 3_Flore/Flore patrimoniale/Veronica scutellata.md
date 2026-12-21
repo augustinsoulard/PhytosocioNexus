@@ -40,3 +40,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Cardia scutellata (L.) Dulac, 1867 (cd_nom 88036)
+- Limnaspidium parmularium (Poit. & Turpin) Fourr., 1869 (cd_nom 106008)
+- Limnaspidium scutellatum (L.) Fourr., 1869 (cd_nom 106009)
+- Veronica angustifolia Gray, 1821 (cd_nom 128795)
+- Veronica connata Raf., 1830 (cd_nom 128839)
+- Veronica parmularia Poit. & Turpin, 1808 (cd_nom 128952)
+- Veronica scutellata var. latifolia Roem. & Schult., 1817 (cd_nom 152408)
+- Veronica scutellata var. pilosa Vahl, 1804 (cd_nom 152409)
+- Veronica scutellata var. scutellata L., 1753 (cd_nom 152410)
+- Veronica scutellata var. villosa Schumach., 1801 (cd_nom 152411)

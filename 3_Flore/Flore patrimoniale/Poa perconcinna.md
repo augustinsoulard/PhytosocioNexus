@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Poa bulbosa subsp. concinna (Beck) R.C.V.Douin, 1933 (cd_nom 138959)
+- Poa bulbosa subsp. concinna (Beck) Hayek, 1932 (cd_nom 620251)
+- Poa bulbosa var. concinna Posp., 1881 (cd_nom 149629)
+- Poa bulbosa var. concinna Beck, 1890 (cd_nom 620250)
+- Poa carniolica auct. non Hladnik & Graf ex Rchb., 1834 (cd_nom 114145)
+- Poa carniolica (Hladnik & Graf ex Mutel) Bech., 1936 (cd_nom 114147)
+- Poa carniolica (Hladnik & Graf ex Mutel) Kerguélen, 1975 (cd_nom 114148)
+- Poa concinna Gaudin, 1811 (cd_nom 114162)
+- Poa concinna var. carniolica Hladnik & Graf ex Mutel, 1837 (cd_nom 149671)
+- Poa concinna var. cenisia Bouvier, 1878 (cd_nom 149672)
+- Poa molinerii DC., 1805 (cd_nom 114290)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Geum umbrosum (L.) Moench, 1794 (cd_nom 100223)
+- Robertsonia umbrosa (L.) Haw., 1821 (cd_nom 117844)
+- Robertsonia umbrosa Gray, 1821 (cd_nom 117845)
+- Saxifraga cuneifolia subsp. umbrosa (L.) Bonnier & Layens, 1894 (cd_nom 140617)

@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lavandula x burnatii Briq., 1895 (cd_nom 105325)
+- Lavandula x feraudii Hy, 1898 (cd_nom 105326)
+- Lavandula x hortensis Hy, 1898 (cd_nom 105328)
+- Lavandula x intermedia nothosubsp. intermedia Emeric ex Loisel., 1828 (cd_nom 1027715)
+- Lavandula x latifolioides H. Lév., 1917 (cd_nom 105331)

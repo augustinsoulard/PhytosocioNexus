@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Rhamnus alaternus subsp. myrtifolia (Willk.) Maire, 1932 (cd_nom 139871)

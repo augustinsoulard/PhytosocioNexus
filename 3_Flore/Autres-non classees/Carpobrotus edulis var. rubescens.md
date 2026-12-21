@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Carpobrotus acicaciformis auct. non (L.) L.Bolus, 1927 p.p. (cd_nom 89210)

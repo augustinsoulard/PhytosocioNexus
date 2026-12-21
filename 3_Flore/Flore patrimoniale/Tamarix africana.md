@@ -38,3 +38,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 2
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Tamarix celtiberica Sennen & Elías, 1928 (cd_nom 125417)
+- Tamarix florigera Gand., 1880 (cd_nom 125424)
+- Tamarix gentilis Gand., 1880 (cd_nom 125427)
+- Tamarix hieronymi Sennen, 1936 (cd_nom 125429)
+- Tamarix hispanica Boiss., 1856 (cd_nom 125430)
+- Tamarix leucostachya Gand., 1880 (cd_nom 125432)
+- Tamarix obscura Gand., 1880 (cd_nom 125435)
+- Tamarix segobricensis Pau, 1918 (cd_nom 125442)
+- Tamarix uncinatifolia Sennen, 1928 (cd_nom 125445)
+- Tamarix viciosoi Pau & Villar, 1927 (cd_nom 125446)

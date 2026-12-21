@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium fragile subsp. petiolare (Jord.) Rouy, 1905 (cd_nom 135691)
+- Hieracium glaucinum subsp. pinicola (Jord. ex Sudre) Gottschl., 1995 (cd_nom 135733)
+- Hieracium pinetorum Jord. ex Boreau, 1857 (cd_nom 102357)
+- Hieracium pinicola Jord. ex Sudre, 1902 (cd_nom 162340)
+- Hieracium praecox subsp. petiolare (Jord.) Sudre, 1902 (cd_nom 136212)
+- Hieracium praecox subsp. pinicola (Jord. ex Sudre) Zahn, 1916 (cd_nom 136213)
+- Hieracium praecox subsp. subpinicola Zahn, 1921 (cd_nom 136227)

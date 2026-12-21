@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Xeranthemum annuum subsp. inapertum (L.) Bonnier & Layens, 1894 (cd_nom 142501)
+- Xeranthemum annuum var. inapertum L., 1753 (cd_nom 152637)
+- Xeranthemum australe Pomel, 1874 (cd_nom 130512)
+- Xeranthemum erectum C.Presl, 1822 (cd_nom 130516)
+- Xeranthemum foetidum Moench, 1794 (cd_nom 130517)
+- Xeranthemum incomptum Cass., 1829 (cd_nom 130521)
+- Xeranthemum modestum Ball, 1873 (cd_nom 130523)

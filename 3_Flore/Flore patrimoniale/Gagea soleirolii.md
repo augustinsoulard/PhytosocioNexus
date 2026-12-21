@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Gagea foliosa subsp. soleirolii (F.W.Schultz) K.Richt., 1890 (cd_nom 134799)
+- Gagea nevadensis auct. non Boiss., 1838, sensu I.Richardson, 1980 (cd_nom 99189)
+- Gagea soleirolii subsp. soleirolii F.W.Schultz, 1836 (cd_nom 134808)
+- Stellaris soleirolii (F.W.Schultz) Samp., 1913 (cd_nom 125063)

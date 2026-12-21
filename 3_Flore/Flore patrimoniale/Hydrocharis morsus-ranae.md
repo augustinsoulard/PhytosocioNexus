@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hydrocharis asarifolia Gray, 1821 (cd_nom 103116)
+- Hydrocharis asiatica Miq., 1857 (cd_nom 103117)
+- Hydrocharis batrachyodegma St.-Lag., 1880 (cd_nom 103118)
+- Hydrocharis cellulosa Buch.-Ham., 1832 (cd_nom 103119)
+- Hydrocharis morsus-ranae subsp. vivipara (Ces.) Arcang., 1882 (cd_nom 154920)

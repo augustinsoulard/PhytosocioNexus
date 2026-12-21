@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Ervilia orobus (DC.) Schur, 1853 (cd_nom 97086)
+- Ervum orobus (DC.) Kitt., 1844 (cd_nom 97112)
+- Orobus aristatus Lapeyr., 1818 (cd_nom 111719)
+- Orobus sylvaticus L., 1754 (cd_nom 111755)
+- Vicia aristata (Lapeyr.) Dulac, 1867 (cd_nom 129117)
+- Vicia cassubica auct. non L., 1753, sensu Oeder, 1763 (cd_nom 129138)
+- Vicia cassubica subsp. orobus (DC.) Bonnier & Layens, 1894 (cd_nom 142188)
+- Vicilla orobus (DC.) Schur, 1866 (cd_nom 129349)

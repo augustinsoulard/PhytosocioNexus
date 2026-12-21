@@ -32,3 +32,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Agathryon arcticum subsp. arcticum (Willd.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052354)
+- Juncus acuminatus Balb., 1801 (cd_nom 104100)

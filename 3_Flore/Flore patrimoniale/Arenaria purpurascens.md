@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Arenaria cerastioides Lapeyr., 1813 (cd_nom 83557)
+- Arenaria cerastioides Pers., 1805 (cd_nom 83558)
+- Assoella purpurascens (Ramond ex DC.) J.M.Monts., 1986 (cd_nom 84619)
+- Dufourea purpurascens (Ramond ex DC.) Gren., 1827 (cd_nom 95632)

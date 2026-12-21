@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Campydorum verticillatum (L.) Salisb., 1866 (cd_nom 87775)
+- Convallaria leptophylla D.Don, 1825 (cd_nom 92281)
+- Convallaria verticillata L., 1753 (cd_nom 92292)
+- Polygonatum angustifolium Bubani, 1902 (cd_nom 114605)
+- Polygonatum leptophyllum (D.Don) Royle, 1839 (cd_nom 114608)
+- Polygonatum macrophyllum Sweet, 1827 (cd_nom 114609)
+- Sigillum verticillatum (L.) Friche-Joset & Montandon, 1856 (cd_nom 123361)
+- Troxilanthes angustifolia Raf., 1840 (cd_nom 127890)
+- Troxilanthes lanceolata Raf., 1840 (cd_nom 127891)
+- Troxilanthes ramosa Raf., 1840 (cd_nom 127892)

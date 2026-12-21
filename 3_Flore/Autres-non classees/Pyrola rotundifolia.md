@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Pyrola declinata Moench, 1794 (cd_nom 116535)
+- Pyrola major Lam., 1779 (cd_nom 116540)
+- Thelaia rotundifolia (L.) Alef., 1856 (cd_nom 126266)

@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ciminalis angustifolia (Vill.) Holub, 1973 (cd_nom 91211)
+- Ericala angustifolia (Vill.) G.Don, 1838 (cd_nom 96711)
+- Gentiana acaulis subsp. angustifolia (Vill.) Nyman, 1881 (cd_nom 135003)
+- Gentiana caulescens Lam., 1788 (cd_nom 99873)
+- Gentiana excisa subsp. angustifolia (Vill.) Rouy, 1908 (cd_nom 135033)
+- Gentiana sabauda Boiss. & Reut. ex Rchb.f., 1855 (cd_nom 99937)
+- Pneumonanthe angustifolia (Vill.) F.W.Schmidt, 1793 (cd_nom 114086)

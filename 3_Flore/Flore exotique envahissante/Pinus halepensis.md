@@ -50,3 +50,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Pinus ceciliae Llorens & L.Llorens, 1972 (cd_nom 113649)
+- Pinus halepensis subsp. halepensis Mill., 1768 (cd_nom 138829)
+- Pinus halepensis var. ceciliae (Llorens & L.Llorens) L.Llorens ex Rosselló, Cubas & N.Torres, 1992 (cd_nom 620160)
+- Pinus halepensis var. ceciliae (Llorens & L. Llorens) L. Llorens, 1979 (cd_nom 1047747)
+- Pinus maritima W.T. Aiton, 1813 (cd_nom 113673)
+- Pinus maritima Mill., 1768 (cd_nom 113676)

@@ -32,3 +32,7 @@ sources:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aspidium cordifolium (L.) Sw., 1801 (cd_nom 959177)
+- Polypodium cordifolium L., 1753 (cd_nom 454499)

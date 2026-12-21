@@ -42,3 +42,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Diphasium alpinum (L.) Rothm., 1944 (cd_nom 95062)
+- Lepidotis alpina (L.) P.Beauv., 1805 (cd_nom 1042447)
+- Lycopodium alpinum L., 1753 (cd_nom 106998)
+- Lycopodium alpinum subsp. cupressifolium Dostál, 1948 (cd_nom 137530)
+- Lycopodium complanatum subsp. alpinum (L.) Hook.f., 1870 (cd_nom 137533)
+- Lycopodium cupressifolium Opiz, 1819 (cd_nom 107005)

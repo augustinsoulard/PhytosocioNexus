@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Iris coronaria Salisb., 1796 (cd_nom 103720)
+- Iris hispanica hort. ex Steud., 1821 (cd_nom 103739)
+- Iris spectabilis Spach, 1846 (cd_nom 103781)
+- Iris taitii Foster, 1906 (cd_nom 103789)
+- Iris variabilis Jacq., 1788 (cd_nom 103792)
+- Xiphion verum Schrank, 1789 (cd_nom 130554)
+- Xiphion vulgare Mill., 1768 (cd_nom 130555)

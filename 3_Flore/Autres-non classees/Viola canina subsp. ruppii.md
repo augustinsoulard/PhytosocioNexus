@@ -39,3 +39,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Viola abulensis Pau ex W.Becker, 1906 (cd_nom 129488)
+- Viola canina subsp. montana auct. non (L.) Hartman, 1841, sensu P.Fourn., 1936 (cd_nom 142312)
+- Viola canina subsp. schultzii (Billot) Döll, 1862 (cd_nom 142318)
+- Viola canina var. macrantha Gren. & Godr., 1848 (cd_nom 152522)
+- Viola canina var. ruppii (All.) Burnat, 1892 (cd_nom 152526)
+- Viola montana auct. non L., 1753 (cd_nom 129625)
+- Viola montana subsp. schultzii (Billot) Janch., 1959 (cd_nom 142354)
+- Viola montana var. ruppii (All.) Ging., 1824 (cd_nom 152546)
+- Viola ruppii All., 1773 (cd_nom 129675)
+- Viola schultzii Billot, 1855 (cd_nom 129686)
+- Viola stricta subsp. ruppii (All.) Nyman, 1878 (cd_nom 142390)
+- Viola turfosa Kirschl., 1840 (cd_nom 129727)

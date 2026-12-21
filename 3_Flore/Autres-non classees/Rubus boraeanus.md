@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus hypoleucus proles boraeanus (Genev.) Boulay, 1900 (cd_nom 153905)
+- Rubus vestitus subsp. boraeanus (Genev.) Tourlet, 1908 (cd_nom 140305)

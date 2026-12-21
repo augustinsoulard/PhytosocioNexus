@@ -30,3 +30,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gallitrichum horminoides (Pourr.) Timb.-Lagr., 1870 (cd_nom 1028279)
+- Salvia betonicifolia Lam., 1791 (cd_nom 120628)
+- Salvia byzantina hort. ex Benth., 1834 (cd_nom 120632)
+- Salvia horminoides Pourr., 1788 (cd_nom 120647)
+- Salvia illyrica Schult., 1809 (cd_nom 1028277)
+- Salvia linnaei subsp. horminoides (Pourr.) Rouy, 1909 (cd_nom 140510)
+- Salvia linnaei subsp. oblongata (Vahl) Rouy, 1909 (cd_nom 140512)
+- Salvia oblongata Vahl, 1804 (cd_nom 120677)
+- Salvia spielmanniana M.Bieb., 1808 (cd_nom 1028276)
+- Salvia verbenaca subsp. horminoides (Pourr.) Nyman, 1881 (cd_nom 140531)
+- Salvia verbenaca subsp. oblongata (Vahl) Arcang., 1882 (cd_nom 140534)
+- Salvia verbenaca subsp. oblongata (Vahl) Nyman, 1881 (cd_nom 1028280)
+- Salvia verbenaca var. horminoides (Pourr.) Briq., 1895 (cd_nom 1028278)
+- Salvia verbenaca var. mixta Timb.-Lagr., 1870 (cd_nom 120669)
+- Salvia verbenaca var. oblongata (Vahl) Briq., 1895 (cd_nom 1028281)
+- Salvia verbenaca var. oblongifolia Benth., 1833 (cd_nom 1028282)

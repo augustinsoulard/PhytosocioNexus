@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Oreosedum monregalense (Balb.) Grulich, 1984 (cd_nom 111245)
+- Sedum cruciatum Desf. ex DC., 1805 (cd_nom 122149)
+- Sedum luteovirens Briq., 1901 (cd_nom 122198)

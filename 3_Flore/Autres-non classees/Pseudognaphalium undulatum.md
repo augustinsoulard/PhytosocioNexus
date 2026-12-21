@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Gnaphalium steudelii Sch.Bip. ex Hochst., 1841 (cd_nom 100509)
+- Gnaphalium undulatum L., 1753 (cd_nom 100521)
+- Helichrysum decurrens Moench, 1794 (cd_nom 101075)
+- Helichrysum montosicola Gand., 1918 (cd_nom 101089)
+- Helichrysum steudelii Sch.Bip. ex A.Rich., 1847 (cd_nom 101100)

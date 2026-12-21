@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Conyza major Bubani, 1899 (cd_nom 92389)
+- Cupularia viscosa (L.) Godr. & Gren., 1850 (cd_nom 93594)
+- Erigeron viscosus L., 1753 (cd_nom 96819)
+- Inula viscosa (L.) Aiton, 1789 (cd_nom 103657)
+- Jacobaea viscosa (L.) Merino (cd_nom 104003)
+- Paniopsis viscosum Raf., 1837 (cd_nom 160970)
+- Pulicaria viscosa (L.) W.D.J.Koch, 1838 (cd_nom 116404)
+- Senecio littoralis Scop., 1772 (cd_nom 160971)
+- Solidago viscosa (L.) Lam., 1779 (cd_nom 124206)

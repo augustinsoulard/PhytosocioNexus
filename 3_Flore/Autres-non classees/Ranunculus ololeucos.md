@@ -35,3 +35,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Batrachium hederaceum subsp. lusitanicum (Freyn) Nyman, 1889 (cd_nom 132090)
+- Batrachium ololeucos (J.Lloyd) Bosch, 1850 (cd_nom 85665)
+- Ranunculus acutilobus Durieu ex Rouy & Foucaud, 1893 (cd_nom 620410)
+- Ranunculus flaccidus subsp. confusus sensu Hegi, 1912 (cd_nom 139702)
+- Ranunculus lusitanicus Freyn, 1880 (cd_nom 117103)
+- Ranunculus ololeucos proles acutilobus (Durieu) Rouy & Foucaud, 1893 (cd_nom 153846)
+- Ranunculus ololeucos proles paucicarpus (Arv.-Touv.) Rouy & Foucaud, 1893 (cd_nom 153847)
+- Ranunculus ololeucos subsp. paucicarpus (Arv.-Touv.) P.Fourn., 1928 (cd_nom 139757)
+- Ranunculus ololeucos var. fluitans Godr., 1847 (cd_nom 150494)
+- Ranunculus ololeucos var. submersus Godr., 1847 (cd_nom 150495)
+- Ranunculus ololeucos var. terrestris Godr., 1847 (cd_nom 150496)
+- Ranunculus paucicarpus Arv.-Touv., 1871 (cd_nom 117159)
+- Ranunculus petiveri auct. non W.D.J.Koch, 1840, sensu Coss. & Germ., 1845 (cd_nom 1056615)
+- Ranunculus tripartitus subsp. ololeucos (J.Lloyd) Bonnier & Layens, 1894 (cd_nom 139830)

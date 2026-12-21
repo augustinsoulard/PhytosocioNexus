@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Taraxacum subhamatum M.P.Christ., 1935 (cd_nom 125765)

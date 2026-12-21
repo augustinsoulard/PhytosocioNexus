@@ -36,3 +36,27 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carduus argutus Sweet, 1827 (cd_nom 88075)
+- Carduus tinctorius (L.) Scop., 1772 (cd_nom 88212)
+- Centaurea tinctoria (L.) Clairv., 1811 (cd_nom 89725)
+- Serratula austriaca Wiesb., 1882 (cd_nom 122939)
+- Serratula indivisa Poir. ex DC., 1838 (cd_nom 122957)
+- Serratula macrocephala Bertol., 1850 (cd_nom 620678)
+- Serratula monticola Boreau, 1857 (cd_nom 122961)
+- Serratula seoanei Willk., 1889 (cd_nom 122967)
+- Serratula tinctoria proles macrocephala (Bertol.) Rouy, 1905 (cd_nom 153994)
+- Serratula tinctoria subsp. macrocephala (Bertol.) Rouy ex Hegi, 1928 (cd_nom 141023)
+- Serratula tinctoria subsp. macrocephala (Bertol.) Perrier, 1917 (cd_nom 141024)
+- Serratula tinctoria subsp. macrocephala (Bertol.) Rouy ex Wilczek & Schinz, 1908 (cd_nom 141025)
+- Serratula tinctoria subsp. monticola (Boreau) Berher, 1887 (cd_nom 141026)
+- Serratula tinctoria subsp. seoanei (Willk.) M.Laínz, 1971 (cd_nom 141027)
+- Serratula tinctoria subsp. tinctoria L., 1753 (cd_nom 141028)
+- Serratula tinctoria subsp. vulpii (Fisch.-Oost.) Kerguélen (cd_nom 811232)
+- Serratula tinctoria var. alpina Gren. & Godr., 1850 (cd_nom 151576)
+- Serratula tinctoria var. heterophylla Wallr., 1822 (cd_nom 151577)
+- Serratula tinctoria var. montana Gren., 1869 (cd_nom 151578)
+- Serratula tinctoria var. pinnatifida Rchb., 1831 (cd_nom 151579)
+- Serratula tinctoria var. vulpii (Fisch.-Oost.) Gremli, 1878 (cd_nom 151580)
+- Serratula vulpii Fisch.-Oost., 1854 (cd_nom 122972)

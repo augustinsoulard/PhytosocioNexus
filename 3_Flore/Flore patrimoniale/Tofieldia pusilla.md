@@ -41,3 +41,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Anthericum calyculatum L., 1754 (cd_nom 82898)
+- Helonias borealis Willd., 1799 (cd_nom 620935)
+- Narthecium boreale Wahlenb., 1806 (cd_nom 109368)
+- Narthecium pusillum Michx., 1803 (cd_nom 109374)
+- Phalangium minimum Hill, 1756 (cd_nom 112961)
+- Tofieldia alpina Hoppe & Sternb., 1815 (cd_nom 126795)
+- Tofieldia borealis (Willd.) Wahlenb., 1812 (cd_nom 126797)
+- Tofieldia calyculata subsp. borealis (Willd.) Douin, 1929 (cd_nom 141787)
+- Tofieldia glacialis sensu Guin. & R.Vilm., 1978 (cd_nom 126801)
+- Tofieldia minima (Hill) Druce, 1913 (cd_nom 126802)
+- Tofieldia palustris auct. non Huds., 1778 (cd_nom 126805)
+- Tofieldia pusilla subsp. pusilla (Michx.) Pers., 1805 (cd_nom 141790)

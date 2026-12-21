@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Taraxacum hibernicum G.E.Haglund, 1935 (cd_nom 125630)

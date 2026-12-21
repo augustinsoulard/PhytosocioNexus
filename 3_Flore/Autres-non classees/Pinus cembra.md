@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Apinus cembra (L.) Neck. ex Rydb., 1905 (cd_nom 83176)
+- Apinus cembra (L.) Neck., 1790 (cd_nom 1047748)
+- Pinus montana Lam., 1779 (cd_nom 113680)

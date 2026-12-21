@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Renaux et al. - 2015 - Contribution à la déclinaison de nouvelles associations forestières du Massif central]]"
 ---
-Syn. : Alno glutinosae-Fraxinetum calciense Vanden Berghen 1963 nom illeg. (art. 34a : …calciense) pro parte — correspond aux relevés 11 à 18 du tableau de Vanden Berghen (1963).
 
 **Description :** Aulnaie-frênaie-érablaie calcicole à Daphné lauréole. Aulnaie-frênaie à strate arbustive très dense, cette dernière dominée généralement par [[Buxus sempervirens]]. La strate herbacée est dominée par [[Salvia glutinosa]], [[Melica uniflora]], [[Hedera helix]]. Il existe des sylvofaciès à [[Castanea sativa]].
 
@@ -36,3 +35,6 @@ Chorologie : Rivières des Grands Causses (Tarn, Jonte...).
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Daphno%20laureolae-Fraxinetum%20excelsioris.png)
+
+## Synonymes
+- Alno glutinosae-Fraxinetum calciense Vanden Berghen 1963 nom illeg. (art. 34a : …calciense) pro parte, correspond aux relevés 11 à 18 du tableau de Vanden Berghen (1963)

@@ -51,3 +51,12 @@ Etudes trantant du sujet :
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Symphytum clusii C.C. Gmel., 1826 (cd_nom 125344)
+- Symphytum filipendulum Bisch., 1826 (cd_nom 125346)
+- Symphytum macrolepis J. Gay ex Rchb., 1831 (cd_nom 125348)
+- Symphytum macrolepis J. Gay, 1825 (cd_nom 1026589)
+- Symphytum punctatum Gaudin, 1828 (cd_nom 125361)
+- Symphytum tuberosum subsp. bulbosum (K.F.Schimp.) P.Fourn., 1937 (cd_nom 141500)
+- Symphytum zeyheri K.F.Schimp., 1829 (cd_nom 125371)

@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Anacampseros stellata (L.) Haw., 1812 (cd_nom 82266)
+- Asterosedum stellatum (L.) Grulich, 1984 (cd_nom 84780)
+- Sedum deltoideum Ten., 1815 (cd_nom 122151)
+- Sedum stellatum L., 1753 (cd_nom 122265)

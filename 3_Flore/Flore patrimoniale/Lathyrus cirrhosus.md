@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Lathyrus sylvestris subsp. cirrhosus (Ser.) P.Fourn., 1936 (cd_nom 137150)

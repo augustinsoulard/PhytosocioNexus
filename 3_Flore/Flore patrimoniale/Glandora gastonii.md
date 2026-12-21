@@ -22,3 +22,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : S
 * **Liste rouge nationale** : NT
 * **Protection** : nationale
+
+## Synonymes
+- Aegonychon gastonii (Benth.) Holub, 1973 (cd_nom 80316)
+- Buglossoides gastonii (Benth.) I.M.Johnst., 1954 (cd_nom 86892)
+- Lithospermum gastonii Benth., 1846 (cd_nom 106389)

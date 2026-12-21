@@ -52,3 +52,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens connata var. fallax (Warnst.) Sherff, 1923 (cd_nom 971192)
+- Bidens decipiens Warnst., 1895 (cd_nom 85951)
+- Bidens tripartita var. fallax Warnst., 1880 (cd_nom 971193)

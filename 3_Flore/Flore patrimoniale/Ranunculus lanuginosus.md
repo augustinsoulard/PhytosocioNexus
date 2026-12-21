@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Ranunculastrum lanuginosum (L.) Fourr., 1868 (cd_nom 116890)
+- Ranunculus lanuginosus proles umbrosus (Ten. & Guss.) Rouy & Foucaud, 1893 (cd_nom 153827)
+- Ranunculus lanuginosus var. geraniifolius DC., 1817 (cd_nom 150476)
+- Ranunculus lanuginosus var. lanuginosus L., 1753 (cd_nom 150477)
+- Ranunculus lanuginosus var. parvulus DC., 1824 (cd_nom 150478)
+- Ranunculus lanuginosus var. umbrosus (Ten. & Guss.) P.Fourn., 1936 (cd_nom 150479)
+- Ranunculus umbrosus Ten. & Guss., 1842 (cd_nom 117263)

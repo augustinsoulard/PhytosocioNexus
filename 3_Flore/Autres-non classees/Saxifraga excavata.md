@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Saxifraga cuneifolia auct. non L., 1753, sensu P.Fourn., 1936 p.p. (cd_nom 121030)
+- Saxifraga cuneifolia subsp. robusta D.A.Webb, 1988 (cd_nom 140616)
+- Saxifraga cuneifolia var. capillipes Rchb., 1832 (cd_nom 151220)
+- Saxifraga cuneifolia var. subintegra Ser., 1830 (cd_nom 985206)
+- Saxifraga infundibulum Lange, 1863 (cd_nom 121087)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Krokeria oligoceratos Moench, 1794 (cd_nom 104710)
+- Lotus edulis var. brachycarpus Rouy, 1899 (cd_nom 148429)
+- Lotus edulis var. subannularis Rouy, 1899 (cd_nom 148430)
+- Lotus oligoceratos Desf., 1799 (cd_nom 106692)

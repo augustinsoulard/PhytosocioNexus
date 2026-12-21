@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Euphrasia genargentea (Feoli) Diana, 1983 (cd_nom 97754)
+- Euphrasia minima var. genargentea Feoli, 1974 (cd_nom 619444)
+- Euphrasia nemorosa proles nana Rouy, 1909 (cd_nom 153162)
+- Euphrasia salisburgensis auct. non Funck ex Hoppe, 1794 (cd_nom 97805)
+- Euphrasia salisburgensis subsp. corsica (Chabert) Gamisans, 1983 (cd_nom 134466)

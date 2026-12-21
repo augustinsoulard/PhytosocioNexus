@@ -34,3 +34,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tilia americana var. americana L., 1753 (cd_nom 161763)
+- Tilia americana var. heterophylla (Vent.) Loudon, 1838 (cd_nom 161764)
+- Tilia americana var. neglecta (Spach) Fosberg, 1955 (cd_nom 161767)
+- Tilia glabra Vent., 1800 (cd_nom 1012245)
+- Tilia heterophylla Vent., 1800 (cd_nom 161765)
+- Tilia laxiflora Michx., 1803 (cd_nom 161766)
+- Tilia neglecta Spach, 1834 (cd_nom 161768)
+- Tilia nigra Borkh., 1803 (cd_nom 161769)
+- Tilia truncata Spach, 1834 (cd_nom 161771)

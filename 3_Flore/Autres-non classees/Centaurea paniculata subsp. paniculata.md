@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acosta rigidula (Jord.) Holub, 1974 (cd_nom 80102)
+- Acrolophus rigidulus (Jord.) Fourr., 1869 (cd_nom 80110)
+- Centaurea cadevallii Pau (cd_nom 89539)
+- Centaurea gallica Gugler, 1908 (cd_nom 89602)
+- Centaurea paniculata proles rigidula (Jord.) Rouy, 1904 (cd_nom 152951)
+- Centaurea paniculata proles rigidula (Jord.) Rouy, 1905 (cd_nom 152952)
+- Centaurea paniculata subsp. esterellensis (Burnat ex Briq.) Dostál, 1976 (cd_nom 132963)
+- Centaurea paniculata subsp. rigidula (Jord.) Dostál, 1976 (cd_nom 132975)
+- Centaurea paniculata var. esterellensis Burnat ex Briq., 1902 (cd_nom 145328)
+- Centaurea rigidula Jord., 1847 (cd_nom 89689)

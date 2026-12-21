@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Trifolium bocconei var. cylindricum Rouy, 1899 (cd_nom 152169)
+- Trifolium bocconi Savi (cd_nom 127243)
+- Trifolium collinum Bastard, 1812 (cd_nom 127275)
+- Trifolium gemellum Lapeyr., 1813 (cd_nom 127317)
+- Trifolium nodiflorum Bubani, 1899 (cd_nom 127405)
+- Trifolium semiglabrum Brot., 1816 (cd_nom 127473)

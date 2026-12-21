@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Antiphylla retusa (Gouan) Haw., 1821 (cd_nom 83011)
+- Evaiezoa retusa (Gouan) Raf., 1837 (cd_nom 97886)
+- Saxifraga baumgartenii Schott, 1857 (cd_nom 120984)
+- Saxifraga imbricata Lam., 1779 (cd_nom 121085)
+- Saxifraga purpurea All., 1773 (cd_nom 121160)
+- Saxifraga retusa subsp. augustana (Vacc.) P.Fourn., 1936 (cd_nom 140682)
+- Saxifraga retusa subsp. retusa Gouan, 1773 (cd_nom 140683)
+- Saxifraga retusa subsp. wulfeniana (Schott) P.Fourn., 1936 (cd_nom 140684)
+- Saxifraga retusa var. augustana Vacc., 1903 (cd_nom 988814)
+- Saxifraga retusa var. sturmiana (Rchb.) Bech. & Thell. (cd_nom 620625)
+- Saxifraga retusa var. wulfeniana (Schott) Schinz & R.Keller (cd_nom 620626)
+- Saxifraga wulfeniana Schott, 1857 (cd_nom 121211)

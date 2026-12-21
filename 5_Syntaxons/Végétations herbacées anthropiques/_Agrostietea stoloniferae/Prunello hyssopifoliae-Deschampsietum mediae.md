@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à Deschampsia media et Prunella hyssopifolia Braun-Blanq. 1931 ; Deschampsietum mediae Braun-Blanq. 1931 p.p.
 
 **Description :** Végétation herbacée vivace basse, assez ouverte, dominée par les touffes de Deschampsia media. La composante thérophytique peut être bien développée.
 
@@ -23,3 +22,7 @@ Chorologie BdR (13) : Partie orientale du département, bien développée dans l
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Prunello%20hyssopifoliae-Deschampsietum%20mediae.png)
+
+## Synonymes
+- Ass. à Deschampsia media et Prunella hyssopifolia Braun-Blanq. 1931
+- Deschampsietum mediae Braun-Blanq. 1931 p.p

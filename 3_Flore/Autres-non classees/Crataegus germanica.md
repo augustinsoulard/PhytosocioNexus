@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Crataegus mespilus (L.) Jess., 1879 (cd_nom 92874)
+- Mespilus abortiva Duhamel (cd_nom 108401)
+- Mespilus calicina Stokes, 1812 (cd_nom 108408)
+- Mespilus communis Gueldenst., 1787 (cd_nom 108411)
+- Mespilus domestica Gaterau, 1789 (cd_nom 108418)
+- Mespilus germanica L., 1753 (cd_nom 108421)
+- Mespilus germanica var. diffusa W.T.Aiton, 1811 (cd_nom 148704)
+- Mespilus germanica var. germanica L., 1753 (cd_nom 148705)
+- Mespilus germanica var. macrocarpa W.D.J.Koch (cd_nom 148706)
+- Mespilus germanica var. stricta W.T.Aiton, 1811 (cd_nom 148707)
+- Mespilus silvestris Delarbre, 1800 (cd_nom 108436)
+- Mespilus vulgaris Rchb., 1832 (cd_nom 108441)
+- Mespilus vulgaris Bubani, 1899 (cd_nom 108442)
+- Ostinia mespilus Clairv., 1811 (cd_nom 111834)

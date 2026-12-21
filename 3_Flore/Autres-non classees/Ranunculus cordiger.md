@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Ranunculus philonotis subsp. cordiger (Viv.) Arcang., 1882 (cd_nom 139777)
+- Ranunculus sardous subsp. cordiger (Viv.) Rouy & Foucaud, 1893 (cd_nom 139792)

@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Carex posnaniensis Sprib., 1896 (cd_nom 88785)
+- Vignea acroandra Schur, 1866 (cd_nom 129361)
+- Vignea repens (Bellardi) Rchb., 1830 (cd_nom 129403)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus canaliculatus Dulac, 1867 (cd_nom 88086)
+- Carduus paniculatus Dulac, 1867 (cd_nom 88172)
+- Carlina pyrenaica Dum.Cours., 1811 (cd_nom 89168)
+- Cirsium paniculatum Lam., 1779 (cd_nom 91383)
+- Onopyxus pyrenaeus Bubani, 1899 (cd_nom 110289)

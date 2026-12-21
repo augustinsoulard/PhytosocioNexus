@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Orobanche rapum-genistae proles rigens (Loisel.) Rouy, 1909 (cd_nom 153576)
+- Orobanche rapum-genistae subsp. bracteata sensu P.Fourn., 1937 (cd_nom 138480)
+- Orobanche rapum-genistae subsp. rigens (Loisel.) P.Fourn., 1937 (cd_nom 138482)
+- Orobanche rapum var. glabrescens Gren. & Godr., 1850 (cd_nom 620067)
+- Orobanche thyrsoidea Moris ex Bertol., 1846 (cd_nom 111693)

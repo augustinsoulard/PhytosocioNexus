@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alyssum pyrenaicum Lapeyr., 1813 (cd_nom 81933)
+- Anodontea pyrenaica (Lapeyr.) G.Don, 1831 (cd_nom 82781)
+- Koniga pyrenaica (Lapeyr.) Nyman, 1855 (cd_nom 104698)
+- Ptilotrichum pyrenaicum (Lapeyr.) Boiss., 1839 (cd_nom 116330)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Tragopogon porrifolius subsp. eriospermus (Ten.) Greuter (cd_nom 718425)
+- Tragopogon porrifolius subsp. porrifolius auct. non L., 1753 (cd_nom 141815)
+- Tragopogon porrifolius subsp. sativus (Gaterau) Braun-Blanq., 1919 (cd_nom 141816)
+- Tragopogon sativus Gaterau, 1789 (cd_nom 127033)

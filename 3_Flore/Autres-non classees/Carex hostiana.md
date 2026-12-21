@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex fulva sensu P.Fourn. (cd_nom 619008)
+- Carex fulvescens Mack., 1910 (cd_nom 771614)
+- Carex greeniana Dewey, 1836 (cd_nom 88549)
+- Carex hornschuchiana Hoppe, 1824 (cd_nom 88577)
+- Carex hornschuchiana subsp. eckeroensis H.Lindb. & Palmgr. (cd_nom 132740)
+- Carex hostiana var. laurentiana (Fernald & Wiegand) Fernald & Wiegand (cd_nom 772592)
+- Carex speirostachya Dulac, 1867 (cd_nom 88881)

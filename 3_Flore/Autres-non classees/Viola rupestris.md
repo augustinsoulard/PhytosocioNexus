@@ -36,3 +36,26 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Viola allionii Pio, 1813 (cd_nom 129495)
+- Viola arenaria DC., 1805 (cd_nom 129501)
+- Viola arenaria subsp. rupestris (F.W.Schmidt) Nyman, 1878 (cd_nom 142280)
+- Viola canina subsp. arenaria (DC.) Schnittsp., 1840 (cd_nom 142303)
+- Viola canina subsp. arenaria Hook.f., 1870 (cd_nom 142304)
+- Viola cinerascens A.Kern., 1868 (cd_nom 129536)
+- Viola cordifolia Schur, 1877 (cd_nom 129541)
+- Viola glaberrima (Murb.) Sergent, 1961 (cd_nom 129574)
+- Viola nummularia All. (cd_nom 161593)
+- Viola nummulariifolia Vill., 1779 (cd_nom 129630)
+- Viola nummulariifolia var. minima Ging., 1824 (cd_nom 152547)
+- Viola rupestris subsp. arenaria (DC.) Rothm., 1963 (cd_nom 142375)
+- Viola rupestris subsp. rupestris F.W.Schmidt, 1791 (cd_nom 142377)
+- Viola rupestris var. arenaria (DC.) Beck, 1892 (cd_nom 152561)
+- Viola rupestris var. glaberrima Murb. (cd_nom 621037)
+- Viola rupestris var. subarenaria Beck, 1892 (cd_nom 152562)
+- Viola schleideniana Bogenh., 1850 (cd_nom 129684)
+- Viola silvestris proles rupestris (F.W.Schmidt) Rouy & Foucaud, 1896 (cd_nom 154666)
+- Viola silvestris subsp. arenaria (DC.) Wigand, 1859 (cd_nom 155079)
+- Viola silvestris subsp. arenaria Rouy & Foucaud, 1896 (cd_nom 155080)
+- Viola sylvestris subsp. arenaria (DC.) Wigand, 1859 (cd_nom 142400)

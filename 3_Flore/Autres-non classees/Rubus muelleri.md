@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rubus oigocladus proles muelleri (Lefèvre) Boulay, 1900 (cd_nom 153908)

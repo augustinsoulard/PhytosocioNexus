@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Lotus alpinus (DC.) Schleich. ex Ramond, 1825 (cd_nom 106630)
+- Lotus corniculatus subsp. brachyodon (Boiss.) Ponert, 1973 (cd_nom 137439)
+- Lotus corniculatus var. alpinus DC., 1805 (cd_nom 148417)
+- Lotus corniculatus var. brachyodon Boiss., 1856 (cd_nom 619878)

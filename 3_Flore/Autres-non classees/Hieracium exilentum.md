@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hieracium epimedium subsp. exilentum (Arv.-Touv.) Zahn, 1901 (cd_nom 135646)

@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Ruta chalepensis subsp. angustifolia (Pers.) P.Fourn., 1936 (cd_nom 140403)

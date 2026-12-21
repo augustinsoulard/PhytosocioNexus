@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Senecio x bletterii Pérard (cd_nom 122750)
+- Senecio x cacaliasteroides H.Lév., 1917 (cd_nom 122752)

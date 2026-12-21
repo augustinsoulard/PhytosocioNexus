@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Scrophularia cantabrica Sennen & Elías, 1930 (cd_nom 122004)
+- Scrophularia melissifolia Salisb., 1796 (cd_nom 122023)
+- Scrophularia scorodonia subsp. tinantii (Dumort.) Nyman, 1881 (cd_nom 140832)
+- Scrophularia scorodoniifolia Gray, 1821 (cd_nom 122047)
+- Scrophularia tinantii Dumort., 1875 (cd_nom 122055)

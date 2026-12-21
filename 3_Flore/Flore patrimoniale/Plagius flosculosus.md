@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Balsamita ageratifolia Desf., 1792 (cd_nom 85513)
+- Balsamita corymbosa Salzm., 1821 (cd_nom 85516)
+- Chrysanthemum flosculosum L., 1753 (cd_nom 91039)
+- Leucanthemum flosculosum (L.) Giraud, 1935 (cd_nom 105789)
+- Matricaria rigida Desr., 1792 (cd_nom 107474)
+- Plagius ageratifolius (Desf.) L'Hér. ex DC., 1838 (cd_nom 113789)

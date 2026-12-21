@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Senecio laciniatus Bertol., 1813 (cd_nom 122642)
+- Senecio rupestris Waldst. & Kit., 1805 (cd_nom 122708)

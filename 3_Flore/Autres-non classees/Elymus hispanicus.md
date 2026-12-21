@@ -20,3 +20,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Agropyron panormitanum sensu auct. gall. (cd_nom 159518)
+- Agropyron panormitanum subsp. hispanicum (Boiss.) K.Richt., 1890 (cd_nom 154684)
+- Agropyron panormitanum var. hispanicum Boiss., 1844 (cd_nom 154238)
+- Elymus panormitanus auct. non (Bertol.) Tzvelev (cd_nom 96007)
+- Roegneria canina subsp. hispanica (Boiss.) Kerguélen, 1993 (cd_nom 139977)

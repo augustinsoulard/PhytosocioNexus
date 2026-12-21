@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 8
+
+## Synonymes
+- Argorips alba (L.) Raf., 1838 (cd_nom 83717)
+- Salix pallida Salisb., 1796 (cd_nom 120157)

@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Calathiana nivalis (L.) Delarbre, 1800 (cd_nom 87375)
+- Chiophila nivalis (L.) Raf., 1837 (cd_nom 90883)
+- Ericala carpathica (Kit.) G.Don, 1838 (cd_nom 96713)
+- Ericala nivalis (L.) Gray, 1821 (cd_nom 96716)
+- Ericoila nivalis (L.) Borkh., 1796 (cd_nom 96730)
+- Gentiana carpathica Kit., 1814 (cd_nom 1010820)
+- Gentiana nivalis var. brevifolia Rouy, 1908 (cd_nom 147398)
+- Hippion nivale (L.) F.W.Schmidt, 1796 (cd_nom 102816)
+- Lexipyretum nivale (L.) Dulac, 1867 (cd_nom 105863)

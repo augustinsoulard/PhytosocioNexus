@@ -35,3 +35,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Distomomischus ciliatus sensu Dulac, 1867 (cd_nom 95179)
+- Festuca aetnensis (Tineo) Walp., 1849 (cd_nom 98043)
+- Festuca ambigua var. tripolitana (Pamp.) Breistr., 1940 (cd_nom 146631)
+- Festuca barbata Gaudin, 1828 (cd_nom 98093)
+- Festuca ciliata Danthoine ex DC., 1805 (cd_nom 98144)
+- Festuca ciliata var. aetnensis (Tineo) Nyman, 1855 (cd_nom 146672)
+- Festuca ciliata var. elongata Guss., 1855 (cd_nom 146673)
+- Festuca danthonii Asch. & Graebn., 1901 (cd_nom 98174)
+- Festuca myuros var. ciliata (Dumort.) Chaub., 1838 (cd_nom 146846)
+- Festuca subciliata (Link) Steud., 1854 (cd_nom 98562)
+- Vulpia aetnensis Tineo, 1846 (cd_nom 129991)
+- Vulpia ciliata subsp. aetnensis (Tineo) Nyman, 1882 (cd_nom 142458)
+- Vulpia danthonii (Asch. & Graebn.) Volkart, 1905 (cd_nom 130001)
+- Vulpia subciliata Link, 1844 (cd_nom 130043)

@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cracca corsica Godr., 1849 (cd_nom 92757)
+- Cracca disperma (DC.) Godr. & Gren., 1848 (cd_nom 92758)
+- Ervum parviflorum Bertol., 1819 (cd_nom 97113)
+- Vicia approximata Gremli ex Burnat, 1896 (cd_nom 129112)
+- Vicia corsica (Godr.) Ces., Pass. & Gibelli, 1882 (cd_nom 129145)
+- Vicia disperma proles approximata (Burnat ex Gremli) Rouy, 1899 (cd_nom 154199)
+- Vicia disperma var. approximata (Gremli) P.Fourn., 1937 (cd_nom 152443)
+- Vicia disperma var. corsica (Godr.) Rouy, 1899 (cd_nom 152444)
+- Vicia disperma var. dubia Rouy, 1899 (cd_nom 152445)
+- Vicia parviflora Loisel., 1807 (cd_nom 129268)

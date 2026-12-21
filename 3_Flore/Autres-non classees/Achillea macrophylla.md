@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Achillea latifolia Salisb., 1796 (cd_nom 79902)
+- Chamaemelum macrophyllum (L.) E.H.L.Krause, 1905 (cd_nom 90466)
+- Ptarmica macrophylla (L.) DC., 1838 (cd_nom 116258)
+- Santolina macrophylla (L.) Baill., 1882 (cd_nom 120792)

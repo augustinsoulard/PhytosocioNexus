@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Menyanthes americana Sweet, 1826 (cd_nom 772206)
+- Menyanthes palustris Gray, 1821 (cd_nom 108343)
+- Menyanthes trifoliata subsp. verna Gervais & M.Parent, 2003 (cd_nom 773754)
+- Menyanthes trifoliata var. minor Michx. ex Fernald, 1929 (cd_nom 772773)
+- Menyanthes trifoliata var. minor Michx. ex Pers., 1805 (cd_nom 1016008)
+- Menyanthes trifoliata var. paradoxa Fr., 1828 (cd_nom 108344)
+- Menyanthes trifolium Neck., 1768 (cd_nom 108346)
+- Menyanthes verna Raf., 1830 (cd_nom 108347)

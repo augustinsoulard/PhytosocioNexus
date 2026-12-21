@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carlina corymbosa subsp. corymbosa L., 1753 (cd_nom 132845)
+- Carlina corymbosa var. corymbosa L., 1753 (cd_nom 145250)
+- Carlina racemosa Gouan, 1773 (cd_nom 89169)
+- Carlina radiata Viv., 1824 (cd_nom 89170)
+- Mitina corymbosa (L.) Cass., 1827 (cd_nom 108650)

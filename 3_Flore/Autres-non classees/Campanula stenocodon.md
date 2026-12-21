@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Campanula linifolia auct. non Scop., 1769, sensu P.Fourn., 1939 (cd_nom 87667)
+- Campanula pusilla var. stenocodon (Boiss. & Reut.) Rouy, 1908 (cd_nom 145031)
+- Campanula rotundifolia subsp. stenocodon (Boiss. & Reut.) Nyman, 1879 (cd_nom 132518)

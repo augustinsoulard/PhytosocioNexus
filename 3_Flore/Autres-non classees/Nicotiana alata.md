@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Nicotiana affinis T.Moore, 1881 (cd_nom 109602)

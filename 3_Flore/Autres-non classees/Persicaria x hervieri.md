@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polygonum x hervieri Beck, 1906 (cd_nom 114906)
+- Polygonum x langeanum Rouy, 1910 (cd_nom 114910)

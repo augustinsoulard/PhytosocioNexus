@@ -44,17 +44,17 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M ***J*** ***J*** **A** **S** **O** ***N*** D
 
-**Impacts écologiques** : **D'après la bibliographie : **Cette espèce est principalement lié aux milieux perturbés. La formation de populations étendues et relativement denses entraîne localement un appauvrissement de la diversité en espèces, en réduisant leur habitat disponible. C’est au niveau des zones humides et des pelouses sablonneuses pionnières, milieux comprenant un patrimoine floristique souvent très riche, que le *Phytolacca americana* peut avoir le plus d’impact sur la flore sauvage et les végétations les plus fragiles.
-**Impacts sanitaires** : **Local : **En région PACA : aucun cas d'incident mortel n'est actuellement connu en région.
+**Impacts écologiques** : **D'après la bibliographie:** Cette espèce est principalement lié aux milieux perturbés. La formation de populations étendues et relativement denses entraîne localement un appauvrissement de la diversité en espèces, en réduisant leur habitat disponible. C’est au niveau des zones humides et des pelouses sablonneuses pionnières, milieux comprenant un patrimoine floristique souvent très riche, que le *Phytolacca americana* peut avoir le plus d’impact sur la flore sauvage et les végétations les plus fragiles.
+**Impacts sanitaires** : **Local:** En région PACA : aucun cas d'incident mortel n'est actuellement connu en région.
 
-**D'après la bibliographie : **Toutes les parties de la plante (notamment les baies) contiennent une toxine, la saponine, qui en cas d’ingestion peut provoquer de sérieux troubles : maux de tête, étourdissements, troubles gastro-intestinaux, tachycardie, troubles de la vision, vomissements, salivation, soif, etc. Dans le cas d'une consommation de racine, les premiers symptômes sont des brûlures au niveau de la bouche et de la gorge.
+**D'après la bibliographie:** Toutes les parties de la plante (notamment les baies) contiennent une toxine, la saponine, qui en cas d’ingestion peut provoquer de sérieux troubles : maux de tête, étourdissements, troubles gastro-intestinaux, tachycardie, troubles de la vision, vomissements, salivation, soif, etc. Dans le cas d'une consommation de racine, les premiers symptômes sont des brûlures au niveau de la bouche et de la gorge.
 
 Il s'agit d'accidents dus en général à une mauvais connaissance des propriétés médicinales et alimentaires de la plante (Vuillemenot, 2022).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Chez l'animal, des cas de mortalité par ingestion sont signalés chez le porc, la vache et le cheval, ainsi que d'autres mammifères et des mollusques.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Chez l'animal, des cas de mortalité par ingestion sont signalés chez le porc, la vache et le cheval, ainsi que d'autres mammifères et des mollusques.
 
 L'espèce est problématique dans les cultures de maïs, de par sa souche profonde.
 La colonisation des coupes et des lisières forestières par *Phytolacca americana* entraîne à terme un retard de colonisation des ligneux et peut occasionner une gêne pour les activités sylvicoles.
-**Aspects positifs** : **D'après la bibliographie : **Le raisin d'Amérique est une plante horticole commercialisée pour l'ornementation. Les jeunes feuilles sont comestibles cuites. Les fruits sont toxiques pour l'homme, mais sont consommés par les oiseaux frugivores.
+**Aspects positifs** : **D'après la bibliographie:** Le raisin d'Amérique est une plante horticole commercialisée pour l'ornementation. Les jeunes feuilles sont comestibles cuites. Les fruits sont toxiques pour l'homme, mais sont consommés par les oiseaux frugivores.
 
 La littérature scientifique montre l'intérêt phytopharmaceutique de cette espèce : elle contient une protéine anti-virale (PAP) qui a démontré son efficacité pour lutter, entre autres, contre le virus responsable du SIDA. Cette protéine ayant visiblement un large spectre d'efficacité est aussi utilisée pour produire des plantes transgéniques (tabac, pomme de terre) insensibles à différentes maladies d'origine virale.
 
@@ -99,9 +99,9 @@ Pour les zones massivement colonisées, il peut être envisagé de recourir au *
 - **Val'hor, 2020**. *Phytolacca americana *[en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Weber E., 2003**. Invasive plant species of the world – a reference guide to environmental weeds. CABI Publishing. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021**. **Phytolacca americana [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Phytolacca americana* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, EK, MH, CC, CS
-**Révision** : 2021 *
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=113418)
 
@@ -123,3 +123,8 @@ Pour les zones massivement colonisées, il peut être envisagé de recourir au *
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Phytolacca decandra L., 1762 (cd_nom 113419)
+- Phytolacca vulgaris Bubani, 1901 (cd_nom 113423)
+- Phytolacca vulgaris Crantz, 1766 (cd_nom 113424)

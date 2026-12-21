@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Androsace lactiflora sensu H.J.Coste, 1903 (cd_nom 82510)
+- Androsace septentrionalis auct. non L., 1753, sensu Chaix (cd_nom 82536)
+- Androsace septentrionalis subsp. chaixii (Gren.) Bonnier & Layens, 1894 (cd_nom 131380)
+- Primula chaixii (Gren.) Derganc, 1904 (cd_nom 115848)

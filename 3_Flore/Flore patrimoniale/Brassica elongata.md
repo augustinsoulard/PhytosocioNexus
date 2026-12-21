@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 2
+
+## Synonymes
+- Brassica nova Winterl, 1788 (cd_nom 86401)
+- Brassicastrum elongatum (Ehrh.) Link, 1831 (cd_nom 86463)
+- Crucifera elongata (Ehrh.) E.H.L.Krause, 1902 (cd_nom 93354)
+- Eruca elongata (Ehrh.) Baumg., 1816 (cd_nom 97017)
+- Guenthera elongata (Ehrh.) Andrz. ex Besser, 1821 (cd_nom 100592)

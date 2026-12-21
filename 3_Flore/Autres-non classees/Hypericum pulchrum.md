@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Adenosepalum pulchrum (L.) Fourr., 1868 (cd_nom 80179)
+- Hypericopsis pulchra (L.) Opiz, 1853 (cd_nom 103240)
+- Hypericum pulchrum var. pallidum Rouy & Foucaud, 1896 (cd_nom 147810)

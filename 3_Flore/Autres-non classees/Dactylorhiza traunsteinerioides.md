@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Dactylorchis traunsteinerioides (Pugsley) Verm., 1949 (cd_nom 94241)
+- Dactylorhiza majalis subsp. traunsteinerioides (Pugsley) R.M.Bateman & Denholm, 1983 (cd_nom 133700)
+- Orchis majalis subsp. traunsteinerioides Pugsley, 1936 (cd_nom 138386)
+- Orchis traunsteinerioides (Pugsley) Pugsley, 1940 (cd_nom 619238)

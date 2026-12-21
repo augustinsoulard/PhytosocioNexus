@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Senecio alpestris Gaudin, 1829 (cd_nom 122542)

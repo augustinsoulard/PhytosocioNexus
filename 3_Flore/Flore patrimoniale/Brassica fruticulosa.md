@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Erucastrum fruticulosa (Cirillo) Calest., 1908 (cd_nom 97063)

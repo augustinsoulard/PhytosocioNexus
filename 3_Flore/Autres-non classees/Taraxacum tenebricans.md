@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Taraxacum officinale subsp. tenebricans Dahlst., 1905 (cd_nom 141535)

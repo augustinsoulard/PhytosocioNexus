@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Madia capitata Nutt., 1841 (cd_nom 107134)
+- Madia viscosa Cav., 1794 (cd_nom 989368)

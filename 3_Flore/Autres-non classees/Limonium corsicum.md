@@ -34,3 +34,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium greuteri Erben, 2006 (cd_nom 717293)

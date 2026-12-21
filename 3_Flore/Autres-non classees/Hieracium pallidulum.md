@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium arvernense Lamotte, 1881 (cd_nom 101654)
+- Hieracium glaucinum subsp. oegocladum (Jord. ex Boreau) Soó, 1968 (cd_nom 135732)
+- Hieracium glaucinum subsp. pallidulum Zahn (cd_nom 612490)
+- Hieracium murorum subsp. oegocladum (Jord. ex Boreau) Sudre, 1902 (cd_nom 135985)
+- Hieracium oegocladum Jord. ex Boreau, 1857 (cd_nom 102283)
+- Hieracium praecox subsp. pallidulum (Jord. ex Boreau) Zahn, 1921 (cd_nom 136211)
+- Hieracium sudrei Charb., 1920 (cd_nom 102622)

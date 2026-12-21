@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Callitriche acroptera (Clavaud) Rouy, 1910 (cd_nom 618956)
+- Callitriche stagnalis f. acroptera Clavaud, 1890 (cd_nom 618955)

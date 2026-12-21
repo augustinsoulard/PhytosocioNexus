@@ -30,3 +30,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Senecio motelayi (Rouy) A.W.Hill, 1926 (cd_nom 122667)
+- Senecio semperflorens Stokes, 1812 (cd_nom 122717)
+- Senecio vulgaris proles motelayi Rouy, 1903 (cd_nom 153987)

@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bulbocodium autumnale Lapeyr., 1813, non L., 1754 (cd_nom 86934)
+- Bulbocodium pyrenaicum (Pourr.) Samp., 1913 (cd_nom 86941)
+- Colchicum pyrenaicum Pourr., 1788 (cd_nom 92161)
+- Eudesmis fascicularis Raf., 1837 (cd_nom 97422)
+- Geophila pyrenaica (Pourr.) Bergeret, 1803 (cd_nom 99997)
+- Merendera bulbocodium Ramond, 1801 (cd_nom 108373)
+- Merendera gredensis Caball., 1945 (cd_nom 108375)
+- Merendera montana (L.) Lange, 1861 (cd_nom 108376)
+- Merendera pyrenaica (Pourr.) P.Fourn., 1935 (cd_nom 108377)

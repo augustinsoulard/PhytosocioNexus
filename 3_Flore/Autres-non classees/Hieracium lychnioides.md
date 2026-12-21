@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium melandryifolium Arv.-Touv., 1873 (cd_nom 102204)
+- Hieracium melandryifolium Arv.-Touv., 1888 (cd_nom 619709)
+- Hieracium thapsifolium subsp. melandryifolium (Arv.-Touv.) Nägeli & Peter, 1889 (cd_nom 612102)
+- Hieracium verbascifolium subsp. melandryifolium (Arv.-Touv.) Zahn, 1921 (cd_nom 136485)

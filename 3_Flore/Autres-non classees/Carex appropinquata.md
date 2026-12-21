@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex paradoxa Willd., 1794 (cd_nom 88755)
+- Caricina paradoxa St.-Lag., 1889 (cd_nom 89135)
+- Vignea appropinquata (Schumach.) Soják, 1980 (cd_nom 129362)
+- Vignea paradoxa Rchb., 1830 (cd_nom 129398)

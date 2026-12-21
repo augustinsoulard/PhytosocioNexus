@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium glaucum subsp. subglaucum (Burnat & Gremli) Zahn, 1916 (cd_nom 135751)
+- Hieracium glaucum var. subglaucum Burnat & Gremli, 1883 (cd_nom 102591)

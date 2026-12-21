@@ -27,3 +27,11 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Diasperus tenellus (Roxb.) Kuntze, 1891 (cd_nom 633096)
+- Phyllanthus corcovadensis Müll.Arg., 1878 (cd_nom 635689)
+- Phyllanthus minor Fawc., 1919 (cd_nom 635699)
+- Phyllanthus nummulariaefolius auct. non Poir., 1804, sensu Croizat, 1942 (cd_nom 637857)
+- Phyllanthus nummulariifolius auct. non Poir., 1804, sensu Croizat, 1942 (cd_nom 977446)
+- Phyllanthus tenellus Roxb., 1832 (cd_nom 113295)

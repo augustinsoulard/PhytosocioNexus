@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 3
+
+## Synonymes
+- Illecebrum kapela Hacq., 1782 (cd_nom 103525)
+- Illecebrum lugdunense Vill., 1801 (cd_nom 103526)
+- Paronychia capitata auct. non (L.) Lam., 1779 (cd_nom 112430)
+- Paronychia imbricata Rchb., 1832 (cd_nom 112444)

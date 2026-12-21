@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Holosepalum dubium (Leers) Fourr., 1868 (cd_nom 102913)
+- Hypericum dubium Leers, 1775 (cd_nom 103270)
+- Hypericum maculatum subsp. erosum (Schinz) Schinz & R.Keller, 1909 (cd_nom 136748)
+- Hypericum maculatum subsp. styriacum A.Fröhl., 1915 (cd_nom 136753)
+- Hypericum obtusum Moench, 1794 (cd_nom 103310)
+- Hypericum quadrangulum subsp. dubium (Leers) Hook.f., 1870 (cd_nom 136765)
+- Hypericum quadrangulum subsp. erosum (Schinz) Schinz, 1905 (cd_nom 1014142)
+- Hypericum quadrangulum subsp. obtusiusculum Tourlet, 1903 (cd_nom 136768)
+- Hypericum quadrangulum var. dubium (Leers) Choisy, 1824 (cd_nom 1014137)
+- Hypericum quadrangulum var. erosum Schinz, 1902 (cd_nom 103273)

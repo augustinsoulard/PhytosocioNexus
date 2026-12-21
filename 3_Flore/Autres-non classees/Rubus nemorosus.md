@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus balfourianus Bloxam. ex Bab., 1847 (cd_nom 811097)
+- Rubus psammophilus Ripart ex Genev., 1880 (cd_nom 811056)
+- Rubus variabilis Ruthe, 1834 (cd_nom 929604)

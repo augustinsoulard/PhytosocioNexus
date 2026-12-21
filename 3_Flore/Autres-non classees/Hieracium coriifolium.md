@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium bifidum subsp. coriifolium (Arv.-Touv.) Zahn, 1916 (cd_nom 135443)
+- Hieracium caesioides subsp. pallidinaevum Zahn, 1916 (cd_nom 135499)

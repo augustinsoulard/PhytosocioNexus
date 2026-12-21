@@ -51,3 +51,14 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Ampelopsis hederacea var. dumetorum Focke, 1875 (cd_nom 620103)
+- Ampelopsis inserta A.Kern., 1863 (cd_nom 82178)
+- Ampelopsis quinquefolia var. vitacea Knerr, 1893 (cd_nom 620104)
+- Cissus quinquefolia Sol. ex Sims, 1823 (cd_nom 91618)
+- Parthenocissus dumetorum (Focke) Rehder, 1905 (cd_nom 112461)
+- Parthenocissus inserens Hayek (cd_nom 112462)
+- Parthenocissus quinquefolia auct. non (L.) Planch., 1887 (cd_nom 112466)
+- Parthenocissus vitacea (Knerr) Hitchc., 1894 (cd_nom 112469)
+- Vitis inserta A.Kern., 1887 (cd_nom 129950)

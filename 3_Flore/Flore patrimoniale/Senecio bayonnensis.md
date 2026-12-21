@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Senecio fuchsii subsp. bayonnensis (Boiss.) Rouy, 1903 (cd_nom 140951)
+- Senecio galloecicus Gand., 1861 (cd_nom 122613)
+- Senecio nemorensis subsp. bayonnensis (Boiss.) Nyman, 1879 (cd_nom 140976)
+- Senecio nemorensis var. bayonnensis (Boiss.) R.Vilm. (cd_nom 151513)

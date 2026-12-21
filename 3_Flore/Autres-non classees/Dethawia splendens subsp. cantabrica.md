@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Dethawia tenuifolia subsp. cantabrica A.Bolòs, 1953 (cd_nom 133807)

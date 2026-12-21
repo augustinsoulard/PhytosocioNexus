@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à Holoschoenus et Cirsium monspessulanum Braun-Blanq. 1931, Molinia caeruleae - Holoschoenetum vulgaris Molin. & Nègre 1947 ; Holoschoenetum vulgaris Braun-Blanq. in Braun-Blanq. et al. 1952.
 
 **Description :** Végétation prairiale haute, dense, de superficie très variable, souvent en bande linéaire, parfois ponctuelle, dominée par Scirpoides holoschoenus subsp. holoschoenus, Molinia caerulea et Cirsium monspessulanum.
 
@@ -25,3 +24,7 @@ Une confusion a longtemps régné du fait de l'utilisation du terme « Holoschoe
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Cirsio%20monspessulani-Holoschoenetum%20vulgaris.png)
+
+## Synonymes
+- Ass. à Holoschoenus et Cirsium monspessulanum Braun-Blanq. 1931, Molinia caeruleae - Holoschoenetum vulgaris Molin. & Nègre 1947
+- Holoschoenetum vulgaris Braun-Blanq. in Braun-Blanq. et al. 1952

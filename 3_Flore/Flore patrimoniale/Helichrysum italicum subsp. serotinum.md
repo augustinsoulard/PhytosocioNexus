@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Gnaphalium rosmarinifolium Salzm., 1821 (cd_nom 100501)
+- Helichrysum angustifolium proles serotinum (Boiss.) Rouy, 1903 (cd_nom 153285)
+- Helichrysum angustifolium subsp. serotinum (Boiss.) Sudre, 1907 (cd_nom 135251)
+- Helichrysum hispanicum Jord. & Fourr., 1868 (cd_nom 101079)
+- Helichrysum leptophyllum Jord. & Fourr., 1868 (cd_nom 101082)
+- Helichrysum libanotis Jord. & Fourr., 1868 (cd_nom 101083)
+- Helichrysum picardii Boiss. & Reut., 1859 (cd_nom 101095)
+- Helichrysum serotinum Boiss., 1840 (cd_nom 101099)

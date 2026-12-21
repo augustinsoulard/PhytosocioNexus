@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Hibiscus africanus Mill., 1768 (cd_nom 101533)
+- Hibiscus hispidus Mill., 1768 (cd_nom 101537)
+- Hibiscus ternatus Cav., 1787 (cd_nom 101545)
+- Hibiscus vesicarius Cav., 1787 (cd_nom 101547)
+- Ketmia trionum (L.) Scop., 1771 (cd_nom 104498)
+- Trionum annuum Medik., 1787 (cd_nom 127604)
+- Trionum cordifolium Moench, 1802 (cd_nom 127605)

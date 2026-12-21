@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Erica decipiens St.-Amans, 1821 (cd_nom 96672)
+- Erica didyma Stokes, 1787 (cd_nom 96673)
+- Erica vaga Salisb., 1796 (cd_nom 96697)
+- Ericodes vagans (L.) Kuntze, 1891 (cd_nom 1008701)
+- Gypsocallis vagans (L.) Gray, 1821 (cd_nom 100668)

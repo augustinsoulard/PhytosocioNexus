@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Cerasus serrulata (Lindl.) G.Don, 1830 (cd_nom 1019562)

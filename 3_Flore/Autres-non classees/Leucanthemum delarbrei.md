@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Leucanthemum montanum subsp. delarbrei (Timb.-Lagr.) Nyman, 1889 (cd_nom 137250)
+- Leucanthemum vulgare var. laciniosum (Arv.-Touv.) Rouy, 1903 (cd_nom 148179)

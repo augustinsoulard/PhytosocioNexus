@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Astrocarpa minor Lange, 1865 (cd_nom 84946)
+- Sesamoides pygmaea subsp. minor (Lange) Heywood, 1964 (cd_nom 141031)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Eleocharis palustris subsp. mamillata (H.Lindb.) Beauverd, 1921 (cd_nom 134056)
+- Scirpus mamillatus (H.Lindb.) H.Lindb., 1902 (cd_nom 121745)
+- Scirpus palustris subsp. mamillatus (H.Lindb.) Beauverd (cd_nom 140772)
+- Scirpus palustris var. mamillatus (H.Lindb.) P.Fourn., 1935 (cd_nom 151310)

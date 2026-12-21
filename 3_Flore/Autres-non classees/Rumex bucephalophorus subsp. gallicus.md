@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rumex bucephalophorus sensu Rech.f., 1964 (cd_nom 140352)
+- Rumex bucephalophorus f. stenocarpus Beck, 1904 (cd_nom 153927)
+- Rumex bucephalophorus subsp. aegaeus Rech.f., 1939 (cd_nom 160317)
+- Rumex bucephalophorus var. gallicus Steinh., 1838 (cd_nom 151014)
+- Rumex bucephalophorus var. massiliensis Steinh., 1838 (cd_nom 151017)
+- Rumex bucephalophorus var. stenocarpus (Beck) Press, 1988 (cd_nom 151018)
+- Rumex membranaceus Poir., 1789 (cd_nom 119538)

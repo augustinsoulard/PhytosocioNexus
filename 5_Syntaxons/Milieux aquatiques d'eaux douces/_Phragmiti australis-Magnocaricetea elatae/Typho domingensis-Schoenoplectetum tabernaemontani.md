@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Typhetum domingensis Brullo et al. 1994
 
 **Description :** Végétation herbacée vivace dense mais peu diversifiée, dominée par [[Typha domingensis]], [[Schoenoplectus tabernaemontani]] ou [[Schoenoplectus pungens]].
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Embouchure du Rhône.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Typho%20domingensis-Schoenoplectetum%20tabernaemontani.png)
+
+## Synonymes
+- Typhetum domingensis Brullo et al. 1994

@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Caucalis heterophylla (Guss.) Arcang., 1882 (cd_nom 89396)
+- Caucalis infesta subsp. heterophylla Bonnier & Layens, 1894 (cd_nom 132862)
+- Caucalis infesta subsp. heterophylla (Guss.) Ball, 1878 (cd_nom 132863)
+- Torilis arvensis subsp. heterophylla (Guss.) Breistr., 1975 (cd_nom 141796)
+- Torilis arvensis var. heterophylla Jury, 1978 (cd_nom 152147)
+- Torilis arvensis var. heterophylla (Guss.) Burnat, 1906 (cd_nom 152148)
+- Torilis heterophylla Guss., 1827 (cd_nom 126855)
+- Torilis infesta subsp. heterophylla (Guss.) Bonnier & Layens, 1894 (cd_nom 141801)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Androsace adfinis subsp. adfinis Biroli, 1820 (cd_nom 131360)
+- Androsace carnea subsp. adfinis (Biroli) Rouy, 1908 (cd_nom 131364)
+- Androsace reverchonii Jord. & Fourr., 1868 (cd_nom 82532)

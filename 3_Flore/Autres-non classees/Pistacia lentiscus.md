@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lentiscus vulgaris Fourr., 1868 (cd_nom 105475)
+- Pistacia gummifera Salisb., 1796 (cd_nom 113743)
+- Pistacia lentisca St.-Lag., 1880 (cd_nom 1023673)
+- Terebinthus lentiscus (L.) Moench, 1794 (cd_nom 125905)

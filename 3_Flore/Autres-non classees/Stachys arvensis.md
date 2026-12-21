@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Cardiaca arvensis (L.) Lam., 1779 (cd_nom 88040)
+- Glechoma arvensis L., 1753 (cd_nom 100305)
+- Glechoma marrubiastrum Vill., 1787 (cd_nom 100317)
+- Stachys myriotricha Gand., 1883 (cd_nom 124790)
+- Stachys noeana Gand., 1883 (cd_nom 124794)
+- Trixago arvensis (L.) Hoffmanns. & Link, 1809 (cd_nom 127854)
+- Trixago colorata C.Presl, 1826 (cd_nom 127857)
+- Trixago cordifolia Moench, 1794 (cd_nom 127858)
+- Trixella arvensis (L.) Fourr., 1869 (cd_nom 127863)

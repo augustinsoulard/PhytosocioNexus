@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Carex oederi subsp. nevadensis (Boiss. & Reut.) Nyman, 1882 (cd_nom 132770)
+- Carex viridula subsp. nevadensis (Boiss. & Reut.) B.Schmid, 1983 (cd_nom 132827)

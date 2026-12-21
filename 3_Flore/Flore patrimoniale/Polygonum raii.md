@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Polygonum littorale subsp. latifolium Gren. & Godr., 1856 (cd_nom 620297)
+- Polygonum norvegicum (Sam.) Lid, 1944 (cd_nom 114797)
+- Polygonum oxyspermum subsp. raii (Bab.) D.A.Webb & Chater, 1963 (cd_nom 139134)
+- Polygonum raii subsp. norvegicum Sam. (cd_nom 139143)
+- Polygonum raii subsp. raii Bab. (cd_nom 773744)

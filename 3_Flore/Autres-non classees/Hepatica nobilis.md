@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anemone hepatica L., 1753 (cd_nom 82620)
+- Anemone hepatica var. hispanica Willk., 1880 (cd_nom 618761)
+- Anemone hepatica var. minor Rouy & Foucaud, 1893 (cd_nom 143533)
+- Anemone praecox Salisb., 1796 (cd_nom 82649)
+- Anemone triloba Stokes, 1812 (cd_nom 82667)
+- Hepatica anemonoides Vest, 1805 (cd_nom 101252)
+- Hepatica triloba Chaix, 1785 (cd_nom 101255)
+- Hepatica triloba var. picta Beck, 1890 (cd_nom 147640)

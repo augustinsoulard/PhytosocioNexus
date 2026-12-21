@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Cervispina infectoria (L.) Fourr., 1868 (cd_nom 90281)
+- Cervispina villarsii (Jord.) Fourr., 1868 (cd_nom 90283)
+- Rhamnus infectoria L., 1767 (cd_nom 117536)
+- Rhamnus longifolia Mill., 1768 (cd_nom 117538)
+- Rhamnus minor Mill., 1768 (cd_nom 117540)
+- Rhamnus saxatilis proles infectoria (L.) Rouy, 1897 (cd_nom 153871)
+- Rhamnus saxatilis proles villarsii (Jord.) Rouy, 1897 (cd_nom 153872)
+- Rhamnus saxatilis subsp. infectoria (L.) P.Fourn., 1937 (cd_nom 139881)
+- Rhamnus saxatilis subsp. villarsii (Jord.) P.Fourn., 1937 (cd_nom 139883)
+- Rhamnus tinctoria auct. non Waldst. & Kit., 1812, sensu Mutel, 1834 (cd_nom 117554)
+- Rhamnus villarsii Jord., 1849 (cd_nom 117558)

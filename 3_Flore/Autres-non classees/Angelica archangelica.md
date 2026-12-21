@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Angelica officinalis Moench, 1794 (cd_nom 82723)
+- Angelica procera Salisb., 1796 (cd_nom 82731)
+- Angelica sativa Gaterau, 1789 (cd_nom 82736)
+- Archangelica alpina Simonk. (cd_nom 83490)
+- Archangelica decurrens Ledeb., 1829 (cd_nom 83491)
+- Archangelica officinalis Hoffm., 1814 (cd_nom 83492)
+- Archangelica slavica Reuss, 1853 (cd_nom 83494)
+- Selinum archangelica (L.) Link, 1821 (cd_nom 122320)

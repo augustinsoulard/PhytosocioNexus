@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphrasia boraei (Rouy) Prain, 1913 (cd_nom 97730)
+- Euphrasia jaubertiana Boreau, 1836 (cd_nom 97761)
+- Euphrasia jaubertiana proles boraei Rouy, 1909 (cd_nom 153155)
+- Odontites chrysanthus Boreau, 1849 (cd_nom 109827)
+- Odontites jaubertianus subsp. chrysanthus (Boreau) P.Fourn., 1937 (cd_nom 138121)
+- Odontites jaubertianus subsp. jaubertianus (Boreau) D.Dietr., 1842 (cd_nom 138122)

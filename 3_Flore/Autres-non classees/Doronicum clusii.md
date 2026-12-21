@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Arnica clusii All., 1785 (cd_nom 161853)
+- Arnica doronicum Jacq., 1773 (cd_nom 83871)
+- Arnica hirsuta St.-Lag., 1889 (cd_nom 83873)
+- Arnica stiriaca Vill., 1779 (cd_nom 83878)
+- Aronicum clusii (All.) W.D.J.Koch, 1846 (cd_nom 83899)
+- Aronicum doronicum Godr., 1850 (cd_nom 83901)
+- Aronicum doronicum (Jacq.) Rchb., 1831 (cd_nom 521675)
+- Doronicum hirsutum Lam., 1786 (cd_nom 95228)
+- Doronicum stiriacum (Vill.) Dalla Torre, 1899 (cd_nom 95247)
+- Grammarthron biligulatum Cass., 1821 (cd_nom 100562)

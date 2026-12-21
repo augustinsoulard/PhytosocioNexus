@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium intybaceum Wulfen ex Jacq., 1778 (cd_nom 161950)
+- Schlagintweitia intybacea (Wulfen ex Jacq.) Griseb., 1853 (cd_nom 121533)

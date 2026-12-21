@@ -42,3 +42,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurium quadrifolium subsp. parviflorum (Willk.) Pedrol, 1986 (cd_nom 1011334)
+- Centaurium vulgare subsp. linariifolium sensu P.Fourn., 1938 (cd_nom 154774)
+- Erythraea gypsicola var. parviflora Willk., 1870 (cd_nom 1011335)
+- Erythraea linariifolia auct. non (Lam.) Pers., 1805 (cd_nom 619054)
+- Erythraea tenuifolia auct. non M.Martens & Galeotti, 1844 (cd_nom 97317)

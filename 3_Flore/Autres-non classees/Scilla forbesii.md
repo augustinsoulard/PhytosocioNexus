@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Chionodoxa forbesii Baker, 1870 (cd_nom 90879)
+- Chionodoxa luciliae auct. non Boiss., 1844 (cd_nom 90880)

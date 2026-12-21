@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cardiaca marrubiastrum (L.) Medik., 1783 (cd_nom 88041)
+- Cardiaca marrubiastrum (L.) Schreb., 1771 (cd_nom 946309)
+- Chaiturus leonuroides Willd., 1787 (cd_nom 90394)
+- Leonurus marrubiastrum L., 1753 (cd_nom 105552)
+- Leonurus marrubifolius St.-Lag., 1880 (cd_nom 105553)
+- Leonurus parviflorus Salisb., 1796 (cd_nom 105555)

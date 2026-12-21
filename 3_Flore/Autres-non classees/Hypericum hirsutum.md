@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Adenosepalum hirsutum (L.) Fourr., 1868 (cd_nom 80176)
+- Hypericopsis hirsuta (L.) Opiz, 1852 (cd_nom 103238)
+- Hypericum hirsutum var. congestum Boreau, 1857 (cd_nom 147796)
+- Hypericum villosum Crantz, 1763 (cd_nom 103335)

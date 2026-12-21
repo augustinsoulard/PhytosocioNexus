@@ -52,3 +52,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Acosta diffusa (Lam.) Soják, 1972 (cd_nom 80094)
+- Acrolophus diffusus (Lam.) Á.Löve & D.Löve, 1961 (cd_nom 80107)
+- Centaurea calolepis Boiss., 1846 (cd_nom 89543)
+- Centaurea comperiana Steven, 1856 (cd_nom 89560)
+- Centaurea cycladum Heldr., 1902 (cd_nom 89575)
+- Centaurea microcalathina Tarassov, 1970 (cd_nom 89643)
+- Centaurea parviflora Sm., 1840 (cd_nom 89662)

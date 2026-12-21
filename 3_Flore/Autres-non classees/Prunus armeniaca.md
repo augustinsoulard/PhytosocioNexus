@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amygdalus armeniaca (L.) Dumort., 1827 (cd_nom 82201)
+- Armeniaca bericoccia Delarbre, 1800 (cd_nom 83799)
+- Armeniaca epirotica G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 83801)
+- Armeniaca vulgaris Lam., 1783 (cd_nom 83802)
+- Prunus amarella Rchb., 1832 (cd_nom 116031)
+- Prunus armeniaca subsp. vulgaris Dippel, 1893 (cd_nom 139417)
+- Prunus tiliifolia Salisb., 1796 (cd_nom 116149)

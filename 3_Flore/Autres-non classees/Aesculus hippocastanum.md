@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aesculus procera Salisb., 1796 (cd_nom 80336)
+- Aesculus septenata Stokes, 1812 (cd_nom 80337)
+- Hippocastanum aesculus Cav., 1802 (cd_nom 102824)
+- Hippocastanum vulgare Gaertn., 1790 (cd_nom 102825)
+- Pavia hippocastanum (L.) Kuntze, 1891 (cd_nom 112561)

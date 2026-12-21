@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Centaurea grinensis Reut., 1857 (cd_nom 621128)
+- Centaurea scabiosa subsp. tenuifolia (Gaudin) Arcang., 1882 (cd_nom 133005)
+- Centaurea scabiosa var. tenuifolia Gaudin, 1829 (cd_nom 145360)

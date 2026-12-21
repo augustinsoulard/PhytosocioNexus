@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cytisanthus numidicus (Spach) P.Fourn., 1936 (cd_nom 94084)
+- Genista numidica subsp. numidica Spach, 1844 (cd_nom 134980)

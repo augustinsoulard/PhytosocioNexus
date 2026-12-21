@@ -51,3 +51,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Anthemis debilis Fed., 1961 (cd_nom 82837)
+- Anthemis tinctoria L., 1753 (cd_nom 82884)
+- Anthemis tinctoria subsp. australis R.Fern., 1975 (cd_nom 131437)
+- Anthemis tinctoria subsp. tinctoria L., 1753 (cd_nom 131439)
+- Anthemis tinctoria var. australis (R.Fern.) Govaerts, 1995 (cd_nom 143568)
+- Chamaemelum tinctorium (L.) All., 1785 (cd_nom 90478)
+- Cota tinctoria subsp. australis (R.Fern.) Oberpr. & Greuter, 2003 (cd_nom 612448)
+- Cota tinctoria subsp. tinctoria (L.) J.Gay ex Guss., 1844 (cd_nom 612449)
+- Cota tinctoria var. discoidea (All.) Özbek & Vural, 2012 (cd_nom 621689)
+- Matricaria tinctoria (L.) Baill., 1882 (cd_nom 107482)

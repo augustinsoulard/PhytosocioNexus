@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Stachys barbata Lapeyr., 1813 (cd_nom 124747)
+- Stachys barbigera Viv., 1830 (cd_nom 124748)
+- Stachys heraclea var. barbigera (Viv.) Nyman, 1881 (cd_nom 1036862)
+- Stachys valentina Lag., 1805 (cd_nom 124820)

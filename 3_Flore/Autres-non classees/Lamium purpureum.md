@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lamiopsis purpurea (L.) Opiz, 1852 (cd_nom 104852)
+- Lamium durandoi Pomel, 1874 (cd_nom 104869)
+- Lamium foetidum Gilib., 1792 (cd_nom 104873)
+- Lamium foetidum Garsault, 1764 (cd_nom 104874)
+- Lamium molle Aiton, 1789 (cd_nom 1036626)
+- Lamium nudum Moench, 1794 (cd_nom 104895)
+- Lamium nudum Crantz, 1769 (cd_nom 1036625)
+- Lamium ocymifolium Sm., 1811 (cd_nom 104897)
+- Lamium purpureum var. purpureum L., 1753 (cd_nom 772787)

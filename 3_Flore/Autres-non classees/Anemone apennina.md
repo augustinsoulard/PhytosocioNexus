@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Anemonanthea apennina (L.) Gray, 1822 (cd_nom 82588)
+- Anemone caerulea Lam., 1779 (cd_nom 82604)
+- Anemonoides apennina (L.) Holub, 1973 (cd_nom 82685)

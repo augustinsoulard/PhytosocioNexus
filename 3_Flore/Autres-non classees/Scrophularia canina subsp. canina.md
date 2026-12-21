@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Scrophularia atropurpurea Moretti, 1818 (cd_nom 121998)
+- Scrophularia canina var. canina L., 1753 (cd_nom 151350)
+- Scrophularia littoralis Sennen, 1930 (cd_nom 122018)
+- Scrophularia multifida Lam., 1779 (cd_nom 122026)
+- Scrophularia pinnata Mill., 1768 (cd_nom 122033)
+- Scrophularia pyramidalis Wydler, 1828 (cd_nom 122037)
+- Scrophularia tarraconensis Sennen, 1924 (cd_nom 122053)
+- Scrophularia tenuis Hausskn., 1897 (cd_nom 122054)
+- Scrophularia tenuisecta Jord. (cd_nom 620650)
+- Tomiophyllum tenuisectum (Jord.) Fourr., 1869 (cd_nom 126826)

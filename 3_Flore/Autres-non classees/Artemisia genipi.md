@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Absinthium spicatum (Wulfen) Dulac, 1867 (cd_nom 79673)
+- Artemisia bocconei All., 1785 (cd_nom 83950)
+- Artemisia genipi subsp. genipi Weber, 1775 (cd_nom 131726)
+- Artemisia genipi var. accedens Rouy, 1903 (cd_nom 143883)
+- Artemisia rupestris All., 1785 (cd_nom 84032)
+- Artemisia spicata Wulfen ex Jacq., 1778 (cd_nom 84045)
+- Artemisia spicata subsp. villarsii (Godr.) Arcang., 1882 (cd_nom 131735)
+- Artemisia spicata subsp. villarsii H.Marcailhou & Marcailhou, 1905 (cd_nom 131736)

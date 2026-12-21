@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Torilis arvensis subsp. recta Jury, 1996 (cd_nom 789284)

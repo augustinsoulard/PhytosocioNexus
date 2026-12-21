@@ -29,7 +29,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Prévention
 
 **Description** :
-- ** Port** : arbrisseau sarmenteux.
+- **Port** : arbrisseau sarmenteux.
 - **Confusions possibles** : le genre *Rubus* spp. est très complexe et comprend de nombreux taxons hybrides et apomictiques, très difficiles à différencier. *Rubus armeniacus* fait partie de l'aggrégat de *Rubus fruticosus*. Le nom *Rubus discolor* est souvent recontré dans la littérature comme synonyme de *Rubus armeniacus*, mais c'est incorrect, et c'est bien *Rubus armeniacus* qui est une espèce végétale exotique envahissante.
 
 **Milieux** : **Forêts et maquis ; Milieux anthropiques**
@@ -40,10 +40,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La ronce d'Arménie peut former des buissons très denses (jusqu'à 525 tiges/m²) qui excluent la végétation indigène, notamment par compétition pour la lumière. Cette espèce est capable de produire une grande quantité de litière qui empêche la germination des autres espèces végétales indigènes. Les buissons denses et épineux peuvent également limiter les déplacements de la faune. Elle envahit principalement des milieux perturbés. De plus, elle peut s'hybrider avec des espèces de ronces indigènes.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement (ses épines peuvent légèrement blesser).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La ronce d'Arménie est un hôte de la bactérie *Xyllela fastidiosa* qui s'attaque aux cultures (notamment vignes, oliviers, agrumes). Les buissons denses peuvent limiter le passage des personnes, du bétail, des équipements et des véhicules. La forte production de litière peut favoriser les incendies. Aux États-Unis, la gestion de la ronce d'Arménie a un coût économique important.
-**Aspects positifs** : **D'après la bibliographie : **La ronce d'Arménie fournit des abris et de la nourriture pour de nombreux oiseaux et mammifères. Ses fleurs sont une source de nectar et de pollen pour les insectes. Elle a une importance économique pour la culture des mûres.
+**Impacts écologiques** : **D'après la bibliographie:** La ronce d'Arménie peut former des buissons très denses (jusqu'à 525 tiges/m²) qui excluent la végétation indigène, notamment par compétition pour la lumière. Cette espèce est capable de produire une grande quantité de litière qui empêche la germination des autres espèces végétales indigènes. Les buissons denses et épineux peuvent également limiter les déplacements de la faune. Elle envahit principalement des milieux perturbés. De plus, elle peut s'hybrider avec des espèces de ronces indigènes.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement (ses épines peuvent légèrement blesser).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La ronce d'Arménie est un hôte de la bactérie *Xyllela fastidiosa* qui s'attaque aux cultures (notamment vignes, oliviers, agrumes). Les buissons denses peuvent limiter le passage des personnes, du bétail, des équipements et des véhicules. La forte production de litière peut favoriser les incendies. Aux États-Unis, la gestion de la ronce d'Arménie a un coût économique important.
+**Aspects positifs** : **D'après la bibliographie:** La ronce d'Arménie fournit des abris et de la nourriture pour de nombreux oiseaux et mammifères. Ses fleurs sont une source de nectar et de pollen pour les insectes. Elle a une importance économique pour la culture des mûres.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce en milieux naturels et semi-naturels.
@@ -70,9 +70,9 @@ La **rouille *Phragmidium violaceum*** est étudiée comme agent potentiel de lu
 - **Warner P.J., 2004**. Plant Assessment Form *Rubus armeniacus *[en ligne]. California Invasive Plant Council.  Disponible sur : https://www.cal-ipc.org/plants/paf/rubus-armeniacus-plant-assessment-form/ (page consultée le 14/03/19)
 - **Washington State, 2019**. Himalayan blackberry *Rubus armeniacus* [en ligne]. État de Washington. Disponible sur : https://www.nwcb.wa.gov/weeds/himalayan-blackberry (page consultée le 14/03/19)
 
-**Citation recommandée** : **CBNMed, 2021**. ***Rubus armeniacus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Rubus armeniacus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=118963)
 

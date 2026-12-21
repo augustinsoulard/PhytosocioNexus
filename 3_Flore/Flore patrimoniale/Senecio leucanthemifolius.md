@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Jacobanthus crassifolius (Willd.) Fourr., 1868 (cd_nom 104006)
+- Senecio crassifolius Willd., 1803 (cd_nom 122583)
+- Senecio leucanthemifolius subsp. crassifolius (Willd.) Ball, 1878 (cd_nom 140970)
+- Senecio pinguiculus Pomel, 1874 (cd_nom 122689)
+- Senecio pygmaeus DC., 1838 (cd_nom 620670)
+- Senecio varicosus L.f., 1762 (cd_nom 1003570)

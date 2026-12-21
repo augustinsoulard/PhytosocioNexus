@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caprificus insectifera Gasp., 1844 (cd_nom 87817)
+- Ficus caprificus Risso, 1844 (cd_nom 98652)
+- Ficus carica subsp. carica L., 1753 (cd_nom 134667)
+- Ficus carica subsp. rupestris (Boiss.) Browicz, 1982 (cd_nom 134668)
+- Ficus carica var. rupestris Hausskn. ex Boiss., 1879 (cd_nom 147084)
+- Ficus colchica Grossh., 1939 (cd_nom 98654)
+- Ficus communis Lam., 1779 (cd_nom 98655)
+- Ficus hyrcana Grossh., 1939 (cd_nom 98656)
+- Ficus kopetdagensis Pachom., 1971 (cd_nom 98658)
+- Ficus latifolia Salisb., 1796 (cd_nom 98659)
+- Ficus vulgaris Bubani, 1897 (cd_nom 98661)

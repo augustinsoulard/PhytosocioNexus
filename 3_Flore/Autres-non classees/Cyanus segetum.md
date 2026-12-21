@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Centaurea cyanocephala Velen., 1881 (cd_nom 89573)
+- Centaurea cyanus L., 1753 (cd_nom 89574)
+- Centaurea cyanus subsp. coa Rech.f. (cd_nom 132885)
+- Centaurea cyanus var. denudata Suksd., 1927 (cd_nom 145310)
+- Centaurea cynarocephala Velen., 1886 (cd_nom 89576)
+- Centaurea hortorum Pau, 1887 (cd_nom 89613)
+- Centaurea lanata Roxb., 1820 (cd_nom 89626)
+- Centaurea pulchra DC., 1838 (cd_nom 89680)
+- Centaurea segetalis Salisb., 1796 (cd_nom 89700)
+- Centaurea umbrosa A.L.P.Huet ex Reut., 1856 (cd_nom 89729)
+- Cyanus arvensis Moench, 1794 (cd_nom 93667)
+- Cyanus vulgaris Delarbre, 1800 (cd_nom 93683)
+- Jacea segetum (Hill) Lam., 1779 (cd_nom 103977)
+- Setachna cyanus (L.) Dulac, 1867 (cd_nom 123094)

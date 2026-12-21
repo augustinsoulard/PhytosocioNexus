@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Glandula leontina (Wulfen) Medik., 1787 (cd_nom 100285)
+- Tragacantha leontina (Wulfen) Kuntze, 1891 (cd_nom 126979)

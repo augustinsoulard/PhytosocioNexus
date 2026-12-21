@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Androrchis spitzelii (Saut. ex W.D.J.Koch) D.Tyteca & E.Klein, 2008 (cd_nom 718892)

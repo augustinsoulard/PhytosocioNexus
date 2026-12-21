@@ -38,3 +38,24 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cistus italicus L., 1762 (cd_nom 91679)
+- Helianthemum italicum (L.) Pers., 1806 (cd_nom 100936)
+- Helianthemum italicum var. italicum (L.) Pers., 1806 (cd_nom 718697)
+- Helianthemum italicum var. latifolium Pau, 1896 (cd_nom 147580)
+- Helianthemum italicum var. micranthum Gren., 1847 (cd_nom 147581)
+- Helianthemum marifolium var. italicum (L.) Grosser, 1903 (cd_nom 147585)
+- Helianthemum montanum proles penicillatum (Dunal) Rouy & Foucaud, 1895 (cd_nom 153278)
+- Helianthemum montanum subsp. italicum (L.) Rouy & Foucaud, 1895 (cd_nom 135207)
+- Helianthemum montanum subsp. viride Willk., 1859 (cd_nom 135209)
+- Helianthemum montanum var. macrocarpum Foucaud & Rouy, 1895 (cd_nom 147589)
+- Helianthemum montanum var. obovatum (Dunal) Foucaud & Rouy, 1895 (cd_nom 147590)
+- Helianthemum obovatum Dunal, 1824 (cd_nom 100957)
+- Helianthemum oelandicum auct. non (L.) Dum.Cours., 1802 (cd_nom 718984)
+- Helianthemum oelandicum subsp. glabratum Gremli, 1878 (cd_nom 135223)
+- Helianthemum oelandicum subsp. italicum (L.) Ces., 1844 (cd_nom 135225)
+- Helianthemum oelandicum var. montserratense (Pau) Guinea & Heywood, 1954 (cd_nom 147598)
+- Helianthemum penicillatum Dunal, 1824 (cd_nom 100965)
+- Rhodax italicus (L.) Holub, 1970 (cd_nom 117654)
+- Rhodax penicillatus (Dunal) Fourr., 1868 (cd_nom 117658)

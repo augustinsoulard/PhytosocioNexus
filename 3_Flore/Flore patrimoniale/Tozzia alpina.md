@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Ferecuppa drupacea Dulac, 1867 (cd_nom 98007)
+- Kernera bavarica Schrank, 1786 (cd_nom 104483)

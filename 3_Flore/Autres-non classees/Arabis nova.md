@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arabis montbretiana Boiss., 1842 (cd_nom 83352)
+- Arabis nova subsp. nova Vill., 1779 (cd_nom 131554)
+- Arabis reverchonii Freyn, 1893 (cd_nom 83389)
+- Arabis saxatilis All., 1785 (cd_nom 83399)
+- Turrita saxatilis (All.) Bubani, 1901 (cd_nom 127996)
+- Turritis nova Vill., 1785 (cd_nom 128019)

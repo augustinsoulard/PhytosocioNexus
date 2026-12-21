@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Cyclamen europaeum subsp. repandum (Sm.) Bonnier & Layens, 1894 (cd_nom 155020)
+- Cyclamen hederifolium subsp. romanum (Griseb.) O.Schwarz, 1938 (cd_nom 133580)
+- Cyclamen repandum subsp. repandum Sm., 1806 (cd_nom 133583)
+- Cyclamen romanum Griseb., 1844 (cd_nom 93711)
+- Cyclamen vernale auct. non Mill., 1768, sensu O.Schwarz (cd_nom 93713)

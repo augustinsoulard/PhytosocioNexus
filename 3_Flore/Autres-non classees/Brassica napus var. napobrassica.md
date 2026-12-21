@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Brassica campestris subsp. napobrassica (L.) Schübl. & G.Martens, 1834 (cd_nom 132191)
+- Brassica napobrassica (L.) Mill., 1768 (cd_nom 86398)
+- Brassica napus subsp. napobrassica (L.) O.Schwarz, 1949 (cd_nom 132198)
+- Brassica napus subsp. napobrassica (L.) Hanelt, 1987 (cd_nom 960533)
+- Brassica napus subsp. rapifera Metzg., 1833 (cd_nom 132201)
+- Brassica napus var. esculenta DC., 1821 (cd_nom 144381)
+- Brassica oleracea var. napobrassica L., 1753 (cd_nom 144389)
+- Brassica rutabaga H.Lév., 1910 (cd_nom 86434)

@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Dinacrusa cretica (Cav.) G.Krebs, 1994 (cd_nom 95023)

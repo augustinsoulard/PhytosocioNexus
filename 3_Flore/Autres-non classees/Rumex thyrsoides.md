@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Rumex acetosa subsp. auriculatus (Wallr.) O.C.Dahl ex A.Blytt, 1903 (cd_nom 140327)
+- Rumex acetosa subsp. auriculatus (Wallr.) Cajander, 1906 (cd_nom 140328)
+- Rumex acetosa subsp. thyrsoides (Desf.) Berher, 1887 (cd_nom 140336)
+- Rumex acetosa var. auriculatus Wallr., 1822 (cd_nom 620560)
+- Rumex auriculatus (Wallr.) Murb., 1899 (cd_nom 119455)
+- Rumex haematinus Kihlm. (cd_nom 119501)
+- Rumex haplorhizus Czern. ex Turcz., 1852 (cd_nom 119502)
+- Rumex nemorivagus Timb.-Lagr. (cd_nom 119547)
+- Rumex retroflexus Lag. ex Schult. & Schult.f., 1830 (cd_nom 119578)

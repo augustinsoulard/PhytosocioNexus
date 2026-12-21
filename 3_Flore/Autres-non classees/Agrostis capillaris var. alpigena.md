@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Agrostis capillaris subsp. oreophila (O.Schwarz) Senghas, 2000 (cd_nom 621653)
+- Agrostis capillaris subsp. oreophila (O.Schwarz) Soják, 1982 (cd_nom 789289)
+- Agrostis tenuis subsp. oreophila O.Schwarz, 1949 (cd_nom 130990)
+- Agrostis vulgaris var. alpigena Schur, 1866 (cd_nom 143005)

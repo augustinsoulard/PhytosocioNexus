@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anonis minutissima (L.) Lam., 1779 (cd_nom 789114)
+- Bonaga minutissima (L.) Medik., 1787 (cd_nom 86140)
+- Ononis barbata Cav., 1793 (cd_nom 110167)
+- Ononis capitata Cav., 1793 (cd_nom 110175)
+- Ononis columnae subsp. minutissima (L.) Bonnier & Layens, 1894 (cd_nom 138183)
+- Ononis minutissima f. saxatilis (Lam.) Širj., 1932 (cd_nom 620018)
+- Ononis minutissima var. calycina Willk., 1877 (cd_nom 789342)
+- Ononis saxatilis Lam., 1785 (cd_nom 110232)

@@ -42,12 +42,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : Le bourreau-des-arbres est capable d’émettre de multiples lianes à partir d’un plant. Il se propage dès lors que le milieu lui est favorable (eau et lumière). Il peut former des tapis très dense au sol, empêchant le développement de la végétation locale. Lorsqu’il atteint un stade de liane de diamètre de plus de 1/4 de la circonférence de l’arbre support, *Periploca graeca* a la capacité de ligaturer le tronc et d’étouffer le sujet. De plus, lorsqu’il atteint le feuillage de l’arbre, il peut complètement le recouvrir. À long terme, une perte de diversité végétale est constatée là où l’espèce est implantée.
+**Impacts écologiques** : **Local:** En région PACA : Le bourreau-des-arbres est capable d’émettre de multiples lianes à partir d’un plant. Il se propage dès lors que le milieu lui est favorable (eau et lumière). Il peut former des tapis très dense au sol, empêchant le développement de la végétation locale. Lorsqu’il atteint un stade de liane de diamètre de plus de 1/4 de la circonférence de l’arbre support, *Periploca graeca* a la capacité de ligaturer le tronc et d’étouffer le sujet. De plus, lorsqu’il atteint le feuillage de l’arbre, il peut complètement le recouvrir. À long terme, une perte de diversité végétale est constatée là où l’espèce est implantée.
 
-**D'après la bibliographie : **Le bourreau-des-arbres peut former des buissons denses et étendus, réduisant la diversité floristique des sols et pouvant étouffer les arbustes. L'espèce modifie fortement la structure des communautés lorsqu'elle se développe en milieu dunaire.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est commercialisée (pour l'ornementation).
+**D'après la bibliographie:** Le bourreau-des-arbres peut former des buissons denses et étendus, réduisant la diversité floristique des sols et pouvant étouffer les arbustes. L'espèce modifie fortement la structure des communautés lorsqu'elle se développe en milieu dunaire.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est commercialisée (pour l'ornementation).
 
 **Gestion** :
 - **Prévention** : Ne pas planter à proximité d'un milieu naturel ou semi-naturel. Ne pas cueillir.
@@ -75,9 +75,9 @@ L'enfouissement en profondeur ou la combustion sont les méthodes de gestion des
 - **Loubet S., 2011.** Les plantes envahissantes sur le site Natura 2000 "Etang du Bagnas" - Etat des lieux et orientation de gestion. Master 2 "gestion de la biodiversité", Université Paul Sabatier Toulouse III, Réserve naturelle du Baganas, ADENA. 41 p. + annexes.
 - **Syndicat Mixte du Bassin des Sorgues, 2015**. Les espèces envahissantes sur les Sorgues, Le bourreau des arbres (*Periploca graeca*). Syndicat Mixte du Bassin des Sorgues. 2 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Periploca graeca [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr/
-**Auteurs CBNMed** : MR, MH, KD, CC, CS,MF* *Révision : 2025*
-**Révision** : 2025*
+**Citation recommandée** : **CBNMed, 2021**. *Periploca graeca* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr/
+**Auteurs CBNMed** : MR, MH, KD, CC, CS, MF
+**Révision** : 2025
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=112712)
 
@@ -100,3 +100,7 @@ L'enfouissement en profondeur ou la combustion sont les méthodes de gestion des
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Periploca laeta Salisb., 1796 (cd_nom 112713)
+- Periploca maculata Moench, 1794 (cd_nom 112714)

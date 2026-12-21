@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
+
+## Synonymes
+- Festuca ovina subvar. scabrifolia Hack. ex Rohlena (cd_nom 160440)
+- Festuca pallens var. scabrifolia (Hack. ex Rohlena) Markgr.-Dann. (cd_nom 789373)

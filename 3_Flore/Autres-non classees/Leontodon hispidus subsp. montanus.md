@@ -21,3 +21,12 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Leontodon alpinus Jacq., 1773 (cd_nom 105477)
+- Leontodon hastilis subsp. alpinus (Jacq.) Nyman, 1879 (cd_nom 137182)
+- Leontodon hastilis subsp. montanus Ball, 1850 (cd_nom 982115)
+- Leontodon hispidus subsp. alpinus (Jacq.) Finch & P.D.Sell, 1975 (cd_nom 137185)
+- Leontodon hispidus var. alpicola (Rouy) P.Fourn., 1940 (cd_nom 148125)
+- Leontodon protheiformis subsp. alpicola Rouy, 1908 (cd_nom 137196)
+- Leontodon protheiformis subsp. alpinus (Jacq.) Bonnier & Layens, 1894 (cd_nom 137197)

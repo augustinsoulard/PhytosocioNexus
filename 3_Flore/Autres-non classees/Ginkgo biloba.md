@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ginkgo biloba 'Fastigiata' (cd_nom 718852)
+- Ginkgo biloba var. fastigiata A.Henry, 1906 (cd_nom 1047105)
+- Pterophyllus salisburgiensis J. Nelson, 1866 (cd_nom 116295)
+- Salisburia adiantifolia Sm., 1797 (cd_nom 119908)
+- Salisburia biloba (L.) Hoffmanns., 1824 (cd_nom 1047103)
+- Salisburia ginkgo Rich., 1826 (cd_nom 1047104)

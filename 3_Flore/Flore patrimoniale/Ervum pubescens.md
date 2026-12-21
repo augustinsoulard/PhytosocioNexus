@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ervum biebersteinii Guss., 1828 (cd_nom 97092)
+- Ervum salisii J.Gay ex Salis, 1831 (cd_nom 97117)
+- Vicia ervoides Hampe, 1842 (cd_nom 129168)
+- Vicia gemella subsp. pubescens (DC.) Rouy, 1899 (cd_nom 142202)
+- Vicia pubescens (DC.) Link, 1831 (cd_nom 129287)
+- Vicia tetrasperma subsp. pubescens (DC.) Bonnier & Layens, 1894 (cd_nom 142243)

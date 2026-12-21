@@ -12,7 +12,6 @@ sources:
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 ## D'après Braun-Blanquet (1952)
-Syn : Fageto-Scilletum
 
 La récente carte (1/200 000) de la végétation des Pyrénées orientales par H. Gaussen et collaborateurs fait ressortir l'étendue des forêts de Sapin et de Hêtre dans l'arrière-pays de Quillan. Cette partie humide des Pyrénées orientales, où traînent les brouillards, est favorable à l'alliance du Fagion, mais les quelques relevés phytosociologiques disponibles ne suffisent pas pour caractériser ce groupement, si intéressant pour les forestiers ; son étude est recommandée aux botanistes de la contrée. Pour donner une idée de l'ensemble floristique, une demi-douzaine de relevés de la contrée de Luchon (1 350–1 450 m) sont réunis.
 
@@ -28,3 +27,6 @@ Sous-unités :
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Scillo%20lilio-hyacinthi-Fagetum%20sylvaticae.png)
+
+## Synonymes
+- Fageto-Scilletum (d'après Braun-Blanquet (1952))

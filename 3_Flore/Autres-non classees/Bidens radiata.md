@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens fastigiata Michalet, 1854 (cd_nom 85955)
+- Bidens platycephala Oerst., 1859 (cd_nom 85974)
+- Coreopsis bidens L., 1753 (cd_nom 92443)

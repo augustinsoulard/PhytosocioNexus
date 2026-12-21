@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Amarenus spadiceus (L.) C.Presl, 1832 (cd_nom 82057)
+- Chrysaspis spadicea (L.) Greene, 1897 (cd_nom 91095)
+- Trifolium badium subsp. spadiceum (L.) Bonnier & Layens, 1894 (cd_nom 141845)
+- Trifolium decipiens Hornem., 1813 (cd_nom 127289)
+- Trifolium litigiosum Desv., 1828 (cd_nom 127366)
+- Trifolium montanum L., 1753 [p. 772] (cd_nom 614193)

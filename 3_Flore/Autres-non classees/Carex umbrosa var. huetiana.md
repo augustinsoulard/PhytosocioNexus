@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex huetiana Boiss., 1859 (cd_nom 88580)
+- Carex mixta Miégev., 1865 (cd_nom 88686)
+- Carex mixta var. gynobasis Rouy, 1912 (cd_nom 145202)
+- Carex polyrrhiza var. huetiana (Boiss.) P.Fourn., 1935 (cd_nom 145224)
+- Carex praecox subsp. mixta (Miégev.) R.C.V.Douin, 1931 (cd_nom 132794)
+- Carex umbrosa subsp. huetiana (Boiss.) Soó, 1970 (cd_nom 132823)

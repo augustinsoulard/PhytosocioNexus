@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carduus comosus Lam., 1785 (cd_nom 88099)
+- Carduus spinosissimus (L.) Vill., 1788 (cd_nom 88203)
+- Carthamus involucratus Lam., 1779 (cd_nom 89231)
+- Cirsium spinosissimum subsp. spinosissimum (L.) Scop., 1769 (cd_nom 133337)
+- Cnicus spinosissimus L., 1753 (cd_nom 91994)

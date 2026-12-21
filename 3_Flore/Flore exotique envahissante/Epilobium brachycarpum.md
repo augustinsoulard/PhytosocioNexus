@@ -48,3 +48,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Epilobium paniculatum Torr. ex Torr. & A.Gray, 1840 (cd_nom 96227)

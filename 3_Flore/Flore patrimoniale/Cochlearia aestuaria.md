@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cochlearia officinalis var. aestuaria J.Lloyd, 1886 (cd_nom 145637)
+- Cochlearia officinalis var. maritima Gren. & Godr., 1848 (cd_nom 145638)
+- Cochlearia officinalis var. vidassiana Rouy & Foucaud, 1895 (cd_nom 145640)
+- Cochlearia pyrenaica subsp. aestuaria (J.Lloyd) Fern.Casas & Laínz, 1975 (cd_nom 133395)

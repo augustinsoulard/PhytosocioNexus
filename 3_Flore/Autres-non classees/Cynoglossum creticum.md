@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cynoglossum atlanticum Murb., 1922 (cd_nom 93825)
+- Cynoglossum pictum Aiton, 1789 (cd_nom 93843)
+- Cynoglossum siculum Guss., 1832 (cd_nom 93846)

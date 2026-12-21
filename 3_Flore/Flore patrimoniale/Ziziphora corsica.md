@@ -22,3 +22,12 @@ auteurs:
 * **Indigénat (TAXREF v18)** : E
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
+
+## Synonymes
+- Acinos corsicus (Pers.) Getliffe, 1972 (cd_nom 79993)
+- Acinos corsicus (Pers.) G.Don, 1839 (cd_nom 1031048)
+- Calamintha corsica (Pers.) Benth., 1848 (cd_nom 87337)
+- Clinopodium corsicum (Pers.) Govaerts, 1999 (cd_nom 611087)
+- Melissa microphylla Benth., 1834 (cd_nom 107989)
+- Satureja corsica (Pers.) Caruel, 1884 (cd_nom 120893)
+- Thymus corsicus Pers., 1806 (cd_nom 126511)

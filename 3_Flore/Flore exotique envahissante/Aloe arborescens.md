@@ -41,12 +41,12 @@ sources:
 **Phénologie** :
 - **Floraison** : **J** **F** **M** A M J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : dans les Alpes-Maritimes, son comportement laisse penser que l'espèce a un potentiel d'envahissement important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
+**Impacts écologiques** : **Local:** En région PACA : dans les Alpes-Maritimes, son comportement laisse penser que l'espèce a un potentiel d'envahissement important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
 
-**D'après la bibliographie : **Les fourrés denses constitués par cette espèce ont un impact sur la structure de la végétation, réduisant celle-ci à la seule strate sous-arbustive.
-**Impacts sanitaires** : **D'après la bibliographie : **Les extraits d'aloé (*Aloe *spp.) sont utilisés dans de nombreux composés cosmétiques et médicinaux. Néanmoins, certaines personnes développent une dermatite de contact allergique à cette plante. L'ingestion du latex de la plante peut provoquer une action cathartique (purgatif). Des doses excessives peuvent provoquer une néphrite (inflammation du rein) (Shoji, 1982 ; CBIF, 2008).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Il est observé une modification du paysage engendrée par les peuplements denses. La taille et la densité de cette plante, ainsi que ses feuilles dentées, restreindraient l'accès lorsqu'elle forme un bosquet. Cela pourrait entraîner un obstacle majeur à l'accès aux sites où elle est présente.
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est aujourd'hui encore vendue en pépinière et jardinerie.
+**D'après la bibliographie:** Les fourrés denses constitués par cette espèce ont un impact sur la structure de la végétation, réduisant celle-ci à la seule strate sous-arbustive.
+**Impacts sanitaires** : **D'après la bibliographie:** Les extraits d'aloé (*Aloe *spp.) sont utilisés dans de nombreux composés cosmétiques et médicinaux. Néanmoins, certaines personnes développent une dermatite de contact allergique à cette plante. L'ingestion du latex de la plante peut provoquer une action cathartique (purgatif). Des doses excessives peuvent provoquer une néphrite (inflammation du rein) (Shoji, 1982 ; CBIF, 2008).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Il est observé une modification du paysage engendrée par les peuplements denses. La taille et la densité de cette plante, ainsi que ses feuilles dentées, restreindraient l'accès lorsqu'elle forme un bosquet. Cela pourrait entraîner un obstacle majeur à l'accès aux sites où elle est présente.
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est aujourd'hui encore vendue en pépinière et jardinerie.
 Elle possède des propriétés médicinales. *Aloe arborescens* est utilisé comme ingrédient principal dans les médicaments en vente libre pour l'accélération de la sécrétion gastrique, comme un purgatif et pour une utilisation dermatologique. La plante est également utilisée pour traiter l'inflammation et les infections de l'œil.
 
 **Gestion** :
@@ -70,9 +70,9 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 - **Tison J., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen de Porquerolles, Naturalia publications (ed.), Turreirs, 2078 p.
 - **Victorian Resources Online, 2020.** *Aloe arborescens* [en ligne]. Disponible sur : http://vro.agriculture.vic.gov.au/dpi/vro/vrosite.nsf/pages/weeds_tree-aloe (page consultée le 09/04/2021).
 
-**Citation recommandée** : **CBNMed, 2021**. ***Aloe arborescens* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Aloe arborescens* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=81588)
 
@@ -94,3 +94,9 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 * **Salinité** : 1
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Aloe arborea Medik., 1783 (cd_nom 631409)
+- Aloe fruticosa Lam., 1783 (cd_nom 631411)
+- Aloe perfoliata var. arborescens (Mill.) Aiton, 1789 (cd_nom 631416)
+- Catevala arborescens (Mill.) Medik., 1786 (cd_nom 632270)

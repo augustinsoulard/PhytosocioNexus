@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Amoria elegans (Savi) C.Presl, 1831 (cd_nom 82150)
+- Amoria hybrida subsp. elegans (Savi) Soják, 1980 (cd_nom 131316)
+- Trifolium elegans Savi, 1798 (cd_nom 127296)
+- Trifolium hybridum subsp. elegans (Savi) Asch. & Graebn., 1907 (cd_nom 141858)
+- Trifolium vaillantii Poir., 1808 (cd_nom 127512)

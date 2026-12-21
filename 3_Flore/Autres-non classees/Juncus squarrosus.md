@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Agathryon squarrosum (L.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052351)
+- Juncus sprengelii Willd., 1787 (cd_nom 104333)
+- Juncus squarrosus subsp. squarrosus L., 1753 (cd_nom 136952)
+- Juncus strictus Lucé, 1823 (cd_nom 104338)
+- Tenageia squarrosa (L.) Fourr., 1869 (cd_nom 125875)

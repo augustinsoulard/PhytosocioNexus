@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cicutaria peleponnesiaca (L.) Kuntze, 1891 (cd_nom 91203)
+- Cicutaria verticillata Moench, 1802 (cd_nom 91204)
+- Ligusticum cicutarium Lam., 1779 (cd_nom 105919)
+- Ligusticum peleponnesiacum L., 1753 (cd_nom 105942)
+- Ligusticum peloponense Vill., 1787 (cd_nom 105941)
+- Molopospermum cicutarium DC., 1830 (cd_nom 108737)
+- Molopospermum cicutifolium Bubani, 1899 (cd_nom 108738)
+- Molopospermum peloponnesiacum (L.) W.D.J. Koch, 1824 (cd_nom 108739)
+- Pleurospermum cicutarium D.Dietr., 1840 (cd_nom 114063)

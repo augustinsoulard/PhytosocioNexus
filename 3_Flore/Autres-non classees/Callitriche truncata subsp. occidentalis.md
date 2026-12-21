@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Callitriche truncata proles occidentalis Rouy, 1910 (cd_nom 152876)
+- Callitriche truncata subsp. occidentalis (Rouy) Schotsman, 1967 (cd_nom 132442)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Physalis alkekengi L., 1753 (cd_nom 113321)
+- Physalis hyemalis Salisb., 1796 (cd_nom 113326)

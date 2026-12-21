@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anonis pusilla (L.) Lam., 1779 (cd_nom 789121)
+- Bonaga columnae (All.) Medik., 1787 (cd_nom 86139)
+- Ononis apula Ten., 1827 (cd_nom 110160)
+- Ononis brachyantha Rouy, 1883 (cd_nom 110169)
+- Ononis cherleri auct. non L., 1763, sensu Bertol., 1850 (cd_nom 110178)
+- Ononis columnae All., 1773 (cd_nom 110180)
+- Ononis columnae var. aggregata Sirj., 1932 (cd_nom 789353)
+- Ononis columnae var. glabrescens Willk., 1877 (cd_nom 789350)
+- Ononis columnae var. parviflora Sirj., 1932 (cd_nom 789352)
+- Ononis columnae var. pauciflora Rouy, 1883 (cd_nom 789351)
+- Ononis inaperta Moench, 1802 (cd_nom 110195)
+- Ononis inclusa Pourr. ex Willk., 1877 (cd_nom 789118)
+- Ononis juncea Asso, 1779 (cd_nom 110197)
+- Ononis parviflora Lam., 1785 (cd_nom 110214)
+- Ononis minutissima Jacq., 1775 (cd_nom 789119)
+- Ononis minuta Pallas, 1806 (cd_nom 789120)
+- Ononis subocculta Vill., 1779 (cd_nom 110238)

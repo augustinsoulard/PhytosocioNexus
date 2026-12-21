@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Sigesbeckia orientalis auct. non L., 1753 (cd_nom 930991)

@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Jasione carpetana Boiss. & Reut., 1845 (cd_nom 997396)
+- Jasione laevis subsp. carpetana (Boiss. & Reut.) Rivas Mart., 1967 (cd_nom 811052)
+- Jasione laevis subsp. gredensis Rivas Mart. & Sancho, 1985 (cd_nom 811140)
+- Jasione laevis subsp. laevis Lam., 1779 (cd_nom 136886)
+- Jasione perennis Lam., 1789 (cd_nom 104023)
+- Jasione perennis var. pygmaea Gren. & Godr., 1850 (cd_nom 619765)
+- Jasione pygmaea (Gren. & Godr.) Timb.-Lagr., 1884 (cd_nom 104024)
+- Ovilla perennis (Lam.) Bubani, 1899 (cd_nom 111858)

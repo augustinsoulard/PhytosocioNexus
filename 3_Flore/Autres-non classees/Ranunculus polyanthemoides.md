@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Ranunculus acris subsp. polyanthemoides (Boreau) Berher, 1887 (cd_nom 139610)
+- Ranunculus breyninus var. polyanthemoides (Boreau) P.Fourn., 1936 (cd_nom 150439)
+- Ranunculus nemorosus proles polyanthemoides (Boreau) Rouy & Foucaud, 1893 (cd_nom 153843)
+- Ranunculus nemorosus subsp. polyanthemoides (Boreau) H.J.Coste, 1906 (cd_nom 139749)
+- Ranunculus nemorosus subsp. polyanthemoides P.Fourn., 1928 (cd_nom 139750)
+- Ranunculus nemorosus var. angustifolius Kaltenb. (cd_nom 620419)
+- Ranunculus polyanthemos subsp. polyanthemoides (Boreau) Ahlfv., 1901 (cd_nom 139781)
+- Ranunculus serpens subsp. polyanthemoides (Boreau) Kerguélen & Lambinon, 1987 (cd_nom 139806)

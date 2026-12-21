@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Antirrhinum filiforme Poir., 1816 (cd_nom 83037)
+- Chaenorhinum exile (Coss. & Kralik) Lange, 1878 (cd_nom 90314)
+- Linaria crassifolia auct. non (Cav.) DC., 1815, sensu Mutel, 1835 (cd_nom 106164)
+- Linaria exilis Coss. & Kralik, 1857 (cd_nom 619094)
+- Linaria rubrifolia Robill. & Castagne ex DC., 1815 (cd_nom 106215)

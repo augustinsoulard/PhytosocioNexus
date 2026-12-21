@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula macrorhiza J.Gay ex A.DC., 1830 (cd_nom 87676)
+- Campanula macrorhiza subsp. litardierei (Guin.) Guin., 1982 (cd_nom 132491)
+- Campanula nicaeensis Risso ex A.DC., 1830 (cd_nom 971577)
+- Campanula rotundifolia proles macrorhiza (J.Gay ex A.DC.) Rouy, 1908 (cd_nom 152887)
+- Campanula rotundifolia subsp. litardierei Guin., 1942 (cd_nom 132508)
+- Campanula rotundifolia var. macrorhiza (J.Gay ex A.DC.) P.Fourn., 1939 (cd_nom 145037)

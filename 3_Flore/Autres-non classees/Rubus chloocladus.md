@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : A
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Rubus hedycarpus subsp. pubescens Boulay, 1900 (cd_nom 140218)
+- Rubus pubescens Weihe ex Boenn., 1824 (cd_nom 119289)

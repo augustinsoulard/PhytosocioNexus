@@ -41,3 +41,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bonaveria securidaca (L.) Halácsy, 1900 (cd_nom 86144)
+- Bonaveria securigera Endl. ex Heynh., 1846 (cd_nom 86145)
+- Coronilla securigera Salisb., 1796 (cd_nom 92538)
+- Securidaca legitima Gaertn., 1791 (cd_nom 122092)
+- Securidaca lutea Mill., 1768 (cd_nom 122093)
+- Securigera coronilla DC., 1805 (cd_nom 122094)
+- Securigera hispidula Gand., 1880 (cd_nom 122095)
+- Securigera mediterranea Gand., 1880 (cd_nom 122096)
+- Securigera securidaca (L.) Degen & Dörfl., 1897 (cd_nom 122097)
+- Securilla securidaca (L.) Steud., 1841 (cd_nom 122099)
+- Securina lutea Medik., 1787 (cd_nom 122100)

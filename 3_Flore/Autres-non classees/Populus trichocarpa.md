@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Populus balsamifera subsp. trichocarpa (Torr. & A.Gray ex Hook.) Brayshaw, 1965 (cd_nom 139168)

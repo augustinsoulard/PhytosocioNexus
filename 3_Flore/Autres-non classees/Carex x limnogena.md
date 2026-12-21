@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Vignea x limnogena (Appel) Soják, 1980 (cd_nom 129423)

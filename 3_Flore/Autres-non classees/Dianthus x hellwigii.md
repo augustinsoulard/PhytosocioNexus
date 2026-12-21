@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dianthus x hellwigii Borbás ex Asch., 1876 (cd_nom 94867)

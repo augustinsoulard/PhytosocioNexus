@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cotoneaster angustus (T.T.Yu) G.Klotz, 1996 (cd_nom 718943)
+- Cotoneaster floccosus (Rehder & E.H.Wilson) Flinck & B.Hylmö, 1966 (cd_nom 92657)
+- Cotoneaster henryanus (C.K.Schneid.) Rehder & E.H.Wilson, 1912 (cd_nom 718944)
+- Cotoneaster hylmoei Flinck & J.Fryer, 1993 (cd_nom 993909)
+- Cotoneaster rugosus E.Pritz., 1900 (cd_nom 92703)
+- Cotoneaster rugosus var. henryanus C.K.Schneid., 1906 (cd_nom 993908)
+- Cotoneaster salicifolius var. angustus T.T.Yu, 1963 (cd_nom 993915)
+- Cotoneaster salicifolius var. floccosus Rehder & E.H.Wilson, 1912 (cd_nom 160109)
+- Cotoneaster salicifolius var. rugosus (E.Pritz.) Rehder & E.H.Wilson, 1912 (cd_nom 993876)
+- Cotoneaster salicifolius var. salicifolius Franch., 1885 (cd_nom 993887)

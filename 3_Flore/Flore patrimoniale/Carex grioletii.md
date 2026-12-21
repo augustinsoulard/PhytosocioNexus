@@ -41,3 +41,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Carex grisea Viv., 1804 (cd_nom 88551)

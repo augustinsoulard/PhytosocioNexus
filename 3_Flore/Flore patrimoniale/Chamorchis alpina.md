@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaerepes alpina (L.) Spreng., 1826 (cd_nom 90515)
+- Epipactis alpina (L.) Schrank, 1792 (cd_nom 96430)
+- Herminium alpinum (L.) Lindl., 1832 (cd_nom 101312)
+- Ophrys alpina L., 1753 (cd_nom 110329)
+- Orchis alpina (L.) Scop., 1771 (cd_nom 110793)
+- Orchis graminea Crantz, 1769 (cd_nom 110870)

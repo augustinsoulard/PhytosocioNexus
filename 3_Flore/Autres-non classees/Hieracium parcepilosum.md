@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium cottianum Arv.-Touv., 1886 (cd_nom 101865)
+- Hieracium cydoniifolium auct. non Vill., 1779 (cd_nom 719004)
+- Hieracium cydoniifolium subsp. cottianum (Arv.-Touv.) Zahn, 1921 (cd_nom 135583)
+- Hieracium cydoniifolium subsp. isatidiforme Zahn, 1916 (cd_nom 135585)
+- Hieracium cydoniifolium subsp. macrotus Zahn, 1921 (cd_nom 135587)
+- Hieracium cydoniifolium subsp. semiperfoliatum Zahn, 1906 (cd_nom 135589)
+- Hieracium cydoniifolium subsp. trichojuranum Zahn, 1905 (cd_nom 135590)
+- Hieracium isatidifolium Arv.-Touv., 1873 (cd_nom 985002)
+- Hieracium isatifolium Arv.-Touv., 1873 (cd_nom 102085)
+- Hieracium joconianum Arv.-Touv., 1894 (cd_nom 102095)
+- Hieracium prunifolium Arv.-Touv., 1904 (cd_nom 102399)
+- Hieracium salevense subsp. pubifrons Zahn, 1916 (cd_nom 136367)
+- Hieracium tendanum Sudre, 1916 (cd_nom 102637)

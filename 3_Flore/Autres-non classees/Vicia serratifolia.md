@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Faba serratifolia (Jacq.) Fuss, 1866 (cd_nom 97920)
+- Vicia heterophylla Rchb., 1832 (cd_nom 129190)
+- Vicia monadelpha Roth, 1806 (cd_nom 129241)
+- Vicia narbonensis subsp. serratifolia Nyman, 1878 (cd_nom 142218)
+- Vicia narbonensis subsp. serratifolia (Jacq.) Ces., 1844 (cd_nom 142219)
+- Vicia narbonensis var. serratifolia (Jacq.) Ser., 1825 (cd_nom 152459)

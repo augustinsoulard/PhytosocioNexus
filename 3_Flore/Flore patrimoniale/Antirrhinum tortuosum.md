@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum capitatum C.Presl, 1822 (cd_nom 83027)
+- Antirrhinum majus subsp. tortuosum (Bosc ex Lam.) Ball, 1878 (cd_nom 131503)
+- Antirrhinum majus subsp. tortuosum (Bosc ex Lam.) Rouy, 1909 (cd_nom 1020886)
+- Antirrhinum romanum Sebast. & Mauri ex Nyman, 1881 (cd_nom 618780)

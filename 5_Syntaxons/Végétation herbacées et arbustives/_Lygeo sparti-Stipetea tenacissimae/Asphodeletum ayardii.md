@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Asphodeletum fistulosi Molin. & Tallon 1949 in La végétation de la Crau (Basse Provence). Rev. Gen. Bot. 56, p. 531 ; gr. à Euphorbia seguieriana - Stipa capillata B. Foucault 1999.
 
 **Description :** Végétation herbacée vivace plutôt basse, d'allure steppique (coussoul ou coussou), très diversifiée, au recouvrement dense et plutôt homogène, couvrant de grandes étendues. Elle est structurée par les hémicryptophytes et les chaméphytes qui dominent largement (Brachypodium retusum, Thymus vulgaris, Stipa capillata, Dactylis glomerata subsp. hispanica), marquée par la présence de refus de pâturage (Asphodelus ayardii, Euphorbia seguieriana var. seguieriana), et comporte une importante communauté de thérophytes associées.
 
@@ -23,3 +22,7 @@ Chorologie BdR (13) : Crau sèche (secteurs quaternaires).
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Asphodeletum%20ayardii.png)
+
+## Synonymes
+- Asphodeletum fistulosi Molin. & Tallon 1949 in La végétation de la Crau (Basse Provence). Rev. Gen. Bot. 56, p. 531
+- gr. à Euphorbia seguieriana - Stipa capillata B. Foucault 1999

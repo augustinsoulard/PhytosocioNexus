@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Y
+
+## Synonymes
+- Scirpus prolifer Rottb., 1773 (cd_nom 121768)

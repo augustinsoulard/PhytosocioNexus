@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Salix x capraeiformis Wimm., 1849 (cd_nom 120316)
+- Salix x medians Toepff., 1915 (cd_nom 120447)
+- Salix x polymorpha Host, 1828 (cd_nom 120487)

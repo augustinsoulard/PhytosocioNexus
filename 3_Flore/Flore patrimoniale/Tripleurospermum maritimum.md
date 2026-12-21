@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Ammanthus maritimus (L.) Boiss. & Heldr. ex Boiss., 1849 (cd_nom 82122)
+- Chamaemelum maritimum (L.) Boiss., 1849 (cd_nom 90467)
+- Chamomilla maritima (L.) Rydb., 1916 (cd_nom 771497)
+- Chrysanthemum maritimum (L.) Pers., 1807 (cd_nom 91056)
+- Matricaria inodora proles maritima (L.) Rouy, 1903 (cd_nom 153474)
+- Matricaria inodora subsp. maritima (L.) Corb., 1894 (cd_nom 137585)
+- Matricaria inodora subsp. maritima (L.) Bonnier & Layens, 1894 (cd_nom 137586)
+- Matricaria maritima L., 1753 (cd_nom 107459)
+- Pyrethrum maritimum (L.) Gray, 1821 (cd_nom 116509)

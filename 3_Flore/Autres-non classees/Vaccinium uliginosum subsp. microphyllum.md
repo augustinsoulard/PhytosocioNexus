@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Vaccinium gaultherioides Bigelow, 1816 (cd_nom 128341)
+- Vaccinium microphyllum (Lange) Hagerup ex Á. Löve, 1950 (cd_nom 771689)
+- Vaccinium sednense Pers., 1805 (cd_nom 128353)
+- Vaccinium uliginosum [rang non précisé] microphyllum Lange, 1880 (cd_nom 152327)
+- Vaccinium uliginosum subsp. gaultherioides (Bigelow) S.B.Young, 1970 (cd_nom 773601)
+- Vaccinium uliginosum var. sednense (Pers.) Rouy, 1908 (cd_nom 152328)

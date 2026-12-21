@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tulipa maculata Dulac, 1867 (cd_nom 127940)
+- Tulipa rubroalba Brot., 1804 (cd_nom 127958)

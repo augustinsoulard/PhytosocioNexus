@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Agostana divaricata Gray, 1821 (cd_nom 80399)
+- Bupleurum divaricatum Lam., 1779 (cd_nom 87039)
+- Bupleurum fontanesii Guss. ex Caruel, 1889 (cd_nom 87047)
+- Bupleurum graminifolium Salisb., 1796 (cd_nom 87056)
+- Odontites luteolus Spreng., 1813 (cd_nom 109837)
+- Tepso odontites (L.) Raf., 1840 (cd_nom 125904)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Bellis perennis subsp. bernardi (Boiss. & Reut.) Rouy, 1903 (cd_nom 132103)

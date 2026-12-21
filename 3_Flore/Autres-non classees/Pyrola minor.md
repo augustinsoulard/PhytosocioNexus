@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Amelia minor (L.) Alef., 1856 (cd_nom 82110)
+- Braxilia parvifolia Raf., 1840 (cd_nom 86469)
+- Erxlebenia minor (L.) Rydb., 1914 (cd_nom 97132)
+- Pyrola montana Bubani, 1899 (cd_nom 116544)
+- Pyrola rosea Sm., 1814 (cd_nom 116546)

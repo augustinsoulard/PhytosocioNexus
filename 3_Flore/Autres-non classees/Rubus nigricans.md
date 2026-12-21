@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Rubus bellardii Weihe, 1825 (cd_nom 118972)
+- Rubus glandulosus auct. non Bellardi, 1793 (cd_nom 719138)
+- Rubus patulus C.F.Först., 1878 (cd_nom 119256)
+- Rubus pedemontanus Pinkw., 1898 (cd_nom 119258)

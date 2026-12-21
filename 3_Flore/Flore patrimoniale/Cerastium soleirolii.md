@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Cerastium arvense subsp. soleirolii (Ser. ex Duby) Arcang., 1882 (cd_nom 133085)
+- Cerastium corsicum Soleirol ex Nyman, 1878 (cd_nom 1019117)
+- Cerastium thomasii auct. non Ten., 1823, sensu Briq., 1910 (cd_nom 90110)

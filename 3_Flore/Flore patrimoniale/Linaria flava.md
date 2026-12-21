@@ -21,3 +21,6 @@ auteurs:
 * **Directive Habitats** : CDH2, CDH4
 * **Liste rouge nationale** : NT
 * **Protection** : nationale
+
+## Synonymes
+- Antirrhinum flavum Poir., 1789 (cd_nom 83038)

@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à Arthrocnemum glaucum et Sphenopus divaricatus Braun-Blanq. 1933 ; Salicornietum macrostachyae Braun-Blanq. 1928 ; Puccinellio convolutae - Arthrocnemetum macrostachyi (Braun-Blanq. 1928) Géhu ex Géhu et al. 1984. 
 
 Physionomie : Végétation herbacée vivace, plutôt pauvre en espèces, constituée de petits fourrés compacts bas (40-60 cm), plutôt espacés, pouvant couvrir de grandes étendues. Elle est peu variable et largement dominée par [[Arthrocnemum macrostachyum]]. Le dessalement superficiel du substrat lors de la saison humide permet le développement, dans les trouées, de nombreuses espèces annuelles, transgressives des [[Saginetea maritimae]], formant de petites pelouses fugaces qui disparaissent dès les premières sècheresses. 
 
@@ -21,3 +20,7 @@ Espèces indicatrices : [[Arthrocnemum macrostachyum]], [[Puccinellia festucifor
 
 Chorologie BdR (13) : Camargue. 
 
+## Synonymes
+- Ass. à Arthrocnemum glaucum et Sphenopus divaricatus Braun-Blanq. 1933
+- Salicornietum macrostachyae Braun-Blanq. 1928
+- Puccinellio convolutae - Arthrocnemetum macrostachyi (Braun-Blanq. 1928) Géhu ex Géhu et al. 1984

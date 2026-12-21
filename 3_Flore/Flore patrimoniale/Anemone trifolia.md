@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Anemone nemorosa subsp. trifolia (L.) Ces., 1844 (cd_nom 1079957)
+- Anemonoides trifolia (L.) Holub, 1973 (cd_nom 82688)

@@ -51,3 +51,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Duchesnea fragarioides Sm., 1811 (cd_nom 95627)
+- Duchesnea fragiformis D.Don, 1825 (cd_nom 95628)
+- Duchesnea indica (Andrews) Focke, 1888 (cd_nom 95629)
+- Duchesnea indica var. major Makino, 1914 (cd_nom 160403)
+- Duchesnea major (Makino) Makino, 1921 (cd_nom 95630)
+- Fragaria indica Andrews, 1807 (cd_nom 98823)
+- Fragaria malayana Roxb., 1814 (cd_nom 98826)
+- Fragaria nilagirica Zenker, 1835 (cd_nom 98837)
+- Fragaria roxburghii Wight & Arn., 1839 (cd_nom 98848)
+- Potentilla denticulosa Ser., 1825 (cd_nom 115460)
+- Potentilla wallichiana Ser., 1825 (cd_nom 115706)

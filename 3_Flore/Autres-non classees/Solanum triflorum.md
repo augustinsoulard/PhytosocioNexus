@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Solanum ponticum Prodan, 1938 (cd_nom 989059)
+- Solanum triflorum var. ponticum (Prodan) Borza, 1942 (cd_nom 151907)
+- Solanum triflorum var. triflorum Nutt., 1818 (cd_nom 151908)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Verbena rumelica Velen., 1891 (cd_nom 128759)
+- Verbena sororia D.Don, 1825 (cd_nom 128761)
+- Verbena tenuispicata Stapf, 1885 (cd_nom 128763)
+- Verbena vulgaris Bubani, 1897 (cd_nom 128766)

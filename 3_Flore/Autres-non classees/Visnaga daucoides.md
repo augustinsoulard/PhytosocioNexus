@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ammi dilatatum St.-Lag., 1880 (cd_nom 82124)
+- Ammi visnaga (L.) Lam., 1779 (cd_nom 82132)
+- Apium visnaga (L.) Crantz, 1767 (cd_nom 83225)
+- Daucus laevis Salisb., 1796 (cd_nom 94524)
+- Daucus visnaga L., 1753 (cd_nom 94552)
+- Sium visnaga (L.) Stokes, 1812 (cd_nom 123982)

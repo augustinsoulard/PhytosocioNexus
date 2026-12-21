@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Thymus nervosus J. Gay ex Benth., 1834 (cd_nom 1030946)
+- Thymus nervosus J. Gay ex H.J. Coste, 1904 (cd_nom 1030949)
+- Thymus serpyllum subsp. nervosus Nyman, 1881 (cd_nom 141744)
+- Thymus serpyllum var. confertus Godr., 1853 (cd_nom 620920)

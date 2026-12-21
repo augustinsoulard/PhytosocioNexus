@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Prévention ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : herbe annuelle ou vivace à vie brève.
+- **Port** : herbe annuelle ou vivace à vie brève.
 
 **Milieux** : **Dunes côtières et plages de sable ; Milieux anthropiques**
 
@@ -42,9 +42,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le cenchrus épineux peut entrer en compétition avec les espèces indigènes pour la lumière, les nutriments et l'eau, ce qui impacte leur capacité d'établissement et réduit leur production de biomasse.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le cenchrus épineux est n'est pas consommé par le bétail (sauf au stade végétatif), et ses fruits épineux peuvent les blesser (notamment les yeux, la bouche et la langue). En Australie, l'espèce s'épanouit dans les vignes et complique la manipulation des récoltes contaminées. Elle dégrade la qualité de la laine des moutons et rend plus difficile la tonte des animaux.
+**Impacts écologiques** : **D'après la bibliographie:** Le cenchrus épineux peut entrer en compétition avec les espèces indigènes pour la lumière, les nutriments et l'eau, ce qui impacte leur capacité d'établissement et réduit leur production de biomasse.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le cenchrus épineux est n'est pas consommé par le bétail (sauf au stade végétatif), et ses fruits épineux peuvent les blesser (notamment les yeux, la bouche et la langue). En Australie, l'espèce s'épanouit dans les vignes et complique la manipulation des récoltes contaminées. Elle dégrade la qualité de la laine des moutons et rend plus difficile la tonte des animaux.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce.
@@ -66,9 +66,9 @@ sources:
 - **Xiang D., Chen B., Li H., Li R., Zhang X., 2016.** Comparison of Arbuscular Mycorrhizal Fungal Community in Roots and Rhizosphere of Invasive *Cenchrus incertus* and Native Plant in Inner Mongolia, China. *Agricultural Science & Technology*, 18: 655-661
 - **Zhang Z., Tian X., Bai Y., Liu H., Niu X., Wang Z., Wang Q., 2016**. Field Sandbur (Cenchrus pauciflorus) Seeds in the Same Bur Respond Differently to Temperature and Water Potential in Relation to Germination in a Semi-Arid Environment, China. *PLoS ONE*, 11: e0168394
 
-**Citation recommandée** : **CBNMed, 2021**. Cenchrus incertus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MLB, AC, KD, CC*, CS *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Cenchrus incertus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, AC, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=89484)
 
@@ -90,3 +90,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cenchrus carolinianus Walter, 1788 (cd_nom 89477)
+- Cenchrus humilis Hitchc., 1927 (cd_nom 89483)
+- Cenchrus parviceps Shinners, 1956 (cd_nom 89491)
+- Cenchrus pauciflorus Benth., 1844 (cd_nom 161633)
+- Cenchrus roseus E.Fourn., 1886 (cd_nom 89497)
+- Cenchrus spinifex Cav., 1799 (cd_nom 639353)
+- Cenchrus strictus Chapm., 1878 (cd_nom 89499)
+- Cenchrus tribuloides auct. non L., 1753 p.p. (cd_nom 89500)

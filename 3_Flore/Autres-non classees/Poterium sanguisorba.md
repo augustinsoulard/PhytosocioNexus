@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pimpinella minor (Scop.) Lam., 1779 (cd_nom 113581)
+- Pimpinella sanguisorba (L.) Gaertn., 1788 (cd_nom 113594)
+- Poterium minus (Scop.) Gray, 1821 (cd_nom 115782)
+- Sanguisorba minor Scop., 1771 (cd_nom 120753)

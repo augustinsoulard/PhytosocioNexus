@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Geranium core Kostel., 1836 (cd_nom 100046)
+- Geranium malvaceum Burm.f., 1759 (cd_nom 100091)
+- Geranium malvaceum Wahlenb., 1824 (cd_nom 100092)
+- Geranium propinquum Salisb., 1796 (cd_nom 100129)
+- Geranium rotundifolium var. pinnatifidum Picard, 1837 (cd_nom 100124)
+- Geranium rotundifolium var. strictum Picard, 1837 (cd_nom 100157)
+- Geranium viscidulum Fr. (cd_nom 100170)

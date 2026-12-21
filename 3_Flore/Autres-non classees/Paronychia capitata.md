@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ferriera nivea (DC.) Bubani, 1901 (cd_nom 98009)
+- Illecebrum capitatum L., 1753 (cd_nom 103521)
+- Illecebrum herniarioides Pourr., 1788 (cd_nom 103523)
+- Illecebrum niveum (DC.) Pers., 1805 (cd_nom 103529)
+- Paronychia capitata subsp. nivea (DC.) Maire & Weiller, 1963 (cd_nom 138612)
+- Paronychia davei (Sennen) Sennen, 1916 (cd_nom 112436)
+- Paronychia nivea DC., 1804 (cd_nom 112452)
+- Paronychia rigida Moench, 1794 (cd_nom 112455)

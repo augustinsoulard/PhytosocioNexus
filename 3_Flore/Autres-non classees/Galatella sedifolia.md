@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aster acris L., 1763 (cd_nom 84620)
+- Aster punctatus Waldst. & Kit., 1805 (cd_nom 84698)
+- Aster sedifolius L., 1753 (cd_nom 84711)
+- Aster sedifolius subsp. acris (L.) P.Fourn., 1939 (cd_nom 131893)
+- Galatella punctata (Waldst. & Kit.) Nees, 1818 (cd_nom 99246)

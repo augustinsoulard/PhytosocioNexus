@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : E
+
+## Synonymes
+- Ranunculus stagnatilis Wallr., 1822 (cd_nom 117238)

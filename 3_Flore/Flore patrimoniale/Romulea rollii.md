@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Bulbocodium flaveolum (Jord. & Fourr.) Kuntze, 1891 (cd_nom 1051002)
+- Bulbocodium rollii (Parl.) Kuntze, 1891 (cd_nom 86945)
+- Romulea affinis Jord. & Fourr., 1903 (cd_nom 117881)
+- Romulea bulbocodium subsp. flaveola (Jord. & Fourr.) K.Richt., 1890 (cd_nom 139981)
+- Romulea columnae subsp. rollii (Parl.) Marais, 1976 (cd_nom 139990)
+- Romulea flaveola Jord. & Fourr., 1868 (cd_nom 117896)
+- Romulea ramiflora proles rollii (Parl.) Rouy, 1912 (cd_nom 153877)
+- Romulea ramiflora subsp. rollii (Parl.) Litard., 1919 (cd_nom 139993)
+- Romulea ramiflora subsp. rollii (Parl.) P. Fourn., 1935 (cd_nom 139994)

@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium rigidum subsp. insuetum (Jord.) Sudre, 1902 (cd_nom 136330)

@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus prostratus Brign., 1810 (cd_nom 105248)
+- Lathyrus setifolius proles gouanii Rouy, 1899 (cd_nom 153421)
+- Lathyrus setifolius var. alatus Foucaud & Simon, 1898 (cd_nom 148101)
+- Lathyrus setifolius var. heterocarpus Loret & Barrandon, 1876 (cd_nom 148102)
+- Lathyrus setifolius var. setifolius L., 1753 (cd_nom 148103)
+- Orobus setifolius (L.) Philippe, 1859 (cd_nom 111752)
+- Vicia amphicarpos Gouan, 1796 (cd_nom 129106)

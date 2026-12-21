@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Centaurea aterrima Hayek, 1899 (cd_nom 89526)
+- Centaurea jacea subsp. nigra (L.) Bonnier & Layens, 1894 (cd_nom 132911)
+- Centaurea nemoralis subsp. obscura (Jord.) Berher, 1887 (cd_nom 132943)
+- Centaurea nigra subsp. nigra L., 1753 (cd_nom 132951)
+- Centaurea obscura Jord., 1854 (cd_nom 89657)
+- Cyanus niger (L.) Gaertn., 1791 (cd_nom 93676)
+- Jacea nigra (L.) Hill, 1769 (cd_nom 103969)
+- Jacea nigra (L.) Lam., 1779 (cd_nom 161134)
+- Jacea vulgaris Bernh., 1800 (cd_nom 103982)
+- Phrygia nigra (L.) Gray, 1821 (cd_nom 113279)
+- Platylophus obscurus (Jord.) Fourr., 1869 (cd_nom 114040)
+- Rhaponticum ciliatum Lam., 1779 (cd_nom 117571)
+- Setachna nigra (L.) Dulac, 1867 (cd_nom 123098)

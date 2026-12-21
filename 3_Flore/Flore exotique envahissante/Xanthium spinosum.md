@@ -40,18 +40,18 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L’espèce peut concurrencer à la fois directement et indirectement les espèces indigènes. Les peuplements monospécifiques de cette plante observées sur les berges des rivières augmentent leur érosion et leur sapement.
-**Impacts sanitaires** : **Local : **En région PACA et Occitanie : Aucun cas d'intoxication humaine n'est connu actuellement.
+**Impacts écologiques** : **D'après la bibliographie:** L’espèce peut concurrencer à la fois directement et indirectement les espèces indigènes. Les peuplements monospécifiques de cette plante observées sur les berges des rivières augmentent leur érosion et leur sapement.
+**Impacts sanitaires** : **Local:** En région PACA et Occitanie : Aucun cas d'intoxication humaine n'est connu actuellement.
 
-**D'après la bibliographie : **Les graines de *Xanthium spinosum* sont toxiques et contiennent de l’hydroquinone, tout comme ses cotylédons et la plante peut être toxique pour le bétail, particulièrement les chevaux et les porcs.
+**D'après la bibliographie:** Les graines de *Xanthium spinosum* sont toxiques et contiennent de l’hydroquinone, tout comme ses cotylédons et la plante peut être toxique pour le bétail, particulièrement les chevaux et les porcs.
 
 Leur ingestion engendre des nausées, des dépressions, pouvant entraîner la mort quelques heures à trois jours après l’ingestion.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La lampourde épineuse entre en concurrence avec des cultures agricoles telles que le soja et le coton, conduisant à un rendement considérablement réduit (Auld *et al.*, 1999). Des pertes de rendement de 60-70% pour le soja ont été observées (Mirshekari & Siyami, 2013).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La lampourde épineuse entre en concurrence avec des cultures agricoles telles que le soja et le coton, conduisant à un rendement considérablement réduit (Auld *et al.*, 1999). Des pertes de rendement de 60-70% pour le soja ont été observées (Mirshekari & Siyami, 2013).
 
 **Gestion** :
 - **Prévention** : La prévention et la **détection précoce** (avec arrachage rapide) des nouvelles populations sont les stratégies les plus efficaces pour éviter l'installation de grandes populations de lampourdes épineuses. Cette plante est à surveiller car, compte tenu de la longévité des graines et de leur toxicité, elle peut persister sur des secteurs sur de longues périodes.
 - **Méthodes de contrôle ou d’éradication manuelles** : L'**étêtage** manuel des fruits est la méthode la plus efficace pour limiter la progression de la population. Cette méthode doit être réalisée avant la maturité des fruits. L'**arrachage manuel **peut être facilement effectué sur les pieds individuels après la floraison.
-- **Méthodes de contrôle ou d’éradication mécaniques** : La** fauche précoce** peut être envisagée pour contrôler les populations de *Xanthium spinosum*. Cette espèce se reproduisant uniquement par voie sexuée, la suppression des graines pendant plusieurs années peut donner de bons résultats.
+- **Méthodes de contrôle ou d’éradication mécaniques** : La **fauche précoce** peut être envisagée pour contrôler les populations de *Xanthium spinosum*. Cette espèce se reproduisant uniquement par voie sexuée, la suppression des graines pendant plusieurs années peut donner de bons résultats.
 - **Méthodes de contrôle ou d’éradication chimiques** : Il n'y a actuellement aucun retour d'expérience connu sur l'efficacité de l'utilisation de techniques chimiques sur cette espèce. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes inefficaces ou inappropriées** : Ne pas entreprendre une action sans suivi régulier.
 - **Gestion des déchets** : Les plantes devront être **incinérées** pour s’assurer que les graines soient bien détruites.
@@ -63,11 +63,11 @@ Leur ingestion engendre des nausées, des dépressions, pouvant entraîner la mo
 - **Mirshekari B. & Siyami R., 2013**. Determination of the best weeds control period in a soybean (*Glycine max*) new released hybrid: Williams. *International Journal of Biosciences* 3(6): 45-48. Disponible sur : http://www.innspub.net/wp-content/uploads/2013/06/IJB-V3No6-p45-48.pdf
 - **Mitch L. W., 1987**. Cockleburs. *Weed Technology,* 1(4): 359-360
 - **Pitcher D., 1989**. *Xanthium spinosum*, Spiny Cocklebur. Element Stewardship. Arlington, *USA: The Nature Conservancy*, 10 p.
-- **Tison J., Jauzein P. & ****Michaud H., 2014**. Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.). 2078 p.
+- **Tison J., Jauzein P. & Michaud H., 2014**. Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.). 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Xanthium spinosum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MR, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MR, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Xanthium spinosum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=130491)
 
@@ -89,3 +89,9 @@ Leur ingestion engendre des nausées, des dépressions, pouvant entraîner la mo
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acanthoxanthium spinosum (L.) Fourr., 1869 (cd_nom 79718)
+- Xanthium canescens (Costa) Widder (cd_nom 811182)
+- Xanthium spinosum f. inerme (Bel) O.Bolòs & Vigo, 1988 (cd_nom 162420)
+- Xanthium spinosum var. inerme Bel, 1893 (cd_nom 162419)

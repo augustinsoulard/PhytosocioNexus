@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Lapathum hortense Lam., 1779 (cd_nom 104953)
+- Rumex aquaticus subsp. patientia (L.) Bonnier & Layens, 1894 (cd_nom 140349)
+- Rumex interruptus Rech.f., 1934 (cd_nom 1006931)

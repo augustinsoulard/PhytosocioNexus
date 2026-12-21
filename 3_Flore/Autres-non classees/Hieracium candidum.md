@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium candidissimum Pourr. ex Timb.-Lagr., 1885 (cd_nom 101770)
+- Hieracium eriocerinthe subsp. candidum (Scheele) H.J.Coste, 1906 (cd_nom 154804)
+- Hieracium leucodermum Arv.-Touv. & Gaut., 1912 (cd_nom 102155)
+- Hieracium mixtum subsp. candidum (Scheele) Bonnier, 1924 (cd_nom 135927)
+- Hieracium rotundellum Jeanb. & Timb.-Lagr., 1879 (cd_nom 102474)
+- Hieracium saxatile subsp. candidum (Scheele) Nyman, 1879 (cd_nom 136373)

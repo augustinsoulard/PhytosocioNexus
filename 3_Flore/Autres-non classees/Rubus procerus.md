@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus discolor auct. non Weihe & Nees, 1824 p.p. (cd_nom 719136)
+- Rubus hedycarpus subsp. macrostemon Focke, 1877 (cd_nom 140216)
+- Rubus hedycarpus subsp. procerus (P.J.Müll. ex Boulay) Tourlet, 1908 (cd_nom 140217)
+- Rubus hedycarpus var. procerus (P.J.Müll. ex Boulay) Boulay, 1900 (cd_nom 150994)
+- Rubus macrostemon (Focke) Caflisch, 1878 (cd_nom 119203)
+- Rubus praecox auct. non Bertol., 1842 (cd_nom 119276)
+- Rubus pubescens subsp. macrostemon (Focke) Nyman, 1878 (cd_nom 140259)
+- Rubus robustus P.J. Müll., 1859 (cd_nom 966706)

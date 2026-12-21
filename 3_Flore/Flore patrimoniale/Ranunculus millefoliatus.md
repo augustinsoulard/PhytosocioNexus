@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ranunculus chaerophyllos subsp. millefoliatus (Vahl) Bonnier, 1912 (cd_nom 155029)
+- Ranunculus meifolius Pomel, 1874 (cd_nom 117116)
+- Ranunculus spreitzenhoferi Heldr., 1878 (cd_nom 117236)

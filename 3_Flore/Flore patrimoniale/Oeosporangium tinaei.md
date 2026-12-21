@@ -39,3 +39,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Allosorus tinaei (Tod.) Christenh., 2012 (cd_nom 717073)
+- Cheilanthes corsica Reichst. & Vida, 1973 (cd_nom 90580)
+- Cheilanthes corsica Reichst. & Vida ex Rasbach & Reichst., 1977 (cd_nom 90581)
+- Cheilanthes hispanica auct. non Mett., 1859 (cd_nom 1046448)
+- Cheilanthes odora auct. non Sw., 1806 p.p. (cd_nom 1046449)
+- Cheilanthes pteridioides subsp. tinaei (Tod.) O.Bolòs, Vigo, Massales & Ninot, 1990 (cd_nom 1046952)
+- Cheilanthes tinaei Tod., 1866 (cd_nom 90593)
+- Cheilanthes x duriensis Mendonça & Vasc., 1956 (cd_nom 90582)
+- Hemionitis tinaei (Tod.) Christenh., 2018 (cd_nom 959233)

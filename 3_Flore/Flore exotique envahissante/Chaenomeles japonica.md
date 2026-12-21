@@ -33,3 +33,11 @@ sources:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Chaenomeles japonica var. alpina Maxim. (cd_nom 145448)
+- Chaenomeles japonica var. pygmaea Maxim. (cd_nom 145449)
+- Chaenomeles maulei (T.Moore) C.K.Schneid., 1906 (cd_nom 90309)
+- Cydonia japonica (Thunb.) Pers., 1806 (cd_nom 93728)
+- Cydonia maulei T.Moore, 1875 (cd_nom 93733)
+- Pyrus japonica Thunb., 1784 (cd_nom 116588)

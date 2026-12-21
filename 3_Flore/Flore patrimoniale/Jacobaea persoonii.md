@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Senecio incanus subsp. italicus (Pers.) Arcang., 1882 (cd_nom 140958)
+- Senecio incanus subsp. persoonii (De Not.) Nyman, 1879 (cd_nom 140959)
+- Senecio incanus var. italicus Pers., 1807 (cd_nom 621743)
+- Senecio persoonii De Not., 1844 (cd_nom 122686)

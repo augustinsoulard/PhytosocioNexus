@@ -34,3 +34,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Origanum serpyllum (L.) Kuntze, 1891 (cd_nom 111285)
+- Serpyllum vulgare Fourr., 1869 (cd_nom 122911)
+- Thymus campestris Salisb., 1796 (cd_nom 126499)

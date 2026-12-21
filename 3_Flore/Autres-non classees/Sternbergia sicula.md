@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Sternbergia lutea subsp. sicula (Tineo ex Guss.) D.A.Webb, 1978 (cd_nom 621623)

@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cardia ciliata Dulac, 1867 (cd_nom 88020)
+- Veronica bibarbata Stokes, 1812 (cd_nom 128813)
+- Veronica ericetorum Opiz, 1825 (cd_nom 128858)
+- Veronica glabriuscula Opiz, 1825 (cd_nom 128874)
+- Veronica hirsutissima Opiz, 1825 (cd_nom 128881)
+- Veronica petiolata Opiz, 1825 (cd_nom 128957)
+- Veronica pulchella Salisb., 1796 (cd_nom 128979)
+- Veronicella chamaedrys (L.) Fourr., 1869 (cd_nom 129064)

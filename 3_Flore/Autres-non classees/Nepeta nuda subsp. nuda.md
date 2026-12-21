@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cataria paniculata Moench, 1802 (cd_nom 89347)
+- Cataria violacea (L.) Moench, 1794 (cd_nom 89350)
+- Nepeta nuda proles violacea (L.) Rouy, 1909 (cd_nom 153526)
+- Nepeta nuda subsp. pannonica (L.) Gams, 1927 (cd_nom 138055)
+- Nepeta nuda subsp. violacea (L.) P.Fourn., 1937 (cd_nom 138056)
+- Nepeta nuda var. pannonica (L.) Nyman, 1881 (cd_nom 1031770)
+- Nepeta nuda var. violacea (L.) Nyman, 1881 (cd_nom 1031771)
+- Nepeta paniculata Crantz, 1769 (cd_nom 109535)
+- Nepeta pannonica L., 1753 (cd_nom 109537)
+- Nepeta violacea L., 1753 (cd_nom 109539)

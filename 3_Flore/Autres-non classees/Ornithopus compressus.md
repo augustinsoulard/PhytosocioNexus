@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ornithopodium compressum (L.) All., 1785 (cd_nom 111397)
+- Ornithopodium egoceraton Bubani, 1899 (cd_nom 111398)

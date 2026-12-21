@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Alectorolophus minor var. fallax Wimm. & Grab., 1827 (cd_nom 143227)
+- Alectorolophus parviflorus proles fallax (Wimm. & Grab.) Rouy, 1909 (cd_nom 152680)

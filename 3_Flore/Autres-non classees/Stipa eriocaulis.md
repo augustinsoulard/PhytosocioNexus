@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Stipa pennata subsp. eriocaulis (Borbás) Martinovský & Skalický, 1969 (cd_nom 141479)

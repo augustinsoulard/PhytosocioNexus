@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x wintonii Druce ex E.G.Camus, 1928 (cd_nom 111225)

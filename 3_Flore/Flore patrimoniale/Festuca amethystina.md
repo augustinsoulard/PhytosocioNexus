@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 2
+
+## Synonymes
+- Festuca ambigua Songeon, 1907 (cd_nom 98059)
+- Festuca capillata Lam., 1779 (cd_nom 98131)
+- Festuca heterophylla var. mutica Neilr., 1859 (cd_nom 146817)
+- Festuca ovina subsp. capillata (Heynh.) Arcang., 1894 (cd_nom 134574)
+- Festuca ovina var. amethystina Perrier, 1917 (cd_nom 146866)
+- Festuca ovina var. amethystina (L.) Asch. & Graebn., 1900 (cd_nom 146867)
+- Festuca ovina var. capillata (Mérat) Heynh., 1840 (cd_nom 146872)
+- Festuca ovina var. capillata (Heynh.) Hack., 1882 (cd_nom 619457)
+- Festuca ovina var. capillata (Heynh.) Alef., 1866 (cd_nom 772902)
+- Festuca violacea var. mutica Kumm. & Sendtn., 1859 (cd_nom 147074)
+- Poa capillata Mérat, 1812 (cd_nom 1042000)

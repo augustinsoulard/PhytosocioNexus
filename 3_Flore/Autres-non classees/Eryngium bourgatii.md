@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Eryngium amethysteum Lam., 1779 (cd_nom 97135)
+- Eryngium amethystinum Dulac, 1867 (cd_nom 97137)
+- Eryngium bourgatii subsp. hispanicum (Lange) Rivas Mart., Fern.Gonz. & Sánchez Mata, 1986 (cd_nom 160197)
+- Eryngium bourgatii var. hispanicum Lange, 1874 (cd_nom 146525)
+- Eryngium bourgatii var. pyrenaicum Lange, 1974 (cd_nom 146526)
+- Eryngium pallescens Mill., 1768 (cd_nom 1003558)
+- Eryngium tournefortii Bubani, 1899 (cd_nom 97149)

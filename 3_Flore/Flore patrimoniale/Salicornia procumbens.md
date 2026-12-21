@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Sarcathria procumbens (Sm.) Raf., 1837 (cd_nom 120838)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Sagina glabra var. corsica Gren. & Godr., 1848 (cd_nom 161971)
+- Spergula pilifera DC., 1805 (cd_nom 124522)

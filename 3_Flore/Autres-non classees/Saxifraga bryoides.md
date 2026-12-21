@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Ciliaria bryoides (L.) Haw., 1821 (cd_nom 91208)
+- Saxifraga aspera proles bryoides (L.) Rouy & E.G.Camus, 1901 (cd_nom 153955)
+- Saxifraga aspera subsp. bryoides (L.) Nyman, 1879 (cd_nom 140599)
+- Saxifraga aspera subsp. bryoides (L.) Gaudin (cd_nom 620601)
+- Saxifraga aspera var. bryoides (L.) DC., 1805 (cd_nom 151215)
+- Saxifraga bryoides var. arvernica Chass. (cd_nom 719366)
+- Saxifraga squarrosa Woł., 1876 (cd_nom 121187)

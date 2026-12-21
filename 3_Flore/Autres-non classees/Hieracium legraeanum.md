@@ -24,3 +24,6 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium leptocladum subsp. legraeanum (Arv.-Touv.) Zahn, 1921 (cd_nom 135890)

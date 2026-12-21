@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium adiantum-nigrum f. lancifolium Heufl., 1856 (cd_nom 143980)
+- Asplenium lucidum Salisb., 1796 (cd_nom 84500)
+- Asplenium nigrum Lam., 1779 (cd_nom 84510)
+- Phyllitis lancifolia Moench, 1802 (cd_nom 113297)
+- Trichomanes nigrum Bubani, 1902 (cd_nom 127173)

@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Strateuma militaris (L.) Salisb., 1812 (cd_nom 125217)

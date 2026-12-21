@@ -40,3 +40,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carduus ambiguus Pers., 1807 (cd_nom 88068)
+- Carduus helenioides Lam., 1785 (cd_nom 88126)
+- Carduus heterophyllus L., 1753 (cd_nom 88127)
+- Carduus polymorphus Lapeyr., 1782 (cd_nom 88187)
+- Carduus x heleniifolius Salisb., 1796 (cd_nom 88254)
+- Cirsium helenioides auct. non (L.) Hill, 1768, sensu K.Werner (cd_nom 91345)
+- Cirsium heterophyllum var. diversifolium Wimm., 1840 (cd_nom 145563)
+- Cirsium heterophyllum var. incisum DC., 1838 (cd_nom 145564)
+- Cirsium heterophyllum var. integrifolium Wimm., 1840 (cd_nom 145565)
+- Cnicus heterophyllus (L.) Willd., 1803 (cd_nom 91970)

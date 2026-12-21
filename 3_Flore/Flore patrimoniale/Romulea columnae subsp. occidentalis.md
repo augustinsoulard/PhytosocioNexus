@@ -21,3 +21,13 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : régionale
+
+## Synonymes
+- Ixia parviflora Salisb., 1796 (cd_nom 103937)
+- Romulea armoricana Jord., 1903 (cd_nom 117884)
+- Romulea columnae subsp. coronata (Merino) Merino, 1909 (cd_nom 139987)
+- Romulea columnae subsp. coronata (Merino) Merino ex M. Laínz, 2000 (cd_nom 1051042)
+- Romulea columnae var. occidentalis Bég., 1908 (cd_nom 150600)
+- Romulea parviflora (Salisb.) Britten, 1914 (cd_nom 117913)
+- Trichonema coronatum Merino, 1897 (cd_nom 1051036)
+- Trichonema parviflorum (Salisb.) Gray, 1822 (cd_nom 127184)

@@ -30,3 +30,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium jordanii Arv.-Touv., 1888 (cd_nom 102096)
+- Hieracium jordanii subsp. jordanii Arv.-Touv., 1888 (cd_nom 162550)
+- Hieracium lanatum subsp. phlomidifolium (Arv.-Touv.) Arv.-Touv., 1894 (cd_nom 135870)
+- Hieracium phlomidifolium Arv.-Touv., 1886 (cd_nom 102342)
+- Hieracium tomentosum subsp. phlomidifolium (Arv.-Touv.) Nägeli & Peter, 1889 (cd_nom 136435)
+- Hieracium tomentosum subsp. pteropogon (Arv.-Touv.) Nägeli & Peter, 1889 (cd_nom 136436)

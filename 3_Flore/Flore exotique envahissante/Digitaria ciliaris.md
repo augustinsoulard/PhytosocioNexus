@@ -51,3 +51,21 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Digitaria adscendens (Kunth) Henrard, 1934 (cd_nom 94968)
+- Digitaria chrysoblephara Fig. & De Not., 1852 (cd_nom 707941)
+- Digitaria ciliaris var. chrysoblephara (Fig. & De Not.) R.R.Stewart, 1974 (cd_nom 789429)
+- Digitaria fimbriata Link, 1827 (cd_nom 707942)
+- Digitaria henryi Rendle, 1904 (cd_nom 454116)
+- Digitaria marginata Link, 1821 (cd_nom 707943)
+- Digitaria sanguinalis auct. non (L.) Scop., 1771, sensu Hitchc., 1936 (cd_nom 633142)
+- Digitaria sanguinalis auct. non (L.) Scop., 1771, sensu Luces (cd_nom 764287)
+- Panicum adscendens Kunth, 1816 (cd_nom 160037)
+- Panicum ciliare Retz., 1786 (cd_nom 454160)
+- Panicum sanguinale auct. non L., 1753, sensu Pulle (cd_nom 764487)
+- Panicum sanguinale var. ciliare (Retz.) Trin. (cd_nom 455459)
+- Panicum sanguinale var. inaequale (Link) Trin. ex Endl. (cd_nom 455521)
+- Paspalum ciliare (Retz.) DC., 1815 (cd_nom 1002741)
+- Paspalum inaequale Link, 1821 (cd_nom 455522)
+- Syntherisma sanguinalis auct. non (L.) Dulac, 1867, sensu Hitchc. (cd_nom 764622)

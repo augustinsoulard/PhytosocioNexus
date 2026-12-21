@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Allium dioscoridis Sm., 1809 (cd_nom 956268)
+- Allium siculum subsp. dioscoridis (Sm.) K.Richt, 1890 (cd_nom 789260)
+- Allium siculum subsp. siculum Ucria, 1793 (cd_nom 719214)
+- Nectaroscordum bulgaricum Janka, 1873 (cd_nom 789053)
+- Nectaroscordum siculum (Ucria) Lindl., 1836 (cd_nom 109470)
+- Nectaroscordum siculum subsp. bulgaricum (Janka) Stearn, 1978 (cd_nom 789259)
+- Nectaroscordum siculum subsp. siculum (Ucria) Lindl., 1836 (cd_nom 138045)
+- Trigonea sicula (Ucria) Parl., 1839 (cd_nom 127551)

@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Anisophyllum polygonifolium (L.) Haw., 1812 (cd_nom 82766)
+- Chamaesyce polygonifolia (L.) Small, 1903 (cd_nom 90538)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Crucifera tomentosa (Clairv.) E.H.L.Krause, 1902 (cd_nom 93429)
+- Draba rhaetica Brügger, 1882 (cd_nom 95351)
+- Draba stellata auct. non Jacq., 1762, sensu Chater, 1964 (cd_nom 95360)
+- Draba tomentosa subsp. tomentosa Clairv., 1811 (cd_nom 133951)

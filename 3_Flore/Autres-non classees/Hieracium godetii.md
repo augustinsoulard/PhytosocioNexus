@@ -29,3 +29,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium cottetii subsp. hispidulum (Arv.-Touv.) Zahn, 1914 (cd_nom 968256)
+- Hieracium hispidulum Arv.-Touv., 1888 (cd_nom 102052)
+- Hieracium leucophaeum subsp. petrophilum (Godet ex Fr.) Zahn, 1921 (cd_nom 135895)
+- Hieracium leucophaeum var. petrophilum Godet, 1869 (cd_nom 968261)

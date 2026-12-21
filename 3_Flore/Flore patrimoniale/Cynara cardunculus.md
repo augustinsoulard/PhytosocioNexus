@@ -51,3 +51,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cnicus communis Lam., 1779 (cd_nom 91955)
+- Cynara cardunculus proles corsica (Viv.) Rouy, 1905 (cd_nom 153035)
+- Cynara cardunculus subsp. cardunculus L., 1753 (cd_nom 133591)
+- Cynara cardunculus var. altilis DC., 1838 (cd_nom 145816)
+- Cynara cardunculus var. cardunculus L., 1753 (cd_nom 145817)
+- Cynara corsica Viv., 1824 (cd_nom 93786)
+- Cynara horrida Aiton, 1789 (cd_nom 93789)
+- Cynara humilis Viv., 1825 (cd_nom 93791)
+- Cynara scolymus subsp. cardunculus (L.) Bonnier & Layens, 1894 (cd_nom 133593)
+- Cynara sylvestris Bubani, 1899 (cd_nom 93796)

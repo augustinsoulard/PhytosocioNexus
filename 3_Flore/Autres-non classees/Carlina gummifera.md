@@ -20,3 +20,11 @@ auteurs:
 * **Indigénat (TAXREF v18)** : W
 * **Liste rouge nationale** : RE
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Acarna gummifera (L.) Willd., 1803 (cd_nom 79726)
+- Atractylis gummifera L., 1753 (cd_nom 85022)
+- Carthamus gummiferus (L.) Lam., 1785 (cd_nom 89229)
+- Chamaeleon gummifer (L.) Cass., 1827 (cd_nom 90443)
+- Chameleon gummifer (L.) Cass., 1827 (cd_nom 90548)
+- Cirsellium gummiferum (L.) Brot., 1804 (cd_nom 91270)

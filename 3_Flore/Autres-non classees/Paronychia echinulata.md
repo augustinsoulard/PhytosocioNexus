@@ -40,3 +40,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Paronychia echinata DC., 1804 (cd_nom 112437)
+- Plottzia echinata Samp., 1914 (cd_nom 114069)

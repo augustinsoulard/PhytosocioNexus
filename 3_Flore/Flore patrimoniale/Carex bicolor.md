@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex androgyna Balb., 1792 (cd_nom 88343)
+- Carex cenisia Balb., 1804 (cd_nom 88417)
+- Vignea bicolor (All.) Rchb., 1830 (cd_nom 129365)

@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Allium coloratum Dulac, 1867 (cd_nom 81348)
+- Allium tenuifolium Salisb., 1796 (cd_nom 81531)
+- Ascalonicum schoenoprasum (L.) P.Renault, 1804 (cd_nom 84238)
+- Cepa schoenoprasa (L.) Moench, 1794 (cd_nom 89912)
+- Cepa tenuifolia Gray, 1822 (cd_nom 89913)
+- Porrum schoenoprasum (L.) Schur, 1866 (cd_nom 115197)
+- Schoenissa schoenoprasa (L.) Salisb., 1866 (cd_nom 121546)
+- Schoenoprasum vulgare Fourr., 1869 (cd_nom 121561)

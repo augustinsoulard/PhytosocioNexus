@@ -19,3 +19,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Directive Habitats** : CDH2
 * **Protection** : nationale
+
+## Synonymes
+- Campylopus viridis Sull. & Lesq., 1856 (cd_nom 1078416)
+- Paraleucobryum viride (Sull. & Lesq.) Popd. (cd_nom 787543)

@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Populus australis Ten., 1830 (cd_nom 115112)
+- Populus freynii (Hervier) Dode, 1905 (cd_nom 115130)
+- Populus graeca auct. non Aiton, 1789, sensu Griseb., 1846 (cd_nom 115133)
+- Populus lepida Dode, 1905 (cd_nom 115140)
+- Populus sylvicola Dode, 1905 (cd_nom 115153)
+- Populus tremula var. dodeana Rouy, 1910 (cd_nom 149996)
+- Populus tremula var. freynii Hervier, 1896 (cd_nom 149997)
+- Populus tremula var. villosa (Láng ex Rchb.) Peterm., 1849 (cd_nom 149998)
+- Populus villosa Láng, 1824 (cd_nom 115163)
+- Populus villosa Láng ex Rchb., 1830 (cd_nom 115164)
+- Tremula vulgaris Opiz, 1852 (cd_nom 127118)

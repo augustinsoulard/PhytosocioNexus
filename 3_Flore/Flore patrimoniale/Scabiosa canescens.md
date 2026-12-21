@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Asterocephalus suaveolens (Desf. ex DC.) Wallr., 1822 (cd_nom 84762)
+- Scabiosa columbaria subsp. suaveolens (Desf. ex DC.) Bonnier & Layens, 1894 (cd_nom 140720)
+- Scabiosa suaveolens Desf. ex DC., 1805 (cd_nom 121405)

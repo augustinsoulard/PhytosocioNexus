@@ -40,3 +40,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Lotus aristatus DC., 1813 (cd_nom 988024)
+- Lotus coimbrensis Brot. ex Willd., 1802 (cd_nom 106648)
+- Lotus glaberrimus DC., 1813 (cd_nom 988068)

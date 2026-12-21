@@ -30,3 +30,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium chaboissaei subsp. adenophanum (Arv.-Touv.) Zahn, 1921 (cd_nom 135524)
+- Hieracium floccosum Arv.-Touv., 1888 (cd_nom 611255)

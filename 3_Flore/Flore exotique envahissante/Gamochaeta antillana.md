@@ -48,3 +48,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Gamochaeta falcata auct. non (Lam.) Cabrera, 1961 (cd_nom 99645)
+- Gamochaeta pensylvanica auct. non (Willd.) Cabrera, 1961 (cd_nom 943942)
+- Gamochaeta purpurea auct. non (L.) Cabrera, 1961, sensu Fournet, 1878 (cd_nom 633717)
+- Gamochaeta subfalcata (Cabrera) Cabrera, 1961 (cd_nom 99650)
+- Gnaphalium americanum auct. non Mill., 1768, sensu Duss, 1897 (cd_nom 633779)
+- Gnaphalium antillanum Urb., 1915 (cd_nom 619556)
+- Gnaphalium falcatum auct. non Lam., 1788 (cd_nom 100459)
+- Gnaphalium pensylvanicum auct. non Willd., 1809 (cd_nom 896718)
+- Gnaphalium purpureum auct. non L., 1753, sensu Duss, 1897 (cd_nom 633780)
+- Gnaphalium subfalcatum Cabrera, 1941 (cd_nom 100514)

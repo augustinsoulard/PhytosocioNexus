@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Medicago gladiata (Steven ex M.Bieb.) E.H.L.Krause, 1901 (cd_nom 107617)
+- Telis gladiata (M.Bieb.) Kuntze, 1891 (cd_nom 125859)
+- Trigonella foenum-graecum subsp. gladiata (M.Bieb.) Bonnier & Layens, 1894 (cd_nom 154902)
+- Trigonella foenum-graecum subsp. gladiata P.Fourn., 1936 (cd_nom 154903)
+- Trigonella prostrata DC., 1815 (cd_nom 127573)

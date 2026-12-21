@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Kali soda Moench, 1794 (cd_nom 104447)
+- Salsola acicularis Salisb., 1796 (cd_nom 120584)
+- Salsola decumbens Lam., 1779 (cd_nom 120592)
+- Salsola kali subsp. kali L., 1753 (cd_nom 140495)

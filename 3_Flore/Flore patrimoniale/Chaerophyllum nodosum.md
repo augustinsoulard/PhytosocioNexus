@@ -41,3 +41,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acularia nodosa (L.) Raf., 1840 (cd_nom 80147)
+- Anthriscus nodosa (L.) Pers., 1805 (cd_nom 82945)
+- Biasolettia nodosa (L.) Bertol., 1837 (cd_nom 85924)
+- Myrrhis nodosa (L.) Lam., 1779 (cd_nom 109160)
+- Myrrhoides nodosa (L.) Cannon, 1968 (cd_nom 109170)
+- Physocaulis nodosus (L.) W.D.J.Koch, 1846 (cd_nom 113343)
+- Scandix nodosa L., 1753 (cd_nom 121446)
+- Torilis macrocarpa Gaertn., 1788 (cd_nom 126862)
+- Torilis tumida Moench, 1794 (cd_nom 126878)

@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Stemmacantha heleniifolia subsp. heleniifolia (Godr.) Dittrich, 1984 (cd_nom 141464)

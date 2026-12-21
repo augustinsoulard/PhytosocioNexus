@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cammarum hyemale (L.) Hill, 1756 (cd_nom 87596)
+- Cammarum hyemale (L.) Greene, 1897 (cd_nom 87597)
+- Helleborodes hyemalis (L.) Kuntze, 1891 (cd_nom 101180)
+- Helleborus hyemalis L., 1753 (cd_nom 101190)
+- Helleborus monanthos Moench, 1794 (cd_nom 101195)
+- Koellea hyemalis (L.) Biria, 1811 (cd_nom 104687)
+- Robertia hyemalis (L.) Mérat, 1812 (cd_nom 117833)

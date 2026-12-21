@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Trifolium repens subsp. giganteum (Lagr.-Foss.) Ponert, 1973 (cd_nom 141898)
+- Trifolium repens var. giganteum Lagr.-Foss., 1847 (cd_nom 152222)
+- Trifolium repens var. luxurians R.Lesson, 1835 (cd_nom 152224)

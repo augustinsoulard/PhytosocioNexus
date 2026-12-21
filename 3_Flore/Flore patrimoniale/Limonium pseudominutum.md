@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium minutum auct. non (L.) Chaz., 1790 (cd_nom 106087)
+- Statice minuta auct. non L., 1767 (cd_nom 124911)
+- Statice minuta var. microphylla Boiss., 1848 (cd_nom 154584)

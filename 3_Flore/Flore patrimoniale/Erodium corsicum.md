@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Erodium reichardii auct. non (Murray) DC., 1824, sensu P.Fourn., 1937 (cd_nom 96938)

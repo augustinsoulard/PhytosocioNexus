@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Blattaria virgata (Stokes) Fourr., 1869 (cd_nom 86091)
+- Verbascum annuum Mill., 1768 (cd_nom 128535)
+- Verbascum blattaria subsp. blattarioides (Lam.) Bonnier & Layens, 1894 (cd_nom 142087)
+- Verbascum blattarioides Lam., 1798 (cd_nom 128545)
+- Verbascum blattarioides var. crenatum Rouy, 1909 (cd_nom 152350)
+- Verbascum blattarioides var. sublobatum Rouy, 1909 (cd_nom 152352)
+- Verbascum celsiae Boiss., 1841 (cd_nom 128554)
+- Verbascum crystallostemon Weinm., 1818 (cd_nom 128564)
+- Verbascum glabrum Willd., 1809 (cd_nom 128582)
+- Verbascum grandiflorum Schrad., 1809 (cd_nom 128585)
+- Verbascum lanceolatum Kit., 1864 (cd_nom 128594)
+- Verbascum viscidulum Pers., 1806 (cd_nom 128668)

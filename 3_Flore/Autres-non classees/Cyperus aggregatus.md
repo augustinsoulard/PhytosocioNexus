@@ -34,3 +34,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cyperus cayennensis (Lam.) Britton, 1907 (cd_nom 632939)
+- Cyperus flavomariscus Griseb., 1864 (cd_nom 632956)
+- Cyperus flavus (Vahl) Nees, 1847 (cd_nom 614642)
+- Cyperus huarmensis (Kunth) M.C.Johnst., 1966 (cd_nom 763487)
+- Kyllinga cayennensis Lam., 1791 (cd_nom 634337)
+- Kyllinga squarrosa Baldwin, 1825 (cd_nom 763564)
+- Mariscus aggregatus Willd., 1809 (cd_nom 107372)
+- Mariscus cayennensis (Lam.) Urb., 1900 (cd_nom 630105)
+- Mariscus elatus Kunth, 1837 (cd_nom 763569)
+- Mariscus flavus Vahl, 1805 (cd_nom 107374)
+- Mariscus flavus var. humilis C.B.Clarke, 1895 (cd_nom 634614)
+- Mariscus flavus var. major Nees (cd_nom 763570)
+- Mariscus laevis Kunth, 1816 (cd_nom 763572)

@@ -34,3 +34,6 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Dimorphotheca ecklonis DC., 1838 (cd_nom 95013)

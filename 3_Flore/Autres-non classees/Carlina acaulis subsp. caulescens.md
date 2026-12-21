@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carlina acaulis f. caulescens (Lam.) Schübl. & G.Martens, 1834 (cd_nom 162463)
+- Carlina acaulis f. nana (Degen) Meusel & Werner, 1962 (cd_nom 161611)
+- Carlina acaulis f. simplex (Waldst. & Kit.) Nyman, 1879 (cd_nom 161612)
+- Carlina acaulis subsp. aggregata (Waldst. & Kit. ex Willd.) Hegi, 1928 (cd_nom 132842)
+- Carlina acaulis subsp. simplex (Waldst. & Kit.) Nyman, 1879 (cd_nom 132844)
+- Carlina acaulis var. alpina Jacq., 1762 (cd_nom 145248)
+- Carlina acaulis var. caulescens (Lam.) Gaudin, 1829 (cd_nom 145249)
+- Carlina aggregata Waldst. & Kit. ex Willd., 1803 (cd_nom 89148)
+- Carlina aggregata f. nana Degen, 1938 (cd_nom 961060)
+- Carlina caulescens Lam., 1779 (cd_nom 89151)
+- Carlina cirsioides Klokov, 1954 (cd_nom 89154)
+- Carlina simplex Waldst. & Kit., 1805 (cd_nom 89173)

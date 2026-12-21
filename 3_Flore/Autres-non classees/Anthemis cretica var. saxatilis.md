@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Anthemis saxatilis var. saxatilis DC. ex Willd., 1809 (cd_nom 143567)

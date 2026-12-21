@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Festuca cinerea var. glauca (Vill.) Stohr, 1960 (cd_nom 146678)
+- Festuca duriuscula var. glauca (Vill.) Bréb., 1835 (cd_nom 146711)
+- Festuca glauca Lam., 1788 (cd_nom 98257)
+- Festuca ovina subsp. glauca (Vill.) Čelak., 1867 (cd_nom 134578)
+- Festuca ovina var. glauca (Vill.) Bréb., 1835 (cd_nom 146878)

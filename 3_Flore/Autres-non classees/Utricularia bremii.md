@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Utricularia minor subsp. bremii (Heer ex Koell.) Nyman, 1881 (cd_nom 142042)
+- Utricularia minor var. bremii (Heer ex Koell.) Franch., 1885 (cd_nom 620988)
+- Utricularia pulchella C.B.Lehm., 1843 (cd_nom 128321)

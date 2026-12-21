@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Sonchus arvensis subsp. aquatilis (Pourr.) P.Fourn., 1940 (cd_nom 141300)
+- Sonchus maritimus subsp. aquatilis (Pourr.) Nyman, 1879 (cd_nom 141308)
+- Sonchus vulgaris subsp. aquatilis (Pourr.) Rouy, 1905 (cd_nom 141311)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Brimeura pouzolzii (J.Gay) Chouard (cd_nom 86477)
+- Charistemma fastigiata (Viv.) Janka, 1896 (cd_nom 90565)
+- Hyacinthus fastigiatus (Viv.) Bertol., 1830 (cd_nom 103070)
+- Hyacinthus pouzolzii J.Gay, 1827 (cd_nom 103085)
+- Scilla fastigiata Viv., 1825 (cd_nom 121618)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Linosyris montana (Ehrh. ex Hoffm.) Kuntze, 1891 (cd_nom 106270)
+- Thesium linophyllon subsp. montanum (Ehrh. ex Hoffm.) Čelak., 1871 (cd_nom 141648)
+- Thesium montanum Ehrh. ex Hoffm., 1791 (cd_nom 126307)
+- Thesium montanum Ehrh., 1790 (cd_nom 1077685)

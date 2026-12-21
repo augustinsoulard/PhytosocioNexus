@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Armeria alliacea subsp. ruscinonensis (Girard) O.Bolòs & Vigo, 1979 (cd_nom 131633)
+- Armeria canescens subsp. ruscinonensis (Girard) Malag., 1968 (cd_nom 154710)
+- Armeria maritima var. ruscinonensis (Girard) Lawr., 1940 (cd_nom 143803)
+- Statice ruscinonensis (Girard) Kuntze ex P.Fourn., 1937 (cd_nom 124928)

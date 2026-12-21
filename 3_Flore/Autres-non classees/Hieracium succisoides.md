@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium bicolor subsp. luzicola (Arv.-Touv.) Zahn, 1921 (cd_nom 135429)
+- Hieracium boutignyanum Arv.-Touv., 1894 (cd_nom 101728)
+- Hieracium gastonianum subsp. dulacianum Zahn, 1921 (cd_nom 135696)
+- Hieracium luzicola Arv.-Touv., 1913 (cd_nom 102177)

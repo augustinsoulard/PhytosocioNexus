@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Cotoneaster gesneri Kirschl., 1870 (cd_nom 92660)
+- Cotoneaster juranus Gand., 1875 (cd_nom 92669)
+- Cotoneaster obtusisepalus Gand., 1875 (cd_nom 92686)
+- Cotoneaster suboblongus Gand., 1875 (cd_nom 92708)
+- Cotoneaster vulgaris Lindl., 1822 (cd_nom 92712)
+- Gymnopyrenium vulgare (Lindl.) Dulac, 1867 (cd_nom 100658)
+- Mespilus cotoneaster L., 1753 (cd_nom 108412)
+- Ostinia cotoneaster (L.) Clairv., 1811 (cd_nom 111832)
+- Pyrus cotoneaster (L.) Moench, 1794 (cd_nom 116578)

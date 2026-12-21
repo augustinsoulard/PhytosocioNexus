@@ -8,3 +8,7 @@ auteurs:
 sources:
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
+
+## Synonymes
+- Diploschistes scruposus (Nyl.) Zahlbr. (cd_nom 55952)
+- Lichen scruposus Schreb., 1771 (cd_nom 840175)

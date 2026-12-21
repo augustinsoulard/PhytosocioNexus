@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Otites viridiflora (L.) Opiz, 1854 (cd_nom 111853)
+- Silene hornemannii Steud., 1841 (cd_nom 123503)
+- Silene lesbiaca P.Candargy, 1897 (cd_nom 123523)

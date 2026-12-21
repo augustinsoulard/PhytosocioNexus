@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix phylicifolia subsp. basaltica (H.J.Coste) O.Bolòs & Vigo, 1990 (cd_nom 140463)
+- Salix x altobracensis H.J.Coste, 1897 (cd_nom 120281)

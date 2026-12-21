@@ -20,3 +20,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : nationale
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Ophrys ciliata Biv., 1806 (cd_nom 110371)
+- Ophrys vernixia auct. non Brot., 1804 (cd_nom 110492)
+- Ophrys vernixia subsp. ciliata (Biv.) Kerguélen, 1987 (cd_nom 154947)
+- Ophrys vernixia subsp. ciliata (Biv.) Del Prete, 1984 (cd_nom 154948)

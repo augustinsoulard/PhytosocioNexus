@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 9
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Caulinia oceanica (L.) R.Br. ex DC., 1805 (cd_nom 89435)
+- Kernera oceanica (L.) Willd., 1806 (cd_nom 104486)
+- Posidonia caulini K.D.Koenig, 1805 (cd_nom 115221)
+- Taenidium oceanicum (L.) O.Targ.Tozz., 1826 (cd_nom 125398)
+- Zostera oceanica L., 1767 (cd_nom 130681)

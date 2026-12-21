@@ -27,3 +27,8 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Chamaesyce hirta (L.) Millsp., 1909 (cd_nom 447122)
+- Euphorbia globulifera Kunth, 1817 (cd_nom 633569)
+- Euphorbia pilulifera auct. non L., 1753, sensu Jacq., 1789 (cd_nom 902111)

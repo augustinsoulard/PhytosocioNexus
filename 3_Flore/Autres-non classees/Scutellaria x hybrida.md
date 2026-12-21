@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Scutellaria x martrinii Rouy, 1909 (cd_nom 122080)
+- Scutellaria x minoroides H. Lév., 1917 (cd_nom 122081)
+- Scutellaria x nicholsonii Taub., 1887 (cd_nom 122083)

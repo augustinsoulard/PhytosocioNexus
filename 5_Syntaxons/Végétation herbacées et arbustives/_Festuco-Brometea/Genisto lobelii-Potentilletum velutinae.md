@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à Genista lobelii et Potentilla cinerea f. velutina. Molin. 1934 ; Genistetum lobelii Molin. 1934 apud Braun-Blanq. et al. 1952.
 
 **Description :** Végétation herbacée vivace très diversifiée, riche en hémicryptophytes, mais structurée par des chaméphytes au port en boule caractéristique et en particulier par l'épineux Genista lobelii souvent associé à Santolina decumbens. Le recouvrement est variable mais généralement fort.
 
@@ -23,3 +22,7 @@ Chorologie BdR (13) : Crêtes des plus hauts massifs du département (Sainte-Vic
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Genisto%20lobelii-Potentilletum%20velutinae.png)
+
+## Synonymes
+- ass. à Genista lobelii et Potentilla cinerea f. velutina. Molin. 1934
+- Genistetum lobelii Molin. 1934 apud Braun-Blanq. et al. 1952

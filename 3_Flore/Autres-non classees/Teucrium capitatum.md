@@ -33,3 +33,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Teucrium commune subsp. capitatum (L.) Rouy, 1909 (cd_nom 141564)
+- Teucrium polium subsp. capitatum (L.) Arcang., 1882 (cd_nom 141573)

@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens comosa (A.Gray) Wiegand, 1897 (cd_nom 85948)
+- Bidens connata var. comosa A.Gray, 1867 (cd_nom 936853)

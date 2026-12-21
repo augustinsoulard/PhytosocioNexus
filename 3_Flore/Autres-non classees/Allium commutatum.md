@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Allium ampeloprasum subsp. bimetrale (Gand.) Hayek, 1932 (cd_nom 131148)
+- Allium ampeloprasum subsp. commutatum (Guss.) Cif. & Giacom., 1950 (cd_nom 131149)
+- Allium bimetrale Gand., 1916 (cd_nom 81328)
+- Allium rotundum subsp. commutatum (Guss.) Nyman, 1882 (cd_nom 131190)
+- Allium willdii Heldr., 1876 (cd_nom 81551)

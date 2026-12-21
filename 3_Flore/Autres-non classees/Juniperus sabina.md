@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Juniperus sabina var. cupressifolia Aiton, 1789 (cd_nom 147943)
+- Juniperus sabina var. macrocarpa St.-Lag., 1889 (cd_nom 147945)
+- Juniperus sabina var. tamariscifolia Aiton, 1789 (cd_nom 147946)
+- Sabina alpestris Jord., 1803 (cd_nom 1040563)
+- Sabina officinalis Garcke, 1858 (cd_nom 119735)
+- Sabina villarsii Jord., 1903 (cd_nom 983883)
+- Sabina vulgaris Antoine, 1857 (cd_nom 119736)

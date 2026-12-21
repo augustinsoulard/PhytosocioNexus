@@ -42,14 +42,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F **M** **A** **M** J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : Peuplements denses, formant une litière abondante enrichissant le sol en azote et en matière organique, impliquant une forte modification de la strate herbacée.
+**Impacts écologiques** : **Local:** En région PACA : Peuplements denses, formant une litière abondante enrichissant le sol en azote et en matière organique, impliquant une forte modification de la strate herbacée.
 
-**D'après la bibliographie : **Espèce particulièrement envahissante dans les systèmes dunaires du Portugal et d’Israël où elle a été introduite pour lutter contre l’érosion et stabiliser les dunes.
+**D'après la bibliographie:** Espèce particulièrement envahissante dans les systèmes dunaires du Portugal et d’Israël où elle a été introduite pour lutter contre l’érosion et stabiliser les dunes.
 Augmente la quantité d'azote dans le sol des zones envahies (CABI).
 Cette espèce forme des peuplements denses de semis suite à un incendie, surpassant les espèces indigènes ( CAL-IPC, 2020)
-**Impacts sanitaires** : **D'après la bibliographie : **Le pollen est considéré comme une source d'allergies possible (Brundu, 2018)
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Coûts élevés de l'application des mesures de contrôle (Invasoras, 2020)
-**Aspects positifs** : **D'après la bibliographie : ***A. saligna* est une espèce arborescente polyvalente: comme bois de chauffage, fourrage, et pour lutter contre l'érosion du sol (CABI).
+**Impacts sanitaires** : **D'après la bibliographie:** Le pollen est considéré comme une source d'allergies possible (Brundu, 2018)
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Coûts élevés de l'application des mesures de contrôle (Invasoras, 2020)
+**Aspects positifs** : **D'après la bibliographie:** *A. saligna* est une espèce arborescente polyvalente: comme bois de chauffage, fourrage, et pour lutter contre l'érosion du sol (CABI).
 
 **Gestion** :
 - **Prévention** : La plantation de l'espèce doit être évitée.
@@ -92,7 +92,7 @@ La **fauche (ou le débroussaillement)** permet d'épuiser les réserves du mimo
 
 Ces méthodes nécessitent une veille permanente et assidue sur la zone travaillée pour pister l'apparition de semis et les arracher. Pour les méthodes n'empêchant pas la fructification (écorçage et tire-sève), un passage sur la zone 1 fois tous les deux mois est nécessaire. Ces travaux peuvent être suivis de plantations d'espèces indigènes qui pourront à terme faire de l'ombre aux semis ou rejets de mimosas (Cabasse, 2015).
 - **Méthodes de contrôle ou d’éradication chimiques** : Il n'y a actuellement aucun retour d'expérience connu sur l'efficacité de l'utilisation de techniques chimiques sur cette espèce. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
-- **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Des essais de **contrôle biologique** se sont avérés concluants en Afrique du Sud, avec l’utilisation d’une** rouille**, *Uromycladium tepperianum* comme agent de contrôle. La densité des populations a été fortement réduite, ainsi que la longévité des arbres et le taux de reproduction (CABI).
+- **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Des essais de **contrôle biologique** se sont avérés concluants en Afrique du Sud, avec l’utilisation d’une **rouille**, *Uromycladium tepperianum* comme agent de contrôle. La densité des populations a été fortement réduite, ainsi que la longévité des arbres et le taux de reproduction (CABI).
 - **Autres méthodes de contrôle ou d’éradication** : La réduction de la banque de graine du sol s'effectue par un **brûlage dirigé**, avec un feu très lent.   L’**humidification** des sols permet également de réduire le taux de germination des graines (Cohen et al. 2008).
 - **Méthodes inefficaces ou inappropriées** : Ne pas entreprendre une action sans suivi régulier.
 
@@ -125,9 +125,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Jacquemin D., 1997**. *Mimosas pour le Climat Méditerranéen. Une étude du genre Acaouicia. *Editions Champflour. 127 p.
 - **Val'hor**. Code de conduite plantes envahissantes. https://www.codeplantesenvahissantes.fr/plantes-concernees/  (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2023**. Acacia saligna [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr* *Auteurs CBNMed : KD, MH, CC, CS*, *MF* *Révision : 2023*
-**Auteurs CBNMed** : KD, MH, CC, CS*, *MF* *Révision : 2023*
-**Révision** : 2023*
+**Citation recommandée** : **CBNMed, 2023**. *Acacia saligna* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr
+**Auteurs CBNMed** : KD, MH, CC, CS, MF
+**Révision** : 2023
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=79710)
 
@@ -149,3 +149,8 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Acacia cyanophylla Lindl., 1839 (cd_nom 79690)
+- Mimosa saligna Labill., 1807 (cd_nom 108575)
+- Racosperma salignum (Labill.) Pedley, 1987 (cd_nom 116861)

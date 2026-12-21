@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Jacobaea sylvatica (L.) Moench, 1794 (cd_nom 104001)
+- Moerkensteinia sylvatica (L.) Opiz, 1852 (cd_nom 108710)
+- Obaejaca sylvatica (L.) Cass., 1825 (cd_nom 109773)
+- Senecio lividus Nolte, 1826 (cd_nom 122657)
+- Senecio montanus L., 1754 (cd_nom 122666)
+- Senecio silvestris Grindel, 1803 (cd_nom 122720)

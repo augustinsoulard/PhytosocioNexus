@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Lamium corsicum Godr. & Gren., 1853 (cd_nom 104865)
+- Lamium garganicum subsp. corsicum (Godr. & Gren.) Mennema, 1989 (cd_nom 137075)
+- Lamium garganicum var. corsicum (Godr. & Gren.) Bég., 1903 (cd_nom 1036614)
+- Lamium longiflorum subsp. corsicum (Godr. & Gren.) Nyman, 1881 (cd_nom 137083)

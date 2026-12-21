@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus hedycarpus proles godronii (Lecoq & Lamotte) Boulay, 1900 (cd_nom 153897)
+- Rubus hedycarpus subsp. godronii (Lecoq & Lamotte) Asch. & Graebn., 1904 (cd_nom 140214)
+- Rubus hedycarpus subsp. godronii (Lecoq & Lamotte) Focke, 1902 (cd_nom 616390)
+- Rubus wahlbergii auct. non Arrh., 1839, sensu Godr. (cd_nom 119389)

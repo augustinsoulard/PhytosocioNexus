@@ -37,3 +37,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lolium arvense auct. non With., 1796, sensu Schrad., 1806 (cd_nom 106464)
+- Lolium arvense var. complanatum (Schrad.) Mutel, 1837 (cd_nom 148261)
+- Lolium complanatum Schrad., 1810 (cd_nom 106468)
+- Lolium linicola Sond. ex W.D.J.Koch, 1834 (cd_nom 106488)
+- Lolium linicola A.Braun, 1834 (cd_nom 621652)
+- Lolium linicola var. aristatum Döll, 1837 (cd_nom 148274)
+- Lolium linicola var. complanatum (Schrad.) W.D.J.Koch, 1844 (cd_nom 148275)
+- Lolium remotum var. aristatum (Döll) Asch., 1864 (cd_nom 148341)
+- Lolium remotum var. oliganthum Beck, 1890 (cd_nom 148342)
+- Lolium remotum var. rodriguezii Merino, 1904 (cd_nom 148343)
+- Lolium remotum var. submuticum Čelak., 1881 (cd_nom 148344)
+- Lolium temulentum subsp. linicola Berher, 1887 (cd_nom 612511)
+- Lolium temulentum subsp. remotum (Schrank) Á.Löve & D.Löve, 1975 (cd_nom 137421)
+- Lolium temulentum var. linicola Benth., 1878 (cd_nom 148375)
+- Lolium temulentum var. remotum (Schrank) Fiori, 1896 (cd_nom 148384)

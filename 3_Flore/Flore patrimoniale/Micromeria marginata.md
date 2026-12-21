@@ -41,3 +41,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Micronema piperella Schott, 1857 (cd_nom 108510)
+- Satureja marginata (Sm.) Greuter & Burdet, 1985 (cd_nom 120906)
+- Thymus marginatus Sm., 1791 (cd_nom 126544)
+- Thymus piperella auct. non L., 1767, sensu All., 1785 (cd_nom 619931)

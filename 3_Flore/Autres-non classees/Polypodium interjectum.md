@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Polypodium vulgare f. prionodes Asch., 1896 (cd_nom 1046374)
+- Polypodium vulgare subsp. prionodes (Asch.) Rothm., 1929 (cd_nom 139153)

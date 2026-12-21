@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Scleranthus perennis var. polycnemoides (Willk. & Costa) Vigo, 1983 (cd_nom 999452)
+- Scleranthus polycnemoides Willk. & Costa, 1859 (cd_nom 121841)

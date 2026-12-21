@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Medicago coronata Gaertn., 1791 (cd_nom 107594)
+- Medicago polymorpha var. tuberculata Retz., 1781 (cd_nom 148595)
+- Medicago polymorpha var. turbinata L., 1753 (cd_nom 148596)
+- Medicago spinulosa DC., 1815 (cd_nom 107720)
+- Medicago tuberculata (Retz.) Willd., 1802 (cd_nom 107740)
+- Medicago tuberculata var. brevispina Rouy, 1899 (cd_nom 148612)
+- Medicago turbinata subsp. spinulosa (DC.) Ponert, 1973 (cd_nom 137689)

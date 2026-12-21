@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Malope malacoides subsp. malacoides L., 1753 (cd_nom 137555)
+- Malope malacoides subsp. stipulacea (Cav.) Baker f., 1890 (cd_nom 137556)
+- Malope stipulacea Cav., 1801 (cd_nom 107199)
+- Malope stipulacea f. intermedia Batt., 1888 (cd_nom 107196)
+- Malva pedunculata Raf., 1810 (cd_nom 107297)

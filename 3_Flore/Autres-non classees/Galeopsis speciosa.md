@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Galeopsis cannabina Roth, 1788 (cd_nom 99283)
+- Galeopsis crenifrons Borbás, 1894 (cd_nom 99288)
+- Galeopsis leiotricha Borbás ex Heinr.Braun, 1889 (cd_nom 1036761)
+- Galeopsis speciosa var. boraei (Corb.) P.Fourn., 1937 (cd_nom 147235)
+- Galeopsis speciosa var. leiotricha Borbás, 1881 (cd_nom 99309)
+- Galeopsis tetrahit subsp. versicolor (Curtis) Arcang., 1882 (cd_nom 134846)
+- Galeopsis tetrahit subsp. versicolor (Curtis) Čelak., 1871 (cd_nom 134847)
+- Galeopsis tetrahit var. boraei Corb., 1894 (cd_nom 99279)
+- Galeopsis versicolor Curtis, 1796 (cd_nom 99338)

@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Rubus villicaulis subsp. melanoxylon (P.J.Müll. & Wirtg.) Nyman, 1878 (cd_nom 140312)

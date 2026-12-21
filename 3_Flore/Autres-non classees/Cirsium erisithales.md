@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Carduus erisithales Jacq., 1762 (cd_nom 88115)
+- Cirsium ciliatum M.Bieb., 1819 (cd_nom 619117)
+- Cirsium glutinosum Lam., 1779 (cd_nom 91340)
+- Cirsium ochroleucum DC., 1805 (cd_nom 91376)
+- Cnicus divaricatus Jáv., 1926 (cd_nom 91959)
+- Cnicus erisithales (Jacq.) L., 1763 (cd_nom 161340)

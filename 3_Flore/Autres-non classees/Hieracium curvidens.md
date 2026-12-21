@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium dispalatum Jord. ex Sudre, 1902 (cd_nom 101908)
+- Hieracium nemorivagum Jord. ex Boreau, 1857 (cd_nom 102245)
+- Hieracium sabaudum subsp. curvidens (Jord.) Zahn, 1923 (cd_nom 136341)
+- Hieracium sabaudum subsp. nemorivagum (Jord. ex Boreau) Zahn, 1906 (cd_nom 136348)

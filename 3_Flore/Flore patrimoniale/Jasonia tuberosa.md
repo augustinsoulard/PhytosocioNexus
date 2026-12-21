@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Aster punctatus Lapeyr., 1813 (cd_nom 84697)
+- Erigeron tuberosus L., 1753 (cd_nom 161849)
+- Inula tuberosa (L.) Lam., 1779 (cd_nom 103653)
+- Jasonia obtusifolia Pau, 1902 (cd_nom 104048)
+- Jasonia radiata Cass., 1822 (cd_nom 104049)

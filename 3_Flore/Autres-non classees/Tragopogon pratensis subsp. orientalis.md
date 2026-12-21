@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Tragopogon grandiflorus Saut., 1856 (cd_nom 620946)
+- Tragopogon lamottei Rouy, 1881 (cd_nom 127015)
+- Tragopogon longifolius Lamotte, 1881 (cd_nom 127018)
+- Tragopogon melanantherus Klokov, 1965 (cd_nom 127021)
+- Tragopogon moldavicus Klokov, 1965 (cd_nom 127023)
+- Tragopogon orientalis L., 1753 (cd_nom 127024)
+- Tragopogon pratensis proles lamottei (Rouy) Rouy, 1908 (cd_nom 154146)
+- Tragopogon pratensis subsp. grandiflorus (Saut.) Rothm. (cd_nom 141818)
+- Tragopogon pubescens Kit., 1814 (cd_nom 127030)
+- Tragopogon revolutus Schweigg., 1819 (cd_nom 127031)
+- Tragopogon rumelicus Velen., 1892 (cd_nom 127032)
+- Tragopogon transcarpaticus Klokov, 1965 (cd_nom 127038)
+- Tragopogon undulatus Jacq., 1781 (cd_nom 127039)
+- Tragopogon xantheranthus Klokov, 1965 (cd_nom 127047)

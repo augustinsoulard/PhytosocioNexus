@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Eucalyptus gigantea Dehnh., 1832 (cd_nom 97400)

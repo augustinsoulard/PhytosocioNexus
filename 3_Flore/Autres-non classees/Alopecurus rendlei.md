@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Alopecurus utriculatus (L.) Pers., 1805 (cd_nom 81669)
+- Alopecurus utriculatus var. brachyatherus Bornm., 1928 (cd_nom 143396)
+- Alopecurus utriculatus var. inermis Grognot, 1864 (cd_nom 143397)
+- Phalaris utricularis Salisb., 1796 (cd_nom 113035)
+- Phalaris utriculata L., 1759 (cd_nom 113036)
+- Tozzettia pratensis Bubani, 1902 (cd_nom 126923)

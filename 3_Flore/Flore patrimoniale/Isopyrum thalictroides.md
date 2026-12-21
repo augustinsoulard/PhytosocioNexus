@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Fontanella tertiaria Kluk, 1809 (cd_nom 98762)
+- Helleborus thalictroides (L.) Lam., 1779 (cd_nom 101201)
+- Isopyrum album Dulac, 1867 (cd_nom 103915)
+- Isopyrum aquilegioides L., 1753 (cd_nom 103916)
+- Olfa thalictrifolia Bubani, 1901 (cd_nom 110025)
+- Thalictrella thalictroides (L.) E.Nardi, 1993 (cd_nom 126060)

@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cicercula alata Moench, 1794 (cd_nom 91153)
+- Cicercula alba Medik., 1787 (cd_nom 91154)
+- Cicercula caerulea Medik., 1787 (cd_nom 91156)
+- Cicercula sativa (L.) Medik., 1789 (cd_nom 91158)
+- Lathyrus angulatus auct. non L., 1753, sensu All., 1785 (cd_nom 105155)
+- Lathyrus angulatus All. (cd_nom 105158)
+- Lathyrus cicera subsp. sativus (L.) Bonnier & Layens, 1894 (cd_nom 137111)
+- Lathyrus stenophyllus (Boiss.) Gand., 1916 (cd_nom 105264)
+- Pisum lathyrus E.H.L.Krause, 1901 (cd_nom 113768)

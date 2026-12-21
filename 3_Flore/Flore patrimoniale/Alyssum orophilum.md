@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Alyssum montanum subsp. pedemontanum (Rupr.) Rouy & Foucaud, 1895 (cd_nom 152708)
+- Alyssum montanum var. pedemontanum (Rupr.) P.Fourn., 1936 (cd_nom 143430)
+- Alyssum pedemontanum Rupr., 1869 (cd_nom 81928)

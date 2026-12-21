@@ -43,18 +43,18 @@ La dissémination des graines s'effectue par endozoochorie : les animaux, notamm
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : *Opuntia stricta* affectionne particulièrement les milieux rocheux et les garrigues de par son adaptation au contexte de sécheresse. Au-delà des impacts écologiques directs, le caractère très envahissant de ces oponces génère un impact paysager important, en particulier sur l'archipel du Frioul et sur les falaises du Cap Canaille (Parc national des Calanques, Bouches-du-Rhône).
+**Impacts écologiques** : **Local:** En région PACA : *Opuntia stricta* affectionne particulièrement les milieux rocheux et les garrigues de par son adaptation au contexte de sécheresse. Au-delà des impacts écologiques directs, le caractère très envahissant de ces oponces génère un impact paysager important, en particulier sur l'archipel du Frioul et sur les falaises du Cap Canaille (Parc national des Calanques, Bouches-du-Rhône).
 
-**D'après la bibliographie : **Les oponces entre en compétition avec la flore indigène des habitats littoraux qui hébergent de nombreuses espèces rares. *Opuntia stricta* est capable de créer des formations denses, ce qui est problématique lorsque des habitats fragiles sont colonisés.
-**Impacts sanitaires** : **D'après la bibliographie : **Les oponce, dont *Opuntia stricta*, possèdent des glochides (petites épines barbées et minces) qui se détachent facilement et s'attachent dans la peau en l'irritant et la blessant.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les formations denses des oponces gênent l'accès, les déplacements des personnes et du bétail (notamment le caractère vulnérant des glochides qui peut former une réelle barrière infranchissable).
-**Aspects positifs** : **Local : **En région PACA : Dans la Réserve naturelle nationale de la Plaine des Maures, les oponces servent de zones refuges et de ressources alimentaires pour les tortues d'Hermann *(Testudo hermannii)*.
+**D'après la bibliographie:** Les oponces entre en compétition avec la flore indigène des habitats littoraux qui hébergent de nombreuses espèces rares. *Opuntia stricta* est capable de créer des formations denses, ce qui est problématique lorsque des habitats fragiles sont colonisés.
+**Impacts sanitaires** : **D'après la bibliographie:** Les oponce, dont *Opuntia stricta*, possèdent des glochides (petites épines barbées et minces) qui se détachent facilement et s'attachent dans la peau en l'irritant et la blessant.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les formations denses des oponces gênent l'accès, les déplacements des personnes et du bétail (notamment le caractère vulnérant des glochides qui peut former une réelle barrière infranchissable).
+**Aspects positifs** : **Local:** En région PACA : Dans la Réserve naturelle nationale de la Plaine des Maures, les oponces servent de zones refuges et de ressources alimentaires pour les tortues d'Hermann *(Testudo hermannii)*.
 
-**D'après la bibliographie : **Les oponces sont utilisées pour former des haies défensives et cultivées pour leur fruits. Les fruits se consomment.
+**D'après la bibliographie:** Les oponces sont utilisées pour former des haies défensives et cultivées pour leur fruits. Les fruits se consomment.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce en milieux naturel et semi-naturels.
-- **Méthodes de contrôle ou d’éradication manuelles** : Les oponces peuvent être** arrachées manuellement** sur les zones peu accessibles ou lorsque les plants sont jeunes. Les semis et les plants provenant de boutures ne doivent cependant être enlevés que si l'on est sûr de retirer toutes les parties de la plante et de les évacuer. Les opérateurs doivent être équipés de matériel spécifique de protection.
+- **Méthodes de contrôle ou d’éradication manuelles** : Les oponces peuvent être **arrachées manuellement** sur les zones peu accessibles ou lorsque les plants sont jeunes. Les semis et les plants provenant de boutures ne doivent cependant être enlevés que si l'on est sûr de retirer toutes les parties de la plante et de les évacuer. Les opérateurs doivent être équipés de matériel spécifique de protection.
 - **Méthodes de contrôle ou d’éradication mécaniques** : L'**arrachage mécanique** peut se faire au tractopelle ou à la pelle araignée (sur les zones accessibles) ou par traction à l'aide d'un câble et d'un treuil. Le traitement par **gyrobroyage**, suivi ou non d'un **décapage **et d'un **dessouchage **(qui augmente l'efficacité du traitement) est également possible.
 - **Méthodes de contrôle ou d’éradication chimiques** : L'injection de glyphosate dans les tiges avant maturation des fruits a été envisagée : cependant, les herbicides ne se révèlent efficaces sur les oponces que lorsqu'ils sont utilisés en grande quantité, d'autres méthodes doivent donc être privilégiées. L'injection phytocide à la seringue a été testé à La Réunion sur *Opuntia* sp. Cette méthode par injection est efficace mais laborieuse à mettre en œuvre. Il faut traiter chaque « raquette » individuellement, en faisant attention aux épines. Il est a priori nécessaire de répéter l’injection aux moins deux fois. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : À Hawaï et en Afrique du Sud, trois insectes ont été utilisés avec succès pour la lutte biologique : le **papillon *Cactoblastis cactorum*** (Pyralidae), la **cochenille *Dactylopius opuntiae*** (Dactylopiidae) et le **charançon *Metamasius spinolae*** (Curculionidae). Il est à noter que Cactoblastis cactorum, introduit en Floride, s’est attaqué à des espèces indigènes. **Attention! La lutte biologique avec ces agents biologiques ne peut être envisagée en France, du fait des risques induits par leur introduction qui n'ont pas encore été étudiés par les organismes de recherche habilités. L'impact de l'introduction de ces nouvelles espèces exotiques sur le territoire métropolitain (notamment vis à vis de la biodiversité locale) n'est à ce jour pas caractérisé.**
@@ -91,9 +91,9 @@ Afin de limiter toute dispersion des graines, la période définie pour mener le
 - **Tison J., Jauzein P. & Michaud H., 2014**. Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.). 2078 p.
 - **Zimmermann H. G., & Moran V. C., 1991**. Biological control of prickly pear, *Opuntia ficus-indica* (Cactaceae), in South Africa. *Agriculture, ecosystems & environment*, 37(1): 29-35.
 
-**Citation recommandée** : **CBNMed, 2024**. Opuntia stricta [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : [https://invmed.fr](http://www.invmed.fr)/* *Auteurs CBNMed : LF, PS, MR, KD, CC, CS, MF* *Révision : 2024*
-**Auteurs CBNMed** : LF, PS, MR, KD, CC, CS, MF* *Révision : 2024*
-**Révision** : 2024*
+**Citation recommandée** : **CBNMed, 2024**. *Opuntia stricta* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : [https://invmed.fr](http://www.invmed.fr)/
+**Auteurs CBNMed** : LF, PS, MR, KD, CC, CS, MF
+**Révision** : 2024
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=110781)
 
@@ -115,3 +115,12 @@ Afin de limiter toute dispersion des graines, la période définie pour mener le
 * **Salinité** : 1
 * **Texture** : 7
 * **Matière organique** : 2
+
+## Synonymes
+- Cactus opuntia var. inermis DC., 1804 (cd_nom 996919)
+- Cactus strictus Haw., 1803 (cd_nom 87178)
+- Opuntia airampo Phil., 1894 (cd_nom 110749)
+- Opuntia bentonii Griffiths, 1912 (cd_nom 110750)
+- Opuntia inermis DC., 1828 (cd_nom 110764)
+- Opuntia longiclada Griffiths, 1916 (cd_nom 110769)
+- Opuntia parva A.Berger, 1912 (cd_nom 110775)

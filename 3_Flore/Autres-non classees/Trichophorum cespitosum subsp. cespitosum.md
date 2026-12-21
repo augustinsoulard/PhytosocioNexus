@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Scirpus cespitosus subsp. cespitosus L., 1753 (cd_nom 159933)
+- Scirpus cespitosus var. austriacus (Palla) Asch. & Graebn., 1903 (cd_nom 151300)
+- Trichophorum austriacum Palla, 1897 (cd_nom 127192)
+- Trichophorum cespitosum subsp. austriacum (Palla) Hegi, 1908 (cd_nom 141823)

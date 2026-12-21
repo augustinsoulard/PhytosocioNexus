@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cytisus gallicus A.Kern., 1869 (cd_nom 94116)
+- Cytisus supinus var. gallicus (A.Kern.) Briq., 1894 (cd_nom 145904)
+- Cytisus supinus var. gallicus (A.Kern.) P.Fourn., 1936 (cd_nom 160531)

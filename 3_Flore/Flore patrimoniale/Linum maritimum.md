@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Alsolinum maritimum (L.) Fourr., 1868 (cd_nom 81822)
+- Linopsis maritima (L.) Rchb., 1837 (cd_nom 106263)
+- Linum marinum Suffren, 1802 (cd_nom 106312)
+- Linum maritimum subsp. ligusticum Rouy, 1897 (cd_nom 106308)
+- Linum maritimum subsp. ligusticum Rouy ex P. Fourn., 1936 (cd_nom 137375)
+- Linum maritimum subsp. maritimum L., 1753 (cd_nom 137376)
+- Linum mulleri Moris, 1828 (cd_nom 106318)

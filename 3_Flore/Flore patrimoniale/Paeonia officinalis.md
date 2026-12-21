@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Paeonia feminea (L.) Mill., 1768 (cd_nom 112034)
+- Paeonia foemina (L.) Mill., 1768 (cd_nom 1021543)
+- Paeonia nemoralis Salisb., 1796 (cd_nom 112041)
+- Paeonia officinalis var. feminea L., 1753 (cd_nom 149151)
+- Paeonia peregrina auct. non Mill., 1768 (cd_nom 112044)
+- Paeonia peregrina proles officinalis (L.) Rouy & Foucaud, 1893 (cd_nom 154639)

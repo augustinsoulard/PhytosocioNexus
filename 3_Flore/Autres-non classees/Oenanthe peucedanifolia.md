@@ -39,3 +39,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Oenanthe biloba Dulac, 1867 (cd_nom 109862)
+- Oenanthe filipenduloides Thuill., 1799 (cd_nom 109867)
+- Oenanthe meoides Pančić, 1883 (cd_nom 109888)
+- Oenanthe peucedanifolia proles stenoloba (Schur) Rouy & E.G.Camus, 1901 (cd_nom 153538)
+- Oenanthe peucedanifolia subsp. media Nyman, 1879 (cd_nom 138145)
+- Oenanthe peucedanifolia var. media (Nyman) P.Fourn., 1937 (cd_nom 148943)
+- Oenanthe peucedanoides Roth, 1782 (cd_nom 109891)
+- Oenanthe pollichii C.C.Gmel., 1805 (cd_nom 109895)
+- Oenanthe smithii H.C.Watson, 1845 (cd_nom 109899)
+- Oenanthe stenoloba Schur, 1866 (cd_nom 109900)
+- Selinum pollichii (C.C.Gmel.) E.H.L.Krause, 1904 (cd_nom 122386)

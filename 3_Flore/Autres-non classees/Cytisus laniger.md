@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Calicotome cretica C.Presl, 1845 (cd_nom 87444)
+- Calicotome spinosa subsp. villosa (Poir.) Rouy, 1897 (cd_nom 132424)
+- Calicotome villosa (Poir.) Link, 1808 (cd_nom 87447)
+- Calicotome villosa var. cretica (C.Presl) Rothm., 1943 (cd_nom 144986)
+- Cytisus lanigerus (Desf.) DC., 1805 (cd_nom 94130)
+- Laburnum lanigerum J.Presl, 1846 (cd_nom 104717)
+- Spartium lanigerum Desf., 1799 (cd_nom 124454)
+- Spartium villosum Poir., 1789 (cd_nom 124473)

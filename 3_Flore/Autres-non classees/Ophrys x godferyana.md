@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Ophrys x godferyana subsp. fayencensis P.Delforge, 1982 (cd_nom 138357)

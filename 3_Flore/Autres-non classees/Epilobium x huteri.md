@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium x collinoides H.Lév., 1912 (cd_nom 96313)
+- Epilobium x schraderi Sennen, 1928 (cd_nom 96409)

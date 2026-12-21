@@ -34,3 +34,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chimaphila corymbosa Pursh, 1813 (cd_nom 90874)
+- Pipseva officinalis Raf., 1840 (cd_nom 113719)
+- Pyrola umbellata L., 1753 (cd_nom 116550)

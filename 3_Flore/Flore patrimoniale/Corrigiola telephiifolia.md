@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Corrigiola imbricata Lapeyr., 1813 (cd_nom 92565)
+- Corrigiola litoralis subsp. telephiifolia (Pourr.) Briq., 1910 (cd_nom 133444)
+- Corrigiola telephiifolia proles imbricata (Lapeyr.) Rouy, 1910 (cd_nom 153020)
+- Corrigiola telephiifolia subsp. imbricata (Lapeyr.) Jovet & R.Vilm. ex Greuter & Burdet, 1982 (cd_nom 133445)
+- Corrigiola telephiifolia subsp. paronychioides Emb. (cd_nom 133446)
+- Corrigiola telephiifolia subsp. telephiifolia Pourr., 1788 (cd_nom 133447)
+- Furera perennis Bubani, 1901 (cd_nom 99154)
+- Polygonifolia telephiifolia (Pourr.) Kuntze, 1891 (cd_nom 114623)

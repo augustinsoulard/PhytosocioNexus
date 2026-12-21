@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium pallidum auct. non Biv., 1838 (cd_nom 102301)
+- Hieracium pallidum subsp. schmidtii (Tausch) Zahn, 1921 (cd_nom 136085)

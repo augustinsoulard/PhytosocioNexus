@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Dianthus neglectus auct. non Loisel., 1809 (cd_nom 94785)
+- Dianthus neglectus var. elongatus Rouy & Foucaud, 1896 (cd_nom 154354)
+- Dianthus neglectus var. nanus Rouy & Foucaud, 1896 (cd_nom 154355)

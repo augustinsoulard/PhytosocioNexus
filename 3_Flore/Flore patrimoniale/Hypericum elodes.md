@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Elodes palustris Spach, 1836 (cd_nom 95984)
+- Hypericum helodes L. ex St.-Lag., 1880 (cd_nom 160993)
+- Hypericum palustre Salisb., 1796 (cd_nom 103313)
+- Tripentas elodes (L.) Asch., 1899 (cd_nom 127606)

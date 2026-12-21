@@ -32,3 +32,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Pteris nervosa Thunb., 1784 (cd_nom 116280)
+- Pteris oligophylla Viv., 1804 (cd_nom 116281)
+- Pteris pentaphylla Willd., 1810 (cd_nom 709037)

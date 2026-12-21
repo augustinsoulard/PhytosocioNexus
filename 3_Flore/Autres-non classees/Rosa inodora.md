@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rosa elliptica subsp. inodora (Fr.) Schwertschl., 1910 (cd_nom 140059)
+- Rosa klukii subsp. inodora (Fr.) Almq., 1921 (cd_nom 155047)

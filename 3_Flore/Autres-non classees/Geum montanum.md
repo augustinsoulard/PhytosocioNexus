@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Bernullia acaulis Raf., 1840 (cd_nom 85790)
+- Bernullia montana (L.) Raf., 1840 (cd_nom 85792)
+- Caryophyllata montana (L.) Scop., 1771 (cd_nom 89273)
+- Geum alpinum Mill., 1768 (cd_nom 100190)
+- Geum montanum var. nanum Gaudin, 1828 (cd_nom 147425)
+- Orogeum montanum (L.) E.I.Golubk., 1987 (cd_nom 111764)
+- Parageum montanum (L.) Hara, 1935 (cd_nom 112392)
+- Sieversia montana (L.) R.Br., 1824 (cd_nom 123356)

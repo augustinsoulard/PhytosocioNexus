@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Acrostichum leptophyllum (L.) DC., 1805 (cd_nom 944647)
+- Adenogramme leptophylla (L.) Engl., 1908 (cd_nom 80166)
+- Grammitis leptophylla (L.) Sw., 1806 (cd_nom 100570)
+- Gymnogramma leptophylla (L.) Desv., 1811 (cd_nom 100647)
+- Hemionitis leptophylla (L.) Lag., 1816 (cd_nom 101245)
+- Polypodium leptophyllum L., 1753 (cd_nom 114978)

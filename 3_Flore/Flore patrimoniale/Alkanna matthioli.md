@@ -38,3 +38,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Alkanna bracteolata Greuter, 1972 (cd_nom 81284)
+- Alkanna lehmannii (Tineo) A.DC., 1846 (cd_nom 81285)
+- Alkanna tinctoria auct. non Tausch, 1824 (cd_nom 615122)
+- Alkanna tinctoria subsp. lehmannii (Tineo) Nyman, 1881 (cd_nom 131143)
+- Alkanna tuberculata (Forssk.) Meikle, 1980 (cd_nom 81289)
+- Alkanna tuberculata Greuter, 1972 (cd_nom 81290)
+- Anchusa bracteolata Viv., 1824 (cd_nom 82374)
+- Anchusa rhizochroa Viv., 1830 (cd_nom 82402)
+- Anchusa tinctoria (L.) L., 1762 (cd_nom 82405)
+- Anchusa tuberculata Forssk., 1775 (cd_nom 82406)
+- Baphorhiza tinctoria (L.) Link, 1829 (cd_nom 85525)
+- Buglossum tinctorium (L.) Lam., 1779 (cd_nom 86903)
+- Lithospermum lehmannii Tineo, 1845 (cd_nom 106392)
+- Lithospermum tinctorium L., 1753 (cd_nom 106408)
+- Lycopsis cyrenaica Spreng., 1824 (cd_nom 107028)
+- Onochiles tinctoria (L.) Bubani, 1897 (cd_nom 110144)

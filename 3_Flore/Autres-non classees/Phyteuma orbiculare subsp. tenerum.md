@@ -23,3 +23,9 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Phyteuma charmelii subsp. tenerum (Rich.Schulz) R.C.V.Douin, 1924 (cd_nom 138749)
+- Phyteuma orbiculare subsp. tenerum (Rich.Schulz) P.Fourn., 1939 (cd_nom 138766)
+- Phyteuma orbiculare subsp. tenerum (Rich.Schulz) Korneck, 1981 (cd_nom 138767)
+- Phyteuma tenerum Rich.Schulz, 1904 (cd_nom 113408)

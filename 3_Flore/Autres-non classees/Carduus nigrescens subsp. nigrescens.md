@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus australis Jord., 1849 (cd_nom 618992)
+- Carduus controversus Sudre, 1894 (cd_nom 88101)
+- Carduus nigrescens subsp. australis (Nyman) Greuter, 2003 (cd_nom 719224)
+- Carduus nigrescens subsp. recurvatus (Jord. ex Boreau) Briq. & Cavill., 1931 (cd_nom 132603)
+- Carduus nigrescens var. australis (Nyman) Arènes, 1949 (cd_nom 145105)
+- Carduus nigrescens var. virgatus (Rouy) Arènes, 1949 (cd_nom 145107)
+- Carduus recurvatus Jord. ex Boreau, 1857 (cd_nom 88194)
+- Carduus spiniger proles australis (Nyman) Rouy, 1905 (cd_nom 152902)
+- Carduus virgatus (Rouy) A.W.Hill, 1926 (cd_nom 88219)
+- Carduus virgatus Rouy, 1905 (cd_nom 618993)
+- Carduus vivariensis subsp. australis Nyman, 1879 (cd_nom 132622)

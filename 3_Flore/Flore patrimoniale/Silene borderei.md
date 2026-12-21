@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Oncerum tenue Dulac, 1867 (cd_nom 110092)
+- Silene campanula Lapeyr., 1813 (cd_nom 161646)
+- Silene ciliata subsp. borderei (Jord.) Bonnier, 1913 (cd_nom 141120)
+- Silene elegans sensu Link (cd_nom 620707)

@@ -52,3 +52,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Nardosmia denticulata Cass., 1825 (cd_nom 109343)
+- Nardosmia fragrans (Vill.) Rchb., 1831 (cd_nom 109344)
+- Nardosmia racemosa Pasq., 1867 (cd_nom 109345)
+- Petasites fragrans (Vill.) C.Presl, 1826 (cd_nom 112780)
+- Tussilago fragrans Vill., 1792 (cd_nom 128043)
+- Tussilago pyrenaica L., 1758 (cd_nom 128050)
+- Tussilago suaveolens Desf., 1804 (cd_nom 128055)

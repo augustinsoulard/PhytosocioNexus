@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Linum angustifolium subsp. usitatissimum (L.) Rouy, 1897 (cd_nom 137363)
+- Linum utile Salisb., 1796 (cd_nom 106350)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cerastium arvense subsp. laricifolium (Vill.) Gremli, 1890 (cd_nom 811138)
+- Cerastium arvense var. laricifolium (Vill.) Cariot & St.-Lag., 1889 (cd_nom 145397)
+- Cerastium laricifolium Vill., 1789 (cd_nom 90041)
+- Cerastium suffruticosum L., 1753 (cd_nom 90102)

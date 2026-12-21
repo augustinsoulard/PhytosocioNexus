@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Helonias nigra (L.) Ker Gawl., 1816 (cd_nom 101214)
+- Melanthium nigrum (L.) Thunb., 1797 (cd_nom 107835)
+- Veratrum purpureum Salisb., 1796 (cd_nom 128523)

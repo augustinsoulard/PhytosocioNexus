@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Silene paradoxa var. angustifolia Rouy & Foucaud, 1896 (cd_nom 151829)
+- Silene paradoxa var. tenuicaulis Rouy & Foucaud, 1896 (cd_nom 151830)
+- Silene paradoxa var. tenuifolia Ser., 1824 (cd_nom 151831)
+- Viscago paradoxa (L.) Fourr., 1868 (cd_nom 129894)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Potentilla anglica subsp. nesogenes (Briq.) Gamisans ex Kerguélen, 1987 (cd_nom 139231)
+- Potentilla procumbens proles salisii (Boreau) Rouy & E.G.Camus, 1900 (cd_nom 153704)
+- Potentilla procumbens subsp. nesogenes Briq., 1913 (cd_nom 139305)
+- Potentilla procumbens var. salisii (Boreau) P.Fourn., 1936 (cd_nom 150148)
+- Potentilla salisii Boreau, 1863 (cd_nom 115634)

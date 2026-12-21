@@ -51,3 +51,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Diospyros microcarpa Siebold, 1844 (cd_nom 95049)

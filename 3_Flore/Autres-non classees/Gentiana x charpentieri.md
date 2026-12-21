@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Gentiana x doerfleri Ronniger, 1898 (cd_nom 99960)
+- Gentiana x punctatoides H. Lév., 1917 (cd_nom 99975)

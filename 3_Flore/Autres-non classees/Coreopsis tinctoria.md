@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bidens tinctoria (Nutt.) Baill., 1882 (cd_nom 85983)
+- Calliopsis marmorata hort. (cd_nom 637639)
+- Coreopsis atkinsoniana Douglas, 1830 (cd_nom 632733)
+- Coreopsis bicolor Rchb., 1833 (cd_nom 92442)
+- Coreopsis elegans Hort, 1894 (cd_nom 632736)
+- Coreopsis marmorata hort. (cd_nom 637675)
+- Coreopsis nana hort. (cd_nom 637676)
+- Diplosastera tinctoria (Nutt.) Tausch, 1823 (cd_nom 95098)

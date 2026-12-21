@@ -34,3 +34,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Draba aizoides proles zahlbruckneri (Host) Rouy & Foucaud, 1895 (cd_nom 153090)
+- Draba aizoides subsp. zahlbruckneri (Host) Bonnier, 1912 (cd_nom 133937)
+- Draba zahlbruckneri Host, 1831 (cd_nom 95386)

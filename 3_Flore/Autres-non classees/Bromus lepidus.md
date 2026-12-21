@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Bromus britannicus I.A.Williams, 1929 (cd_nom 86555)
+- Bromus gracilis Krösche, 1924 (cd_nom 86617)
+- Bromus gracilis var. micromollis Krösche, 1924 (cd_nom 144534)
+- Bromus hordeaceus subsp. lepidus (Holmb.) A.Pedersen, 1974 (cd_nom 132259)
+- Bromus hordeaceus var. pseudoracemosus Druce, 1922 (cd_nom 144553)
+- Bromus lepidus var. micromollis (Krösche) Holmb., 1926 (cd_nom 144581)
+- Bromus lepidus var. micromollis (Krösche) C.E.Hubb., 1949 (cd_nom 144582)
+- Bromus mollis subsp. lepidus (Holmb.) Suess., 1936 (cd_nom 132283)
+- Bromus mollis var. lepidus (Holmb.) Suess., 1936 (cd_nom 144625)
+- Bromus mollis var. mollissimus Baudin, 1892 (cd_nom 144630)
+- Serrafalcus mollis var. microstachys Duval-Jouve ex Rouy, 1913 (cd_nom 151551)

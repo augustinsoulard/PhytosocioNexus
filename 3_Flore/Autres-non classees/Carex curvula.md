@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Carex curvula proles rodnensis (Porcius) Rouy, 1912 (cd_nom 152911)
+- Carex curvula var. rodnensis Porcius, 1878 (cd_nom 619002)
+- Carex rodnensis (Porcius) Rouy ex Prain, 1921 (cd_nom 88836)
+- Caricina curvula (All.) St.-Lag., 1889 (cd_nom 89125)
+- Cryptoglochin curvulus (All.) Heuff., 1884 (cd_nom 93468)
+- Vignea curvula (All.) Schur, 1853 (cd_nom 129373)

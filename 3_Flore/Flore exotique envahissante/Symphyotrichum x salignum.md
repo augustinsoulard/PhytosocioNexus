@@ -40,10 +40,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Avec sa capacité à s'étendre avec ses rhizomes, au bout de quelques années ce taxon forme des peuplements denses et quasi-monospécifiques. Dans les milieux fragiles, il parvient à remplacer la végétation indigène en place par compétition interspécifique.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **En limitant, voire en empêchant l’installation de jeunes plantes ligneuses, certains asters américains peuvent nuire aux activités sylvicoles.
-**Aspects positifs** : **D'après la bibliographie : **Les asters représentent un groupe important de plantes utilisées dans les jardins, qui ont fait l’objet de nombreuses améliorations au regard des nombreux cultivars présents sur les marchés.
+**Impacts écologiques** : **D'après la bibliographie:** Avec sa capacité à s'étendre avec ses rhizomes, au bout de quelques années ce taxon forme des peuplements denses et quasi-monospécifiques. Dans les milieux fragiles, il parvient à remplacer la végétation indigène en place par compétition interspécifique.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** En limitant, voire en empêchant l’installation de jeunes plantes ligneuses, certains asters américains peuvent nuire aux activités sylvicoles.
+**Aspects positifs** : **D'après la bibliographie:** Les asters représentent un groupe important de plantes utilisées dans les jardins, qui ont fait l’objet de nombreuses améliorations au regard des nombreux cultivars présents sur les marchés.
 
 **Gestion** :
 - **Prévention** : Il est recommandé de ne pas utiliser cette plante pour l'ornement et d'**éviter de la planter**. **Limiter le déplacement de matériel contaminé**, notamment les terres. **Surveiller les zones à risques** de façon à intervenir le plus rapidement possible.
@@ -57,7 +57,7 @@ Dans les zones colonisées peu étendues, à faible enjeu patrimonial, la **couv
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Le **pâturage** a été testé dans les marais de la Saône (Doubs). Une fauche est réalisée en fin d'été, suivi d'un pâturage permanent (bovins et équidés en alternance) le reste de l'année. Cette méthode semble moins efficace que la fauche bisannuelle mais permet de contenir l'invasion en empêchant la floraison et en abaissant la hauteur des tiges (Vuillemenot, 2011).
 
 Ces méthodes de gestion peuvent s'accompagner d'actions de renaturation, par exemple un reboisement qui peut freiner voire empêcher le retour des asters sur le long terme.
-- **Méthodes inefficaces ou inappropriées** : Le **désherbage thermique**, testé dans les marais de la Saône (Doubs) s'est avéré inapproprié car il semble stimuler la production de tiges nouvelles, bien que grêles (Vuillemenot, 2011). La **fauche** simple propage l'aster à feuilles de saule ** si celui-ci est en graines**.
+- **Méthodes inefficaces ou inappropriées** : Le **désherbage thermique**, testé dans les marais de la Saône (Doubs) s'est avéré inapproprié car il semble stimuler la production de tiges nouvelles, bien que grêles (Vuillemenot, 2011). La **fauche** simple propage l'aster à feuilles de saule **si celui-ci est en graines**.
 - **Gestion des déchets** : Si les résidus de fauche (effectuée hors période de fructification) ne peuvent être exportés, il est possible de les **laisser sécher sur place** en veillant à ne pas faire de trop gros tas pour permettre la dessiccation complète de toutes les tiges.
 - **Précautions** : L'aster à feuilles de saule produit des graines, il faut donc impérativement **réaliser les opérations de contrôle avant la maturation des fruits.**
 
@@ -76,9 +76,9 @@ Les années suivantes, il convient de réaliser une surveillance des zones où l
 - **Val'hor, 2020. ***Symphyotrichum x salignum* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/liste-de-consensus/detail/aster-a-feuilles-de-saule/ (page consultée le 28/04/2020)
 - **Vuillemenot M., 2011**. Plan de lutte contre les espèces végétales invasives du marais de Saône (25) : Bilan des expérimentations des méthodes de contrôle 2006-2010 sur *Symphyotrichum* x *salignum* et *Rudbeckia laciniata* et perspectives d’actions. Conservatoire botanique national de Franche-Comté, Syndicat mixte du marais de Saône. 68 p. + annexes
 
-**Citation recommandée** : **CBNMed, 2021**. ***Symphyotrichum* x *salignum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : EK, MR, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : EK, MR, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Symphyotrichum x salignum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, MR, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=125337)
 
@@ -99,3 +99,8 @@ Les années suivantes, il convient de réaliser une surveillance des zones où l
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster salicifolius Scholler, 1787 (cd_nom 84704)
+- Aster x hungaricus Poir., 1810 (cd_nom 84733)
+- Aster x salignus Willd., 1803 (cd_nom 84734)

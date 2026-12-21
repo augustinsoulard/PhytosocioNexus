@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arabis biennis Timb.-Lagr., 1892 (cd_nom 83290)
+- Arabis corbariensis Timb.-Lagr., 1892 (cd_nom 83311)
+- Arabis hispida Salisb., 1796 (cd_nom 83335)
+- Arabis scabra var. corbariensis (Timb.-Lagr.) P.Fourn., 1936 (cd_nom 143743)
+- Arabis stricta Huds., 1778 (cd_nom 83412)
+- Arabis stricta Lam., 1783 (cd_nom 161153)
+- Arabis stricta subsp. biennis (Timb.-Lagr.) Rouy & Foucaud, 1893 (cd_nom 131561)
+- Arabis stricta subsp. corbariensis (Timb.-Lagr.) Rouy & Foucaud, 1893 (cd_nom 131562)
+- Cardamine bellidifolia L., 1754 (cd_nom 87900)
+- Turrita stricta (Huds.) Bubani, 1901 (cd_nom 127998)
+- Turritis raii Vill., 1779 (cd_nom 128029)

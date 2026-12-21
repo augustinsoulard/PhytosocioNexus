@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium heterospermum subsp. subhirsutum (Jord. ex Boreau) Sudre, 1902 (cd_nom 135754)
+- Hieracium racemosum subsp. subhirsutum (Jord. ex Boreau) Zahn, 1923 (cd_nom 136293)

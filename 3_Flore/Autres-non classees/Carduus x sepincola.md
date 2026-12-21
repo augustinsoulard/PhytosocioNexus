@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carduus x personatiformis subsp. subinteger (Murr) Arènes, 1949 (cd_nom 132633)
+- Carduus x subinteger Murr, 1924 (cd_nom 88300)

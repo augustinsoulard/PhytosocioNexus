@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Diploprion medicaginoides Viv., 1824 (cd_nom 95097)
+- Medica coronata (L.) Bubani, 1899 (cd_nom 107528)
+- Medicago polymorpha var. coronata L., 1753 (cd_nom 148581)
+- Medicago vermicularis Ces., 1838 (cd_nom 107745)

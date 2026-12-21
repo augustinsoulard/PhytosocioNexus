@@ -36,3 +36,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Ficaria aperta Schur, 1877 (cd_nom 98644)
+- Ficaria bulbifera (Á.Löve & D.Löve) Holub, 1961 (cd_nom 98645)
+- Ficaria ranunculoides Roth, 1788 (cd_nom 98650)
+- Ficaria verna [rang non précisé] bulbifera N.H.F.Desp., 1838 (cd_nom 134665)
+- Ficaria verna subsp. bulbifera Á.Löve & D.Löve, 1961 (cd_nom 134664)
+- Ficaria verna subsp. verna Huds., 1762 (cd_nom 718355)
+- Ranunculus claviformis Dulac, 1867 (cd_nom 116980)
+- Ranunculus ficaria L., 1753 (cd_nom 117019)
+- Ranunculus ficaria subsp. bulbifer Lawalrée, 1955 (cd_nom 139695)
+- Ranunculus ficaria subsp. bulbilifer Lambinon, 1981 (cd_nom 139696)
+- Ranunculus ficaria subsp. ficaria L., 1753 (cd_nom 139698)
+- Ranunculus ficaria var. bulbifer Marsden-Jones, 1935 (cd_nom 150454)
+- Ranunculus ficaria var. bulbifer Noulet, 1837 (cd_nom 1056385)
+- Ranunculus ficaria var. bulbifer Albert, 1908 (cd_nom 1056396)
+- Ranunculus praecox Salisb., 1796 (cd_nom 117179)
+- Scotanum ficaria (L.) Raf., 1815 (cd_nom 121990)

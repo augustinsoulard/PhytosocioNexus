@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Abies nordmanniana subsp. nordmanniana (Steven) Spach, 1841 (cd_nom 130695)
+- Picea nordmanniana (Steven) Loudon, 1842 (cd_nom 113438)
+- Pinus nordmanniana Steven, 1838 (cd_nom 113685)

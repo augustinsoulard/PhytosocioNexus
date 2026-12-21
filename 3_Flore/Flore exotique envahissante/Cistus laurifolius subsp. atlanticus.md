@@ -49,3 +49,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Cistus laurifolius var. atlanticus Pit., 1931 (cd_nom 145598)

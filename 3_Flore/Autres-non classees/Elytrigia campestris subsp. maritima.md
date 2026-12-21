@@ -29,3 +29,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Elymus campestris subsp. maritimus (Tzvelev) Lambinon, 2004 (cd_nom 619315)
+- Elytrigia maritima Tzvelev, 1964 (cd_nom 96038)
+- Elytrigia repens subsp. arenosa auct. non (Spenn.) Á.Löve, 1980 (cd_nom 789983)

@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Hypericum blackstonioides Oberm., 1951 (cd_nom 103251)
+- Hypericum boreale auct. non (Britton) E.P.Bicknell, 1895, sensu P.Fourn., 1961 (cd_nom 103252)
+- Hypericum canadense var. majus A.Gray, 1867 (cd_nom 154400)
+- Sarothra major (A.Gray) Y.Kimura, 1951 (cd_nom 985188)

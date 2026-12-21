@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Lysimachia capitata Pursh, 1814 (cd_nom 107055)
+- Lysimachia capitellata Raf., 1808 (cd_nom 107056)
+- Lysimachia kamtschatica Gand., 1918 (cd_nom 107063)
+- Lysimachia thyrsiflora var. verticillata Rouy, 1908 (cd_nom 148471)
+- Naumburgia guttata Moench, 1802 (cd_nom 109456)
+- Naumburgia thyrsiflora (L.) Rchb., 1831 (cd_nom 109458)
+- Thyrsanthus palustris Schrank, 1814 (cd_nom 126608)

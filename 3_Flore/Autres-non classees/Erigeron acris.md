@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aster erigeron E.H.L.Krause, 1905 (cd_nom 84654)
+- Erigeron acer L., 1753 (cd_nom 96734)
+- Erigeron intermedius Schleich. ex Nyman, 1879 (cd_nom 619401)
+- Inula acris (L.) Bernh., 1800 (cd_nom 103589)
+- Tessenia muralis Bubani, 1899 (cd_nom 125925)
+- Trimorpha acris (L.) Gray, 1821 (cd_nom 127579)

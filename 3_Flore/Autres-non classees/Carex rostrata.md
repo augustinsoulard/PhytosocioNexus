@@ -37,3 +37,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex ampullacea Gooden., 1794 (cd_nom 88342)
+- Carex ampullacea var. longifolia (Thuill.) Steud., 1821 (cd_nom 145120)
+- Carex bifurca Schrank, 1789 (cd_nom 88382)
+- Carex inflata Huds., 1762 (cd_nom 88591)
+- Carex laevirostris (Blytt ex Fr.) Fr., 1844 (cd_nom 772075)
+- Carex longifolia Thuill., 1799 (cd_nom 88646)
+- Carex obtusangula Retz. (cd_nom 619027)
+- Carex rhynchophysa C.A.Mey., 1844 (cd_nom 772076)
+- Carex rostrata subsp. utriculata (Boott) Asch. & Graebn., 1903 (cd_nom 132803)
+- Carex rostrata var. utriculata (Boott) L.H.Bailey, 1887 (cd_nom 773425)
+- Carex utriculata Boott, 1840 (cd_nom 619026)
+- Carex vesicaria var. utriculata (Boott) Dewey, 1845 (cd_nom 773426)
+- Trasus ampullaceus (Gooden.) Gray, 1821 (cd_nom 127086)

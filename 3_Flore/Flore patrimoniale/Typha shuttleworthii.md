@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Typha latifolia subsp. shuttleworthii (Koch & Sond.) Stoj. & Stef. (cd_nom 142012)
+- Typha orientalis J.Presl, 1849 (cd_nom 128088)
+- Typha transsilvanica Schur, 1866 (cd_nom 128095)

@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Petasites albus var. ramosus (Hoppe) P.Fourn., 1939 (cd_nom 149296)
+- Petasites ramosus (Hoppe) Baumg., 1816 (cd_nom 112791)
+- Petasites sabaudus Gand., 1880 (cd_nom 112794)
+- Petasites stylosus Gand., 1880 (cd_nom 112795)
+- Petasites vulgaris Gray, 1821 (cd_nom 112797)
+- Petasites vulgaris subsp. albus Bonnier & Layens, 1894 (cd_nom 138652)
+- Tussilago alba L., 1753 (cd_nom 128038)
+- Tussilago lutea J.F.Gmel., 1792 (cd_nom 128046)
+- Tussilago ramosa Hoppe, 1827 (cd_nom 128051)
+- Tussilago riparia Salisb., 1796 (cd_nom 128052)

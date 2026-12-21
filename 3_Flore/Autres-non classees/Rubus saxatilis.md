@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cylactis saxatilis (L.) Á.Löve, 1987 (cd_nom 811122)
+- Selnorition saxatilis (L.) Raf., 1838 (cd_nom 122409)

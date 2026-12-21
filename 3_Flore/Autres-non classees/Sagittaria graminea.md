@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Sagittaria cristata Engelm. ex Upham (cd_nom 119844)
+- Sagittaria eatonii J.G.Sm., 1899 (cd_nom 119845)
+- Sagittaria purshii Rich. (cd_nom 119858)
+- Sagittaria simplex Pursh, 1813 (cd_nom 119861)

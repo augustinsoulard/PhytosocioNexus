@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Euphorbia amygdaloides subsp. semiperfoliata (Viv.) Radcl.-Sm., 1968 (cd_nom 134350)
+- Tithymalus amygdaloides subsp. semiperfoliatus (Viv.) Soják, 1972 (cd_nom 141772)

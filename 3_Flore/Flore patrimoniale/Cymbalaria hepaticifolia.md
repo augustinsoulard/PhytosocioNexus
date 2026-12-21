@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Antirrhinum hepaticifolium Poir., 1816 (cd_nom 83047)
+- Linaria hepaticifolia (Poir.) Steud., 1821 (cd_nom 106178)

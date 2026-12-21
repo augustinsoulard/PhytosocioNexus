@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chilochloa michelii Trin., 1824 (cd_nom 90873)
+- Phalaris alpina Clairv., 1811 (cd_nom 112966)
+- Phalaris alpina Turra, 1764 (cd_nom 112967)
+- Phalaris mucronata Desf., 1815 (cd_nom 113008)
+- Phleum ambiguum Ten., 1829 (cd_nom 113176)
+- Phleum hirsutum Suter, 1802 (cd_nom 620135)
+- Phleum michelii All., 1785 (cd_nom 113209)
+- Phleum phalarideum Vill., 1787 (cd_nom 113216)

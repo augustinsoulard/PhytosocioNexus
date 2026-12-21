@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Potentilla assurgens subsp. thuringiaca (Bernh. ex Link) O.Schwarz, 1949 (cd_nom 139248)
+- Potentilla chrysantha Rchb., 1832 (cd_nom 115435)
+- Potentilla chrysantha subsp. thuringiaca (Bernh. ex Link) Asch. & Graebn., 1904 (cd_nom 139261)
+- Potentilla goldbachii Rupr., 1860 (cd_nom 115496)
+- Potentilla heptaphylla auct. non L., 1755, sensu H.J.Coste, 1901 (cd_nom 115510)
+- Potentilla heptaphylla subsp. nestleriana (Tratt.) Čelak., 1875 (cd_nom 139286)
+- Potentilla intermedia sensu Gren. & Godr., 1848 (cd_nom 620337)
+- Potentilla nestleriana Tratt., 1824 (cd_nom 115569)
+- Potentilla parviflora Gaudin, 1830 (cd_nom 159795)
+- Potentilla parviflora subsp. thuringiaca (Bernh. ex Link) Hyl., 1828 (cd_nom 155037)

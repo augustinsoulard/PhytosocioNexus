@@ -32,7 +32,7 @@ sources:
 - **Port :** plante herbacée vivace, formant des tapis.
 - **Feuilles :** opposées, cylindriques, fortement papilleuses, donnant un aspect givré.
 
-**Milieux** : ****
+**Milieux** : 
 
 **Type de reproduction / propagation** : Le drosanthème à fleurs nombreuses se reproduit de manière sexuée (par graines). Chaque fruit produit environ 200 graines, chaque plante peut donc produire des centaines voire des milliers de graines par an. Il se reproduit également de manière asexuée par bouturage des fragments de tige. Ceux-ci peuvent être dispersés par l'eau.
 **Type(s) biologique** : Chaméphyte
@@ -40,10 +40,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** **J** A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le drosanthème à fleurs nombreuses peut envahir des milieux naturels côtiers (côtes rocheuses et falaises). Il peut former des tapis qui modifient la structure des écosystèmes envahis, et empêchent le développement de la végétation indigène par compétition.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique connu actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Le drosanthème à fleurs nombreuses est utilisé comme plante ornementale. Originaire d'Afrique du Sud, le drosanthème à fleurs nombreuses a été introduit en Europe, en Amérique du Nord et en Nouvelle-Zélande.
+**Impacts écologiques** : **D'après la bibliographie:** Le drosanthème à fleurs nombreuses peut envahir des milieux naturels côtiers (côtes rocheuses et falaises). Il peut former des tapis qui modifient la structure des écosystèmes envahis, et empêchent le développement de la végétation indigène par compétition.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Le drosanthème à fleurs nombreuses est utilisé comme plante ornementale. Originaire d'Afrique du Sud, le drosanthème à fleurs nombreuses a été introduit en Europe, en Amérique du Nord et en Nouvelle-Zélande.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** le drosanthème à fleurs nombreuses en milieux naturels et semi-naturels, et ne pas le rejeter dans la nature.
@@ -56,9 +56,9 @@ sources:
 - **CABI, 2019**. *Drosanthemum floribundum* [en ligne]. Centre for Agricultural Bioscience International. Disponible sur :https://www.cabi.org/isc/datasheet/113965 (consulté le 09/03/22)
 - **Invasoras, 2020**. Drosanthemum floribundum [en ligne]. Disponible sur :  https://www.invasoras.pt/en/node/25554 (consulté le 09/03/22)
 
-**Citation recommandée** : ** CBNMed, 2021.** Drosanthemum floribundum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021.** *Drosanthemum floribundum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=95434)
 
@@ -80,3 +80,8 @@ sources:
 * **Salinité** : 2
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Drosanthemum candens (Haw.) Schwantes, 1927 (cd_nom 160928)
+- Mesembryanthemum candens Haw., 1821 (cd_nom 160927)
+- Mesembryanthemum floribundum Haw., 1803 (cd_nom 108395)

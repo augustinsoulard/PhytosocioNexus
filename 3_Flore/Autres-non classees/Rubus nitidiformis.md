@@ -21,3 +21,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus nitidoides W.C.R.Watson, 1929 (cd_nom 119238)

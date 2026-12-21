@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Centaurea jacobii Dufour (cd_nom 89622)
+- Centaurea sonchifolia L., 1753 (cd_nom 89711)

@@ -41,3 +41,12 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Zostera minor Nolte ex Rchb., 1844 (cd_nom 130676)
+- Zostera nana Roth, 1827 (cd_nom 130677)
+- Zostera nodosa auct. non Ucria, 1796, sensu Guss., 1845 (cd_nom 130679)
+- Zostera noltei Hornem., 1832 (cd_nom 674883)
+- Zostera noltii Hornem., 1832 (cd_nom 130680)
+- Zostera pumila Le Gall, 1850 (cd_nom 130685)
+- Zostera uninervis Rchb., 1830 (cd_nom 130689)

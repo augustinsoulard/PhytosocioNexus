@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crossopetalum ciliatum (L.) Fourr., 1869 (cd_nom 1030557)
+- Crossopetalum gentianoides Roth, 1827 (cd_nom 93291)
+- Gentiana ciliata L., 1753 (cd_nom 99877)
+- Gentiana ciliata var. multiflora Gaudin, 1828 (cd_nom 147395)
+- Gentianella ciliata (L.) Borkh., 1796 (cd_nom 99983)
+- Gentianella fimbriata Delarbre, 1800 (cd_nom 99985)
+- Gentianusa ciliata (L.) Pohl, 1809 (cd_nom 99995)
+- Hippion ciliatum (L.) F.W.Schmidt, 1793 (cd_nom 102810)
+- Lehmanna ciliata (L.) Casseb. & Theob., 1847 (cd_nom 105413)
+- Lexipyretum ciliatum (L.) Dulac, 1867 (cd_nom 105861)

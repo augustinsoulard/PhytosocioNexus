@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Cortusa matthioli L., 1753 (cd_nom 92573)
+- Cortusa pubens Schott, Nyman & Kotschy, 1854 (cd_nom 92574)
+- Primula cortusa Sándor ex J.A.Richt., 1893 (cd_nom 115857)

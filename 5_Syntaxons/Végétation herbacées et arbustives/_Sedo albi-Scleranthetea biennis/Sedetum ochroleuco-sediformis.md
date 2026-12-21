@@ -11,7 +11,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
-Syn. : Sedetum ochroleuco-sediformis (Braun-Blanq. et al. 1952) B. Foucault 1999.
 
 **Description :** Végétation herbacée rase, d'extension spatiale généralement réduite à quelques mètres carrés, au recouvrement variable mais généralement faible, dominée et structurée par différentes espèces de Sedum vivaces. De nombreuses espèces annuelles transgressives des Stipo capensis - Trachynietea distachyae ou des Cardaminetea hirsutae peuvent être présentes et s'expriment fugacement au printemps.
 
@@ -48,3 +47,6 @@ Cette association supraméditerranéenne à collinéenne décrite du Languedoc e
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Sedetum%20ochroleuco-sediformis.png)
+
+## Synonymes
+- Sedetum ochroleuco-sediformis (Braun-Blanq. et al. 1952) B. Foucault 1999

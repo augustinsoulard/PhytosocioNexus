@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium bauerianum Baker, 1874 (cd_nom 81326)
+- Allium magicum L., 1753 (cd_nom 81425)
+- Allium monspessulanum Gouan, 1773 (cd_nom 81434)
+- Allium narcissifolium Lam., 1779 (cd_nom 81444)
+- Caloscordum nigrum (L.) Banfi & Galasso, 2011 (cd_nom 1041002)
+- Canidia magica (L.) Salisb., 1866 (cd_nom 1041054)
+- Kalabotis nigrum (L.) Raf., 1837 (cd_nom 104443)
+- Panstenum monspessulanum (Gouan) Raf., 1837 (cd_nom 112270)

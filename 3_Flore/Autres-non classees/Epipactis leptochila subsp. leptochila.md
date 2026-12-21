@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Epipactis leptochila subsp. neglecta Kümpel, 1980 (cd_nom 134160)
+- Epipactis leptochila var. leptochila (Godfery) Godfery, 1921 (cd_nom 613668)
+- Epipactis leptochila var. neglecta (Kümpel) Gévaudan, 2002 (cd_nom 613669)
+- Epipactis neglecta (Kümpel) Kümpel, 1996 (cd_nom 621322)
+- Epipactis viridiflava U.Löw, 1969 (cd_nom 96485)

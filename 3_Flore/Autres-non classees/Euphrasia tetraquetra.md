@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphrasia gracilis subsp. tetraquetra (Bréb.) Nyman, 1881 (cd_nom 134426)
+- Euphrasia nemorosa subsp. occidentalis (Wettst.) P.Fourn., 1937 (cd_nom 134437)
+- Euphrasia nemorosa var. tetraquetra (Bréb.) Rouy, 1909 (cd_nom 146594)
+- Euphrasia occidentalis Wettst., 1896 (cd_nom 97778)
+- Euphrasia officinalis subsp. tetraquetra (Bréb.) Bonnier, 1926 (cd_nom 134458)
+- Euphrasia officinalis var. tetraquetra Bréb., 1849 (cd_nom 146596)

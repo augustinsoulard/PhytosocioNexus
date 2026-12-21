@@ -40,3 +40,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chamaeiris graminea (L.) Medik., 1790 (cd_nom 90439)
+- Iris bayonnensis Darracq, 1846 (cd_nom 103709)
+- Iris compressa Moench, 1794 (cd_nom 103719)
+- Iris graminea var. silvatica (Ces., Pass. & Gibelli) Rouy, 1912 (cd_nom 147852)
+- Iris nikitensis Lange, 1882 (cd_nom 103759)
+- Iris pseudocyperus Schur, 1866 (cd_nom 103773)
+- Iris supina (L.) R.Br. (cd_nom 103788)
+- Xiphion gramineum (L.) Schrank, 1824 (cd_nom 130546)
+- Xiphion gramineum var. silvatica Ces., Pass. & Gibelli, 1882 (cd_nom 619756)
+- Xyridion gramineum (L.) Klatt, 1872 (cd_nom 130571)

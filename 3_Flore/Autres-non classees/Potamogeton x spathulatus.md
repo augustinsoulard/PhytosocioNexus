@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Potamogeton alpinus subsp. spathulatus (Fieber) Magnin, 1897 (cd_nom 139183)
+- Potamogeton x rufescentoides H.Lév., 1917 (cd_nom 115370)

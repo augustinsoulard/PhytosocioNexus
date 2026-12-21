@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria caespitosa Salisb., 1796 (cd_nom 83550)
+- Arenaria gayana F.N.Williams, 1898 (cd_nom 83577)
+- Arenaria muscosa Moench, 1794 (cd_nom 83622)

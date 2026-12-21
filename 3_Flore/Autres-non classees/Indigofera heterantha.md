@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Indigofera dosua Lindl. (cd_nom 103582)
+- Indigofera gerardiana Graham ex Baker, 1876 (cd_nom 103583)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Sonchidium palustre (L.) Pomel, 1874 (cd_nom 124222)
+- Sonchoseris palustris (L.) Fourr., 1869 (cd_nom 124225)
+- Sonchus inundatus M.Popova (cd_nom 124250)
+- Sonchus sagittatus Moench, 1794 (cd_nom 124272)

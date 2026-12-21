@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Camphorata hirsuta Moench, 1794 (cd_nom 87764)
+- Camphorata monspeliensium Crantz, 1766 (cd_nom 1022157)
+- Camphorosma monspeliensis L., 1774 (cd_nom 615142)
+- Camphorosma perennis Pall., 1803 (cd_nom 87768)

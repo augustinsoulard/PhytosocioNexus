@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Festuca duriuscula var. alpina Wimm., 1832 (cd_nom 146699)
+- Festuca foresiaca Gand., 1891 (cd_nom 98236)
+- Festuca montis-aurei Delarbre, 1795 (cd_nom 98386)
+- Festuca ovina proles supina (Schur) Rouy, 1913 (cd_nom 153192)
+- Festuca ovina subsp. supina (Schur) Oborny, 1882 (cd_nom 134588)
+- Festuca ovina var. supina (Schur) Hack., 1881 (cd_nom 146901)
+- Festuca ovina var. supina (Schur) Hack., 1882 (cd_nom 146902)
+- Festuca supina Schur, 1866 (cd_nom 98564)

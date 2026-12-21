@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bromus carinatus auct. non Hook. & Arn., 1841 (cd_nom 86562)
+- Bromus sitchensis Trin., 1832 (cd_nom 86758)
+- Ceratochloa carinata auct. non (Hook. & Arn.) Tutin, 1952 (cd_nom 90191)

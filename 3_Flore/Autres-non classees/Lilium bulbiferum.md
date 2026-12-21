@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Lilium luteum Gaterau, 1789 (cd_nom 105987)

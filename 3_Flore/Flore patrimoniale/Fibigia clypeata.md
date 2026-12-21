@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Acuston clypeatum (L.) Raf., 1838 (cd_nom 80148)
+- Alyssum cheiranthifolium Willd., 1800 (cd_nom 81890)
+- Alyssum clypeatum L., 1753 (cd_nom 81892)
+- Draba clypeata Bergeret, 1786 (cd_nom 95308)
+- Farsetia clypeata (L.) W.T.Aiton, 1812 (cd_nom 97971)
+- Farsetia rostrata Schenk, 1840 (cd_nom 619483)
+- Fibigia obovata Boiss., 1867 (cd_nom 98641)
+- Fibigia rostrata (Schenk) Boiss., 1867 (cd_nom 98642)

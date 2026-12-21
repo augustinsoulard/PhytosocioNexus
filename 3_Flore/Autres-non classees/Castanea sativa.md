@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Castanea sativa var. prolifera K.Koch, 1873 (cd_nom 145260)
+- Castanea vesca Gaertn., 1788 (cd_nom 89305)
+- Castanea vulgaris Lam., 1785 (cd_nom 89306)
+- Fagus castanea L., 1753 (cd_nom 97944)
+- Fagus procera Salisb., 1796 (cd_nom 97945)

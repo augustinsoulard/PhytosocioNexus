@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Equisetum hyemale subsp. variegatum (Schleich. ex F.Weber & D.Mohr) A.Braun, 1839 (cd_nom 134170)
+- Equisetum hyemale var. variegatum (Schleich. ex F.Weber & D.Mohr) Newman, 1842 (cd_nom 146413)
+- Equisetum variegatum Schleich., 1797 (cd_nom 96553)
+- Hippochaete variegata (Schleich. ex F.Weber & D.Mohr) Milde ex Bruhin, 1868 (cd_nom 102830)

@@ -42,3 +42,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Potentilla intermedia subsp. delphinensis (Gren.) Bonnier & Layens, 1894 (cd_nom 139296)

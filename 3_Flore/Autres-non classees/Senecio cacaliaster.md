@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Cacalia sarracenica L., 1763 (cd_nom 87156)
+- Senecio cacaliaster var. radiatus Lecoq & Lamotte, 1847 (cd_nom 151482)
+- Senecio croaticus Waldst. & Kit., 1805 (cd_nom 122585)
+- Senecio obliquus Dulac, 1867 (cd_nom 122673)
+- Senecio sarracenicus var. flosculosus DC., 1838 (cd_nom 151518)

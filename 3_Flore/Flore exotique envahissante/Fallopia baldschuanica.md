@@ -47,10 +47,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : ***Fallopia baldschuanica* forme des peuplements denses capables d’étouffer la végétation indigène. Son développement s'accentue dans les milieux perturbés par l'homme, mais aussi au niveau des ripisylves et sur les arrières-dunes.
-**Impacts sanitaires** : **D'après la bibliographie : **L'espèce contient des oxalates qui, si consommés en grande quantité, peuvent provoquer des maladies du foie ou une réduction des taux de calcium et magnésium chez le bétail, les chiens ou les autres animaux (King County WA, 2019).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est connu actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Fréquemment plantée dans les jardins à des fins ornementales (décorations de pergolas, murs, etc.), cette espèce fait l'objet de recherches en cours concernant ses propriétés pharmaceutiques.
+**Impacts écologiques** : **D'après la bibliographie:** *Fallopia baldschuanica* forme des peuplements denses capables d’étouffer la végétation indigène. Son développement s'accentue dans les milieux perturbés par l'homme, mais aussi au niveau des ripisylves et sur les arrières-dunes.
+**Impacts sanitaires** : **D'après la bibliographie:** L'espèce contient des oxalates qui, si consommés en grande quantité, peuvent provoquer des maladies du foie ou une réduction des taux de calcium et magnésium chez le bétail, les chiens ou les autres animaux (King County WA, 2019).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Fréquemment plantée dans les jardins à des fins ornementales (décorations de pergolas, murs, etc.), cette espèce fait l'objet de recherches en cours concernant ses propriétés pharmaceutiques.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce, surtout en milieux naturels et semi-naturels.
@@ -75,9 +75,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Tiébré M.S., Bizoux J.P., Hardy O.J. Bailey J.P. & Mahy G., 2007**. Hybridization and morphogenetic variation in the invasive alien *Fallopia* (*Polygonaceae*) complex in Belgium. *American Journal of Botany*, 94: 1900–1910.
 - **Tison J., Jauzein P. & Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. Naturalia publications (ed.), 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Fallopia baldschuanica [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Fallopia baldschuanica* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=97961)
 
@@ -99,3 +99,12 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Bilderdykia aubertii (L.Henry) Moldenke, 1939 (cd_nom 86005)
+- Bilderdykia baldschuanica (Regel) D.A.Webb, 1963 (cd_nom 945004)
+- Fallopia aubertii (L.Henry) Holub, 1971 (cd_nom 97960)
+- Polygonum aubertii L.Henry, 1907 (cd_nom 114657)
+- Polygonum baldschuanicum Regel, 1884 (cd_nom 114659)
+- Polygonum baldschuanicum auct. non Regel, 1884 (cd_nom 619450)
+- Tiniaria baldschuanica (Regel) Hedberg, 1946 (cd_nom 126696)

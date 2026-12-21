@@ -51,3 +51,18 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fraxinus argentea Loisel., 1807 (cd_nom 98914)
+- Fraxinus cappadocica Juss. ex Bosc, 1811 (cd_nom 98919)
+- Fraxinus florifera Scop., 1772 (cd_nom 98922)
+- Fraxinus millelacuum K.Koch, 1850 (cd_nom 98927)
+- Fraxinus montana Salisb., 1796 (cd_nom 98929)
+- Fraxinus ornus subsp. argentea (Loisel.) Arcang., 1882 (cd_nom 134717)
+- Fraxinus ornus subsp. rotundifolia (Ten.) Nyman, 1881 (cd_nom 134719)
+- Fraxinus ornus var. argentea (Loisel.) Gren. (cd_nom 147170)
+- Fraxinus ornus var. rotundifolia Ten., 1831 (cd_nom 147171)
+- Fraxinus paniculata Mill., 1768 (cd_nom 98937)
+- Fraxinus rotundifolia Lam., 1788 (cd_nom 98945)
+- Fraxinus thyrsantha St.-Lag., 1880 (cd_nom 98954)
+- Ornus europaea Pers., 1805 (cd_nom 111444)

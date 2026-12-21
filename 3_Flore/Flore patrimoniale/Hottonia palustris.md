@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Androsace aquatica Clairv., 1811 (cd_nom 82479)
+- Breviglandum palustre (L.) Dulac, 1867 (cd_nom 86472)

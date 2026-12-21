@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Crassuletum tillaeae Molin. & Tallon 1950.
 
 **Description :** Végétation annuelle rase, d'expression vernale, d'extension souvent très réduite (1-2 m²) marquée au printemps par les taches rougeâtres de Crassula tillaea associée à de nombreux lichens et bryophytes.
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Crau.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Tillaeetum%20muscosae.png)
+
+## Synonymes
+- Crassuletum tillaeae Molin. & Tallon 1950

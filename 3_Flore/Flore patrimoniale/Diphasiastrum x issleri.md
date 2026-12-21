@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Diphasiastrum complanatum subsp. issleri (Rouy) Jermy, 1989 (cd_nom 133902)
+- Diphasium x issleri (Rouy) Holub, 1960 (cd_nom 95066)
+- Lycopodium alpinum proles issleri Rouy, 1913 (cd_nom 153459)
+- Lycopodium alpinum var. issleri (Rouy) P.Fourn., 1934 (cd_nom 148465)
+- Lycopodium complanatum subsp. issleri (Rouy) Domin, 1937 (cd_nom 137536)
+- Lycopodium x issleri (Rouy) Domin, 1937 (cd_nom 107013)

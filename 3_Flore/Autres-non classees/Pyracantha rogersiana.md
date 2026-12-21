@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Pyracantha crenulata var. rogersiana A.B.Jacks., 1916 (cd_nom 154517)

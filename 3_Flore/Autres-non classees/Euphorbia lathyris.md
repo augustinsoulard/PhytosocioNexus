@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Euphorbia decussata Salisb., 1796 (cd_nom 97491)
+- Galarhoeus decussatus Gray, 1821 (cd_nom 99237)
+- Galarhoeus lathyris (L.) Haw., 1812 (cd_nom 99240)
+- Tithymalus lathyris (L.) Hill, 1768 (cd_nom 126744)

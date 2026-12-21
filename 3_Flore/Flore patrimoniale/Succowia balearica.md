@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Bunias balearica L., 1767 (cd_nom 86962)
+- Myagrum balearicum (L.) Lam., 1785 (cd_nom 108927)
+- Succowia echinata Moench, 1794 (cd_nom 125313)

@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Bromus ferronii Mabille, 1864 (cd_nom 86604)
+- Bromus hordeaceus subsp. ferronii (Mabille) P.Sm., 1968 (cd_nom 132257)
+- Bromus hordeaceus var. compactus (Bréb.) B.de Lesd., 1934 (cd_nom 144542)
+- Bromus hordeaceus var. contractus (Lange) Jahand. & Maire, 1931 (cd_nom 144543)
+- Bromus hordeaceus var. hordeaceus (cd_nom 159890)
+- Bromus mollis var. compactus Bréb., 1849 (cd_nom 144613)
+- Bromus mollis var. confertus Mabille, 1864 (cd_nom 144614)
+- Serrafalcus mollis proles ferronii (Mabille) Rouy, 1913 (cd_nom 153990)
+- Serrafalcus mollis var. compactus (Bréb.) Le Jol., 1860 (cd_nom 151548)
+- Serrafalcus mollis var. contractus Lange, 1865 (cd_nom 151549)
+- Serrafalcus mollis var. velutinus Bab., 1843 (cd_nom 151554)

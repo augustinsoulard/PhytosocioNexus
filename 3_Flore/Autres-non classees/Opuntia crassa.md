@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Opuntia glauca Forbes, 1837 (cd_nom 110760)
+- Opuntia parvula Salm-Dyck, 1850 (cd_nom 110776)

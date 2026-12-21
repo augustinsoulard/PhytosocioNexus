@@ -40,14 +40,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M ***J*** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Dans certains pays (ex. Australie, Portugal, Croatie, Inde) le datura stramoine peut envahir des milieux naturels ou semi-naturels, où il entre en compétition avec la végétation indigène, notamment pour la lumière. De plus, il a des effets allélopathiques empêchant la germination de plantes indigènes en contact avec l'espèce (Invasoras, 2020).
-**Impacts sanitaires** : **D'après la bibliographie : **Comme la plupart des Solanacées, le datura stramoine est très toxique pour les humains et les animaux. Toutes les parties de la plante et les graines contiennent des alcaloïdes toxiques (hyoscyamine, scopolamine, atropine). De nombreux cas d'empoisonnements au datura (par ingestion) ont été rapportés à travers le monde. Parfois involontaire, le risque d'ingestion le plus fréquent se présente dans les cultures maraichères, dont les grandes cultures de haricots pour la conserverie (Fried, 2017). Les cas les plus graves rapportent des situations de coma profond et exceptionnellement de décès (Vuillemenot, 2022).
+**Impacts écologiques** : **D'après la bibliographie:** Dans certains pays (ex. Australie, Portugal, Croatie, Inde) le datura stramoine peut envahir des milieux naturels ou semi-naturels, où il entre en compétition avec la végétation indigène, notamment pour la lumière. De plus, il a des effets allélopathiques empêchant la germination de plantes indigènes en contact avec l'espèce (Invasoras, 2020).
+**Impacts sanitaires** : **D'après la bibliographie:** Comme la plupart des Solanacées, le datura stramoine est très toxique pour les humains et les animaux. Toutes les parties de la plante et les graines contiennent des alcaloïdes toxiques (hyoscyamine, scopolamine, atropine). De nombreux cas d'empoisonnements au datura (par ingestion) ont été rapportés à travers le monde. Parfois involontaire, le risque d'ingestion le plus fréquent se présente dans les cultures maraichères, dont les grandes cultures de haricots pour la conserverie (Fried, 2017). Les cas les plus graves rapportent des situations de coma profond et exceptionnellement de décès (Vuillemenot, 2022).
 
 Pour en savoir plus : https://plantes-risque.info/plantes/datura-stramoine/
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le datura stramoine est une adventice agressive des cultures. Il est considéré comme une mauvaise herbe pour plus de 40 cultures dans près de 100 pays (ex. ananas, banane, betterave, blé, canne à sucre, coton, haricot, luzerne, maïs, manioc, orge, petit pois, poivron, pomme de terre, soja, sorgho, tabac, tomate, vigne, etc.) ainsi que pour les pâturages. Aux États-Unis, il entraine une perte rendement de 56% pour le coton, 15 à 45% pour le soja, et 26 à 51% pour les tomates ; en Espagne, il entraine une perte de 56% pour le maïs. En France, dans les cultures estivales (maïs, tournesol, soja) et dans les cultures maraichères, *Datura stramonium* est une adventice concurrentielle dont le développement végétatif important et sa résistance aux herbicides peuvent rendre cette espèce problématique dans certains contexte (Vuillemenot, 2022).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le datura stramoine est une adventice agressive des cultures. Il est considéré comme une mauvaise herbe pour plus de 40 cultures dans près de 100 pays (ex. ananas, banane, betterave, blé, canne à sucre, coton, haricot, luzerne, maïs, manioc, orge, petit pois, poivron, pomme de terre, soja, sorgho, tabac, tomate, vigne, etc.) ainsi que pour les pâturages. Aux États-Unis, il entraine une perte rendement de 56% pour le coton, 15 à 45% pour le soja, et 26 à 51% pour les tomates ; en Espagne, il entraine une perte de 56% pour le maïs. En France, dans les cultures estivales (maïs, tournesol, soja) et dans les cultures maraichères, *Datura stramonium* est une adventice concurrentielle dont le développement végétatif important et sa résistance aux herbicides peuvent rendre cette espèce problématique dans certains contexte (Vuillemenot, 2022).
 
 Des cas d'intoxications chez les animaux sont assez rares, car l'espèce semblerait non appétente (odeur, saveur dissuasive) et cela ne concernerait quasiment que des herbivores ayant consommé des fourrages et grains contaminés par des graines de *Datura stramonium* (Vuillemenot, 2022).
-**Aspects positifs** : **D'après la bibliographie : **Les espèces de datura sont largement utilisées à travers le monde dans la médecine traditionnelle, en pharmacologie et dans les rituels chamaniques. Les extraits de datura peuvent également être utilisés comme herbicides naturels. Les alcaloïdes contenus dans cette plante ont été exploités comme stupéfiants en raison de leur capacité à placer les personnes consommatrices dans un état second (Vuillemenot, 2022).
+**Aspects positifs** : **D'après la bibliographie:** Les espèces de datura sont largement utilisées à travers le monde dans la médecine traditionnelle, en pharmacologie et dans les rituels chamaniques. Les extraits de datura peuvent également être utilisés comme herbicides naturels. Les alcaloïdes contenus dans cette plante ont été exploités comme stupéfiants en raison de leur capacité à placer les personnes consommatrices dans un état second (Vuillemenot, 2022).
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** les datura, faire attention à la provenance des semences agricoles.
@@ -92,9 +92,9 @@ En période de fructification ou sur les sites envahis présentant une banque de
 - **Vuković N., Bernardić A., Nikolić T., Hršak V., Plazibat M., Jelaska S.D., 2010.** Analysis and distributional patterns of the invasive flora in a protected mountain area - a case study of Medvednica Nature Park (Croatia). *Acta Societatis Botanicorum Poloniae*, 79: 285-294.
 - **Weaver S.E., Warwick S.I., 1984.** *Datura stramonium* L. The biology of Canadian weeds. *Canadian Journal of Plant Science*, 64:979-991.
 
-**Citation recommandée** : **CBNMed, 2021**. Datura stramonium [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Datura stramonium* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : PS, MR, MLB, KD, MH, CC, CS
-**Révision** : 2022*
+**Révision** : 2022
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=94489)
 
@@ -116,3 +116,32 @@ En période de fructification ou sur les sites envahis présentant une banque de
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Datura alba auct. non Rumph. ex Nees, 1834 (cd_nom 807147)
+- Datura bertolonii Parl. ex Guss., 1844 (cd_nom 94477)
+- Datura capensis Bernh., 1833 (cd_nom 94478)
+- Datura fastuosa auct. non L., 1759 (cd_nom 807148)
+- Datura inermis Juss. ex Jacq., 1777 (cd_nom 94480)
+- Datura loricata Bernh., 1833 (cd_nom 94482)
+- Datura lurida Salisb., 1796 (cd_nom 94483)
+- Datura parviflora Salisb., 1796 (cd_nom 94486)
+- Datura pseudostramonium Sieber ex Bernh., 1833 (cd_nom 94488)
+- Datura stramonium f. godronii (Danert) Geerinck & Walravens, 1998 (cd_nom 619247)
+- Datura stramonium f. inermis (Juss. ex Jacq.) Hupke (cd_nom 619243)
+- Datura stramonium f. stramonium L., 1753 (cd_nom 619244)
+- Datura stramonium f. tatula (L.) B.Boivin, 1966 (cd_nom 619246)
+- Datura stramonium subsp. stramonium L., 1753 (cd_nom 133728)
+- Datura stramonium subsp. tatula (L.) Nyman, 1881 (cd_nom 133729)
+- Datura stramonium var. chalybea W.D.J.Koch., 1837 (cd_nom 968083)
+- Datura stramonium var. godronii Danert, 1954 (cd_nom 619245)
+- Datura stramonium var. inermis (Juss. ex Jacq.) Schinz & Thell. (cd_nom 146035)
+- Datura stramonium var. stramonium L., 1753 (cd_nom 146036)
+- Datura stramonium var. tatula (L.) Torr., 1824 (cd_nom 146037)
+- Datura tatula L., 1762 (cd_nom 94490)
+- Stramonium foetidum Scop., 1771 (cd_nom 125210)
+- Stramonium globosum Bubani, 1897 (cd_nom 125211)
+- Stramonium spinosum Lam., 1779 (cd_nom 125212)
+- Stramonium tatula (L.) Moench, 1794 (cd_nom 125213)
+- Stramonium vulgare Moench, 1794 (cd_nom 125214)
+- Stramonium vulgatum Gaertn., 1791 (cd_nom 125215)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Achillea lanata Lam., 1779 (cd_nom 79899)
+- Ptarmica nana (L.) DC., 1838 (cd_nom 116260)

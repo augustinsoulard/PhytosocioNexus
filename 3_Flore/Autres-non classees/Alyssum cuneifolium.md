@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Aduseton cuneifolium (Ten.) Bubani, 1901 (cd_nom 80247)
+- Alyssum cuneifolium subsp. cuneifolium Ten., 1815 (cd_nom 131267)
+- Alyssum cuneifolium var. laxiusculum Rouy & Foucaud, 1895 (cd_nom 143420)
+- Alyssum montanum subsp. cuneifolium (Ten.) Bonnier & Layens, 1894 (cd_nom 131271)
+- Alyssum wulfenianum Willd., 1813 (cd_nom 159530)

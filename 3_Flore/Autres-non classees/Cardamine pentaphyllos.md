@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cardamine digitata (Lam.) O.E.Schulz, 1903 (cd_nom 87912)
+- Crucifera pentaphylla (L.) E.H.L.Krause, 1902 (cd_nom 93391)
+- Dentaria clusiana Rchb., 1832 (cd_nom 94614)
+- Dentaria digitata Lam., 1786 (cd_nom 94615)
+- Dentaria pentaphyllos L., 1753 (cd_nom 94617)

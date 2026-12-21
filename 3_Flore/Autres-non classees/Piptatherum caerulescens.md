@@ -21,3 +21,9 @@ date_maj: "2026-11-26"
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Agrostis caerulescens (Desf.) Poir., 1810 (cd_nom 80599)
+- Milium caerulescens Desf., 1798 (cd_nom 108532)
+- Oryzopsis caerulescens (Desf.) Hack., 1855 (cd_nom 111794)
+- Urachne caerulescens (Desf.) Trin., 1820 (cd_nom 128233)

@@ -49,3 +49,7 @@ sources:
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Fabago alata Moench, 1802 (cd_nom 97922)
+- Fabago major Sweet, 1829 (cd_nom 97923)

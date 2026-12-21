@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hypechusa lutea (L.) Alef., 1860 (cd_nom 103221)

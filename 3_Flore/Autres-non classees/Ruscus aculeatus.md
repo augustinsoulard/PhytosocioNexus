@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Oxymyrsine pungens Bubani, 1902 (cd_nom 111958)
+- Ruscus aculeatus subsp. laxus (Sm.) K.Richt., 1890 (cd_nom 140401)
+- Ruscus flexuosus Mill., 1768 (cd_nom 119699)
+- Ruscus laxus Sm., 1797 (cd_nom 119702)

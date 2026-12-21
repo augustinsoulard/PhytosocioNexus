@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Taraxacum laevigatum subsp. schroeterianum (Hand.-Mazz.) P.Fourn., 1940 (cd_nom 141519)
+- Taraxacum sagii Sonck, 1990 (cd_nom 125743)

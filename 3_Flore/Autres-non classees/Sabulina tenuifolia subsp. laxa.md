@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alsine laxa Jord., 1852 (cd_nom 81750)
+- Minuartia hybrida subsp. laxa (Jord.) Jauzein, 2010 (cd_nom 160097)
+- Minuartia viscosa subsp. laxa (Jord.) Breistr., 1957 (cd_nom 137858)

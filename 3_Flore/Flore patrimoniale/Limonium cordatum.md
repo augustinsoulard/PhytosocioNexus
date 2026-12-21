@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium pubescens (DC.) Kuntze ex P.Fourn., 1937 (cd_nom 106098)
+- Statice cordata L., 1753 (cd_nom 124874)
+- Statice pubescens DC., 1815 (cd_nom 124919)
+- Taxanthema cordata (L.) Sweet, 1826 (cd_nom 125804)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Juncus alpinopilosus Chaix, 1785 (cd_nom 104112)
+- Luzula alpino-pilosa (Chaix) Breistr., 1947 (cd_nom 923551)

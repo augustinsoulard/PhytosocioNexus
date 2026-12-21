@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Leucojum hiemale DC., 1815 (cd_nom 105833)
+- Leucojum roseum F.Martin, 1804 (cd_nom 105838)

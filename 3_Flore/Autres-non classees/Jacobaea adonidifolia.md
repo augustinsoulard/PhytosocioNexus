@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Adonigeron adonidifolius (Loisel.) Fourr., 1868 (cd_nom 80210)
+- Senecio abrotaniifolius auct. non L., 1753, sensu Gouan, 1762 (cd_nom 122538)
+- Senecio adonidifolius Loisel., 1807 (cd_nom 122539)
+- Senecio adonidifolius var. fililobus Rouy, 1903 (cd_nom 151479)
+- Senecio adonidifolius var. platylobus Rouy, 1903 (cd_nom 151480)
+- Senecio artemisiifolius Pers., 1807 (cd_nom 122550)
+- Senecio tenuifolius sensu DC., 1805 (cd_nom 122731)

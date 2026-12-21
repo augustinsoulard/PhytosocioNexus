@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aparine hispida Moench, 1794 (cd_nom 83134)
+- Aparine vulgaris Hill, 1770 (cd_nom 83143)
+- Aparine vulgaris Delarbre, 1800 (cd_nom 83144)
+- Asterophyllum aparine (L.) K.F.Schimp. & Spenn., 1829 (cd_nom 84773)
+- Galium aparine subsp. aparine L., 1753 (cd_nom 134855)
+- Galium aparine subsp. aparine x Galium aparine subsp. aparinella (cd_nom 134862)
+- Galium aparine var. aparine L., 1753 (cd_nom 147245)
+- Galium aparine var. intermedium (Mérat) Bonnet, 1883 (cd_nom 147246)
+- Galium borbonicum var. makianum Cordem., 1895 (cd_nom 708209)
+- Galium intermedium Mérat, 1831 (cd_nom 99445)
+- Galium uncinatum Gray, 1821 (cd_nom 99572)
+- Valantia aparine (L.) Lam., 1779 (cd_nom 128359)

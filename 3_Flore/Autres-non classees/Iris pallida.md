@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Iris germanica subsp. pallidecaerulea Pers., 1805 (cd_nom 103765)
+- Iris pallida subsp. pallida Lam., 1789 (cd_nom 718365)
+- Iris sicula Tod., 1858 (cd_nom 103778)
+- Iris swertii Lam., 1789 (cd_nom 983096)

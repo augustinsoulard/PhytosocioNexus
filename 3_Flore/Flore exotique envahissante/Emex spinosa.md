@@ -49,3 +49,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centopodium spinosum (L.) Burch., 1822 (cd_nom 89879)
+- Emex spinosa (L.) Campd., 1819 (cd_nom 96063)
+- Rumex glaber Forssk., 1775 (cd_nom 119495)
+- Vibo spinosa (L.) Medik., 1789 (cd_nom 129074)
+- Vibo spinosa (L.) Moench, 1794 (cd_nom 1021198)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Belliopsis bellidioides (L.) Kuntze, 1891 (cd_nom 85725)
+- Bellis droserifolia Gouan, 1773 (cd_nom 85734)
+- Bellium pumilum Salisb., 1796 (cd_nom 85752)

@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Globularia aphyllanthes auct. non Crantz, 1766 (cd_nom 100336)
+- Globularia elongata Hegetschw., 1839 (cd_nom 100343)
+- Globularia punctata Lapeyr., 1813 (cd_nom 100349)
+- Globularia tenella Lange, 1863 (cd_nom 100352)
+- Globularia vulgaris proles tenella (Lange) Rouy, 1909 (cd_nom 153264)
+- Globularia vulgaris subsp. tenella (Lange) P.Fourn., 1938 (cd_nom 135100)
+- Globularia vulgaris subsp. willkommii P.Fourn., 1938 (cd_nom 135101)
+- Globularia vulgaris subsp. willkommii (Nyman) Wettst., 1895 (cd_nom 135102)
+- Globularia vulgaris subsp. willkommii Rouy, 1909 (cd_nom 135103)
+- Globularia willkommii Nyman, 1855 (cd_nom 100357)

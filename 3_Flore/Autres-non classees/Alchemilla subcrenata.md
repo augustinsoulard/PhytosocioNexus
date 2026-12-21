@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla iratiana E.Fröhner, 1995 (cd_nom 81108)
+- Alchemilla pratensis (F.W.Schmidt) Opiz, 1838 (cd_nom 81144)
+- Alchemilla triformiloba Hudziok, 1965 (cd_nom 81180)
+- Alchemilla undulata Buser, 1893 (cd_nom 81183)
+- Alchemilla vulgaris proles subcrenata (Buser) E.G.Camus, 1900 (cd_nom 152676)
+- Alchemilla vulgaris proles undulata (Buser) E.G.Camus, 1900 (cd_nom 152677)
+- Alchemilla vulgaris subsp. subcrenata (Buser) Murb. (cd_nom 131129)
+- Alchemilla vulgaris var. undulata (Buser) R.Keller, 1909 (cd_nom 143217)
+- Alchemilla vulgaris var. undulata R.Keller ex Schinz & Thell., 1914 (cd_nom 143218)

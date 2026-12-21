@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Rumex conglomeratus subsp. rupestris (Le Gall) Bonnier & Layens, 1894 (cd_nom 140361)

@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Agrostemma banksia Meerb., 1798 (cd_nom 80536)
+- Agrostemma coronaria L., 1753 (cd_nom 80539)
+- Coronaria agrostemma Lilja, 1843 (cd_nom 92504)
+- Coronaria coriacea Gorschk., 1936 (cd_nom 92505)
+- Coronaria tomentosa A.Braun, 1843 (cd_nom 92508)
+- Lychnis coriacea Moench, 1794 (cd_nom 106908)
+- Lychnis coronaria (L.) Murray, 1784 (cd_nom 106909)
+- Silene coronaria (L.) Clairv., 1811 (cd_nom 123451)

@@ -38,3 +38,26 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Adonis aestivalis f. aestivalis L., 1762 (cd_nom 613767)
+- Adonis aestivalis f. citrina (Hoffm.) Riedl, 1963 (cd_nom 613766)
+- Adonis aestivalis f. citrina (Hoffm.) Zapal., 1909 (cd_nom 1078519)
+- Adonis aestivalis subsp. aestivalis L., 1762 (cd_nom 130839)
+- Adonis aestivalis subsp. provincialis (DC.) C.H.Steinb., 1971 (cd_nom 130841)
+- Adonis aestivalis subsp. squarrosa (Steven) Nyman, 1878 (cd_nom 130842)
+- Adonis aestivalis var. flava (Vill.) Bonnier, 1912 (cd_nom 161121)
+- Adonis aestivalis var. flava (Vill.) Boreau, 1849 (cd_nom 1006125)
+- Adonis aestivalis var. flava (Vill.) Gren., 1847 (cd_nom 1078518)
+- Adonis aestivalis var. inglisii Royle, 1839 (cd_nom 80226)
+- Adonis aestivalis var. miniata (Jacq.) J.F.Lehm., 1809 (cd_nom 1078520)
+- Adonis aestivalis var. provincialis (DC.) W.T.Wang, 1994 (cd_nom 142589)
+- Adonis bienertii Nevski, 1948 (cd_nom 80217)
+- Adonis ceretana Sennen, 1927 (cd_nom 80220)
+- Adonis citrina Hoffm., 1800 (cd_nom 932328)
+- Adonis dentata var. provincialis DC., 1817 (cd_nom 162029)
+- Adonis flava Vill., 1807 (cd_nom 80225)
+- Adonis maculata Wallr., 1822 (cd_nom 80229)
+- Adonis miniata Jacq., 1776 (cd_nom 80233)
+- Adonis squarrosa Steven, 1848 (cd_nom 80239)
+- Cosmarium aestivale (L.) Dulac, 1867 (cd_nom 92620)

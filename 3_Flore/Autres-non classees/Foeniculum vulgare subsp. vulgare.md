@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Foeniculum azoricum Mill., 1768 (cd_nom 619491)
+- Foeniculum capillaceum proles dulce (Mill.) Rouy & E.G.Camus, 1901 (cd_nom 153213)
+- Foeniculum dulce Mill., 1768 (cd_nom 98750)
+- Foeniculum officinale subsp. dulce (Mill.) Nyman, 1879 (cd_nom 134690)
+- Foeniculum officinale subsp. sativum (C.Presl) Arcang., 1882 (cd_nom 134691)
+- Foeniculum officinale var. dulce (Mill.) P.Fourn., 1937 (cd_nom 147098)
+- Foeniculum vulgare subsp. sativum (C.Presl) Janch. ex Holub, 1993 (cd_nom 134695)
+- Foeniculum vulgare var. azoricum (Mill.) P.Fourn., 1937 (cd_nom 147102)
+- Foeniculum vulgare var. azoricum (Mill.) Thell., 1937 (cd_nom 147103)
+- Foeniculum vulgare var. dulce (Mill.) P.Fourn., 1937 (cd_nom 147099)
+- Foeniculum vulgare var. dulce (Mill.) Batt. & Trab., 1905 (cd_nom 613521)
+- Foeniculum vulgare var. sativum C.Presl, 1826 (cd_nom 147101)
+- Foeniculum vulgare var. vulgare Mill., 1768 (cd_nom 613520)

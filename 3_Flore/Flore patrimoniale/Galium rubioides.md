@@ -41,3 +41,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Galium boreale subsp. rubioides (L.) Čelak., 1871 (cd_nom 134867)

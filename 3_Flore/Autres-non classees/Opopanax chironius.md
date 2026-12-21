@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ferula opopanax Spreng., 1813 (cd_nom 98030)
+- Laserpitium chironium L., 1753 (cd_nom 105065)
+- Maspeton chironium (L.) Raf., 1840 (cd_nom 107430)
+- Opopanax glaber Bernh., 1837 (cd_nom 110736)
+- Pastinaca altissima Lam., 1779 (cd_nom 112537)
+- Pastinaca opopanax L., 1753 (cd_nom 112547)
+- Peucedanum opopanax (L.) M.Hiroe, 1979 (cd_nom 112869)
+- Selinum opopanax Crantz, 1767 (cd_nom 122370)

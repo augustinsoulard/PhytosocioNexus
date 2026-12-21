@@ -38,3 +38,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Albuca minor Gled., 1796 (cd_nom 81016)
+- Hyacinthus lividus Pers., 1805 (cd_nom 103075)
+- Hyacinthus serotinus L., 1753 (cd_nom 103091)
+- Lachenalia serotina (L.) Willd., 1799 (cd_nom 104730)
+- Scilla sordida Salisb., 1796 (cd_nom 121657)
+- Tricharis serotina (L.) Salisb., 1866 (cd_nom 127132)
+- Uropetalon bourgaei Nyman, 1882 (cd_nom 619276)
+- Uropetalon serotinum (L.) Ker Gawl., 1817 (cd_nom 128252)

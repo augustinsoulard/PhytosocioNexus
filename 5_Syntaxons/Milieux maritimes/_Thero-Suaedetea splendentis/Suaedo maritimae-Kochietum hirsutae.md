@@ -12,7 +12,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
-**Syn**. : ass. à Suaeda maritima et Kochia hirsuta Braun-Blanq. 1928. 
 
 **Physionomie** : Végétation annuelle basse, d’extension linéaire, souvent discontinue, et d’expression estivoautomnale, caractérisée par les nombreuses touffes de [[Spirobassia hirsuta]]. 
 
@@ -26,8 +25,6 @@ sources:
 
 ## D'après Braun-Blanquet (1952)
 
-**Syn**. : Ass. à Suaeda maritima et Kochia hirsuta Br.-Bl. 1928
-
 **Espèces indicatrices** : [[Spirobassia hirsuta]] (Kochia hirsuta) (V), [[Cressa cretica]] (I).
 
 **Écologie** : association souvent discontinue (recouvrement moyen 60–80 %), recherchant des sols à teneur en sel élevée, formés de débris de coquillages et d'algues rejetés par les vagues sur le pourtour des étangs et lacs salés. Composée presque exclusivement d'annuelles. Le faciès le plus répandu est celui à [[Suaeda maritima]] et [[Salicornia europaea]] subsp. emerici, sans Kochia ; en automne, il se distingue de loin à sa couleur rougeâtre.
@@ -37,3 +34,7 @@ sources:
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Suaedo%20maritimae-Kochietum%20hirsutae.png)
+
+## Synonymes
+- ass. à Suaeda maritima et Kochia hirsuta Braun-Blanq. 1928
+- Ass. à Suaeda maritima et Kochia hirsuta Br.-Bl. 1928 (d'après Braun-Blanquet (1952))

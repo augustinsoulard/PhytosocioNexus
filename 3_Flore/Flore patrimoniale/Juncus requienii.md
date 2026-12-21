@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Juncus alpinus subsp. requienii (Parl.) Nyman, 1882 (cd_nom 136910)
+- Juncus alpinus subsp. requienii (Parl.) Arcang., 1882 (cd_nom 136911)
+- Verojuncus requienii (Parl.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052321)

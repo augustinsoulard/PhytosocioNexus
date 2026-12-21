@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Elaeagnus pungens nothovar. reflexa (Morren & Decne.) C.K.Schneid. (cd_nom 146321)

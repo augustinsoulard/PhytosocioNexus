@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Erodium foetidum subsp. lucidum (Lapeyr.) O.Bolòs & Vigo, 1974 (cd_nom 1013325)
+- Erodium lucidum Lapeyr., 1813 (cd_nom 96916)
+- Erodium petraeum proles lucidum (Lapeyr.) Rouy, 1897 (cd_nom 153132)
+- Erodium petraeum subsp. lucidum (Lapeyr.) D.A.Webb & Chater, 1967 (cd_nom 134258)
+- Geranium rupestre Pourr. ex Cav., 1787 (cd_nom 1013322)

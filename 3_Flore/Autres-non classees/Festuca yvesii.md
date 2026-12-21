@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca durissima (Hack.) St.-Yves ex Sennen, 1915 (cd_nom 98201)
+- Festuca durissima (Hack.) Kerguélen, 1975 (cd_nom 98202)
+- Festuca duriuscula subsp. durissima (Hack.) K.Richt., 1890 (cd_nom 134505)
+- Festuca duriuscula var. durissima (Hack.) Husn., 1898 (cd_nom 146708)
+- Festuca glauca auct. non Vill., 1787 (cd_nom 789076)
+- Festuca indigesta subsp. durissima (Hack.) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 134540)
+- Festuca ovina subvar. durissima Hack., 1882 (cd_nom 153184)
+- Festuca ovina var. durissima (Hack.) Gaut., 1891 (cd_nom 146874)
+- Festuca yvesii subsp. yvesii Sennen & Pau, 1917 (cd_nom 134661)

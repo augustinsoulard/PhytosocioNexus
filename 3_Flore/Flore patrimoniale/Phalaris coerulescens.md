@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Phalaris bulbosa auct. non L., 1755, sensu Cav., 1791 (cd_nom 112985)
+- Phalaris caerulescens Desf. (cd_nom 112991)
+- Phalaris coerulescens var. villosula Parl., 1848 (cd_nom 149342)
+- Phalaris nodosa subsp. caerulescens (Desf.) Ball, 1878 (cd_nom 138691)
+- Phalaris paradoxa var. caerulescens (Desf.) Ruiz, 1947 (cd_nom 149350)
+- Phalaris paradoxa var. megastachys Goiran, 1910 (cd_nom 149352)
+- Phalaris paradoxa var. microstachys Goiran, 1910 (cd_nom 149353)
+- Phalaris variegata Spreng., 1821 (cd_nom 113038)

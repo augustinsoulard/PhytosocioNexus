@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Citrus medica f. limon (L.) Hiroë, 1974 (cd_nom 632520)
+- Citrus medica var. limon L., 1753 (cd_nom 145616)
+- Citrus x limonia auct. non Osbeck, 1765 (cd_nom 966788)

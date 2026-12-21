@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Cardia serrata Dulac, 1867 (cd_nom 88037)
+- Veronica gouanii Moretti, 1822 (cd_nom 128876)
+- Veronica sempervirens Bubani, 1897 (cd_nom 129001)

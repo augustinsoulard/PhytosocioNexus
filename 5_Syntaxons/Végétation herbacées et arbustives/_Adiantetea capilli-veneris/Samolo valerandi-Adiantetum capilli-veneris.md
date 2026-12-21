@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à. Adiantum capillus-veneris et Eucladium Braun-Blanq. ; Eucladio verticillati - Adiantetum capilli-veneris Braun-Blanq. ex Horvatić 1934.
 
 **Description :** Végétation herbacée vivace, dominée par Adiantum capillus-veneris, des parois rocheuses ombragées suintantes, souvent surplombantes, ou des dépôts de tufs, associée à une strate muscinale souvent bien développée à Eucladium verticillatum.
 
@@ -25,3 +24,7 @@ Précision dynamique : Communauté azonale dynamiquement stable se substituant s
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Samolo%20valerandi-Adiantetum%20capilli-veneris.png)
+
+## Synonymes
+- ass. à. Adiantum capillus-veneris et Eucladium Braun-Blanq
+- Eucladio verticillati - Adiantetum capilli-veneris Braun-Blanq. ex Horvatić 1934

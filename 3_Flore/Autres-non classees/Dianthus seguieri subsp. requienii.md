@@ -37,3 +37,24 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cylichnanthus unibiflorus Dulac, 1867 (cd_nom 93749)
+- Dianthus attenuatus subsp. requienii (Godr.) Bonnier & Layens, 1894 (cd_nom 133814)
+- Dianthus balbisii subsp. gautieri (Sennen) Sennen (cd_nom 133816)
+- Dianthus cadevallii Sennen & Pau, 1915 (cd_nom 94707)
+- Dianthus costei (Sennen) Sennen, 1914 (cd_nom 94727)
+- Dianthus furcatus subsp. requienii (Godr.) Kerguélen, 1987 (cd_nom 133843)
+- Dianthus gautieri Sennen, 1911 (cd_nom 94746)
+- Dianthus gerundensis Sennen & Pau, 1905 (cd_nom 94749)
+- Dianthus hirtus subsp. requienii (Godr.) Bonnier, 1913 (cd_nom 133847)
+- Dianthus mixtus Sennen (cd_nom 94782)
+- Dianthus paui Sennen, 1915 (cd_nom 94792)
+- Dianthus requienii Godr., 1847 (cd_nom 94806)
+- Dianthus sallentii (Sennen) Sennen, 1914 (cd_nom 94817)
+- Dianthus seguieri subsp. gautieri (Sennen) Tutin, 1963 (cd_nom 133869)
+- Dianthus serratus subsp. cadevallii (Sennen & Pau) Sennen (cd_nom 133877)
+- Dianthus serratus subsp. paui (Sennen) Sennen (cd_nom 133878)
+- Dianthus serratus subsp. sallentii Sennen (cd_nom 133879)
+- Diosanthos fuchsii Bubani, 1901 (cd_nom 95037)
+- Diosanthos requienii (Godr.) Bubani, 1901 (cd_nom 95041)

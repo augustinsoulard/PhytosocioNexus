@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium pardoi Loscos, 1877 (cd_nom 789052)
+- Allium rotundum subsp. erectum auct. non (G.Don) K.Richt., 1890, sensu Rouy, 1910 (cd_nom 131191)
+- Allium rotundum subsp. scaberrimum (J.Serres) R.C.V.Douin, 1929 (cd_nom 131194)
+- Allium sphaerocephalon var. albidum Cariot & St.-Lag., 1889 (cd_nom 143275)

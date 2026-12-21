@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Actaea christophoriana Gouan, 1764 (cd_nom 80134)
+- Actaea nigra G. Gaertn., B. Mey. & Scherb., 1800 (cd_nom 80136)
+- Actaea spicata var. nigra L., 1753 (cd_nom 142579)
+- Christophoriana spicata (L.) Moench, 1794 (cd_nom 91002)
+- Christophoriana vulgaris Rupr. ex Bubani, 1901 (cd_nom 91003)
+- Christophoriana vulgaris Rupr., 1860 (cd_nom 1079615)

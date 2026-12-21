@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Alsinella nodosa (L.) Bubani, 1901 (cd_nom 81810)
+- Arenaria nodosa (L.) Wallr., 1822 (cd_nom 83626)
+- Phaloe nodosa (L.) Dumort., 1827 (cd_nom 113047)
+- Sagina merinoi Pau (cd_nom 119807)
+- Spergella nodosa (L.) Rchb., 1832 (cd_nom 124493)
+- Spergula glandulosa Besser, 1809 (cd_nom 124507)
+- Spergula nodosa L., 1753 (cd_nom 124518)

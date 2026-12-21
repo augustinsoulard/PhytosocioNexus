@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Geropogon australis Spreng., 1826 (cd_nom 100183)
+- Geropogon glaber L., 1763 (cd_nom 100185)
+- Tragopogon geropogon Rouy, 1908 (cd_nom 127010)
+- Tragopogon hybridus L., 1753 (cd_nom 127012)

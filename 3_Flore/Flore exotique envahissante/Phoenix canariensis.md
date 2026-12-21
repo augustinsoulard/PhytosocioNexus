@@ -39,10 +39,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le phénix des Canaries peut produire de nombreuses plantules qui forment un tapis important avec un risque de compétition avec la végétation indigène dans des milieux fragiles (principalement littoraux). Cependant, dans son aire d'origine, le phénix des Canaries est menacé par la perte d'habitats et l'hybridation avec le dattier introduit (*Phoenix dactylifera*).
-**Impacts sanitaires** : **D'après la bibliographie : **Les segments coriaces des feuilles du phénix des Canaries peuvent blesser légèrement. De plus, son pollen peut provoquer des réactions chez les personnes sensibles (pouvant causer de l'asthme pour les formes les plus graves).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est connu actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Le phénix des Canaries est une plante ornementale très importante sur le plan économique. Néanmoins, le coût du maintien du phénix des Canaries comme plante ornementale est très élevé dû à l'envahissement et à la gestion d'un insecte exotique envahissant s'attaquant à cette espèce : le charançon rouge du palmier *Rhynchophorus ferrugineus* dans le sud de la France et en Corse.
+**Impacts écologiques** : **D'après la bibliographie:** Le phénix des Canaries peut produire de nombreuses plantules qui forment un tapis important avec un risque de compétition avec la végétation indigène dans des milieux fragiles (principalement littoraux). Cependant, dans son aire d'origine, le phénix des Canaries est menacé par la perte d'habitats et l'hybridation avec le dattier introduit (*Phoenix dactylifera*).
+**Impacts sanitaires** : **D'après la bibliographie:** Les segments coriaces des feuilles du phénix des Canaries peuvent blesser légèrement. De plus, son pollen peut provoquer des réactions chez les personnes sensibles (pouvant causer de l'asthme pour les formes les plus graves).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Le phénix des Canaries est une plante ornementale très importante sur le plan économique. Néanmoins, le coût du maintien du phénix des Canaries comme plante ornementale est très élevé dû à l'envahissement et à la gestion d'un insecte exotique envahissant s'attaquant à cette espèce : le charançon rouge du palmier *Rhynchophorus ferrugineus* dans le sud de la France et en Corse.
 
 **Gestion** :
 - **Prévention** : Éviter sa plantation en milieux naturels et semi-naturels.
@@ -67,9 +67,9 @@ Plus d'information sur cette espèce : http://www.aliem-network.eu/Rhynchophorus
 - **Spennemann D., 2018**. Observations on the consumption and dispersal of *Phoenix canariensis* drupes by the Grey-headed flying-fox (*Pteropus poliocephalus*). *European Journal of Ecology*, 4: 41-49.
 - **UICN France & AFB, 2019. ***Rhynchophorus ferrugineus* [en ligne]. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France et Onema. Disponible sur : http://especes-exotiques-envahissantes.fr/espece/rhynchophorus-ferrugineus/
 
-**Citation recommandée** : **CBNMed, 2021**. **Phoenix canariensis** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Phoenix canariensis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=113248)
 
@@ -91,3 +91,11 @@ Plus d'information sur cette espèce : http://www.aliem-network.eu/Rhynchophorus
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Phoenix cycadifolia Regel, 1879 (cd_nom 1003568)
+- Phoenix dactylifera var. cycadifolia (Regel) G. Nicholson, 1901 (cd_nom 1048409)
+- Phoenix dactylifera var. jubae Webb & Berthel., 1847 (cd_nom 1048410)
+- Phoenix jubae (Webb & Berthel.) Webb ex Christ, 1885 (cd_nom 113249)
+- Phoenix tenuis Verschaff., 1869 (cd_nom 1048415)
+- Phoenix vigieri Naudin, 1885 (cd_nom 113250)

@@ -22,3 +22,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Lepturus filiformis var. pycnanthus Hack. ex Druce, 1904 (cd_nom 148154)

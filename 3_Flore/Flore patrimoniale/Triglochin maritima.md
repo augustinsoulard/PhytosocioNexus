@@ -39,3 +39,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hexaglochin maritima (L.) Nieuwl., 1913 (cd_nom 101528)
+- Juncago maritima (L.) Bubani, 1902 (cd_nom 104080)
+- Triglochin ani K.Koch, 1849 (cd_nom 127536)
+- Triglochin concinna Burtt Davy, 1895 (cd_nom 127541)
+- Triglochin concinna var. concinna Burtt Davy (cd_nom 772772)
+- Triglochin concinna var. debilis (M.E.Jones) J.T.Howell, 1947 (cd_nom 773086)
+- Triglochin debilis (M.E.Jones) Á.Löve & D.Löve, 1958 (cd_nom 772044)
+- Triglochin elata Nutt., 1818 (cd_nom 127542)
+- Triglochin himalensis Royle, 1839 (cd_nom 127544)
+- Triglochin roegneri K.Koch, 1849 (cd_nom 127548)
+- Triglochin salina Wallr., 1840 (cd_nom 127549)
+- Triglochin transcaucasica Bordz., 1912 (cd_nom 127550)

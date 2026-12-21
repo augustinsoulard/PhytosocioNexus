@@ -43,11 +43,11 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La renouée à épis nombreux peut envahir des milieux naturels ou semi-naturels, et former des stations denses grâce à sa croissance rapide et sa multiplication par les rhizomes. Elle peut remplacer les espèces indigènes par compétition pour la lumière et en produisant une grande quantité de litière (les feuilles et les tiges meurent en hiver) qui peut empêcher leur germination.
+**Impacts écologiques** : **D'après la bibliographie:** La renouée à épis nombreux peut envahir des milieux naturels ou semi-naturels, et former des stations denses grâce à sa croissance rapide et sa multiplication par les rhizomes. Elle peut remplacer les espèces indigènes par compétition pour la lumière et en produisant une grande quantité de litière (les feuilles et les tiges meurent en hiver) qui peut empêcher leur germination.
 
 Des impacts négatifs sur l'abondance des populations d'insectes ont été recensés. De plus, elle peut avoir un effet négatif sur le fonctionnement de l'écosystème, le cycle des nutriments, la succession naturelle et la chaine trophique.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les zones envahies par la renouée à épis nombreux sont sensibles à l'érosion (lorsque celle-ci meurt en hiver) notamment les berges de cours d'eau.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les zones envahies par la renouée à épis nombreux sont sensibles à l'érosion (lorsque celle-ci meurt en hiver) notamment les berges de cours d'eau.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** la renouée à épis nombreux, ne pas rejeter dans la nature.
@@ -90,9 +90,9 @@ La renouée à épis nombreux est considérée comme une espèce problématique 
 - **Van de Witte Y., 2019.** *Persicaria wallichii *(Himalayan knotweed) [en ligne]. Centre for Agriculture and Biosciences International. Disponible sur : https://www.cabi.org/isc/datasheet/120210 (page consultée le 12/03/19)
 - **Washington State, 2019**. Himalayan knotweed *Persicaria wallichii* [en ligne]. Disponible sur : https://www.nwcb.wa.gov/weeds/himalayan-knotweed (page consultée consulté le 12/03/19)
 
-**Citation recommandée** : **CBNMed, 2021**. Koenigia polystachya [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Koenigia polystachya* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, KD, MH, CC, CS
-**Révision** : 2022*
+**Révision** : 2022
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=883894)
 
@@ -113,3 +113,16 @@ La renouée à épis nombreux est considérée comme une espèce problématique 
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aconogonon polystachyum (Wall. ex Meisn.) M.Král, 1969 (cd_nom 772025)
+- Aconogonon polystachyum (Wall. ex Meisn.) Small, 1922 (cd_nom 963034)
+- Persicaria polystachya (Wall. ex Meisn.) H.Gross, 1913 (cd_nom 112752)
+- Persicaria wallichii Greuter & Burdet, 1989 (cd_nom 112765)
+- Persicaria wallichii var. wallichii Greuter & Burdet, 1989 (cd_nom 762391)
+- Peutalis polystachyum (Wall. ex Meisn.) Raf., 1838 (cd_nom 112897)
+- Pleuropteropyrum polystachyum (Wall. ex Meisn.) Munshi & G.N.Javied, 1986 (cd_nom 772026)
+- Polygonum hagei Royle ex Bab., 1838 (cd_nom 114739)
+- Polygonum polystachyum Wall. ex Meisn., 1832 (cd_nom 771864)
+- Reynoutria polystachya (Wall. ex Meisn.) Moldenke, 1941 (cd_nom 772027)
+- Rubrivena polystachya (Wall. ex Meisn.) M.Král, 1985 (cd_nom 772028)

@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Elatine hexandra subvar. pedunculata Coss. & Germ., 1861 (cd_nom 619303)
+- Elatine hexandra var. pedunculata (Coss. & Germ.) Rouy & Foucaud, 1896 (cd_nom 146322)
+- Elatine paludosa Seub., 1842 (cd_nom 95870)
+- Elatine paludosa subsp. hexandra (Lapierre) Bonnier, 1913 (cd_nom 134050)
+- Elatine tripetala Sm., 1793 (cd_nom 95878)
+- Hydropiper hexandrum (Lapierre) Fourr., 1868 (cd_nom 103148)
+- Tillaea hexandra Lapierre, 1802 (cd_nom 126682)

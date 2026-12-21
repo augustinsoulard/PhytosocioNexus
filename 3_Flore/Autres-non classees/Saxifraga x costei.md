@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga x miscellanea Luizet & Soulié, 1913 (cd_nom 121264)
+- Saxifraga x nuriensis Sennen, 1929 (cd_nom 121268)

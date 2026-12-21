@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Veronica fruticulosa subsp. fruticans (Jacq.) Rouy, 1909 (cd_nom 142146)

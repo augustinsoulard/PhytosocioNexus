@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Euphorbia hyberna subsp. insularis (Boiss.) Briq., 1936 (cd_nom 134393)
+- Tithymalus hybernus subsp. insularis (Boiss.) Soják, 1972 (cd_nom 141782)

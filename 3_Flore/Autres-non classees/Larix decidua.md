@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Abies larix (L.) Poir., 1805 (cd_nom 79338)
+- Larix europaea DC., 1805 (cd_nom 105043)
+- Peuce larix (L.) Rich., 1810 (cd_nom 112836)
+- Pinus laeta Salisb., 1796 (cd_nom 113670)
+- Pinus larix L., 1753 (cd_nom 113672)

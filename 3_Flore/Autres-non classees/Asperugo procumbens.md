@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Asperugo alba Mazziari, 1835 (cd_nom 84289)
+- Asperugo vulgaris Dum.Cours., 1811 (cd_nom 84291)
+- Asperugo vulgaris Bubani, 1897 (cd_nom 84292)

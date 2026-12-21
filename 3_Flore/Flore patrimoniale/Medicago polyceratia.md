@@ -39,3 +39,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Buceras mutica Moench, 1794 (cd_nom 86856)
+- Buceras polyceration All., 1785 (cd_nom 86858)
+- Medicago polyceratia subsp. polyceratia (L.) Trautv., 1841 (cd_nom 612516)
+- Melilotus polyceratoides Lange (cd_nom 107953)
+- Telis incisa Kuntze, 1891 (cd_nom 125860)
+- Trigonella pinnatifida Cav., 1791 (cd_nom 127570)
+- Trigonella polyceratia L., 1753 (cd_nom 127571)
+- Trigonella polyceratia subsp. polyceratia L., 1753 (cd_nom 141935)
+- Trigonella polyceratia var. pinnatifida (Cav.) Lange, 1866 (cd_nom 1002361)

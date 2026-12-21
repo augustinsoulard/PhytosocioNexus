@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lilium caucasicum (Miscz.) Grossh., 1940 (cd_nom 105981)
+- Lilium hirsutum Mill., 1768 (cd_nom 105984)
+- Lilium martagon subsp. caucasicum Miscz., 1928 (cd_nom 137283)
+- Lilium versicolor Salisb., 1796 (cd_nom 105998)
+- Lilium verticillatum Dulac, 1867 (cd_nom 105999)
+- Martagon montanum Fourr., 1869 (cd_nom 107411)
+- Martagon sylvaticum Opiz, 1852 (cd_nom 107412)

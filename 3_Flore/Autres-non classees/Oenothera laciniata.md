@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Oenothera sinuata L., 1771 (cd_nom 109964)
+- Raimannia grandis Rose, 1905 (cd_nom 116873)
+- Raimannia laciniata (Hill) Rose, 1905 (cd_nom 116874)

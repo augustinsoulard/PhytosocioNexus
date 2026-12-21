@@ -48,3 +48,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Eragrostis atrovirens Aubouy, 1877 (cd_nom 619376)
+- Eragrostis chloromelas Steud., 1854 (cd_nom 96584)
+- Eragrostis curvula var. atrata (Schweinf.) Cufod., 1968 (cd_nom 160725)
+- Eragrostis curvula var. conferta Nees, 1841 (cd_nom 160697)
+- Eragrostis filiformis (Thunb.) Nees, 1832 (cd_nom 160726)
+- Eragrostis jeffreysii Hack., 1908 (cd_nom 96602)
+- Eragrostis robusta Stent, 1927 (cd_nom 160727)
+- Eragrostis subulata Nees, 1841 (cd_nom 96635)
+- Eragrostis thunbergiana Steud., 1855 (cd_nom 160728)
+- Eragrostis thunbergiana var. atrata Schweinf., 1894 (cd_nom 160729)
+- Poa curvula Schrad., 1821 (cd_nom 114169)

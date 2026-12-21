@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys aranifera var. morisii Martelli, 1896 (cd_nom 148989)
+- Ophrys crabronifera auct. non Mauri, 1820 (cd_nom 110377)
+- Ophrys exaltata auct. non Ten., 1819 (cd_nom 110386)
+- Ophrys exaltata subsp. morisii (Martelli) Del Prete, 1984 (cd_nom 138279)
+- Ophrys morisii (Martelli) Cif. & Giacom., 1950 (cd_nom 110433)

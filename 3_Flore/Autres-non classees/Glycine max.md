@@ -35,3 +35,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cadelium nigrum Medik., 1787 (cd_nom 87181)
+- Cadelium viride Medik., 1787 (cd_nom 87182)
+- Dolichos soja L., 1753 (cd_nom 95189)
+- Glycine hispida (Moench) Maxim., 1873 (cd_nom 100421)
+- Glycine soja Siebold & Zucc., 1845 (cd_nom 100424)
+- Glycine ussuriensis Regel & Maack, 1861 (cd_nom 100425)
+- Phaseolus max L., 1753 (cd_nom 113066)
+- Phaseolus sordidus Salisb., 1796 (cd_nom 113072)
+- Soja hispida Moench, 1794 (cd_nom 124009)
+- Soja japonica Savi, 1824 (cd_nom 124010)
+- Soja max (L.) Piper, 1915 (cd_nom 124011)

@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Conosilene conica subsp. conoidea (L.) Á.Löve & Kjellq., 1971 (cd_nom 133413)
+- Cucubalus conoideus (L.) Lam., 1779 (cd_nom 93492)
+- Pleconax conoidea (L.) Šourková, 1972 (cd_nom 114045)
+- Silene conica subsp. conoidea (L.) Bonnier & Layens, 1894 (cd_nom 141129)
+- Silene cylindriflora Otth, 1824 (cd_nom 123465)

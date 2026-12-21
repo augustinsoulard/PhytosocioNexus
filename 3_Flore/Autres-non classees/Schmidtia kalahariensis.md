@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Antoschmidtia kahalariensis (Stent) Bremek. & Oberm., 1935 (cd_nom 83101)

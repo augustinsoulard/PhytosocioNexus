@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Betonica adscendens Walther, 1802 (cd_nom 85821)
+- Betonica decumbens Moench, 1794 (cd_nom 85830)
+- Ortostachys recta (L.) Fourr., 1869 (cd_nom 111788)
+- Prasium stachys E.H.L. Krause, 1903 (cd_nom 115803)
+- Stachys sideritis Vill., 1787 (cd_nom 124810)

@@ -34,3 +34,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum arenarium (DC.) Poir., 1816 (cd_nom 83016)
+- Antirrhinum pubescens Pers., 1806 (cd_nom 83074)
+- Antirrhinum saxatile Bonamy, 1782 (cd_nom 83078)
+- Linaria arvensis var. candollei (Chav.) Rouy, 1909 (cd_nom 148215)
+- Linaria candollei Chav., 1833 (cd_nom 106156)
+- Linaria minuscula Merino, 1899 (cd_nom 106193)

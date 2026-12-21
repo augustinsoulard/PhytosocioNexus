@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : Arbrisseau vivace en dôme. Système racinaire peu profond.
+- **Port** : Arbrisseau vivace en dôme. Système racinaire peu profond.
 
 **Milieux** : **Côtes rocheuses et falaises ; Dunes côtières et plages de sable ; Forêts et maquis ; Milieux anthropiques ; Prairies, pelouses sèches et garrigues**
 
@@ -42,10 +42,10 @@ sources:
 **Phénologie** :
 - **Floraison** : ***J*** ***F*** **M** **A** **M** ***J*** ***J*** ***A*** ***S*** ***O*** ***N*** ***D***
 
-**Impacts écologiques** : **D'après la bibliographie : **En Australie et en Nouvelle-Zélande, le faux chrysanthème a envahi de nombreux milieux naturels, surtout côtiers, où il remplace la végétation indigène. Il produit des composés allélopathiques (catéchine, acide p-coumarique, acide férulique et phloridzine) qui affectent négativement la germination et la croissance des espèces indigènes. Il peut également altérer ou détruire les habitats pour la faune. Il entraine donc une diminution de la biodiversité végétale et animale et des changements dans la composition des écosystèmes. Il peut également créer un environnement favorable à d'autres espèces végétales exotiques envahissantes (par exemple *Lantana camara*). En Australie, le "plan de réduction des menaces" (*Threats abatement plan*) estime que l'invasion biologique par le faux chrysanthème présente un risque pour 158 espèces et 26 communautés végétales indigènes.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***Chrysanthemoides monilifera* ne nuit pas à l'agriculture et se trouve rarement dans les pâturages (CABI, 2019).
-**Aspects positifs** : **D'après la bibliographie : **Le faux chrysanthème est utilisé pour des usages culinaires et médicaux. Il est consommé par les bovins et les ovins.
+**Impacts écologiques** : **D'après la bibliographie:** En Australie et en Nouvelle-Zélande, le faux chrysanthème a envahi de nombreux milieux naturels, surtout côtiers, où il remplace la végétation indigène. Il produit des composés allélopathiques (catéchine, acide p-coumarique, acide férulique et phloridzine) qui affectent négativement la germination et la croissance des espèces indigènes. Il peut également altérer ou détruire les habitats pour la faune. Il entraine donc une diminution de la biodiversité végétale et animale et des changements dans la composition des écosystèmes. Il peut également créer un environnement favorable à d'autres espèces végétales exotiques envahissantes (par exemple *Lantana camara*). En Australie, le "plan de réduction des menaces" (*Threats abatement plan*) estime que l'invasion biologique par le faux chrysanthème présente un risque pour 158 espèces et 26 communautés végétales indigènes.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *Chrysanthemoides monilifera* ne nuit pas à l'agriculture et se trouve rarement dans les pâturages (CABI, 2019).
+**Aspects positifs** : **D'après la bibliographie:** Le faux chrysanthème est utilisé pour des usages culinaires et médicaux. Il est consommé par les bovins et les ovins.
 
 **Gestion** :
 - **Prévention** : La **prévention** par détection précoce et intervention rapide est une des mesures pour limiter sa propagation parmi les plus efficaces. Lorsqu'une nouvelle zone est envahie, il faut prévenir la dissémination des graines en coupant les plantes avant qu'elles ne fleurissent. En Australie, il existe des numéros d'alerte lorsque la plante est observée.
@@ -96,9 +96,9 @@ Les **agents de lutte biologique** ne permettent pas de contrôler le faux chrys
 - **Schoeman J., Buckley Y.M., Cherry H., Long R.L., Steadman K.J., 2009.** Inter-population variation in seed longevity for two invasive weeds: *Chrysanthemoides monilifera* ssp. *monilifera* (boneseed) and ssp. *rotundata* (bitou bush). *Weed Research*, 50: 67-75.
 - **Weiss P.W., Adair R.J., Edwards P.B., Winkler M.A., Downey P.O., 2008.** *Chrysanthemoides monilifera* subsp. *monilifera* (L.) T.Norl. and subsp. rotundata (DC.) T.Norl. *Plant Protection Quarterly*, 23: 3-14.
 
-**Citation recommandée** : **CBNMed, 2021**. Chrysanthemoides monilifera [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MLB, KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Chrysanthemoides monilifera* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=91012)
 
@@ -120,3 +120,7 @@ Les **agents de lutte biologique** ne permettent pas de contrôler le faux chrys
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Lepisiphon dentatus Turcz., 1851 (cd_nom 105717)
+- Osteospermum moniliferum L., 1753 (cd_nom 111826)

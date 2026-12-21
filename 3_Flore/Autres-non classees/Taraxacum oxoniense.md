@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Taraxacum atrosquamatum Soest, 1957 (cd_nom 125508)
+- Taraxacum christelianum Sonck, 1985 (cd_nom 125543)
+- Taraxacum helvicarpum Dahlst., 1929 (cd_nom 125629)
+- Taraxacum nanum Soest, 1966 (cd_nom 125669)
+- Taraxacum perincisum Murr, 1901 (cd_nom 719180)
+- Taraxacum retzii Soest, 1961 (cd_nom 125729)
+- Taraxacum squamulosum Soest, 1957 (cd_nom 125760)

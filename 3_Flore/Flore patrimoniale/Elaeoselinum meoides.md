@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 4
+
+## Synonymes
+- Elaeoselinum asclepium auct. non (L.) Bertol., 1838 (cd_nom 95843)
+- Elaeoselinum asclepium subsp. meoides (Desf.) Maire, 1932 (cd_nom 134034)
+- Elaeoselinum asclepium subsp. meoides (Desf.) Tutin, 1968 (cd_nom 134035)
+- Laserpitium meoides Desf., 1798 (cd_nom 619302)

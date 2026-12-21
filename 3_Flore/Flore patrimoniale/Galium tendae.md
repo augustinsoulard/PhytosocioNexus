@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Galium baldense subsp. tendae (Rchb.f.) P.Fourn., 1938 (cd_nom 134866)
+- Galium baldense var. tendae (Rchb.f.) Bég., 1903 (cd_nom 147247)
+- Galium helveticum sensu H.J.Coste, 1903 (cd_nom 99436)
+- Galium helveticum subsp. tendae (Rchb.f.) Arcang., 1882 (cd_nom 155052)

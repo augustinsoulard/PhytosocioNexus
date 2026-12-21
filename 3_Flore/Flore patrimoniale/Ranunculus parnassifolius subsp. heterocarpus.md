@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Ranunculus aloisi-ceballi Guinea (cd_nom 116916)

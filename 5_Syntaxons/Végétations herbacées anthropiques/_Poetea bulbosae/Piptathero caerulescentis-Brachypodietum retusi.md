@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à Andropogon distachyon et Phagnalon saxatile Molinier 1954 prov. p.p. (nom. inval.)
 
 **Description :** Végétation herbacée vivace au recouvrement moyen, souvent d'extension réduite, structurée par des hémicryptophytes et des chaméphytes où Piptatherum caerulescens montre généralement un fort recouvrement associé à Hyparrhenia sinaica.
 
@@ -27,3 +26,6 @@ Cette association se retrouve jusqu'en Provence cristalline (tableau 21).
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Piptathero%20caerulescentis-Brachypodietum%20retusi.png)
+
+## Synonymes
+- ass. à Andropogon distachyon et Phagnalon saxatile Molinier 1954 prov. p.p. (nom. inval.)

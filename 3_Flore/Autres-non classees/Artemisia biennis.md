@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Artemisia hispanica Jacq., 1786 (cd_nom 83981)
+- Artemisia tournefortiana Rchb., 1824 (cd_nom 84052)

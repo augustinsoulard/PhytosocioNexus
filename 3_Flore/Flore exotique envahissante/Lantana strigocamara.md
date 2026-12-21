@@ -28,3 +28,7 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Lantana speciosa auct. non Salimena & T.R.S.Silva, 2017 (cd_nom 1078257)
+- Lantana x strigocamara R.W.Sanders, 2006 (cd_nom 851941)

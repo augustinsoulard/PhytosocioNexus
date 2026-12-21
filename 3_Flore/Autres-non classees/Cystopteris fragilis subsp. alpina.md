@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium alpinum (Lam.) Willd., 1805 (cd_nom 84391)
+- Aspidium alpinum (Lam.) Sw., 1801 (cd_nom 84392)
+- Cyathea alpina (Lam.) Roth, 1799 (cd_nom 93684)
+- Cyathea tenuis (Hoffm.) G.Gaertn., B.Mey. & Scherb., 1802 (cd_nom 93693)
+- Cystea alpina (Lam.) Sm., 1828 (cd_nom 94050)
+- Cystopteris alpina (Lam.) Desv., 1827 (cd_nom 94056)
+- Cystopteris filix-fragilis subsp. alpina (Lam.) Jahand. & Maire, 1931 (cd_nom 155082)
+- Cystopteris fragilis subsp. alpina (Lam.) Briq., 1910 (cd_nom 133616)
+- Cystopteris regia auct. non (L.) Desv., 1827 (cd_nom 619202)
+- Polypodium alpinum Lam., 1779 (cd_nom 114927)
+- Polypodium tenue Hoffm., 1796 (cd_nom 115007)

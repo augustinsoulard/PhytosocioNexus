@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Juniperus lycia auct. non L., 1753 (cd_nom 104405)
+- Juniperus phoenicea subsp. phoenicea L., 1753 (cd_nom 136983)
+- Juniperus phoenicea var. prostrata Willk., 1893 (cd_nom 1040543)
+- Juniperus terminalis Salisb., 1796 (cd_nom 104417)
+- Juniperus tetragona Moench, 1794 (cd_nom 104418)
+- Sabinella phoenicea (L.) Nakai, 1838 (cd_nom 119737)

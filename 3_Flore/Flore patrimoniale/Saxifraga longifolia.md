@@ -34,3 +34,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Chondrosea longifolia (Lapeyr.) Haw., 1821 (cd_nom 90986)
+- Saxifraga longifolia subsp. longifolia Lapeyr., 1801 (cd_nom 160944)
+- Saxifraga longifolia var. aitanica Pau (cd_nom 621237)
+- Saxifraga longifolia var. ilergabona Pau (cd_nom 621239)
+- Saxifraga longifolia var. longifolia Lapeyr., 1801 (cd_nom 621238)
+- Saxifraga longifolia var. minor Rouy & E.G.Camus, 1901 (cd_nom 151242)
+- Saxifraga longifolia var. subacaulis Rouy & E.G.Camus, 1901 (cd_nom 151243)

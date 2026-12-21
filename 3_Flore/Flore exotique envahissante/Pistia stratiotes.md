@@ -41,13 +41,13 @@ Les fragments de stolons sont principalement disséminés par les activités hum
 **Phénologie** :
 - **Floraison** : ***J*** ***F*** ***M*** ***A*** ***M*** ***J*** ***J*** **A** **S** **O** ***N*** ***D***
 
-**Impacts écologiques** : **Local : **En région Occitanie : La laitue d'eau est réputée sensible au gel. Elle a cependant été observée régulièrement par la Compagnie nationale du Rhône (CNR) sur le contre-canal du Rhône depuis 2005. L'hiver 2015-2016 particulièrement doux lui a été favorable et elle est signalée en septembre 2016 sur plusieurs kilomètres le long de ce contre-canal, en des densités très importantes.
+**Impacts écologiques** : **Local:** En région Occitanie : La laitue d'eau est réputée sensible au gel. Elle a cependant été observée régulièrement par la Compagnie nationale du Rhône (CNR) sur le contre-canal du Rhône depuis 2005. L'hiver 2015-2016 particulièrement doux lui a été favorable et elle est signalée en septembre 2016 sur plusieurs kilomètres le long de ce contre-canal, en des densités très importantes.
 
-**D'après la bibliographie : **La laitue d'eau peut rapidement recouvrir d'importantes surfaces aquatiques, entraînant des conditions d'anoxie et une grande réduction de l'intensité lumineuse sous l'eau, menant ainsi à un appauvrissement de la faune et de la flore aquatique. En plus de la compétition pour la lumière, la laitue d'eau entre en compétition interspécifique avec les espèces indigènes en produisant des composés allélopathiques. Par ailleurs, elle accélère la sédimentation des matières organiques ce qui entraine une eutrophisation des eaux et un envasement du milieu.
-**Impacts sanitaires** : **D'après la bibliographie : **Certaines larves de moustiques se développent dans les lieux où *Pistia stratiotes* est présente, notamment certaines espèces d'*Anopheles* vectrices de la malaria.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La laitue d'eau peut empêcher la bonne circulation des bateaux, la pratique des loisirs nautiques et de la pêche. Elle peut diminuer la valeur esthétique des lieux touristiques. Elle impacte la circulation de l’eau en obstruant les canaux d’irrigation et peut diminuer la production d'électricité dans les zones de production d'électricité par des centrales hydroélectriques.
+**D'après la bibliographie:** La laitue d'eau peut rapidement recouvrir d'importantes surfaces aquatiques, entraînant des conditions d'anoxie et une grande réduction de l'intensité lumineuse sous l'eau, menant ainsi à un appauvrissement de la faune et de la flore aquatique. En plus de la compétition pour la lumière, la laitue d'eau entre en compétition interspécifique avec les espèces indigènes en produisant des composés allélopathiques. Par ailleurs, elle accélère la sédimentation des matières organiques ce qui entraine une eutrophisation des eaux et un envasement du milieu.
+**Impacts sanitaires** : **D'après la bibliographie:** Certaines larves de moustiques se développent dans les lieux où *Pistia stratiotes* est présente, notamment certaines espèces d'*Anopheles* vectrices de la malaria.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La laitue d'eau peut empêcher la bonne circulation des bateaux, la pratique des loisirs nautiques et de la pêche. Elle peut diminuer la valeur esthétique des lieux touristiques. Elle impacte la circulation de l’eau en obstruant les canaux d’irrigation et peut diminuer la production d'électricité dans les zones de production d'électricité par des centrales hydroélectriques.
 De plus, elle peut endommager les cultures de riz (par compétition directe et par diminution du pH de l'eau).
-**Aspects positifs** : **D'après la bibliographie : **Les utilisations possibles sont diverses :
+**Aspects positifs** : **D'après la bibliographie:** Les utilisations possibles sont diverses :
 
 - médecine : la laitue d'eau possède des propriétés diurétiques, antidiabétiques, antifongiques, antimicrobiennes, anti-inflammatoires et cicatrisantes, elle est utilisée dans le traitement de diverses maladies ;
 
@@ -60,7 +60,7 @@ De plus, elle peut endommager les cultures de riz (par compétition directe et p
 **Gestion** :
 - **Prévention** : Éviter d'acheter cette espèce pour l'ornement des étangs, bassins et des aquariums.
 
-La laitue d'eau est désormais inscrite sur le **Règlement européen n°1143/2014**  relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par** arrêtés ministériels** du 14 février 2018 puis du 2 mars 2023 portant mise à jour de la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
+La laitue d'eau est désormais inscrite sur le **Règlement européen n°1143/2014**  relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêtés ministériels** du 14 février 2018 puis du 2 mars 2023 portant mise à jour de la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
 - **Méthodes de contrôle ou d’éradication manuelles** : L'**arrachage manuel** est possible, mais coûteux en main d'oeuvre.
 - **Méthodes de contrôle ou d’éradication mécaniques** : L'**arrachage mécanique** est possible, à condition d'installer un grillage à petites mailles en aval du cours d'eau pour éviter que des fragments ne se répendent et forment de nouvelles plantes. Il est nécessaire de ramasser les fragments manuellement après le passage des engins.
 - **Méthodes de contrôle ou d’éradication chimiques** : Des traitements chimiques ont été réalisés par le passé sur la laitue d'eau utilisant divers herbicides (chlorsulfuron, paraquat, diquat, glyphosate, triclopyr, terbutryn, endothalle, etc.). Cependant, en France, l'utilisation d'herbicides est interdite dans les milieux aquatiques, ces méthodes ne sont donc pas applicables. **En effet, l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
@@ -93,9 +93,9 @@ Dans ce cas, tous les fragments doivent être récupérés, et les déchets peuv
 - **Steffann, C., 2026**. Étude du caractère envahissant de la laitue d’eau (*Pistia stratiotes*) sur le contre-canal du Rhône, rive droite. Rapport de fin d'étude. Fédération du pêche du Gard. École Nationale Supérieure Agronomique de Toulouse. 73 p.
 - **Vélard C., 1998**. La Laitue d’eau : *Pistia stratiotes* L. Synthèse bibliographique. CEMAGREF, 85 p.
 
-**Citation recommandée** : **CBNMed, 2026**. ***Pistia stratiotes* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, KD, CC, CS, MF Révision : 2026*
+**Citation recommandée** : **CBNMed, 2026**. *Pistia stratiotes* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, MH, KD, CC, CS, MF
-**Révision** : 2026*
+**Révision** : 2026
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=447733)
 
@@ -117,3 +117,7 @@ Dans ce cas, tous les fragments doivent être récupérés, et les déchets peuv
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Pistia amazonica C.Presl, 1849 (cd_nom 635849)
+- Pistia occidentalis Blume, 1835 (cd_nom 635850)

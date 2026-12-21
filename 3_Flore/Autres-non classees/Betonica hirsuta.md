@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Betonica alpestris Jord. & Fourr., 1868 (cd_nom 85823)
+- Betonica incana auct. non Mill., 1768, sensu Aiton, 1789 (cd_nom 85843)
+- Betonica monieri auct. non Gouan, 1773, sensu Rouy, 1909 (cd_nom 124788)
+- Betonica pradica Zanted., 1818 (cd_nom 85856)
+- Betonica sabauda Jord. & Fourr., 1868 (cd_nom 85864)
+- Stachys densiflora auct. non Benth., 1834, sensu P.Fourn., 1937 (cd_nom 124768)
+- Stachys hirsuta (L.) Dalla Torre & Sarnth., 1911 (cd_nom 1036022)
+- Stachys pradica (Zanted.) Greuter & Pignatti, 1980 (cd_nom 124801)

@@ -34,3 +34,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Quercus semilanuginosa Borbás, 1887 (cd_nom 116845)
+- Quercus sublanuginosa Borbás, 1886 (cd_nom 116850)
+- Quercus x hariotii Hy ex Har. & Guyot, 1903 (cd_nom 116819)
+- Quercus x kanitziana Borbás, 1887 (cd_nom 116828)
+- Quercus x lanuginosoides H. Lév., 1917 (cd_nom 116830)
+- Quercus x montserratii C.Vicioso, 1948 (cd_nom 116835)
+- Quercus x teriana C.Vicioso, 1950 (cd_nom 116851)

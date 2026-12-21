@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Antirrhinum maritimum (DC.) Poir., 1816 (cd_nom 83059)
+- Linaria maritima DC., 1806 (cd_nom 106188)
+- Linaria supina subsp. maritima (DC.) M.Laínz, 1971 (cd_nom 137340)

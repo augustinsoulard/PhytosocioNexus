@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium viride subsp. viride Arv.-Touv., 1871 (cd_nom 162628)

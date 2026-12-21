@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Trifolium resupinatum proles suaveolens (Willd.) Rouy, 1899 (cd_nom 154163)
+- Trifolium resupinatum subsp. suaveolens (Willd.) Ponert, 1973 (cd_nom 141906)
+- Trifolium resupinatum var. suaveolens (Willd.) Asch. & Graebn., 1908 (cd_nom 152232)
+- Trifolium suaveolens Willd., 1809 (cd_nom 127497)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Lathyrus maritimus (L.) Fr., 1846 (cd_nom 105220)
+- Lathyrus maritimus Bigelow, 1824 (cd_nom 105221)
+- Pisum maritimum L., 1753 (cd_nom 113771)
+- Pisum multiflorum Stokes, 1812 (cd_nom 113773)

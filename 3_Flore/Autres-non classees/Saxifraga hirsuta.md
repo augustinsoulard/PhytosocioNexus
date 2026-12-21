@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Robertsonia dentata Haw., 1812 (cd_nom 117841)
+- Robertsonia hirsuta (L.) Haw., 1821 (cd_nom 117842)
+- Saxifraga dentata (Haw.) Link, 1821 (cd_nom 121036)
+- Saxifraga elegans J. Mackay, 1836 (cd_nom 121043)
+- Saxifraga geoides Lacaita, 1930 (cd_nom 121058)
+- Saxifraga geum auct. non L., 1753 (cd_nom 121061)
+- Saxifraga hirsuta subsp. hirsuta L., 1759 (cd_nom 140642)
+- Saxifraga hirsuta subsp. paucicrenata (Leresche ex Gillot) D.A.Webb, 1963 (cd_nom 140643)
+- Saxifraga hirsuta var. paucicrenata Leresche ex Gillot, 1880 (cd_nom 151235)
+- Saxifraga lactiflora Pugsley, 1936 (cd_nom 121092)
+- Saxifraga x geum subsp. hirsuta (L.) Engl. & Irmsch., 1916 (cd_nom 140700)
+- Saxifraga x geum var. dentata (Haw.) Engl., 1872 (cd_nom 151261)
+- Saxifraga x geum var. elegans Engl., 1872 (cd_nom 151262)

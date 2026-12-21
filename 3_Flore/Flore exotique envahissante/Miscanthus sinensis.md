@@ -49,3 +49,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Eulalia japonica (Thunb.) Trin., 1832 (cd_nom 97429)
+- Miscanthus condensatus Hack., 1899 (cd_nom 108635)
+- Miscanthus hikadanus Honda, 1930 (cd_nom 108636)
+- Miscanthus ionandrus Nakai, 1916 (cd_nom 108637)
+- Miscanthus matsudae Honda, 1923 (cd_nom 108638)
+- Miscanthus nakaiana Honda, 1928 (cd_nom 108639)
+- Miscanthus purpurascens Andersson, 1855 (cd_nom 108640)
+- Miscanthus pycnocephalus Honda, 1928 (cd_nom 108641)
+- Saccharum japonicum Thunb., 1794 (cd_nom 119764)
+- Saccharum japonicum Houtt., 1782 (cd_nom 639299)
+- Xiphagrostis japonica (Thunb.) Coville, 1905 (cd_nom 130543)

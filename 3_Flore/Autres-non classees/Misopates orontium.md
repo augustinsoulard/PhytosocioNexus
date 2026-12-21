@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Agorrhinum orontium (L.) Fourr., 1869 (cd_nom 80398)
+- Antirrhinum arvense Bubani, 1897 (cd_nom 83019)
+- Antirrhinum humile Salisb., 1796 (cd_nom 83049)
+- Antirrhinum orontium L., 1753 (cd_nom 83068)
+- Antirrhinum orontium var. calycinum Lange, 1870 (cd_nom 143660)
+- Antirrhinum orontium var. parviflorum Lange, 1865 (cd_nom 143662)
+- Antirrhinum purpureum Dulac, 1867 (cd_nom 83075)
+- Orontium arvense Pers., 1806 (cd_nom 111765)

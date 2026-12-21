@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polygonatum multiflorum subsp. intermedium K.Richt., 1890 (cd_nom 139080)
+- Polygonatum x intermedium Boreau, 1857 (cd_nom 114619)
+- Polygonatum x mixtum K.Richt., 1890 (cd_nom 114620)
+- Polygonatum x officinaloides H.Lév., 1917 (cd_nom 114621)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Astragalus lapponicus (Wahlenb.) Burnat, 1896 (cd_nom 84857)
+- Oxytropis montana subsp. lapponica (Wahlenb.) Bonnier & Layens, 1894 (cd_nom 138518)
+- Phaca lapponica Wahlenb., 1813 (cd_nom 112909)
+- Spiesia glacialis Kuntze, 1891 (cd_nom 124612)

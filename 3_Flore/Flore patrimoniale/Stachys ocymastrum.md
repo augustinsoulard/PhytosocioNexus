@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Galeopsis hirsuta L., 1753 (cd_nom 99303)
+- Sideritis ocymastrum L., 1759 (cd_nom 123302)
+- Stachys divaricata Viv., 1825 (cd_nom 124769)
+- Stachys hirta L., 1763 (cd_nom 124777)
+- Stachys inscripta Rchb., 1824 (cd_nom 124778)
+- Stachys lagascae Caball., 1915 (cd_nom 124781)
+- Stachys ocymastrum subsp. ocymastrum (L.) Briq., 1893 (cd_nom 141411)
+- Tetrahitum hirtum Hoffmanns. & Link, 1809 (cd_nom 125955)

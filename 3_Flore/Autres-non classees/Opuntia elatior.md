@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Opuntia bergeriana F.A.C.Weber ex A.Berger, 1904 (cd_nom 110751)

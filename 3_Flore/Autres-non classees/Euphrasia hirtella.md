@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Euphrasia brandisii Freyn & Brandis, 1888 (cd_nom 97732)
+- Euphrasia carolensis Sennen, 1916 (cd_nom 97738)
+- Euphrasia officinalis subsp. hirtella (Jord. ex Reut.) Bonnier, 1926 (cd_nom 134443)
+- Euphrasia polyadena Gren. & Roux, 1869 (cd_nom 97786)
+- Euphrasia rostkoviana subsp. hirtella (Jord. ex Reut.) H.Marcailhou & Marcailhou, 1908 (cd_nom 134463)
+- Euphrasia tatarica proles hirtella (Jord. ex Reut.) Rouy, 1909 (cd_nom 153168)
+- Euphrasia tatarica var. tenuis (Brenner) Rouy, 1909 (cd_nom 146604)
+- Euphrasia tenuis (Brenner) Wettst., 1894 (cd_nom 97816)

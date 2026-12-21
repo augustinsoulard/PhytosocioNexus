@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hermione dubia (Gouan) Haw., 1819 (cd_nom 101340)
+- Hermione micrantha Jord. & Fourr., 1868 (cd_nom 101360)
+- Narcissus glaucifolius Pourr., 1788 (cd_nom 109258)
+- Narcissus linnaeanus proles glaucifolius (Pourr.) Rouy, 1912 (cd_nom 153514)
+- Narcissus linnaeanus subsp. dubius (Gouan) Rouy, 1912 (cd_nom 137973)
+- Narcissus tazetta subsp. dubius (Gouan) K.Richt., 1890 (cd_nom 138015)

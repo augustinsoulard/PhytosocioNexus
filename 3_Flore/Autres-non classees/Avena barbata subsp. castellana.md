@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Avena barbata var. saxatilis Lojac., 1909 (cd_nom 162338)
+- Avena madritensis B.R.Baum, 1977 (cd_nom 85302)
+- Avena matritensis B.R.Baum, 1977 (cd_nom 608003)
+- Avena saxatilis (Lojac.) Rocha Afonso, 1978 (cd_nom 85358)

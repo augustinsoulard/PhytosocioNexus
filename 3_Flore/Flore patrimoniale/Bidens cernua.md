@@ -37,3 +37,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens cernua var. elliptica Wiegand, 1899 (cd_nom 144285)
+- Bidens cernua var. radiata DC., 1836 (cd_nom 160939)
+- Bidens cusickii Greene, 1901 (cd_nom 85950)
+- Bidens elliptica Gleason, 1899 (cd_nom 85954)
+- Bidens filamentosa Rydb., 1931 (cd_nom 85956)
+- Bidens glaucescens Greene, 1899 (cd_nom 85958)
+- Bidens gracilenta Greene, 1899 (cd_nom 85959)
+- Bidens kelloggii Greene, 1901 (cd_nom 85964)
+- Bidens leptopoda Greene, 1901 (cd_nom 85965)
+- Bidens lonchophylla Greene, 1901 (cd_nom 85967)
+- Bidens minima Huds., 1762 (cd_nom 85970)
+- Bidens prionophylla Greene, 1899 (cd_nom 85975)
+- Buphthalmum nutans Vitman, 1791 (cd_nom 87007)
+- Coreopsis quadricornis Krock., 1790 (cd_nom 92452)

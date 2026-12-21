@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hyoseris foetida L., 1753 (cd_nom 103200)
+- Lapsana foetida (L.) Scop., 1772 (cd_nom 105019)

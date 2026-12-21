@@ -21,3 +21,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus chlorostachys subsp. elongatifolius (Boulay & Gillot) Boulay, 1892 (cd_nom 719290)
+- Rubus elongatifolius Boulay & Gillot, 1877 (cd_nom 811060)
+- Rubus elongatifolius Boulay & Gillot, 1876 (cd_nom 811129)
+- Rubus serpens proles elongatiformis (Boulay & Gillot) Boulay, 1900 (cd_nom 153912)

@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Alsine tenuifolia (L.) Crantz, 1766 (cd_nom 1078589)
+- Arenaria dichotoma Moench, 1794 (cd_nom 83568)
+- Arenaria tenuifolia L., 1753 (cd_nom 83666)
+- Cherleria tenuifolia (L.) Samp., 1913 (cd_nom 90864)
+- Minuartia hybrida auct. non (Vill.) Schischk., 1936 (cd_nom 108597)
+- Minuartia hybrida subsp. tenuifolia (L.) Kerguélen, 1993 (cd_nom 1078590)
+- Minuartia tenuifolia (L.) Hiern, 1899 (cd_nom 1078588)

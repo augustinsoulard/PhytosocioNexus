@@ -37,3 +37,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Aira discolor Thuill., 1799 (cd_nom 80866)
+- Aira flexuosa subsp. uliginosa (Weihe & Boenn.) Syme, 1873 (cd_nom 154688)
+- Aira flexuosa var. discolor (Thuill.) Loisel., 1806 (cd_nom 154260)
+- Aira montana var. setacea (Huds.) Huds., 1778 (cd_nom 143125)
+- Aira scabrosetacea Knapp, 1804 (cd_nom 80917)
+- Aira setacea Huds., 1762 (cd_nom 80918)
+- Aira uliginosa Weihe & Boenn., 1824 (cd_nom 80926)
+- Avena discolor (Thuill.) Lej. & Courtois, 1828 (cd_nom 85238)
+- Avenella uliginosa (Weihe & Boenn.) Parl., 1850 (cd_nom 85420)
+- Deschampsia discolor (Thuill.) Roem. & Schult., 1817 (cd_nom 94627)
+- Deschampsia setacea (Huds.) Hack., 1880 (cd_nom 94638)
+- Deschampsia thuillieri Godr., 1856 (cd_nom 94640)
+- Deschampsia uliginosa (Weihe & Boenn.) Scheele, 1844 (cd_nom 94641)
+- Lerchenfeldia uliginosa (Weihe & Boenn.) Schur, 1866 (cd_nom 105758)

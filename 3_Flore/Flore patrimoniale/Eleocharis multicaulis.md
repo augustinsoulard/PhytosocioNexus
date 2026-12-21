@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Clavula multiculmis Dumort., 1827 (cd_nom 91840)
+- Cyperus multicaulis (Sm.) Missbach & E.H.L.Krause, 1900 (cd_nom 93979)
+- Limnochloa multicaulis (Sm.) Rchb., 1835 (cd_nom 106022)
+- Scirpus multicalamis Bubani, 1902 (cd_nom 121753)
+- Scirpus multicaulis Sm., 1800 (cd_nom 121754)

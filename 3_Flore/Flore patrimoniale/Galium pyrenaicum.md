@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Galium muscoides Lam., 1788 (cd_nom 99480)
+- Galium pumilum subsp. pyrenaicum (Gouan) Rouy, 1903 (cd_nom 134920)
+- Galium pumilum subsp. pyrenaicum (Gouan) P. Fourn., 1938 (cd_nom 134921)

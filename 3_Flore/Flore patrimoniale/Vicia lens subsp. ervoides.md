@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Anthyllis incisa Willd., 1802 (cd_nom 82982)
+- Cicer ervoides Brign., 1810 (cd_nom 91137)
+- Ervum diphyllum Besser ex Balb., 1813 (cd_nom 97096)
+- Ervum ervoides (Brign.) Hayek, 1926 (cd_nom 97099)
+- Ervum lenticula Hoppe, 1812 (cd_nom 97104)
+- Ervum uniflorum Ten., 1838 (cd_nom 97129)
+- Lens ervoides (Brign.) Grande, 1918 (cd_nom 105449)
+- Lens lenticula (Hoppe) Webb & Berthel., 1842 (cd_nom 105452)
+- Vicia ervoides (Brign.) Fiori, 1925 (cd_nom 129167)
+- Vicia lenticula (Hoppe) Janka, 1885 (cd_nom 129212)

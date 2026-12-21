@@ -39,3 +39,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster britannicus (L.) All., 1785 (cd_nom 84638)
+- Aster orientalis S.G.Gmel., 1774 (cd_nom 84687)
+- Conyza britannica (L.) Rupr., 1860 (cd_nom 92378)
+- Helenium britannicum (L.) Kuntze, 1891 (cd_nom 100861)
+- Helenium macrolepis (Bunge) Kuntze, 1891 (cd_nom 100872)
+- Inula britannica subsp. britannica L., 1753 (cd_nom 136844)
+- Inula comosa Lam., 1779 (cd_nom 103607)
+- Inula dichotoma Zuccagni, 1806 (cd_nom 103616)
+- Inula dysenterica Georgi, 1802 (cd_nom 103617)
+- Inula linariifolia Turcz., 1837 (cd_nom 103634)
+- Inula macrolepis Bunge, 1847 (cd_nom 103637)
+- Inula oetteliana Rchb., 1828 (cd_nom 103641)
+- Inula tymiensis Kudô, 1923 (cd_nom 103654)

@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Myosotis aspera Lamotte, 1877 (cd_nom 109000)
+- Myosotis lamottiana (Braun-Blanq.) Grau, 1970 (cd_nom 109036)
+- Myosotis nemorosa subsp. lamottiana (Braun-Blanq.) M.Laínz, 1971 (cd_nom 137917)
+- Myosotis palustris subsp. lamottiana (Braun-Blanq.) Chass., 1957 (cd_nom 137919)
+- Myosotis palustris var. montana Lecoq & Lamotte, 1847 (cd_nom 148821)
+- Myosotis scorpioides subsp. lamottiana Braun-Blanq., 1926 (cd_nom 137938)

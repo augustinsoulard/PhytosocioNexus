@@ -33,16 +33,16 @@ sources:
 - **Port** : plante en buisson dressé.
 - **Confusions possibles** : il se distingue des autres cytises et genêts par ses fleurs blanches (jaunes chez la plupart les autres espèces).
 
-**Milieux** : ****
+**Milieux** : 
 
 **Type de reproduction / propagation** : Le Cytise blanc est une espèce originaire de la péninsule ibérique, introduite en France comme plante ornementale (plantée sur les talus routiers). C'est une espèce exotique envahissante avérée en Amérique du nord et en Océanie, propagée par les activités humaines.
 
 Le Cytise blanc se reproduit principalement de manière sexuée par graines (auto-incompatible, pollinisation croisée obligatoire), mais aussi parfois de manière asexuée par bouturage des tiges. Les graines ont une durée de vie longue, et une partie reste en dormance dans le sol. Elles sont dispersées par autochorie (dehiscence explosive) ainsi que par les activités humaines, les animaux et l'eau.
 **Type(s) biologique** : Chaméphyte
 
-**Impacts écologiques** : **D'après la bibliographie : **Le Cytise blanc peut former des peuplements denses en milieu naturel, éliminant les espèces herbacées et ligneuses. C'est une espèce très compétitive, qui est capable de coloniser les milieux rapidement et de fixer l'azote.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le Cytise blanc peut envahir des milieux agricoles, notamment des pâturages, et des bords de route. Ses graines sont toxiques.
-**Aspects positifs** : **D'après la bibliographie : **Le Cytise blanc est une plante médicinale, alimentaire (alimentation humaine ou animale), ornementale, et autrefois utilisée pour la fabrication de balais.
+**Impacts écologiques** : **D'après la bibliographie:** Le Cytise blanc peut former des peuplements denses en milieu naturel, éliminant les espèces herbacées et ligneuses. C'est une espèce très compétitive, qui est capable de coloniser les milieux rapidement et de fixer l'azote.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le Cytise blanc peut envahir des milieux agricoles, notamment des pâturages, et des bords de route. Ses graines sont toxiques.
+**Aspects positifs** : **D'après la bibliographie:** Le Cytise blanc est une plante médicinale, alimentaire (alimentation humaine ou animale), ornementale, et autrefois utilisée pour la fabrication de balais.
 
 **Gestion** :
 - **Prévention** : **Ne pas planter** le Cytise blanc, **ne pas le rejeter** dans la nature. La **prévention** et la **détection précoce** sont les moyens de lutte les plus efficaces.
@@ -66,9 +66,9 @@ Des **herbicides** sont parfois utilisés pour lutter contre le Cytise blanc, ma
 - Tasmanian Government. 2003. Weed Risk Assessment: *Cytisus multiflorus*. 4 p.
 - Weeds of Australia. 2016. *Cytisus multiflorus* (L'Hér.) Sweet. [En ligne] http://keyserver.lucidcentral.org/weeds/data/media/Html/cytisus_multiflorus.htm; (consulté le 21/12/2023) Wolf K. 2016. *Cytisus multiflorus* risk assessment. California invasive plant council. [En ligne] https://www.cal-ipc.org/plants/risk/cytisus-multiflorus-risk/ (consulté le 21/12/2023)
 
-**Citation recommandée** : **CBNMed, 2024**. **Cytisus multiflorus** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr* *Auteurs CBNMed : MLB, LT* *Révision : 2024*
-**Auteurs CBNMed** : MLB, LT* *Révision : 2024*
-**Révision** : 2024*
+**Citation recommandée** : **CBNMed, 2024**. *Cytisus multiflorus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr
+**Auteurs CBNMed** : MLB, LT
+**Révision** : 2024
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=94142)
 
@@ -90,3 +90,17 @@ Des **herbicides** sont parfois utilisés pour lutter contre le Cytise blanc, ma
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cytisus albus (Lam.) Link, 1822 (cd_nom 94094)
+- Cytisus linkii Janka, 1884 (cd_nom 94134)
+- Cytisus lusitanicus Willk., 1893 (cd_nom 94138)
+- Genista alba Lam., 1788 (cd_nom 99717)
+- Sarothamnus albus (Lam.) Laínz, 1970 (cd_nom 120849)
+- Sarothamnus lusitanicus (Willk.) Pau, 1922 (cd_nom 120860)
+- Sarothamnus multiflorus (L'Hér.) Samp., 1934 (cd_nom 120861)
+- Sarothamnus parviflorus Willk. & Cutanda, 1859 (cd_nom 120863)
+- Spartium album (Lam.) Desf., 1798 (cd_nom 1010098)
+- Spartium multiflorum L'Hér., 1789 (cd_nom 124458)
+- Spartocytisus albus (Lam.) K.Koch, 1869 (cd_nom 124475)
+- Spartothamnus albus (Lam.) C.Presl, 1845 (cd_nom 124479)

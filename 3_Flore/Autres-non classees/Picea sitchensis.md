@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Abies falcata Raf., 1832 (cd_nom 79331)
+- Abies menziesii (Douglas ex D. Don) Lindl., 1833 (cd_nom 79341)
+- Abies trigona Raf., 1832 (cd_nom 79353)
+- Picea menziesii (Douglas ex D. Don) Carrière, 1855 (cd_nom 615067)
+- Pinus menziesii Douglas ex D. Don, 1832 (cd_nom 615206)
+- Pinus sitchensis Bong., 1832 (cd_nom 113701)

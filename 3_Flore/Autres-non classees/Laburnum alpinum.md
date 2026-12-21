@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cytisus alpinus Mill., 1768 (cd_nom 94096)
+- Cytisus alpinus var. pilosus Wettst., 1901 (cd_nom 145882)
+- Cytisus angustifolius Moench, 1794 (cd_nom 94097)
+- Cytisus laburnum subsp. alpinus (Mill.) Bonnier & Layens, 1894 (cd_nom 133641)
+- Laburnum alpinum var. pilosum (Wettst.) Koehne, 1893 (cd_nom 148023)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x germanum Franch., 1885 (cd_nom 128693)
+- Verbascum x humnickii subsp. germanum (Franch.) P.Fourn., 1928 (cd_nom 142117)

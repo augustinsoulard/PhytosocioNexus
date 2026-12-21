@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Corchorus scandens Thunb., 1794 (cd_nom 92429)
+- Kerria tetrapetala Siebold, 1830 (cd_nom 104494)
+- Rhodotypos kerrioides Siebold & Zucc., 1839 (cd_nom 117704)
+- Rhodotypos tetrapetalus (Siebold) Makino, 1903 (cd_nom 117706)

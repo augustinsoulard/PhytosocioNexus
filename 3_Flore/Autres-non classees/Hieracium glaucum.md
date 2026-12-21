@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium glaucum subsp. amaurodes Nägeli & Peter, 1886 (cd_nom 135741)
+- Hieracium glaucum subsp. chrysostylum Nägeli & Peter, 1886 (cd_nom 135744)
+- Hieracium glaucum subsp. glaucum All., 1773 (cd_nom 135746)
+- Hieracium glaucum subsp. isaricum Nägeli, 1883 (cd_nom 135747)
+- Hieracium glaucum subsp. nipholepium Nägeli & Peter, 1886 (cd_nom 135750)
+- Hieracium glaucum subsp. tephrolepium Nägeli & Peter, 1886 (cd_nom 135752)
+- Hieracium petrophilum Godet ex Fr., 1862 (cd_nom 102339)
+- Hieracium politum Griseb., 1852 (cd_nom 102372)
+- Hieracium politum sensu Gren. & Godr., 1850 (cd_nom 619646)
+- Hieracium porrifolium auct. non L., 1753, sensu Vill., 1788 (cd_nom 102379)

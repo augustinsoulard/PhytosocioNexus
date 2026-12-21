@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Melica minuta subsp. latifolia (Coss.) W.Hempel, 2012 (cd_nom 789292)
+- Melica minuta subsp. major (Lange) Trab., 1895 (cd_nom 137727)
+- Melica minuta var. major Lange, 1861 (cd_nom 148649)

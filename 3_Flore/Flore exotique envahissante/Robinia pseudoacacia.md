@@ -44,18 +44,18 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : *Robinia pseudoacacia* entre en compétition avec des espèces de ripisylve à peuplier noir (Durance, Buëch, Bléone, etc.) et avec des espèces de haies arborées à *Fraxinus excelsior*. Il participe à l'eutrophisation des milieux par fixation de l'azote atmosphérique dans le sol.
+**Impacts écologiques** : **Local:** En région PACA : *Robinia pseudoacacia* entre en compétition avec des espèces de ripisylve à peuplier noir (Durance, Buëch, Bléone, etc.) et avec des espèces de haies arborées à *Fraxinus excelsior*. Il participe à l'eutrophisation des milieux par fixation de l'azote atmosphérique dans le sol.
 
-**D'après la bibliographie : ***Robinia pseudoacacia* peut rapidement former des peuplements denses sur de grandes surfaces. La litière qu’il produit est très riche en azote et favorise l’installation d’espèces nitrophiles.
+**D'après la bibliographie:** *Robinia pseudoacacia* peut rapidement former des peuplements denses sur de grandes surfaces. La litière qu’il produit est très riche en azote et favorise l’installation d’espèces nitrophiles.
 
 Ses capacités à s’établir dans les milieux pionniers et à enrichir les sols lui confèrent un fort pouvoir de modification de la végétation qu’il colonise. Il représente entre autres une menace sur les espèces et habitats pionniers ou herbacés de sols pauvres.
-**Impacts sanitaires** : **Local : **En région PACA : aucun cas d'incident n'est actuellement connu en région.
+**Impacts sanitaires** : **Local:** En région PACA : aucun cas d'incident n'est actuellement connu en région.
 
-**D'après la bibliographie : **Le robinier faux-acacia contient de la robine (dans l’écorce) et de la robinine (dans les feuilles, les fleurs et les graines). Ces deux substances sont toxiques pour l’homme (troubles intestinaux en cas d’ingestion) et pour les animaux.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Étant donné ses capacités à s’étendre rapidement, il pourrait poser problème dans le futur en concurrençant d’autres espèces intéressantes en sylviculture.
+**D'après la bibliographie:** Le robinier faux-acacia contient de la robine (dans l’écorce) et de la robinine (dans les feuilles, les fleurs et les graines). Ces deux substances sont toxiques pour l’homme (troubles intestinaux en cas d’ingestion) et pour les animaux.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Étant donné ses capacités à s’étendre rapidement, il pourrait poser problème dans le futur en concurrençant d’autres espèces intéressantes en sylviculture.
 
 L’arbre contient de la robine, de la robinine et de la lectine (molécules présentes dans les graines, les feuilles ou l’écorce) : ces substances sont toxiques et peuvent provoquer des troubles digestifs et cardiaques pour le bétail (Vuillemenot, 2022).
-**Aspects positifs** : **D'après la bibliographie : ***Robinia pseudoacacia* est cultivé pour la qualité de son bois, très dur et quasiment imputrescible. Il pourrait remplacer les essences exotiques tropicales.
+**Aspects positifs** : **D'après la bibliographie:** *Robinia pseudoacacia* est cultivé pour la qualité de son bois, très dur et quasiment imputrescible. Il pourrait remplacer les essences exotiques tropicales.
 
 Les fleurs sont consommées en beignets, servent à aromatiser diverses boissons et peuvent faire l'objet de nombreuses utilisations médicinales.
 
@@ -95,13 +95,13 @@ En Languedoc-Roussillon, le Syndicat mixte d’aménagement et de gestion équil
 - **Invasoras, 2020**. *Robinia pseudoacacia *[en ligne]. Espécies Invasoras em Portugal. Disponible sur : https://www.invasoras.pt/pt/planta-invasora/robinia-pseudoacacia (page consultée le 11/05/2021)
 - **Levy V. (coord.), Watterlot W., Buchet J., Toussaint B. & Hauguel J.-C., 2015**. Plantes exotiques envahissantes du Nord-Ouest de la France : 30 fiches de reconnaissance et d’aide à la gestion. Centre régional de phytosociologie agréé Conservatoire botanique national de Bailleul, Bailleul. 140 p.
 - **Manche C., 2007**. Les espèces exotiques envahissantes susceptibles de proliférer dans les milieux aquatiques et les zones humides sur le territoire du SAGE Authion. Université François Rabelais, Tours. 74 p.
-- ****Paule A., Paris Sibide P. & Faverot P., 2017.**** Expérimentations. Le robinier faux-acacia : limiter son impact en espaces naturels. Life Défense nature 2Mil terrains militaires et biodiversité. Conservatoire d’espaces naturels Rhône-Alpes. 7p.
+- **Paule A., Paris Sibide P. & Faverot P., 2017.** Expérimentations. Le robinier faux-acacia : limiter son impact en espaces naturels. Life Défense nature 2Mil terrains militaires et biodiversité. Conservatoire d’espaces naturels Rhône-Alpes. 7p.
 - **UICN France, 2015**. Les espèces exotiques envahissantes sur les sites d’entreprises. Livret 2 : Identifier et gérer les principales espèces, Paris, France. 96 p.
 - **Vuillemenot M., 2022**. État des lieux des espèces végétales exotiques envahissantes ou potentiellement envahissantes problématiques pour la santé humaine en Franche-Comté (hors ambroisies) [en ligne]. Conservatoire botanique national de Franche-Comté – Observatoire régional de invertébrés, 27 p. + annexes. Disponible sur : http://cbnfc-ori.org/sites/cbnfc-ori.org/files/documentaton/files/471_rapport_eee_enjeu_sanitaire_2022_web_0.pdf (page consultée le 13/09/2022)
 
-**Citation recommandée** : **CBNMed, 2021**. ***Robinia pseudoacacia *[en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : EK, MR, LF, KD, MH, CC, CS **Révision : 2021*
-**Auteurs CBNMed** : EK, MR, LF, KD, MH, CC, CS **Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Robinia pseudoacacia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, MR, LF, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=117860)
 
@@ -123,3 +123,22 @@ En Languedoc-Roussillon, le Syndicat mixte d’aménagement et de gestion équil
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pseudoacacia odorata Moench, 1794 (cd_nom 116194)
+- Robinia echinata Mill., 1768 (cd_nom 117848)
+- Robinia edwardsiifolia Verl., 1873 (cd_nom 117849)
+- Robinia fragilis Salisb., 1796 (cd_nom 117853)
+- Robinia inermis Jacq., 1788 (cd_nom 117856)
+- Robinia jaspidea Verl., 1873 (cd_nom 117857)
+- Robinia pendula Ortega, 1800 (cd_nom 117859)
+- Robinia pseudoacacia subsp. crispa (DC.) Arcang., 1882 (cd_nom 139972)
+- Robinia pseudoacacia subsp. inermis (Jacq.) Arcang., 1882 (cd_nom 139973)
+- Robinia pseudoacacia subsp. tortuosa (Hoffmanns.) Arcang., 1882 (cd_nom 139974)
+- Robinia pseudoacacia subsp. umbraculifera (Loudon) Arcang., 1882 (cd_nom 139975)
+- Robinia pseudoacacia var. crispa DC., 1825 (cd_nom 620452)
+- Robinia pseudoacacia var. inermis (Jacq.) Mirb. (cd_nom 620453)
+- Robinia spectabilis Dum.Cours., 1811 (cd_nom 117862)
+- Robinia stricta Hoffmanns., 1824 (cd_nom 117863)
+- Robinia tortuosa Hoffmanns., 1824 (cd_nom 117864)
+- Robinia umbraculifera Loudon, 1830 (cd_nom 117865)

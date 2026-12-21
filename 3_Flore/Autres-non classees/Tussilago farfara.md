@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Cineraria farfara (L.) Bernh., 1800 (cd_nom 91239)
+- Tussilago ruderalis Salisb., 1796 (cd_nom 128053)
+- Tussilago rupestris Wall., 1828 (cd_nom 128054)
+- Tussilago vulgaris Lam., 1779 (cd_nom 128057)

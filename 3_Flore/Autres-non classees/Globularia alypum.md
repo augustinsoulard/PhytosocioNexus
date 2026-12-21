@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alypum monspeliensium Fourr., 1869 (cd_nom 81871)
+- Alypum salicifolium Fisch., 1812 (cd_nom 81873)
+- Globularia alypum subsp. alypum L., 1753 (cd_nom 612478)
+- Globularia virgata Salisb., 1796 (cd_nom 100355)

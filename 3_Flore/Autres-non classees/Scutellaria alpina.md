@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cassida alpina (L.) Moench, 1802 (cd_nom 89293)
+- Scutellaria alpina subsp. alpina L., 1753 (cd_nom 140836)
+- Scutellaria alpina subsp. jabalambrensis (Pau) Rivas Mart., Izco & M.J. Costa, 1971 (cd_nom 140837)
+- Scutellaria alpina var. pumila Lange, 1893 (cd_nom 789372)
+- Scutellaria jabalambrensis Pau, 1889 (cd_nom 122072)
+- Scutellaria variegata A.Spreng., 1828 (cd_nom 122078)

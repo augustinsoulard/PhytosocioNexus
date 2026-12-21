@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aconitum ochroleucum Salisb., 1796 (cd_nom 80046)
+- Anthora saxatilis Fourr., 1868 (cd_nom 82912)

@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Verbascum alopecuroides Biv., 1838 (cd_nom 128530)
+- Verbascum chaixii var. urticifolium (Lam.) Rouy, 1909 (cd_nom 152353)
+- Verbascum dentatum Lapeyr., 1813 (cd_nom 128568)
+- Verbascum gallicum Willd., 1798 (cd_nom 128579)
+- Verbascum lanatum Pourr., 1788 (cd_nom 128593)
+- Verbascum monspessulanum Pers., 1806 (cd_nom 128609)
+- Verbascum nitidum var. dentatum Cariot & St.-Lag., 1889 (cd_nom 152363)
+- Verbascum ovatum Schrad., 1809 (cd_nom 128624)
+- Verbascum urticifolium Lam., 1798 (cd_nom 128663)
+- Verbascum virens Host, 1827 (cd_nom 128666)

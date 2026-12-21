@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Medicago italica (L.) E.H.L.Krause, 1901 (cd_nom 107634)
+- Melilotus melilotus-italicus (L.) Asch. & Graebn., 1907 (cd_nom 107934)
+- Melilotus rotundifolius Ten., 1815 (cd_nom 107959)
+- Melilotus rugosus Moench, 1794 (cd_nom 107960)
+- Sertula italica (L.) Kuntze, 1891 (cd_nom 122977)
+- Trifolium italicum Brot., 1805 (cd_nom 127350)
+- Trifolium italicum L., 1753 (cd_nom 614192)
+- Trigonella italica (L.) Coulot & Rabaute, 2013 (cd_nom 788838)

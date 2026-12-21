@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Equisetum x inundatum Lasch ex Rabenh., 1846 (cd_nom 96560)
+- Equisetum x kochianum Böckel, 1853 (cd_nom 1045295)
+- Equisetum x limosoides H. Lév., 1917 (cd_nom 96561)

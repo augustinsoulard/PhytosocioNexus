@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Lilium flavum Lam., 1779 (cd_nom 105983)
+- Lilium pomponium subsp. pyrenaicum (Gouan) K.Richt., 1890 (cd_nom 137284)

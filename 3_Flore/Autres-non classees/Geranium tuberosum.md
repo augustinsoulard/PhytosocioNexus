@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Geranium radicatum M.Bieb., 1808 (cd_nom 100137)
+- Geranium tuberosum subsp. tuberosum L., 1753 (cd_nom 135075)
+- Robertium tuberosum (L.) Picard, 1837 (cd_nom 117838)

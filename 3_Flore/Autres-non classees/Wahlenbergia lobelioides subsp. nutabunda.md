@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula nutabunda Guss., 1826 (cd_nom 87685)
+- Laurentia etbaica Schweinf., 1868 (cd_nom 621055)
+- Wahlenbergia etbaica (Schweinf.) Vatke, 1874 (cd_nom 130064)
+- Wahlenbergia nutabunda (Guss.) A.DC., 1830 (cd_nom 130067)

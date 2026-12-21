@@ -36,3 +36,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Barkhausia lachenalii Chevall., 1827 (cd_nom 85579)
+- Crepis astrachanica Czerep. ex Kom., 1964 (cd_nom 93003)
+- Crepis cinerea Desf., 1804 (cd_nom 93026)
+- Crepis farinosa Gaterau, 1789 (cd_nom 93042)
+- Crepis lachenalii Gochnat, 1808 (cd_nom 93073)
+- Crepis lanceolata Kit., 1864 (cd_nom 93076)
+- Crepis muralis Salisb., 1796 (cd_nom 93091)
+- Crepis ramosissima d'Urv., 1822 (cd_nom 93120)
+- Crepis stricta Schultz, 1819 (cd_nom 93137)
+- Crepis tectorum subsp. barkhausioides Rouy, 1905 (cd_nom 133527)
+- Crepis tectorum subsp. tectorum L., 1753 (cd_nom 133528)
+- Crepis tectorum var. gracilis Wallr., 1822 (cd_nom 145760)
+- Crepis varia Moench, 1794 (cd_nom 93154)
+- Hieracioides tectorum (L.) Kuntze, 1891 (cd_nom 101579)
+- Hieracium tectorum (L.) Karsch, 1853 (cd_nom 102636)

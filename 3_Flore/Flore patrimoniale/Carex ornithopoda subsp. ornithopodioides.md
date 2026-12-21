@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Carex ornithopodioides Hausm., 1853 (cd_nom 88738)
+- Carex rechinata Facchini, 1854 (cd_nom 88811)

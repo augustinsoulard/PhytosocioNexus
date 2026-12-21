@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Biauricularia saxatilis (L.) Bubani, 1901 (cd_nom 85932)
+- Iberis garrexiana Scop., 1786 (cd_nom 103449)
+- Iberis saxatilis var. coriifolia DC., 1821 (cd_nom 147840)
+- Iberis saxatilis var. recurvifolia Rouy & Foucaud, 1895 (cd_nom 147841)
+- Iberis saxatilis var. thymbrifolia DC., 1821 (cd_nom 147842)
+- Iberis sempervirens subsp. saxatilis (L.) Bonnier, 1912 (cd_nom 136831)
+- Iberis vermiculata Willd., 1800 (cd_nom 103503)
+- Iberis zanardinii Vis., 1872 (cd_nom 103510)

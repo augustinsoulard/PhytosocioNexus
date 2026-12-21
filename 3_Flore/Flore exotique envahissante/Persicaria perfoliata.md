@@ -35,10 +35,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La renouée perfoliée peut former des tapis denses et entremêlés. Elle peut exclure par compétition la végétation indigène, notamment grâce à sa croissance rapide (15 cm par jour) lui permettant de grimper rapidement sur la végétation indigène et d'entrer ainsi en compétition pour la lumière. Ses épines peuvent limiter les mouvements de la faune sauvage.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La renouée perfoliée peut envahir des vergers, des pépinières, des cultures horticoles ou sylvicoles. Les matelas épineux qu'elles forment peuvent limiter l'accès des personnes et des machines.
-**Aspects positifs** : **D'après la bibliographie : **La renouée perfoliée est très utilisée comme plante médicinale et pharmaceutique. La plante et ses fruits sont comestibles.
+**Impacts écologiques** : **D'après la bibliographie:** La renouée perfoliée peut former des tapis denses et entremêlés. Elle peut exclure par compétition la végétation indigène, notamment grâce à sa croissance rapide (15 cm par jour) lui permettant de grimper rapidement sur la végétation indigène et d'entrer ainsi en compétition pour la lumière. Ses épines peuvent limiter les mouvements de la faune sauvage.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La renouée perfoliée peut envahir des vergers, des pépinières, des cultures horticoles ou sylvicoles. Les matelas épineux qu'elles forment peuvent limiter l'accès des personnes et des machines.
+**Aspects positifs** : **D'après la bibliographie:** La renouée perfoliée est très utilisée comme plante médicinale et pharmaceutique. La plante et ses fruits sont comestibles.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce (ou de le rejeter dans la nature). La renouée perfoliée est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -75,12 +75,15 @@ En Nouvelle-Zélande, la renouée perfoliée a été éradiquée. Aux États-Uni
 - **Stone K.R., 2010**. *Polygonum perfoliatum* [en ligne]. Fire Effects Information System. U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Fire Sciences Laboratory. Disponible sur : https://www.fs.fed.us /database/feis/plants/vine/polpef/all.html(page consultée le 27/02/2020)
 - **Val'hor, 2020**. *Persicaria perfoliata* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Persicaria perfoliata [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : [http://www.invmed.fr](%20http:/www.invmed.fr)* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Persicaria perfoliata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : [http://www.invmed.fr](%20http:/www.invmed.fr)
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=845449)
 
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : A
+
+## Synonymes
+- Polygonum perfoliatum L., 1759 (cd_nom 845450)

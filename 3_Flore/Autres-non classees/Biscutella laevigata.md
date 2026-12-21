@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella perennis var. dentosa Spach, 1838 (cd_nom 971223)
+- Biscutella valentina var. laevigata (L.) Grau & Klingenb., 1992 (cd_nom 154736)
+- Crucifera biscutella E.H.L.Krause, 1902 (cd_nom 93332)

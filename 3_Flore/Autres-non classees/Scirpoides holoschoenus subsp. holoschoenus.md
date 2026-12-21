@@ -31,3 +31,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Scirpus holoschoenus subsp. holoschoenus L., 1753 (cd_nom 620643)
+- Scirpus holoschoenus var. holoschoenus L., 1753 (cd_nom 620642)

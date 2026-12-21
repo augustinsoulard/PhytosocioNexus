@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Doronicum willdenowii auct. non (Rouy) A.W.Hill, 1926 (cd_nom 943086)

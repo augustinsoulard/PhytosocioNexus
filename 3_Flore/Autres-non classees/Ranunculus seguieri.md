@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Ranunculus columnae All., 1785 (cd_nom 116984)
+- Ranunculus seguieri subsp. cantabricus Rivas Mart., Izco & M.J.Costa, 1971 (cd_nom 139803)
+- Ranunculus seguieri subsp. seguieri Vill., 1779 (cd_nom 139804)

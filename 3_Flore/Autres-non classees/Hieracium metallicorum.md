@@ -21,3 +21,6 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium maculatum subsp. pseudargillaceum Litard. & Zahn, 1926 (cd_nom 135920)

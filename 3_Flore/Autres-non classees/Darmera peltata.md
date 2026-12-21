@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Peltiphyllum peltatum (Torr. ex Benth.) Engl., 1891 (cd_nom 719095)
+- Saxifraga peltata Torr. ex Benth., 1849 (cd_nom 719144)

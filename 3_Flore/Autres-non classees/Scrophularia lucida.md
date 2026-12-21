@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scrophularia rutifolia Boiss., 1879 (cd_nom 122042)
+- Scrophularia sphaerocarpa Boiss. & Reut., 1856 (cd_nom 122049)

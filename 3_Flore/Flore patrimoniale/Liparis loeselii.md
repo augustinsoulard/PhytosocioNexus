@@ -43,3 +43,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Leptorkis loeselii (L.) MacMill., 1893 (cd_nom 105744)
+- Malaxis loeselii (L.) Sw., 1800 (cd_nom 107172)
+- Ophrys liliifolia auct. non L., 1753, sensu Huds., 1762 (cd_nom 1052624)
+- Ophrys loeselii L., 1753 (cd_nom 110422)
+- Ophrys pulchella Salisb., 1796 (cd_nom 110456)
+- Paliris loeselii (L.) Dumort., 1827 (cd_nom 112055)
+- Pseudorchis loeselii (L.) Gray, 1821 (cd_nom 116207)
+- Serapias loeselii (L.) Hoffm., 1800 (cd_nom 122811)
+- Sturmia loeselii (L.) Rchb., 1826 (cd_nom 125239)

@@ -18,3 +18,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Directive Habitats** : CDH2
 * **Protection** : nationale ; réglementation 04
+
+## Synonymes
+- Sphagnum pylaei Brid. (cd_nom 6777)
+- Sphagnum pylaiei Brid. (cd_nom 782632)
+- Sphagnum pylaisii Brid. (cd_nom 6778)
+- Sphagnum sedoides Brid. (cd_nom 811765)

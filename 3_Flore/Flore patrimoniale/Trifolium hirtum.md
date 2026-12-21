@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium hispidum Desf., 1799 (cd_nom 127334)
+- Trifolium oxypetalum Heldr. & Sart., 1850 (cd_nom 127417)
+- Trifolium pictum Roth, 1806 (cd_nom 127437)

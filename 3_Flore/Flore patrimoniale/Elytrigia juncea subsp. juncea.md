@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Agropyron junceum var. glabrum Maire, 1941 (cd_nom 142719)
+- Agropyron junceum var. parvispicum Costa, 1864 (cd_nom 142722)
+- Agropyron junceum var. reflexum Sennen & Maire, 1931 (cd_nom 142723)
+- Agropyron junceum var. sartorii Boiss. & Heldr., 1859 (cd_nom 142724)

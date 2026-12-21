@@ -13,10 +13,11 @@ sources:
 ---
 ## D'après Braun-Blanquet
 
-**Syn.** : Ass. à Sedum brevifolium et Antirrhinum asarina Br.-Bl. 1934 em.
-
 **Espèces indicatrices** : [[Antirrhinum asarina]] (IV¹), [[Asplenium lanceolatum]] (II¹), [[Sedum hirsutum]] (IV¹), [[Thymelaea dioica]] (II¹), [[Dianthus subacaulis]] (I), [[Hieracium schmidtii]] (I).
 
 **Écologie** : fentes des rochers siliceux compacts, verticaux, à toute exposition, remplies d'une terre fine noirâtre non carbonatée, à réaction faiblement acide.
 
 **Chorologie** : Pyrénées orientales, à la limite supérieure de la Région méditerranéenne, entre 1 100 et 1 500 m (8 relevés inédits, Br.-Bl.).
+
+## Synonymes
+- Ass. à Sedum brevifolium et Antirrhinum asarina Br.-Bl. 1934 em (d'après Braun-Blanquet)

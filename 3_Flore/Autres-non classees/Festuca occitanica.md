@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Festuca cylindrica Gand., 1891 (cd_nom 98171)
+- Festuca genuflexa Gand., 1891 (cd_nom 98248)
+- Festuca monspeliensis Gand., 1891 (cd_nom 98382)
+- Festuca ovina var. occitanica Litard., 1945 (cd_nom 146893)
+- Festuca ovina var. ruscinonensis Litard., 1947 (cd_nom 146898)
+- Festuca ovina var. tarraconensis Litard. (cd_nom 619465)
+- Festuca tarraconensis (Litard.) Romo, 1986 (cd_nom 98568)

@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Paeonia corallina proles corsica (Sieber ex Tausch) Rouy & Foucaud, 1893 (cd_nom 153586)
+- Paeonia corallina subsp. coriacea auct. non (Boiss.) Maire, 1932 (cd_nom 138528)
+- Paeonia corallina var. corsica (Sieber ex Tausch) P. Fourn., 1936 (cd_nom 149149)
+- Paeonia corallina var. corsica (Sieber ex Tausch) Coss., 1887 (cd_nom 1019552)
+- Paeonia corallina var. leiocarpa Coss., 1850 (cd_nom 160562)
+- Paeonia coriacea auct. non Boiss., 1838 (cd_nom 112032)
+- Paeonia mascula subsp. coriacea auct. non (Boiss.) Malag., 1975 (cd_nom 138531)
+- Paeonia mascula var. corsica (Sieber ex Tausch) Gürke, 1903 (cd_nom 160566)
+- Paeonia revelieri Jord., 1903 (cd_nom 112047)
+- Paeonia russoi var. leiocarpa (Coss.) Stern, 1946 (cd_nom 160563)
+- Paeonia russoi var. reverchonii Le Grand, 1899 (cd_nom 160564)

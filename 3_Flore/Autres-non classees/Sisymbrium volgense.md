@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Crucifera volgensis (M.Bieb. ex E.Fourn.) E.H.L.Krause, 1902 (cd_nom 93436)
+- Hesperis wolgensis (M.Bieb. ex E.Fourn.) Kuntze, 1891 (cd_nom 101494)

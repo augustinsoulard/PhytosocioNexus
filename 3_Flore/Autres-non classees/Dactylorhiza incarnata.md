@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Dactylorchis incarnata (L.) Verm., 1947 (cd_nom 94235)
+- Dactylorhiza incarnata var. hyphaematodes (Neuman) Landwehr, 1975 (cd_nom 146003)
+- Dactylorhiza incarnata var. reichenbachii Gathoye & D.Tyteca, 1994 (cd_nom 146007)
+- Orchis incarnata L., 1755 (cd_nom 110885)
+- Orchis incarnata var. hyphaematodes Neuman, 1909 (cd_nom 149026)
+- Orchis latifolia subsp. incarnata (L.) Corb., 1894 (cd_nom 154953)
+- Orchis latifolia subsp. incarnata (L.) Hook.f., 1870 (cd_nom 1054641)
+- Orchis maculata subsp. incarnata (L.) R.C.V.Douin, 1931 (cd_nom 154959)
+- Orchis traunsteineri sensu W.D.J.Koch, 1837 (cd_nom 111009)

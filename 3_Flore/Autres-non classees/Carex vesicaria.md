@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex furcata Lapeyr., 1813 (cd_nom 88527)
+- Carex inflata auct. non Huds., 1762 (cd_nom 619025)
+- Carex monile Tuck., 1843 (cd_nom 88689)
+- Carex raeana Rydb. (cd_nom 88809)
+- Carex raeana Boott, 1851 (cd_nom 771636)
+- Carex turfacea J.F.Gmel., 1791 (cd_nom 88925)
+- Carex vesicaria var. monile (Tuck.) Boeckeler, 1877 (cd_nom 773366)
+- Carex vesicaria var. raeana (Boott) Fernald, 1901 (cd_nom 772619)
+- Carex vesicaria var. vesicaria L. (cd_nom 772620)
+- Trasus vesicarius (L.) Gray, 1821 (cd_nom 127116)

@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Veronica hederifolia subsp. triloba (Opiz) Čelak., 1871 (cd_nom 142150)
+- Veronica hederifolia var. triloba Opiz, 1815 (cd_nom 152401)
+- Veronica triloba (Opiz) A.Kern., 1896 (cd_nom 129031)

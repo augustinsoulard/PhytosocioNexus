@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Argemone cambrica (L.) Desf., 1816 (cd_nom 83703)
+- Cerastites cambricus (L.) Gray, 1821 (cd_nom 89953)
+- Meconopsis cambrica (L.) Vig., 1814 (cd_nom 107519)
+- Papaver alpinum Lam., 1779 (cd_nom 112277)
+- Papaver alpinum Salisb., 1796 (cd_nom 112278)
+- Papaver flavum Moench, 1794 (cd_nom 112310)
+- Papaver luteum Lam., 1779 (cd_nom 112329)
+- Parameconopsis cambrica (L.) Grey-Wilson, 2014 (cd_nom 811078)
+- Stylophorum cambricum (L.) Spreng., 1825 (cd_nom 125243)

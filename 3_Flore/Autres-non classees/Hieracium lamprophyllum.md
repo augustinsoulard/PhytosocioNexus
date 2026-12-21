@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium cezycola Arv.-Touv. & Gaut., 1908 (cd_nom 101795)
+- Hieracium coleoides Arv.-Touv. & Gaut., 1908 (cd_nom 101832)
+- Hieracium lamprophyllum subsp. coleoides (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135865)
+- Hieracium lamprophyllum subsp. lamprophyllum Scheele, 1862 (cd_nom 162556)
+- Hieracium neocerinthe subsp. lamprophyllum (Scheele) Nyman, 1879 (cd_nom 136012)
+- Hieracium souliei Arv.-Touv. & Gaut., 1908 (cd_nom 102555)
+- Hieracium souliei subsp. cezycola (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136401)

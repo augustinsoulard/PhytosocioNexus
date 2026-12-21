@@ -29,3 +29,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium canalense Pacher, 1893 (cd_nom 101767)
+- Hieracium pilosum subsp. pilosum Schleich. ex Froël., 1838 (cd_nom 162580)
+- Hieracium pilosum subsp. villosifolium Nägeli & Peter, 1886 (cd_nom 136167)

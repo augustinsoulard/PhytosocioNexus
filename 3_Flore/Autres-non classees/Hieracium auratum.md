@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Hieracium sabaudum subsp. auratum (Fr.) Zahn, 1923 (cd_nom 136339)

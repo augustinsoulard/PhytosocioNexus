@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium glomeratum auct. non (Tausch) Erben, 1980, sensu Kerguélen, 1993 (cd_nom 106078)

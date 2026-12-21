@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x kanderiana Ser. (cd_nom 620583)
+- Salix x seringeana Ser., 1815 (cd_nom 120532)

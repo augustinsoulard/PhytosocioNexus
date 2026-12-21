@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Pedicularis asparagoides Lapeyr., 1813 (cd_nom 112569)
+- Pedicularis comosa proles asparagoides (Lapeyr.) Rouy, 1909 (cd_nom 153607)
+- Pedicularis comosa subsp. asparagoides (Lapeyr.) P.Fourn., 1937 (cd_nom 138627)
+- Pedicularis comosa subsp. comosa L., 1753 (cd_nom 138628)
+- Pedicularis fasciculata DC., 1815 (cd_nom 112575)

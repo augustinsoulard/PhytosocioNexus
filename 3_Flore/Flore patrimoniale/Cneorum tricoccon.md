@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaelea tricoccos (L.) Lam., 1779 (cd_nom 90440)
+- Cneorum trimerum (Urb.) Chodat, 1921 (cd_nom 992024)
+- Cubincola trimera Urb., 1918 (cd_nom 992023)

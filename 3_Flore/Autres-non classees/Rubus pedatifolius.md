@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus clethrophilus Genev., 1866 (cd_nom 119020)
+- Rubus gratus subsp. clethrophilus (Genev.) P.Fourn., 1928 (cd_nom 140209)
+- Rubus hypoleucus proles clethrophilus (Genev.) Boulay, 1900 (cd_nom 153906)

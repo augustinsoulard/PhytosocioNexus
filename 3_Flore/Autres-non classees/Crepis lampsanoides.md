@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crepis lampsanoides Froel., 1838 (cd_nom 161890)
+- Crepis marginata Dulac, 1867 (cd_nom 93083)
+- Geracium lampsanoides (Gouan) Rchb., 1828 (cd_nom 100002)
+- Hieracioides lampsanoides (Gouan) Kuntze, 1891 (cd_nom 101562)
+- Hieracium lampsanoides Gouan, 1773 (cd_nom 102121)
+- Soyeria lampsanoides (Gouan) Monnier, 1829 (cd_nom 124400)
+- Soyeria lampsanoides var. simplex Rouy, 1905 (cd_nom 151956)

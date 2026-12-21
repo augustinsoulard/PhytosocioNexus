@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium gallicum (Pignatti) Domina, 2011 (cd_nom 946585)
+- Limonium lanceolatum (Hoffmanns. & Link) Franco, 1984 (cd_nom 106081)
+- Limonium ovalifolium subsp. gallicum Pignatti, 1962 (cd_nom 137304)
+- Statice hybrida Mont. ex J.Lloyd, 1844 (cd_nom 124897)
+- Statice lanceolata Edgew., 1847 (cd_nom 619860)
+- Statice ovalifolia Poir., 1817 (cd_nom 124916)
+- Statice ovalifolia var. minor Boiss., 1848 (cd_nom 152025)
+- Statice ovalifolia var. mollis Rouy, 1904 (cd_nom 152026)
+- Statice ovalifolia var. nana Rouy, 1904 (cd_nom 152027)
+- Statice ovalifolia var. pedicularis Rouy, 1904 (cd_nom 152028)

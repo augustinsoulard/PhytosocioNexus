@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Anthyllis hermanniae subsp. corsica Brullo & Giusso, 2006 (cd_nom 811213)
+- Aspalathus cretica L., 1753 (cd_nom 84258)
+- Cytisus graecus L., 1753 (cd_nom 94120)
+- Fakeloba cretica (L.) Raf., 1838 (cd_nom 97948)
+- Genista cretica Spach, 1845 (cd_nom 99737)
+- Zenopogon hermanniae (L.) Link, 1831 (cd_nom 130630)

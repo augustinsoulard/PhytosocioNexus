@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Harmala multifida All., 1785 (cd_nom 100748)
+- Harmala peganum Crantz, 1766 (cd_nom 100749)
+- Harmala syriaca Bubani, 1901 (cd_nom 100750)

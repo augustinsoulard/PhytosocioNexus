@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Alsine apetala (Ard.) G.Mey., 1836 (cd_nom 81698)
+- Sagina apetala Ard. ex L., 1771 (cd_nom 620563)
+- Sagina inconspicua Rossmann, 1860 (cd_nom 119799)
+- Sagina quaternella Schloss., 1869 (cd_nom 119820)

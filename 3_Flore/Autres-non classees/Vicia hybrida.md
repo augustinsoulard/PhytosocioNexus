@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hypechusa hybrida (L.) Alef., 1860 (cd_nom 103220)
+- Vicia agerii Bubani, 1899 (cd_nom 129098)
+- Vicia hybrida subsp. spuria (Raf.) Nyman, 1878 (cd_nom 142205)
+- Vicia linnaei Rouy, 1899 (cd_nom 129218)
+- Vicia lutea subsp. hybrida (L.) Bonnier & Layens, 1894 (cd_nom 142211)
+- Vicia spuria Raf., 1810 (cd_nom 129312)
+- Vicioides hybrida (L.) Moench, 1794 (cd_nom 129353)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Chianthemum plicatum (M.Bieb.) Kuntze, 1891 (cd_nom 90866)
+- Galanthus nivalis subsp. plicatus (M.Bieb.) Gottl.-Tann., 1904 (cd_nom 134813)

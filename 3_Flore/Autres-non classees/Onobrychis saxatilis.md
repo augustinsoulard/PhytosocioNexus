@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hedysarum saxatile L., 1759 (cd_nom 100848)
+- Onobrychis allionii Jord., 1851 (cd_nom 110106)
+- Onobrychis tenuifolia Moench, 1802 (cd_nom 110136)
+- Onobrychis virgata C.Presl, 1822 (cd_nom 110140)

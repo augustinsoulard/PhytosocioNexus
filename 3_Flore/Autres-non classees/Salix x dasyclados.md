@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Salix x smithiana subsp. dasyclados (Wimm.) Nyman, 1890 (cd_nom 140493)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Matricaria multiflora Harv. & Sond., 1865 (cd_nom 107464)
+- Matricaria suffruticosa (L.) Druce, 1914 (cd_nom 107480)
+- Tanacetum suffruticosum L., 1753 (cd_nom 125473)

@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Arctium personata L., 1753 (cd_nom 83505)
+- Carduus arctioides Vill., 1788 (cd_nom 88072)
+- Carduus personata subsp. personata (L.) Jacq., 1776 (cd_nom 132614)
+- Lappa personata (L.) Lam., 1785 (cd_nom 104985)

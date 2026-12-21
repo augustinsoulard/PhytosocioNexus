@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lavatera biennis auct. non M.Bieb., 1808, sensu Guss., 1828 (cd_nom 105340)
+- Lavatera punctata All., 1789 (cd_nom 105359)

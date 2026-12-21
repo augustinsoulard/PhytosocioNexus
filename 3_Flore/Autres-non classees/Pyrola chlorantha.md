@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pyrola convoluta W.P.C.Barton, 1815 (cd_nom 116534)
+- Pyrola virens Schweigg., 1811 (cd_nom 116552)
+- Pyrola virens var. convoluta (W.P.C.Barton) Fernald, 1941 (cd_nom 772656)
+- Pyrola virens var. virens Schweigg., 1811 (cd_nom 772655)
+- Thelaia chlorantha (Sw.) Alef., 1856 (cd_nom 126261)

@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aristolochia longa auct. non L., 1753 (cd_nom 83784)
+- Aristolochia longa subsp. paucinervis (Pomel) Batt., 1890 (cd_nom 154708)
+- Aristolochia rotunda subsp. longa sensu Bonnier & Layens, 1894 (cd_nom 131627)

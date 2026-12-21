@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Plethiosphace x sylvestris (L.) Opiz, 1852 (cd_nom 114054)
+- Salvia collina Salisb., 1796 (cd_nom 120636)

@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aparine latifolia Moench, 1794 (cd_nom 83135)
+- Cruciata chersonensis auct. non (Willd.) Ehrend., 1958 (cd_nom 619184)
+- Cruciata ciliata Opiz, 1852 (cd_nom 93306)
+- Galium cruciata (L.) Scop., 1771 (cd_nom 99409)
+- Rubia cruciata (L.) Baill., 1880 (cd_nom 118911)
+- Valantia cruciata L., 1753 (cd_nom 128361)

@@ -51,3 +51,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ambrina pumilio (R.Br.) Moq., 1840 (cd_nom 82077)
+- Blitum glandulosum Moq., 1849 (cd_nom 86110)
+- Blitum pumilio (R.Br.) Steud., 1840 (cd_nom 86118)
+- Chenopodium carinatum auct. non R.Br., 1810, sensu P.Fourn., 1935 (cd_nom 90707)
+- Chenopodium glandulosum (Moq.) F.Muell., 1871 (cd_nom 90730)
+- Chenopodium pumilio R.Br., 1810 (cd_nom 90794)
+- Teloxys pumilio (R.Br.) W.A.Weber, 1985 (cd_nom 125868)

@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Esula cupressina Gray, 1821 (cd_nom 97360)
+- Esula cyparissias (L.) Haw., 1812 (cd_nom 97361)
+- Euphorbia cyparissias var. esuloides DC., 1815 (cd_nom 978887)
+- Euphorbia esuloides (DC.) Ten., 1831 (cd_nom 97509)
+- Galarhoeus cyparissias (L.) Small ex Rydb., 1932 (cd_nom 99236)
+- Keraselma cyparissias (L.) Raf., 1838 (cd_nom 104473)
+- Tithymalus acicularis Dulac, 1867 (cd_nom 126709)
+- Tithymalus cyparissias (L.) Hill, 1768 (cd_nom 126729)

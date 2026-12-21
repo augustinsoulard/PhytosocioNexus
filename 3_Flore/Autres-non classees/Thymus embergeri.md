@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Thymus angustifolius auct. non Pers., 1806 (cd_nom 1030957)
+- Thymus controversum Roussine (cd_nom 620917)

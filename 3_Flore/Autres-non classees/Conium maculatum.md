@@ -35,3 +35,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cicuta maculata (L.) Clairv., 1811 (cd_nom 91191)
+- Cicuta major Lam., 1779 (cd_nom 91192)
+- Cicuta major Garsault, 1764 (cd_nom 973939)
+- Cicuta officinalis Crantz, 1767 (cd_nom 91195)
+- Cicuta vulgaris Delarbre, 1800 (cd_nom 91200)
+- Conium ceretanum Sennen, 1926 (cd_nom 968033)
+- Conium cicuta Neck., 1768 (cd_nom 92233)
+- Conium croaticum Waldst. & Kit. ex Willd., 1809 (cd_nom 974647)
+- Conium divaricatum Boiss. & Orph., 1856 (cd_nom 92235)
+- Conium leiocarpum (Boiss.) Stapf, 1886 (cd_nom 92236)
+- Conium maculosum Pall., 1771 (cd_nom 92238)
+- Conium tenuifolium Mill., 1768 (cd_nom 92240)
+- Coriandrum cicuta Crantz, 1767 (cd_nom 92456)
+- Coriandrum maculatum (L.) Roth, 1788 (cd_nom 92462)
+- Selinum conium E.H.L.Krause, 1904 (cd_nom 122337)
+- Sium conium Vest, 1806 (cd_nom 123946)

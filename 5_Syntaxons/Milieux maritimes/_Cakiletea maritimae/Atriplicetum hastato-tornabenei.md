@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Salsoletum sensu Molin. 1948 p. p. ; Cakilo aegyptiacae - Atriplicetum tornabenei Géhu in Géhu et al. 1984 ; Salsolo sodae - Atriplicetum tornabenei Géhu 1991.
 
 Physionomie : Végétation annuelle d’extension souvent réduite, linéaire ou ponctuelle, caractérisée par la teinte grisâtre argentée des Atriplex dominants. 
 
@@ -23,3 +22,7 @@ Chorologie BdR (13) : Rives de l’étang de Berre.
 
 Précision dynamique : Végétation pionnière sans évolution potentielle dans sa zone d’expression (perturbation annuelle), située au contact de la végétation des dunes embryonnaires de l’[[Ammophilion australis]].
 
+## Synonymes
+- Salsoletum sensu Molin. 1948 p. p
+- Cakilo aegyptiacae - Atriplicetum tornabenei Géhu in Géhu et al. 1984
+- Salsolo sodae - Atriplicetum tornabenei Géhu 1991

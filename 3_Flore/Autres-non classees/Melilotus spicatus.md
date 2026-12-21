@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Melilotus globulosus Steven, 1856 (cd_nom 107910)
+- Melilotus gracilis DC., 1815 (cd_nom 107911)
+- Melilotus heterophyllus Schltdl., 1848 (cd_nom 107912)
+- Melilotus microcarpus C.A.Mey. ex Boiss., 1872 (cd_nom 619914)
+- Melilotus neapolitanus auct. non Ten., 1815 (cd_nom 107938)
+- Melilotus neapolitanus var. microcarpus (C.A.Mey.) Rouy, 1899 (cd_nom 148677)
+- Trifolium spicatum Sm., 1832 (cd_nom 127487)
+- Trigonella wojciechowskii Coulot & Rabaute, 2013 (cd_nom 788836)

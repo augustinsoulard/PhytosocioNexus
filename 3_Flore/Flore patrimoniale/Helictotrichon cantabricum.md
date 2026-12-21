@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Avena cantabrica Lag., 1818 (cd_nom 85221)
+- Avena filifolia auct. non Lag., 1816 (cd_nom 85253)
+- Helictotrichon filifolium subsp. cantabricum (Lag.) Paunero, 1959 (cd_nom 154995)

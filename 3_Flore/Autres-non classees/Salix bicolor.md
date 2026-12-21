@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Salix phylicifolia auct. non L., 1753, sensu P.Fourn., 1935 (cd_nom 120168)
+- Salix phylicifolia subsp. bicolor (Willd.) O.Bolòs & Vigo, 1974 (cd_nom 140464)
+- Salix schraderiana Willd., 1806 (cd_nom 120211)
+- Salix weigeliana Willd., 1806 (cd_nom 120268)
+- Vimen bicolor (Willd.) Raf., 1838 (cd_nom 129454)

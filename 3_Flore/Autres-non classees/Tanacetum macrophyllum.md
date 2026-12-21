@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chrysanthemum macrophyllum Waldst. & Kit., 1802 (cd_nom 91054)
+- Pyrethrum macrophyllum (Waldst. & Kit.) Willd., 1803 (cd_nom 811076)

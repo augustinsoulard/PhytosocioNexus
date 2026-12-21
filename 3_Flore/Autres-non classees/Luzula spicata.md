@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Gymnodes spicata (L.) Fourr., 1869 (cd_nom 100643)
+- Juncoides spicata (L.) Kuntze, 1891 (cd_nom 104097)
+- Juncus spicatus L., 1753 (cd_nom 104331)
+- Juncus thyrsiflorus Vest ex Roem. & Schult., 1829 (cd_nom 104354)
+- Luciola spicata (L.) Sm., 1824 (cd_nom 106738)
+- Luzula tenella (E.Mey.) R.Hinterh. & J.Hinterh., 1851 (cd_nom 106864)

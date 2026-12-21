@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Conyza rupestris L., 1767 (cd_nom 620118)
+- Gnaphalon calycinum Lowe, 1868 (cd_nom 100527)
+- Gnaphalon rupestre (L.) Lowe, 1868 (cd_nom 100528)
+- Phagnalon rupestre auct. non (L.) DC., 1836 (cd_nom 112933)
+- Phagnalon saxatile subsp. rupestre (L.) Ball, 1878 (cd_nom 138675)

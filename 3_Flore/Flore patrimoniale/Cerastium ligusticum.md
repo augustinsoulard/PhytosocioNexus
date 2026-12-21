@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cerastium campanulatum Viv., 1804 (cd_nom 89982)

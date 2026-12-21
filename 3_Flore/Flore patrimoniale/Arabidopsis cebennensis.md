@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Arabis cebennensis DC., 1821 (cd_nom 83300)
+- Cardaminopsis cebennensis (DC.) Burdet, 1983 (cd_nom 88005)
+- Euxena cebennensis (DC.) Calest., 1908 (cd_nom 97864)

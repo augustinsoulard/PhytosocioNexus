@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Convolvulus flexuosus Pomel, 1874 (cd_nom 92320)
+- Convolvulus ovatus Moench, 1794 (cd_nom 92341)
+- Convolvulus parviflorus Salisb., 1796 (cd_nom 92342)
+- Convolvulus siculus subsp. siculus L., 1753 (cd_nom 133426)
+- Symethus siculus (L.) Raf., 1838 (cd_nom 125323)

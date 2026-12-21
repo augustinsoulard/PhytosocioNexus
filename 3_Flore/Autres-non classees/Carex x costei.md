@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carex x distantoides H.Lév., 1918 (cd_nom 88999)
+- Carex x joussetii Foucaud, 1898 (cd_nom 89044)

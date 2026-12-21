@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Anacampseros ciliaris Haw., 1812 (cd_nom 82232)
+- Asterosedum spurium (M.Bieb.) Grulich, 1984 (cd_nom 84779)
+- Crassula crenata Desf., 1808 (cd_nom 92790)
+- Sedum ciliare (Haw.) Sweet, 1827 (cd_nom 122141)
+- Sedum crenatum (Desf.) Boiss., 1872 (cd_nom 122148)
+- Sedum lazicum Boiss. & A.L.P.Huet, 1856 (cd_nom 122193)
+- Sedum spurium M.Bieb., 1808 (cd_nom 122264)

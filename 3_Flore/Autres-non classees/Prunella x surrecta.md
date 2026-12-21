@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Prunella vulgaris subsp. surrecta (Dumort.) Berher, 1887 (cd_nom 139414)
+- Prunella x spuria Stapf, 1886 (cd_nom 116023)

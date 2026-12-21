@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
-Syn : Lysimachio maritimae-Puccinellietalia maritimae
 
 **Description** : Végétation d’hémicryptophytes herbacées de schorre
 
@@ -25,3 +24,6 @@ Alliances :
 - [[Puccinellion maritimae]] W.F. Christiansen 1927 corr. in Bardat et al. 2004
 
 Note CatVeg : certains taxons fréquents dans le Puccinellion maritimae et dans le Puccinellio maritimae-Spergularion salinae ont un type biologique mixte entre hémicryptophyte et thérophyte (voir notamment Tison & de Foucault, 2014) : Puccinellia distans subsp. distans, P. fasciculata, Spergularia marina. Ce fait, associé à la fréquence médiocre des vivaces strictes et à la fréquence élevée des thérophytes, pourrait justifier le déplacement de certaines associations dans une classe thérophytique (voir notamment le Puccinellietum fasciculatae et le Puccinellio distantis-Spergularietum salinae).
+
+## Synonymes
+- Lysimachio maritimae-Puccinellietalia maritimae

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hugueninia tanacetifolia (L.) Rchb., 1832 (cd_nom 103028)
+- Leptobasis pinnatipartita Dulac, 1867 (cd_nom 105730)
+- Phryne tanacetifolia (L.) Bubani, 1901 (cd_nom 113289)
+- Sisymbrium tanacetifolium L., 1753 (cd_nom 123907)
+- Sisymbrium teres Torr. & A.Gray, 1838 (cd_nom 123911)

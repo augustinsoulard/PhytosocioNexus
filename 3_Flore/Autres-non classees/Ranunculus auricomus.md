@@ -19,3 +19,6 @@ date_maj: "2026-11-26"
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Ranunculus auricomus subsp. auricomus L., 1753 (cd_nom 139647)

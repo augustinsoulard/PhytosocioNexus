@@ -51,3 +51,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Oenothera canovertex Hudziok, 1968 (cd_nom 719077)
+- Oenothera canovirens Steele, 1911 (cd_nom 109915)
+- Oenothera mollis Renner, 1956 (cd_nom 109938)
+- Oenothera renneri H.Scholz, 1953 (cd_nom 109955)
+- Oenothera strigosa subsp. canovirens (Steele) Munz, 1965 (cd_nom 138158)

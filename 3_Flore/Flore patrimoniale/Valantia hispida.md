@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Valantia filiformis Lojac., 1903 (cd_nom 128362)

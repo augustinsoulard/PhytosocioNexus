@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus nitidus subsp. integribasis (P.J.Müll.) Boulay, 1900 (cd_nom 140247)

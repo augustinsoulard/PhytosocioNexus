@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Rubus grossus H.E.Weber, 1989 (cd_nom 717476)

@@ -34,3 +34,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Anacharis nuttallii Planch., 1849 (cd_nom 82297)

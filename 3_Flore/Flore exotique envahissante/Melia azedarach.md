@@ -49,3 +49,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Azedara speciosa Raf., 1817 (cd_nom 85465)
+- Azedaraca amena Raf., 1830 (cd_nom 85466)
+- Azedarach deleteria Moench, 1794 (cd_nom 85467)
+- Azedarach deleteria Medik., 1787 (cd_nom 1016000)
+- Melia azedarach var. sempervirens L., 1753 (cd_nom 1015999)
+- Melia japonica G.Don, 1831 (cd_nom 107839)
+- Melia sempervirens (L.) All., 1773 (cd_nom 107840)
+- Melia sempervirens (L.) Sw., 1788 (cd_nom 639295)

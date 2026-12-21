@@ -33,3 +33,6 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Populus angulata Aiton, 1789 (cd_nom 115111)

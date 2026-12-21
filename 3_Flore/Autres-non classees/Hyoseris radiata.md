@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Hyoseris radiata subsp. radiata L., 1753 (cd_nom 136722)
+- Leontodon radiatus (L.) Lam., 1779 (cd_nom 105518)
+- Rhagadiolus radiatus (L.) All., 1785 (cd_nom 117518)
+- Thlipsocarpus boeticus Kunze, 1846 (cd_nom 126419)

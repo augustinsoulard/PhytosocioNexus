@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Iris stylosa Desf., 1798 (cd_nom 103786)
+- Siphonostylis unguicularis (Poir.) Wern.Schulze, 1965 (cd_nom 789084)

@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Chabraea hyssopifolia (L.) Bubani, 1899 (cd_nom 90304)
+- Lythrum glaucum Dulac, 1867 (cd_nom 107101)
+- Lythrum hyssopifolia var. biflorum Rouy & E.G. Camus, 1901 (cd_nom 148472)
+- Lythrum hyssopifolia var. geminiflorum Lebel ex Bréb., 1879 (cd_nom 1015037)
+- Lythrum hyssopifolia var. latifolium Rouy & E.G.Camus, 1901 (cd_nom 148473)
+- Lythrum hyssopifolia var. nummulariifolium (Pers.) Rouy & E.G.Camus, 1901 (cd_nom 148474)
+- Lythrum nummulariifolium Pers., 1806 (cd_nom 1015038)
+- Salicaria hyssopifolia (L.) Lam., 1779 (cd_nom 119868)

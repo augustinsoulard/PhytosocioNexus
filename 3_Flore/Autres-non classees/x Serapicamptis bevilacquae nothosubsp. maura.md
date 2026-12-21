@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- x Orchiserapias maura Schrenk, 1971 (cd_nom 130429)
+- x Serapicamptis maura (Schrenk) B.Bock, 2012 (cd_nom 610230)

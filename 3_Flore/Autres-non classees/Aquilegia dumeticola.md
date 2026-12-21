@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aquilegia vulgaris proles dumeticola (Jord.) Rouy & Foucaud, 1893 (cd_nom 152752)

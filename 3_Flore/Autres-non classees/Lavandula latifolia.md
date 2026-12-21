@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lavandula cladophora Gand., 1875 (cd_nom 105299)
+- Lavandula decipiens Gand., 1875 (cd_nom 105302)
+- Lavandula erigens Jord. & Fourr., 1868 (cd_nom 105305)
+- Lavandula guinandii Gand., 1875 (cd_nom 105308)
+- Lavandula inclinans Jord. & Fourr., 1868 (cd_nom 105310)
+- Lavandula interrupta Jord. & Fourr., 1868 (cd_nom 105311)
+- Lavandula latifolia var. erigens (Jord. & Fourr.) Rouy, 1909 (cd_nom 148108)
+- Lavandula latifolia var. erigens (Jord. & Fourr.) Nyman, 1881 (cd_nom 1027704)
+- Lavandula latifolia var. tomentosa Briq., 1895 (cd_nom 148109)
+- Lavandula spica Chaix, 1785 (cd_nom 105318)
+- Lavandula spica subsp. latifolia (Medik.) Bonnier & Layens, 1894 (cd_nom 137163)

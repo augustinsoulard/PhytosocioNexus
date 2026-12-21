@@ -52,3 +52,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Hemerocallis crocea Lam., 1779 (cd_nom 101234)
+- Hemerocallis disticha Donn ex Sweet, 1811 (cd_nom 101235)
+- Hemerocallis flava Suter, 1802 (cd_nom 637756)
+- Hemerocallis lilioasphodelus var. fulva L., 1753 (cd_nom 147635)

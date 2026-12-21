@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Limonium bellidifolium subsp. dubyi (Godr. & Gren.) P.Fourn., 1937 (cd_nom 137290)
+- Limonium caspium sensu Pignatti & Guin., 1973 (cd_nom 106051)
+- Limonium dubyi (Godr. & Gren.) Kuntze, 1891 (cd_nom 106067)
+- Statice bellidifolia (Gouan) DC., 1805 (cd_nom 124862)
+- Statice bellidifolia subsp. dubyi (Godr.) Bonnier & Layens, 1894 (cd_nom 141423)
+- Statice caspia sensu H.J.Coste (cd_nom 162358)
+- Statice dichotoma auct. non Cav., 1791, sensu Duby, 1827 (cd_nom 124878)
+- Statice dubyi Godr. & Gren., 1850 (cd_nom 124884)
+- Statice limonium var. bellidifolia Gouan, 1764 (cd_nom 152022)

@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium fragile subsp. prasinifolium (Jord. ex Boreau) Rouy, 1905 (cd_nom 135692)
+- Hieracium praecox subsp. prasinifolium (Jord. ex Boreau) Sudre, 1902 (cd_nom 136214)

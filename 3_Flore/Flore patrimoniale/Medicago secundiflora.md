@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Medica secundiflora (Durieu) Bubani, 1899 (cd_nom 107555)
+- Medicago lupulina subsp. secundiflora (Durieu) Bonnier & Layens, 1894 (cd_nom 137640)
+- Medicula secundiflora (Durieu) Holub, 1983 (cd_nom 107768)

@@ -52,3 +52,25 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Crucifera virginica (L.) E.H.L.Krause, 1902 (cd_nom 93435)
+- Cynocardamum virginicum (L.) Webb & Berthel., 1837 (cd_nom 93797)
+- Dileptium diffusum Raf., 1817 (cd_nom 95004)
+- Dileptium praecox Raf., 1817 (cd_nom 95005)
+- Iberis virginica (L.) Fisch. & C.A.Mey., 1836 (cd_nom 103507)
+- Lepidium diandrum Medik., 1792 (cd_nom 105614)
+- Lepidium iberis L., 1753 (cd_nom 105637)
+- Lepidium majus Darracq, 1868 (cd_nom 105646)
+- Lepidium micropterum Miq., 1851 (cd_nom 105650)
+- Lepidium pollichii Roth, 1789 (cd_nom 105661)
+- Lepidium praecox (Raf.) DC., 1821 (cd_nom 105663)
+- Lepidium triandrum Stokes, 1812 (cd_nom 105685)
+- Nasturtiastrum virginicum (L.) Gillet & Magne, 1863 (cd_nom 109386)
+- Nasturtium diandrum Moench, 1794 (cd_nom 109405)
+- Nasturtium iberis (L.) G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 109415)
+- Nasturtium majus Kuntze, 1891 (cd_nom 109418)
+- Nasturtium virginicum (L.) Kuntze, 1891 (cd_nom 109440)
+- Semetum ramosum Raf., 1840 (cd_nom 122410)
+- Thlaspi pollichii (Roth) Poir., 1806 (cd_nom 126380)
+- Thlaspi virginicum (L.) Cav., 1802 (cd_nom 126409)

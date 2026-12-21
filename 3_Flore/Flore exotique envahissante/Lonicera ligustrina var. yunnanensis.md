@@ -31,3 +31,10 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Chamaecerasus nitida hort. (cd_nom 90404)
+- Lonicera ligustrina subsp. yunnanensis (Franch.) P.S.Hsu & H.J.Wang, 1979 (cd_nom 998134)
+- Lonicera nitida E.H.Wilson, 1911 (cd_nom 106575)
+- Lonicera pileata f. yunnanensis (Franch.) Rehder, 1903 (cd_nom 998139)
+- Lonicera pileata var. yunnanensis (Franch.) Bernd Schulz, 2011 (cd_nom 998140)

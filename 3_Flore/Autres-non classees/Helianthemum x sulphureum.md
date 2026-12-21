@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Helianthemum x ochroleucum Rouy & Foucaud, 1895 (cd_nom 980156)

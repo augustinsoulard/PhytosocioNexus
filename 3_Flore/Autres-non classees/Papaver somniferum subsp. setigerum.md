@@ -34,3 +34,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Papaver nigrum Garsault, 1764 (cd_nom 620095)
+- Papaver setigerum DC., 1815 (cd_nom 112361)
+- Papaver setigerum var. nigrum (Garsault) P.Fourn., 1936 (cd_nom 149252)
+- Papaver somniferum proles setigerum (DC.) Rouy & Foucaud, 1893 (cd_nom 153602)

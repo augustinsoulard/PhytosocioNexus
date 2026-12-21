@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Androsace carnea L., 1753 (cd_nom 82491)
+- Androsace carnea subsp. carnea L., 1753 (cd_nom 162348)
+- Androsace carnea subsp. laggeri (A.L.P.Huet) Nyman, 1881 (cd_nom 131368)
+- Androsace carnea var. laggeri (A.L.P.Huet) Gaut., 1898 (cd_nom 143511)
+- Aretia carnea (L.) Bubani, 1897 (cd_nom 83689)
+- Primula carnea (L.) Kuntze, 1891 (cd_nom 115846)

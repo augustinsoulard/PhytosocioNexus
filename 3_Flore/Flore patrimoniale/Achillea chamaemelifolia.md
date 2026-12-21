@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Achillea capillata Lapeyr., 1813 (cd_nom 79873)
+- Achillea chamaemelifolia var. falcata Rouy, 1903 (cd_nom 142524)
+- Achillea chamaemelifolia var. recurvifolia Rouy, 1903 (cd_nom 142525)
+- Achillea falcata Lapeyr., 1813 (cd_nom 79889)

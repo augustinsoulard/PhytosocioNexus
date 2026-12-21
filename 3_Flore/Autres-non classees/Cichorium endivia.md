@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cichorium endivia subsp. sativum Cout., 1913 (cd_nom 133286)
+- Cichorium esculentum Salisb., 1796 (cd_nom 91166)
+- Cichorium sativum Gray, 1821 (cd_nom 91174)

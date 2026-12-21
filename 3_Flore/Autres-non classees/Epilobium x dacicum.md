@@ -18,3 +18,13 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium rivulare Nolte, 1826 (cd_nom 96249)
+- Epilobium x augustinii Sennen, 1928 (cd_nom 96299)
+- Epilobium x doerflerianum H.Lév., 1916 (cd_nom 976655)
+- Epilobium x flexuosum Sennen, 1927 (cd_nom 96326)
+- Epilobium x flexuosum Sennen, 1928 (cd_nom 96327)
+- Epilobium x gratum Sennen, 1927 (cd_nom 96339)
+- Epilobium x remigianum Sennen, 1925 (cd_nom 96399)
+- Epilobium x rigidum Sennen, 1928 (cd_nom 96400)

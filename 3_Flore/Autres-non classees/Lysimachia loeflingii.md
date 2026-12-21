@@ -23,3 +23,9 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Anagallis arvensis subsp. latifolia (L.) Arcang., 1894 (cd_nom 131332)
+- Anagallis latifolia L., 1753 (cd_nom 82331)
+- Lysimachia arvensis f. latifolia (L.) B.Bock, 2012 (cd_nom 613839)
+- Lysimachia arvensis subsp. latifolia (L.) Peruzzi, 2010 (cd_nom 718247)

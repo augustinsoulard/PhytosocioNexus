@@ -39,3 +39,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Crepinia corymbifera (Borkh.) Gand., 1883 (cd_nom 92976)
+- Crepinia platyphylla (Rau) Gand., 1883 (cd_nom 92985)
+- Rosa amblyphylla Ripart ex Déségl., 1876 (cd_nom 117998)
+- Rosa canina subsp. corymbifera (Borkh.) C.Vicioso, 1964 (cd_nom 140026)
+- Rosa communis var. corymbifera (Borkh.) Rouy & E.G.Camus, 1900 (cd_nom 150711)
+- Rosa hemitricha Ripart, 1876 (cd_nom 118225)
+- Rosa kalmussiaca Chrshan. & Lasebna, 1958 (cd_nom 118271)
+- Rosa platyphylla Rau, 1816 (cd_nom 118404)
+- Rosa x burnatii (Christ) Burnat & Gremli, 1879 (cd_nom 118639)
+- Rosa x collina subsp. corymbifera (Borkh.) Nyman, 1878 (cd_nom 140161)
+- Rosa x dumetorum subsp. platyphylla (Rau) Arcang., 1882 (cd_nom 140170)
+- Rosa x urbica var. hemitricha (Ripart) Boullu, 1889 (cd_nom 150973)

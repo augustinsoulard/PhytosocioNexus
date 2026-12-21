@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Y
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Erodium botrys var. brachycarpum Godr., 1853 (cd_nom 146503)
+- Erodium botrys var. obtusiplicatum Maire, Weiller & Wilczek, 1935 (cd_nom 162315)
+- Erodium obtusiplicatum (Maire, Weiller & Wilczek) J.T.Howell, 1947 (cd_nom 96928)

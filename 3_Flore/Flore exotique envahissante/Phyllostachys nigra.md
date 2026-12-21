@@ -37,3 +37,8 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Bambusa nigra Lodd. ex Lindl., 1835 (cd_nom 620290)
+- Phyllostachys nigra f. punctata (Bean) Nakai, 1933 (cd_nom 789402)
+- Phyllostachys nigra var. henonis (Mitford) Rendle, 1904 (cd_nom 789366)

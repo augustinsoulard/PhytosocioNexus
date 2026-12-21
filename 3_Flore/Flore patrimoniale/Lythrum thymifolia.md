@@ -39,3 +39,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Chabraea serpyllifolia Bubani, 1899 (cd_nom 90305)
+- Editeles thymifolia (L.) Raf., 1838 (cd_nom 95814)
+- Lythrum hybridum Klokov, 1950 (cd_nom 107105)
+- Lythrum hyssopifolia subsp. thymifolia (L.) Batt., 1889 (cd_nom 137548)
+- Lythrum melanospermum Săvul. & Zahar., 1934 (cd_nom 107111)
+- Salica lythastrum Hill, 1768 (cd_nom 119867)
+- Salicaria thymifolia (L.) Lam., 1779 (cd_nom 119871)

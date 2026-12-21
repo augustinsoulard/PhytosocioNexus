@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Avena scheuchzeri subsp. praetutiana Parl. ex Arcang., 1882 (cd_nom 132018)
+- Avena versicolor subsp. praetutiana (Parl. ex Arcang.) Cif. & Giacom., 1950 (cd_nom 132035)
+- Avenula praetutiana (Parl. ex Arcang.) Pignatti, 1980 (cd_nom 85437)
+- Avenula versicolor subsp. praetutiana (Parl. ex Arcang.) Holub, 1976 (cd_nom 132054)
+- Helictotrichon versicolor subsp. praetutiana (Parl. ex Arcang.) Renzoni, 1968 (cd_nom 135266)

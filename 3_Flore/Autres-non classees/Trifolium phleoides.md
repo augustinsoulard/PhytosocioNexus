@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Trifolium arvense subsp. phleoides (Pourr. ex Willd.) Bonnier, 1914 (cd_nom 141841)
+- Trifolium erinaceum M.Bieb., 1819 (cd_nom 127299)
+- Trifolium minae Ces., Pass. & Gibelli, 1882 (cd_nom 127389)
+- Trifolium phleoides subsp. audigieri Foucaud, 1900 (cd_nom 141883)
+- Trifolium phleoides subsp. phleoides Pourr. ex Willd., 1802 (cd_nom 141884)
+- Trifolium willkommii Chabert, 1895 (cd_nom 127519)

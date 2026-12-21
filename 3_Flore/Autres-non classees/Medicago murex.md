@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Medicago ciliaris subsp. murex (Willd.) Bonnier & Layens (cd_nom 844845)
+- Medicago heterocarpa Spach ex Durieu, 1849 (cd_nom 107625)
+- Medicago lesinsii E.Small, 1985 (cd_nom 107645)
+- Medicago murex subsp. heterocarpa (Spach ex Durieu) Jauzein, 1995 (cd_nom 137646)
+- Medicago sicula Tod., 1868 (cd_nom 107715)
+- Medicago sorrentinii Tineo ex Tod., 1860 (cd_nom 107718)
+- Medicago sorrentinii Tineo, 1859 (cd_nom 614167)
+- Medicago sphaerocarpos var. ovalis Moris, 1837 (cd_nom 148604)
+- Medicago tribuloides subsp. murex (Willd.) Bonnier & Layens, 1894 (cd_nom 137601)

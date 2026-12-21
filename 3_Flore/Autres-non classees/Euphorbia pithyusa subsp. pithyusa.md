@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Euphorbia bonifaciensis Req. ex Godr., 1855 (cd_nom 619433)
+- Euphorbia mucronata Lapeyr., 1813 (cd_nom 97583)
+- Euphorbia pithyusa var. procera Godr., 1855 (cd_nom 161098)

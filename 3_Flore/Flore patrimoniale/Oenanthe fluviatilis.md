@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Oenanthe phellandrium var. fluviatilis Bab., 1843 (cd_nom 148944)

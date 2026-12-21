@@ -27,3 +27,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Polygonum capitatum Buch.-Ham. ex D.Don, 1825 (cd_nom 114678)

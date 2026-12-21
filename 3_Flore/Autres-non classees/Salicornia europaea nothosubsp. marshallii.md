@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Salicornia x marshallii Géhu, 1992 (cd_nom 159489)

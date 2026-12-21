@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Myrica pannonica Bubani, 1899 (cd_nom 109132)
+- Myricaria germanica var. bracteata auct. non (Royle) Franch., 1883 (cd_nom 949276)
+- Myricaria germanica var. bracteosa auct. non (Royle) Franch., 1883 (cd_nom 949277)
+- Myricaria germanica var. germanica (L.) Desv., 1824 (cd_nom 148835)
+- Myricaria hoffmeisteri Klotzsch, 1862 (cd_nom 109136)
+- Myricaria macrostachya Kar. & Kir., 1841 (cd_nom 109137)
+- Myricaria squamosa auct. non Desv., 1824 (cd_nom 949275)
+- Tamariscus decander Lam., 1779 (cd_nom 125408)
+- Tamariscus germanicus (L.) Scop., 1771 (cd_nom 125410)
+- Tamarix decandra Salisb., 1796 (cd_nom 125420)
+- Tamarix germanica L., 1753 (cd_nom 125428)

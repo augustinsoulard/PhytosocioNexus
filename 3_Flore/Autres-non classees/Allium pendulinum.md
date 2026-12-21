@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium triquetrum proles pendulinum (Ten.) Rouy, 1910 (cd_nom 152690)
+- Allium triquetrum subsp. pendulinum (Ten.) Ball, 1878 (cd_nom 131218)
+- Allium triquetrum subsp. pendulinum (Ten.) K. Richt., 1890 (cd_nom 131219)
+- Allium triquetrum var. pendulinum (Ten.) Regel, 1875 (cd_nom 143289)
+- Nectaroscordum pendulinum (Ten.) Galasso & Banfi, 2011 (cd_nom 1041056)

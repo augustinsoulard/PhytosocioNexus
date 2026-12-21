@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Najas armata H.Lindb., 1932 (cd_nom 109202)
+- Najas intermedia Wolfg. ex Gorski, 1830 (cd_nom 109210)
+- Najas major subsp. intermedia (Wolfg. ex Gorski) K.Richt., 1890 (cd_nom 137964)
+- Najas marina subsp. armata (H.Lindb.) Horn, 1952 (cd_nom 137965)
+- Najas marina subsp. intermedia (Wolfg. ex Gorski) Casper, 1979 (cd_nom 137966)
+- Najas marina var. latifolia A.Braun ex K.Schum., 1894 (cd_nom 843677)
+- Najas muricata Delile, 1813 (cd_nom 109217)

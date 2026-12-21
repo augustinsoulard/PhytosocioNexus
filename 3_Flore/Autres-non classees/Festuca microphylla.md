@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca nigrescens subsp. microphylla (St.-Yves) Markgr.-Dann., 1978 (cd_nom 134561)
+- Festuca rubra subsp. microphylla St.-Yves, 1922 (cd_nom 134624)
+- Festuca rubra var. microphylla (St.-Yves) Liou, 1929 (cd_nom 146986)

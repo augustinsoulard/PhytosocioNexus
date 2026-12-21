@@ -34,3 +34,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 2
+
+## Synonymes
+- Daphne pilosa (Lange) Font Quer, 1924 (cd_nom 94443)
+- Passerina calycina var. pilosa Lange (cd_nom 620913)
+- Stellera ruizii (Loscos) Kuntze, 1891 (cd_nom 125079)
+- Thymelaea floribunda Casav., 1880 (cd_nom 126466)

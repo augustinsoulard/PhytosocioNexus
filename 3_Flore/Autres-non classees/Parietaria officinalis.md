@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Helxine dioscoridis Bubani, 1897 (cd_nom 101229)
+- Parietaria erecta Mert. & W.D.J.Koch, 1823 (cd_nom 112409)
+- Parietaria officinalis subsp. erecta (Mert. & W.D.J.Koch) Schübl. & G.Martens, 1834 (cd_nom 138604)

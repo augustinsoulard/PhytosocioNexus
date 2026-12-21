@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Echinops commutatus Jur., 1858 (cd_nom 95699)
+- Echinops globifer Janka, 1859 (cd_nom 95701)
+- Echinops paniculatus J.Jacq., 1813 (cd_nom 95707)
+- Echinops strictus Fisch. ex Sims, 1824 (cd_nom 95714)

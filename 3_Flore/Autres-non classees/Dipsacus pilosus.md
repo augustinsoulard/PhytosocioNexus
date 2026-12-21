@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Acaenops pilosus (L.) Fourr., 1868 (cd_nom 79712)
+- Cephalaria pilosa (L.) Gren., 1850 (cd_nom 89942)
+- Dipsacella setigera Opiz, 1852 (cd_nom 95143)
+- Dipsacus elongatus Salisb., 1796 (cd_nom 95146)
+- Galedragon pilosus (L.) Gray, 1821 (cd_nom 99256)
+- Virga pilosa (L.) Hill, 1763 (cd_nom 129882)

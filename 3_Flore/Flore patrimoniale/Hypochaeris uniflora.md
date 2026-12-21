@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Achyrophorus helveticus (Wulfen) Hornem., 1815 (cd_nom 79982)
+- Achyrophorus uniflorus (Vill.) F.W.Schmidt, 1795 (cd_nom 79989)
+- Hypochaeris facchiniana Ambrosi, 1857 (cd_nom 103363)
+- Hypochaeris helvetica Wulfen, 1782 (cd_nom 103366)
+- Hypochaeris maculata subsp. uniflora (Vill.) Bonnier & Layens, 1894 (cd_nom 136783)
+- Porcellites helvetica (Willd.) Cass., 1826 (cd_nom 115183)
+- Trommsdorffia uniflora (Vill.) Soják, 1972 (cd_nom 127883)

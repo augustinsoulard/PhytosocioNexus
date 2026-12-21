@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hedera algeriensis 'Gloire de Marengo' (cd_nom 1024262)
+- Hedera canariensis auct. non Willd., 1808 p.p. (cd_nom 938676)
+- Hedera colchica auct. non (K.Koch) K.Koch, 1859 (cd_nom 945626)

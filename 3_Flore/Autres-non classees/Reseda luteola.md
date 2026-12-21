@@ -35,3 +35,23 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arkopoda luteola (L.) Raf., 1837 (cd_nom 83798)
+- Luteola tinctoria Webb & Berthel., 1837 (cd_nom 106810)
+- Reseda biaui Pit., 1918 (cd_nom 117431)
+- Reseda crispata Link, 1822 (cd_nom 117438)
+- Reseda glauca Eichw., 1833 (cd_nom 117445)
+- Reseda gussonei Boiss. & Reut., 1854 (cd_nom 117448)
+- Reseda luteola f. dimerocarpa Müll.Arg. (cd_nom 620430)
+- Reseda luteola subsp. biaui (Pit.) Maire, 1932 (cd_nom 139859)
+- Reseda luteola subsp. crispata (Link) Arcang., 1882 (cd_nom 139860)
+- Reseda luteola subsp. dimerocarpa (Müll.Arg.) Abdallah & de Wit, 1978 (cd_nom 139861)
+- Reseda luteola subsp. gussonei (Boiss. & Reut.) Nyman, 1878 (cd_nom 139862)
+- Reseda luteola var. crispata (Link) Müll.Arg., 1857 (cd_nom 985146)
+- Reseda luteola var. gussonei (Boiss. & Reut.) Müll.Arg., 1857 (cd_nom 985147)
+- Reseda luteola var. luteola L., 1753 (cd_nom 139863)
+- Reseda pseudovirens Friv., 1837 (cd_nom 117474)
+- Reseda salicifolia Gray, 1821 (cd_nom 117479)
+- Reseda tinctoria Salisb., 1796 (cd_nom 117484)
+- Reseda virescens Hornem., 1815 (cd_nom 117489)

@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Pharbitis hederacea (Jacq.) Choisy, 1834 (cd_nom 708627)

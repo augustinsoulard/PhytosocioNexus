@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hedera canariensis Hibberd, 1864 (cd_nom 100780)
+- Hedera canariensis auct. non Willd., 1808 p.p. (cd_nom 614582)
+- Hedera helix subsp. hibernica (Poit.) D.C.McClint., 1987 (cd_nom 135148)
+- Hedera helix var. hibernica (Poit.) G.Kirchn., 1864 (cd_nom 147537)
+- Hedera hibernica Poit. ex Bean, 1914 (cd_nom 100788)

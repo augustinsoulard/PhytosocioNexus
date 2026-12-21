@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Smegmathamnium bellidifolium (Sm.) Rchb., 1844 (cd_nom 123985)

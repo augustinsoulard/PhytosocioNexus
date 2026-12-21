@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Crucifera caerulea (All.) E.H.L.Krause, 1902 (cd_nom 93335)
+- Turritis caerulea All., 1785 (cd_nom 128007)

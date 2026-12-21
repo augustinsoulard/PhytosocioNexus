@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche alsatica var. laserpitii-sileris (Reut. ex Jord.) Beck , 1882 (cd_nom 998952)
+- Orobanche laserophya St.-Lag., 1889 (cd_nom 111584)
+- Orobanche laserpitii Jord. ex Reut., 1847 (cd_nom 998956)
+- Orobanche laserpitii-sileris Rapin ex Reut., 1847 (cd_nom 998965)
+- Orobanche silerhaerens St.-Lag., 1883 (cd_nom 998961)

@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scorzonera purpurea L., 1753 (cd_nom 121977)
+- Scorzonera purpurea subsp. purpurea L., 1753 (cd_nom 140813)

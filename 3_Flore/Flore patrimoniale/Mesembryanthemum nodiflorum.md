@@ -39,3 +39,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Cryophytum nodiflorum (L.) L.Bolus, 1926 (cd_nom 93453)
+- Gasoul nodiflorum (L.) Rothm., 1941 (cd_nom 99658)

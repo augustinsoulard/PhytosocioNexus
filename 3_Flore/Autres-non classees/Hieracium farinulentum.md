@@ -24,3 +24,7 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Hieracium pictum subsp. farinulentum (Jord.) Zahn, 1921 (cd_nom 136109)
+- Hieracium rupestre subsp. farinulentum (Jord.) Arcang., 1882 (cd_nom 136334)

@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Carex crawfordii var. vigens Fernald, 1902 (cd_nom 772576)

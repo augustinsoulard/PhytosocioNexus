@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Aethionema dimorphocarpum Giraudias, 1893 (cd_nom 80343)
+- Aethionema marginatum (Lapeyr.) Montemurro, 1993 (cd_nom 80346)
+- Aethionema monospermum subsp. pyrenaicum (Boutigny) Nyman, 1878 (cd_nom 130866)
+- Aethionema ovalifolium (DC.) Boiss., 1867 (cd_nom 80348)
+- Aethionema pyrenaicum Boutigny, 1858 (cd_nom 80349)
+- Aethionema saxatile subsp. monospermum (R.Br.) P.Fourn., 1936 (cd_nom 130867)
+- Aethionema saxatile subsp. ovalifolium (DC.) Nyman, 1878 (cd_nom 130868)
+- Aethionema saxatile var. bracteatum Giraud, 1890 (cd_nom 142652)
+- Aethionema saxatile var. monospermum (W.T.Aiton) Thell., 1914 (cd_nom 142653)
+- Aethionema saxatile var. ovalifolium DC., 1821 (cd_nom 142654)
+- Aethionema varians Giraudias, 1890 (cd_nom 80352)
+- Lepia marginatum (Lapeyr.) Desv., 1815 (cd_nom 105574)
+- Lepidium marginatum Lapeyr., 1813 (cd_nom 105647)

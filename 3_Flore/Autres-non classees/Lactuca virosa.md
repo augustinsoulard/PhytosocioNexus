@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium arvense Scop., 1772 (cd_nom 101653)
+- Lactuca agrestis Bubani, 1899 (cd_nom 104733)
+- Lactuca ambigua Schrad., 1834 (cd_nom 104736)
+- Lactuca flavida Jord., 1848 (cd_nom 104754)
+- Lactuca integrata A.Nelson, 1909 (cd_nom 104756)
+- Lactuca lactucarii Lamotte, 1881 (cd_nom 104758)
+- Lactuca livida Boiss. & Reut., 1845 (cd_nom 984010)
+- Lactuca scariola proles virosa (L.) Rouy, 1905 (cd_nom 153409)
+- Lactuca scariola subsp. virosa (L.) Bonnier & Layens, 1894 (cd_nom 137060)
+- Lactuca scariola var. flavida (Jord.) Gren. & Godr., 1850 (cd_nom 148030)
+- Lactuca scariola var. lactucarii (Lamotte) Rouy, 1905 (cd_nom 148031)
+- Lactuca virosa var. flavida (Jord.) Cariot & St.-Lag., 1889 (cd_nom 148034)
+- Wiestia virosa (L.) Sch.Bip., 1841 (cd_nom 130088)

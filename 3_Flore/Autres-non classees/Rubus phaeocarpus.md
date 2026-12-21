@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus babingtonii W.M. Rogers, 1900 (cd_nom 1039389)

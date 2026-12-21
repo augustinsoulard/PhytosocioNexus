@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Alyssum alpestre subsp. robertianum (Bernard, Godr. & Gren.) Arcang., 1882 (cd_nom 131265)

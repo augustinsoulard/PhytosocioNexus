@@ -34,3 +34,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Adventina ciliata Raf., 1836 (cd_nom 631320)
+- Galinsoga aristulata E.P.Bicknell, 1916 (cd_nom 99354)
+- Galinsoga caracasana (DC.) Sch.Bip., 1865 (cd_nom 633714)
+- Galinsoga ciliata (Raf.) S.F.Blake, 1922 (cd_nom 99355)
+- Galinsoga hispida Benth., 1845 (cd_nom 99356)
+- Galinsoga parviflora var. hispida DC., 1836 (cd_nom 147236)
+- Galinsoga quadriradiata subsp. hispida (DC.) Thell., 1915 (cd_nom 134848)
+- Galinsoga urticifolia (Kunth) Benth., 1844 (cd_nom 99361)
+- Vargasia caracasana DC., 1836 (cd_nom 637236)

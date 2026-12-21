@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Aira cespitosa subsp. rhenana (Gremli) Nyman, 1890 (cd_nom 131023)
+- Deschampsia cespitosa var. rhenana (Gremli) P.Fourn., 1934 (cd_nom 146093)
+- Deschampsia littoralis var. rhenana (Gremli) Hack., 1899 (cd_nom 146100)
+- Deschampsia rhenana Gremli, 1874 (cd_nom 94637)

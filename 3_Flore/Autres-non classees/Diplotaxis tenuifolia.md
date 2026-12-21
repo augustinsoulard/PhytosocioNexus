@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Brassica erucastrum Crantz (cd_nom 86361)
+- Brassica muralis Huds., 1778 (cd_nom 86396)
+- Brassica tenuifolia (L.) Baill., 1872 (cd_nom 86447)
+- Crucifera tenuifolia (L.) E.H.L.Krause, 1902 (cd_nom 93425)
+- Eruca muralis (Huds.) G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 97029)
+- Eruca perennis Mill., 1768 (cd_nom 97031)
+- Eruca tenuifolia (L.) Moench, 1794 (cd_nom 97040)
+- Pastorea abulensis (Pau) Rothm., 1940 (cd_nom 112557)
+- Sinapis tenuifolia (L.) W.T.Aiton, 1812 (cd_nom 123761)
+- Sisymbrium acre Lam., 1779 (cd_nom 123796)
+- Sisymbrium tenuifolium L., 1755 (cd_nom 123908)
+- Thlaspi abulense Pau, 1912 (cd_nom 160154)

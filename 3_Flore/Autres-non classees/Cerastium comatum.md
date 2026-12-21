@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cerastium illyricum auct. non Ard., 1764, sensu H.J.Coste, 1901 (cd_nom 90033)
+- Cerastium illyricum subsp. comatum (Desv.) P.D.Sell & Whitehead, 1964 (cd_nom 133116)
+- Cerastium illyricum subsp. pilosum sensu Rouy & Foucaud, 1896 (cd_nom 133117)

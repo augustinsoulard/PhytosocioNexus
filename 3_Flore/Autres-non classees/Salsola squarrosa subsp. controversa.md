@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Kali australe auct. non (R.Br.) Akhani & Roalson, 2007 (cd_nom 717780)
+- Salsola controversa Tod. ex Lojac., 1904 (cd_nom 966399)
+- Salsola kali proles gmelinii Rouy, 1910 (cd_nom 153948)
+- Salsola kali subsp. gmelinii (Rouy) R.C.V.Douin, 1927 (cd_nom 140494)
+- Salsola kali var. tenuifolia G. Mey., 1836 (cd_nom 1021923)

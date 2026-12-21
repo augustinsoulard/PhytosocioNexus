@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Angelica scabra (Lapeyr.) Petit, 1829 (cd_nom 82737)
+- Petitia scabra (Lapeyr.) J.Gay, 1832 (cd_nom 112802)
+- Selinum scabrum Lapeyr., 1813 (cd_nom 122395)
+- Xatardia pyrenaea Bubani, 1899 (cd_nom 130508)
+- Xatardia scabra (Lapeyr.) Meisn., 1838 (cd_nom 130509)
+- Xatartia pyrenaea Bubani, 1899 (cd_nom 1002898)

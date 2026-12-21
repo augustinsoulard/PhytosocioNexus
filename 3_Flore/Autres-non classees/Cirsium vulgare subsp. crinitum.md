@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cirsium crinitum Boiss. ex DC., 1838 (cd_nom 91316)
+- Cirsium lanceolatum subsp. crinitum (Boiss. ex DC.) Bonnier & Layens, 1894 (cd_nom 133327)
+- Cirsium lanceolatum var. catalonicum Willk. & Costa ex Lange, 1865 (cd_nom 145567)
+- Cirsium lanceolatum var. stenocephalum Rouy, 1904 (cd_nom 145577)
+- Cirsium vulgare subsp. crinitum Litard., 1948 (cd_nom 133342)

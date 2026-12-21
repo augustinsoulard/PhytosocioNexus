@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Onobrychis montana var. pyrenaica Sennen, 1912 (cd_nom 148954)

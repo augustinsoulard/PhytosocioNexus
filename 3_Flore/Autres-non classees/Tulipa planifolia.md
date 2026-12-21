@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tulipa planifolia var. sarracenica (Perrier) P.Fourn., 1935 (cd_nom 152283)
+- Tulipa praecox var. planifolia (Jord.) R.C.V.Douin, 1929 (cd_nom 152287)
+- Tulipa sarracenica Perrier, 1905 (cd_nom 127959)

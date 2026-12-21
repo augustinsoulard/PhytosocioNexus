@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pedicularis incarnata auct. non L., 1753 (cd_nom 112581)
+- Pedicularis incarnata auct. non L., 1753, sensu Jacq., 1774 (cd_nom 620112)
+- Pedicularis incarnata proles helvetica (Steininger) Rouy, 1909 (cd_nom 1002778)
+- Pedicularis incarnata var. helvetica Steininger, 1888 (cd_nom 965259)
+- Pedicularis rostratospicata auct. non Crantz, 1769, sensu P.Fourn., 1937 (cd_nom 112599)
+- Pedicularis rostratospicata All., 1774 (cd_nom 112600)
+- Pedicularis rostratospicata subsp. helvetica (Steininger) O.Schwarz, 1949 (cd_nom 155066)
+- Pedicularis rostratospicata subsp. rostratospicata Crantz, 1769 (cd_nom 161342)

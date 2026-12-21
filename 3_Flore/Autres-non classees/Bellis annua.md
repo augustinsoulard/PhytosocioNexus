@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Bellis annua subsp. annua L., 1753 (cd_nom 132102)
+- Bellis dentata DC., 1836 (cd_nom 85733)
+- Bellis repens Lam., 1779 (cd_nom 85742)
+- Bellium dentatum Viv., 1808 (cd_nom 85749)

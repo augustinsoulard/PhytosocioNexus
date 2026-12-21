@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aquilegia atroviolacea (Avé-Lall.) Beck, 1890 (cd_nom 83244)
+- Aquilegia vulgaris [rang non précisé] atrata (W.D.J.Koch) Gaudin, 1836 (cd_nom 1055422)
+- Aquilegia vulgaris subsp. atrata (W.D.J.Koch) Nyman, 1878 (cd_nom 131520)
+- Aquilegia vulgaris subsp. atrata (W.D.J. Koch) Bonnier, 1912 (cd_nom 1055423)
+- Aquilegia vulgaris subsp. atroviolacea (Avé-Lall.) Rapaics, 1909 (cd_nom 131521)
+- Aquilegia vulgaris var. atroviolacea Avé-Lall., 1829 (cd_nom 143692)

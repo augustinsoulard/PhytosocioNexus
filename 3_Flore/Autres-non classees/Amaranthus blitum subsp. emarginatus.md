@@ -35,3 +35,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus ascendens subsp. polygonoides (Moq.) Priszter, 1953 (cd_nom 884182)
+- Amaranthus ascendens var. polygonoides (Moq.) P. Fourn., 1936 (cd_nom 143437)
+- Amaranthus ascendens var. polygonoides (Moq.) Thell., 1912 (cd_nom 884179)
+- Amaranthus blitum auct. non L., 1753, sensu H.J.Coste, 1906 (cd_nom 81965)
+- Amaranthus blitum subsp. polygonoides (Moq.) Carretero, 1985 (cd_nom 131287)
+- Amaranthus emarginatus Salzm. ex Uline & W.L.Bray, 1894 (cd_nom 81982)
+- Amaranthus emarginatus Salzm. ex Moq., 1849 (cd_nom 721776)
+- Amaranthus lividus proles polygonoides (Moq.) Thell., 1914 (cd_nom 159532)
+- Amaranthus lividus subsp. polygonoides (Moq.) Probst, 1949 (cd_nom 446775)
+- Amaranthus polygonoides Zoll., 1845 (cd_nom 884181)
+- Amaranthus polygonoides Zoll. ex Moq., 1849 (cd_nom 929816)
+- Euxolus polygonoides (Moq.) Nakai, 1921 (cd_nom 452461)
+- Euxolus viridis var. polygonoides Moq., 1849 (cd_nom 710845)

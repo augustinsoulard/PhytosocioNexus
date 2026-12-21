@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium chloropsis subsp. subpamphili Zahn, 1916 (cd_nom 135532)
+- Hieracium subpamphili Zahn, 1916 (cd_nom 102599)

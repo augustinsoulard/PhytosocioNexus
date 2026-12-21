@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Asparagus sylvaticus Waldst. & Kit., 1812 (cd_nom 84285)

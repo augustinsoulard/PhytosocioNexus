@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cynara cardunculus subsp. scolymus (L.) Hegi, 1928 (cd_nom 133592)
+- Cynara communis Lam., 1779 (cd_nom 93785)
+- Cynara esculenta Salisb., 1796 (cd_nom 93788)
+- Cynara hortensis Mill., 1768 (cd_nom 93790)
+- Cynara scolymus var. redonensis N.H.F.Desp., 1838 (cd_nom 145818)

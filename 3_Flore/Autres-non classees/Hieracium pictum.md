@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Q
 * **Liste rouge nationale** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium pictum subsp. pictum Schleich. ex Pers., 1807 (cd_nom 162578)
+- Hieracium rupestre subsp. pictum (Schleich. ex Pers.) Bonnier, 1924 (cd_nom 136335)

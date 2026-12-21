@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Salicornia disarticulata Moss, 1911 (cd_nom 119878)
+- Salicornia pusilla auct. non (Hook.f.) J.Woods ex E.S.Marshall, 1908 (cd_nom 789203)

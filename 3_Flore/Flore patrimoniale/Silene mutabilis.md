@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Silene mirabilis Rouy & Foucaud, 1896 (cd_nom 620717)
+- Silene neglecta Ten., 1826 (cd_nom 123559)
+- Silene nocturna subsp. neglecta (Ten.) Arcang., 1882 (cd_nom 141177)
+- Silene nocturna var. mutabilis (L.) Rouy & Foucaud, 1896 (cd_nom 151812)
+- Silene reflexa auct. non Moench, 1794 (cd_nom 123614)

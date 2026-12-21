@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Solanum intrusum Soria, 1959 (cd_nom 124061)
+- Solanum melanocerasum All., 1773 (cd_nom 124074)
+- Solanum nigrum var. melanocerasum (All.) Dunal (cd_nom 151894)
+- Solanum triangulare Lam., 1794 (cd_nom 124121)

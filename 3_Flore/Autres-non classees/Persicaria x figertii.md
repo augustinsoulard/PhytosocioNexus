@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polygonum x figertii Beck, 1906 (cd_nom 114905)
+- Polygonum x metschii Beck, 1906 (cd_nom 114913)

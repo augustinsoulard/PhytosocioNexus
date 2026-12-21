@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Viola cenisia subsp. lapeyrouseana Rouy & Foucaud, 1896 (cd_nom 142325)
+- Viola cenisia var. diversifolia DC., 1824 (cd_nom 152528)
+- Viola lapeyrouseana (Rouy & Foucaud) A.W.Hill, 1926 (cd_nom 129604)

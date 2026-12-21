@@ -51,3 +51,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Althaea cannabina subsp. narbonensis (Pourr. ex Cav.) Nyman, 1878 (cd_nom 131259)
+- Althaea kotschyi Boiss., 1854 (cd_nom 81846)
+- Althaea narbonensis Pourr. ex Cav., 1786 (cd_nom 81854)

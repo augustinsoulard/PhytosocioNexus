@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella laevigata proles apricorum (Jord.) Rouy & Foucaud, 1895 (cd_nom 152827)

@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Daucus carota subsp. fontanesii Thell., 1926 (cd_nom 133734)
+- Daucus carota subsp. hispidus (Ball) Heywood, 1968 (cd_nom 611927)
+- Daucus gingidium subsp. fontanesii (Thell.) Onno, 1936 (cd_nom 976116)
+- Daucus gingidium var. hispidus Ball, 1878 (cd_nom 978167)
+- Daucus gummifer subsp. hispidus (Ball) Arcang., 1894 (cd_nom 133757)
+- Daucus hispidus Desf., 1798 (cd_nom 94521)
+- Daucus matthiolii Bubani, 1899 (cd_nom 94534)
+- Daucus mauritanicus auct. non L., 1762, sensu H.J.Coste, 1901 (cd_nom 94536)
+- Daucus neglectus Lowe, 1838 (cd_nom 94540)
+- Peltactila hispida Raf., 1838 (cd_nom 112643)

@@ -39,3 +39,18 @@ Ecologie : Fossés, mares, prairies inondables ([[Isoetetalia velatae]]), à l'�
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Cardia elliptica Dulac, 1867 (cd_nom 88022)
+- Veronica anagallis-aquatica proles anagalloides (Guss.) Rouy, 1909 (cd_nom 154180)
+- Veronica anagallis-aquatica proles transiens Rouy, 1909 (cd_nom 154182)
+- Veronica anagallis-aquatica subsp. anagalloides (Guss.) Batt., 1890 (cd_nom 142130)
+- Veronica anagallis-aquatica subsp. anagalloides Bonnier & Layens, 1894 (cd_nom 142131)
+- Veronica anagallis-aquatica var. anagalloides (Guss.) Cariot & St.-Lag., 1889 (cd_nom 152385)
+- Veronica bianoris Sennen, 1930 (cd_nom 128812)
+- Veronica comosa K.Richt., 1885 (cd_nom 128837)
+- Veronica haussknechtii Boiss., 1879 (cd_nom 128878)
+- Veronica poljensis Murb., 1893 (cd_nom 128964)
+- Veronica pusilla Benth., 1846 (cd_nom 128981)
+- Veronica transiens (Rouy) Prain, 1913 (cd_nom 129028)
+- Veronica villicaulis Bornm., 1955 (cd_nom 129036)

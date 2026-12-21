@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Cardamine montana Bubani, 1901 (cd_nom 87945)
+- Cardamine pyrenaica (Loefl.) Kuntze, 1891 (cd_nom 87967)
+- Rorippa islandica subsp. islandica (Oeder ex Gunnerus) Borbás, 1900 (cd_nom 139996)
+- Rorippa nasturtioides Spach, 1838 (cd_nom 117942)
+- Rorippa palustris subsp. pusilla (Vill.) Perrier, 1917 (cd_nom 139997)
+- Rorippa palustris var. pusilla (Vill.) DC., 1821 (cd_nom 150612)
+- Rorippa pyrenaica auct. non (All.) Rchb., 1838 (cd_nom 621097)
+- Sisymbrium islandicum Oeder ex Gunnerus, 1772 (cd_nom 123843)
+- Sisymbrium pusillum Vill., 1786 (cd_nom 123876)

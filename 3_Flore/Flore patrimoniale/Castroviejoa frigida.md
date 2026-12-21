@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Gnaphalium bellidiflorum Viv., 1808 (cd_nom 100444)
+- Helichrysum frigidum (Labill.) Willd., 1803 (cd_nom 101078)
+- Helichrysum frigidum var. oxylepis Rouy, 1903 (cd_nom 621366)
+- Helichrysum frigidum var. platylepis Rouy, 1903 (cd_nom 621364)
+- Helichrysum frigidum var. typica Rouy, 1903 (cd_nom 621365)
+- Xeranthemum frigidum Labill., 1791 (cd_nom 130519)

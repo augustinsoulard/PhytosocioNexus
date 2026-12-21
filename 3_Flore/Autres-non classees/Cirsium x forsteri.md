@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium x mougeotii F.W.Schultz, 1850 (cd_nom 91542)
+- Cirsium x spurium (Delastre) P.Fourn., 1940 (cd_nom 91591)
+- Cirsium x spurium Delastre, 1842 (cd_nom 619118)
+- Cirsium x uliginosum Delastre, 1842 (cd_nom 91606)
+- Cnicus x forsteri Sm., 1825 (cd_nom 92003)

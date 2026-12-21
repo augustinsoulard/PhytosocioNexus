@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anethum pastinaca Wibel, 1799 (cd_nom 82694)
+- Heracleum angustifolium Peterm. (cd_nom 101268)
+- Heracleum polyphyllum Peterm. (cd_nom 101293)
+- Pastinaca angulosa Dulac, 1867 (cd_nom 112539)
+- Pastinaca esculenta Salisb., 1796 (cd_nom 112541)
+- Pastinaca fleishmannii Hladnik, 1840 (cd_nom 112542)
+- Pastinaca germanica Kirschl. (cd_nom 112543)
+- Pastinaca vulgaris Bubani, 1899 (cd_nom 1041961)
+- Peucedanum pastinaca Baill., 1879 (cd_nom 112876)
+- Peucedanum sativum (L.) S.Watson (cd_nom 112882)
+- Selinum pastinaca Crantz, 1767 (cd_nom 122373)

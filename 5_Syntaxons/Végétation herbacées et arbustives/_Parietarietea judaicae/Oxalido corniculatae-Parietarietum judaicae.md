@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-**Syn.** : Parietarietum murale Arènes 1928, Parietarietum murale Arènes ex Braun-Blanq. et al. 1952.
 
 **Description :** Végétation peu dense dominée par les touffes de Parietaria judaica généralement accompagnées de Cymbalaria muralis. De nombreuses espèces annuelles peuvent être présentes au bénéfice des fissures planes et autres replats.
 
@@ -21,8 +20,6 @@ sources:
 **Chorologie BdR (13)** : Communauté observée en Arles, certainement observable ailleurs dans la vallée du Rhône au sens large. Les faibles précipitations dans le département semblent toutefois limiter son expression.
 
 ## D'après Braun-Blanquet (1952) : Parietarietum murale
-
-**Syn**. : Ass. à Parietaria ramiflora subsp. judaica et Oxalis corniculata Br.-Bl. 1931 ; Parietarietum murale Arènes 1929 pro parte
 
 **Espèces indicatrices** : [[Parietaria judaica]] (V), [[Cymbalaria muralis]] (II), [[Centranthus ruber]] (I), [[Erigeron karwinskyanum]] (I).
 
@@ -35,3 +32,8 @@ sources:
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Oxalido%20corniculatae-Parietarietum%20judaicae.png)
+
+## Synonymes
+- Parietarietum murale Arènes 1928, Parietarietum murale Arènes ex Braun-Blanq. et al. 1952
+- Ass. à Parietaria ramiflora subsp. judaica et Oxalis corniculata Br.-Bl. 1931 (d'après Braun-Blanquet (1952) : Parietarietum murale)
+- Parietarietum murale Arènes 1929 pro parte (d'après Braun-Blanquet (1952) : Parietarietum murale)

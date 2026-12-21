@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Daucus gingidium subsp. commutatus (Paol.) O.Bolòs & Vigo, 1974 (cd_nom 133751)
+- Daucus gingidium subsp. mauritanicus Onno, 1936 (cd_nom 133756)
+- Daucus gingidium var. commutatus Paol. (cd_nom 619248)
+- Daucus siculus sensu Gren. & Godr., 1848 (cd_nom 619249)

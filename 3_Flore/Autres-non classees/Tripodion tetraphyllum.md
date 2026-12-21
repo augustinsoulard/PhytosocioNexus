@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis tetraphylla L., 1753 (cd_nom 82996)
+- Physanthyllis tetraphylla (L.) Boiss., 1840 (cd_nom 113333)
+- Vulneraria caesalpinii Bubani, 1899 (cd_nom 129981)
+- Vulneraria tetraphylla (L.) Moench, 1794 (cd_nom 129989)
+- Vulneraria vesicaria Lam., 1779 (cd_nom 129990)

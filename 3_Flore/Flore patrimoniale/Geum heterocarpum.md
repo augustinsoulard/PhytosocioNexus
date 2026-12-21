@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Geopatera umbraticola Pau, 1895 (cd_nom 99996)
+- Geum micropetalum Gasp. ex Ten., 1831 (cd_nom 100207)
+- Geum umbrosum Boiss., 1845 (cd_nom 100224)
+- Orthurus heterocarpus (Boiss.) Juz., 1941 (cd_nom 111787)
+- Sieversia micropetala (Gasp. ex Ten.) Nyman, 1855 (cd_nom 123355)

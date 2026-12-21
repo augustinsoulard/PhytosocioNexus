@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium amplexicaule subsp. petraeum (Hoppe ex Bluff & Fingerh.) Zahn, 1921 (cd_nom 135381)
+- Hieracium intybaceum Hoppe, 1815 (cd_nom 102079)
+- Hieracium petraeum Hoppe ex Bluff & Fingerh., 1825 (cd_nom 102337)

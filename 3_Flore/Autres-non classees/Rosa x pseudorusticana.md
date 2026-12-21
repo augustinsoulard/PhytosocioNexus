@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rosa stylosa subsp. rusticana (Déségl.) Tourlet, 1908 (cd_nom 140135)
+- Rosa x bibractoides Wolley-Dod, 1924 (cd_nom 118627)
+- Rosa x rusticana Déségl., 1864 (cd_nom 118798)

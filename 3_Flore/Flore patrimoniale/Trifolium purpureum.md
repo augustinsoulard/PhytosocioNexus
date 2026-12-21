@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium angustifolium subsp. purpureum (Loisel.) Gibelli & Belli, 1889 (cd_nom 141835)
+- Trifolium angustifolium subsp. purpureum Ponert, 1973 (cd_nom 141836)
+- Trifolium loiseleurii Rouy, 1899 (cd_nom 127368)

@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Conyza sordida (L.) L., 1771 (cd_nom 92398)
+- Gnaphalium conyzoideum Lam., 1779 (cd_nom 100455)
+- Gnaphalium sordidum L., 1753 (cd_nom 100505)
+- Phagnalon corsicum (Rouy) A.W.Hill, 1926 (cd_nom 112929)
+- Phagnalon sordidum DC., 1836 (cd_nom 161819)
+- Phagnalon sordidum subsp. corsicum Rouy, 1903 (cd_nom 138677)
+- Phagnalon sordidum subsp. sordidum (L.) Rchb., 1831 (cd_nom 138678)
+- Phagnalon sordidum var. corsicum (Rouy) Gamisans, 1998 (cd_nom 149319)
+- Phagnalon sordidum var. sordidum (L.) Rchb., 1831 (cd_nom 149320)
+- Phagnalon tricephalum Cass., 1826 (cd_nom 112940)

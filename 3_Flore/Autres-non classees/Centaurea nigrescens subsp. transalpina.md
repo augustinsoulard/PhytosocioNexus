@@ -37,3 +37,22 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea brevipappa Boiss. & Heldr., 1856 (cd_nom 89536)
+- Centaurea dealbescens Gand., 1873 (cd_nom 89577)
+- Centaurea dubia Suter, 1807 (cd_nom 89586)
+- Centaurea flexilis Gand., 1873 (cd_nom 89596)
+- Centaurea foliosa Gand., 1873 (cd_nom 89598)
+- Centaurea jacea subsp. dubia Briq. & Cavill. ex Burnat, 1931 (cd_nom 132905)
+- Centaurea jacea subsp. transalpina (Schleich. ex DC.) R.C.V.Douin, 1923 (cd_nom 132918)
+- Centaurea jacea var. transalpina (Schleich. ex DC.) Briq., 1902 (cd_nom 145314)
+- Centaurea lyratifolia Gand., 1873 (cd_nom 89635)
+- Centaurea nigrescens sensu Guin., 1982 (cd_nom 89656)
+- Centaurea pulmonariifolia Gand., 1873 (cd_nom 89682)
+- Centaurea sabauda Gand., 1873 (cd_nom 89693)
+- Centaurea seminutans Gand., 1873 (cd_nom 89702)
+- Centaurea subconica Gand., 1873 (cd_nom 89719)
+- Centaurea transalpina Schleich. ex DC., 1838 (cd_nom 89727)
+- Jacea nigrescens subsp. transalpina (DC.) Soják, 1972 (cd_nom 136880)
+- Jacea transalpina (DC.) Holub, 1977 (cd_nom 103979)

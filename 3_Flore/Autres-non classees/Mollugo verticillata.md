@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Mollugo berteroana Ser., 1824 (cd_nom 634921)
+- Pharnaceum berteroanum (Ser.) Spreng., 1824 (cd_nom 635620)
+- Pharnaceum lineare Bertero ex Rohrb., 1872 (cd_nom 635621)

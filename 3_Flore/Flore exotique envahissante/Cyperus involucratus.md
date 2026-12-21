@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cyperus alternifolius hort. (cd_nom 93894)
+- Cyperus alternifolius sensu Duss., 1897 (cd_nom 639263)
+- Cyperus alternifolius subsp. flabelliformis (Rottb.) Kük., 1936 (cd_nom 453928)
+- Cyperus flabelliformis Rottb., 1773 (cd_nom 93927)

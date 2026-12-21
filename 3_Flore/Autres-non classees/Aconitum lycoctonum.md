@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aconitum pyrenaicum L., 1753 (cd_nom 80057)
+- Aconitum toxicarium Salisb., 1796 (cd_nom 80063)
+- Lycoctonum sylvaticum Fourr., 1868 (cd_nom 106985)

@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Origanum floridum Salisb., 1796 (cd_nom 111267)
+- Origanum purpurescens Gilib., 1782 (cd_nom 111283)

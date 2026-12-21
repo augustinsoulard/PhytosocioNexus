@@ -41,3 +41,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asterocytisus radiatus (L.) Schur ex Fuss, 1866 (cd_nom 84766)
+- Cytisanthus radiatus (L.) O.Lang, 1843 (cd_nom 94085)
+- Cytisus radiatus (L.) W.D.J.Koch, 1837 (cd_nom 619524)
+- Enantiospartum radiatum (L.) K.Koch, 1853 (cd_nom 96071)
+- Spartium radiatum L., 1753 (cd_nom 124465)
+- Telinaria holopetala C.Presl, 1845 (cd_nom 125847)
+- Telinaria radiata (L.) C.Presl, 1845 (cd_nom 125851)

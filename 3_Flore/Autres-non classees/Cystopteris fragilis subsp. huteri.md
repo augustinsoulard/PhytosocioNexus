@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Cystopteris fragilis proles huteri (Hausm. ex Milde) Rouy, 1913 (cd_nom 153041)
+- Cystopteris fragilis subsp. huteri (Hausm. ex Milde) Prada & Salvo, 1985 (cd_nom 133624)
+- Cystopteris fragilis var. huteri Hausm. ex Milde, 1867 (cd_nom 145877)
+- Cystopteris huteri (Hausm. ex Milde) Shmakov, 2018 (cd_nom 958797)

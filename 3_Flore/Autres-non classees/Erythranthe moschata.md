@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Mimulus acutidens Reiche, 1911 (cd_nom 772278)
+- Mimulus crinitus A.L.Grant, 1924 (cd_nom 772277)
+- Mimulus moschatus Douglas ex Lindl., 1828 (cd_nom 108583)
+- Mimulus moschatus var. moschatus Douglas ex Lindl., 1828 (cd_nom 772348)

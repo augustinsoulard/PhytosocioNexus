@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Suaedo-Atriplicetum salinae (Braun-Blanq. 1931) Molin. & Tallon 1970 p.p. (sous-ass. à Crypsis aculeata) ; Suaedo splendentis-Salsoletum sodae Braun-Blanq. 1931 subass. crypsietosum aculeatae Molin. & Tallon 1970 ; Suaedo splendentis-Chenopodietum chenopodioidis (Molin. & Tallon 1970) Géhu & Géhu-Franck 1984
 
 **Description :** Végétation annuelle rase de 15-20 cm, au recouvrement généralement fort, dominée par [[Oxybasis chenopodioides]] et [[Crypsis aculeata]] associant un cortège d'espèces hygrophiles.
 
@@ -25,3 +24,8 @@ Son positionnement dans l'alliance du Heleochloion schoenoidis est un peu arbitr
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Chenopodio%20chenopodioidis-Crypsietum%20aculeatae.png)
+
+## Synonymes
+- Suaedo-Atriplicetum salinae (Braun-Blanq. 1931) Molin. & Tallon 1970 p.p. (sous-ass. à Crypsis aculeata)
+- Suaedo splendentis-Salsoletum sodae Braun-Blanq. 1931 subass. crypsietosum aculeatae Molin. & Tallon 1970
+- Suaedo splendentis-Chenopodietum chenopodioidis (Molin. & Tallon 1970) Géhu & Géhu-Franck 1984

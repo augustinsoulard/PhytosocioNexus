@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Convolvulus althaeoides subsp. althaeoides L., 1753 (cd_nom 133418)
+- Convolvulus althaeoides subsp. argyraeus (Choisy) Bonnier & Layens, 1894 (cd_nom 133419)
+- Convolvulus althaeoides var. argyreus Choisy, 1845 (cd_nom 145663)
+- Convolvulus althaeoides var. ferrugineus Choisy, 1845 (cd_nom 145664)
+- Convolvulus althaeoides var. hirsutus Choisy, 1845 (cd_nom 145665)
+- Convolvulus althaeoides var. nanus Choisy, 1845 (cd_nom 145666)
+- Convolvulus althaeoides var. sericeus Choisy, 1845 (cd_nom 145667)
+- Convolvulus argyraeus DC., 1815 (cd_nom 619156)
+- Convolvulus italicus Roem. & Schult., 1819 (cd_nom 92327)
+- Exocroa aegyptiaca Raf., 1838 (cd_nom 97906)

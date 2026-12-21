@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Arenaria aggregata subsp. tetraquetra (L.) Font Quer, 1848 (cd_nom 131581)
+- Plinthine tetraquetra (L.) Rchb., 1842 (cd_nom 114067)

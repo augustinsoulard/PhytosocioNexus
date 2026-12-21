@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Androrchis mascula (L.) D.Tyteca & E.Klein, 2008 (cd_nom 789130)
+- Orchis morio var. mascula L., 1753 (cd_nom 149042)
+- Orchis vernalis Salisb., 1796 (cd_nom 111014)

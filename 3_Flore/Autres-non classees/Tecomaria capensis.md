@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Bignonia capensis Thunb., 1800 (cd_nom 86001)
+- Tecoma capensis (Thunb.) Lindl., 1828 (cd_nom 125819)

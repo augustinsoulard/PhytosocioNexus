@@ -22,3 +22,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Bambusa viridiglaucescens Carrière, 1861 (cd_nom 789431)

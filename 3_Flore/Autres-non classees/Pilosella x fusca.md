@@ -19,3 +19,12 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium fuscum subsp. fusciforme Nägeli & Peter, 1885 (cd_nom 135694)
+- Hieracium fuscum subsp. permixtum Nägeli & Peter, 1885 (cd_nom 135695)
+- Hieracium x aeruginascens Norrl., 1889 (cd_nom 102725)
+- Hieracium x discoloratum Norrl., 1884 (cd_nom 102738)
+- Hieracium x fuscum Vill., 1812 (cd_nom 101996)
+- Hieracium x fuscum subsp. fuscum Vill., 1812 (cd_nom 162540)
+- Hieracium x nervisetosum Arv.-Touv., 1881 (cd_nom 102761)

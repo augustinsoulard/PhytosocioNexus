@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Cynanchum acutum var. monspeliacum (L.) Gren., 1850 (cd_nom 145815)
+- Cynanchum maritimum Salisb., 1796 (cd_nom 93779)
+- Cynanchum monspeliacum L., 1753 (cd_nom 93780)
+- Sarmasikia dodonaei Bubani, 1897 (cd_nom 120847)
+- Sarmasikia gesneri Bubani, 1897 (cd_nom 120848)

@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Armeria alpina subsp. pumila (Fuss) Jáv. (cd_nom 131640)
+- Armeria elongata subsp. alpina (Willd.) Arcang., 1882 (cd_nom 131646)
+- Armeria maritima subsp. alpina (Willd.) Q.J.P.Silva, 1971 (cd_nom 131654)
+- Statice alpina (Willd.) Poir., 1817 (cd_nom 124851)
+- Statice montana sensu P.Fourn., 1937 (cd_nom 124913)
+- Statice montana Mill., 1768 (cd_nom 618806)

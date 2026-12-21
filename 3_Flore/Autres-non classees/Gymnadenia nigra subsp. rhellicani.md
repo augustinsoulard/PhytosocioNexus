@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gymnadenia cenisia (G.Foelsche, W.Foelsche, M.Gerbaud & O.Gerbaud) G.Foelsche, W.Foelsche, M.Gerbaud & O.Gerbaud, 1999 (cd_nom 621768)
+- Gymnadenia nigra subsp. cenisia (G.Foelsche, W.Foelsche, M.Gerbaud & O.Gerbaud) J.-M.Tison, 2010 (cd_nom 612484)
+- Gymnadenia rhellicani (Teppner & E.Klein) Teppner & E.Klein, 1998 (cd_nom 162148)
+- Gymnadenia rhellicani subsp. rhellicani (Teppner & E.Klein) Teppner & E.Klein, 1998 (cd_nom 162150)
+- Gymnadenia rhellicani var. robusta P.Delforge, 2003 (cd_nom 719338)
+- Nigritella cenisia G.Foelsche, W.Foelsche, M.Gerbaud & O.Gerbaud, 1998 (cd_nom 621769)
+- Nigritella nigra subsp. rhellicani (Teppner & E.Klein) H.Baumann, Künkele & R.Lorenz, 2004 (cd_nom 719267)
+- Nigritella rhellicani Teppner & E.Klein, 1990 (cd_nom 109652)
+- Nigritella rhellicani subsp. rhellicani Teppner & E.Klein, 1990 (cd_nom 138086)

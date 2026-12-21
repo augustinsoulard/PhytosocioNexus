@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula andorrana Braun-Blanq., 1945 (cd_nom 87606)
+- Campanula cochleariifolia subsp. andorrana (Braun-Blanq.) O.Bolòs & Vigo, 1983 (cd_nom 132474)
+- Campanula jaubertiana subsp. andorrana (Braun-Blanq.) P.Monts., 1950 (cd_nom 132486)
+- Campanula jaubertiana subsp. jaubertiana Timb.-Lagr., 1868 (cd_nom 132487)
+- Campanula pusilla subsp. jaubertiana (Timb.-Lagr.) Bonnier & Layens, 1894 (cd_nom 132498)
+- Campanula pusilla var. jaubertiana (Timb.-Lagr.) Rouy, 1908 (cd_nom 145028)

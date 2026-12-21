@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carduus x bipontinus F.W.Schultz, 1854 (cd_nom 88232)

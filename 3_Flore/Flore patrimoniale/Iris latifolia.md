@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Iris anglica hort. ex Steud., 1821 (cd_nom 103703)
+- Iris cepifolia Stokes, 1830 (cd_nom 103715)
+- Iris pyrenaea Salzm. ex Bubani, 1902 (cd_nom 103775)
+- Iris xiphioides Ehrh., 1792 (cd_nom 103799)
+- Iris xiphium subsp. xiphioides (Ehrh.) Bonnier & Layens, 1894 (cd_nom 136865)
+- Xiphion jacquinii Schrank, 1824 (cd_nom 130547)
+- Xiphion latifolium Mill., 1768 (cd_nom 130548)

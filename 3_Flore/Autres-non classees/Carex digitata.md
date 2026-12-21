@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Carex pedata L., 1763 (cd_nom 88764)
+- Trasus digitatus (L.) Gray, 1821 (cd_nom 127094)

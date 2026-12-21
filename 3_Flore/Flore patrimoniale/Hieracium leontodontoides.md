@@ -15,3 +15,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : EN
+
+## Synonymes
+- Hieracium alpinum subsp. rhaeticum Nyman, 1879 (cd_nom 135375)

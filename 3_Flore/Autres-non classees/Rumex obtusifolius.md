@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lapathum obtusifolium (L.) Moench, 1794 (cd_nom 104961)
+- Rumex crispatulus Michx., 1803 (cd_nom 771870)
+- Rumex rugelii Meisn., 1856 (cd_nom 771871)

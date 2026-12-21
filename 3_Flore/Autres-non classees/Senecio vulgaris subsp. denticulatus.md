@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Senecio denticulatus O.F.Müll., 1780 (cd_nom 122587)
+- Senecio radiatus W.D.J.Koch (cd_nom 122699)
+- Senecio vulgaris f. litoralis Morthier (cd_nom 620676)
+- Senecio vulgaris f. radiatus P.Fourn., 1939 (cd_nom 153988)
+- Senecio vulgaris f. radiatus Hegi (cd_nom 620674)
+- Senecio vulgaris var. hybernicus Syme (cd_nom 620675)
+- Senecio vulgaris var. radiatus Willk. & Lange (cd_nom 162418)

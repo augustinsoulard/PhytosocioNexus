@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus bouchonii Thell., 1926 (cd_nom 81968)
+- Amaranthus hybridus subsp. bouchonii (Thell.) O.Bolòs & Vigo, 1974 (cd_nom 131294)
+- Amaranthus hybridus var. bouchonii (Thell.) Lambinon, 1997 (cd_nom 618733)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Potentilla x fallax Moretti ex Zimmeter, 1884 (cd_nom 115721)
+- Potentilla x procumbentoides H.Lév., 1915 (cd_nom 115744)

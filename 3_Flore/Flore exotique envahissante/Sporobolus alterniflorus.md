@@ -32,7 +32,7 @@ sources:
 **Régions administratives** : PACA : Prévention ; Occitanie :  ; Corse : 
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Prévention ; Massif Central :  ; Alpine : Absente
 
-**Milieux** : ****
+**Milieux** : 
 
 **Type de reproduction / propagation** : La multiplication végétative de *Spartina alterniflora* est assurée par ses rhizomes. La spartine à feuilles alternes peut aussi se reproduire par graines et au moyen de fragments de tige capables de s'enraciner. Les graines n'ont pas une très longue durée de vie et ne sont viables que pendant un an. La germination optimale a lieu dans l'obscurité.
 **Type(s) biologique** : Géophyte à rhizome
@@ -40,13 +40,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Cette graminée à souche rhizomateuse colonise les milieux au détriment de nombreuses espèces végétales indigènes des milieux lagunaires et prés salés. Sa propagation en vase molle peut atteindre jusqu’à 1 m par an. Un unique plant de spartine peut ainsi créer en quelques décennies une vaste prairie monospécifique de plusieurs hectares (GT IBMA, 2016).
+**Impacts écologiques** : **D'après la bibliographie:** Cette graminée à souche rhizomateuse colonise les milieux au détriment de nombreuses espèces végétales indigènes des milieux lagunaires et prés salés. Sa propagation en vase molle peut atteindre jusqu’à 1 m par an. Un unique plant de spartine peut ainsi créer en quelques décennies une vaste prairie monospécifique de plusieurs hectares (GT IBMA, 2016).
 
 La biomasse produite par *Spartina alterniflora* augmente la quantité de sédiments dans les marais et les estuaires, ce qui contribue à leurs envasements. Cela entraîne des altérations importantes des habitats de grande valeur écologique, qui abritent des populations d'invertébrés et aquatiques et limicoles.
 
 *Spartina alterniflora* est connu pour s'hybrider avec l'espèce indigène *Spartina maritima* sur la côte cantabrique espagnole et française, et dans le sud de l'Angleterre. Cependant, cette dernière n'est pas présente sur le littoral méditerranéen continental français.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les grandes colonies de spartine engendrent une accélération du comblement et de l’envasement des fonds de rias et des petits chenaux ainsi qu'un recouvrement des vasières. Elle crée une gêne importante pour les activités conchylicoles, mytilicoles ou de pêche à pied professionnelle ou récréative. Le comblement des ports et chenaux par les peuplements monospécifiques de spartine génère également des nuisances pour les activités de plaisance (Sarat, 2018).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les grandes colonies de spartine engendrent une accélération du comblement et de l’envasement des fonds de rias et des petits chenaux ainsi qu'un recouvrement des vasières. Elle crée une gêne importante pour les activités conchylicoles, mytilicoles ou de pêche à pied professionnelle ou récréative. Le comblement des ports et chenaux par les peuplements monospécifiques de spartine génère également des nuisances pour les activités de plaisance (Sarat, 2018).
 
 **Gestion** :
 - **Prévention** : La **prévention** et la détection précoce des nouvelles populations sont les stratégies les plus efficaces afin d'éviter que la spartine à feuilles alternes ne s'installe en milieux naturels et semi-naturels. Éviter de planter cette espèce (et ne pas la rejeter dans la nature).
@@ -83,9 +83,9 @@ Plus d'informations : http://www.especes-exotiques-envahissantes.fr/wp-content/u
 - **Toupet J., 2010**. Quelles solutions de gestion pour l’espèce invasive, *Spartina alterniflora*, en Rade de Brest ? Etat des connaissances, synthèse bibliographique et perspectives de travail, Rapport de stage de Master 1, Institut Universitaire Européen de la Mer. 84 p.
 - **Val'hor, 2020**. *Spartina alterniflora *[en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Spartina alterniflora [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Spartina alterniflora* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=1015861)
 
@@ -107,3 +107,20 @@ Plus d'informations : http://www.especes-exotiques-envahissantes.fr/wp-content/u
 * **Salinité** : 9
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Dactylis fasciculata Lam., 1791 (cd_nom 895194)
+- Dactylis maritima Walter, 1788 (cd_nom 94217)
+- Spartina alterniflora Loisel., 1807 (cd_nom 124424)
+- Spartina brasiliensis Raddi, 1823 (cd_nom 124426)
+- Spartina fasciculata (Lam.) P.Beauv., 1812 (cd_nom 895195)
+- Spartina glabra Muhl. ex Elliott, 1816 (cd_nom 124428)
+- Spartina glabra var. alterniflora (Loisel.) Merr., 1902 (cd_nom 151963)
+- Spartina laevigata Bosc ex Spreng., Schrad. & Link, 1820 (cd_nom 124430)
+- Spartina maritima subsp. alterniflora (Loisel.) St.-Yves, 1932 (cd_nom 141342)
+- Spartina maritima subsp. glabra (Muhl. ex Elliott) St.-Yves, 1932 (cd_nom 141343)
+- Spartina maritima var. brasiliensis (Raddi) St.-Yves, 1932 (cd_nom 151964)
+- Spartina merrillii A.Chev., 1933 (cd_nom 124432)
+- Spartina stricta var. alterniflora (Loisel.) A.Gray, 1856 (cd_nom 151965)
+- Spartina stricta var. maritima Scribn., 1894 (cd_nom 151966)
+- Trachynotia alterniflora (Loisel.) DC., 1815 (cd_nom 126938)

@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Dortmanna urens (L.) Kuntze, 1891 (cd_nom 95255)
+- Lobelia farsetia Vand., 1771 (cd_nom 106430)
+- Lobelia verbenifolia Salisb., 1796 (cd_nom 106436)
+- Mecoschistum urens (L.) Dulac, 1867 (cd_nom 107520)
+- Rapuntium serrulatum C.Presl, 1836 (cd_nom 117412)
+- Rapuntium urens (L.) Mill., 1768 (cd_nom 117413)

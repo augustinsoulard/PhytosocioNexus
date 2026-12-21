@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pyrus amygdaliformis var. eriopleura (Rchb.) Nyman, 1879 (cd_nom 150362)
+- Pyrus austriaca A.Kern., 1895 (cd_nom 116564)
+- Pyrus austriaca A.Kern., 1896 (cd_nom 116565)
+- Pyrus communis subsp. nivalis (Jacq.) Gams, 1922 (cd_nom 139543)
+- Pyrus eriopleura Rchb., 1832 (cd_nom 116585)

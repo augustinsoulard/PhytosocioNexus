@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Daphne alpestrivaga Gand., 1875 (cd_nom 94410)
+- Daphne brigantiaca Gand., 1875 (cd_nom 94416)
+- Daphne broteriana (Cout.) Samp., 1914 (cd_nom 94417)
+- Daphne chamaebuxus Gand., 1875 (cd_nom 94422)
+- Daphne cneorum proles verlotii (Gren.) Rouy, 1910 (cd_nom 153052)
+- Daphne cneorum subsp. verlotii Bonnier & Layens, 1894 (cd_nom 133724)
+- Daphne cneorum subsp. verlotii (Gren.) Nyman, 1881 (cd_nom 133725)
+- Daphne cneorum var. humifusa Tuzson (cd_nom 146025)
+- Daphne cneorum var. verlotii (Gren.) Meisn., 1856 (cd_nom 146026)
+- Daphne julia Koso-Pol., 1921 (cd_nom 94430)
+- Daphne odorata Lam., 1779 (cd_nom 94436)
+- Daphne orogenes Gand., 1875 (cd_nom 94438)
+- Daphne prostrata Salisb., 1796 (cd_nom 94444)
+- Daphne rhodanica Gand., 1875 (cd_nom 94447)
+- Daphne verlotii Gren. & Godr., 1856 (cd_nom 94454)
+- Thymelaea cneorum (L.) Scop., 1771 (cd_nom 126464)
+- Thymelaea odorata Bubani, 1897 (cd_nom 126473)

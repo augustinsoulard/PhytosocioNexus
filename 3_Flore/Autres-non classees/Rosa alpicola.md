@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Rosa villosa subsp. alpicola (Rouy) Rouy & E.G.Camus, 1900 (cd_nom 140147)

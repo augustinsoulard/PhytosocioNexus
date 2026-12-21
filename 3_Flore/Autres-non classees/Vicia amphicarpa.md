@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Vicia amphicarpa Dorthes, 1789 (cd_nom 129104)
+- Vicia amphicarpa Dorthes ex Willd., 1802 (cd_nom 129105)
+- Vicia communis proles amphicarpa (Dorthes ex Willd.) Rouy, 1899 (cd_nom 154192)
+- Vicia communis var. pseudoangustifolia Rouy, 1899 (cd_nom 152432)
+- Vicia communis var. pseudosativa Rouy, 1899 (cd_nom 152433)
+- Vicia sativa subsp. amphicarpa (Boiss.) Batt., 1889 (cd_nom 142224)
+- Vicia sativa var. amphicarpa Boiss., 1840 (cd_nom 152467)
+- Vicia subterranea Gérard ex Dorthes, 1789 (cd_nom 129318)

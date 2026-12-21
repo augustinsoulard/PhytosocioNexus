@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Dasiphora valderia (L.) Raf., 1840 (cd_nom 94467)
+- Fragaria valderia (L.) Crantz, 1766 (cd_nom 98864)
+- Potentilla lanata Lam., 1779 (cd_nom 115537)
+- Trichothalamus valderia (L.) Spreng., 1818 (cd_nom 127202)

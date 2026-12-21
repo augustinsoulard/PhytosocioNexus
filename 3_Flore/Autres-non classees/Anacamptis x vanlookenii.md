@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Anacamptorchis vanlookenii Chr.Bernard & G.Fabre, 1987 (cd_nom 130173)

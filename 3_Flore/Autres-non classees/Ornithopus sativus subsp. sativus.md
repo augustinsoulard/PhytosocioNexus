@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ornithopodium roseum (Dufour) Bubani, 1899 (cd_nom 111401)
+- Ornithopus perpusillus subsp. roseus (Dufour) Rouy, 1899 (cd_nom 138453)
+- Ornithopus roseus Dufour, 1825 (cd_nom 111423)
+- Ornithopus sativus subsp. roseus (Dufour) Dostál, 1948 (cd_nom 138454)
+- Ornithopus sativus var. isthmocarpus sensu P.Fourn., 1936 (cd_nom 149091)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Scirpo - Juncetum subulati Géhu et al. 1992. 
 
 Physionomie : Végétation herbacée vivace plutôt haute, dense et relativement homogène, largement dominée par [[Juncus subulatus]]. 
 
@@ -26,3 +25,6 @@ Note Catalogue BdR (13) : Cette végétation nous semble, comme le montre le tab
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Bolboschoeno%20maritimi-Juncetum%20subulati.png)
+
+## Synonymes
+- Scirpo - Juncetum subulati Géhu et al. 1992

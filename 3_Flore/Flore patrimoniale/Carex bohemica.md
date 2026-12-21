@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Carex cyperoides Murray, 1774 (cd_nom 88458)
+- Carex cyperoides L., 1774 (cd_nom 614153)
+- Caricina cyperoidea St.-Lag., 1889 (cd_nom 89126)
+- Schelhammeria capitata Moench, 1802 (cd_nom 121498)
+- Vignea bohemica (Schreb.) Soják, 1980 (cd_nom 129366)

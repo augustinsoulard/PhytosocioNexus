@@ -37,3 +37,19 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Xanthium brasilicum Vell., 1831 (cd_nom 130478)
+- Xanthium chinense auct. non Mill., 1768 (cd_nom 637933)
+- Xanthium echinatum Murray, 1784 (cd_nom 621596)
+- Xanthium fuscescens Jord. & Fourr., 1866 (cd_nom 130479)
+- Xanthium indicum J.Koenig ex Roxb., 1832 (cd_nom 709501)
+- Xanthium inerme Gray, 1821 (cd_nom 130480)
+- Xanthium italicum sensu H.J.Coste, 1903 (cd_nom 130482)
+- Xanthium orientale sensu Duss, 1897 (cd_nom 637361)
+- Xanthium revelierei Jord. & Fourr., 1866 (cd_nom 130487)
+- Xanthium strumarium subsp. strumarium L., 1753 (cd_nom 142498)
+- Xanthium strumarium var. albertii Rouy, 1910 (cd_nom 152634)
+- Xanthium strumarium var. fuscescens (Jord. & Fourr.) Rouy, 1910 (cd_nom 152635)
+- Xanthium strumarium var. revelierei (Jord. & Fourr.) Rouy, 1910 (cd_nom 152636)
+- Xanthium vulgare Lam., 1779 (cd_nom 130493)

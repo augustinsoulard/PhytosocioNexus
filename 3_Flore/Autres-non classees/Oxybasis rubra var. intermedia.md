@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Chenopodium intermedium Mert. & W.D.J.Koch, 1823 (cd_nom 90746)
+- Chenopodium rubrum auct. non L., 1753 (cd_nom 789197)
+- Chenopodium rubrum var. intermedium (Mert. & W.D.J.Koch) Jauzein, 1993 (cd_nom 145494)

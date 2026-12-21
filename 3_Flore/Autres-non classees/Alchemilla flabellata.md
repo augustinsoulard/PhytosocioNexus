@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Alchemilla colorata var. flabellata (Buser) Malag., 1975 (cd_nom 143161)
+- Alchemilla hybrida subsp. flabellata (Buser) Gams, 1923 (cd_nom 131084)
+- Alchemilla hybrida var. flabellata (Buser) R.Keller, 1908 (cd_nom 143177)
+- Alchemilla montana var. flabellata (Buser) Asch. & Graebn. ex Vollm., 1914 (cd_nom 143181)
+- Alchemilla pubescens var. flabellata (Buser) E.G.Camus, 1900 (cd_nom 143184)
+- Alchemilla taurica (Buser) Juz., 1938 (cd_nom 81175)

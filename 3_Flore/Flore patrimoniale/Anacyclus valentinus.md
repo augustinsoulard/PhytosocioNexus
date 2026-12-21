@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Anacyclus dissimilis Pomel, 1874 (cd_nom 82306)
+- Anacyclus hirsutus Lam., 1779 (cd_nom 82308)
+- Anacyclus lanuginosus Moench, 1794 (cd_nom 82309)
+- Anacyclus prostratus Pomel, 1874 (cd_nom 82312)
+- Anacyclus radiatus subsp. valentinus (L.) Arcang., 1882 (cd_nom 131326)
+- Anacyclus valentinus subsp. dissimilis (Pomel) Thell., 1934 (cd_nom 131327)
+- Chamaemelum valentinum (L.) All., 1785 (cd_nom 90481)

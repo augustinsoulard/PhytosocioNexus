@@ -38,3 +38,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Kopsia arenaria (Borkh.) Dumort., 1822 (cd_nom 104700)
+- Kopsia borkhausenii (Besser) Caruel, 1825 (cd_nom 104701)
+- Orobanche arenaria Borkh., 1794 (cd_nom 111462)
+- Orobanche borkhausenii Besser, 1832 (cd_nom 111480)
+- Orobanche comosa Wallr., 1822 (cd_nom 111511)
+- Orobanche ionantha A.Kern., 1874 (cd_nom 111576)
+- Orobanche laevis L., 1753 (cd_nom 111583)
+- Orobanche ramosa subsp. caesia sensu Reut. (cd_nom 620127)
+- Orobanche robusta A.Dietr., 1835 (cd_nom 111653)
+- Phelipanche atlantica Pomel, 1874 (cd_nom 113091)
+- Phelypaea arenaria (Borkh.) Walp., 1844 (cd_nom 113114)
+- Phelypaea robusta (A.Dietr.) Walp., 1845 (cd_nom 113130)

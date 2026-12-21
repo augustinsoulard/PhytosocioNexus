@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Galeobdolon amplexicaule (L.) Moench, 1794 (cd_nom 99264)
+- Lamiella amplexicaulis (L.) Fourr., 1869 (cd_nom 104850)
+- Lamiopsis amplexicaulis (L.) Opiz, 1852 (cd_nom 104851)
+- Neckeria amplexicaulis (L.) Forsyth f., 1794 (cd_nom 1036682)
+- Pollichia amplexicaulis (L.) Willd., 1787 (cd_nom 114490)

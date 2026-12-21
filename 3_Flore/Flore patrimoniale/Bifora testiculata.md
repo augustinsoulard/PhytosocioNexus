@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anidrum didymum Raf., 1840 (cd_nom 82746)
+- Anidrum testiculatum (L.) Kuntze, 1891 (cd_nom 82748)
+- Atrema testiculatum (L.) Miq., 1829 (cd_nom 85033)
+- Bifora dicocca Hoffm., 1816 (cd_nom 85995)
+- Bifora flosculosa M.Bieb., 1819 (cd_nom 85996)
+- Bifora testicularis Bubani, 1899 (cd_nom 85998)
+- Coriandrum testiculatum L., 1753 (cd_nom 92466)

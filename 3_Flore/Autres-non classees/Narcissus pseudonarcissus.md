@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Ajax pseudonarcissus (L.) Haw., 1831 (cd_nom 80971)
+- Narcissus luteus Bubani, 1902 (cd_nom 109267)
+- Narcissus pseudonarcissus subsp. sylvestris Rouy, 1912 (cd_nom 138008)
+- Narcissus sylvestris Lam., 1779 (cd_nom 109307)
+- Stephanophorum grandiflorum Dulac, 1867 (cd_nom 125109)

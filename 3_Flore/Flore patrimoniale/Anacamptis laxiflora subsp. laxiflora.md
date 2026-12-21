@@ -32,3 +32,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Orchis biloba Arv.-Touv., 1871 (cd_nom 110809)
+- Orchis laxiflora subsp. laxiflora Lam., 1779 (cd_nom 138382)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Hieracium murorum proles nemorense (Jord.) Rouy, 1905 (cd_nom 153322)
+- Hieracium murorum subsp. nemorense (Jord.) Zahn, 1921 (cd_nom 135982)

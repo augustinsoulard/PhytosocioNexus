@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus ambiguus Pall., 1802 (cd_nom 84793)
+- Astragalus radiatus Steven, 1832 (cd_nom 84892)
+- Astragalus stellatus Lam., 1779 (cd_nom 84905)
+- Stella radiata Fourr., 1868 (cd_nom 124960)
+- Tragacantha stella (Gouan) Kuntze, 1891 (cd_nom 126984)

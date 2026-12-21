@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Taxus baccata var. adpressa hort. ex Carrière, 1855 (cd_nom 1040905)
+- Taxus baccata var. baccata L., 1753 (cd_nom 613616)
+- Taxus baccata var. fastigiata (Lindl.) Loudon, 1838 (cd_nom 621461)
+- Taxus fastigiata Lindl., 1829 (cd_nom 719191)
+- Taxus lugubris Salisb., 1796 (cd_nom 125817)
+- Taxus recurvata hort. ex C.Lawson, 1851 (cd_nom 717664)
+- Taxus vulgaris Borkh., 1800 (cd_nom 125818)
+- Verataxus adpressa J. Nelson ex Carrière, 1867 (cd_nom 128519)

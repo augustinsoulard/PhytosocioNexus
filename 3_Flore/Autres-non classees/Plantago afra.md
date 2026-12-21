@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Plantago cynops L., 1753 (cd_nom 160283)
+- Plantago durandoi Pomel, 1874 (cd_nom 113851)
+- Plantago garganica Decne., 1852 (cd_nom 113860)
+- Plantago parviflora Desf., 1798 (cd_nom 113929)
+- Plantago pseudopsyllium Decne., 1852 (cd_nom 113934)
+- Plantago psyllium L., 1762 (cd_nom 113935)
+- Plantago sicula C.Presl, 1822 (cd_nom 113963)
+- Plantago squalida Salisb., 1796 (cd_nom 113968)
+- Plantago stricta Schousb., 1800 (cd_nom 113972)
+- Psyllium parviflorum Mirb., 1800 (cd_nom 116241)
+- Psyllium squalidum (Salisb.) Soják, 1972 (cd_nom 116244)

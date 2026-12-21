@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Agrostemma pyrenaica (Bergeret) G.Don, 1831 (cd_nom 80552)
+- Lychnis nummularia Lapeyr., 1813 (cd_nom 106933)
+- Lychnis pyrenaica Bergeret, 1803 (cd_nom 106941)
+- Petrocoptis pyrenaica subsp. pyrenaica (Bergeret) A.Braun ex Walp., 1842 (cd_nom 138654)
+- Petrocoptis pyrenaica var. gallica Willk., 1859 (cd_nom 149299)
+- Silene alsinoides Bubani, 1901 (cd_nom 123383)
+- Silene pyrenaica (Bergeret) Mayol & Rosselló, 2000 (cd_nom 811037)

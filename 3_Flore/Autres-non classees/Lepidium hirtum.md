@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Lepia hirta (L.) Desv., 1815 (cd_nom 105572)
+- Lepidium campestre subsp. hirtum (L.) Bonnier & Layens, 1894 (cd_nom 137217)
+- Nasturtium hirtum (L.) Kuntze, 1891 (cd_nom 109411)
+- Thlaspi hirtum L., 1753 (cd_nom 126355)

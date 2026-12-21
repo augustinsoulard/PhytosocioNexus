@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Calendula algeriensis Boiss. & Reut., 1856 (cd_nom 161038)
+- Calendula arvensis var. stellata (Cav.) Batt. & Trab., 1890 (cd_nom 161053)
+- Calendula stellata Cav. ex Tchich., 1860 (cd_nom 87435)

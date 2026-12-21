@@ -51,3 +51,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arctotis calendula L., 1753 (cd_nom 919698)
+- Arctotis calendulacea L., 1767 (cd_nom 83530)
+- Cryptostemma calendula (L.) Druce, 1914 (cd_nom 618796)
+- Cryptostemma calendulaceum (L.) R.Br., 1813 (cd_nom 93474)
+- Cryptostemma hypochondriacum R.Br., 1813 (cd_nom 93475)
+- Cryptostemma runcinatum R.Br., 1813 (cd_nom 93476)

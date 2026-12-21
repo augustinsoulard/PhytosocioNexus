@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Euphrasia alpina proles sennenii (Chabert) Rouy, 1909 (cd_nom 153154)
+- Euphrasia alpina proles vidalii Chabert, 1902 (cd_nom 97824)
+- Euphrasia alpina var. vidalii (Chabert) Rouy, 1909 (cd_nom 146592)
+- Euphrasia capciriensis Sennen, 1916 (cd_nom 97736)
+- Euphrasia cisalpina auct. non Pugsley, 1932 (cd_nom 944919)
+- Euphrasia gautieri Sennen, 1916 (cd_nom 97753)
+- Euphrasia nemorosa subsp. alpina (Lam.) H.Marcailhou & Marcailhou, 1908 (cd_nom 134430)
+- Euphrasia officinalis subsp. alpina (Lam.) Bonnier, 1926 (cd_nom 134440)
+- Euphrasia ponsii Sennen, 1916 (cd_nom 97787)
+- Euphrasia salisburgensis proles sennenii Chabert, 1902 (cd_nom 619440)
+- Euphrasia sennenii (Chabert) Sennen, 1916 (cd_nom 97807)

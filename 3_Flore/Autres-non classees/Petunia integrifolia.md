@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Nierembergia phoenicea D. Don, 1833 (cd_nom 950668)
+- Petunia violacea Lindl., 1833 (cd_nom 112831)
+- Salpiglossis integrifolia Hook., 1831 (cd_nom 950663)
+- Stimoryne integrifolia (Hook.) Wijsman, 1985 (cd_nom 950693)
+- Stimoryne purpurea Raf., 1837 (cd_nom 950666)

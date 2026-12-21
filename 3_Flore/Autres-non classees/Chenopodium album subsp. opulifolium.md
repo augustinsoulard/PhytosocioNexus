@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Anserina opulifolia (Schrad. ex W.D.J.Koch & Ziz) Friche-Joset & Montandon, 1856 (cd_nom 82791)
+- Chenopodium album subsp. opulifolium (Schrad. ex W.D.J. Koch & Ziz) Batt., 1890 (cd_nom 133226)
+- Chenopodium erosum Bastard, 1814 (cd_nom 90722)
+- Chenopodium nitidispermum Sennen, 1929 (cd_nom 90770)
+- Chenopodium opulifolium Schrad. ex W.D.J.Koch & Ziz, 1814 (cd_nom 90776)
+- Chenopodium opulifolium Schrad. ex DC., 1815 (cd_nom 90777)
+- Chenopodium opulifolium subsp. orientale Murr, 1902 (cd_nom 133237)
+- Chenopodium opulifolium subsp. ugandae Aellen, 1928 (cd_nom 133238)
+- Vulvaria opulifolia (Schrad. ex W.D.J.Koch & Ziz) Bubani, 1897 (cd_nom 130057)

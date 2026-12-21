@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cochleata intertexta (L.) Medik., 1789 (cd_nom 92066)
+- Medica intertexta (L.) Moench, 1794 (cd_nom 107537)
+- Medicago ciliaris subsp. echinus (DC.) Bonnier & Layens, 1894 (cd_nom 137600)
+- Medicago echinus DC., 1805 (cd_nom 107607)
+- Medicago polymorpha var. intertexta L., 1753 (cd_nom 148584)

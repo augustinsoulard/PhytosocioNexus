@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ononis calycina Viv., 1824 (cd_nom 620019)
+- Ononis cherleri auct. non L., 1763, sensu Desf., 1798 (cd_nom 110177)
+- Ononis inclusa Bertol., 1850 (cd_nom 110196)
+- Ononis laxiflora Viv., 1825 (cd_nom 110199)
+- Ononis mollis Savi, 1802 (cd_nom 110208)
+- Ononis reclinata subsp. calycina (Viv.) Bég., 1912 (cd_nom 138194)
+- Ononis reclinata subsp. minor (Moris) Arcang., 1882 (cd_nom 138195)
+- Ononis reclinata subsp. mollis (Savi) Bég., 1912 (cd_nom 138196)
+- Ononis reclinata subsp. monophylla Bég., 1912 (cd_nom 138197)

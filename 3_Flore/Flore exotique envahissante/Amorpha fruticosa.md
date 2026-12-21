@@ -42,12 +42,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : Son impact est fort dans les ripisylves, les forêts alluviales (vallée rhodanienne) où il concurrence les semis d'espèces arborées. Dans les milieux plus ouverts il favorise les espèces rudérales nitrophiles et réduit l’occurrence des espèces annuelles des cours d'eau et des roselières.
+**Impacts écologiques** : **Local:** En région PACA : Son impact est fort dans les ripisylves, les forêts alluviales (vallée rhodanienne) où il concurrence les semis d'espèces arborées. Dans les milieux plus ouverts il favorise les espèces rudérales nitrophiles et réduit l’occurrence des espèces annuelles des cours d'eau et des roselières.
 
-**D'après la bibliographie : ***Amorpha fruticosa* est plutôt lié aux habitats anthropisés, mais il peut coloniser des milieux naturels moins perturbés. Il concurrence et peut remplacer la strate arbustive en place. Il forme des populations denses qui altèrent la structure de la végétation et concurrence les espèces indigènes (surtout en ripisylve). Il perturbe la régénération naturelle des forêts alluviales en concurrençant les semis d'arbres indigènes. Il pourrait entrainer une modification du régime hydraulique des cours d'eau et des processus d'érosion et de sédimentation le long des berges. Il produit une molécule, la roténone, qui est un insecticide naturel pouvant expliquer l'absence d'insectes phytophages près des stations envahies.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***Amorpha fruticosa* peut gêner l'entretien des berges de cours d'eau.
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est cultivée et plantée pour ses qualités ornementales, olfactives et de "fixation de talus". Grâce à son système racinaire étendu, elle est utilisée pour fixer les dunes, les talus et les berges. Elle est également appréciée pour former des haies. C'est une plante exploitée pour son caractère mellifère. Ses fruits entrent dans la composition de produits de parfumerie et de cosmétologie.
+**D'après la bibliographie:** *Amorpha fruticosa* est plutôt lié aux habitats anthropisés, mais il peut coloniser des milieux naturels moins perturbés. Il concurrence et peut remplacer la strate arbustive en place. Il forme des populations denses qui altèrent la structure de la végétation et concurrence les espèces indigènes (surtout en ripisylve). Il perturbe la régénération naturelle des forêts alluviales en concurrençant les semis d'arbres indigènes. Il pourrait entrainer une modification du régime hydraulique des cours d'eau et des processus d'érosion et de sédimentation le long des berges. Il produit une molécule, la roténone, qui est un insecticide naturel pouvant expliquer l'absence d'insectes phytophages près des stations envahies.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *Amorpha fruticosa* peut gêner l'entretien des berges de cours d'eau.
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est cultivée et plantée pour ses qualités ornementales, olfactives et de "fixation de talus". Grâce à son système racinaire étendu, elle est utilisée pour fixer les dunes, les talus et les berges. Elle est également appréciée pour former des haies. C'est une plante exploitée pour son caractère mellifère. Ses fruits entrent dans la composition de produits de parfumerie et de cosmétologie.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce.
@@ -89,9 +89,9 @@ L’utilisation d’herbicides est interdite en milieux aquatiques et à moins d
 - **Roché C.T. & Halse R.R., 1992.** Indigobush (*Amorpha fruticosa* L.). Pacific Northwest Extension Publication PNW430. In: Evans J.R., Nugent J.J., Meisel J.K. 2003. Invasive plant species, inventory and management. Plan for the Hanford Reach National Monument. The Nature Conservancy, Washington Field Office, 158 p.
 - **Seibold S., & Fischer A., 2013.** Suppression of alien invasive species by traditional land use forms: *Amorpha fruticosa* L. in the Croatian nature park Lonjsko Polje. Sauteria, 20: 265-276
 
-**Citation recommandée** : **CBNMed, 2021**. ***Amorpha fruticosa* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : EK, LF, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Amorpha fruticosa* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, LF, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=82164)
 
@@ -113,3 +113,13 @@ L’utilisation d’herbicides est interdite en milieux aquatiques et à moins d
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amorpha croceolanata P.Watson, 1825 (cd_nom 82161)
+- Amorpha elata Hayne, 1822 (cd_nom 82162)
+- Amorpha fragrans Sweet, 1827 (cd_nom 82163)
+- Amorpha humilis Tausch, 1838 (cd_nom 82165)
+- Amorpha pendula Carrière, 1868 (cd_nom 82166)
+- Amorpha perforata Schkuhr, 1808 (cd_nom 82167)
+- Amorpha pubescens Schltdl., 1851 (cd_nom 82168)
+- Amorpha tennesseensis Schult., 1848 (cd_nom 82169)

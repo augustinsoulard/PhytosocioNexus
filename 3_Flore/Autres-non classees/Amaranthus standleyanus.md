@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus parodii Standl., 1937 (cd_nom 82011)
+- Amaranthus vulgatissimus Thell., 1919 (cd_nom 618738)

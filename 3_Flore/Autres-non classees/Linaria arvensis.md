@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Antirrhinum arvense L., 1753 (cd_nom 83017)
+- Linaria carnosa Moench, 1794 (cd_nom 106157)

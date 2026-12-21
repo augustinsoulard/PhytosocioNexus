@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Orobanche artemisii-campestris subsp. santolinae (Loscos & Pardo) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 154969)
+- Orobanche loricata subsp. santolinae (Loscos & Pardo) O.Bolòs & Vigo, 1983 (cd_nom 138464)
+- Orobanche major subsp. santolinae (Loscos & Pardo) R.C.V.Douin, 1926 (cd_nom 138466)

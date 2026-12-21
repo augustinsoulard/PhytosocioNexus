@@ -50,3 +50,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Veronica caroliniana Walter, 1788 (cd_nom 128828)
+- Veronica chillensis Kunth, 1818 (cd_nom 128833)
+- Veronica marilandica Murray, 1782 (cd_nom 128914)
+- Veronica pallescens Gaterau, 1789 (cd_nom 128945)
+- Veronica romana L., 1753 (cd_nom 128989)
+- Veronica xalapensis Kunth, 1818 (cd_nom 129060)

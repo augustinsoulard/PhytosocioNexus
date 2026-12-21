@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Blackstonia intermedia (Ten.) Pau, 1926 (cd_nom 86086)
+- Chlora intermedia Ten., 1831 (cd_nom 90904)
+- Chlora perfoliata subsp. intermedia (Ten.) Guadagno, 1917 (cd_nom 133252)
+- Chlora perfoliata subsp. intermedia (Ten.) Nyman, 1881 (cd_nom 133253)
+- Chlora sicula Tineo, 1844 (cd_nom 90908)

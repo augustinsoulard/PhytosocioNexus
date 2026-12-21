@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Brunella vulgaris (L.) Moench, 1794 (cd_nom 708976)
+- Prunella australis Sweet, 1830 (cd_nom 115991)

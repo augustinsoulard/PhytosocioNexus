@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Alopecurus anthoxantoides Boiss., 1854 (cd_nom 618722)

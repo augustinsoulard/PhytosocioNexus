@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Daphne hirsuta (L.) Samp., 1947 (cd_nom 94428)
+- Passerina hirsuta L., 1753 (cd_nom 112522)
+- Passerina hirsuta proles polygalifolia (Lapeyr.) Rouy, 1910 (cd_nom 153604)
+- Passerina metuan Forssk., 1775 (cd_nom 112524)
+- Passerina polygalifolia Lapeyr., 1813 (cd_nom 112526)
+- Passerina telonensis Gand., 1875 (cd_nom 112530)
+- Piptochlamys hirsuta (L.) C.A.Mey., 1843 (cd_nom 113733)
+- Sanamunda tomentosa Zumagl., 1849 (cd_nom 120734)
+- Tartonia ovatifolia Raf., 1840 (cd_nom 125799)
+- Thymelaea hirsuta var. hirsuta (L.) Endl., 1847 (cd_nom 152128)
+- Thymelaea hirsuta var. polygalifolia (Lapeyr.) Endl., 1848 (cd_nom 152129)

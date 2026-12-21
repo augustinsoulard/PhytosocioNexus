@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cakile perfoliata (L.) L'Hér. ex DC., 1821 (cd_nom 971525)
+- Crucifera myagrum (L.) E.H.L.Krause, 1902 (cd_nom 93386)
+- Myagrum amplexicaule Moench, 1794 (cd_nom 108923)
+- Myagrum littorale Scop., 1772 (cd_nom 108943)
+- Rapistrum perfoliatum (L.) Bergeret, 1786 (cd_nom 117391)

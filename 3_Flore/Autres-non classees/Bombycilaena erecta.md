@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Filago leontopodioides E.H.L.Krause, 1905 (cd_nom 98685)
+- Filago multicaulis Lam., 1779 (cd_nom 98693)
+- Gnaphalodes erecta (L.) Moench, 1794 (cd_nom 100526)
+- Micropus erectus L., 1753 (cd_nom 108515)
+- Micropus multicaulis Dubois, 1833 (cd_nom 108516)

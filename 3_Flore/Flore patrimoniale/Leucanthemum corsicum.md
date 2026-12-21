@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Chrysanthemum corsicum Sieber ex DC., 1838 (cd_nom 91014)
+- Phalacrodiscus corsicus Less., 1832 (cd_nom 112946)

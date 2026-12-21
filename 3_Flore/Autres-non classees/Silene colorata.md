@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Silene benoistii Maire, 1924 (cd_nom 123408)
+- Silene bipartita Desf., 1798 (cd_nom 123412)
+- Silene colorata subsp. bipartita (Desf.) Graebn., 1913 (cd_nom 141123)
+- Silene colorata subsp. colorata Poir., 1789 (cd_nom 141124)
+- Silene colorata subsp. decumbens (Biv.) Holmboe, 1914 (cd_nom 141125)
+- Silene colorata subsp. pubicalycina (Fenzl) Maire, 1963 (cd_nom 141126)
+- Silene colorata subsp. saxicola (Rouy) Nyman, 1889 (cd_nom 141127)
+- Silene decumbens Biv., 1806 (cd_nom 123467)
+- Silene leucophaea Sm., 1809 (cd_nom 123525)
+- Silene saxicola Rouy, 1882 (cd_nom 719152)
+- Silene sericea subsp. colorata (Poir.) F.N.Williams, 1896 (cd_nom 141191)

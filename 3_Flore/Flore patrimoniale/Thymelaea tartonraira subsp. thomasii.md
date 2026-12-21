@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Passerina thomasii Duby, 1828 (cd_nom 112532)
+- Thymelaea tartonraira var. thomasii (Duby) P.Fourn., 1936 (cd_nom 152130)
+- Thymelaea thomasii (Duby) Endl., 1848 (cd_nom 159472)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fumaria carinata Schur, 1866 (cd_nom 99063)
+- Fumaria mucronulata Schur, 1866 (cd_nom 99104)
+- Fumaria parviflora subsp. schleicheri (Soy.-Will.) Bonnier, 1912 (cd_nom 134783)
+- Fumaria supina Janka, 1877 (cd_nom 99132)
+- Fumaria vaillantii subsp. schleicheri (Soy.-Will.) Rouy & Foucaud, 1893 (cd_nom 134792)

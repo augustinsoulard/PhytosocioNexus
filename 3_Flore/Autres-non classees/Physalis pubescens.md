@@ -18,3 +18,11 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Boberella pubescens (L.) E.H.L.Krause, 1903 (cd_nom 160450)
+- Physalis foetens Griseb., 1857 (cd_nom 635722)
+- Physalis pubescens var. minutifolia Schulz, 1909 (cd_nom 635728)
+- Physalis pubescens var. typica Stehlé ex Fournet, 1978 (cd_nom 635729)
+- Physalis surinamensis Miq., 1844 (cd_nom 769831)
+- Physalis surinamensis auct. non Miq., 1844, sensu Steyerm. (cd_nom 769832)

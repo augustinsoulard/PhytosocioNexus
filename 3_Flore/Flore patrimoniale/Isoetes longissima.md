@@ -40,3 +40,23 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Calamaria adspersa (A.Braun) Kuntze, 1891 (cd_nom 87323)
+- Isoetes adspersa A.Braun, 1849 (cd_nom 103830)
+- Isoetes baetica Willk., 1861 (cd_nom 103831)
+- Isoetes longissima subsp. adspersa (A.Braun) Troìa & Greuter, 2014 (cd_nom 959506)
+- Isoetes longissima subsp. intermedia (Trab.) Troìa & Greuter, 2014 (cd_nom 959549)
+- Isoetes longissima subsp. longissima Bory, 1844 (cd_nom 959532)
+- Isoetes setacea var. delilei Bory, 1844 (cd_nom 959471)
+- Isoetes setacea var. peyrremondii Bory, 1844 (cd_nom 959504)
+- Isoetes variabilis proles adspersa (A.Braun) Rouy, 1913 (cd_nom 153383)
+- Isoetes variabilis proles velata (A.Braun) Rouy, 1913 (cd_nom 153386)
+- Isoetes variabilis subsp. adspersa (A.Braun) R.C.V.Douin, 1934 (cd_nom 136874)
+- Isoetes variabilis var. adspersa (A.Braun) P.Fourn., 1934 (cd_nom 147867)
+- Isoetes velata A.Braun, 1849 (cd_nom 103852)
+- Isoetes velata [rang non précisé] intermedia Trab., 1905 (cd_nom 959551)
+- Isoetes velata subsp. adspersa (A.Braun) Bonnier & Layens, 1894 (cd_nom 136877)
+- Isoetes velata subsp. longissima (Bory) Greuter & Burdet, 1984 (cd_nom 161207)
+- Isoetes velata subsp. velata A.Braun, 1849 (cd_nom 136879)
+- Isoetes velata var. longissima (Bory) A.Braun, 1849 (cd_nom 959502)

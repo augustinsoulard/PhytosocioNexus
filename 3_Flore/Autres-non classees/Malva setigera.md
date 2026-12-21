@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Althaea hirsuta L., 1753 (cd_nom 81844)
+- Althaea hispida Moench, 1794 (cd_nom 81845)
+- Axolopha hirsuta (L.) Alef., 1862 (cd_nom 85452)
+- Dinacrusa hirsuta (L.) G.Krebs, 1994 (cd_nom 95024)
+- Malva hirsuta (L.) F.W. Schultz, 1846 (cd_nom 107260)

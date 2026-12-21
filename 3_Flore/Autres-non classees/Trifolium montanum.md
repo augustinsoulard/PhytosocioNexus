@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lagopus montanus (L.) Bernh., 1800 (cd_nom 104822)
+- Trifolium celtibericum Pau, 1887 (cd_nom 127264)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Myosotis scouleri Hook. & Arn., 1839 (cd_nom 985907)

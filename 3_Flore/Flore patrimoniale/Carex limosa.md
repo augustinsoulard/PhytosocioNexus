@@ -42,3 +42,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex elegans Willd., 1787 (cd_nom 88492)
+- Carex fuscocuprea (Kük.) V.I.Krecz., 1935 (cd_nom 88531)
+- Carex glaucocarpa St.-Lag., 1889 (cd_nom 88539)
+- Carex laxa Dewey, 1834 (cd_nom 88616)
+- Carex limosa var. planifolia Kohts, 1870 (cd_nom 145201)
+- Facolos limosa (L.) Raf., 1840 (cd_nom 97928)
+- Trasus limosus (L.) Gray, 1821 (cd_nom 127102)

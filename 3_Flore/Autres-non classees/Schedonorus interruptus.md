@@ -38,3 +38,23 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Drymonaetes fenas (Lag.) Gand., 1891 (cd_nom 95489)
+- Drymonaetes incerta Gand., 1891 (cd_nom 95498)
+- Drymonaetes malacitana Gand., 1891 (cd_nom 95508)
+- Drymonaetes salsa Gand., 1891 (cd_nom 95527)
+- Drymonaetes tincta Gand., 1891 (cd_nom 95533)
+- Festuca arundinacea subsp. conferta (Hack.) Soják, 1982 (cd_nom 134487)
+- Festuca arundinacea subsp. fenas Corb., 1894 (cd_nom 134489)
+- Festuca arundinacea subsp. fenas (Lag.) Arcang., 1894 (cd_nom 134490)
+- Festuca arundinacea var. glaucescens Boiss., 1844 (cd_nom 146641)
+- Festuca arundinacea var. interrupta Gaut., 1898 (cd_nom 146644)
+- Festuca elatior subsp. interrupta Bonnier & Layens, 1894 (cd_nom 134519)
+- Festuca elatior subvar. conferta Hack., 1882 (cd_nom 619455)
+- Festuca fenas Lag., 1816 (cd_nom 98223)
+- Festuca fenas var. convolutifolia Mandon ex Husn., 1899 (cd_nom 146762)
+- Festuca interrupta auct. non Desf., 1798 (cd_nom 98306)
+- Festuca interrupta Desf., 1798 (cd_nom 930042)
+- Festuca interrupta var. pungens Mandon, 1897 (cd_nom 146827)
+- Schedonorus arundinaceus subsp. fenas (Lag.) H.Scholz, 2003 (cd_nom 789302)

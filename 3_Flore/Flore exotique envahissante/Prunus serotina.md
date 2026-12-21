@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cerasus serotina (Ehrh.) Loisel., 1812 (cd_nom 90171)
+- Padus serotina (Ehrh.) Borkh., 1797 (cd_nom 112025)
+- Padus virginiana (L.) Mill., 1768 (cd_nom 112027)
+- Prunus salicifolia Kunth, 1820 (cd_nom 116129)

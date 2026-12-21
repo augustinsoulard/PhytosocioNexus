@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Centinodia rurivaga (Jord. ex Boreau) Fourr., 1869 (cd_nom 89877)
+- Polygonum aphyllum Sennen & Elías, 1925 (cd_nom 114651)
+- Polygonum aviculare proles rurivagum (Jord. ex Boreau) Rouy, 1910 (cd_nom 153677)
+- Polygonum aviculare subsp. rurivagum (Jord. ex Boreau) Berher, 1887 (cd_nom 139103)
+- Polygonum aviculare var. arenarium Gren., 1855 (cd_nom 966832)
+- Polygonum elongatum Sennen & Elías, 1925 (cd_nom 114713)
+- Polygonum heterophyllum subsp. rurivagum (Jord. ex Boreau) Lindm., 1912 (cd_nom 139106)
+- Polygonum laennecii Sennen, 1925 (cd_nom 114757)

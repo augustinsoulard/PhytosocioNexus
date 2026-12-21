@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pimpinella magna var. dissectifolia W.D.J.Koch (cd_nom 621724)
+- Pimpinella nigra Mill., 1768 (cd_nom 113582)
+- Pimpinella saxifraga subsp. nigra (Mill.) P.Fourn., 1936 (cd_nom 138810)
+- Tragoselinum dissectum (Retz.) Moench, 1794 (cd_nom 127051)

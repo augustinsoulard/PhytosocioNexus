@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x gaudinii Doell ex Nyman, 1881 (cd_nom 1012285)
+- Verbascum x muehlenbeckii Godr., 1846 (cd_nom 128717)
+- Verbascum x rubiginosum Guépin, 1845 (cd_nom 128731)

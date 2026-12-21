@@ -31,3 +31,7 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Gnaphalium lanatum hort. (cd_nom 100475)
+- Helichrysum petiolatum D. Don, 1824 (cd_nom 101094)

@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Dalucum lobelianum Bubani, 1902 (cd_nom 94385)
+- Melica lobelii Vill., 1787 (cd_nom 107865)
+- Melica nutans Lam., 1791 (cd_nom 107872)
+- Melica nutans subsp. uniflora (Retz.) Ehrh., 1780 (cd_nom 137728)
+- Melica nutans subsp. uniflora Bonnier & Layens, 1894 (cd_nom 137729)
+- Melica uniflora var. autumnalis (Pers.) Papp, 1932 (cd_nom 148662)
+- Melica uniflora var. mollis Papp, 1933 (cd_nom 148663)
+- Melica uniflora var. pilosa (Pers.) Papp, 1932 (cd_nom 148664)
+- Poa uniflora (Retz.) Clairv., 1811 (cd_nom 114419)

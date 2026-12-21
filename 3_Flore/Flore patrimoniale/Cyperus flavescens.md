@@ -37,3 +37,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Chlorocyperus flavescens (L.) Rikli, 1895 (cd_nom 90931)
+- Cyperus abyssinicus Hochst. ex A.Rich., 1851 (cd_nom 93889)
+- Cyperus flavens Pall., 1795 (cd_nom 93928)
+- Cyperus fontanesii Kunth, 1837 (cd_nom 93933)
+- Cyperus gussonei Gasp., 1844 (cd_nom 93942)
+- Cyperus ligusticus Gand., 1876 (cd_nom 93966)
+- Cyperus obtusiusculus Gand., 1876 (cd_nom 93984)
+- Cyperus poaeformis Pursh, 1814 (cd_nom 93997)
+- Cyperus setaceus Wulfen, 1858 (cd_nom 94017)
+- Cyperus stramineus Link, 1829 (cd_nom 94019)
+- Cyperus xanthinum J.Presl, 1828 (cd_nom 94038)
+- Pycreus flavescens (L.) P.Beauv. ex Rchb., 1830 (cd_nom 116478)

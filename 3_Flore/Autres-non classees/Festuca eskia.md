@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca crinum-ursi Ramond ex Schrad., 1806 (cd_nom 619456)
+- Festuca eskia subsp. eskia Ramond ex DC., 1805 (cd_nom 134521)
+- Festuca eskia var. eskia Ramond ex DC., 1805 (cd_nom 146757)
+- Festuca eskia var. orientalis Nègre, 1975 (cd_nom 146759)
+- Festuca pumila subsp. eskia (Ramond ex DC.) Litard., 1945 (cd_nom 134604)
+- Festuca varia subsp. eskia (Ramond ex DC.) Hack., 1881 (cd_nom 134649)
+- Festuca varia var. eskia (Ramond ex DC.) Mert., 1823 (cd_nom 147062)
+- Festuca varia var. eskia (Ramond ex DC.) Steud. & Hochst., 1826 (cd_nom 147063)

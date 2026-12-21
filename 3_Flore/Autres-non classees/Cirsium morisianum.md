@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Cirsium eriophorum subsp. morisianum (Rchb.f.) Briq. & Cavill., 1931 (cd_nom 133316)
+- Cirsium eriophorum var. morisianum (Rchb.f.) Fiori, 1904 (cd_nom 145556)

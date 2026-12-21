@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Anabasis tamariscifolia L., 1759 (cd_nom 620588)
+- Salsola flavescens Cav., 1796 (cd_nom 120593)
+- Salsola tamariscifolia (L.) Lag., 1816 (cd_nom 120613)
+- Salsola vermiculata L., 1753 (cd_nom 120618)

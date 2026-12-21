@@ -32,3 +32,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Anemone trifolia subsp. brevidentata Dav.Ubaldi & Puppi, 1989 (cd_nom 957575)

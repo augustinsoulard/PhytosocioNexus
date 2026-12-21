@@ -48,3 +48,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Fraxinus juglandifolia Lam., 1788 (cd_nom 971188)

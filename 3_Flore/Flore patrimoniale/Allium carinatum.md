@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aglitheis carinata (L.) Raf., 1837 (cd_nom 80396)
+- Allium carinatum subsp. carinatum L., 1753 (cd_nom 131153)
+- Cepa carinata (L.) Gray, 1821 (cd_nom 89905)
+- Codonoprasum carinatum (L.) Rchb., 1830 (cd_nom 92085)
+- Raphione carinata (L.) Salisb., 1866 (cd_nom 117362)

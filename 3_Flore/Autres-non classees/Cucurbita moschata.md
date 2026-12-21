@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Cucurbita pepo var. moschata (Duchesne) Duchesne ex Lam., 1786 (cd_nom 710696)
+- Pepo moschatus (Duchesne) Sageret, 1826 (cd_nom 635599)

@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Anisophyllum peplis (L.) Haw., 1812 (cd_nom 82765)
+- Chamaesyce maritima Gray, 1821 (cd_nom 90534)
+- Chamaesyce peplis (L.) Prokh., 1949 (cd_nom 90537)
+- Tithymalus auriculatus Lam., 1779 (cd_nom 126717)
+- Tithymalus peplis (L.) Scop., 1771 (cd_nom 126758)

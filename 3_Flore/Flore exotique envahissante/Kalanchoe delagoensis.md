@@ -35,3 +35,10 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Bryophyllum delagoense (Eckl. & Zeyh.) Schinz, 1900 (cd_nom 160173)
+- Bryophyllum tubiflorum Harv., 1862 (cd_nom 160176)
+- Bryophyllum verticillatum (Scott Elliot) A.Berger, 1930 (cd_nom 160177)
+- Kalanchoe tubiflora Raym.-Hamet, 1912 (cd_nom 160175)
+- Kalanchoe verticillata Scott Elliot, 1891 (cd_nom 104446)

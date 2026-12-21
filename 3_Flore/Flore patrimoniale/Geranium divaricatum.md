@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Geranium bohemicum Krock., 1790 (cd_nom 100032)
+- Geranium novum Winterl, 1788 (cd_nom 100110)
+- Geranium winterlii Roth, 1800 (cd_nom 100171)

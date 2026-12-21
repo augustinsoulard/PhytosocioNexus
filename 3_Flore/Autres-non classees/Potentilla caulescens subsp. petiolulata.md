@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Fragariastrum petiolulatum (Gaudin) Schur, 1853 (cd_nom 98882)
+- Potentilla caulescens proles petiolulata (Gaudin) Rouy & E.G.Camus, 1900 (cd_nom 153696)
+- Potentilla caulescens subsp. cebennensis (Siegfr. ex Debeaux) Kerguélen, 1994 (cd_nom 139254)
+- Potentilla caulescens subsp. petiolulosa (Haller f.) Arcang., 1882 (cd_nom 139258)
+- Potentilla caulescens var. cebennensis Siegfr. ex Rouy, 1900 (cd_nom 150082)
+- Potentilla caulescens var. cebennensis Siegfr. ex Debeaux, 1897 (cd_nom 150083)
+- Potentilla caulescens var. petiolulata (Gaudin) Lehm., 1856 (cd_nom 150085)
+- Potentilla caulescens var. petiolulata (Gaudin) Lamotte, 1847 (cd_nom 150086)
+- Potentilla caulescens var. petiolulosa Haller f., 1820 (cd_nom 150087)
+- Potentilla caulescens var. villosa Boiss. (cd_nom 620318)
+- Potentilla petiolulata Gaudin, 1828 (cd_nom 115596)
+- Potentilla petiolulosa (Haller f.) Strobl, 1874 (cd_nom 115597)
+- Trichothalamus petiolulatus (Gaudin) Fourr., 1868 (cd_nom 127201)

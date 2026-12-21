@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Empetrum album L., 1753 (cd_nom 96064)
+- Euleucum album (L.) Raf., 1837 (cd_nom 97430)

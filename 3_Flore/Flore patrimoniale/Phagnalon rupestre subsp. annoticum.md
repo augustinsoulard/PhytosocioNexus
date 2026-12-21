@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Phagnalon annoticum Jord. ex Burnat, 1881 (cd_nom 112928)
+- Phagnalon geminiflorum var. annoticum (Jord. ex Burnat) P.Fourn., 1939 (cd_nom 149313)
+- Phagnalon rupestre var. annoticum (Jord. ex Burnat) Burnat, 1915 (cd_nom 149315)
+- Phagnalon tenorei proles annoticum (Jord. ex Burnat) Rouy, 1903 (cd_nom 153619)

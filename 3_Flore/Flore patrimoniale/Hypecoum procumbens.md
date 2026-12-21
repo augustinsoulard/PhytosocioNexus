@@ -39,3 +39,14 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Chiazospermum pendulum Bernh. ex Edgew., 1862 (cd_nom 90868)
+- Hypecoum arcuatum Moench, 1794 (cd_nom 103225)
+- Hypecoum glaucescens Guss., 1826 (cd_nom 103227)
+- Hypecoum nodosum Lam., 1779 (cd_nom 103231)
+- Hypecoum pendulum subsp. ponticum (Velen.) Stoj., Stef. & Kitan., 1966 (cd_nom 136726)
+- Hypecoum ponticum Velen., 1894 (cd_nom 103234)
+- Hypecoum procumbens subsp. glaucescens (Guss.) Nyman, 1878 (cd_nom 136728)
+- Hypecoum procumbens var. glaucescens (Guss.) Moris, 1837 (cd_nom 147789)
+- Hypecoum torulosum auct. non Å.E.Dahl, 1989 (cd_nom 945635)

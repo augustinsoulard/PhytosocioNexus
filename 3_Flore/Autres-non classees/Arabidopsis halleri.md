@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Arabis halleri L., 1763 (cd_nom 83330)
+- Arabis stolonifera Clairv., 1811 (cd_nom 83411)
+- Arabis tenella Host, 1831 (cd_nom 83417)
+- Cardaminopsis halleri (L.) Hayek, 1908 (cd_nom 88006)
+- Crucifera halleri (L.) E.H.L.Krause, 1902 (cd_nom 93362)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 2
+
+## Synonymes
+- Buglossoides arvensis subsp. splitgerberi (Guss.) Giardina & Raimondo, 2007 (cd_nom 718215)
+- Buglossoides splitbergeri (Guss.) Brullo, 1983 (cd_nom 86895)
+- Lithospermum arvense subsp. sibthorpianum auct. non (Griseb.) Stoj. & Stef., 1948 p.p. (cd_nom 938178)
+- Lithospermum splitgerberi Guss., 1843 (cd_nom 106405)

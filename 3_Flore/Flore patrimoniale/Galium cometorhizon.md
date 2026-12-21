@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Galium cometerhizon Lapeyr., 1818 (cd_nom 823792)
+- Galium megalospermum subsp. cometorhizon (Lapeyr.) Nyman, 1879 (cd_nom 134883)
+- Galium suaveolens Lapeyr., 1818 (cd_nom 823723)

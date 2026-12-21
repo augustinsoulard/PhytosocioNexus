@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Echium balearicum Porta, 1887 (cd_nom 95743)
+- Echium hispidissimum Litard., 1942 (cd_nom 95757)
+- Echium italicum subsp. pyrenaicum Rouy, 1908 (cd_nom 134025)
+- Echium lycopsis L., 1754 (cd_nom 95763)
+- Echium pyramidale Lapeyr., 1813 (cd_nom 95779)
+- Echium pyrenaicum Desf., 1798 (cd_nom 95780)

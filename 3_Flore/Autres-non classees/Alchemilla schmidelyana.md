@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla splendens proles schmidelyana (Buser) E.G.Camus, 1900 (cd_nom 152673)
+- Alchemilla splendens var. schmidelyana (Buser) P.Fourn., 1936 (cd_nom 143190)

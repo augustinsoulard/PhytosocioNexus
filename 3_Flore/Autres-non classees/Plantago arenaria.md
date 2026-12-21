@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Plantago cynops auct. non L., 1753, sensu Sm., 1806 (cd_nom 160282)
+- Plantago indica L., 1759 (cd_nom 113881)
+- Plantago indica auct. non L., 1759, sensu Gorenflot & Cartier, 1975 (cd_nom 113882)
+- Plantago psyllium L., 1753 (cd_nom 113936)
+- Plantago ramosa Asch., 1866 (cd_nom 113944)
+- Plantago scabra Moench, 1794 (cd_nom 113953)
+- Plantago scabra subsp. scabra Moench, 1794 (cd_nom 138912)
+- Psyllium arenarium (Waldst. & Kit.) Mirb., 1800 (cd_nom 116237)
+- Psyllium erectum Garsault, 1764 (cd_nom 116239)
+- Psyllium scabrum Holub, 1977 (cd_nom 116242)

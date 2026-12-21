@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Brachatera decumbens (L.) Desv., 1810 (cd_nom 86225)
+- Bromus decumbens (L.) Koeler, 1802 (cd_nom 86585)
+- Danthonia decumbens var. recticaulis E.Rev. ex Debeaux & Dautez, 1888 (cd_nom 146020)
+- Festuca decumbens L., 1753 (cd_nom 98178)
+- Melica decumbens (L.) Weber, 1778 (cd_nom 107855)
+- Melica decumbens (L.) Raspail, 1825 (cd_nom 107856)
+- Melica rigida Wibel, 1799 (cd_nom 107875)
+- Poa decumbens (L.) Scop., 1771 (cd_nom 114172)
+- Sieglingia decumbens (L.) Bernh., 1800 (cd_nom 123352)
+- Sieglingia decumbens subsp. mauritanica Maire, 1942 (cd_nom 141107)
+- Triodia decumbens (L.) P.Beauv., 1812 (cd_nom 127602)
+- Triodon decumbens (L.) Baumg., 1816 (cd_nom 127603)

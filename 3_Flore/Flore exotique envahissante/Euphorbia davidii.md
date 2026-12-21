@@ -51,3 +51,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphorbia dentata auct. non Michx., 1803 (cd_nom 718966)

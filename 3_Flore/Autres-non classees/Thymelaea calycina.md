@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Daphne calycina Lapeyr., 1782 (cd_nom 94419)
+- Passerina calycina (Lapeyr.) DC., 1805 (cd_nom 112519)
+- Passerina juniperifolia Lapeyr., 1813 (cd_nom 112523)
+- Stellera calycina (Lapeyr.) Kuntze, 1891 (cd_nom 125075)

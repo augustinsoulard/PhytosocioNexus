@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Galium hierosolymitanum Thore, 1803 (cd_nom 99438)
+- Galium minutum Aubry, 1801 (cd_nom 99471)

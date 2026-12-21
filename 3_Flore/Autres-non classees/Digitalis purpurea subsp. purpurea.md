@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Digitalis gyspergerae (Rouy) Rouy, 1904 (cd_nom 94943)
+- Digitalis gyspergerae Rouy, 1903 (cd_nom 162396)
+- Digitalis purpurea subsp. gyspergerae (Rouy) Rouy, 1909 (cd_nom 133896)
+- Digitalis purpurea var. gyspergerae (Rouy) P.Fourn., 1937 (cd_nom 146171)
+- Digitalis purpurea var. gyspergerae (Rouy) Fiori, 1926 (cd_nom 160470)
+- Digitalis purpurea var. purpurea L., 1753 (cd_nom 160468)

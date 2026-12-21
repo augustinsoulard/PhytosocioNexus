@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Petasites x sabaudus Beauverd, 1911 (cd_nom 112801)

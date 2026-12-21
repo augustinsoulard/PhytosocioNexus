@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Centaurea rhapontica var. bicknellii Briq., 1902 (cd_nom 145342)
+- Leuzea rhapontica subsp. bicknellii (Briq.) Holub, 1973 (cd_nom 137273)
+- Stemmacantha heleniifolia subsp. bicknellii (Briq.) Dittrich, 1984 (cd_nom 141463)

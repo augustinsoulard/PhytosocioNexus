@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cotoneaster atlanticus G.Klotz, 1963 (cd_nom 92639)
+- Mespilus nebrodensis (Guss.) Bertol., 1850 (cd_nom 719065)
+- Pyrus nebrodensis Guss., 1827 (cd_nom 993938)

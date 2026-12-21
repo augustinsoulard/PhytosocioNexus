@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Crocus insularis J.Gay, 1831 (cd_nom 93230)
+- Crocus minimus var. sardous Fiori & Paol., 1896 (cd_nom 145766)
+- Crocus nanus DC., 1806 (cd_nom 93247)

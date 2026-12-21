@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Cassida minor (Huds.) Gilib., 1782 (cd_nom 89297)
+- Cassida minor (Huds.) Gilib. ex Bubani, 1897 (cd_nom 1027626)
+- Scutellaria galericulata subsp. minor (Huds.) Bonnier & Layens, 1894 (cd_nom 140839)
+- Scutellaria pumila Salisb., 1796 (cd_nom 122077)

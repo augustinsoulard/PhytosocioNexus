@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Brachypodio phoenicoidis - Populetum nigrae Varèse 1994.
 
 
 **Description :** Végétation arborescente forestière, haute de 6-8 m, dominée par Populus nigra subsp. neapolitana qui montre généralement des signes de dépérissement, associant ponctuellement Quercus pubescens ou Pinus halepensis. La strate arbustive est plutôt bien développée intégrant des espèces mésoxérophiles à xérophiles (Crataegus monogyna, Spartium junceum, Rosmarinus officinalis, Juniperus spp.). La strate herbacée est dominée par Brachypodium phoenicoides et intègre quelques espèces xérophiles.
@@ -26,3 +25,6 @@ Précision dynamique : Végétation de transition qui dérive, par assèchement 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Brachypodio%20phoenicoidis-Populetum%20nigrae.png)
+
+## Synonymes
+- Brachypodio phoenicoidis - Populetum nigrae Varèse 1994

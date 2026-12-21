@@ -44,12 +44,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J ***J*** ***A*** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La renouée du Japon (et les renouées asiatiques en général) ont un développement très rapide (grâce à leurs rhizomes puissants et colonisateurs) et une croissance importante (leurs pousses creuses dressées sont hautes d'un à deux mètres). *Reynoutria japonica*forme des peuplements denses monospécifiques en couvrant de vastes surfaces avec ses larges feuilles tenues par des tiges aériennes annuelles. Elle entre en compétition avec les espèces indigènes en monopolisant l'espace et les ressources (lumière, nutriments, etc.) et secrétant des substances toxiques (composés allélopathiques).
+**Impacts écologiques** : **D'après la bibliographie:** La renouée du Japon (et les renouées asiatiques en général) ont un développement très rapide (grâce à leurs rhizomes puissants et colonisateurs) et une croissance importante (leurs pousses creuses dressées sont hautes d'un à deux mètres). *Reynoutria japonica*forme des peuplements denses monospécifiques en couvrant de vastes surfaces avec ses larges feuilles tenues par des tiges aériennes annuelles. Elle entre en compétition avec les espèces indigènes en monopolisant l'espace et les ressources (lumière, nutriments, etc.) et secrétant des substances toxiques (composés allélopathiques).
 
 Ses peuplements denses transforment les écosystèmes fluviaux en fragilisant et en déstabilisant les sols, en favorisant l'érosion des berges (qui restent nues pendant l'hiver), en empêchant la régénération de la ripisylve, en modifiant les communautés d'invertébrés, et en déstructurant les frayères. De plus, la renouée du Japon produit une énorme biomasse annuelle, racinaire (16 tonnes par hectares) mais aussi aérienne (13 tonnes par hectares).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les massifs de renouées asiatiques constituent une entrave à l’accès des usagers des cours d’eau (pêcheurs, promeneurs, etc.). Leurs racines très puissantes peuvent fissurer du béton et ainsi déstabiliser ou dégrader des ouvrages (barrages, ponts, digues, fondations, murs, trottoirs, etc.). Elles augmentent les risques d'inondation en entravant les écoulements (embâcles) et en endommageant les structures de prévention des inondations. Leur implantation au niveau des dépendances routières, des friches et des bords de voies ferrées peut porter atteinte à la sécurité en limitant la visibilité.
-**Aspects positifs** : **D'après la bibliographie : **En milieux urbains, la présence de renouées asiatiques attirent les insectes dans des zones dégradées où les végétaux indigènes ne pourraient pas forcément s’installer. Les renouées asiatiques sont utilisées dans les pharmacopées traditionnelles chinoise et japonaise, et sont parfois consommées dans ces pays.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les massifs de renouées asiatiques constituent une entrave à l’accès des usagers des cours d’eau (pêcheurs, promeneurs, etc.). Leurs racines très puissantes peuvent fissurer du béton et ainsi déstabiliser ou dégrader des ouvrages (barrages, ponts, digues, fondations, murs, trottoirs, etc.). Elles augmentent les risques d'inondation en entravant les écoulements (embâcles) et en endommageant les structures de prévention des inondations. Leur implantation au niveau des dépendances routières, des friches et des bords de voies ferrées peut porter atteinte à la sécurité en limitant la visibilité.
+**Aspects positifs** : **D'après la bibliographie:** En milieux urbains, la présence de renouées asiatiques attirent les insectes dans des zones dégradées où les végétaux indigènes ne pourraient pas forcément s’installer. Les renouées asiatiques sont utilisées dans les pharmacopées traditionnelles chinoise et japonaise, et sont parfois consommées dans ces pays.
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion de la renouée du Japon** : en premier lieu, cela signifie de ne pas accepter de recevoir de la terre dont on ignore la provenance (soit d'éviter de transporter de la terre d’une zone envahies par les renouées asiatiques).
@@ -241,9 +241,9 @@ mso-fareast-language:EN-US;}
 - **Val'hor, 2020.** *Reynoutria japonica* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Zambettakis C., 2016.** Les renouées asiatiques : Renouée du Japon, Renouée de l’Himalaya (renouée à nombreux épis), Renouée Sakhaline (renouée géante) [en ligne]. Conservatoire botanique national de Brest. 6 p. Disponible sur : http://www.cbnbrest.fr/site/pdf/renouee.pdf (page consultée le 19/10/2016).
 
-**Citation recommandée** : **CBNMed, 2021**. ***Reynoutria japonica* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : LF, EK, MR, MLB, MH, KD, CC, CS **Révision : 2021*
-**Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS **Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Reynoutria japonica* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=117503)
 
@@ -265,3 +265,9 @@ mso-fareast-language:EN-US;}
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Fallopia japonica (Houtt.) Ronse Decr., 1988 (cd_nom 97964)
+- Polygonum japonicum (Houtt.) S.L. Welsh, 2008 (cd_nom 772268)
+- Polygonum reynoutria Makino, 1901 (cd_nom 114849)
+- Tiniaria japonica (Houtt.) Hedberg, 1946 (cd_nom 126700)

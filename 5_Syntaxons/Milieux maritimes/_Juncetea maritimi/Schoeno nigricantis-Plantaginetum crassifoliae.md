@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à [[Plantago crassifolia]] et [[Schoenus nigricans]] Braun-Blanq. 1931. 
 
 Physionomie : Végétation herbacée vivace assez dense formant des pelouses d’aspect hétérogène mêlant des touffes de grandes joncées (Juncus, Schoenus), des plaquages ras d'hémicryptophytes formant parfois des tapis denses et des trouées hébergeant un cortège thérophytique plus ou moins conséquent. 
 
@@ -26,3 +25,6 @@ Précision dynamique : Se place en situation intermédiaire entre les végétati
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Schoeno%20nigricantis-Plantaginetum%20crassifoliae.png)
+
+## Synonymes
+- Ass. à [[Plantago crassifolia]] et [[Schoenus nigricans]] Braun-Blanq. 1931

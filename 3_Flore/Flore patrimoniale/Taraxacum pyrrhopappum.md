@@ -22,3 +22,11 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : VU
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
+
+## Synonymes
+- Leontodon tomentosus Vahl ex Lange, 1861 (cd_nom 996199)
+- Taraxacum neyrautii Debeaux, 1891 (cd_nom 161888)
+- Taraxacum serotinum auct. non (Waldst. & Kit.) Fisch., 1812 (cd_nom 719183)
+- Taraxacum serotinum subsp. pyrrhopappum (Boiss. & Reut.) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 162377)
+- Taraxacum serotinum subsp. tomentosum Nyman, 1879 (cd_nom 996198)
+- Taraxacum tomentosum Lange, 1861 (cd_nom 125775)

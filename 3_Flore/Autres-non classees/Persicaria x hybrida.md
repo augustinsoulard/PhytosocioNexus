@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polygonum difficile Gand., 1882 (cd_nom 114705)
+- Polygonum x hybridum Chaub., 1821 (cd_nom 114907)
+- Polygonum x oleraceum Schur, 1866 (cd_nom 114915)

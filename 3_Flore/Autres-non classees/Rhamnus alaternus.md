@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Alaternus angustifolia Mill., 1768 (cd_nom 1076344)
+- Alaternus latifolia Mill., 1768 (cd_nom 1076341)
+- Alaternus phylica Mill., 1768 (cd_nom 81004)
+- Rhamnus alaternus subsp. alaternus L., 1753 (cd_nom 139870)
+- Rhamnus alaternus subsp. parvifolia Arcang., 1882 (cd_nom 139872)
+- Rhamnus alaternus var. angustifolia hort. ex K.Koch, 1869 (cd_nom 1042044)
+- Rhamnus alaternus var. hispanica hort. ex K.Koch, 1869 (cd_nom 1042045)
+- Rhamnus clusii Willd., 1809 (cd_nom 117531)
+- Rhamnus collina Salisb., 1796 (cd_nom 117532)
+- Rhamnus philyca Bubani, 1897 (cd_nom 117546)
+- Rhamnus picenensis Duval-Jouve, 1878 (cd_nom 117547)

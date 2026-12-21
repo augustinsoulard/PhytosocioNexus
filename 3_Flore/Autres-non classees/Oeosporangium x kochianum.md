@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Allosorus x kochianus (Rasbach, Reichst. & Schneller) Rumsey, 2014 (cd_nom 717726)
+- Cheilanthes x kochiana Rasbach, Reichst. & Schneller, 1983 (cd_nom 90597)

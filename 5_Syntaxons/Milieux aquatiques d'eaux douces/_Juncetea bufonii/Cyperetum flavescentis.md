@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Cyperetum flavescentis W. Koch 1926 ; Cyperetum flavescenti-fusci G. Phil. 1968
 
 **Description :** Végétation annuelle d'expression tardive, plutôt estivale, formant une pelouse rase au recouvrement variable, dominée par [[Cyperus flavescens]] ou [[Cyperus fuscus]].
 
@@ -24,3 +23,7 @@ Chorologie BdR (13) : Crau humide, Durance.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Cyperetum%20flavescentis.png)
+
+## Synonymes
+- Cyperetum flavescentis W. Koch 1926
+- Cyperetum flavescenti-fusci G. Phil. 1968

@@ -39,3 +39,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Teucrium commune var. purpurascens (Benth.) Rouy, 1909 (cd_nom 152093)
+- Teucrium polium var. purpurascens Benth., 1835 (cd_nom 152098)

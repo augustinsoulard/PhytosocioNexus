@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Wallia nigra (L.) Alef., 1861 (cd_nom 130069)

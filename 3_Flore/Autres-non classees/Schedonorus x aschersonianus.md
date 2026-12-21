@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Festuca x aschersoniana Dörfl., 1911 (cd_nom 98615)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ophrys druentica P.Delforge & Viglione, 2006 (cd_nom 610951)

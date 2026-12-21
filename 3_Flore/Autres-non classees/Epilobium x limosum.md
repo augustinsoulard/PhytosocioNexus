@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium x berheri D.B.Adam ex F.Gérard (cd_nom 96302)
+- Epilobium x hungaricum Borbás, 1878 (cd_nom 96346)
+- Epilobium x intermedium Hegetschw., 1839 (cd_nom 96358)

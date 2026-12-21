@@ -31,3 +31,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Polycarpon tetraphyllum var. densum Rouy & Foucaud, 1896 (cd_nom 149876)

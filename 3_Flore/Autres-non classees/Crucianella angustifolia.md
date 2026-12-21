@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crucianella mucronata Roth, 1794 (cd_nom 93301)
+- Crucianella oxyloba Janka, 1876 (cd_nom 93302)
+- Rubeola angustifolia (L.) Fourr., 1868 (cd_nom 118902)
+- Rubeola linearifolia Moench, 1794 (cd_nom 118905)

@@ -39,3 +39,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Carex aequivoca V.I.Krecz., 1935 (cd_nom 88320)
+- Carex aterrima Hoppe, 1815 (cd_nom 88358)
+- Carex atrata proles aterrima (Hoppe) Rouy, 1912 (cd_nom 152906)
+- Carex atrata subsp. aterrima (Hoppe) Čelak., 1867 (cd_nom 132651)
+- Carex atrata subsp. atrata L., 1753 (cd_nom 132652)
+- Carex atrata subsp. bicolor Čelak., 1867 (cd_nom 132653)
+- Carex atrata subsp. perfusca (V.I.Krecz.) T.Koyama, 1955 (cd_nom 132655)
+- Carex atrata var. aterrima (Hoppe) Winckler, 1861 (cd_nom 145122)
+- Carex atrata var. atrata L., 1753 (cd_nom 613141)
+- Carex atrofusca Steven, 1813 (cd_nom 88361)
+- Carex castanea Miel., 1849 (cd_nom 88416)
+- Carex medwedewii Leskov, 1932 (cd_nom 88666)
+- Carex nigra auct. non (L.) Reichard, 1778, sensu Trévis. (cd_nom 88721)
+- Carex perfusca V.I.Krecz., 1935 (cd_nom 88769)
+- Loxanisa atrata (L.) Raf., 1840 (cd_nom 106729)
+- Trasus atratus (L.) Gray, 1821 (cd_nom 127087)

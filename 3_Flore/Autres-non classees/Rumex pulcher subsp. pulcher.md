@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Lapathum bononiense Friche-Joset & Montandon, 1856 (cd_nom 104947)
+- Lapathum sinuatum Lam., 1779 (cd_nom 104970)
+- Rumex denticulatus K.Koch, 1849 (cd_nom 119478)
+- Rumex lyratus Loefl. ex L., 1758 (cd_nom 119529)
+- Rumex reticulatus K.Koch (cd_nom 119577)
+- Rumex tuberculatus K.Koch, 1849 (cd_nom 119600)

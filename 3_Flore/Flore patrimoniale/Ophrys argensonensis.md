@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys sphegodes subsp. argensonensis (J.-C.Guérin & A.Merlet) Kreutz, 2004 (cd_nom 719279)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium x blockianum H.Lév., 1916 (cd_nom 976598)
+- Epilobium x gillotioides H.Lév., 1912 (cd_nom 96336)

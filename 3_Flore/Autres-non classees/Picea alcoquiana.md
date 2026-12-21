@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Abies alcoquiana Veitch ex Lindl., 1861 (cd_nom 621361)

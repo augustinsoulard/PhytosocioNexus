@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Alerte ; Pyrénées : Alerte ; Méd. Occ. : Majeure ; Méd. PACA : Modérée ; Massif Central : Alerte ; Alpine : Prévention
 
 **Description** :
-- ** Port** : Arbre à latex, caduque, dioïque.
+- **Port** : Arbre à latex, caduque, dioïque.
 
 **Milieux** : **Berges et ripisylves ; Forêts et maquis ; Milieux anthropiques**
 
@@ -44,11 +44,11 @@ Il peut repousser à partir de fragments de racines, drageons et rejets de souch
 **Phénologie** :
 - **Floraison** : J F M **A** **M** J J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le mûrier à papier grandit très vite et rejette de souche. Il entre en compétition avec les espèces indigènes pour l'eau, la lumière, les nutriments et l'espace, et peut rapidement les évincer. Il a une consommation d'eau très importante. Il peut aussi envahir de grandes zones, notamment au Pakistan et au Ghana, où il remplace la végétation indigène.
-**Impacts sanitaires** : **D'après la bibliographie : **Le pollen du mûrier à papier est fortement allergène, il cause des problèmes de santé importants au Pakistan.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Pas d'impacts socio-économiques connus actuellement. L'espèce, en formant des embâcles, pourrait augmenter le risque d'inondation dans les zones envahies. En ce qui concerne
+**Impacts écologiques** : **D'après la bibliographie:** Le mûrier à papier grandit très vite et rejette de souche. Il entre en compétition avec les espèces indigènes pour l'eau, la lumière, les nutriments et l'espace, et peut rapidement les évincer. Il a une consommation d'eau très importante. Il peut aussi envahir de grandes zones, notamment au Pakistan et au Ghana, où il remplace la végétation indigène.
+**Impacts sanitaires** : **D'après la bibliographie:** Le pollen du mûrier à papier est fortement allergène, il cause des problèmes de santé importants au Pakistan.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Pas d'impacts socio-économiques connus actuellement. L'espèce, en formant des embâcles, pourrait augmenter le risque d'inondation dans les zones envahies. En ce qui concerne
 l'élevage, des empoisonnements mortels (moutons et veaux) ont été signalés suite à l'ingestion de parties de la plante (Rashid et al. 2014)
-**Aspects positifs** : **D'après la bibliographie : **Le bois du mûrier à papier est doux et fragile, il est utilisé pour fabriquer toutes sortes de papiers, ainsi que de petits objets et des meubles en contreplaqué. L'écorce peut être utilisée pour fabriquer du tissu, et le latex pour fabriquer de la colle. Le paillis de feuilles de mûrier à papier peut augmenter la productivité des cultures. Son système racinaire permet de stabiliser les sols et d'empêcher l'érosion. Les plantules et les jeunes arbres sont consommés par le bétail, et les feuilles sont utilisées pour nourrir les vers à soie. Le mûrier à papier a des propriétés médicinales et pesticides.
+**Aspects positifs** : **D'après la bibliographie:** Le bois du mûrier à papier est doux et fragile, il est utilisé pour fabriquer toutes sortes de papiers, ainsi que de petits objets et des meubles en contreplaqué. L'écorce peut être utilisée pour fabriquer du tissu, et le latex pour fabriquer de la colle. Le paillis de feuilles de mûrier à papier peut augmenter la productivité des cultures. Son système racinaire permet de stabiliser les sols et d'empêcher l'érosion. Les plantules et les jeunes arbres sont consommés par le bétail, et les feuilles sont utilisées pour nourrir les vers à soie. Le mûrier à papier a des propriétés médicinales et pesticides.
 
 **Gestion** :
 - **Prévention** : La meilleure méthode pour contrôler l'envahissement du mûrier à papier reste la prévention. Il faut éviter de planter cette espèce.
@@ -58,7 +58,7 @@ l'élevage, des empoisonnements mortels (moutons et veaux) ont été signalés s
 Pour les jeunes plants et rejets (< 1 an), une éradication mécanique est conseillée (InfoFlora, 2022) : 
 - **Arracher 1x/an** (mars à août) avec un maximum de racines car leur capacité de régénération à partir de
 fragments est élevée. Contrôler en novembre de la même année. A répéter 2 ans. Contrôler l’année qui suit la dernière intervention.
--** Faucher 5-6x/an** (avril à septembre) au plus près du sol. Contrôler en octobre de la même année. A répéter 5 ans. Contrôler l’année qui suit la dernière intervention.
+- **Faucher 5-6x/an** (avril à septembre) au plus près du sol. Contrôler en octobre de la même année. A répéter 5 ans. Contrôler l’année qui suit la dernière intervention.
 
 Pour les arbustes de plus de 10 cm de diamètre et les arbres, il est primordial d’intervenir avant la floraison pour ne pas courir le risque de disperser des graines :
 - **Dessoucher** avec un maximum de racines car leur capacité de régénération à partir de fragments est élevée. A répéter 2 ans. Contrôler l’année qui suit la dernière intervention.
@@ -86,9 +86,9 @@ Les champignons *Aecidium mori* var. *broussonetia,* *Dendryphiella broussonetia
 - **Texas Invasives, 2007.** *Broussonetia papyrifera* Paper mulberry [en ligne]. Disponible sur : https://www.texasinvasives.org/plant_database/detail.php?symbol=BRPA4 (page consultée le 09/03/18).
 - **Zheng H., Wu Y., Ding J., Binion D., Fu W., Reardon R., 2006.** Invasive Plants of Asian Origin Established in the US and Their Natural Enemies, volume 1. United States Department of Agriculture, Forest Service,  Chinese Academy of Agricultural Sciences. 147 p.
 
-**Citation recommandée** : **CBNMed, 2026**. ***Broussonetia papyrifera* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : [https://invmed.fr](http://www.invmed.fr)/
+**Citation recommandée** : **CBNMed, 2026**. *Broussonetia papyrifera* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : [https://invmed.fr](http://www.invmed.fr)/
 **Auteurs CBNMed** : MLB, KD, MH, CC, CS, MF
-**Révision** : 2026*
+**Révision** : 2026
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=86817)
 
@@ -110,3 +110,9 @@ Les champignons *Aecidium mori* var. *broussonetia,* *Dendryphiella broussonetia
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Morus papyrifera L., 1753 (cd_nom 108823)
+- Papyrius japonica Lam. ex Poir., 1804 (cd_nom 112387)
+- Papyrius papyrifera (L.) Kuntze, 1891 (cd_nom 635393)
+- Papyrius polymorpha Cav., 1802 (cd_nom 112388)

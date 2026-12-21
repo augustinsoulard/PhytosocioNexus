@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Globularia alpina Salisb., 1796 (cd_nom 100334)
+- Globularia gracilis Rouy & J.A.Richt., 1898 (cd_nom 100344)
+- Globularia nudicaulis f. nudicaulis L., 1753 (cd_nom 718812)
+- Globularia nudicaulis proles gracilis (Rouy & J.A.Richt.) Rouy, 1909 (cd_nom 153263)
+- Globularia nudicaulis subsp. gracilis (Rouy & J.A.Richt.) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 135097)
+- Globularia nudicaulis var. gracilis (Rouy & J.A.Richt.) P.Fourn., 1938 (cd_nom 147445)

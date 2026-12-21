@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Mesembryanthemum croceum Jacq., 1800 (cd_nom 621772)

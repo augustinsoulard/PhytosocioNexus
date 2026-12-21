@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Lathyrus hexaedrus Chaub., 1830 (cd_nom 105200)
+- Lathyrus longepedunculatus Ledeb., 1825 (cd_nom 105216)
+- Orobus angulatus (L.) Dulac, 1867 (cd_nom 111715)

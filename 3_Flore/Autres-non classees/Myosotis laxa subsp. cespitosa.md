@@ -37,3 +37,19 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Myosotis cespitosa Schultz, 1819 (cd_nom 109004)
+- Myosotis cespitosa subsp. lingulata (Bonnier & Layens) P.Fourn., 1928 (cd_nom 137904)
+- Myosotis commutata Roem. & Schult., 1819 (cd_nom 109010)
+- Myosotis laxa auct. non Lehm., 1818, sensu Blaise, 1975 (cd_nom 109043)
+- Myosotis lingulata Lehm., 1818 (cd_nom 109047)
+- Myosotis oraria Dumort., 1868 (cd_nom 109070)
+- Myosotis palustris proles cespitosa (Schultz) Rouy, 1908 (cd_nom 153506)
+- Myosotis palustris proles commutata (Roem. & Schult.) Rouy, 1908 (cd_nom 153507)
+- Myosotis palustris subsp. lingulata Bonnier & Layens, 1894 (cd_nom 137921)
+- Myosotis palustris var. glabriuscula Rouy, 1908 (cd_nom 148819)
+- Myosotis palustris var. oraria (Dumort.) Rouy, 1908 (cd_nom 148822)
+- Myosotis scorpioides subsp. cespitosa (Schultz) F.Herm., 1912 (cd_nom 137937)
+- Myosotis scorpioides var. laxa sensu P.Fourn., 1937 (cd_nom 148825)
+- Myosotis uliginosa Schrad. ex Mert. & W.D.J. Koch, 1823 (cd_nom 109109)

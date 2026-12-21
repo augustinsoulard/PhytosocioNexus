@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cenchrus capitatus L., 1753 (cd_nom 89476)
+- Echinaria capitata subsp. todaroana (Ces., Pass. & Gibelli) Arcang., 1882 (cd_nom 133995)
+- Echinaria capitata var. pumila (Willk.) Willk., 1861 (cd_nom 146278)
+- Echinaria capitata var. todaroana Ces., Pass. & Gibelli, 1868 (cd_nom 146279)
+- Echinaria pumila Willk., 1848 (cd_nom 95667)
+- Echinodes capitata (L.) St.-Lag., 1883 (cd_nom 95692)
+- Panicastrella capitata (L.) Moench, 1794 (cd_nom 112076)

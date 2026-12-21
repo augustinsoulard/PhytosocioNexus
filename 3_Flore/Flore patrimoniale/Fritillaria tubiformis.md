@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fritillaria delphinensis Gren., 1855 (cd_nom 98969)
+- Fritillaria meleagris subsp. delphinensis (Gren.) Bonnier & Layens, 1894 (cd_nom 134731)
+- Fritillaria tubiformis f. tubiformis Gren. & Godr., 1855 (cd_nom 613785)
+- Fritillaria tubiformis subsp. tubiformis Gren. & Godr., 1855 (cd_nom 134736)

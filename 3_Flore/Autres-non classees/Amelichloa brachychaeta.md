@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Achnatherum brachychaetum (Godr.) Barkworth, 1993 (cd_nom 621315)
+- Jarava brachychaeta (Godr.) Peñail., 2002 (cd_nom 610666)
+- Nassella brachychaeta (Godr.) Barkworth, 1990 (cd_nom 109376)
+- Stipa brachychaeta Godr., 1853 (cd_nom 125131)
+- Stipa lorentziana Griseb., 1879 (cd_nom 125160)

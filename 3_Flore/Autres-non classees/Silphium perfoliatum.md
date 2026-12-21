@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Resinocaulon perfoliatum (L.) Lunell, 1917 (cd_nom 117493)
+- Silphium connatum L., 1771 (cd_nom 123700)
+- Silphium tetragonum Moench, 1794 (cd_nom 123702)

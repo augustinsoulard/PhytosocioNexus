@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Corylus avellana var. glandulosa Shuttlew. ex Godet, 1839 (cd_nom 1024714)
+- Corylus glandulosa (Shuttlew. ex Godet) Godet, 1853 (cd_nom 92608)
+- Corylus sylvestris Salisb., 1796 (cd_nom 92610)

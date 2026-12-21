@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Apium verticillatum (L.) Caruel, 1889 (cd_nom 83224)
+- Bunium verticillatum (L.) Godr., 1849 (cd_nom 87002)
+- Carum verticillatum (L.) W.D.J.Koch, 1824 (cd_nom 89264)
+- Carvi verticillatum (L.) Bubani, 1899 (cd_nom 89269)
+- Meum fatuum Pers., 1805 (cd_nom 108457)
+- Pimpinella verticillata (L.) Jess., 1879 (cd_nom 113602)
+- Sison verticillatum L., 1753 (cd_nom 123787)
+- Sium verticillatum (L.) Lam., 1779 (cd_nom 123981)

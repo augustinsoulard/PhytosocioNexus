@@ -52,3 +52,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Hippophae fluviatilis (Soest) Rivas Mart., 2002 (cd_nom 1007338)

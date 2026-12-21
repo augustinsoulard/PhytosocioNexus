@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Arbutus alpina L., 1753 (cd_nom 83470)
+- Arctostaphylos alpina var. alpina (L.) Spreng., 1825 (cd_nom 772693)
+- Arctous alpina (L.) Nied., 1889 (cd_nom 83531)
+- Mairania alpina (L.) Desv., 1813 (cd_nom 771035)
+- Uva-ursi alpina (L.) Gray, 1821 (cd_nom 128324)

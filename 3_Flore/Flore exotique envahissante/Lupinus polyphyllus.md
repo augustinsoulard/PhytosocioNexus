@@ -41,10 +41,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F ***M*** ***A*** **M** **J** **J** A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le lupin à folioles nombreuses est une espèce fixatrice d'azote, elle participe à l'augmentation de la quantité d'azote du sol, ce qui peut changer la composition des communautés végétales. Il peut former des stations denses et ainsi évincer les espèces indigènes par compétition, surtout dans les communautés végétales pionnières. Il peut ainsi réduire la diversité des espèces de plantes vasculaires indigènes et l'abondance des arthropodes (à l'exception des bourdons) dans les zones envahies. De plus il est possible qu'il ait un effet allélopathique limitant la germination et l'établissement des espèces végétales indigènes.
-**Impacts sanitaires** : **D'après la bibliographie : **Le lupin à folioles nombreuses peut provoquer des allergies lorsqu'il est consommé.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le lupin à folioles nombreuses est toxique pour le bétail s'il est consommé en grandes quantités, il peut donc réduire la qualité des pâturages. Cependant, certaines variétés pauvres en alcaloïdes peuvent être utilisées comme fourrage.
-**Aspects positifs** : **D'après la bibliographie : **Le lupin à folioles nombreuses est une plante ornementale, fourragère, médicinale et parfois consommée (graines de certaines variétés à faibles teneurs en alcaloïdes). Elle limite l'érosion des sols et augmente leur fertilité par fixation d'azote (elle est utilisée comme engrais vert inter-cultures). De plus, c'est une source de nectar et de pollen pour de nombreux insectes, et elle peut même faciliter la pollinisation des espèces indigènes.
+**Impacts écologiques** : **D'après la bibliographie:** Le lupin à folioles nombreuses est une espèce fixatrice d'azote, elle participe à l'augmentation de la quantité d'azote du sol, ce qui peut changer la composition des communautés végétales. Il peut former des stations denses et ainsi évincer les espèces indigènes par compétition, surtout dans les communautés végétales pionnières. Il peut ainsi réduire la diversité des espèces de plantes vasculaires indigènes et l'abondance des arthropodes (à l'exception des bourdons) dans les zones envahies. De plus il est possible qu'il ait un effet allélopathique limitant la germination et l'établissement des espèces végétales indigènes.
+**Impacts sanitaires** : **D'après la bibliographie:** Le lupin à folioles nombreuses peut provoquer des allergies lorsqu'il est consommé.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le lupin à folioles nombreuses est toxique pour le bétail s'il est consommé en grandes quantités, il peut donc réduire la qualité des pâturages. Cependant, certaines variétés pauvres en alcaloïdes peuvent être utilisées comme fourrage.
+**Aspects positifs** : **D'après la bibliographie:** Le lupin à folioles nombreuses est une plante ornementale, fourragère, médicinale et parfois consommée (graines de certaines variétés à faibles teneurs en alcaloïdes). Elle limite l'érosion des sols et augmente leur fertilité par fixation d'azote (elle est utilisée comme engrais vert inter-cultures). De plus, c'est une source de nectar et de pollen pour de nombreux insectes, et elle peut même faciliter la pollinisation des espèces indigènes.
 
 **Gestion** :
 - **Prévention** : Éviter de planter le lupin à folioles nombreuses en milieu naturel ou à proximité.
@@ -84,9 +84,9 @@ Le puceron *Macrosiphum albifrons* est étudié comme potentiel agent de **lutte
 - **Valtonen A., Jantunen J., Saarinen K., 2006**. Flora and lepidoptera fauna adversely affected by invasive *Lupinus polyphyllus* along road verges. *Biological conservation,* 133: 389-396.
 - **Vysniauskiene R., Ranceliene V., Zvingila D., Patamsyte J., 2011**. Genetic diversity of an invasive alien species *Lupinus polyphyllus* populations in Lithuania. *Zemdirbyste Agriculture,* 98: 383-390.
 
-**Citation recommandée** : **CBNMed, 2021**. Lupinus polyphyllus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Lupinus polyphyllus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=106789)
 
@@ -94,3 +94,11 @@ Le puceron *Macrosiphum albifrons* est étudié comme potentiel agent de **lutte
 
 * **Indigénat (TAXREF v18)** : D
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Lupinus grandifolius Lindl. ex J.Agardh, 1835 (cd_nom 106772)
+- Lupinus macrophyllus Benth., 1838 (cd_nom 106781)
+- Lupinus magnus Greene, 1897 (cd_nom 106782)
+- Lupinus matanuskensis C.P.Sm., 1949 (cd_nom 106783)
+- Lupinus pallidipes A.Heller, 1911 (cd_nom 106785)
+- Lupinus pseudopolyphyllus C.P.Sm., 1949 (cd_nom 106792)

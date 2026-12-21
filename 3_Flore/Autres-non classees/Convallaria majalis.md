@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Convallaria bracteata Dulac, 1867 (cd_nom 92275)
+- Convallaria fragrans Salisb., 1796 (cd_nom 92278)
+- Convallaria latifolia Mill., 1768 (cd_nom 92280)
+- Convallaria majalis var. picta Wilczek (cd_nom 145662)
+- Convallaria mappii C.C.Gmel., 1806 (cd_nom 92283)
+- Convallaria transcaucasica Utkin ex Grossh., 1928 (cd_nom 92291)
+- Majanthemum majale (L.) Kuntze, 1891 (cd_nom 107164)
+- Polygonatum majale (L.) All., 1785 (cd_nom 114610)

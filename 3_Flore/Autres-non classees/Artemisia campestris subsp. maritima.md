@@ -34,3 +34,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Absinthium cernuum Moench, 1794 (cd_nom 79665)
+- Artemisia campestris proles lloydii Rouy, 1903 (cd_nom 152776)
+- Artemisia campestris subsp. lloydii (Rouy) Cout., 1913 (cd_nom 131719)
+- Artemisia campestris var. maritima DC., 1805 (cd_nom 143864)
+- Artemisia campestris var. maritima Lloyd (cd_nom 618820)
+- Artemisia crithmifolia L., 1753 (cd_nom 83959)
+- Artemisia gayana Besser, 1835 (cd_nom 83972)
+- Artemisia lloydii Rouy, 1903 (cd_nom 84000)
+- Draconia campestris subsp. maritima (DC.) Soják, 1983 (cd_nom 133962)

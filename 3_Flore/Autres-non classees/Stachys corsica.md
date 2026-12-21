@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Glechoma grandiflora DC., 1805 (cd_nom 100309)
+- Stachys corsica var. corsica Pers., 1806 (cd_nom 161116)

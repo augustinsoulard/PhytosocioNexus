@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Arenaria aggregata subsp. cantabrica (Font Quer) Greuter & Burdet, 1982 (cd_nom 131578)
+- Arenaria aggregata subsp. erinacea (Boiss.) Font Quer, 1946 (cd_nom 131580)
+- Arenaria aggregata var. cantabrica Font Quer, 1948 (cd_nom 618799)

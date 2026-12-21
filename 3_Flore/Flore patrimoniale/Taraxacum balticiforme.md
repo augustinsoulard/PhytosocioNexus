@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : W
 * **Liste rouge nationale** : RE
+
+## Synonymes
+- Taraxacum alsaticum Soest, 1965 (cd_nom 125494)

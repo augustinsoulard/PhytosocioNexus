@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Beckwithia glacialis (L.) Á.Löve & D.Löve, 1956 (cd_nom 85692)
+- Hecatonia glacialis (L.) Schur, 1866 (cd_nom 100773)
+- Oxygraphis gelidus (Hoffmanns. ex Rchb.) O.Schwarz, 1949 (cd_nom 111956)
+- Oxygraphis vulgaris Freyn, 1887 (cd_nom 111957)
+- Ranunculus glacialis var. gelidus Hoffmanns. ex Rchb., 1832 (cd_nom 1056537)
+- Ranunculus glacialis var. holosericeus Gaudin, 1828 (cd_nom 150470)

@@ -37,3 +37,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Carduus monspessulanus L., 1753 (cd_nom 88158)
+- Cnicus monspessulanus (L.) Roth, 1794 (cd_nom 91978)

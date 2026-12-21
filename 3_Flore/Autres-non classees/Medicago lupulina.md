@@ -35,3 +35,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lupularia parviflora Opiz, 1852 (cd_nom 106802)
+- Lupulina aurata Noulet, 1837 (cd_nom 106803)
+- Medica lupulina (L.) Scop., 1772 (cd_nom 107541)
+- Medicago apennina J.Woods, 1850 (cd_nom 107571)
+- Medicago lupulina subsp. jalasii Rothm., 1963 (cd_nom 137638)
+- Medicago lupulina subsp. lupulina L., 1753 (cd_nom 137639)
+- Medicago lupulina subsp. willdenowii (Boenn.) Arcang., 1882 (cd_nom 137642)
+- Medicago lupulina var. unguiculata Ser., 1825 (cd_nom 148551)
+- Medicago reniformis Dulac, 1867 (cd_nom 107702)
+- Medicago stipularis Wallr., 1840 (cd_nom 107721)
+- Medicago willdenowii Mérat, 1812 (cd_nom 107747)
+- Medicula lupulina (L.) Medik., 1787 (cd_nom 107767)
+- Melilotus lupulinus (L.) Trautv., 1841 (cd_nom 107926)
+- Trifolium lupulinum (L.) Savi, 1798 (cd_nom 127372)

@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera lunaria E.H.L.Krause, 1902 (cd_nom 93380)
+- Lunaria annua f. annua L., 1753 (cd_nom 137470)
+- Lunaria annua subsp. pachyrhiza (Borbás) Hayek, 1925 (cd_nom 719348)
+- Lunaria biennis Moench, 1794 (cd_nom 106755)
+- Lunaria biennis var. albiflora DC., 1821 (cd_nom 148440)
+- Lunaria inodora Lam., 1779 (cd_nom 106756)
+- Lunaria ovalis Stokes, 1812 (cd_nom 106759)
+- Lunaria pachyrhiza Borbás, 1891 (cd_nom 719046)

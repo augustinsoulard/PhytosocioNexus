@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Agrostis x robinsonii Druce, 1925 (cd_nom 80820)
+- x Agropogon robinsonii (Druce) M.A. Carreras, 1986 (cd_nom 130154)

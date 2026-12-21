@@ -39,3 +39,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Crucianella rupestris Guss., 1832 (cd_nom 93303)
+- Rubeola maritima (L.) Moench, 1794 (cd_nom 118906)

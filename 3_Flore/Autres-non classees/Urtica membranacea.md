@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Urtica atlantica Blume, 1856 (cd_nom 128262)
+- Urtica caudata Vahl, 1791 (cd_nom 128265)
+- Urtica dubia Forssk., 1775 (cd_nom 128270)
+- Urtica lusitanica Brot., 1804 (cd_nom 128283)
+- Urtica membranacea subsp. neglecta (Guss.) Nyman, 1881 (cd_nom 142040)
+- Urtica neglecta Guss., 1825 (cd_nom 128288)
+- Urtica pittonii Blume, 1856 (cd_nom 128292)

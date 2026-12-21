@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Potentilla alchemilloides Lapeyr., 1782 (cd_nom 608803)
+- Potentilla caulescens subsp. alchemilloides (Lapeyr.) Malag., 1973 (cd_nom 616633)
+- Potentilla caulescens subsp. alchimilloides (Lapeyr.) Malag., 1973 (cd_nom 139252)
+- Potentilla sericea Dulac, 1867 (cd_nom 115643)
+- Trichothalamus alchimilloides (Lapeyr.) Spreng., 1818 (cd_nom 127198)

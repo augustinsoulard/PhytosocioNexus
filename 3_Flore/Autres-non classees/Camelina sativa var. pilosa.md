@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Camelina pilosa (DC.) Vassilcz. (cd_nom 161376)
+- Camelina sativa subsp. pilosa (DC.) N.W.Zinger, 1908 (cd_nom 132467)

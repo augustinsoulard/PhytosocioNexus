@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga ajugifolia L., 1755 (cd_nom 120969)
+- Saxifraga geranioides subsp. pedatifida Bonnier & Layens, 1894 (cd_nom 140635)
+- Saxifraga pedatifida sensu H.J.Coste, 1902 (cd_nom 121143)
+- Saxifraga pedemontana subsp. prostii (Sternb.) D.A.Webb, 1963 (cd_nom 140674)

@@ -35,3 +35,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Esula gerardiana (Jacq.) Fourr., 1869 (cd_nom 97368)
+- Euphorbia caiogala Ehrh., 1783 (cd_nom 97469)
+- Euphorbia firma Ledeb., 1850 (cd_nom 1009553)
+- Euphorbia gerardiana Jacq., 1778 (cd_nom 97524)
+- Euphorbia gerardiana subsp. saxicola Velen., 1886 (cd_nom 134388)
+- Euphorbia gerardiana var. dolomitica Liou, 1929 (cd_nom 146577)
+- Euphorbia linariifolia Lam., 1788 (cd_nom 97562)
+- Euphorbia seguieriana var. dolomitica (Liou) Jauzein, 2010 (cd_nom 613515)
+- Euphorbia syrmiensis Kit., 1864 (cd_nom 97683)
+- Keraselma seguieri (Scop.) Raf., 1838 (cd_nom 104481)
+- Tithymalus caiogalus (Ehrh.) Moench, 1794 (cd_nom 126722)
+- Tithymalus firmus (Ledeb.) Klotzsch & Garcke, 1860 (cd_nom 126737)
+- Tithymalus rupestris Lam. ex Bubani, 1897 (cd_nom 126769)
+- Tithymalus rupestris Lam., 1779 (cd_nom 126770)
+- Tithymalus seguieri Scop., 1771 (cd_nom 126773)
+- Tithymalus seguierianus subsp. saxicola (Velen.) Chrtek & Křísa, 1971 (cd_nom 141786)

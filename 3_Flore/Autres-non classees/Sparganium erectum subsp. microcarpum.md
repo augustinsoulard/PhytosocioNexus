@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Sparganium microcarpum (Neuman) Čelak., 1896 (cd_nom 124409)
+- Sparganium neglectum subsp. microcarpum (Neuman) Holub, 1998 (cd_nom 141337)
+- Sparganium ramosum f. microcarpum Neuman, 1889 (cd_nom 154043)

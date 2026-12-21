@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Erinosma verna (L.) Herb., 1837 (cd_nom 96833)
+- Leucojum vernale Salisb., 1796 (cd_nom 105840)
+- Leucojum vernum var. biflorum Cariot & St.-Lag., 1889 (cd_nom 148193)
+- Nivaria hexanthera Medik., 1790 (cd_nom 109662)
+- Nivaria verna (L.) Moench, 1794 (cd_nom 109664)

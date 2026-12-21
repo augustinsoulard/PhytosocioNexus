@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Avenula versicolor subsp. versicolor (Vill.) Laínz, 1974 (cd_nom 132055)

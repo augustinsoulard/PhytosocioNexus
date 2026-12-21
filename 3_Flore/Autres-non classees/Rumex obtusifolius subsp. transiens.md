@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Rumex obtusifolius var. transiens (Simonk.) Kubát, 1985 (cd_nom 151026)
+- Rumex silvestris var. transiens Simonk., 1881 (cd_nom 151036)

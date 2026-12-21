@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ficaria verna subsp. fertilis (A.R.Clapham ex Laegaard) Stace, 2009 (cd_nom 718231)
+- Ranunculus ficaria auct. non L., 1753 p.p. (cd_nom 962170)
+- Ranunculus ficaria subsp. fertilis (A.R. Clapham) Lawalrée, 1955 (cd_nom 139697)
+- Ranunculus ficaria subsp. fertilis A.R.Clapham ex Laegaard, 2001 (cd_nom 620400)
+- Ranunculus ficaria var. fertilis A.R. Clapham, 1952 (cd_nom 1056454)

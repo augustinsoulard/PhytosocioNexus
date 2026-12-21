@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Oenanthe lachenalii proles foucaudii (Tess.) Rouy & E.G.Camus, 1901 (cd_nom 153537)

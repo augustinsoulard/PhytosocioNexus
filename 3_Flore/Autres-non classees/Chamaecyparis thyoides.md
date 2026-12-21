@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Chamaecyparis sphaeroidea Spach, 1841 (cd_nom 973506)
+- Cupressus thyoides L., 1753 (cd_nom 621349)
+- Thuja sphaeroidea Spreng., 1826 (cd_nom 973509)

@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Hordeum lineare Janka, 1867 (cd_nom 102966)
+- Hordeum sieberianum Schult. & Schult.f., 1827 (cd_nom 102992)
+- Secale creticum L., 1753 (cd_nom 122086)

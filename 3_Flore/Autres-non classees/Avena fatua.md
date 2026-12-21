@@ -38,3 +38,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anatherum avenaceum Hack. (cd_nom 82362)
+- Anelytrum avenaceum Hack., 1916 (cd_nom 82583)
+- Avena fatua L. ex Thell., 1912 (cd_nom 612409)
+- Avena fatua var. glabrata Peterm., 1841 (cd_nom 144110)
+- Avena fatua var. glabrescens Coss. & Durieu, 1855 (cd_nom 144111)
+- Avena fatua var. pilosissima Gray, 1821 (cd_nom 144115)
+- Avena fatua var. vilis (Wallr.) Hausskn., 1894 (cd_nom 144119)
+- Avena nigra Wallr., 1840 (cd_nom 85317)
+- Avena patens St.-Lag., 1889 (cd_nom 85333)
+- Avena petermannii (Thell.) Domin (cd_nom 85337)
+- Avena sativa subsp. fatua (L.) Fiori, 1923 (cd_nom 1045712)
+- Avena sativa subsp. fatua (L.) Jess., 1863 (cd_nom 1045958)
+- Avena sativa var. fatua (L.) Fiori, 1923 (cd_nom 144185)
+- Avena sterilis subsp. fatua (L.) Bonnier & Layens, 1894 (cd_nom 132026)
+- Avena vilis Wallr., 1840 (cd_nom 85398)

@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium lesurinum Braun-Blanq., 1919 (cd_nom 102153)
+- Hieracium murorum subsp. stelligerum (Froel.) Bonnier, 1924 (cd_nom 135998)
+- Hieracium stelligerum subsp. albogilvum (Jord. & Sudre) Zahn, 1921 (cd_nom 136404)
+- Hieracium stelligerum subsp. stelligerum Froël., 1838 (cd_nom 162608)
+- Hieracium substellatum Arv.-Touv. & Gaut., 1893 (cd_nom 102614)
+- Hieracium substellatum subsp. floccibifidum Arv.-Touv. & Gaut. ex Zahn, 1921 (cd_nom 136411)
+- Hieracium substellatum subsp. subsetibifidum Zahn, 1921 (cd_nom 136414)
+- Hieracium substellatum subsp. substellatum Arv.-Touv. & Gaut., 1893 (cd_nom 162610)

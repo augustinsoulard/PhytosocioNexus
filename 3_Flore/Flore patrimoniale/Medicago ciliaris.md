@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Medica ciliaris (L.) Bubani, 1899 (cd_nom 107527)
+- Medicago echinus subsp. ciliaris (L.) Bonnier, 1914 (cd_nom 137603)
+- Medicago intertexta subsp. ciliaris (L.) Ponert, 1973 (cd_nom 137620)
+- Medicago intertexta var. ciliaris (L.) Heyn, 1963 (cd_nom 148544)
+- Medicago polymorpha var. ciliaris L., 1753 (cd_nom 148580)

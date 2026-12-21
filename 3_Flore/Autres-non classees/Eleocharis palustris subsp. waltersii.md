@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Eleocharis gracilis Hayek, 1910 (cd_nom 95904)
+- Eleocharis palustris subsp. vulgaris Walters, 1949 (cd_nom 134063)
+- Eleocharis vulgaris (Walters) Á.Löve & D.Löve, 1975 (cd_nom 95935)

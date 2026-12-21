@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Hieracium olivaceum subsp. issleri (Touton & Zahn) Issler, Loyson & Walter, 1982 (cd_nom 136040)

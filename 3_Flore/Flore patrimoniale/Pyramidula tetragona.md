@@ -18,3 +18,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : nationale
+
+## Synonymes
+- Pyramidula algeriensis Chud. & Douin, 1904 (cd_nom 435568)
+- Pyramidula tetragona var. tetragona (Brid.) Brid. (cd_nom 788368)
+- Pyramidula tetragona var. zoddae Bott. (cd_nom 435569)

@@ -49,3 +49,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Convolvuloides leucosperma Moench, 1794 (cd_nom 92293)
+- Convolvuloides purpurea (L.) Moench, 1794 (cd_nom 92294)
+- Convolvulus majus hort. (cd_nom 637669)
+- Convolvulus mutabilis Salisb., 1796 (cd_nom 92340)
+- Convolvulus purpureus L., 1762 (cd_nom 159994)
+- Diatrema purpurea (L.) Raf., 1838 (cd_nom 94901)
+- Ipomoea diversifolia Lindl., 1837 (cd_nom 103680)
+- Ipomoea hispida Zuccagni, 1806 (cd_nom 103683)
+- Ipomoea mexicana A.Gray, 1878 (cd_nom 103689)
+- Pharbitis hispida (Zuccagni) Choisy, 1833 (cd_nom 113055)
+- Pharbitis purpurea (L.) Voigt, 1845 (cd_nom 113059)
+- Pharbitis purpurea (L.) Choisy (cd_nom 637848)

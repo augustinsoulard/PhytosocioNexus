@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Bromus monocladus Domin, 1932 (cd_nom 618922)
+- Bromus pannonicus subsp. monocladus (Domin) P.M.Sm., 1978 (cd_nom 132285)

@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium alpinum subsp. alpinum L., 1753 (cd_nom 135367)
+- Hieracium alpinum subsp. rhaeticum Zahn, 1901 (cd_nom 135374)
+- Hieracium cochlearioides Zahn, 1921 (cd_nom 101829)

@@ -43,14 +43,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **Local : **En région PACA : le buddleia a un impact fort dans les zones alluviales et les ripisylves, où il entre en compétition avec des saulaies arbustives (*Salicion incanae*) sur le Buëch (Hautes-Alpes).
+**Impacts écologiques** : **Local:** En région PACA : le buddleia a un impact fort dans les zones alluviales et les ripisylves, où il entre en compétition avec des saulaies arbustives (*Salicion incanae*) sur le Buëch (Hautes-Alpes).
 
-**D'après la bibliographie : ***Buddleja davidii* peut former des peuplements denses pouvant concurrencer la végétation autochtone dans les sites ouverts, les zones alluviales, les gravières, les friches et les milieux anthropisés. Arbuste à durée de vie courte (moins de 40 ans), il peut être dominant dans les premières phases de succession végétale de plaines inondables et modifier la composition physico-chimique du sol (en modifiant les proportions d'azote et de phosphore) (Bellingham, 2005). Cette espèce peut modifier le fonctionnement des écosystèmes en milieux aquatique lentique, riverain stable et riverain perturbé, en provoquant une discontinuité des ressources (s'il n'y a aucun apport de litière exogène) dans le cas des sites bien envahis (Bottollier-Curtet, 2010).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les plants de buddleia sont superficiellement enracinés le long des cours d'eaux et peuvent être facilement emportés lors des crues formant des encombres et provoquant l'érosion des berges (AME & CBNMed, 2003). Les coûts de gestion sont élevés. Elle est considérée comme une "mauvaise herbe (agricole)" dans certains pays comme aux États-Unis par exemple (GCW, 2021).
-**Aspects positifs** : **Local : **En région PACA et Occitanie : c'est une espèce cultivée et plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson 2010).
+**D'après la bibliographie:** *Buddleja davidii* peut former des peuplements denses pouvant concurrencer la végétation autochtone dans les sites ouverts, les zones alluviales, les gravières, les friches et les milieux anthropisés. Arbuste à durée de vie courte (moins de 40 ans), il peut être dominant dans les premières phases de succession végétale de plaines inondables et modifier la composition physico-chimique du sol (en modifiant les proportions d'azote et de phosphore) (Bellingham, 2005). Cette espèce peut modifier le fonctionnement des écosystèmes en milieux aquatique lentique, riverain stable et riverain perturbé, en provoquant une discontinuité des ressources (s'il n'y a aucun apport de litière exogène) dans le cas des sites bien envahis (Bottollier-Curtet, 2010).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les plants de buddleia sont superficiellement enracinés le long des cours d'eaux et peuvent être facilement emportés lors des crues formant des encombres et provoquant l'érosion des berges (AME & CBNMed, 2003). Les coûts de gestion sont élevés. Elle est considérée comme une "mauvaise herbe (agricole)" dans certains pays comme aux États-Unis par exemple (GCW, 2021).
+**Aspects positifs** : **Local:** En région PACA et Occitanie : c'est une espèce cultivée et plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson 2010).
 
-**D'après la bibliographie : **Cultivée et plantée pour ses qualités ornementales (robustesse, floraison attrayante qui attire les papillons), l'espèce est souvent plantée dans les jardins et les aménagements paysagers des infrastructures routières. Elle est utilisée dans la restauration des haies champêtres.
+**D'après la bibliographie:** Cultivée et plantée pour ses qualités ornementales (robustesse, floraison attrayante qui attire les papillons), l'espèce est souvent plantée dans les jardins et les aménagements paysagers des infrastructures routières. Elle est utilisée dans la restauration des haies champêtres.
 
 **Gestion** :
 - **Prévention** : Éviter de planter le buddleia. Une technique préventive consiste en la **coupe systématique** des inflorescences juste après la floraison pour empêcher la formation des graines et donc sa progression.
@@ -60,11 +60,11 @@ sources:
 Après arrachage, des **fauches répétées** des jeunes plants et des rejets doivent avoir lieu 2 fois par an, dès le début de la floraison.
 - **Méthodes de contrôle ou d’éradication chimiques** : Des pulvérisations sur les feuilles du buddleia à base de glyphosate sans tensioactifs ont été efficaces sur des petits arbustes dans l’Oregon. Par contre, elles ont semblé moins efficaces sur les grands arbustes présentant des feuilles à forte pubescence. Les traitements chimiques par triclopyr ou imazapyr n'ont pas donné de bons résultats sur l’arbuste, et ont eu des conséquences négatives sur les plantes et les invertébrés indigènes qui auraient été en contact avec les produits pulvérisés.
 
-Le badigeonnage à l’herbicide des  souches coupées, dans les 5 à 15 minutes après la coupe, ont donné de meilleurs résultats qu’une pulvérisation sur les feuilles. Il a été recommandé d'ajouter au mélange herbicide une teinture afin de reconnaître les souches déjà traitées (Tallent-Halsell & Watt, 2009).** Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
+Le badigeonnage à l’herbicide des  souches coupées, dans les 5 à 15 minutes après la coupe, ont donné de meilleurs résultats qu’une pulvérisation sur les feuilles. Il a été recommandé d'ajouter au mélange herbicide une teinture afin de reconnaître les souches déjà traitées (Tallent-Halsell & Watt, 2009). **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Après arrachage, la **plantation d’espèces indigènes** est préconisée afin de limiter la repousse des arbustes.
 
 En 2006, en Nouvelle-Zélande le **coléoptère** *Cleopus japonicus* (Curculionidae) a été introduit comme agent de lutte biologique. Des essais préliminaires en laboratoire ont montré que le coléoptère avait un effet négatif important sur la croissance du buddleia (Brockerhoff *et al*., 1999). Bien qu'il soit trop tôt pour juger de l'efficacité sur le terrain de cet agent, les premières évaluations ont indiqué que le coléoptère avait défolié environ 60% du feuillage sur des plants dans la zone immédiate du rejet (Tallent-Halsell & Watt, 2009).
-- **Autres méthodes de contrôle ou d’éradication** : Des** cultivars stériles** de buddleia ont été réalisés et sont actuellement vendus (Tallent-Halsell & Watt, 2009). Bien que les cultivars créés soient stériles, ils présentent toujours un risque d’envahissement par multiplication végétative. De nouvelles actions de création variétale de specimens stériles et non drageonnants sont en réflexion.
+- **Autres méthodes de contrôle ou d’éradication** : Des **cultivars stériles** de buddleia ont été réalisés et sont actuellement vendus (Tallent-Halsell & Watt, 2009). Bien que les cultivars créés soient stériles, ils présentent toujours un risque d’envahissement par multiplication végétative. De nouvelles actions de création variétale de specimens stériles et non drageonnants sont en réflexion.
 - **Méthodes inefficaces ou inappropriées** : Le **cerclage** n'est pas une technique adaptée à la gestion de cet arbuste, qui est très ramifié dès la base. La **taille** n'est pas non plus une technique de gestion adaptée car les individus repoussent plus vigoureusement (Gobierno de España, 2013).
 - **Gestion des déchets** : L’élimination des plantes arrachées ou coupées doit  impérativement se faire par **incinération** et non par compostage.
 - **Précautions** : Ne laisser aucun déchet végétal sur place susceptible de donner une nouvelle plante. Planter des espèces indigènes adaptées et couvrantes après chaque intervention.
@@ -92,9 +92,9 @@ Manche (2007) propose une estimation du coût de l’arrachage manuel au stade s
 - **Tallent-Halsell N. & Watt M., 2009.** The Invasive *Buddleja davidii* (Butterfly Bush). The Botanical Review, 75: 292-325.
 - **UICN France, 2015.** Les espèces exotiques envahissantes sur les sites d’entreprises. Livret 2 : Identifier et gérer les principales espèces, Paris, France, 96 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Buddleja davidii [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Buddleja davidii* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, LF, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=86869)
 
@@ -116,3 +116,12 @@ Manche (2007) propose une estimation du coût de l’arrachage manuel au stade s
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Buddleja davidii var. magnifica (E.H.Wilson) Rehder & E.H.Wilson, 1913 (cd_nom 144817)
+- Buddleja davidii var. nanhoensis (Chitt.) Rehder, 1924 (cd_nom 144818)
+- Buddleja davidii var. veitchianus (Veitch) Rehder, 1914 (cd_nom 144819)
+- Buddleja davidii var. wilsonii (E.H.Wilson) Rehder & E.H.Wilson, 1913 (cd_nom 144820)
+- Buddleja variabilis Hemsl., 1889 (cd_nom 86874)
+- Buddleja variabilis var. nanhoensis Chitt., 1922 (cd_nom 144821)
+- Buddleja variabilis var. veitchiana Veitch, 1905 (cd_nom 144822)

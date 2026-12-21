@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Pinguicula grandiflora subsp. longifolia (Ramond ex DC.) Nyman, 1881 (cd_nom 138816)
+- Pinguicula grandiflora var. longifolia (Ramond ex DC.) Benth., 1826 (cd_nom 620157)
+- Pinguicula longifolia subsp. longifolia Ramond ex DC., 1805 (cd_nom 138820)
+- Pinguicula vulgaris subsp. longifolia (Ramond ex DC.) Arcang., 1882 (cd_nom 138826)

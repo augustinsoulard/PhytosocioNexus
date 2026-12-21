@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Equisetum x alsaticum (H.P. Fuchs & Geissert) G. Phil., 1993 (cd_nom 621579)
+- Hippochaete x alsatica H.P.Fuchs & Geissert, 1980 (cd_nom 621580)

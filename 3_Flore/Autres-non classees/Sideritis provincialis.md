@@ -37,3 +37,23 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Sideritis brachyphylla Gand., 1889 (cd_nom 123208)
+- Sideritis endressii subsp. provincialis (Jord. & Fourr. ex Rouy) Coulomb, 2000 (cd_nom 154932)
+- Sideritis endressii var. mathonii Coulomb, 2000 (cd_nom 154568)
+- Sideritis endressii var. provincialis (Jord. & Fourr. ex Rouy) Coulomb, 2000 (cd_nom 154569)
+- Sideritis ficta Gand., 1889 (cd_nom 123234)
+- Sideritis hirsuta auct. non L., 1753 p.p. (cd_nom 1037121)
+- Sideritis hirsuta var. provincialis Jord. & Fourr. ex Rouy, 1892 (cd_nom 151696)
+- Sideritis homonyma Gand., 1889 (cd_nom 123256)
+- Sideritis laeta Gand., 1889 (cd_nom 123271)
+- Sideritis leucocephala Gand., 1889 (cd_nom 123276)
+- Sideritis longisepala Gand., 1889 (cd_nom 123282)
+- Sideritis mediterranea Gand., 1889 (cd_nom 123288)
+- Sideritis myriotricha Gand., 1889 (cd_nom 123296)
+- Sideritis nemausensis Jord. & Fourr., 1869 (cd_nom 123298)
+- Sideritis provincialis Jord. & Fourr., 1869 (cd_nom 123316)
+- Sideritis reflexifolia Gand., 1889 (cd_nom 123322)
+- Sideritis scordioides auct. non L., 1759 p.p. (cd_nom 123333)
+- Sideritis telonensis Gand., 1889 (cd_nom 123342)

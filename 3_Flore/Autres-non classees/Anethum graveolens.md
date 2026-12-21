@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Anethum arvense Salisb., 1796 (cd_nom 82689)
+- Anethum benevolens Lunell (cd_nom 82690)
+- Anethum pusillum All., 1773 (cd_nom 82696)
+- Anethum segetum L., 1771 (cd_nom 618768)
+- Ferula graveolens (L.) Chevall., 1827 (cd_nom 98024)
+- Ferula graveolens Spreng., 1813 (cd_nom 618769)
+- Pastanica graveolens Bernh., 1800 (cd_nom 618767)
+- Pastinaca anethum Spreng., 1820 (cd_nom 112538)
+- Peucedanum anethum Baill., 1884 (cd_nom 112840)
+- Peucedanum graveolens (L.) Clarke, 1879 (cd_nom 112856)
+- Peucedanum graveolens (L.) Benth. & Hook., 1867 (cd_nom 615222)
+- Selinum anethum Roth, 1788 (cd_nom 122314)

@@ -35,3 +35,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Festuca caesia Sm., 1808 (cd_nom 98122)
+- Festuca cinerea subsp. caesia (Sm.) Stohr, 1960 (cd_nom 134496)
+- Festuca cinerea var. liviensis (Verg.) Breistr., 1962 (cd_nom 146679)
+- Festuca duriuscula var. caesia (Sm.) Husn., 1898 (cd_nom 146700)
+- Festuca duriuscula var. longifolia (Thuill.) Holandre, 1829 (cd_nom 146723)
+- Festuca duriuscula var. longifolia N.H.F.Desp., 1838 (cd_nom 146724)
+- Festuca glauca subsp. caesia (Sm.) K.Richt., 1890 (cd_nom 134528)
+- Festuca glauca var. longifolia (Thuill.) Loisel., 1806 (cd_nom 146799)
+- Festuca glauca var. longifolia Mérat, 1812 (cd_nom 146800)
+- Festuca involuta Roem. & Schult., 1817 (cd_nom 98307)
+- Festuca liviensis (Verg.) Markgr.-Dann., 1978 (cd_nom 98345)
+- Festuca longifolia subsp. longifolia Thuill., 1799 (cd_nom 134551)
+- Festuca oceanica Gand., 1891 (cd_nom 98416)
+- Festuca ovina subsp. liviensis (Verg.) O.Bolòs, Masalles & Vigo, 1988 (cd_nom 134583)
+- Festuca ovina var. caesia Wahlenb., 1824 (cd_nom 146869)
+- Festuca ovina var. caesia (Sm.) Sm., 1824 (cd_nom 146870)
+- Festuca ovina var. liviensis Verg., 1928 (cd_nom 146888)
+- Festuca ovina var. longifolia (Thuill.) Asch. & Graebn., 1900 (cd_nom 146889)
+- Festuca ovina var. senneniana Litard., 1945 (cd_nom 146899)

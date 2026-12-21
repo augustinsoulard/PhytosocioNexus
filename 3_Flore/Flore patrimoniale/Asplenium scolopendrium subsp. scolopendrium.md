@@ -31,3 +31,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 2
+
+## Synonymes
+- Phyllitis scolopendrium subsp. scolopendrium (L.) Newman, 1844 (cd_nom 161146)

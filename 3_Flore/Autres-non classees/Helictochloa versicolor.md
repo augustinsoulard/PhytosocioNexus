@@ -35,3 +35,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Avena alpina Honck., 1782 (cd_nom 85198)
+- Avena alpina Latourr., 1785 (cd_nom 85200)
+- Avena pratensis var. scheuchzeri Jess., 1879 (cd_nom 144158)
+- Avena scheuchzeri All., 1785 (cd_nom 85359)
+- Avena versicolor Vill., 1779 (cd_nom 85397)
+- Avena versicolor var. villarsiana St.-Yves, 1931 (cd_nom 144210)
+- Avenastrum versicolor (Vill.) Fritsch, 1897 (cd_nom 85417)
+- Avenochloa versicolor (Vill.) Holub, 1962 (cd_nom 85429)
+- Avenula scheuchzeri Dumort. ex E.Salisb., 1947 (cd_nom 85442)
+- Avenula versicolor (Vill.) Laínz, 1974 (cd_nom 85447)
+- Helictotrichon versicolor (Vill.) Pilg., 1938 (cd_nom 101128)
+- Heuffelia scheuchzeri Schur, 1866 (cd_nom 101524)

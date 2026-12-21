@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Rangium viridissimum (Lindl.) Ohwi, 1932 (cd_nom 621276)

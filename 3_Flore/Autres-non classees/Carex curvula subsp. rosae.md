@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Carex rosae (Gilomen) Holub, 1977 (cd_nom 88838)
+- Carex rosae H.E.Hess & Landolt (cd_nom 88839)

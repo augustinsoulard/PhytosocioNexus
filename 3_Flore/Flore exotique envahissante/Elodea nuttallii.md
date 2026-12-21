@@ -39,11 +39,11 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Les herbiers denses d'*Elodea nuttalii* menacent la flore aquatique indigène en monopolisant l’espace et les ressources en lumière. Ils peuvent ainsi contribuer localement à diminuer la diversité spécifique et accentuent le risque d'anoxie.
+**Impacts écologiques** : **D'après la bibliographie:** Les herbiers denses d'*Elodea nuttalii* menacent la flore aquatique indigène en monopolisant l’espace et les ressources en lumière. Ils peuvent ainsi contribuer localement à diminuer la diversité spécifique et accentuent le risque d'anoxie.
 Dépérissant en partie l’hiver, la plante accélère également la sédimentation des matières organiques et donc l’eutrophisation des eaux et l’envasement du milieu. Cette plante se révèle très compétitive dans les milieux riches en azote ammoniacal et en phosphore.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La prolifération d'*Elodea nuttalii* peut occasionner une gêne pour la pratique de la pêche et, dans une moindre mesure, entraver la navigation lorsque la plante s’enroule autour des hélices des bateaux. Elle peut également obstruer les tuyaux d’adduction des industries.
-**Aspects positifs** : **D'après la bibliographie : ***Elodea nuttalii* constitue une très bonne ressource alimentaire pour l'avifaune aquatique herbivore et un excellent habitat pour les invertébrés. Elle est vendue comme plante d'aquarium aux vertus oxygénantes. Parmi les valorisations potentielles on trouve les agrocarburants, la carbonisation hydrothermale (piégeage du carbone) ou encore l'utilisation pharmaceutique (traitement contre l'hyperplasie) (Zenhsdorf *et al.*, 2015).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La prolifération d'*Elodea nuttalii* peut occasionner une gêne pour la pratique de la pêche et, dans une moindre mesure, entraver la navigation lorsque la plante s’enroule autour des hélices des bateaux. Elle peut également obstruer les tuyaux d’adduction des industries.
+**Aspects positifs** : **D'après la bibliographie:** *Elodea nuttalii* constitue une très bonne ressource alimentaire pour l'avifaune aquatique herbivore et un excellent habitat pour les invertébrés. Elle est vendue comme plante d'aquarium aux vertus oxygénantes. Parmi les valorisations potentielles on trouve les agrocarburants, la carbonisation hydrothermale (piégeage du carbone) ou encore l'utilisation pharmaceutique (traitement contre l'hyperplasie) (Zenhsdorf *et al.*, 2015).
 
 **Gestion** :
 - **Prévention** : Éviter d'introduire l'élodée à feuilles étroites dans la nature. Cette espèce est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -99,9 +99,9 @@ Manche (2007) propose une estimation du coût de l’arrachage manuel. Il est de
 - **Weber E., 2003.** Invasive plant species of the world – a reference guided to environmental weeds. CABI Publishing. Wallingford, UK, 548 p.
 - **Zehnsdorf A., Hussnerb A., Eismannc F., Rönicked H. & Melzer A., 2015.** Management options of invasive *Elodea nuttallii* and *Elodea canadensis*. *Limnologica*, 51: 110–117.
 
-**Citation recommandée** : **CBNMed, 2021**. Elodea nuttallii [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Elodea nuttallii* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, MR, MLB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=95983)
 
@@ -123,3 +123,6 @@ Manche (2007) propose une estimation du coût de l’arrachage manuel. Il est de
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Anacharis nuttallii Planch., 1849 (cd_nom 82297)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Centranthus x angustifolioides H.Lév., 1917 (cd_nom 89890)
+- Centranthus x gillotii Giraudias, 1890 (cd_nom 89892)
+- Valeriana rubra var. intermedia Schleich., 1821 (cd_nom 998491)

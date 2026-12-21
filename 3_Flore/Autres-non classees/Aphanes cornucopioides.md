@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Alchemilla arvensis subsp. cornucopioides (Lag.) Jahand. & Maire, 1932 (cd_nom 131063)
+- Alchemilla cornucopioides (Lag.) Roem. & Schult., 1818 (cd_nom 81060)

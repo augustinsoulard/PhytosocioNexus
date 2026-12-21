@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium boreale proles dumosum (Jord.) Rouy, 1905 (cd_nom 153293)
+- Hieracium boreale subsp. dumosum (Jord.) Sudre, 1902 (cd_nom 135477)
+- Hieracium boreale subsp. quercetorum (Jord. ex Boreau) Sudre, 1907 (cd_nom 135479)
+- Hieracium gallicum Jord., 1849 (cd_nom 101998)
+- Hieracium grandidentatum Jord. ex Boreau, 1857 (cd_nom 102031)
+- Hieracium quercetorum Jord. ex Boreau, 1857 (cd_nom 102442)
+- Hieracium sabaudum subsp. dumosum (Jord.) Zahn, 1923 (cd_nom 136342)
+- Hieracium sabaudum subsp. grandidentatum (Jord. ex Boreau) Zahn, 1923 (cd_nom 136345)

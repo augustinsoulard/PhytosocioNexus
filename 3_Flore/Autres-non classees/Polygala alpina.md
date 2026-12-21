@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Polygala alpina subsp. alpina (DC.) Steud., 1821 (cd_nom 139038)
+- Polygala amara var. alpina DC., 1805 (cd_nom 149878)
+- Polygala glacialis Brügger, 1860 (cd_nom 114556)
+- Polygala nivea Miégev., 1865 (cd_nom 114574)

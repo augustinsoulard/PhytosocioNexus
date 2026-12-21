@@ -50,3 +50,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Oryza formosana Masam. & Suzuki, 1936 (cd_nom 111790)
+- Oryza rubribarbis (Desv.) Steud., 1821 (cd_nom 111792)
+- Oryza sativa var. rubribarbis Desv., 1813 (cd_nom 620071)

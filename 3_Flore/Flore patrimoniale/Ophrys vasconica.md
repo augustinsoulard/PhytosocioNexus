@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys fusca subsp. vasconica O.Danesch & E.Danesch, 1969 (cd_nom 138299)
+- Ophrys omegaifera subsp. vasconica (O.Danesch & E.Danesch) Kreutz, 2004 (cd_nom 719276)

@@ -34,3 +34,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dianthus filiformis Lam., 1779 (cd_nom 94736)
+- Dianthus saxifragus L., 1753 (cd_nom 94819)
+- Gypsophila saxifraga (L.) L., 1759 (cd_nom 100689)
+- Imperatia filiformis Moench, 1794 (cd_nom 103566)
+- Imperatia saxifraga (L.) Degen, 1937 (cd_nom 103567)
+- Kohlrauschia saxifraga (L.) Dandy, 1957 (cd_nom 104691)
+- Tunica saxifraga (L.) Scop., 1771 (cd_nom 127984)

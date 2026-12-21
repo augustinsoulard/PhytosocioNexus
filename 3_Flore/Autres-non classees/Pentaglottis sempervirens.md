@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Anchusa sempervirens L., 1753 (cd_nom 82404)
+- Buglossa sempervirens (L.) Gray, 1821 (cd_nom 86887)
+- Buglossum sempervirens (L.) All., 1785 (cd_nom 86902)
+- Caryolopha sempervirens (L.) Fisch. & Trautv., 1837 (cd_nom 89271)

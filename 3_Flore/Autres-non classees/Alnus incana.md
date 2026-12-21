@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Alnus lanuginosa Gilib., 1792 (cd_nom 81571)
+- Betula alnus var. incana L., 1753 (cd_nom 144278)
+- Betula incana (L.) Pall., 1784 (cd_nom 85891)
+- Betula incana (L.) L.f., 1782 (cd_nom 1024895)

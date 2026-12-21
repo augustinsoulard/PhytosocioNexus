@@ -38,3 +38,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Ceratophyllum demersum var. cristatum (Spruce) K.Schum. (cd_nom 770524)
+- Ceratophyllum granulosum Schur, 1866 (cd_nom 90211)
+- Ceratophyllum haynaldianum Borbás, 1884 (cd_nom 90212)
+- Ceratophyllum inerme Dumort., 1827 (cd_nom 90213)
+- Ceratophyllum laeve Lam., 1779 (cd_nom 90215)
+- Ceratophyllum lleranae Fassett (cd_nom 770523)
+- Ceratophyllum muticum Cham., 1829 (cd_nom 90218)
+- Ceratophyllum submersum subsp. submersum L., 1763 (cd_nom 133168)
+- Ceratophyllum verrucosum Gray, 1821 (cd_nom 90226)
+- Ceratophyllum verruculosum Rich., 1810 (cd_nom 90227)

@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Knautia sylvatica var. sambucifolia Godet, 1853 (cd_nom 147966)
+- Knautia x alleizettei Szabó, 1934 (cd_nom 104564)
+- Knautia x sequanica Szabó, 1934 (cd_nom 104572)
+- Trichera x sambucifolia (Godet) Holub, 1998 (cd_nom 127143)

@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Salix x gyoerffyi Gáyer (cd_nom 120389)
+- Salix x richenii Murr, 1923 (cd_nom 120509)
+- Salix x thomasiana (Rchb.) Gürke, 1897 (cd_nom 120553)
+- Salix x thomasiana Rchb., 1849 (cd_nom 620584)

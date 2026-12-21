@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Amoria glomerata (L.) Soják, 1980 (cd_nom 82151)
+- Micrantheum glomeratum (L.) C.Presl, 1831 (cd_nom 108485)
+- Microphyton glomeratum (L.) Fourr., 1868 (cd_nom 108511)
+- Trifolium axillare Phil., 1893 (cd_nom 127235)

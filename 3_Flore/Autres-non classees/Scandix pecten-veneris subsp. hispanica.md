@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scandix hispanica Boiss., 1844 (cd_nom 121441)
+- Scandix macrorhyncha C.A.Mey., 1843 (cd_nom 121444)
+- Scandix pecten-veneris subsp. macrorhyncha (C.A.Mey.) Rouy & E.G.Camus, 1901 (cd_nom 140751)
+- Wylia hispanica (Boiss.) Bubani, 1899 (cd_nom 130136)

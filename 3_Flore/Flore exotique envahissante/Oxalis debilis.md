@@ -49,3 +49,20 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acetosella debilis (Kunth) Kuntze, 1891 (cd_nom 79855)
+- Acetosella martiana (Zucc.) Kuntze, 1891 (cd_nom 79858)
+- Ionoxalis martiana (Zucc.) Small, 1903 (cd_nom 103672)
+- Oxalis bipunctata A.St.-Hil., 1825 (cd_nom 111865)
+- Oxalis bulbillifera Herter, 1956 (cd_nom 111868)
+- Oxalis corymbosa DC., 1824 (cd_nom 111877)
+- Oxalis debilis subsp. corymbosa (DC.) O.Bolòs & Vigo, 1990 (cd_nom 138499)
+- Oxalis debilis var. corymbosa (DC.) Lourteig, 1980 (cd_nom 149145)
+- Oxalis debilis var. debilis Kunth, 1822 (cd_nom 138500)
+- Oxalis huilensis R.Knuth, 1927 (cd_nom 111892)
+- Oxalis macrophylla Kunth, 1822 (cd_nom 111902)
+- Oxalis martiana Zucc., 1825 (cd_nom 111903)
+- Oxalis multibulbosa Turcz., 1863 (cd_nom 111905)
+- Oxalis urbica A.St.-Hil., 1825 (cd_nom 111926)
+- Sassia debilis (Kunth) Holub, 1997 (cd_nom 120883)

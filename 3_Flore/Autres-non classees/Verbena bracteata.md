@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 3
+
+## Synonymes
+- Verbena bracteosa Michx., 1803 (cd_nom 621341)

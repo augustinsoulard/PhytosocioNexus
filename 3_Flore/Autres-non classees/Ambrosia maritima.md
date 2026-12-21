@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Y
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Ambrosia senegalensis DC., 1836 (cd_nom 82090)

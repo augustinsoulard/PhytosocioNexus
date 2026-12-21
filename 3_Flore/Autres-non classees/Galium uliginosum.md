@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Galium spinulosum Mérat, 1812 (cd_nom 99548)
+- Galium supinum Lam., 1779 (cd_nom 99551)
+- Galium sylvaticum subsp. supinum Arcang., 1882 (cd_nom 134943)
+- Galium uliginosum var. meratianum Rouy, 1903 (cd_nom 147336)

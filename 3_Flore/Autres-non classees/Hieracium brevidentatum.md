@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Hieracium lachenalii subsp. brevidentatum (Jord. ex Boreau) Zahn, 1934 (cd_nom 154811)
+- Hieracium vulgatum subsp. brevidentatum (Jord. ex Boreau) Zahn, 1921 (cd_nom 136523)

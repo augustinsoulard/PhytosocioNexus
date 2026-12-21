@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Arnoseris clavata Bubani, 1899 (cd_nom 83888)
+- Arnoseris pusilla Gaertn., 1791 (cd_nom 83891)
+- Hyoseris exigua Salisb., 1796 (cd_nom 103199)
+- Hyoseris minima L., 1753 (cd_nom 103204)
+- Lapsana gracilis Lam., 1779 (cd_nom 105021)
+- Lapsana minima (L.) All., 1785 (cd_nom 105024)
+- Lapsana pusilla Willd., 1803 (cd_nom 105028)

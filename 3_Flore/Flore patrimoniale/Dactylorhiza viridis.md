@@ -38,3 +38,24 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Coeloglossum bracteatum (Muhl. ex Willd.) Parl., 1860 (cd_nom 92093)
+- Coeloglossum islandicum (Lindl.) Kom., 1927 (cd_nom 92095)
+- Coeloglossum viride (L.) Hartm., 1820 (cd_nom 92097)
+- Coeloglossum viride subsp. bracteatum (Muhl. ex Willd.) K.Richt., 1890 (cd_nom 133397)
+- Coeloglossum viride subsp. islandicum (Lindl.) Selander, 1950 (cd_nom 1054607)
+- Entaticus viridis (L.) Gray, 1822 (cd_nom 96095)
+- Gymnadenia viridis (L.) Rich., 1817 (cd_nom 161951)
+- Habenaria viridis (L.) R.Br., 1813 (cd_nom 100699)
+- Orchis batrachites Schrank, 1786 (cd_nom 110805)
+- Orchis bracteata Muhl. ex Willd., 1805 (cd_nom 110810)
+- Orchis virens Scop., 1771 (cd_nom 111015)
+- Orchis viridis (L.) Crantz, 1769 (cd_nom 111017)
+- Peristylus islandicus Lindl., 1835 (cd_nom 112717)
+- Peristylus viridis (L.) Lindl., 1835 (cd_nom 112718)
+- Platanthera viridis (L.) Lindl., 1829 (cd_nom 114017)
+- Satyrium alpinum F.W.Schmidt, 1793 (cd_nom 120932)
+- Satyrium ferrugineum F.W.Schmidt, 1793 (cd_nom 120939)
+- Satyrium fuscum Huds., 1762 (cd_nom 120940)
+- Satyrium viride L., 1753 (cd_nom 120948)

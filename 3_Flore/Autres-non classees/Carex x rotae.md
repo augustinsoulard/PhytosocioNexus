@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carex x solstitialis Figert, 1889 (cd_nom 89099)
+- Vignea x rotae (De Not.) Soják, 1980 (cd_nom 129429)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Potentilla argentea auct. non L., 1753 (cd_nom 985121)
+- Potentilla argentea var. neglecta (Baumg.) Nyman, 1865 (cd_nom 150074)

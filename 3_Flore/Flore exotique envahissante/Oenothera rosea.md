@@ -52,3 +52,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Hartmannia gauroides Spach, 1835 (cd_nom 100753)
+- Hartmannia rosea (Aiton) G.Don, 1839 (cd_nom 100754)
+- Xylopleurum roseum (Aiton) Raim., 1893 (cd_nom 130561)

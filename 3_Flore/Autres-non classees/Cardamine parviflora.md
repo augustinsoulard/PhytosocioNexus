@@ -37,3 +37,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera parviflora (L.) E.H.L.Krause, 1902 (cd_nom 93389)

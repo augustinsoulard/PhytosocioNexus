@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arachnites speculum (Link) Tod., 1842 (cd_nom 83450)
+- Ophrys scolopax auct. non Cav., 1793, sensu Willd., 1805 (cd_nom 110467)

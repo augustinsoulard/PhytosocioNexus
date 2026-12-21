@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Erica ciliata Bubani, 1899 (cd_nom 96666)
+- Ericodes ciliare (L.) Kuntze, 1891 (cd_nom 96721)

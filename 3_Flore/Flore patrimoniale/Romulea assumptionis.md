@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Romulea columnae subsp. assumptionis (Font Quer) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 620456)

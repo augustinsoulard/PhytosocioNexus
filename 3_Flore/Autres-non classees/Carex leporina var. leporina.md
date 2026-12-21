@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Carex argyroglochin Hornem., 1821 (cd_nom 88353)
+- Carex leporina proles argyroglochin (Hornem.) Rouy, 1912 (cd_nom 154607)
+- Carex leporina subsp. argyroglochin (Hornem.) P.Fourn., 1928 (cd_nom 154758)
+- Carex leporina var. argyroglochin (Hornem.) W.D.J.Koch, 1838 (cd_nom 154312)
+- Carex ovalis var. argyroglochin (Hornem.) De Langhe & Lambinon, 1973 (cd_nom 145212)
+- Carex ovalis var. ovalis Gooden., 1794 (cd_nom 145213)
+- Vignea argyroglochin (Hornem.) Rchb., 1830 (cd_nom 129364)

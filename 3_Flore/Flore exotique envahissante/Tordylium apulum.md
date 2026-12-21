@@ -56,3 +56,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Condylocarpus apulus (L.) Hoffm., 1816 (cd_nom 92229)
+- Condylocarpus humilis W.D.J.Koch, 1824 (cd_nom 92230)
+- Tordylium grandiflorum Moench, 1794 (cd_nom 126832)
+- Tordylium humile Desf., 1798 (cd_nom 126833)
+- Tordylium insulare Clarke, 1813 (cd_nom 126834)
+- Tordylium rugulosum Gand., 1883 (cd_nom 126842)

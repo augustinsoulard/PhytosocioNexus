@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carex balbisii Schkuhr ex Spreng., 1815 (cd_nom 88370)
+- Carex extensa var. nana Husn., 1905 (cd_nom 145155)
+- Carex extensa var. nervosa (Desf.) Barbey, 1884 (cd_nom 145156)
+- Carex extensa var. tenuifolia DC., 1815 (cd_nom 145157)
+- Carex nervosa Desf., 1799 (cd_nom 88716)
+- Trasus extensus (Gooden.) Gray, 1821 (cd_nom 127097)

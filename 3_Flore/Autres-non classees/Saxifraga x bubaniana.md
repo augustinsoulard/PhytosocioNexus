@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga groenlandica subsp. obscura (Gren. & Godr.) Bonnier & Layens, 1894 (cd_nom 140640)
+- Saxifraga x grenieri Luizet (cd_nom 121241)
+- Saxifraga x obscura Gren. & Godr., 1848 (cd_nom 121269)

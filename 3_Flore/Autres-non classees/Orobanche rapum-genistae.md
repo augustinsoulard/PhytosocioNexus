@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Catodiacrum foetidum Dulac, 1867 (cd_nom 89360)
+- Orobanche benthamii Timb.-Lagr., 1874 (cd_nom 111475)
+- Orobanche bracteosa Nyman, 1881 (cd_nom 620065)
+- Orobanche insolita J.A.Guim., 1904 (cd_nom 111574)
+- Orobanche lobelii Noulet, 1837 (cd_nom 111595)
+- Orobanche palatina F.W.Schultz, 1850 (cd_nom 111622)
+- Orobanche rapum Wallr., 1825 (cd_nom 111646)
+- Orobanche rapum-genistae proles benthamii (Timb.-Lagr.) Rouy, 1909 (cd_nom 153575)
+- Orobanche rapum-genistae subsp. benthamii (Timb.-Lagr.) P.Fourn., 1937 (cd_nom 138479)
+- Orobanche rapum-genistae subsp. rapum-genistae Thuill., 1799 (cd_nom 138481)
+- Orobanche rapum-genistae var. bracteosa Reut., 1847 (cd_nom 620066)
+- Orobanche sarothamnophya St.-Lag., 1880 (cd_nom 111667)

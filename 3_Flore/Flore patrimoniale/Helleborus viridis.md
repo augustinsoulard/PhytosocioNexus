@@ -38,3 +38,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Helleboraster viridis (L.) Moench, 1794 (cd_nom 101160)
+- Helleborus bocconei auct. non Ten., 1823, sensu E.Fourn., 1875 (cd_nom 101184)
+- Helleborus brevicaulis Jord. & Fourr., 1868 (cd_nom 1079660)
+- Helleborus occidentalis Reut., 1869 (cd_nom 101197)
+- Helleborus personatii Masclef, 1889 (cd_nom 101200)
+- Helleborus viridis [rang non précisé] occidentalis (Reut.) P.Fourn., 1936 (cd_nom 147630)
+- Helleborus viridis subsp. occidentalis (Reut.) Schiffn., 1889 (cd_nom 135276)
+- Helleborus viridis subsp. viridis L., 1753 (cd_nom 135277)
+- Helleborus viridis var. occidentalis (Reut.) Nyman, 1878 (cd_nom 147629)
+- Helleborus viridis var. occidentalis (Reut.) Rouy & Foucaud, 1893 (cd_nom 1079661)
+- Helleborus viridis var. personatii (Masclef) Rouy & Foucaud, 1893 (cd_nom 147631)
+- Helleborus viridis var. stenophyllus Rouy & Foucaud, 1893 (cd_nom 147632)
+- Helleborus viridis var. subalpinus Gave, 1891 (cd_nom 147633)
+- Helleborus viridis var. subalpinus Gave ex Rouy & Foucaud, 1893 (cd_nom 1079662)

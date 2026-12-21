@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Eleocharis austriaca Hayek, 1910 (cd_nom 95892)
+- Eleocharis palustris subsp. austriaca (Hayek) Podp., 1929 (cd_nom 134054)
+- Scirpus austriacus (Hayek) Asch. & Graebn. (cd_nom 161630)
+- Scirpus palustris subsp. austriacus (Hayek) Posp. (cd_nom 140770)

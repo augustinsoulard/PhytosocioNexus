@@ -40,3 +40,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cyperus supinus (L.) Missbach & E.H.L.Krause, 1900 (cd_nom 94020)
+- Isolepis mesantha Nees, 1834 (cd_nom 103872)
+- Isolepis oryzetorum Steud., 1855 (cd_nom 103878)
+- Isolepis pentasticha Boeckeler, 1859 (cd_nom 103881)
+- Isolepis proxima Steud., 1855 (cd_nom 103886)
+- Isolepis similissima Steud., 1855 (cd_nom 103900)
+- Isolepis supina (L.) R.Br., 1810 (cd_nom 103904)
+- Schoenoplectus supinus (L.) Palla, 1888 (cd_nom 121554)
+- Schoenus junceus Willd., 1794 (cd_nom 121573)
+- Scirpus erectus Poir., 1805 (cd_nom 121710)
+- Scirpus halleri Vitman, 1790 (cd_nom 121725)
+- Scirpus lateralis Retz., 1786 (cd_nom 121736)
+- Scirpus melanospermus C.A.Mey., 1831 (cd_nom 121748)
+- Scirpus setaceus Lam., 1779 (cd_nom 121786)
+- Scirpus supinus L., 1753 (cd_nom 121791)

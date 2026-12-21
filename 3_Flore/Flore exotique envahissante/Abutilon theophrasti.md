@@ -48,15 +48,15 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** **O** ***N*** ***D***
 
-**Impacts écologiques** : **D'après la bibliographie : **L'impact environnemental d'*A. theophrasti* reste faible : l'espèce n'est pas connue comme étant envahissante en végétation naturelle (CABI, 2019).
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Adventice des cultures rare, mais localement très abondante provoquant une baisse des rendements en entrant en compétition avec les espèces cultivées (pour la lumière et les nutriments notamment). Les pertes peuvent s'élever, d'après la bibliographie, jusqu'à 70 à 80% des récoltes (par exemple pour le maïs, le soja, etc.). Cette espèce a également des effets allélopathiques sur certaines espèces en culture (Chauvel *et al.*, 2017), empêchant leur croissance ou leur germination. Elle peut aussi dégager une odeur particulière qui peut être gênante (CABI, 2019). Aux États-Unis, le coût estimé pour contrôler l'espèce s'élève à environ 304 millions d'euros (343 millions de dollars) en 1982 (CABI, 2019).
-**Aspects positifs** : **D'après la bibliographie : **En Chine, elle est utilisée pour ses fibres et comme plante médicinale pour soigner la fièvre, la dysenterie et les maux d’estomac (Chauvel *et al.*, 2017).
+**Impacts écologiques** : **D'après la bibliographie:** L'impact environnemental d'*A. theophrasti* reste faible : l'espèce n'est pas connue comme étant envahissante en végétation naturelle (CABI, 2019).
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Adventice des cultures rare, mais localement très abondante provoquant une baisse des rendements en entrant en compétition avec les espèces cultivées (pour la lumière et les nutriments notamment). Les pertes peuvent s'élever, d'après la bibliographie, jusqu'à 70 à 80% des récoltes (par exemple pour le maïs, le soja, etc.). Cette espèce a également des effets allélopathiques sur certaines espèces en culture (Chauvel *et al.*, 2017), empêchant leur croissance ou leur germination. Elle peut aussi dégager une odeur particulière qui peut être gênante (CABI, 2019). Aux États-Unis, le coût estimé pour contrôler l'espèce s'élève à environ 304 millions d'euros (343 millions de dollars) en 1982 (CABI, 2019).
+**Aspects positifs** : **D'après la bibliographie:** En Chine, elle est utilisée pour ses fibres et comme plante médicinale pour soigner la fièvre, la dysenterie et les maux d’estomac (Chauvel *et al.*, 2017).
 
 **Gestion** :
 - **Prévention** : Éviter de le planter.
 - **Méthodes de contrôle ou d’éradication manuelles** : L’**arrachage manuel** est réalisable sur les jeunes pousses mais n’est pas envisageable sur de grandes superficies.
-- **Méthodes de contrôle ou d’éradication mécaniques** : Dans les cultures, le** labour** permet de diminuer la viabilité de la banque de graines mais n'est efficace que dans des champs relativement petits.
+- **Méthodes de contrôle ou d’éradication mécaniques** : Dans les cultures, le **labour** permet de diminuer la viabilité de la banque de graines mais n'est efficace que dans des champs relativement petits.
 - **Méthodes de contrôle ou d’éradication chimiques** : D'après la bibliographie, certains herbicides sont efficaces pour limiter sa propagation en zones agricoles. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Trois agents potentiels de lutte biologique ont été étudiés pour limiter la propagation d’*Abutilon theophrasti* : une espèce de punaise de la famille des Rhopalidées (*Niesthrea lousianica*) et deux pathogènes fongiques des plantes ou mycoherbicides : *Gibberella baccata* et *Colletotrichum coccodes* (CABI, 2019). Lors d'essais sur le terrain, des applications de pré-levée de *Gibberella baccata* en forme de granules ont donné moins de 50% de résultats positifs entre 1982 et 1983 (CABI, 2019). Même si d’autres champignons ont été étudiés (*Glomerella cingulata* par exemple), ceux-ci ne causent pas suffisamment de mortalité sur les abutilons pour être considérés comme des agents de lutte biologique.
 - **Autres méthodes de contrôle ou d’éradication** : Étant donné qu’*Abutilon theophrasti* germe tout au long de la saison de culture, diverses pratiques sont nécessaires pour maintenir un contrôle efficace de cette espèce comprenant par exemple la mise en culture, le labour et les rotations de cultures (CABI, 2019).
@@ -83,9 +83,9 @@ Pour rappel, il est interdit d'utiliser des herbicides en milieux aquatiques à 
 - **Spencer N.R., 1984**. Velvetleaf,* Abutilon theophrasti* (Malvaceae), history and economic impact in the United States. Economic Botany, 38(4): 407-416.
 - **USDA Agricultural Research Service, 2020.** Germplasm Resources Information Network (GRIN-Taxonomy) [en ligne]. National Plant Germplasm System, National Germplasm Resources Laboratory, Beltsville, Maryland. Disponible sur : https://npgsweb.ars-grin.gov/gringlobal/taxonomydetail.aspx?id=757 (page consultée le 07/04/2020).
 
-**Citation recommandée** : **CBNMed, 2021**. ***Abutilon theophrasti* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Abutilon theophrasti* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, PB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=79684)
 
@@ -107,3 +107,13 @@ Pour rappel, il est interdit d'utiliser des herbicides en milieux aquatiques à 
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Abutilon avicennae Gaertn., 1791 (cd_nom 79680)
+- Abutilon behrianum F.Muell., 1855 (cd_nom 79681)
+- Abutilon pubescens Moench, 1794 (cd_nom 79683)
+- Malva abutilon (L.) E.H.L.Krause, 1902 (cd_nom 107223)
+- Sida abutilon L., 1753 (cd_nom 123184)
+- Sida tenax Salisb., 1796 (cd_nom 123192)
+- Sida tiliifolia Fisch., 1808 (cd_nom 123193)
+- Sida tiliifolia Fisch. ex DC., 1824 (cd_nom 1015601)

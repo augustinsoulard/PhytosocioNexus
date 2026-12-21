@@ -38,3 +38,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Bifolium cordatum (L.) Nieuwl., 1913 (cd_nom 993862)
+- Cymbidium cordatum (L.) Londes, 1811 (cd_nom 93767)
+- Diphryllum cordatum (L.) Beck, 1903 (cd_nom 95070)
+- Distomaea cordata (L.) Spenn., 1825 (cd_nom 95176)
+- Epipactis cordata (L.) DC., 1805 (cd_nom 96438)
+- Helleborine cordata (L.) F.W.Schmidt, 1793 (cd_nom 101163)
+- Listera cordata (L.) R.Br., 1813 (cd_nom 106367)
+- Listera cordata var. cordata (L.) R.Br., 1813 (cd_nom 762390)
+- Ophrys cordata L., 1753 (cd_nom 110374)
+- Pollinirhiza cordata (L.) Dulac, 1867 (cd_nom 114501)

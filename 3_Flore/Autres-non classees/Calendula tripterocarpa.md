@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Calendula platycarpa Coss., 1856 (cd_nom 87432)
+- Calendula platycarpa Coss. ex Batt., 1890 (cd_nom 938356)

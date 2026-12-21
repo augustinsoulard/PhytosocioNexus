@@ -51,3 +51,21 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crataegus serotina Salisb., 1796 (cd_nom 92906)
+- Cydonia communis Loisel., 1809 (cd_nom 93726)
+- Cydonia europaea Savi, 1811 (cd_nom 93727)
+- Cydonia lobata Bosc (cd_nom 93730)
+- Cydonia lusitanica Mill., 1768 (cd_nom 93731)
+- Cydonia maliformis Mill., 1768 (cd_nom 93732)
+- Cydonia oblonga subsp. maliformis (Mill.) Thell., 1912 (cd_nom 133584)
+- Cydonia oblonga subsp. pyriformis (Medik.) Thell., 1912 (cd_nom 133585)
+- Cydonia pyriformis Medik., 1793 (cd_nom 93735)
+- Cydonia sumboshia Buch.-Ham., 1825 (cd_nom 93737)
+- Cydonia sylvestris Risso, 1825 (cd_nom 93738)
+- Cydonia tomentosa K.Koch, 1853 (cd_nom 93739)
+- Cydonia umbato M.Roem., 1847 (cd_nom 93740)
+- Cydonia vulgaris Delarbre, 1800 (cd_nom 93741)
+- Cydonia vulgaris Pers., 1806 (cd_nom 619197)
+- Pyrus cydonia L., 1753 (cd_nom 116580)

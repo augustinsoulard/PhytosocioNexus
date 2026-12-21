@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Neslia apiculata Fisch., C.A.Mey. & Avé-Lall., 1842 (cd_nom 109589)
+- Neslia canescens Gand., 1875 (cd_nom 109590)
+- Neslia hispanica Porta, 1896 (cd_nom 109592)
+- Neslia paniculata auct. non (L.) Desv., 1815 (cd_nom 109593)
+- Neslia paniculata subsp. apiculata (Fisch., C.A.Mey. & Avé-Lall.) Maire & Weiller, 1967 (cd_nom 138066)
+- Neslia thracica Velen., 1891 (cd_nom 109595)
+- Vogelia apiculata (Fisch., C.A.Mey. & Avé-Lall.) Vierh., 1921 (cd_nom 129971)
+- Vogelia paniculata auct. non (L.) Hornem., 1815, sensu P.Fourn., 1936 (cd_nom 129972)
+- Vogelia paniculata proles apiculata (Fisch., C.A.Mey. & Avé-Lall.) P.Fourn., 1936 (cd_nom 154219)
+- Vogelia thracica (Velen.) Hand.-Mazz., 1913 (cd_nom 719207)

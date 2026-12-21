@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Chrysobotrya intermedia Spach, 1835 (cd_nom 91102)
+- Ribes fragrans Lodd., 1830 (cd_nom 117759)

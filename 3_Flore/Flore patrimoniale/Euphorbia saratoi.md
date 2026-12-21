@@ -37,3 +37,24 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Euphorbia boissieriana (Woronow) Prokh., 1949 (cd_nom 97464)
+- Euphorbia esula f. linariifolia G.Froel., 1888 (cd_nom 1009090)
+- Euphorbia esula subsp. orientalis (Boiss.) Molero & Rovira, 1992 (cd_nom 134369)
+- Euphorbia esula subsp. saratoi (Ardoino) P.Fourn., 1936 (cd_nom 134372)
+- Euphorbia esula subsp. tommasiniana auct. non (Bertol.) Kuzmanov, 1979, sensu A.R.Sm. & Tutin, 1968 (cd_nom 134374)
+- Euphorbia esula var. pseudotenuifolia Sennen, 1911 (cd_nom 1009087)
+- Euphorbia graminifolia subsp. tommasiniana auct. non (Bertol.) Oudejans, 1989 (cd_nom 134389)
+- Euphorbia intercedens Podp., 1922 (cd_nom 97715)
+- Euphorbia jucula Prodán, 1953 (cd_nom 97717)
+- Euphorbia podperae Croizat, 1947 (cd_nom 97719)
+- Euphorbia tommasiniana auct. non Bertol., 1842 (cd_nom 97689)
+- Euphorbia uralensis auct. non Fisch. ex Link, 1822, sensu Kerguélen, 1987 (cd_nom 97692)
+- Euphorbia virgata auct. non Waldst. & Kit., 1805, sensu P.Fourn., 1936 (cd_nom 97702)
+- Euphorbia virgata subsp. tommasiniana auct. non (Bertol.) Nyman, 1881 (cd_nom 134420)
+- Euphorbia virgata var. orientalis Boiss., 1862 (cd_nom 619428)
+- Euphorbia virgultosa Klokov, 1955 (cd_nom 97704)
+- Euphorbia waldsteinii subsp. orientalis (Boiss.) Oudejans, 1990 (cd_nom 134421)
+- Euphorbia waldsteinii subsp. saratoi (Ardoino) Oudejans, 1992 (cd_nom 134422)
+- Tithymalus boissierianus Woronow, 1931 (cd_nom 619429)

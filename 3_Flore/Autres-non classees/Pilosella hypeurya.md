@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Hieracium hoppeanum auct. non Schult., 1814, sensu P.Fourn., 1936 (cd_nom 160240)
+- Hieracium hypeuryum Peter, 1884 (cd_nom 102750)
+- Hieracium hypeuryum subsp. lamprocomum Nägeli & Peter (cd_nom 619649)
+- Hieracium lamprocomum (Nägeli & Peter) Üksip, 1960 (cd_nom 102753)

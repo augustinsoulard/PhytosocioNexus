@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Taraxacum andorriense Sahlin, 1984 (cd_nom 125497)
+- Taraxacum dens-leonis subsp. pyrenaicum (Reut.) R.C.V.Douin, 1923 (cd_nom 141512)
+- Taraxacum hyoseridifolium Arv.-Touv. & Marcailhou, 1892 (cd_nom 719177)
+- Taraxacum monotropum Sahlin, 1984 (cd_nom 125665)
+- Taraxacum poodes Sahlin, 1984 (cd_nom 719181)

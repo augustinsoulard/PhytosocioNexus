@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Convolvulus cardiosepalus Boiss., 1879 (cd_nom 92310)
+- Convolvulus dorycnioides De Not., 1844 (cd_nom 92315)
+- Convolvulus euxinus Petrov, 1935 (cd_nom 92318)
+- Convolvulus leptosepalus Gand., 1876 (cd_nom 92330)
+- Convolvulus longipilus Gand., 1876 (cd_nom 92333)
+- Convolvulus terminalis Salisb., 1796 (cd_nom 92362)
+- Convolvulus villiflorus Gand., 1876 (cd_nom 92367)
+- Nemostima cantabrica (L.) Raf., 1838 (cd_nom 109492)

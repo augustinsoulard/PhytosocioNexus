@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Phyteuma gaussenii Chouard, 1952 (cd_nom 113377)
+- Phyteuma graminifolium Sieber, 1822 (cd_nom 113379)
+- Phyteuma hemisphaericum var. graminifolium Rouy, 1908 (cd_nom 149443)
+- Phyteuma hemisphaericum var. subacaule Rouy, 1908 (cd_nom 149444)
+- Phyteuma intermedium Hegetschw., 1825 (cd_nom 113384)
+- Phyteuma serratoides Chouard, 1952 (cd_nom 113405)
+- Rapunculus hemisphaericus (L.) Mill., 1768 (cd_nom 117398)

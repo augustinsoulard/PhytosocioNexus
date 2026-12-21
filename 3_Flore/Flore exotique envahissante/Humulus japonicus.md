@@ -36,12 +36,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J A **S** **O** N D
 
-**Impacts écologiques** : **Local : **En région Occitanie : Elle colonise les berges exondées du Gardon et les friches. Dans le Gard, la richesse spécifique mesurée dans des quadrats envahis est diminuée de 50% par rapport à celle mesurée dans des quadrats non envahis. (Agence de l'eau RMC, 2016)
+**Impacts écologiques** : **Local:** En région Occitanie : Elle colonise les berges exondées du Gardon et les friches. Dans le Gard, la richesse spécifique mesurée dans des quadrats envahis est diminuée de 50% par rapport à celle mesurée dans des quadrats non envahis. (Agence de l'eau RMC, 2016)
 
-**D'après la bibliographie : **Formation de peuplement dense et monospécifique altérant les habitats et menace fortement les ripisylves (accélération de l’érosion des berges).
+**D'après la bibliographie:** Formation de peuplement dense et monospécifique altérant les habitats et menace fortement les ripisylves (accélération de l’érosion des berges).
 Cette plante apporte un fort ombrage du sol et monopolise les ressources, favorisant une grande compétitivité avec les plantes indigènes et pouvant entrainer l'asphyxie des autres plantes herbacées et ligneuses
-**Impacts sanitaires** : **D'après la bibliographie : **Le pollen de cette plante est allergènes. Des dermatites pourraient aussi être déclenchées par contact avec la peau.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les risques de concurrence avec les cultures agricoles ont été estimés très faible en contexte méditerranéen.
+**Impacts sanitaires** : **D'après la bibliographie:** Le pollen de cette plante est allergènes. Des dermatites pourraient aussi être déclenchées par contact avec la peau.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les risques de concurrence avec les cultures agricoles ont été estimés très faible en contexte méditerranéen.
 
 **Gestion** :
 - **Prévention** : Éviter de le planter. Depuis juillet 2019, **cette espèce est règlementée** en France et sur l'ensemble du territoire européen, il est interdit de l’introduire sur le territoire national, la détenir, la transporter, la colporter, l’utiliser, l’échanger, la mettre en vente, la vendre ou l’acheter (article L411-6 du Code de l’environnement)
@@ -72,9 +72,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Val'hor**. Code de conduite plantes envahissantes. https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Wildland Weeds Management and Research, 1999**. Weed Notes : Humulus japonicus **Siebold & Zucc*.* [en ligne]. https://www.invasive.org/gist/moredocs/humjap01.pdf (page consultée le 09/03/2021)
 
-**Citation recommandée** : **CBNMed, 2024**. **Humulus japonicus** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr* *Auteurs CBNMed : KD, MH, CC, CS, MLB, MF* *Révision : 2024*
-**Auteurs CBNMed** : KD, MH, CC, CS, MLB, MF* *Révision : 2024*
-**Révision** : 2024*
+**Citation recommandée** : **CBNMed, 2024**. *Humulus japonicus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr
+**Auteurs CBNMed** : KD, MH, CC, CS, MLB, MF
+**Révision** : 2024
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=103030)
 
@@ -84,3 +84,8 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Liste rouge nationale** : NA
 * **Indicatrice zone humide** : Oui
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Antidesma scandens Lour., 1790 (cd_nom 160043)
+- Humulopsis scandens (Lour.) Grudz., 1988 (cd_nom 927679)
+- Humulus scandens (Lour.) Merr., 1935 (cd_nom 103032)

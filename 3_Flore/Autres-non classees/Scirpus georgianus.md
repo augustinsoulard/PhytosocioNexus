@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Scirpus atrovirens subsp. georgianus (R.M.Harper) Verloove & Lambinon, 2011 (cd_nom 789308)
+- Scirpus atrovirens var. georgianus (R.M.Harper) Fernald, 1921 (cd_nom 613603)

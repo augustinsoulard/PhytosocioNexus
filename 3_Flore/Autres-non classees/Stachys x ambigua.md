@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Stachys palustris subsp. ambigua (Sm.) Arcang., 1882 (cd_nom 141413)
+- Stachys palustris var. ambigua (Sm.) Hook., 1838 (cd_nom 1036854)
+- Stachys x germanicoides H. Lév., 1917 (cd_nom 124828)

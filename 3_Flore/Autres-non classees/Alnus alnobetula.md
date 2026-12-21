@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Betula alnobetula Ehrh., 1783 (cd_nom 85877)
+- Duschekia alnobetula (Ehrh.) Pouzar, 1982 (cd_nom 95635)

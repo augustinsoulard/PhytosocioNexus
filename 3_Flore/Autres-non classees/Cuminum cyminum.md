@@ -19,3 +19,11 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Cuminum hispanicum Bunge, 1852 (cd_nom 93565)
+- Cuminum odorum Salisb., 1796 (cd_nom 93566)
+- Cyminon longeinvolucellatum St.-Lag., 1880 (cd_nom 93772)
+- Ligusticum cuminum Crantz, 1767 (cd_nom 105923)
+- Luerssenia cyminum (L.) Kuntze, 1891 (cd_nom 106751)
+- Selinum cuminum E.H.L.Krause, 1904 (cd_nom 122340)

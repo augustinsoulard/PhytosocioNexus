@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Buergeria stellata Siebold. & Zucc., 1845 (cd_nom 1015186)
+- Magnolia kobus var. stellata (Siebold & Zucc.) Blackburn, 1955 (cd_nom 719350)

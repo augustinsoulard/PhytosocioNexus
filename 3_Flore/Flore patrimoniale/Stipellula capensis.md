@@ -38,3 +38,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Stipa capensis Thunb., 1794 (cd_nom 125134)
+- Stipa capensis var. tortilis (Desf.) Breistr., 1950 (cd_nom 152055)
+- Stipa humilis Brot., 1804 (cd_nom 125149)
+- Stipa paleacea auct. non Vahl, 1791, sensu Sm., 1806 (cd_nom 125168)
+- Stipa retorta Cav., 1795 (cd_nom 125178)
+- Stipa seminuda Hornem., 1813 (cd_nom 125180)
+- Stipa tenacissima Ucria, 1789 (cd_nom 125188)
+- Stipa tortilis Desf., 1798 (cd_nom 125192)
+- Stipella capensis (Thunb.) Röser & Hamasha, 2012 (cd_nom 717570)

@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Teucrium aristatum subsp. aristatum Pérez Lara, 1889 (cd_nom 718602)
+- Teucrium aristatum subsp. cravense (Maire, Molin. & Tallon) J.-M.Tison, 2010 (cd_nom 620897)
+- Teucrium cravense Maire, Molin. & Tallon, 1947 (cd_nom 125987)

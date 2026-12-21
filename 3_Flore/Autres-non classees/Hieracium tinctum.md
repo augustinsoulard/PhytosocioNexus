@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium asperatum Jord. ex Boreau, 1857 (cd_nom 101657)
+- Hieracium laceratum Jord. ex Boreau, 1857 (cd_nom 102104)
+- Hieracium maculatum subsp. asperatum (Jord. ex Boreau) Zahn, 1921 (cd_nom 135906)
+- Hieracium maculatum subsp. laceratum (Jord. ex Boreau) Zahn, 1921 (cd_nom 135913)
+- Hieracium maculatum subsp. tinctum (Jord. ex Boreau) Zahn, 1921 (cd_nom 135924)
+- Hieracium murorum proles asperatum (Jord. ex Boreau) Rouy, 1905 (cd_nom 153321)
+- Hieracium picturatum Jord. ex Boreau, 1857 (cd_nom 102348)

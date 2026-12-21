@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chenopodium oleraceum (L.) E.H.L. Krause, 1901 (cd_nom 90772)
+- Spinacia glabra Mill., 1768 (cd_nom 124615)
+- Spinacia inermis Moench, 1794 (cd_nom 124616)
+- Spinacia oleracea subsp. inermis (Moench) Čelak., 1871 (cd_nom 141386)
+- Spinacia oleracea subsp. inermis (Moench) Arcang., 1882 (cd_nom 141387)
+- Spinacia oleracea subsp. spinosa (Moench) Arcang., 1882 (cd_nom 141388)
+- Spinacia oleracea subsp. spinosa (Moench) Čelak., 1871 (cd_nom 141389)
+- Spinacia spinosa Moench, 1794 (cd_nom 124618)

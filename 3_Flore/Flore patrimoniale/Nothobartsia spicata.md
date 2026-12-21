@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alicosta spicata (Ramond) Dulac, 1867 (cd_nom 81249)
+- Bartsia fagonii Lapeyr., 1813 (cd_nom 85605)
+- Bartsia spicata Ramond, 1800 (cd_nom 85616)
+- Euphrasia fagonii Bubani, 1897 (cd_nom 97751)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca rubra var. cyrnea St.-Yves & Litard., 1925 (cd_nom 146966)
+- Festuca vizzavonae Ronniger, 1918 (cd_nom 98609)

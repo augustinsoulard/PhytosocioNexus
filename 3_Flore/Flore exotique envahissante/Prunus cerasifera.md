@@ -49,3 +49,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Prunus cerasifera subsp. myrobolana (L.) P.Fourn., 1936 (cd_nom 139418)
+- Prunus cerasifera subsp. myrobolana (L.) C.K.Schneid., 1906 (cd_nom 139419)
+- Prunus cerasifera var. cerasifera Ehrh., 1784 (cd_nom 150257)
+- Prunus cerasifera var. myrobolana (L.) Maire, 1980 (cd_nom 150258)
+- Prunus divaricata Ledeb., 1824 (cd_nom 116066)
+- Prunus domestica subsp. cerasifera (Ehrh.) Arcang., 1882 (cd_nom 139430)
+- Prunus domestica var. cerasifera (Ehrh.) Poir., 1804 (cd_nom 150276)
+- Prunus domestica var. myrobolana L., 1753 (cd_nom 150281)
+- Prunus myrobolana (L.) Loisel., 1812 (cd_nom 116098)
+- Prunus myrobolana (L.) Desf., 1804 (cd_nom 116099)

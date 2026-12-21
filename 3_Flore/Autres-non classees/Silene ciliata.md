@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Oncerum ciliatum (Pourr.) Dulac, 1867 (cd_nom 110084)
+- Silene ciliata subsp. ciliata Pourr., 1788 (cd_nom 141121)
+- Silene ciliata subsp. geniculata (Pourr.) Nyman, 1878 (cd_nom 141122)
+- Silene ciliata var. angustifolia Willk., 1856 (cd_nom 151773)
+- Silene geniculata Pourr., 1788 (cd_nom 123487)
+- Silene pourretii Poir., 1817 (cd_nom 123598)
+- Silene stellata Lapeyr., 1813 (cd_nom 123640)

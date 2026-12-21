@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ostrya carpinifolia Scop., 1771 (cd_nom 111837)
+- Ostrya italica Spach, 1841 (cd_nom 111838)
+- Ostrya italica subsp. carpinifolia (Scop.) H.J.P.Winkl., 1904 (cd_nom 138489)
+- Ostrya virginiana subsp. carpinifolia (Scop.) Briq., 1910 (cd_nom 154877)
+- Ostrya vulgaris Willd., 1805 (cd_nom 111839)

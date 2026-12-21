@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Alsinastrum galiifolium Schur, 1853 (cd_nom 81692)
+- Elatine hippuroidea St.-Lag., 1880 (cd_nom 95859)
+- Elatine verticillata Lam., 1779 (cd_nom 95879)
+- Elatinella alsinastrum (L.) Opiz, 1852 (cd_nom 95880)
+- Potamopitys alsinastrum (L.) Fourr., 1868 (cd_nom 115387)
+- Rhizium verticillatum Dulac, 1867 (cd_nom 117649)

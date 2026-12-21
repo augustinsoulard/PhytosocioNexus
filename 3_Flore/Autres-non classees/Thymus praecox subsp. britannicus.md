@@ -37,3 +37,24 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Thymus arcticus (Durand) Ronniger, 1924 (cd_nom 985246)
+- Thymus britannicus Ronniger, 1924 (cd_nom 126494)
+- Thymus camaresiensis H.J.Coste, 1897 (cd_nom 126498)
+- Thymus drucei Ronniger, 1924 (cd_nom 126515)
+- Thymus longicaulis auct. non C.Presl, 1826 (cd_nom 788789)
+- Thymus neglectus Ronniger, 1924 (cd_nom 1012167)
+- Thymus polytrichus subsp. arcticus (Durand) Debray, 1977 (cd_nom 141700)
+- Thymus polytrichus subsp. britannicus (Ronniger) Kerguélen, 1987 (cd_nom 141701)
+- Thymus polytrichus subsp. ligusticus (Briq.) Stace, 2006 (cd_nom 1030943)
+- Thymus polytrichus var. drucei (Ronniger) P.D.Sell, 2009 (cd_nom 1030940)
+- Thymus polytrichus var. neglectus (Ronniger) P.D.Sell, 2009 (cd_nom 1030942)
+- Thymus praecox subsp. arcticus (Durand) Jalas, 1970 (cd_nom 141704)
+- Thymus praecox subsp. ligusticus (Briq.) Paiva & Salgueiro, 1994 (cd_nom 620923)
+- Thymus serpyllum subsp. arcticus (Durand) Hyl., 1945 (cd_nom 1030938)
+- Thymus serpyllum subsp. britannicus (Ronniger) P. Fourn., 1938 (cd_nom 141724)
+- Thymus serpyllum subsp. britannicus (Ronniger) Litard., 1928 (cd_nom 141725)
+- Thymus serpyllum subsp. ligusticus (Briq.) Cout., 1907 (cd_nom 141742)
+- Thymus serpyllum var. arcticus Durand, 1856 (cd_nom 620924)
+- Thymus serpyllum var. ligusticus Briq., 1895 (cd_nom 620930)

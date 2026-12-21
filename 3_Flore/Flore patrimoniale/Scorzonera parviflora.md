@@ -39,3 +39,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Scorzonera caricifolia Pall., 1776 (cd_nom 121943)
+- Scorzonera cypria Kotschy, 1865 (cd_nom 121948)
+- Scorzonera halophila DC., 1838 (cd_nom 121957)
+- Scorzonera humilis subsp. parviflora (Jacq.) H.J.Coste, 1906 (cd_nom 140811)

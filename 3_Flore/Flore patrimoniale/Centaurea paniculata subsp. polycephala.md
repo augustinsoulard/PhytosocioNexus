@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acosta polycephala (Jord.) Holub, 1977 (cd_nom 80099)
+- Centaurea paniculata proles polycephala Rouy, 1905 (cd_nom 152949)
+- Centaurea paniculata proles polycephala (Jord.) Rouy, 1904 (cd_nom 152950)
+- Centaurea polycephala Jord., 1847 (cd_nom 89668)

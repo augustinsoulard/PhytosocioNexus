@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Polygala badensis Spenn., 1829 (cd_nom 114532)
+- Polygala depressa Wender., 1831 (cd_nom 114551)
+- Polygala lioranii Jord.Puyf., 1872 (cd_nom 114564)
+- Polygala mutabilis Dumort., 1827 (cd_nom 114571)
+- Polygala paludosa Boenn. ex Rchb., 1831 (cd_nom 114578)
+- Polygala pyxophylla Rchb., 1831 (cd_nom 114584)
+- Polygala serpyllacea Weihe, 1826 (cd_nom 114588)
+- Polygala vulgaris subsp. depressa (Wender.) Bonnier & Layens, 1894 (cd_nom 139061)
+- Polygala vulgaris subsp. serpyllacea (Weihe) Rouy & Foucaud, 1896 (cd_nom 139073)

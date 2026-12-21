@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Alsinanthus trinervius (L.) Fourr., 1868 (cd_nom 81690)
+- Alsine trinervia (L.) Crantz, 1766 (cd_nom 161682)
+- Alsinella trinervia (L.) Gray, 1821 (cd_nom 81816)
+- Arenaria nervosa Lam., 1779 (cd_nom 83625)
+- Arenaria trinervia L., 1753 (cd_nom 83673)
+- Moehringia erecta Martrin-Donos, 1864 (cd_nom 619952)
+- Moehringia trinervia var. erecta (Martrin-Donos) Rouy & Foucaud, 1896 (cd_nom 148752)
+- Strophium trinervium (L.) Dulac, 1867 (cd_nom 125232)

@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Epilobium alpinum auct. non L., 1753 (cd_nom 96129)
+- Epilobium alpinum subsp. anagallidifolium (Lam.) Čelak., 1875 (cd_nom 154941)
+- Epilobium athelespermum subsp. alpinum H.Lév. (cd_nom 134110)
+- Epilobium dielsii H.Lév., 1906 (cd_nom 96162)
+- Epilobium lactiflorum Hausskn., 1879 (cd_nom 96188)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Diplotaxis humilis var. delphinensis Rouy, 1882 (cd_nom 146194)

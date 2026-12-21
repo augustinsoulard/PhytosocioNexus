@@ -29,3 +29,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Acacia armata R.Br., 1813 (cd_nom 718872)

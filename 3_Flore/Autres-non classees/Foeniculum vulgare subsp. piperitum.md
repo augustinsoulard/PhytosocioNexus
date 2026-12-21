@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Anethum foeniculum var. piperitum (Ucria) DC., 1813 (cd_nom 143551)
+- Anethum piperitum Ucria, 1796 (cd_nom 82695)
+- Foeniculum capillaceum subsp. piperitum (Ucria) Rouy & E.G.Camus, 1901 (cd_nom 134689)
+- Foeniculum divaricatum auct. non Griseb., 1843 (cd_nom 789077)
+- Foeniculum piperitum (Ucria) C.Presl, 1826 (cd_nom 98752)
+- Foeniculum piperitum DC., 1830 (cd_nom 98753)
+- Foeniculum piperitum (Ucria) Sweet, 1826 (cd_nom 945067)
+- Foeniculum vulgare var. piperitum (Ucria) Burnat, 1906 (cd_nom 147100)
+- Meum piperinum Colla, 1834 (cd_nom 108466)

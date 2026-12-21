@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Alsine umbellata (L.) Lam., 1779 (cd_nom 81797)
+- Arenaria glutinosa M.Bieb., 1808 (cd_nom 83581)
+- Arenaria umbellata (L.) Clairv., 1811 (cd_nom 83675)
+- Cerastium murale Salisb., 1796 (cd_nom 90060)
+- Cerastium umbellatum (L.) Crantz, 1766 (cd_nom 90115)
+- Holosteum imberbe J.Gay, 1845 (cd_nom 102916)
+- Holosteum umbellatum subsp. umbellatum L., 1753 (cd_nom 136657)
+- Meyera umbellata (L.) Bubani, 1901 (cd_nom 108474)
+- Stellaria triandra de Bary, 1815 (cd_nom 125043)

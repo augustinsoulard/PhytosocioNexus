@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Anemonoides blanda (Schott & Kotschy) Holub, 1973 (cd_nom 718894)

@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Cytisanthus horridus (Vahl) Gams, 1923 (cd_nom 94083)
+- Cytisanthus horridus var. lugdunensis (Jord.) P.Fourn., 1936 (cd_nom 145879)
+- Echinospartum horridum (Vahl) Rothm., 1941 (cd_nom 95723)
+- Echinospartum horridum (Vahl) Fourr., 1868 (cd_nom 95724)
+- Genista erinacea Gilib., 1798 (cd_nom 979915)
+- Genista horrida proles erinacea (Gilib.) Rouy, 1897 (cd_nom 153249)
+- Genista lugdunensis Jord., 1852 (cd_nom 619299)
+- Lygoplis horridum (Vahl) Raf., 1838 (cd_nom 107050)
+- Spartium horridum Vahl, 1790 (cd_nom 124452)
+- Telinaria horrida (Vahl) C.Presl, 1845 (cd_nom 125848)

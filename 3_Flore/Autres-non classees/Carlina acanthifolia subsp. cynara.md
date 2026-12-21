@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Carlina acanthifolia var. aurea Cariot & St.-Lag., 1889 (cd_nom 145246)
+- Carlina acanthifolia var. cynara (Pourr. ex DC.) Steud., 1821 (cd_nom 145247)
+- Carlina cynara Pourr. ex DC., 1827 (cd_nom 89156)

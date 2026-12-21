@@ -38,3 +38,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Scandicium stellatum (Banks & Sol.) Thell., 1919 (cd_nom 121426)
+- Scandix fedtschenkoana Koso-Pol., 1916 (cd_nom 121438)
+- Scandix manjurkiana Tamamsch., 1932 (cd_nom 121445)
+- Scandix pinnatifida Vent., 1801 (cd_nom 121452)

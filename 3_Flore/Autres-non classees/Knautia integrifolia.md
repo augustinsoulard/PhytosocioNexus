@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Knautia arvensis var. integrifolia (L.) Coult., 1823 (cd_nom 613538)
+- Knautia granatensis Pau, 1922 (cd_nom 104534)
+- Knautia hybrida (All.) Coult., 1828 (cd_nom 104535)
+- Knautia integrifolia subsp. integrifolia (L.) Bertol., 1836 (cd_nom 137014)
+- Knautia urvillei Coult., 1828 (cd_nom 104561)
+- Scabiosa bellidifolia Lam., 1779 (cd_nom 121320)
+- Scabiosa hybrida All., 1789 (cd_nom 121355)
+- Scabiosa integrifolia L., 1753 (cd_nom 121358)
+- Scabiosa integrifolia subsp. hybrida (All.) Arcang., 1882 (cd_nom 140730)
+- Scabiosa trichotoma Moench, 1794 (cd_nom 121415)

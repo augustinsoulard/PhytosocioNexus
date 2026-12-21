@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Buxus arborescens (L.) Mill., 1768 (cd_nom 87137)
+- Buxus myrtifolia Lam., 1785 (cd_nom 87142)
+- Buxus sempervirens var. arborescens L., 1753 (cd_nom 144867)
+- Buxus sempervirens var. suffruticosa L., 1753 (cd_nom 144868)
+- Buxus suffruticosa (L.) Mill., 1768 (cd_nom 87144)

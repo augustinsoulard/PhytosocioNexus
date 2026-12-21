@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Plantaginella crassifolia (Forssk.) Fourr., 1869 (cd_nom 113798)
+- Plantago carnosa Poir., 1792 (cd_nom 113827)
+- Plantago falcifolia Salisb., 1796 (cd_nom 113855)
+- Plantago hirsuta Thunb., 1794 (cd_nom 113871)
+- Plantago maritima subsp. crassifolia (Forssk.) Holmboe, 1914 (cd_nom 138906)
+- Plantago thunbergii Poir., 1816 (cd_nom 113980)

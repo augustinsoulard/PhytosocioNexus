@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Passerina nivalis Ramond, 1801 (cd_nom 112525)
+- Passerina tinctoria proles nivalis (Ramond) Rouy, 1910 (cd_nom 153605)
+- Thymelaea nivalis (Ramond) Meisn., 1857 (cd_nom 126472)
+- Thymelaea tinctoria proles nivalis (Ramond) P.Fourn., 1936 (cd_nom 620915)
+- Thymelaea tinctoria var. nivalis (Ramond) Lange, 1861 (cd_nom 1078239)

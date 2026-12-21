@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Anthemis nobilis L., 1753 (cd_nom 82863)
+- Anthemis nobilis var. multiplex N.H.F.Desp., 1838 (cd_nom 143565)
+- Anthemis odorata Lam., 1779 (cd_nom 82864)
+- Chamomilla nobilis (L.) Godr., 1843 (cd_nom 90555)
+- Lyonnetia abrotanifolia Webb, 1838 (cd_nom 107053)
+- Ormenis nobilis (L.) Coss. & Germ., 1845 (cd_nom 111307)

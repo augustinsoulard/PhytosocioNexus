@@ -44,9 +44,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F **M** **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **En Australie, l'ail inodore envahit des milieux naturels. En effet, *Nothoscordum borbonicum* est considéré comme une "mauvaise herbe" environnementale à Victoria (Australie du Sud), en Nouvelle-Galles du Sud et en Australie occidentale. Bien que cette espèce soit commune en tant que "mauvaise herbe" de jardin dans de grandes parties du sud et de l’est de l’Australie, elle est surtout préoccupante lorsqu’elle s’installe dans des milieux fragiles (côtes rocheuses, zones humides, estuaires et dunes de sable côtières par exemple).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
+**Impacts écologiques** : **D'après la bibliographie:** En Australie, l'ail inodore envahit des milieux naturels. En effet, *Nothoscordum borbonicum* est considéré comme une "mauvaise herbe" environnementale à Victoria (Australie du Sud), en Nouvelle-Galles du Sud et en Australie occidentale. Bien que cette espèce soit commune en tant que "mauvaise herbe" de jardin dans de grandes parties du sud et de l’est de l’Australie, elle est surtout préoccupante lorsqu’elle s’installe dans des milieux fragiles (côtes rocheuses, zones humides, estuaires et dunes de sable côtières par exemple).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** l'ail inodore, et ne pas le rejeter dans la nature.
@@ -62,9 +62,9 @@ sources:
 - **Mifsud S., 2021**. *Nothoscordum borbonicum* (faux ail parfumé) [en ligne]. MaltaWildPlants. Disponible sur : http://www.maltawildplants.com/AMRY/Nothoscordum_borbonicum.php (page consultée le 30/04/2021)
 - **Queensland Government, 2016**. *Nothoscordum borbonicum* Kunth [en ligne]. Weeds of Australia. Biosecurity Queensland Edition. Disponible sur : https://keyserver.lucidcentral.org/weeds/data/media/Html/nothoscordum_borbonicum.htm (page consultée le 14/01/2020)
 
-**Citation recommandée** : ** CBNMed, 2021.** Nothoscordum borbonicum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MLB, KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Nothoscordum borbonicum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=109711)
 
@@ -86,3 +86,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium fragrans auct. non Vent., 1801, sensu H.J.Coste, 1905 (cd_nom 81384)
+- Allium inodorum auct. non Aiton, 1789 p.p. (cd_nom 81404)
+- Milla x borbonica (Kunth) Baker, 1877 (cd_nom 708698)
+- Nothoscordum fragrans auct. non (Vent.) Kunth, 1843, sensu Guin. & R.Vilm., 1978 (cd_nom 109713)
+- Nothoscordum gracile auct. non (Aiton) Stearn, 1986 (cd_nom 1047921)
+- Nothoscordum inodorum auct. non (Aiton) G.Nicholson, 1887, sensu P.Fourn., 1935 (cd_nom 109715)
+- Nothoscordum nidulans Phil., 1896 (cd_nom 109716)

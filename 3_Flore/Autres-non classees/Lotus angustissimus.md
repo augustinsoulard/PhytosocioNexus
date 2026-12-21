@@ -38,3 +38,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Lotus angustifolius Gouan, 1764 (cd_nom 106633)
+- Lotus angustissimus subsp. angustissimus L., 1753 (cd_nom 137435)
+- Lotus angustissimus var. erectus Gren. & Godr., 1848 (cd_nom 148414)
+- Lotus angustissimus var. maritimus Rouy, 1899 (cd_nom 148415)
+- Lotus angustissimus var. medius Rouy, 1899 (cd_nom 148416)
+- Lotus ciliatus Ten., 1815 (cd_nom 106647)
+- Lotus diffusus Sm., 1813 (cd_nom 106661)
+- Lotus gracilis Waldst. & Kit., 1812 (cd_nom 106674)
+- Lotus hispidus subsp. angustissimus (L.) Batt., 1889 (cd_nom 137462)
+- Lotus hispidus subsp. levieri (Heldr.) Nyman, 1878 (cd_nom 137463)
+- Lotus oligoceratos Scop., 1786 (cd_nom 106693)
+- Lotus palustris Willd., 1802 (cd_nom 106695)
+- Lotus praetermissus Kuprian., 1937 (cd_nom 106703)
+- Lotus thessalus Hayek, 1926 (cd_nom 106721)
+- Mullaghera variabilis Bubani, 1899 (cd_nom 108862)

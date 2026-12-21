@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Ammophila arundinacea Host, 1809 (cd_nom 82140)
+- Arundo arenaria L., 1753 (cd_nom 84152)
+- Calamagrostis arenaria (L.) Roth, 1788 (cd_nom 87208)
+- Phalaris ammophila Link, 1821 (cd_nom 112969)
+- Phalaris maritima Nutt., 1818 (cd_nom 113005)
+- Psamma arenaria (L.) Roem. & Schult., 1817 (cd_nom 116176)
+- Psammites littoralis St.-Lag., 1880 (cd_nom 116183)

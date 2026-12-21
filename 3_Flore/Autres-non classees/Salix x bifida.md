@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x costei P.Fourn., 1928 (cd_nom 120331)
+- Salix x superincana Zabel (cd_nom 120550)
+- Salix x wichurae Pokorny, 1864 (cd_nom 120571)

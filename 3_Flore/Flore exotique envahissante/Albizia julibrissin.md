@@ -33,3 +33,11 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Acacia julibrissin (Durazz.) Willd., 1806 (cd_nom 79696)
+- Acacia nemu auct. non Willd., 1806 (cd_nom 79703)
+- Albizia isembergiana Benth., 1842 (cd_nom 81012)
+- Albizia nemu auct. non (Willd.) Benth., 1842 (cd_nom 81015)
+- Mimosa julibrissin (Durazz.) Scop., 1786 (cd_nom 108572)
+- Mimosa speciosa Thunb., 1794 (cd_nom 108576)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Digitalis orientalis auct. non Mill., 1768 (cd_nom 161487)

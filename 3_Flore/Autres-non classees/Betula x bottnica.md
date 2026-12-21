@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Betula x fennica Dörfl., 1902 (cd_nom 85916)
+- Betula x plettkei Junge, 1905 (cd_nom 85919)

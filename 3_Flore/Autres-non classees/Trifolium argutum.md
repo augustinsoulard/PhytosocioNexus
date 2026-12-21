@@ -22,3 +22,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Trifolium moriferum Boiss., 1849 (cd_nom 127396)
+- Trifolium ornatum Clarke, 1823 (cd_nom 127415)
+- Trifolium xerocephalum Fenzl, 1842 (cd_nom 127534)

@@ -36,3 +36,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Caprifolium distinctum Moench, 1794 (cd_nom 87823)
+- Caprifolium germanicum Röhl., 1796 (cd_nom 87827)
+- Caprifolium periclymenum (L.) Delarbre, 1800 (cd_nom 87834)
+- Caprifolium quercifolium Meigen, 1819 (cd_nom 87836)
+- Caprifolium sylvaticum Lam., 1779 (cd_nom 87839)
+- Caprifolium vulgare Borkh. (cd_nom 87841)
+- Euchylia verticillata Dulac, 1867 (cd_nom 97417)
+- Lonicera germanica F.Dietr., 1800 (cd_nom 106568)
+- Lonicera odora Salisb., 1796 (cd_nom 106577)
+- Lonicera pallidiflora Gand., 1875 (cd_nom 106579)
+- Lonicera periclymenum f. quercina (Weston) Rehder (cd_nom 153444)
+- Lonicera periclymenum var. halliana G.Nicholson (cd_nom 148407)
+- Lonicera periclymenum var. parviflora De Langhe (cd_nom 619877)
+- Lonicera periclymenum var. phyllantha Cariot & St.-Lag., 1889 (cd_nom 148408)
+- Lonicera periclymenum var. quercifolia Aiton, 1789 (cd_nom 148409)
+- Lonicera periclymenum var. quercina Weston (cd_nom 148410)
+- Lonicera serotina Gand., 1875 (cd_nom 106586)
+- Lonicera virescens Gand., 1875 (cd_nom 106590)
+- Periclymenum vulgare Gray, 1821 (cd_nom 112709)

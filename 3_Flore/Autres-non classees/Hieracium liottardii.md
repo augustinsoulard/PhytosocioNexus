@@ -21,3 +21,6 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Hieracium lanatum subsp. liottardii (Vill.) Bonnier & Layens, 1894 (cd_nom 135869)

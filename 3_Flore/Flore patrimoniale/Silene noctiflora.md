@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cucubalus noctiflorus (L.) Mill., 1768 (cd_nom 93511)
+- Elisanthe noctiflora (L.) Rupr., 1860 (cd_nom 95977)
+- Lychnis noctiflora (L.) Schreb., 1771 (cd_nom 106932)
+- Melandrium noctiflorum (L.) Fr., 1842 (cd_nom 107819)
+- Saponaria noctiflora (L.) Fenzl, 1840 (cd_nom 120821)
+- Silene pauciflora Kit., 1864 (cd_nom 123585)
+- Silene viscida Moench, 1794 (cd_nom 123681)

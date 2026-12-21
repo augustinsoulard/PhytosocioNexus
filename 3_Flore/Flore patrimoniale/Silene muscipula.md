@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ebraxis muscipula (L.) Tzvelev, 2001 (cd_nom 620716)
+- Muscipula australis Fourr., 1868 (cd_nom 108913)
+- Silene arvensis Loscos, 1877 (cd_nom 123398)
+- Silene bracteosa Bertol., 1847 (cd_nom 123420)
+- Silene corymbifera Bertol., 1840 (cd_nom 123453)
+- Silene muscipula subsp. bracteosa (Bertol.) Arcang., 1882 (cd_nom 141170)
+- Silene muscipula subsp. corymbifera (Bertol.) Arcang., 1882 (cd_nom 141171)
+- Silene muscipula subsp. stricta (L.) Malag. (cd_nom 141173)
+- Silene muscipula var. arvensis Rouy & Foucaud, 1896 (cd_nom 151806)
+- Silene muscipula var. bracteosa (Bertol.) Rouy & Foucaud, 1896 (cd_nom 151807)

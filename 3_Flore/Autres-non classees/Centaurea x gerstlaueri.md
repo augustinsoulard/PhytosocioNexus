@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Centaurea x drucei C.E.Britton, 1921 (cd_nom 89771)
+- Centaurea x moncktonii C.E.Britton, 1921 (cd_nom 89799)
+- Centaurea x nyhuusii Gugler, 1907 (cd_nom 89804)
+- Centaurea x surrejana C.E.Britton, 1921 (cd_nom 89822)

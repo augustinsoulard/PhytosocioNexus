@@ -21,3 +21,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus borreri subsp. uncinatus (P.J.Müll.) Asch. & Graebn., 1904 (cd_nom 140186)
+- Rubus pseudoinfestus H.E.Weber, 1989 (cd_nom 717504)
+- Rubus radula subsp. uncinatus (P.J.Müll.) Corb., 1894 (cd_nom 140268)
+- Rubus radula subsp. uncinatus (P.J.Müll.) Boulay, 1900 (cd_nom 140269)

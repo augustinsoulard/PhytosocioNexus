@@ -39,3 +39,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Stachys annua subsp. maritima (Gouan) Bonnier & Layens, 1894 (cd_nom 141401)
+- Stachys maritima Gouan ex L., 1767 (cd_nom 161942)

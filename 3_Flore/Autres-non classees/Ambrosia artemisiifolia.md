@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ambrosia artemisiifolia var. diversifolia Piper, 1906 (cd_nom 143451)
+- Ambrosia elata Salisb., 1796 (cd_nom 82083)
+- Ambrosia elatior L., 1753 (cd_nom 82084)
+- Ambrosia elatior var. artemisiifolia (L.) Farw., 1913 (cd_nom 143452)
+- Ambrosia media Rydb., 1910 (cd_nom 82088)
+- Ambrosia paniculata Michx., 1803 (cd_nom 948051)
+- Iva monophylla Walter, 1788 (cd_nom 103923)

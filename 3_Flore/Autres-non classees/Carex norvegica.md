@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex alpina Sw. ex H.J.Coste, 1906 (cd_nom 88336)
+- Carex alpina Sw. ex Wahlenb., 1803 (cd_nom 619015)
+- Carex halleri Gunnerus, 1772 (cd_nom 619016)
+- Carex vahlii Schkuhr, 1801 (cd_nom 162277)

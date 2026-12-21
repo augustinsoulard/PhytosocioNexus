@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Festuca credibilis Gand., 1891 (cd_nom 98167)
+- Festuca imponens Gand., 1891 (cd_nom 98294)
+- Festuca mucronata Arv.-Touv. & Dupuy, 1882 (cd_nom 98389)
+- Festuca rubescens Gand., 1891 (cd_nom 98511)
+- Festuca rubra subsp. pyrenaica (Reut.) Hack., 1881 (cd_nom 134630)
+- Festuca rubra var. pyrenaica (Reut.) Vallot, 1885 (cd_nom 146998)
+- Festuca stolonifera Miégev., 1863 (cd_nom 98557)
+- Festuca vincta Gand., 1891 (cd_nom 98606)
+- Festuca violacea subsp. pyrenaica (Reut.) Nyman, 1882 (cd_nom 134658)

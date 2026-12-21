@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula muralis Port. ex A.DC., 1830 (cd_nom 618975)

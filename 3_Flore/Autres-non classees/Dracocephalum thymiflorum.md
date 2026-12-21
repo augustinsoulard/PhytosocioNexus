@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dracocephalum thymiflorum L., 1759 (cd_nom 95409)
+- Ruyschiana thymiflora (L.) House, 1923 (cd_nom 1031630)
+- Zornia parviflora Moench, 1794 (cd_nom 130669)

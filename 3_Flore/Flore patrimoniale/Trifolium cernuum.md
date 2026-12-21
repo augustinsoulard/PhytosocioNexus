@@ -41,3 +41,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium cernuum subsp. perreymondii (Gren.) P.Fourn., 1936 (cd_nom 141847)
+- Trifolium cernuum var. intermedium Rouy, 1899 (cd_nom 152176)
+- Trifolium cernuum var. perreymondii (Gren.) Rouy, 1899 (cd_nom 152177)
+- Trifolium minutum Coss., 1848 (cd_nom 127392)
+- Trifolium parviflorum Perreym., 1833 (cd_nom 127428)
+- Trifolium parviflorum subsp. cernuum (Brot.) Vicioso (cd_nom 141882)
+- Trifolium perreymondii Gren., 1849 (cd_nom 127433)
+- Trifolium retusum subsp. cernuum (Brot.) Vicioso & Laínz, 1962 (cd_nom 141908)
+- Trifolium serrulatum Lag., 1816 (cd_nom 127474)

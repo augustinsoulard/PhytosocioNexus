@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Brassica campestris subsp. napus (L.) Hook.f., 1872 (cd_nom 132192)
+- Brassica pseudocolza H.Lév., 1910 (cd_nom 86418)
+- Brassica rapa subsp. napus (L.) Briq., 1913 (cd_nom 132215)
+- Brassica sativa subsp. napus (L.) Bonnier & Layens, 1894 (cd_nom 132224)
+- Crucifera napus (L.) E.H.L.Krause, 1902 (cd_nom 93387)
+- Rapa napus (L.) Mill., 1768 (cd_nom 117309)

@@ -37,3 +37,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Sparganium affine Schnizl., 1845 (cd_nom 124404)
+- Sparganium affine subsp. borderei (Focke) Rouy, 1912 (cd_nom 141330)
+- Sparganium affine subsp. borderei (Focke) P.Fourn., 1934 (cd_nom 141331)
+- Sparganium angustifolium var. multipedunculatum (Morong) Brayshaw (cd_nom 773089)
+- Sparganium borderei Focke, 1877 (cd_nom 124406)
+- Sparganium emersum var. multipedunculatum (Morong) Reveal, 1970 (cd_nom 773090)
+- Sparganium multipedunculatum (Morong) Rydb., 1905 (cd_nom 124411)
+- Sparganium natans auct. non L., 1753, sensu Gren. & Godr., 1856 (cd_nom 620842)
+- Sparganium simplex var. multipedunculatum Morong, 1888 (cd_nom 620843)

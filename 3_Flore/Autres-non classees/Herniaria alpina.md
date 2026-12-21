@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Herniaria alpestris Lam., 1789 (cd_nom 101393)
+- Herniaria ciliata Clairv., 1811 (cd_nom 101402)
+- Herniaria incana subsp. alpina (Chaix) Bonnier & Layens, 1894 (cd_nom 135319)

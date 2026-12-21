@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Calomecon orientale (L.) Spach, 1838 (cd_nom 87505)
+- Papaver grandiflorum Moench, 1794 (cd_nom 112313)
+- Papaver paucifoliatum (Trautv.) Fedde, 1909 (cd_nom 112345)
+- Papaver spectabile Salisb., 1796 (cd_nom 112365)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lycopodina denticulata (L.) Bubani, 1902 (cd_nom 106994)
+- Lycopodioides denticulata (L.) Kuntze, 1891 (cd_nom 959339)
+- Lycopodium denticulatum L., 1753 (cd_nom 107007)
+- Plananthus denticulatus (L.) P.Beauv., 1805 (cd_nom 1042473)

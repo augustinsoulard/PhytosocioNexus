@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Salix ciliata sensu DC., 1805 (cd_nom 119989)
+- Salix pyrenaica var. serrata Rouy, 1910 (cd_nom 151105)
+- Salix pyrenaica var. subrotunda Rouy, 1910 (cd_nom 151106)
+- Vimen pyrenaica (Gouan) Raf., 1838 (cd_nom 129458)

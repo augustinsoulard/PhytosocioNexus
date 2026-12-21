@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Plantago media subsp. stepposa (Kuprian.) Soó, 1967 (cd_nom 138910)
+- Plantago media subsp. urvilleana (Rapin) Hultén, 1971 (cd_nom 138911)
+- Plantago media var. urvilleana Rapin, 1827 (cd_nom 149552)
+- Plantago minor Pauquy, 1831 (cd_nom 113910)
+- Plantago monnieri Giraud, 1886 (cd_nom 113913)
+- Plantago stepposa Kuprian., 1937 (cd_nom 113971)
+- Plantago urvillei Opiz, 1838 (cd_nom 113987)

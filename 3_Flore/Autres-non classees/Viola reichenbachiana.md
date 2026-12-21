@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Viola arenicola Chabert, 1871 (cd_nom 129502)
+- Viola bertotii Souché, 1893 (cd_nom 129515)
+- Viola canina subsp. sylvestris Schnittsp., 1840 (cd_nom 142324)
+- Viola formosa Vuk., 1833 (cd_nom 129569)
+- Viola maculata Giraudias, 1886 (cd_nom 129617)
+- Viola silvatica Fries ex Hartm., 1841 (cd_nom 129695)
+- Viola silvatica subsp. reichenbachiana (Jord. ex Boreau) Syme, 1864 (cd_nom 142388)
+- Viola silvestris proles arenicola (Chabert) Rouy & Foucaud, 1896 (cd_nom 154663)
+- Viola sylvatica Fr. ex Hartm., 1841 (cd_nom 129710)
+- Viola sylvestris auct. non Lam., 1779 (cd_nom 129696)
+- Viola sylvestris proles reichenbachiana (Jord. ex Boreau) Bonnier (cd_nom 161592)
+- Viola sylvestris subsp. reichenbachiana (Jord. ex Boreau) Tourlet, 1908 (cd_nom 142401)
+- Viola sylvestris var. barbata Cariot & St.-Lag., 1889 (cd_nom 152566)
+- Viola wettsteinii K.Richt., 1887 (cd_nom 129739)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
-**Syn**. : ass. à Gouffeia arenarioides et Linaria supina Molin. 1934 ; Gouffeietum arenarioidis Molin. 1934. 
 
 **Physionomie** : Végétation herbacée vivace formée d’un mélange d’espèces vivaces et annuelles, au recouvrement très faible, marquée par les touffes diffuses d’[[Arenaria provincialis]] qui, lorsque les populations sont conséquentes, couvre l’éboulis d’une belle floraison blanche au mois de mai. Au niveau des éboulis inactifs en faible pente, un riche cortège d’espèces annuelles du Trachynion distachyae s’infiltre largement. 
 
@@ -31,3 +30,7 @@ sources:
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Linario%20supinae-Gouffeietum%20arenarioidis.png)
+
+## Synonymes
+- ass. à Gouffeia arenarioides et Linaria supina Molin. 1934
+- Gouffeietum arenarioidis Molin. 1934

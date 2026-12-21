@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Sideritis guillonii subsp. peyrei (Timb.-Lagr.) D.Rivera & Obón, 1990 (cd_nom 141071)
+- Sideritis hyssopifolia proles peyrei (Timb.-Lagr.) Rouy, 1909 (cd_nom 154001)
+- Sideritis hyssopifolia var. peyrei (Timb.-Lagr.) P. Fourn., 1937 (cd_nom 151725)
+- Sideritis hyssopifolia var. peyrei (Timb.-Lagr.) Briq., 1893 (cd_nom 151726)
+- Sideritis peyrei Timb.-Lagr., 1872 (cd_nom 123311)
+- Sideritis peyrei subsp. peyrei Timb.-Lagr., 1872 (cd_nom 141100)
+- Sideritis scordioides var. peyrei (Timb.-Lagr.) Nyman, 1881 (cd_nom 1037090)

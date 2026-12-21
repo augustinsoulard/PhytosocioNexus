@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Polygala comosa subsp. pedemontana (Perrier & B.Verl.) P.Fourn., 1936 (cd_nom 139049)
+- Polygala comosa var. pedemontana (Perrier & B.Verl.) Chodat, 1892 (cd_nom 149896)
+- Polygala corsica Boreau, 1857 (cd_nom 114547)
+- Polygala corsica Gremli (cd_nom 161149)
+- Polygala nicaeensis subsp. carniolica (A.Kern.) Graebn., 1916 (cd_nom 719285)
+- Polygala nicaeensis subsp. corsica (Boreau) Graebn., 1916 (cd_nom 139052)
+- Polygala nicaeensis subsp. forojulensis (A.Kern.) Graebn., 1916 (cd_nom 719286)
+- Polygala nicaeensis subsp. pedemontana (Perrier & B.Verl.) B.Bock, 2012 (cd_nom 718276)
+- Polygala vulgaris proles corsica (Boreau) Rouy & Foucaud, 1896 (cd_nom 153665)
+- Polygala vulgaris subsp. pedemontana (Perrier & B.Verl.) Rouy & Foucaud, 1896 (cd_nom 139070)

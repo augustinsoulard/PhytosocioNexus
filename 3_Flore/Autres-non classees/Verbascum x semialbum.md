@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x auritum Franch., 1868 (cd_nom 128673)
+- Verbascum x collinum Schrad., 1813 (cd_nom 128681)
+- Verbascum x collinum subsp. semialbum (Chaub.) P.Fourn., 1928 (cd_nom 142115)
+- Verbascum x nigrothapsus Fr., 1819 (cd_nom 160913)
+- Verbascum x thomaeanum Wirtg., 1857 (cd_nom 128742)

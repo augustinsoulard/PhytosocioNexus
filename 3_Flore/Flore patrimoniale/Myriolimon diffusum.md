@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium diffusum (Pourr.) Kuntze, 1891 (cd_nom 106061)
+- Statice diffusa Pourr., 1788 (cd_nom 124880)

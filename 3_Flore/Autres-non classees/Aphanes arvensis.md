@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Alchemilla aphanes Leers, 1775 (cd_nom 81037)
+- Alchemilla arvensis (L.) Scop., 1771 (cd_nom 81041)
+- Alchemilla delicatula Sennen, 1928 (cd_nom 81066)
+- Alchemilla microcarpa Boiss. & Reut., 1842 (cd_nom 161109)
+- Aphanes delicatula Sennen, 1928 (cd_nom 83163)
+- Percepier arvensis (L.) Moench, 1794 (cd_nom 112705)

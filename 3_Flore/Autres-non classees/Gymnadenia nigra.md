@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Habenaria nigra (L.) R.Br., 1813 (cd_nom 619561)
+- Nigritella angustifolia Rich., 1817 (cd_nom 109644)
+- Nigritella nigra (L.) Rchb.f., 1851 (cd_nom 109651)
+- Orchis nigra (L.) Scop., 1771 (cd_nom 110936)
+- Satyrium nigrum L., 1753 (cd_nom 120944)

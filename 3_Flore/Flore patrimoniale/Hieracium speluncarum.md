@@ -30,3 +30,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium amplexicaule subsp. speluncarum (Arv.-Touv.) Zahn, 1921 (cd_nom 135388)
+- Hieracium metallicum Arv.-Touv., 1913 (cd_nom 102211)

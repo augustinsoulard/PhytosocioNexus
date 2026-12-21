@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tulipa maleolens Reboul, 1822 (cd_nom 127941)
+- Tulipa praecox Ten., 1815 (cd_nom 127952)
+- Tulipa praecox subsp. raddii (Reboul) K.Richt., 1890 (cd_nom 142000)

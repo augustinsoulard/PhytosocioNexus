@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Dryopteris tavelii auct. non Rothm., 1945, sensu Lawalrée & Guin., 1973 (cd_nom 95599)
+- Dryopteris x complexa nothosubsp. complexa Fraser-Jenk., 1987 (cd_nom 133992)
+- Dryopteris x complexa nothosubsp. contorta Fraser-Jenk., 1987 (cd_nom 133990)

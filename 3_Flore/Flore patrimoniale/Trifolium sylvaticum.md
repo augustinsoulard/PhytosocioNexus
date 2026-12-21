@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium bonnevillei Mouterde, 1953 (cd_nom 127246)
+- Trifolium hervieri Freyn, 1893 (cd_nom 127330)
+- Trifolium lagopinum St.-Lag., 1880 (cd_nom 127357)
+- Trifolium lagopus Pourr. ex Willd., 1802 (cd_nom 127359)
+- Trifolium smyrnaeum Boiss., 1843 (cd_nom 127479)

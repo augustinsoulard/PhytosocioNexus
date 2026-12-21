@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Armeria alpina subsp. bubanii (Lawr.) Malag., 1968 (cd_nom 131635)
+- Armeria maritima subsp. bubanii (Lawr.) Malag., 1976 (cd_nom 131655)
+- Armeria maritima var. bubanii (Lawr.) Bernis, 1951 (cd_nom 143799)

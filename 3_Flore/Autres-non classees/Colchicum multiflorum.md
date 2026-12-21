@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Colchicum autumnale var. multiflorum (Brot.) Samp., 1947 (cd_nom 619150)
+- Colchicum guadarramense Pau, 1912 (cd_nom 92141)

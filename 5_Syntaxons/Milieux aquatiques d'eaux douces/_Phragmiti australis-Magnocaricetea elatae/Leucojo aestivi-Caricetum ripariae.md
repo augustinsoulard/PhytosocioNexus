@@ -11,7 +11,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
-**Syn**. : Ass. à Carex riparia et Leucojum aestivum Braun-Blanq. 1936 ; Leucojo aestivi-Caricetum ripariae Braun-Blanq. 1936 caricetosum ripariae Braun-Blanq. in Braun-Blanq. et al. 1952
 
 **Description :** Végétation herbacée vivace dense, d'extension souvent linéaire et discontinue, dominée par [[Carex riparia]].
 
@@ -22,8 +21,6 @@ sources:
 **Chorologie BdR (13)** : Crau humide.
 
 ## D'après Braun-Blanquet (1952)
-
-**Syn**. : Ass. à Carex elata et Leucoium aestivum Br.-Bl. 1931 ; Ass. à Carex riparia et Leucoium aestivum Br.-Bl. 1936
 
 **Description** : Dans le midi de la France, le Caricetum elatae médio-européen est généralement remplacé, dans des stations analogues mais moins fraîches, par le Leucoio-Caricetum, qui forme une bande de végétation plus ou moins étroite et discontinue le long des fossés et autour des étangs d'eau douce. Il succède souvent au Scirpeto-Phragmitetum et exige un sol riche en calcaire, limoneux, gorgé d'eau.
 
@@ -40,3 +37,9 @@ sources:
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Leucojo%20aestivi-Caricetum%20ripariae.png)
+
+## Synonymes
+- Ass. à Carex riparia et Leucojum aestivum Braun-Blanq. 1936
+- Leucojo aestivi-Caricetum ripariae Braun-Blanq. 1936 caricetosum ripariae Braun-Blanq. in Braun-Blanq. et al. 1952
+- Ass. à Carex elata et Leucoium aestivum Br.-Bl. 1931 (d'après Braun-Blanquet (1952))
+- Ass. à Carex riparia et Leucoium aestivum Br.-Bl. 1936 (d'après Braun-Blanquet (1952))

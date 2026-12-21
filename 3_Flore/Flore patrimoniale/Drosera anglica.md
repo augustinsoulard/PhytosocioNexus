@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Drosera longifolia L., 1753 (cd_nom 95439)
+- Rorella longifolia (L.) All., 1785 (cd_nom 117931)

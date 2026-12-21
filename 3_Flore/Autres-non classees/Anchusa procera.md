@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Anchusa ochroleuca subsp. procera (Besser ex Link) Nyman, 1881 (cd_nom 131345)
+- Anchusa officinalis subsp. procera (Besser ex Link) Lambinon, 2004 (cd_nom 612389)
+- Anchusa officinalis var. stricta DC., 1846 (cd_nom 811029)

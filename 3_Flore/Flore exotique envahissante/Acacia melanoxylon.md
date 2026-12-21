@@ -48,13 +48,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J **F** **M** A M J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : l'espèce est peu répandue sur le territoire, son impact sur les milieux naturels est faible.
+**Impacts écologiques** : **Local:** En région PACA : l'espèce est peu répandue sur le territoire, son impact sur les milieux naturels est faible.
 
-**D'après la bibliographie : **En Afrique du sud où l'espèce à été introduite, elle s'établit dans les espaces libres (prairies, zones arbustives, forêts éparses, etc.) et modifie la dynamique de régénération des habitats forestiers. Elle influence le cycle des nutriments dans le sol par la production d'une grande quantité de litière riche en azote. *A. melanoxylon* inhibe aussi la germination et la croissance des espèces indigènes présentes en sous-étage (CAL-IPC, 2005).
+**D'après la bibliographie:** En Afrique du sud où l'espèce à été introduite, elle s'établit dans les espaces libres (prairies, zones arbustives, forêts éparses, etc.) et modifie la dynamique de régénération des habitats forestiers. Elle influence le cycle des nutriments dans le sol par la production d'une grande quantité de litière riche en azote. *A. melanoxylon* inhibe aussi la germination et la croissance des espèces indigènes présentes en sous-étage (CAL-IPC, 2005).
 Au Portugal, l’invasion par les acacias entraîne des effets en cascade sur la couverture arbustive, la litière et la qualité du sol, ainsi que sur la structure fonctionnelle des collemboles (Juan-Ovejero et al., 2025). Des niveaux élevés d’invasion réduisent la couverture et la richesse végétales, abaissent le rapport C/N de la litière et augmentent le carbone organique du sol.
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***A. melanoxylon* engendre des coûts élevés pour son contrôle ou son éradication (Invasoras, 2020). Cette espèce est souvent associée au problème de la réduction des ressources en eau pour les activités agricoles en Espagne (Gobierno de España, 2019).
-**Aspects positifs** : **D'après la bibliographie : **En Afrique du Sud, *A. melanoxylon* est utilisé pour faire du reboisement de forêt perturbée. Le bois est également utilisé en menuiserie et en ébénisterie.
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *A. melanoxylon* engendre des coûts élevés pour son contrôle ou son éradication (Invasoras, 2020). Cette espèce est souvent associée au problème de la réduction des ressources en eau pour les activités agricoles en Espagne (Gobierno de España, 2019).
+**Aspects positifs** : **D'après la bibliographie:** En Afrique du Sud, *A. melanoxylon* est utilisé pour faire du reboisement de forêt perturbée. Le bois est également utilisé en menuiserie et en ébénisterie.
 En Inde et en Éthiopie, les feuilles servent de fourrage pour les troupeaux.
 
 **Gestion** :
@@ -94,9 +94,9 @@ Remuer la terre une zone infestée favorise le retour de cette espèce.
 - **Juan-Ovejero R, Reis F, Martins da Silva P, Marchante E, Garcia F, Dias MC, Covelo F, Alves da Silva A, Freitas H, Sousa JP, Alves J. 2025.** Acacia invasion triggers cascading effects above- and belowground in fragmented forests. Neobiota 100, 345-369
 - **Tison J., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen de Porquerolles, Naturalia publications (ed.), Turriers, 2078 p.
 
-**Citation recommandée** : **CBNMed, 2025.** Acacia melanoxylon [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2025.** *Acacia melanoxylon* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : PB, AC, KD, CC, CS, MF
-**Révision** : 2025*
+**Révision** : 2025
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=79701)
 
@@ -118,3 +118,6 @@ Remuer la terre une zone infestée favorise le retour de cette espèce.
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Racosperma melanoxylon (R.Br.) Mart., 1835 (cd_nom 116860)

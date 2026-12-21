@@ -35,3 +35,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lagopus flexuosus Bernh., 1800 (cd_nom 104819)
+- Trifolium alpestre auct. non L., 1763, sensu Pollich, 1777 (cd_nom 127217)
+- Trifolium ambiguum Kit. ex Jáv. (cd_nom 127221)
+- Trifolium bithynicum Boiss., 1849 (cd_nom 127242)
+- Trifolium flexicaule Vill., 1779 (cd_nom 127309)
+- Trifolium flexuosum Jacq., 1776 (cd_nom 127310)
+- Trifolium flexuosum Vill., 1788 (cd_nom 127311)
+- Trifolium haynaldianum Pant., 1878 (cd_nom 127328)
+- Trifolium medium subsp. flexuosum (Jacq.) Asch. & Graebn., 1907 (cd_nom 141871)
+- Trifolium medium subsp. skorpilii Velen., 1895 (cd_nom 141873)
+- Trifolium medium var. brachycalycinum Rouy, 1899 (cd_nom 152184)
+- Trifolium medium var. microphyllum Lej. & Courtois, 1836 (cd_nom 152185)

@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Esula palustris (L.) Haw., 1812 (cd_nom 97373)
+- Euphorbia altissima var. nuda Velen., 1891 (cd_nom 1009515)
+- Euphorbia nuda Velen., 1891 (cd_nom 97593)
+- Euphorbia sauliana Boreau ex Boiss., 1862 (cd_nom 97657)
+- Euphorbia velenovskyi Bornm., 1933 (cd_nom 97697)
+- Tithymalus palustris (L.) Hill, 1768 (cd_nom 126754)

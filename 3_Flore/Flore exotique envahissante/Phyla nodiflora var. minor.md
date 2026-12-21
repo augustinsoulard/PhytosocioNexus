@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le phyla blanchâtre empêche la germination et la croissance des autres plantes en produisant des substances toxiques. L'espèce entre en compétition avec les plantes indigènes pour les nutriments. En Australie, il assèche les terrains sur une profondeur considérable (jusqu’à 2 m), provoquant l’érosion et l’affaissement des sols et des berges. Dans les prairies inondées, les sédiments et les limons charriés ne sont pas retenus par le phyla blanchâtre. Ils augmentent la turbidité des cours d’eau dans lesquels ils se déversent, ce qui affecte la faune et la flore. Dans la Basse plaine de l’Aude, l'espèce contribue à modifier le cortège entomofaunistique spécifique des prairies naturelles. Le régime alimentaire des oiseaux, dont certaines espèces rares et protégées, s’en trouve modifié.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Cette espèce n'étant pas pâturée par le bétail, la valeur pastorale et fourragère des prairies envahies diminue fortement.
-**Aspects positifs** : **D'après la bibliographie : **Par sa robustesse et son aptitude à recouvrir les sols, elle est commercialisée étant une bonne alternative au gazon car demande peu d'arrosage et de traitements pour un bon entretien.
+**Impacts écologiques** : **D'après la bibliographie:** Le phyla blanchâtre empêche la germination et la croissance des autres plantes en produisant des substances toxiques. L'espèce entre en compétition avec les plantes indigènes pour les nutriments. En Australie, il assèche les terrains sur une profondeur considérable (jusqu’à 2 m), provoquant l’érosion et l’affaissement des sols et des berges. Dans les prairies inondées, les sédiments et les limons charriés ne sont pas retenus par le phyla blanchâtre. Ils augmentent la turbidité des cours d’eau dans lesquels ils se déversent, ce qui affecte la faune et la flore. Dans la Basse plaine de l’Aude, l'espèce contribue à modifier le cortège entomofaunistique spécifique des prairies naturelles. Le régime alimentaire des oiseaux, dont certaines espèces rares et protégées, s’en trouve modifié.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Cette espèce n'étant pas pâturée par le bétail, la valeur pastorale et fourragère des prairies envahies diminue fortement.
+**Aspects positifs** : **D'après la bibliographie:** Par sa robustesse et son aptitude à recouvrir les sols, elle est commercialisée étant une bonne alternative au gazon car demande peu d'arrosage et de traitements pour un bon entretien.
 
 **Gestion** :
 - **Prévention** : Il est préconisé d'essayer de l'éradiquer dès constatation de sa présence dans un milieu naturel afin de limiter sa propagation.
@@ -68,9 +68,9 @@ sources:
 - **SM Étang de l'Or, 2013.** Inventaire des plantes exotiques - site Natura 2000 "Etang de Mauguio". Fiche *Phyla filiformis* [en ligne]. Syndicat mixte de l'Étang de l'Or. Disponible sur : http://www.etang-de-l-or.com/uploads/file/Biodiversite/espenvah/invasor/FICHE_Lippia.pdf (page consultée le 04/04/2016)
 - **Weeds of Australia, 2020**. *Phyla canescens* [en ligne]. Disponible sur : https://profiles.ala.org.au/opus/weeds-australia/profile/Phyla%20canescens (page consultée le 05/04/2021)
 
-**Citation recommandée** : **CBNMed, 2021**. Phyla nodiflora var. minor [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Phyla nodiflora var. minor* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=718746)
 
@@ -92,3 +92,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Lippia canescens auct. non Kunth, 1818, sensu P.Fourn., 1937 (cd_nom 106354)
+- Lippia filiformis Schrad., 1834 (cd_nom 620139)
+- Lippia nodiflora sensu H.J.Coste (cd_nom 160510)
+- Lippia repens auct. non Spreng., 1825, sensu Bonnier & Layens, 1894 (cd_nom 106356)
+- Phyla filiformis (Schrad.) Meikle, 1985 (cd_nom 113293)

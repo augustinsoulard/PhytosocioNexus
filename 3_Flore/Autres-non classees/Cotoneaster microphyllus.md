@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Cotoneaster microphyllus var. microphyllus Wall. ex Lindl., 1827 (cd_nom 160305)

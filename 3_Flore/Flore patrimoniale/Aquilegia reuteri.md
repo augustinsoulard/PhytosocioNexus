@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Aquilegia bertolonii auct. non Schott, 1853 (cd_nom 718895)
+- Aquilegia pseudalpina Skalińska, 1940 (cd_nom 83259)
+- Aquilegia reuteri var. minor Rouy, 1893 (cd_nom 143691)
+- Aquilegia vulgaris subsp. reuteri (Boiss.) Bonnier, 1912 (cd_nom 131524)

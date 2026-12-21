@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Hymenophyllum alatum Sm., 1805 (cd_nom 103171)
+- Trichomanes alatum (Sm.) Hook., 1821 (cd_nom 127164)
+- Trichomanes brevisetum R.Br., 1813 (cd_nom 127166)
+- Trichomanes europaeum Sm., 1817 (cd_nom 127168)
+- Trichomanes hibernicum Spreng., 1827 (cd_nom 127170)
+- Trichomanes radicans auct. non Sw., 1801 (cd_nom 127176)
+- Trichomanes speciosum Willd., 1810 (cd_nom 127178)
+- Trichomanes speciosum var. andrewsii Newman, 1844 (cd_nom 127165)

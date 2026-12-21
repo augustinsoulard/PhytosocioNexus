@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Dianthus caesius subsp. furcatus (Balb.) Bonnier, 1913 (cd_nom 133819)

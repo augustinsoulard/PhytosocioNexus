@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium inexpectans (Lovis) Landolt, 2010 (cd_nom 958781)
+- Asplenium melanocaulon subsp. inexpectans (Lovis) Á.Löve & D.Löve, 1974 (cd_nom 131828)
+- Asplenium trichomanes subsp. inexpectata Janch., 1966 (cd_nom 131850)

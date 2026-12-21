@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Erodium foetidum subsp. glandulosum (Cav.) O.Bolòs & Vigo, 1974 (cd_nom 1013308)
+- Erodium graveolens Lapeyr., 1813 (cd_nom 96907)
+- Erodium macradenum L'Hér., 1792 (cd_nom 96917)
+- Erodium petraeum subsp. glandulosum (Cav.) Bonnier & Layens, 1894 (cd_nom 134257)
+- Erodium urbionicum Sennen & Pau, 1906 (cd_nom 96954)
+- Geranium glandulosum Cav., 1788 (cd_nom 100066)
+- Geranium radicatum Lapeyr., 1795 (cd_nom 100138)

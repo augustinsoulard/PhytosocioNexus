@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Eucalyptus divaricata McAulay & Brett, 1938 (cd_nom 984509)
+- Eucalyptus gunnii subsp. divaricata (McAulay & Brett) B.M.Potts, 2001 (cd_nom 984512)
+- Eucalyptus gunnii subsp. gunnii Hook.f., 1844 (cd_nom 1016361)

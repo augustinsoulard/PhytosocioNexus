@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum origanifolium L., 1753 (cd_nom 83067)
+- Antirrhinum villosum auct. non L., 1763, sensu Lapeyr., 1813 (cd_nom 961348)
+- Chaenorhinum origanifolium proles lapeyrouseanum (Jord.) Rouy, 1909 (cd_nom 152974)
+- Chaenorhinum origanifolium subsp. lapeyrouseanum (Jord.) Kerguélen, 1998 (cd_nom 133188)
+- Linaria lapeyrouseana Jord., 1852 (cd_nom 106185)
+- Linaria origanifolia (L.) DC., 1805 (cd_nom 106198)
+- Linaria origanifolia subsp. lapeyrouseana (Jord.) H.Marcailhou & Marcailhou, 1908 (cd_nom 137337)
+- Linaria serpyllifolia Lange, 1863 (cd_nom 162015)
+- Linaria villosa Dulac, 1867 (cd_nom 106231)

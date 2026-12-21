@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Festuca dimorpha Guss., 1826 (cd_nom 98190)
+- Festuca dimorpha var. majellensis Gand. ex Gand., 1910 (cd_nom 146689)
+- Festuca flavescens Bertol., 1835 (cd_nom 98233)
+- Festuca laxa subsp. dimorpha (Guss.) St.-Yves, 1924 (cd_nom 155109)
+- Festuca laxa var. dimorpha (Guss.) Fiori, 1923 (cd_nom 154375)
+- Festuca majellensis Gand., 1891 (cd_nom 98356)

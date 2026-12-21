@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Filago x media Gagnep., 1900 (cd_nom 98708)
+- Filago x minimoides H.Lév., 1917 (cd_nom 98709)
+- Logfia x intermedia (Holuby) Dostál, 1984 (cd_nom 106456)

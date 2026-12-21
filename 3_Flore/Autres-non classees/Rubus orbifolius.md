@@ -21,3 +21,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus macrophyllus subsp. orbifolius (Boulay & Letendre ex Lefèvre) Boulay, 1900 (cd_nom 140236)

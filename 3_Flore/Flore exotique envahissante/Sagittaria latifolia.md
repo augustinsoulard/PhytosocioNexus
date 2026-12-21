@@ -44,10 +44,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Dans les milieux naturels, la sagittaire à larges feuilles peut entrer en compétition avec les populations d'espèces végétales indigènes et parvenir à leur exclusion (notamment en vases exondées où la sagittaire à large feuilles peut avoir un développement massif).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La sagittaire à larges feuilles peut coloniser les fossés de drainage et d'irrigation.
-**Aspects positifs** : **D'après la bibliographie : **La sagittaire à larges feuilles est une plante commercialisée, notamment pour l’ornementation des bassins. Les tubercules sont très appréciés des canards et autres oiseaux d'eaux (d'où son nom anglophone de "Duck Potato"). C'est aussi une bonne plante filtrante. En Amérique du Nord, cette plante est utilisée pour le maintien des berges.
+**Impacts écologiques** : **D'après la bibliographie:** Dans les milieux naturels, la sagittaire à larges feuilles peut entrer en compétition avec les populations d'espèces végétales indigènes et parvenir à leur exclusion (notamment en vases exondées où la sagittaire à large feuilles peut avoir un développement massif).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La sagittaire à larges feuilles peut coloniser les fossés de drainage et d'irrigation.
+**Aspects positifs** : **D'après la bibliographie:** La sagittaire à larges feuilles est une plante commercialisée, notamment pour l’ornementation des bassins. Les tubercules sont très appréciés des canards et autres oiseaux d'eaux (d'où son nom anglophone de "Duck Potato"). C'est aussi une bonne plante filtrante. En Amérique du Nord, cette plante est utilisée pour le maintien des berges.
 
 **Gestion** :
 - **Prévention** : **Éviter de rejeter la sagittaire à feuilles larges** dans les milieux naturels et semi-naturels. Encore peu présence en France, la surveillance de cette espèce est nécessaire et une intervention rapide est préconisée pour éradiquer les populations nouvellement installées.
@@ -68,9 +68,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **USDA NRCS, 2002**. Plant Fact Sheet: Duck Potato *Sagittaria latifolia* Willd [en ligne]. United States Department of Agriculture, Natural Resources Conservation Service. Disponible sur : http://plants.usda.gov/factsheet/pdf/fs_sala2.pdf (page consultée le 12/10/2016)
 - **TWC Staff, 2016**. NPIN: Native Plant Database : *Sagittaria latifolia* [en ligne]. Wildflowercenter. Disponible sur : http://www.wildflower.org/plants/result.php?id_plant=SALA2 (page consultée le 30/03/2016).
 
-**Citation recommandée** : **CBNMed, 2021**. Sagittaria latifolia [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Sagittaria latifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=119854)
 
@@ -93,3 +93,13 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Sagittaria chinensis Pursh (cd_nom 119843)
+- Sagittaria esculenta Howell, 1903 (cd_nom 119847)
+- Sagittaria gigantea Desm. (cd_nom 119848)
+- Sagittaria gracilis Pursh, 1814 (cd_nom 119849)
+- Sagittaria hastata Pursh, 1814 (cd_nom 119852)
+- Sagittaria obtusa Muhl. ex Willd., 1805 (cd_nom 119857)
+- Sagittaria variabilis Engelm., 1867 (cd_nom 119862)
+- Sagittaria variabilis var. obtusa (Mühl. ex Willd.) Engelm., 1856 (cd_nom 620564)

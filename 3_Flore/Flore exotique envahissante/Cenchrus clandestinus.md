@@ -35,3 +35,7 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Kikuyuochloa clandestina (Hochst. ex Chiov.) H.Scholz, 2006 (cd_nom 719032)
+- Pennisetum clandestinum Hochst. ex Chiov., 1903 (cd_nom 446729)

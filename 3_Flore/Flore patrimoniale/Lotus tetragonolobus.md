@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lotus purpureus E.H.L.Krause, 1901 (cd_nom 106707)
+- Lotus tetragonolobus subsp. palaestinus Holmboe, 1914 (cd_nom 137468)
+- Tetragonolobus palaestinus H.S.Thomps. (cd_nom 125941)
+- Tetragonolobus pseudopurpureus Uechtr., 1874 (cd_nom 125943)
+- Tetragonolobus purpureus Moench, 1794 (cd_nom 125944)

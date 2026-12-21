@@ -31,3 +31,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium lepidum proles pulverulentum (Christ & Chatenier) Rouy, 1913 (cd_nom 152790)
+- Asplenium lepidum subsp. pulverulentum Christ & Chatenier, 1911 (cd_nom 131827)

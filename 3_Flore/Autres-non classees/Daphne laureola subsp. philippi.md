@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Daphne cantabrica Willk., 1890 (cd_nom 1078210)
+- Daphne lapeyrousii Gand., 1884 (cd_nom 94431)
+- Daphne laureola proles philippi (Gren.) Rouy, 1910 (cd_nom 153053)
+- Daphne pailhesiensis Philippe, 1859 (cd_nom 94439)
+- Daphne philippii Gren., 1853 (cd_nom 94442)

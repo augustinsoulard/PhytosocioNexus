@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Androsace pubescens subsp. ciliata (DC.) R.C.V.Douin, 1924 (cd_nom 131377)
+- Androsace pubescens var. ciliata (DC.) Cariot & St.-Lag., 1889 (cd_nom 143514)
+- Aretia ciliata (DC.) Loisel., 1806 (cd_nom 83690)
+- Primula decandolei Kuntze, 1891 (cd_nom 115862)

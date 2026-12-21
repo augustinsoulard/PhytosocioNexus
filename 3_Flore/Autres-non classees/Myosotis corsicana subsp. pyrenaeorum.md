@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Myosotis alpestris subsp. pyrenaeorum (Blaise & Kerguélen) J.-M. Tison, 2010 (cd_nom 619971)
+- Myosotis alpestris subsp. pyrenaeorum (Blaise & Kerguélen) Valdés, 2008 (cd_nom 1027113)
+- Myosotis alpina auct. non Lapeyr., 1813 (cd_nom 108988)
+- Myosotis olympica auct. non Boiss., 1844, sensu H.J.Coste, 1903 (cd_nom 619969)
+- Myosotis pratensis sensu Miégev., 1894 (cd_nom 109079)
+- Myosotis pyrenaica auct. non Pourr., 1788 (cd_nom 109082)
+- Myosotis sylvatica subsp. pyrenaica sensu R.C.V.Douin, 1926 (cd_nom 137950)
+- Myosotis sylvatica subsp. pyrenaica auct. non (Pourr.) Bonnier & Layens, 1894 (cd_nom 137951)

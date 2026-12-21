@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lappa bardana subsp. tomentosa (Mill.) Čelak., 1871 (cd_nom 137089)
+- Lappa tomentosa (Mill.) Lam., 1779 (cd_nom 104987)

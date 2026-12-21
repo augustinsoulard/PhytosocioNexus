@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Genista aspalathoides auct. non Lam., 1788 (cd_nom 99727)
+- Genista aspalathoides subsp. erinaceoides (Loisel.) Maire, 1932 (cd_nom 154892)
+- Genista aspalathoides var. lobelii (DC.) Nyman, 1878 (cd_nom 154393)
+- Genista aspalathoides var. lobelii (DC.) Asch. & Graebn., 1907 (cd_nom 154394)
+- Genista lobelii subsp. lobelii DC., 1805 (cd_nom 134979)
+- Genista lobelii var. lobelii DC., 1805 (cd_nom 147364)
+- Spartium erinaceoides Loisel., 1807 (cd_nom 124449)

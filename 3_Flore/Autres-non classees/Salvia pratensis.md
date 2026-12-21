@@ -35,3 +35,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gallitrichum clusii Timb.-Lagr., 1870 (cd_nom 99634)
+- Gallitricum pratense (L.) Fourr., 1869 (cd_nom 1027785)
+- Plethiosphace pratensis (L.) Opiz, 1852 (cd_nom 114053)
+- Salvia aprica Dupuy, 1868 (cd_nom 120625)
+- Salvia barrelieri Ten., 1811 (cd_nom 1028257)
+- Salvia bertolonii Vis., 1848 (cd_nom 988645)
+- Salvia ceratophylloides Ard. ex L., 1767 (cd_nom 120633)
+- Salvia ceratophylloides Ard., 1764 (cd_nom 1028256)
+- Salvia dumetorum auct. non Andrz. ex Besser, 1821, sensu Boreau, 1857 (cd_nom 1008687)
+- Salvia pratensis subsp. bertolonii (Vis.) Soó, 1974 (cd_nom 988646)
+- Salvia pratensis subsp. pratensis L., 1753 (cd_nom 140522)
+- Salvia pratensis subvar. aprica Timb.-Lagr., 1870 (cd_nom 1028255)
+- Salvia pratensis var. clusii Timb.-Lagr., 1870 (cd_nom 969025)
+- Salvia pratensis var. parviflora Lecoq & Lamotte, 1848 (cd_nom 1008686)
+- Salvia rostrata F.W.Schmidt, 1791 (cd_nom 120689)
+- Salvia tenorei Spreng., 1813 (cd_nom 120695)
+- Sclarea pratensis (L.) Mill., 1768 (cd_nom 121817)

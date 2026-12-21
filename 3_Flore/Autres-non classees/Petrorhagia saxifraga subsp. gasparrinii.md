@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Gypsophila gasparrinii Guss., 1843 (cd_nom 620115)

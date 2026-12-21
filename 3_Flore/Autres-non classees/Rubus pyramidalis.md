@@ -20,3 +20,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Rubus silvaticus subsp. pyramidalis (Kaltenb.) Tourlet, 1908 (cd_nom 140286)
+- Rubus vestitus subsp. pyramidalis (Kaltenb.) Nyman, 1878 (cd_nom 140309)
+- Rubus vulgaris subsp. pyramidalis (Kaltenb.) Nyman, 1878 (cd_nom 140319)

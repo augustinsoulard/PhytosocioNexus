@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Alchemilla impexa Buser, 1894 (cd_nom 81103)
+- Alchemilla sudetica S.E.Fröhner, 1965 (cd_nom 81172)

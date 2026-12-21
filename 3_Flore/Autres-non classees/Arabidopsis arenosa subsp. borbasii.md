@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Arabis arenosa subsp. borbasii Zapał., 1912 (cd_nom 131531)
+- Cardaminopsis arenosa subsp. borbasii (Zapał.) Pawł. ex H.Scholz, 1962 (cd_nom 132575)
+- Cardaminopsis borbasii (Zapał.) H.E.Hess & Landolt, 1972 (cd_nom 88004)

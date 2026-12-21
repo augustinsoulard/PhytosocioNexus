@@ -29,3 +29,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : J
+
+## Synonymes
+- Carpobrotus acinaciformis x Carpobrotus edulis (cd_nom 610840)

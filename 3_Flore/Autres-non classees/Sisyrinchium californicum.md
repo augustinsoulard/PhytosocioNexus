@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Hydastylus borealis E.P.Bicknell, 1900 (cd_nom 719027)
+- Sisyrinchium boreale (E.P.Bicknell) J.K.Henry, 1915 (cd_nom 123928)

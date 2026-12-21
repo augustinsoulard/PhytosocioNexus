@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ionosmanthus plantagineus Jord. & Fourr., 1869 (cd_nom 103667)
+- Ionosmanthus rhombifolius (Jord. & Fourr.) Jord. & Fourr., 1869 (cd_nom 103668)
+- Ionosmanthus semicalvus (Jord. & Fourr.) Jord. & Fourr., 1869 (cd_nom 103669)
+- Ranunculus bullatus proles rhombifolius (Jord. & Fourr.) Rouy & Foucaud, 1893 (cd_nom 153797)
+- Ranunculus bullatus proles semicalvus (Jord. & Fourr.) Rouy & Foucaud, 1893 (cd_nom 153798)
+- Ranunculus bullatus subsp. bullatus L., 1753 (cd_nom 139688)
+- Ranunculus bullatus subsp. supranudus (Jord. & Fourr.) Vierh., 1935 (cd_nom 139689)
+- Ranunculus plantagineus Jord. & Fourr. (cd_nom 117172)
+- Ranunculus rhombifolius Jord. & Fourr., 1866 (cd_nom 117209)
+- Ranunculus semicalvus Jord. & Fourr., 1866 (cd_nom 117229)
+- Ranunculus supranudus Jord. & Fourr., 1866 (cd_nom 117245)

@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Agathryon ranarium (Songeon & E.P.Perrier) Záv.Drábk. & Proćków, 2023 (cd_nom 1052338)
+- Juncus ambiguus auct. non Guss., 1827 (cd_nom 789987)
+- Juncus bufonius subsp. ranarius (Songeon & E.P.Perrier) Hiitonen, 1934 (cd_nom 136926)
+- Juncus bufonius var. congestus Döll, 1856 (cd_nom 773257)
+- Juncus bufonius var. fasciculatus W.D.J.Koch, 1838 (cd_nom 147899)
+- Juncus bufonius var. halophilus Buchenau & Fernald, 1904 (cd_nom 762350)
+- Juncus bufonius var. ranarius (Songeon & E.P.Perrier) Farw., 1917 (cd_nom 772751)
+- Juncus juzepczukii V.I.Krecz. & Gontsch., 1935 (cd_nom 104222)
+- Juncus nastanthus V.I.Krecz. & Gontsch., 1935 (cd_nom 104268)
+- Juncus salsugineus Songeon & E.P.Perrier (cd_nom 104315)
+- Tenageia ranaria (Songeon & E.P.Perrier) Fourr., 1869 (cd_nom 125873)

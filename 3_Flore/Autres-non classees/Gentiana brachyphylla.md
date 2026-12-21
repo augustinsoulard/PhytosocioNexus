@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Calathiana brachyphylla (Vill.) Holub, 1973 (cd_nom 87373)
+- Gentiana brachyphylla subsp. brachyphylla Vill., 1779 (cd_nom 135017)
+- Gentiana verna proles brachyphylla (Vill.) Rouy, 1908 (cd_nom 153257)
+- Gentiana verna subsp. brachyphylla (Vill.) Ces., 1844 (cd_nom 135043)

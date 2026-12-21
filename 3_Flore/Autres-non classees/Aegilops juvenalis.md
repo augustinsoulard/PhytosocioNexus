@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aegilonearum juvenale (Thell.) Á.Löve, 1982 (cd_nom 789048)
+- Triticum juvenale Thell., 1907 (cd_nom 160020)

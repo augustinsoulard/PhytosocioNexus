@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Achillea erba-rotta var. ambigua Heimerl, 1884 (cd_nom 142526)
+- Achillea erba-rotta var. ctenophylla Briq. & Cavill., 1917 (cd_nom 142527)

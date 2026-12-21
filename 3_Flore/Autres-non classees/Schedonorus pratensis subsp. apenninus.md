@@ -38,3 +38,22 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Festuca apennina De Not., 1843 (cd_nom 98064)
+- Festuca australis Schur, 1866 (cd_nom 98089)
+- Festuca elatior subsp. apennina Hayek, 1933 (cd_nom 134515)
+- Festuca elatior subsp. apennina (De Not.) Vollm., 1914 (cd_nom 134516)
+- Festuca elatior var. alpina Schur, 1866 (cd_nom 146739)
+- Festuca elatior var. multiflora Hack., 1881 (cd_nom 146746)
+- Festuca elatior var. sicula Parl., 1850 (cd_nom 146753)
+- Festuca multiflora C.Presl, 1820 (cd_nom 98391)
+- Festuca pluriflora Schult., 1824 (cd_nom 98449)
+- Festuca pratensis subsp. apennina (De Not.) Hegi, 1908 (cd_nom 134599)
+- Festuca pratensis subsp. pluriflora (Schult.) Cif. & Giacom., 1950 (cd_nom 134600)
+- Festuca pratensis var. apennina P.Fourn., 1934 (cd_nom 146922)
+- Festuca pratensis var. apennina (De Not.) Hack., 1907 (cd_nom 146923)
+- Festuca pratensis var. elatior Schur, 1866 (cd_nom 146924)
+- Festuca pratensis var. macrostachya Schur, 1866 (cd_nom 146933)
+- Festuca pratensis var. megalostachys Stebler & Volkart, 1905 (cd_nom 146934)
+- Schedonorus apenninus (De Not.) Tzvelev, 1998 (cd_nom 789215)

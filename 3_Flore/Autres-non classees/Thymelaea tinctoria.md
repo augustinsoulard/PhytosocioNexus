@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Chlamydanthus tinctorius (Pourr.) C.A.Mey., 1843 (cd_nom 90898)
+- Passerina tinctoria Pourr., 1788 (cd_nom 112534)
+- Stellera tinctoria (Pourr.) Kuntze, 1891 (cd_nom 125082)

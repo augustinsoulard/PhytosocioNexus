@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Plantago adriatica Campana, 1812 (cd_nom 113802)
+- Plantago exaltata Hornem., 1813 (cd_nom 113854)
+- Plantago gouanii J.F.Gmel., 1791 (cd_nom 113867)
+- Plantago major subsp. cornutii (Gouan) Malag., 1977 (cd_nom 138897)
+- Plantago tabernaemontani Baumg., 1816 (cd_nom 113978)

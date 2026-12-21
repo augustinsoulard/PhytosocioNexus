@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
-Syn :  Cymbopogono-Brachypodietalia ramosi Horvatić 1958
 
 **Description** : Végétation herbacée vivace thermophile, xérophile, des substrats basiques, sur sols pierreux et pentus de la Méditerranée.
 
@@ -20,3 +19,6 @@ Alliances :
 - [[Hyparrhenion sinaico-hirtae]] B. Foucault et V. Noble 2023
 
 Note CatVeg : selon de Foucault & Noble (2023), les Hyparrhenietalia hirtae Rivas Martínez 1978 sont illégitimes.
+
+## Synonymes
+- Cymbopogono-Brachypodietalia ramosi Horvatić 1958

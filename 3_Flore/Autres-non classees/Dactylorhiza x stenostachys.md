@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dactylorhiza x thellungiana (Braun-Blanq.) Soó, 1962 (cd_nom 94364)
+- Orchis x stenostachys Murr, 1921 (cd_nom 111204)

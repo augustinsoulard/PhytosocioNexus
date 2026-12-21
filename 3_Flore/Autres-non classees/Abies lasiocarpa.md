@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Pinus lasiocarpa Hook., 1838 (cd_nom 719110)

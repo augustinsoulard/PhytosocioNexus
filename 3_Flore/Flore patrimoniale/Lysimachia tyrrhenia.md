@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Anagallis crassifolia Thore, 1803 (cd_nom 82328)

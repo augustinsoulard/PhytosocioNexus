@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Cheiranthus littoreus L., 1762 (cd_nom 90622)
+- Hesperis alyssoides Pers., 1806 (cd_nom 101437)
+- Hesperis broussonetii Kuntze, 1891 (cd_nom 101440)
+- Hesperis littorea (L.) Lam., 1789 (cd_nom 101457)
+- Malcolmia alyssoides (Pers.) DC., 1821 (cd_nom 107177)
+- Malcolmia littorea var. brachyphylla Rouy & Foucaud, 1895 (cd_nom 148485)
+- Malcolmia littorea var. sinuata Rouy & Foucaud, 1895 (cd_nom 148486)
+- Malcolmia multicaulis Pomel, 1874 (cd_nom 107187)
+- Maresia littorea (L.) F.Dvořák, 1969 (cd_nom 107350)
+- Wilckia littorea (L.) Druce, 1908 (cd_nom 130100)

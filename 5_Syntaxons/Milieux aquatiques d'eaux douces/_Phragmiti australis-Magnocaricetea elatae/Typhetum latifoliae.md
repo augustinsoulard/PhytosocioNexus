@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Typhetum latifoliae Lang 1973
 
 **Description :** Végétation herbacée vivace haute (env. 2 m) et dense, peu diversifiée, dominée par [[Typha latifolia]].
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Vallée de la Durance ; potentiel partout dans les plaines
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Typhetum%20latifoliae.png)
+
+## Synonymes
+- Typhetum latifoliae Lang 1973

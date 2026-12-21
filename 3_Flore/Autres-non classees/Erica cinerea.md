@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Eremocallis cinerea (L.) Gray, 1821 (cd_nom 96650)
+- Erica mutabilis Salisb., 1802 (cd_nom 96685)
+- Erica tenuifolia Bubani, 1899 (cd_nom 96693)
+- Erica viridipurpurea auct. non L., 1753, sensu Gouan, 1762 (cd_nom 96699)
+- Ericodes cinereum (L.) Kuntze, 1891 (cd_nom 96722)

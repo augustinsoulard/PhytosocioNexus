@@ -23,3 +23,9 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Avena sterilis subsp. trichophylla (K.Koch) Malzev, 1929 (cd_nom 132034)
+- Avena sterilis var. sterilis L., 1762 (cd_nom 718649)
+- Avena sterilis var. trichophylla (K.Koch) B.Bock (cd_nom 613684)
+- Avena trichophylla K.Koch, 1848 (cd_nom 85389)

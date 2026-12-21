@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x discolor Host, 1828 (cd_nom 120342)
+- Salix x mauternensis A.Kern., 1860 (cd_nom 120446)
+- Salix x stoderiana Dürrnb. ex Dörfl., 1884 (cd_nom 120542)
+- Salix x syntriandra Beck, 1890 (cd_nom 120551)
+- Salix x traunsteineri A.Kern., 1886 (cd_nom 120556)

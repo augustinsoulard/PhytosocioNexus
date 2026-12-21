@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Rubus fissus auct. non Lindl., 1835 (cd_nom 119089)
+- Rubus fissus var. acicularis (F.Aresch.) Gust., 1941 (cd_nom 811229)
+- Rubus ochracanthus H.E.Weber & Sennikov, 2010 (cd_nom 717498)
+- Rubus suberectus var. acicularis F.Aresch., 1876 (cd_nom 811240)

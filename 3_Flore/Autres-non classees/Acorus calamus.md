@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Acorus aromaticus Gueldenst., 1791 (cd_nom 80084)
+- Acorus aromaticus Gilib., 1792 (cd_nom 80085)
+- Acorus calamus-aromaticus Clairv., 1811 (cd_nom 80087)
+- Acorus elatus Salisb., 1796 (cd_nom 80088)
+- Acorus odoratus Lam., 1779 (cd_nom 80089)
+- Acorus undulatus Stokes, 1812 (cd_nom 80090)
+- Acorus vulgaris Simonk., 1887 (cd_nom 80091)
+- Calamus aromaticus Ledeb., 1852 (cd_nom 87371)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Juglans fallax Dode, 1906 (cd_nom 104072)
+- Juglans regia var. maxima Loudon, 1838 (cd_nom 147881)
+- Juglans regia var. monophylla C.DC., 1864 (cd_nom 147882)
+- Juglans regia var. racemosa C.DC., 1864 (cd_nom 147884)
+- Juglans regia var. tenera Loudon, 1838 (cd_nom 147885)

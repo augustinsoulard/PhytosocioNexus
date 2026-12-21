@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Agathryon sphaerocarpum (Nees) Záv.Drábk. & Proćków, 2023 (cd_nom 1052341)
+- Juncus acicularis H.Roux, 1892 (cd_nom 104099)
+- Juncus tenageia subsp. acicularis (H.Roux) Bonnier & Layens, 1894 (cd_nom 136958)
+- Juncus tenageia subsp. sphaerocarpus (Nees) Trab., 1895 (cd_nom 136959)
+- Juncus tenageia var. sphaerocarpus (Nees) St.-Lag., 1889 (cd_nom 147928)
+- Tenageia sphaerocarpa (Nees) Fourr., 1869 (cd_nom 125874)
+- Tenageia sphaerocarpa (Nees) Rchb., 1847 (cd_nom 1051190)

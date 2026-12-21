@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Primula graveolens Hegetschw., 1839 (cd_nom 115872)
+- Primula hirsuta subsp. graveolens (Hegetschw.) Nyman, 1881 (cd_nom 139369)
+- Primula latifolia subsp. cynoglossifolia (Widmer) Li Bing Zhang, 2002 (cd_nom 970912)
+- Primula latifolia var. cynoglossifolia Widmer, 1891 (cd_nom 150232)
+- Primula viscosa subsp. graveolens (Hegetschw.) Bonnier & Layens, 1894 (cd_nom 139389)

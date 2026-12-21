@@ -40,3 +40,18 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Erodium affine Ten., 1830 (cd_nom 96879)
+- Erodium involucratum Kunze, 1846 (cd_nom 96909)
+- Erodium laciniatum subsp. laciniatum (Cav.) Willd., 1800 (cd_nom 134250)
+- Erodium pulverulentum (Cav.) Willd., 1800 (cd_nom 1013098)
+- Erodium pulverulentum var. tunetanum DC., 1824 (cd_nom 162321)
+- Erodium pyramidum C.Presl, 1845 (cd_nom 96937)
+- Erodium triangulare (Forssk.) Muschl. ex P. Fourn., 1937 (cd_nom 96951)
+- Erodium triangulare (Forssk.) Muschl., 1912 (cd_nom 1013108)
+- Erodium triangulare subsp. laciniatum (Cav.) Maire, 1932 (cd_nom 134261)
+- Erodium tunetanum (DC.) G.Don, 1831 (cd_nom 96953)
+- Geranium laciniatum Cav., 1787 (cd_nom 100073)
+- Geranium pulverulentum Cav., 1788 (cd_nom 1013101)
+- Geranium triangulare Forssk., 1775 (cd_nom 1013109)

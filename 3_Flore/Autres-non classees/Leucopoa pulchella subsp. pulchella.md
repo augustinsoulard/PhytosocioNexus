@@ -37,3 +37,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Festuca atrorubens Wulfen, 1858 (cd_nom 98085)
+- Festuca consurgens Gand., 1891 (cd_nom 98161)
+- Festuca medioxima Gand., 1891 (cd_nom 98362)
+- Festuca nutans Host, 1809 (cd_nom 98411)
+- Festuca pulchella subsp. pulchella Schrad., 1806 (cd_nom 134603)
+- Festuca pulchella var. latifolia (Ducommun) Bech., 1928 (cd_nom 146941)
+- Festuca pulchella var. punctulata Gand. ex Gand., 1910 (cd_nom 146942)
+- Festuca punctulata Gand., 1891 (cd_nom 98479)
+- Festuca scheuchzeri Gaudin, 1808 (cd_nom 98530)
+- Festuca scheuchzeri var. latifolia Ducommun, 1869 (cd_nom 147015)
+- Festuca sclerotes Gand., 1891 (cd_nom 98532)
+- Festuca volita Gand., 1891 (cd_nom 98612)
+- Schedonorus scheuchzeri (Gaudin) P.Beauv., 1812 (cd_nom 121484)

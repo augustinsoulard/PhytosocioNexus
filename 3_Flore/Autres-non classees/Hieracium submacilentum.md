@@ -20,3 +20,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium levicaule subsp. perrubescens Zahn, 1921 (cd_nom 135827)
+- Hieracium subalpinum subsp. submacilentum Rouy, 1905 (cd_nom 161952)
+- Hieracium viride subsp. submacilentum (Rouy) Zahn, 1921 (cd_nom 136507)

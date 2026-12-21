@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Brassica pubescens (L.) Ardoino, 1867 (cd_nom 86419)
+- Erucastrum pubescens (L.) Willk., 1880 (cd_nom 97076)
+- Sinapis circinata Desf., 1799 (cd_nom 123721)

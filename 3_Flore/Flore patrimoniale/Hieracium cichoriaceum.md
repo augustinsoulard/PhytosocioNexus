@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 7
+
+## Synonymes
+- Hieracium juranum subsp. cichoriaceum (Arv.-Touv.) Zahn, 1921 (cd_nom 135791)
+- Hieracium subtilissimum subsp. pseudoscorpioideum Zahn (cd_nom 136415)
+- Hieracium subtilissimum subsp. subtilissimum Zahn, 1901 (cd_nom 162611)

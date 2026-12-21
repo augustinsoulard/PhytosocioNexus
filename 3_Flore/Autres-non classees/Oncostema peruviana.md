@@ -37,3 +37,22 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Basaltogeton peruvianus (L.) Salisb., 1866 (cd_nom 85613)
+- Caloscilla clusii Jord. & Fourr., 1869 (cd_nom 87506)
+- Caloscilla elegans Jord. & Fourr., 1869 (cd_nom 87507)
+- Caloscilla flaveola Jord. & Fourr., 1869 (cd_nom 87508)
+- Caloscilla grandiflora Jord. & Fourr., 1869 (cd_nom 87509)
+- Caloscilla hipponensis Jord. & Fourr., 1869 (cd_nom 87510)
+- Caloscilla livida Jord. & Fourr., 1869 (cd_nom 87512)
+- Caloscilla pallidiflora Jord. & Fourr., 1869 (cd_nom 87513)
+- Caloscilla subalbida Jord. & Fourr., 1869 (cd_nom 87514)
+- Caloscilla subcarnea Jord. & Fourr., 1869 (cd_nom 87515)
+- Caloscilla venusta Jord. & Fourr., 1869 (cd_nom 87516)
+- Scilla hemisphaerica Boiss., 1842 (cd_nom 121621)
+- Scilla peruviana L., 1753 (cd_nom 121645)
+- Scilla sicula Tineo, 1844 (cd_nom 121654)
+- Scilla speciosa Samp., 1913 (cd_nom 121658)
+- Scilla stellaris Salisb., 1796 (cd_nom 121660)
+- Scilla vivianii Bertol., 1855 (cd_nom 121667)

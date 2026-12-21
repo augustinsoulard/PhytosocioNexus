@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurium acutiflorum (Schott) Ronniger, 1916 (cd_nom 89834)
+- Centaurium tenuiflorum var. acutiflorum (Schott) Zeltner, 1970 (cd_nom 145378)
+- Centaurium tenuiflorum var. hermannii (Sennen) Zeltner, 1970 (cd_nom 145379)
+- Erythraea acutiflora Schott, 1818 (cd_nom 97283)
+- Erythraea centaurium subsp. latifolia sensu Bonnier & Layens, 1894 (cd_nom 134335)
+- Erythraea hermannii Sennen, 1930 (cd_nom 97300)
+- Erythraea latifolia auct. non Sm., 1824, sensu H.J.Coste, 1903 (cd_nom 97302)

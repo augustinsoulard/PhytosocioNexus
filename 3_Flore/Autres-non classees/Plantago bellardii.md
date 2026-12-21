@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Lagopus bellardii (All.) Fourr., 1869 (cd_nom 104818)
+- Plantago bellardii subsp. bellardii All., 1785 (cd_nom 138877)
+- Plantago bellardii var. pygmaea (Poir.) Rouy, 1908 (cd_nom 149517)
+- Plantago holostea Poir., 1792 (cd_nom 113873)
+- Plantago lanata Poir., 1789 (cd_nom 113892)
+- Plantago minuta Link, 1800 (cd_nom 113911)
+- Plantago pilosa Pourr., 1788 (cd_nom 113932)
+- Plantago pygmaea Poir., 1792 (cd_nom 113941)
+- Plantago villosa Poir., 1792 (cd_nom 113991)

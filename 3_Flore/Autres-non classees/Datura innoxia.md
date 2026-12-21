@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Datura inoxia Mill., 1768 (cd_nom 638921)
+- Datura meteloides DC. ex Dunal, 1852 (cd_nom 94485)

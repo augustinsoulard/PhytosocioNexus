@@ -38,3 +38,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Erica bracteata Moench, 1794 (cd_nom 96663)
+- Erica carnea subsp. carnea L., 1753 (cd_nom 134194)
+- Erica carnea var. alba Dippel, 1893 (cd_nom 146460)
+- Erica herbacea L., 1753 (cd_nom 96677)
+- Erica mediterranea L., 1771 (cd_nom 96681)
+- Erica saxatilis Salisb., 1796 (cd_nom 96690)
+- Ericodes herbaceum (L.) Kuntze, 1891 (cd_nom 96723)

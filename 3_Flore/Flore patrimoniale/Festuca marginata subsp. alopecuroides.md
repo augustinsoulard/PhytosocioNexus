@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Festuca circummediterranea Patzke, 1974 (cd_nom 98148)
+- Festuca circummediterranea var. gracilis (Hack.) Markgr.-Dann., 1976 (cd_nom 146680)
+- Festuca duriuscula subsp. laevis (Hack.) Rouy, 1913 (cd_nom 134511)
+- Festuca laevis (Hack.) Nyman, 1882 (cd_nom 98321)
+- Festuca lambinonii Kerguélen, 1983 (cd_nom 98323)
+- Festuca leiocolea Kerguélen, 1975 (cd_nom 98333)
+- Festuca marginata subsp. laevis (Hack.) Jauzein & J.-M.Tison, 2010 (cd_nom 612468)
+- Festuca ovina subsp. laevis Hack., 1881 (cd_nom 134582)
+- Festuca ovina subvar. alopecuroides Hack., 1882 (cd_nom 153179)
+- Festuca ovina subvar. gracilis Hack., 1882 (cd_nom 621767)
+- Festuca ovina subvar. platyphylla St.-Yves, 1924 (cd_nom 153191)

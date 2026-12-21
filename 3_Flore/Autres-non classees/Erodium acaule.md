@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Erodium cicutarium proles romanum (Burm.f.) Rouy, 1897 (cd_nom 153129)
+- Erodium cicutarium subsp. romanum (Burm.f.) Bonnier & Layens, 1894 (cd_nom 134246)
+- Erodium romanum (Burm.f.) L'Hér., 1789 (cd_nom 96940)
+- Geranium acaule L., 1759 (cd_nom 100011)
+- Geranium pinnatifidum Moench, 1794 (cd_nom 100123)
+- Geranium romanum Burm.f., 1759 (cd_nom 100143)

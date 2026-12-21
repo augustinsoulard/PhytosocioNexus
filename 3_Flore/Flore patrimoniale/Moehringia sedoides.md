@@ -40,3 +40,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Moehringia burnatii (Rouy & Foucaud) A.W.Hill, 1926 (cd_nom 108679)
+- Moehringia dasyphylla (Balb.) Gren., 1847 (cd_nom 108682)
+- Moehringia dasyphylla proles burnatii Rouy & Foucaud, 1896 (cd_nom 154625)
+- Moehringia dasyphylla proles sedifolia Rouy & Foucaud, 1896 (cd_nom 154626)
+- Moehringia dasyphylla subsp. sedifolia Nyman, 1878 (cd_nom 154867)
+- Moehringia dasyphylla var. tendae Burnat, 1892 (cd_nom 154440)
+- Moehringia muscosa var. dasyphylla Balb., 1802 (cd_nom 1000224)
+- Moehringia muscosa var. sedoides Pers., 1805 (cd_nom 148749)
+- Moehringia sedifolia Willd., 1808 (cd_nom 108693)
+- Moehringia sedifolia var. tendae (Burnat) Merxm. & Grau, 1973 (cd_nom 148751)
+- Moehringia sedoides var. sedoides (Pers.) Cumino ex Loisel., 1807 (cd_nom 718721)

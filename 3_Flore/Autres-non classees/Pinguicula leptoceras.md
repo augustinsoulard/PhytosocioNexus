@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Pinguicula hellwegeri Murr, 1897 (cd_nom 113621)
+- Pinguicula vulgaris subsp. leptoceras (Rchb.) Bonnier & Layens, 1894 (cd_nom 138824)
+- Pinguicula vulgaris subsp. leptoceras (Rchb.) Arcang., 1882 (cd_nom 138825)

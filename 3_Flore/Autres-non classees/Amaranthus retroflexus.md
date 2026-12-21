@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus bulgaricus Kovalev (cd_nom 81969)
+- Amaranthus delilei Richt. & Loret, 1866 (cd_nom 81979)
+- Amaranthus patulus subsp. delilei (Richt. & Loret) Nyman, 1881 (cd_nom 131302)
+- Amaranthus retroflexus var. retroflexus L., 1753 (cd_nom 772351)
+- Amaranthus retroflexus var. salicifolius I.M.Johnst., 1944 (cd_nom 772350)
+- Amaranthus strictus Ten., 1831 (cd_nom 82025)
+- Amaranthus texidoris Sennen & Gonzalo, 1925 (cd_nom 82026)
+- Amaranthus x tremolsii Gonzalo ex Sennen, 1936 (cd_nom 82029)
+- Amaranthus x wilczekii Gonzalo ex Sennen, 1936 (cd_nom 82036)
+- Galliaria scabra Bubani, 1897 (cd_nom 99630)
+- Pyxidium retroflexum (L.) Friche-Joset & Montandon, 1856 (cd_nom 116630)

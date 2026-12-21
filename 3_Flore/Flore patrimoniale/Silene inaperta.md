@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Leptosilene inaperta (L.) Fourr., 1868 (cd_nom 105745)
+- Silene inaperta subsp. inaperta L., 1753 (cd_nom 141150)
+- Silene inaperta subsp. murcica Sennen (cd_nom 141151)
+- Silene inaperta subsp. serpentinicola Talavera, 1988 (cd_nom 811131)
+- Silene inaperta var. scabra Rouy & Foucaud, 1896 (cd_nom 151801)
+- Silene linoides Soleirol ex Rohrb., 1869 (cd_nom 1009991)
+- Silene polyphylla auct. non L., 1753, sensu Vill., 1789 (cd_nom 123596)
+- Silene scabra Bertol., 1840 (cd_nom 123629)
+- Silene stenophylla Dufour, 1860 (cd_nom 123641)
+- Silene villipensa Kunze, 1846 (cd_nom 123676)

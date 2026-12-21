@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Erysimum helveticum subsp. bocconei sensu P.Fourn., 1936 (cd_nom 134303)

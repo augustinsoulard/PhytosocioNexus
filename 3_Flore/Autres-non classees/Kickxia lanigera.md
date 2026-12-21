@@ -20,3 +20,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Indicatrice zone humide** : Oui
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Elatine lanigera (Desf.) Moench ex Steud., 1840 (cd_nom 95862)
+- Elatinoides lanigera (Desf.) Cout., 1906 (cd_nom 95885)
+- Linaria lanigera Desf., 1799 (cd_nom 106184)

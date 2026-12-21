@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Geranium aconitifolium auct. non l'Hér., 1792, sensu Eichw., 1830 (cd_nom 100013)
+- Geranium alpinum Kit., 1864 (cd_nom 614161)
+- Geranium batrachioides Bubani, 1901 (cd_nom 100028)
+- Geranium mariae Sennen, 1936 (cd_nom 100096)
+- Geranium pratense subsp. pratense L., 1753 (cd_nom 135062)
+- Geranium rovirae Sennen, 1936 (cd_nom 100145)

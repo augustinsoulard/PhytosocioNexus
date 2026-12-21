@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lactuca bauhinii Loret, 1886 (cd_nom 104740)
+- Lactuca chondrilliflora Boreau, 1849 (cd_nom 104745)
+- Lactuca lutea Dulac, 1867 (cd_nom 104759)
+- Lactuca viminea proles chondrilliflora (Boreau) Rouy, 1905 (cd_nom 153410)
+- Lactuca viminea var. chondrilliflora (Boreau) P.Fourn., 1940 (cd_nom 148032)

@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Athamanta pisana Savi, 1797 (cd_nom 84977)
+- Callisace schiefereckii Hoffm., 1814 (cd_nom 87458)
+- Oreoselinum peucedanoides Hoffm., 1814 (cd_nom 620932)
+- Peucedanum intermedium Besser (cd_nom 112858)
+- Peucedanum palustre (L.) Moench, 1794 (cd_nom 112873)
+- Peucedanum palustre var. angustifolia (Rchb.) Rouy & E.G.Camus, 1901 (cd_nom 149309)
+- Peucedanum schiwereckii Eichw., 1830 (cd_nom 112883)
+- Peucedanum sylvestre (L.) DC., 1830 (cd_nom 112888)
+- Pteroselinum peucedanoides (Hoffm.) Rchb., 1832 (cd_nom 116302)
+- Selinum intermedium Besser, 1809 (cd_nom 122352)
+- Selinum lactescens Lam., 1779 (cd_nom 122356)
+- Selinum palustre L., 1753 (cd_nom 122372)
+- Selinum sylvestre L., 1753 (cd_nom 122399)
+- Selinum tysselinum Crantz, 1767 (cd_nom 122405)
+- Thysselinum angustifolium Rchb., 1832 (cd_nom 126610)
+- Thysselinum schiwereckii (Besser) Besser, 1821 (cd_nom 126616)
+- Thysselinum sylvestre Hoffm., 1814 (cd_nom 126617)

@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Galium corsicum var. soleirolii (Loisel.) Natali & Jeanm., 2000 (cd_nom 984543)
+- Galium mediterraneum DC., 1830 (cd_nom 99464)
+- Galium morisii Spreng., 1827 (cd_nom 99477)
+- Galium nudiflorum Viv., 1830 (cd_nom 99486)
+- Galium rubrum subsp. corsicum (Spreng.) Bonnier & Layens, 1894 (cd_nom 155053)
+- Galium rubrum var. corsicum (Spreng.) Briq. & Cavill., 1915 (cd_nom 147313)
+- Galium soleirolii Loisel., 1827 (cd_nom 99546)

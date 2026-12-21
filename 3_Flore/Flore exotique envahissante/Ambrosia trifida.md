@@ -51,3 +51,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ambrosia aptera DC., 1836 (cd_nom 82079)
+- Ambrosia integrifolia Muhl. ex Willd., 1800 (cd_nom 82085)
+- Ambrosia psilostachya auct. non DC., 1836 (cd_nom 82089)
+- Ambrosia striata Rydb., 1931 (cd_nom 82091)
+- Ambrosia variabilis Rydb., 1931 (cd_nom 82094)

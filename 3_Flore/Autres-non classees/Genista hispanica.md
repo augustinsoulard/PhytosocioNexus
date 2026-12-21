@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cytisus hispanicus (L.) Vuk., 1875 (cd_nom 94124)
+- Listera hispanica (L.) Fourr., 1868 (cd_nom 106369)
+- Spartium hispanicum (L.) Spreng., 1826 (cd_nom 1010109)
+- Telinaria hispanica (L.) C.Presl, 1845 (cd_nom 125846)

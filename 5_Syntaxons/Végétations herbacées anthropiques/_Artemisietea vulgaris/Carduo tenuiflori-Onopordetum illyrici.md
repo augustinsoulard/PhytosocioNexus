@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Onopordetum illyrici sensu Molin. & Tallon 1950 ; Hordeo leporini - Onopordetum illyrici Loisel et al. 1990.
 
 **Description :** Végétation herbacée haute et dense, dominée par des espèces bisannuelles épineuses associées à une strate inférieure d'espèces annuelles.
 
@@ -25,3 +24,7 @@ De Foucault (2012) place cette association, structurée et dominée par de grand
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Carduo%20tenuiflori-Onopordetum%20illyrici.png)
+
+## Synonymes
+- Onopordetum illyrici sensu Molin. & Tallon 1950
+- Hordeo leporini - Onopordetum illyrici Loisel et al. 1990

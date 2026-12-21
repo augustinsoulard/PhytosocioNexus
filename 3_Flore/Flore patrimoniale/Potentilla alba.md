@@ -39,3 +39,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dasiphora alba (L.) Raf., 1840 (cd_nom 94462)
+- Fragariastrum album (L.) Schur, 1866 (cd_nom 98879)
+- Potentilla cordata Schrank, 1792 (cd_nom 115445)
+- Trichothalamus albus (L.) Fourr., 1868 (cd_nom 127197)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus monspessulanus subsp. canescens (Boiss.) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 621077)
+- Astragalus monspessulanus var. alpinus Foucault (cd_nom 621076)
+- Astragalus monspessulanus var. canescens Boiss. (cd_nom 621078)
+- Astragalus monspessulanus var. monspessulanus L., 1753 (cd_nom 621079)
+- Podochrea monspessulana (L.) Fourr., 1868 (cd_nom 114461)
+- Proselias monspessulanus (L.) Steven, 1832 (cd_nom 115974)
+- Tragacantha monspessulana (L.) Kuntze, 1891 (cd_nom 126980)

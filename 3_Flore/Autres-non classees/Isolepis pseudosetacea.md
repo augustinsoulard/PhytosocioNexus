@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Scirpus pseudosetaceus Daveau, 1891 (cd_nom 121769)

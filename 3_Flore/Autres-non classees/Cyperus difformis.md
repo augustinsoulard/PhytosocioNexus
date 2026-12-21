@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cyperus protractus auct. non Delile, 1813, sensu Link, 1821 (cd_nom 94002)

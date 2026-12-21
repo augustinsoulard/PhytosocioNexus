@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Globularia cuneifolia Chaix, 1785 (cd_nom 100341)
+- Globularia minima Vill., 1787 (cd_nom 100346)
+- Globularia saxatilis Salisb., 1796 (cd_nom 100351)

@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : arbrisseau trapu rhizomateux.
+- **Port** : arbrisseau trapu rhizomateux.
 - **Confusions possibles** : avec les autres rosiers (*Rosa* spp.) : une quarantaine d'espèces (qui sont pour la plupart des complexes hybridogènes) sont présentes en région méditerranéenne continentale française, dont 3 sont exotiques. Il se distingue par ses grandes fleurs et ses tiges à aiguillons très nombreux.
 
 **Milieux** : **Dunes côtières et plages de sable**
@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A ***M*** **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le rosier rugueux a une croissance rapide et peut former des stations denses grâce à ses rhizomes rampants, notamment dans les milieux dunaires. Il peut réduire la richesse spécifique de la végétation indigène par compétition pour la lumière (et faciliter l'installation d'autres espèces végétales exotiques envahissantes au sein de ces milieux fragiles). Il peut également modifier la composition des communautés d'arthropodes, ainsi que les teneurs en nutriments du sol. Sa niche écologique est plus large dans son aire d'introduction que dans son aire d'origine. Enfin, il peut s'hybrider avec des rosiers indigènes, ce qui peut conduire à un appauvrissement génétique voire l'extinction des populations.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le rosier rugueux peut avoir un impact socio-économique en gênant l'accès de certains milieux dunaires touristiques (par la formation de massifs denses épineux sur les plages). De plus, c'est un hôte de maladies pouvant affecter d'autres rosiers.
-**Aspects positifs** : **D'après la bibliographie : **Le rosier rugueux est commercialisé : cette espèce a une valeur économique (comme plante ornementale, médicinale, alimentaire et à parfum). C'est une source de pollen pour les insectes et de nourriture pour certains oiseaux et mammifères. Il a été planté en milieux naturels pour stabiliser les dunes (et limiter l'érosion). De plus, il est capable d'accumuler les métaux lourds et peut donc être utilisé en phytoremédiation.
+**Impacts écologiques** : **D'après la bibliographie:** Le rosier rugueux a une croissance rapide et peut former des stations denses grâce à ses rhizomes rampants, notamment dans les milieux dunaires. Il peut réduire la richesse spécifique de la végétation indigène par compétition pour la lumière (et faciliter l'installation d'autres espèces végétales exotiques envahissantes au sein de ces milieux fragiles). Il peut également modifier la composition des communautés d'arthropodes, ainsi que les teneurs en nutriments du sol. Sa niche écologique est plus large dans son aire d'introduction que dans son aire d'origine. Enfin, il peut s'hybrider avec des rosiers indigènes, ce qui peut conduire à un appauvrissement génétique voire l'extinction des populations.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le rosier rugueux peut avoir un impact socio-économique en gênant l'accès de certains milieux dunaires touristiques (par la formation de massifs denses épineux sur les plages). De plus, c'est un hôte de maladies pouvant affecter d'autres rosiers.
+**Aspects positifs** : **D'après la bibliographie:** Le rosier rugueux est commercialisé : cette espèce a une valeur économique (comme plante ornementale, médicinale, alimentaire et à parfum). C'est une source de pollen pour les insectes et de nourriture pour certains oiseaux et mammifères. Il a été planté en milieux naturels pour stabiliser les dunes (et limiter l'érosion). De plus, il est capable d'accumuler les métaux lourds et peut donc être utilisé en phytoremédiation.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** le rosier rugueux en milieux naturels et semi-naturels (ne pas le rejeter dans la nature).
@@ -81,9 +81,9 @@ Le rosier rugueux est attaqué par différents insectes, mais ceux-ci peuvent é
 - **Weidema I., 2006**. Invasive Alien Species Fact Sheet – *Rosa rugosa*. NOBANIS, 13 p.
 - **Zhang S., Isermann M., Gan W., Breed M., 2018**. Invasive *Rosa rugosa* populations outperform native populations, but some populations have greater invasive potential than others. *Scientific reports,* 8: 5735
 
-**Citation recommandée** : **CBNMed, 2021**. ***Rosa rugosa* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, KD, MH, CC, CS **Révision : 2021*
-**Auteurs CBNMed** : MLB, KD, MH, CC, CS **Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Rosa rugosa* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=118477)
 
@@ -105,3 +105,11 @@ Le rosier rugueux est attaqué par différents insectes, mais ceux-ci peuvent é
 * **Salinité** : 3
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Rosa ferox Lawr., 1799 (cd_nom 118171)
+- Rosa kamtschatica Vent., 1802 (cd_nom 118272)
+- Rosa regeliana Linden & André, 1871 (cd_nom 118452)
+- Rosa rugosa var. alba Rehder (cd_nom 150837)
+- Rosa rugosa var. alboplena Rehder (cd_nom 150838)
+- Rosa rugosa var. rosea Rehder (cd_nom 150839)

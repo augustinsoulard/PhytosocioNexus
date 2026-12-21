@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Peucedanum officinale subsp. stenocarpum (Boiss. & Reut.) Font Quer, 1950 (cd_nom 138669)
+- Peucedanum stenocarpum Boiss. & Reut., 1844 (cd_nom 112887)

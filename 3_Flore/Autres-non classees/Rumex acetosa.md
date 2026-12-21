@@ -35,3 +35,23 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acetosa angustata Raf., 1838 (cd_nom 79830)
+- Acetosa pratensis Mill., 1768 (cd_nom 79839)
+- Acetosa sentata Mill., 1768 (cd_nom 79843)
+- Lapathum acetosa (L.) Scop., 1771 (cd_nom 104936)
+- Lapathum pratense Lam., 1779 (cd_nom 104964)
+- Rumex acetosa subsp. fontanopaludosus (Kalela) Hyl., 1955 (cd_nom 140330)
+- Rumex acetosa subsp. pratensis (Mill.) Blytt & Dahl (cd_nom 773640)
+- Rumex acetosella subsp. acetosellaeagrestis Raf., 1838 (cd_nom 140339)
+- Rumex acidus Salisb., 1796 (cd_nom 119420)
+- Rumex acuminatus Campd., 1819 (cd_nom 119423)
+- Rumex agrestis Raf., 1838 (cd_nom 119432)
+- Rumex fontanopaludosus Kalela, 1940 (cd_nom 119491)
+- Rumex hortensis Vis., 1842 (cd_nom 119508)
+- Rumex intermedius Sturm, 1838 (cd_nom 119512)
+- Rumex platyphyllus (Sennen & Pau) Sennen & Pau, 1922 (cd_nom 119563)
+- Rumex pratensis Dulac, 1867 (cd_nom 119564)
+- Rumex pseuoacetosa Bertol., 1839 (cd_nom 119567)
+- Rumex stenophyllus Timb.-Lagr. & Jeanb., 1864 (cd_nom 1006934)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à Medicago arabica et Trifolium tomentosum Molin. 1934.
 
 **Description :** Végétation herbacée rase, d'extension souvent réduite, globalement dominée par des thérophytes (Medicago arabica, Lolium rigidum subsp. rigidum, Trifolium spp., Bromus hordeaceus) associés à quelques hémicryptophytes : Plantago coronopus subsp. coronopus, Cynodon dactylon, Poa bulbosa.
 
@@ -23,3 +22,6 @@ Chorologie BdR (13) : Répartition à préciser : observée autrefois dans les p
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Medicagini%20arabicae-Trifolietum%20tomentosi.png)
+
+## Synonymes
+- Ass. à Medicago arabica et Trifolium tomentosum Molin. 1934

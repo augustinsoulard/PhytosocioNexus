@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alsine polycarpon Crantz, 1766 (cd_nom 81771)
+- Holosteum tetraphyllum (L.) Thunb., 1794 (cd_nom 102920)
+- Loeflingia caspica S.G.Gmel., 1774 (cd_nom 106445)
+- Mollugo tetraphylla L., 1753 (cd_nom 108735)
+- Polycarpon floribundum Willk., 1847 (cd_nom 114512)

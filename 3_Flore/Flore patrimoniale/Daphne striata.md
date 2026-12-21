@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Daphne autaretica Gand., 1875 (cd_nom 94414)
+- Daphne cneorum subsp. striata (Tratt.) Arcang., 1882 (cd_nom 133723)

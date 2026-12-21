@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Linum catharticum subsp. suecicum Hayek, 1909 (cd_nom 137370)
+- Linum suecicum Murb., 1906 (cd_nom 106343)

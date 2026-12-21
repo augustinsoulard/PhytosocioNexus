@@ -49,3 +49,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Bosleria nevadensis A.Nelson, 1905 (cd_nom 1037348)
+- Solanum patagonicum C.V.Morton, 1976 (cd_nom 1037349)
+- Solanum physalifolium auct. non Rusby, 1896 (cd_nom 124089)
+- Solanum physalifolium var. nitidibaccatum (Bitter) Edmonds, 1986 (cd_nom 151904)
+- Solanum styleanum Dunal, 1852 (cd_nom 1037347)

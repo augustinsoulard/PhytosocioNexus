@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Agrimonia eupatoria var. grandis Andrz. ex Asch. & Graebn., 1902 (cd_nom 618679)
+- Agrimonia grandis Andrz., 1842 (cd_nom 80411)

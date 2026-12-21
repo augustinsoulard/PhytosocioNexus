@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Odontorchis lactea (Poir.) D.Tyteca & E.Klein, 2008 (cd_nom 719074)
+- Orchis lactea Poir., 1798 (cd_nom 110890)
+- Orchis tridentata subsp. lactea (Poir.) K.Richt., 1890 (cd_nom 138426)

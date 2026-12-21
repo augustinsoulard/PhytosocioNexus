@@ -38,3 +38,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Brassica humilis DC., 1821 (cd_nom 161279)
+- Brassica saxatilis (DC.) Amo, 1861 (cd_nom 86438)
+- Brassicaria humilis (DC.) Lamotte, 1876 (cd_nom 86462)
+- Diplotaxis humilis (DC.) Gren. & Godr., 1847 (cd_nom 95115)
+- Diplotaxis humilis subsp. saxatilis (DC.) P.Fourn., 1936 (cd_nom 133909)
+- Diplotaxis humilis var. provincialis Rouy, 1882 (cd_nom 146195)
+- Diplotaxis saxatilis DC., 1821 (cd_nom 95134)
+- Diplotaxis saxatilis subsp. humilis (DC.) Braun-Blanq., 1919 (cd_nom 133911)
+- Erucastrum humile (DC.) Bonnier & Layens, 1912 (cd_nom 161278)
+- Erucastrum repandum subsp. humile (DC.) Bonnier & Layens, 1894 (cd_nom 134290)
+- Erucastrum repandum subsp. saxatile (DC.) Bonnier & Layens, 1894 (cd_nom 134291)
+- Erucastrum saxatile (DC.) Bonnier & Layens, 1912 (cd_nom 161277)

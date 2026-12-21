@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scabiosa columbaria subsp. lucida (Vill.) Čelak., 1871 (cd_nom 140712)
+- Scabiosa communis var. lucida (Vill.) Coult., 1823 (cd_nom 151276)

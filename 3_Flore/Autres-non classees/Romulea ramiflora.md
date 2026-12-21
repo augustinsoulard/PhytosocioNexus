@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Bulbocodium ramiflorum (Ten.) Kuntze, 1891 (cd_nom 86942)
+- Ixia ramiflora (Ten.) Ten., 1831 (cd_nom 103938)
+- Romulea bulbocodium subsp. ramiflora (Ten.) R.C.V.Douin, 1929 (cd_nom 139984)
+- Romulea juncifolia J.A.Richt. & Loret, 1866 (cd_nom 117902)
+- Romulea ramiflora subsp. ramiflora Ten., 1827 (cd_nom 718401)
+- Romulea ramiflora var. contorta Moggr. ex Bég., 1908 (cd_nom 150601)
+- Romulea tenella Samp., 1906 (cd_nom 117927)
+- Trichonema ramiflorum (Ten.) Sweet, 1830 (cd_nom 127186)

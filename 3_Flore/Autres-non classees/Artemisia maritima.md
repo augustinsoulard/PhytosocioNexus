@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Artemisia cyna Pall., 1776 (cd_nom 83960)
+- Artemisia dioscoridis Bubani, 1899 (cd_nom 83962)
+- Artemisia humilis M.Bieb., 1798 (cd_nom 83982)
+- Artemisia laricifolia S.G.Gmel., 1774 (cd_nom 83996)
+- Artemisia maritima subsp. salina (Willd.) Nyman, 1879 (cd_nom 131731)
+- Artemisia salina Willd., 1803 (cd_nom 84033)
+- Artemisia santonica R. Lesson, 1835 (cd_nom 84035)
+- Artemisia seriphium Wallr., 1822 (cd_nom 84041)
+- Seriphidium maritimum (L.) Poljakov, 1961 (cd_nom 122903)

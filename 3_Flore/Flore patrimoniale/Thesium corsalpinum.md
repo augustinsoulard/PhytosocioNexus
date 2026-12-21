@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Thesium alpinum auct. non L., 1753 (cd_nom 126288)
+- Thesium italicum auct. non A.DC., 1857 p.p. (cd_nom 930626)

@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Mnemion arvense (Murray) Nieuwl. & Kaczm., 1914 (cd_nom 771993)
+- Viola pallescens Jord., 1846 (cd_nom 129637)
+- Viola tricolor proles arvensis (Murray) Rouy & Foucaud, 1896 (cd_nom 154212)
+- Viola tricolor subsp. arvensis (Murray) Syme, 1864 (cd_nom 142406)
+- Viola tricolor subsp. arvensis (Murray) Wigand, 1859 (cd_nom 142407)
+- Viola tricolor var. arvensis (Murray) DC. ex Ging., 1824 (cd_nom 161595)
+- Viola tricolor var. pallescens (Jord.) Nyman, 1878 (cd_nom 152583)

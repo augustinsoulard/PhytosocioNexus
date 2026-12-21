@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga floribunda D.Dietr., 1840 (cd_nom 121053)
+- Trisylea florulenta (Moretti) Jord. & Fourr., 1869 (cd_nom 127689)

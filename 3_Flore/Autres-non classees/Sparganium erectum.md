@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Sparganium ramosum Huds., 1778 (cd_nom 124417)
+- Sparganium ramosum Huds. ex Curtis, 1789 (cd_nom 789147)

@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Burgsdorfia rigida Moench, 1794 (cd_nom 87117)
+- Burgsdorfia romana (L.) Hoffmanns. & Link, 1809 (cd_nom 87118)
+- Fracastora spathulata Bubani, 1897 (cd_nom 98792)
+- Sideritis approximata Guss., 1832 (cd_nom 123203)
+- Sideritis romana subsp. romana L., 1753 (cd_nom 141101)
+- Sideritis spathulata Lam., 1779 (cd_nom 123336)
+- Stachys romana (L.) E.H.L.Krause, 1903 (cd_nom 1036995)

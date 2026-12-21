@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Orchis x jenensis Brand, 1904 (cd_nom 111131)
+- Orchis x schulzei K. Richt., 1890 (cd_nom 111193)

@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Delphinium elatum var. dubium Rouy & Foucaud, 1893 (cd_nom 146061)

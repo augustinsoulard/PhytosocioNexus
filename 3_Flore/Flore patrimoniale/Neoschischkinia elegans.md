@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Agrostis elegans Thore ex Loisel., 1809 (cd_nom 80623)
+- Agrostis exilis Loisel., 1827 (cd_nom 80628)
+- Agrostis litigans Steud., 1854 (cd_nom 80663)
+- Agrostis pulchella (C.Presl) Guss., 1827 (cd_nom 80712)
+- Agrostis tenerrima Trin., 1824 (cd_nom 80775)
+- Trichodium elegans Thore, 1810 (cd_nom 127151)
+- Vilfa pulchella C.Presl, 1820 (cd_nom 129448)

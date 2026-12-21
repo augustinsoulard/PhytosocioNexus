@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium jessenii Hong M.Liu & H.Schneid., 2018 (cd_nom 958780)
+- Asplenium trichomanes var. hastatum Christ, 1900 (cd_nom 618837)

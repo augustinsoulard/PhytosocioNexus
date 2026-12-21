@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asphodeloides ramosa Moench, 1794 (cd_nom 84335)
+- Asphodelus davei Sennen, 1923 (cd_nom 84352)
+- Asphodelus intermedius Hornem., 1819 (cd_nom 84360)
+- Asphodelus tenuifolius auct. non Cav., 1801 (cd_nom 1049756)
+- Glyphosperma palmeri S.Watson, 1883 (cd_nom 100433)
+- Ophioprason fistulosum (L.) Salisb., 1866 (cd_nom 110315)
+- Verinea fistulosa (L.) Pomel, 1860 (cd_nom 128777)

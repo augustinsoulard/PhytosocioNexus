@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x leguei E.G.Camus, 1892 (cd_nom 111142)
+- x Orchidactyla leguei (E.G. Camus) Borsos & Soó, 1966 (cd_nom 130379)

@@ -39,3 +39,12 @@ Ecologie : Fossés, bords de cours d'eau, mares et plans d'eau peu profonds ([[P
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Massula angustifolia (L.) Dulac, 1867 (cd_nom 107431)
+- Typha bracteata Greene, 1887 (cd_nom 128064)
+- Typha elatior Boenn., 1824 (cd_nom 128067)
+- Typha foveolata Pobed., 1949 (cd_nom 128070)
+- Typha javanica Schnizl. ex Rohrb., 1869 (cd_nom 128074)
+- Typha macranthelia Webb & Berthel., 1847 (cd_nom 128080)
+- Typha minor Curtis, 1780 (cd_nom 128085)

@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca arvernensis subsp. arvernensis Auquier, Kerguélen & Markgr.-Dann., 1978 (cd_nom 134494)
+- Festuca arvernensis subsp. costei (St.-Yves) Auquier & Kerguélen, 1978 (cd_nom 134495)
+- Festuca costei (St.-Yves) Markgr.-Dann., 1978 (cd_nom 98165)
+- Festuca hervieri subsp. costei (St.-Yves) O.Bolòs, Massales & Vigo, 1988 (cd_nom 134536)
+- Festuca ovina subvar. costei St.-Yves, 1924 (cd_nom 153182)
+- Festuca rivas-martinezii Fuente & Ortúñez, 1994 (cd_nom 98505)

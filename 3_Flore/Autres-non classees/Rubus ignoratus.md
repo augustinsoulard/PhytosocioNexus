@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus serpens auct. non Weihe ex Lej. & Courtois, 1831 (cd_nom 719139)

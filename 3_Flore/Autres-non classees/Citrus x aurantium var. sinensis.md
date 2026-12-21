@@ -19,3 +19,11 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aurantium sinense (L.) Mill., 1768 (cd_nom 85179)
+- Citrus aurantium auct. non L., 1753 (cd_nom 637963)
+- Citrus aurantium subsp. sinensis (L.) P.Fourn., 1937 (cd_nom 133371)
+- Citrus aurantium var. sinensis L., 1753 (cd_nom 145615)
+- Citrus sinensis (L.) Osbeck, 1765 (cd_nom 91813)
+- Citrus sinensis (L.) Pers., 1806 (cd_nom 91814)

@@ -30,3 +30,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lithospermum arvense subsp. arvense L., 1753 (cd_nom 137391)
+- Lithospermum medium Chevall., 1827 (cd_nom 618927)
+- Rhytispermum medium (Chevall.) Fourr., 1869 (cd_nom 117741)

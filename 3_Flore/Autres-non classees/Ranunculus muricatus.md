@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Notophilus muricatus (L.) Fourr., 1868 (cd_nom 109720)
+- Ranunculus graecus Griseb., 1843 (cd_nom 117048)
+- Ranunculus lobatus Moench, 1794 (cd_nom 117098)
+- Ranunculus pseudomuricatus Blatt. & Hallb., 1919 (cd_nom 117186)

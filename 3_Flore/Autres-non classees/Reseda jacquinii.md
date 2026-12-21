@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 4
+
+## Synonymes
+- Reseda jacquinii subsp. litigiosa (Sennen & Pau) Abdallah & de Wit, 1978 (cd_nom 139855)
+- Reseda jacquinii var. jacquinii Rchb., 1824 (cd_nom 139854)
+- Reseda litigiosa Sennen & Pau, 1905 (cd_nom 117456)
+- Reseda mediterranea Jacq., 1786 (cd_nom 117461)
+- Reseda phyteuma subsp. jacquinii (Rchb.) O.Bolòs & Vigo, 1974 (cd_nom 139866)
+- Reseda phyteuma var. litigiosa (Sennen & Pau) O.Bolòs & Vigo, 1974 (cd_nom 620429)

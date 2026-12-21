@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Collomia coccinea sensu H.J.Coste, 1902 (cd_nom 92178)
+- Collomia grandiflora proles europaea P.Fourn., 1937 (cd_nom 153015)
+- Collomia grandiflora var. axillaris A.Nelson, 1911 (cd_nom 145656)
+- Collomia grandiflora var. cryptantha Regel ex A.Gray, 1870 (cd_nom 145657)
+- Collomia grandiflora var. diffusa (Mulford) Piper, 1906 (cd_nom 145658)
+- Collomia grandiflora var. tenuiflora DC., 1845 (cd_nom 145659)
+- Collomia scabra Greene, 1910 (cd_nom 92180)
+- Gilia grandiflora (Lindl.) A.Gray, 1882 (cd_nom 100254)
+- Gilia grandiflora var. diffusa Mulford, 1894 (cd_nom 619151)
+- Navarretia grandiflora (Lindl.) Kuntze, 1891 (cd_nom 109461)

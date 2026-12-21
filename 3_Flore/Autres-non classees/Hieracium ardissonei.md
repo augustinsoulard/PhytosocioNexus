@@ -24,3 +24,7 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium amplexicaule subsp. oleaginicolor Zahn (cd_nom 612488)
+- Hieracium oleaginicolor (Zahn) Zahn, 1921 (cd_nom 102284)

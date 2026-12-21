@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Viola declivis Des Moul. (cd_nom 129549)
+- Viola hirta subsp. collina (Besser) Rouy & Foucaud, 1896 (cd_nom 142336)
+- Viola odorata subsp. collina (Besser) Bonnier, 1913 (cd_nom 142358)
+- Viola porphyrea Garcke, 1882 (cd_nom 129648)
+- Viola teshioensis Miyabe & Tatew., 1936 (cd_nom 129718)

@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Agathryon compressum (Jacq.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052347)
+- Juncus bracteosus Kit., 1864 (cd_nom 104141)
+- Juncus gramineus var. compressus (Jacq.) Dumort., 1827 (cd_nom 1051706)
+- Juncus metzleri F.W.Schultz, 1855 (cd_nom 104250)
+- Juncus parviflorus Kit., 1864 (cd_nom 104290)

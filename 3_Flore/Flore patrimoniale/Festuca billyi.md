@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca durissima subsp. bellottii Auquier & Kerguélen, 1979 (cd_nom 134502)
+- Festuca ticinensis subsp. billyi (Kerguélen & Plonka) Arndt (cd_nom 789268)
+- Festuca yvesii subsp. bellottii (Auquier & Kerguélen) Kerguélen, 1987 (cd_nom 134660)

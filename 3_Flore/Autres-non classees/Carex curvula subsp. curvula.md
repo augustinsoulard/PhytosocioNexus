@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Carex curvula subsp. mirabilis (Schleich.) Arcang., 1882 (cd_nom 132673)
+- Carex lobata Bellardi, 1792 (cd_nom 88640)
+- Carex mirabilis Schleich. ex Gaudin, 1830 (cd_nom 619003)
+- Vignea tripartita (All.) Rchb., 1830 (cd_nom 129408)

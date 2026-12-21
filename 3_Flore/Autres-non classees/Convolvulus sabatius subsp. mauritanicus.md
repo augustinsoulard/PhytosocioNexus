@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Convolvulus mauritanicus Boiss. (cd_nom 92337)
+- Convolvulus sabatius var. atlanticus Ball, 1878 (cd_nom 1003779)

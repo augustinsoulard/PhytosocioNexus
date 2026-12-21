@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Achillea filicifolia M.Bieb., 1808 (cd_nom 618644)

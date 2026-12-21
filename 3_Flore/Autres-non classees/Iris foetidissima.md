@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chamaeiris foetidissima (L.) Medik., 1790 (cd_nom 789080)
+- Iris foetida Thunb., 1782 (cd_nom 103732)
+- Iris foetida Gaterau, 1789 (cd_nom 103733)
+- Spathula foetidissima (L.) Fourr., 1869 (cd_nom 124481)
+- Xiphion foetidissimum (L.) Parl., 1854 (cd_nom 130545)
+- Xyridion foetidissimum (L.) Klatt, 1872 (cd_nom 130570)

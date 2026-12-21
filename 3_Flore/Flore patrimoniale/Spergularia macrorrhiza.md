@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Arenaria macrorrhiza Loisel., 1827 (cd_nom 83601)
+- Spergula macrorrhiza (Loisel.) B.Bock & J.-M.Tison, 2012 (cd_nom 717560)

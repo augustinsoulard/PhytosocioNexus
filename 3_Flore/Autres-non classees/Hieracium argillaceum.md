@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium angustifolium C.C.Gmel., 1808 (cd_nom 101627)
+- Hieracium lachenalii subsp. argillaceum (Jord.) Zahn, 1921 (cd_nom 154807)
+- Hieracium pseudomurorum Hoffm. ex Fr., 1862 (cd_nom 102410)
+- Hieracium vulgatum sensu H.J.Coste, 1902 (cd_nom 102717)
+- Hieracium vulgatum subsp. argillaceum (Jord.) Sudre, 1902 (cd_nom 136519)

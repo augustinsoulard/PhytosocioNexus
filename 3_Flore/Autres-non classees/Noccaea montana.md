@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crucifera montana (L.) E.H.L.Krause, 1902 (cd_nom 93385)
+- Thlaspi montanum L., 1753 (cd_nom 126366)

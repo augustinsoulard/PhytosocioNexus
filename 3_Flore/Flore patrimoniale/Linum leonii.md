@@ -34,3 +34,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Adenolinum leonii (F.W.Schultz) Rchb., 1844 (cd_nom 80170)
+- Linum alpinum subsp. anglicum sensu P.Fourn., 1937 (cd_nom 137357)
+- Linum alpinum subsp. leonii (F.W.Schultz) Bonnier & Layens, 1894 (cd_nom 137360)
+- Linum alpinum var. collinum Gren., 1848 (cd_nom 161740)
+- Linum anglicum auct. non Mill., 1768 (cd_nom 984824)
+- Linum austriacum subsp. loreyi (Jord.) Nyman, 1878 (cd_nom 137366)
+- Linum austriacum var. loreyi (Jord.) P.Fourn., 1937 (cd_nom 148251)
+- Linum laeve subsp. anglicum sensu P.Fourn., 1928 (cd_nom 137373)
+- Linum loreyi Jord., 1848 (cd_nom 162111)
+- Linum petryi Beyer, 1899 (cd_nom 106327)

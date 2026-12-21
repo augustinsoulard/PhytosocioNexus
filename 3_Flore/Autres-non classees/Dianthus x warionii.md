@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dianthus x richteri Rouy & Foucaud, 1896 (cd_nom 94883)
+- Dianthus x richteri var. warionii (Bucq. & Timb.-Lagr.) Rouy & Foucaud, 1896 (cd_nom 146162)

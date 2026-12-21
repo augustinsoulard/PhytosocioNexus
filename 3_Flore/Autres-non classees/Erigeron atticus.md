@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aster villarsii E.H.L.Krause, 1903 (cd_nom 84729)
+- Erigeron alpinus subsp. villarsii (Bellardi) Bonnier & Layens, 1894 (cd_nom 134211)
+- Erigeron carpaticus Griseb. & Schenk, 1852 (cd_nom 96750)
+- Erigeron glandulosus Cariot & St.-Lag., 1889 (cd_nom 96763)
+- Erigeron racemosus Baumg., 1816 (cd_nom 96802)
+- Erigeron verguinii Sennen, 1936 (cd_nom 96817)
+- Erigeron villarsii Bellardi, 1792 (cd_nom 96818)
+- Erigeron villarsii proles mixtus (Arv.-Touv.) Rouy, 1903 (cd_nom 153120)
+- Trimorpha attica (Vill.) Vierh., 1906 (cd_nom 127583)

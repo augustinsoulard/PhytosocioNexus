@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Barkhausia zazinthia Margot & Reut., 1841 (cd_nom 85599)
+- Crepis zacintha (L.) Babc., 1941 (cd_nom 93168)
+- Lapsana zacintha L., 1753 (cd_nom 105033)
+- Rhagadiolus zacintha (L.) All., 1785 (cd_nom 117523)
+- Zacintha verrucaria Desf., 1799 (cd_nom 130588)
+- Zacintha verrucosa Gaertn., 1791 (cd_nom 130589)

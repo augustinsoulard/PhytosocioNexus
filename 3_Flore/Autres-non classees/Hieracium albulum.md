@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Hieracium stelligerum subsp. albulum (Jord. ex Boreau) Rouy, 1905 (cd_nom 136405)

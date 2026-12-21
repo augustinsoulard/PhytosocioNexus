@@ -48,3 +48,20 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Fragaria parviflora Lam., 1779 (cd_nom 98840)
+- Pentaphyllum norvegicum (L.) Gaertn., 1788 (cd_nom 112679)
+- Potentilla dichotoma Moench, 1794 (cd_nom 115462)
+- Potentilla geminiflora Schrank, 1824 (cd_nom 115489)
+- Potentilla gusuleacii Hormuz., 1914 (cd_nom 115502)
+- Potentilla hirsuta Michx., 1803 (cd_nom 115514)
+- Potentilla monspeliensis L., 1753 (cd_nom 115559)
+- Potentilla norvegica subsp. hirsuta (Michx.) Hyl., 1945 (cd_nom 139301)
+- Potentilla norvegica subsp. monspeliensis (L.) Asch. & Graebn., 1904 (cd_nom 139302)
+- Potentilla norvegica subsp. norvegica L., 1753 (cd_nom 139303)
+- Potentilla norvegica var. hirsuta (Michx.) Lehm., 1851 (cd_nom 772952)
+- Potentilla norvegica var. labradorica (Lehm.) Fernald, 1926 (cd_nom 772953)
+- Potentilla norvegica var. norvegica L. (cd_nom 773282)
+- Potentilla ruthenica Willd., 1799 (cd_nom 1042007)
+- Tridophyllum monspeliense (L.) Greene, 1906 (cd_nom 127205)

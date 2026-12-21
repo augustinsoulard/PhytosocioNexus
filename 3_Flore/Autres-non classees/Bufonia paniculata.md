@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bufonia macrosperma J.Gay ex Gren., 1847 (cd_nom 86877)
+- Bufonia macrosperma J.Gay ex Mutel, 1848 (cd_nom 86878)
+- Bufonia macrosperma var. paniculata (Dubois ex Delarbre) Rouy, 1896 (cd_nom 144823)
+- Bufonia macrosperma var. spicata Rouy, 1896 (cd_nom 144824)
+- Bufonia spicata Delarbre, 1800 (cd_nom 86882)
+- Bufonia tenuifolia Vill., 1789 (cd_nom 86884)

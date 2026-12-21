@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Dracocephalum alpinum Salisb., 1796 (cd_nom 95397)
+- Dracocephalum hyssopifolium Mart. ex Steud., 1821 (cd_nom 95400)
+- Dracocephalum spicatum (Mill.) Dulac, 1867 (cd_nom 95408)
+- Dracontocephalum integrifolium St.-Lag., 1889 (cd_nom 95401)
+- Dracontocephalum ruyschiana (L.) St.-Lag., 1869 (cd_nom 1031639)
+- Ruyschiana fasciculata Clairv., 1811 (cd_nom 119727)
+- Ruyschiana spicata Mill., 1768 (cd_nom 119729)
+- Zornia linearifolia Moench, 1802 (cd_nom 1031634)

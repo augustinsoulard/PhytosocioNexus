@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Lycopodium x oellgaardii (Stoor, Boudrie, Jérôme, K.Horn & Bennert) B.Bock, 2012 (cd_nom 719047)

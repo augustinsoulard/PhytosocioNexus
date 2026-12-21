@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Physalis alkekengi var. franchetii (Mast.) Makino, 1908 (cd_nom 149442)
+- Physalis franchetii Mast., 1894 (cd_nom 113324)

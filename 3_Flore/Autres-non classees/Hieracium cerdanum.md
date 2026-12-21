@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium acalephoides Arv.-Touv. & Gaut., 1908 (cd_nom 101585)
+- Hieracium cordifolium subsp. cerdanum (Arv.-Touv.) Zahn, 1921 (cd_nom 135566)
+- Hieracium lagascanum Arv.-Touv. & Gaut., 1901 (cd_nom 788807)
+- Hieracium neosonchoides Arv.-Touv. & Gaut., 1908 (cd_nom 102260)
+- Hieracium sonchoides subsp. acalephoides (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136391)

@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Batrachium hederaceum (L.) Gray, 1822 (cd_nom 85657)
+- Ranunculus hederifolius Salisb., 1796 (cd_nom 117057)
+- Ranunculus mauritanicus Pomel, 1874 (cd_nom 117112)
+- Ranunculus papillatus Dulac, 1867 (cd_nom 117154)

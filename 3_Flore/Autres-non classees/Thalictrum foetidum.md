@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Thalictrum minus subsp. foetidum (L.) Bonnier & Layens, 1894 (cd_nom 141621)
+- Thalictrum minus var. foetidum (L.) Massas, 1838 (cd_nom 1079077)

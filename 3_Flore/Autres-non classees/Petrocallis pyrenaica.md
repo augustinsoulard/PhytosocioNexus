@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Crucifera petrocallis E.H.L.Krause, 1902 (cd_nom 93393)
+- Draba pyrenaica L., 1753 (cd_nom 95349)
+- Draba rubra Crantz, 1769 (cd_nom 161330)
+- Zizzia pyrenaica (L.) Roth, 1830 (cd_nom 130664)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus fuscus var. canescens Boulay, 1900 (cd_nom 150990)
+- Rubus pallidus subsp. fuscus (Weihe) Nyman, 1878 (cd_nom 140250)

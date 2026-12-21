@@ -24,3 +24,7 @@ auteurs:
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
 * **Protection** : régionale
 * **Intérêt patrimonial PACA** : FORT
+
+## Synonymes
+- Hesperis inodora L., 1753 (cd_nom 101453)
+- Hesperis subsinuata Borbás, 1902 (cd_nom 101482)

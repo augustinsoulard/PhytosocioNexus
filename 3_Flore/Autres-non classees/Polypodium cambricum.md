@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Polypodium australe var. cambricum (L.) Kunkel, 1966 (cd_nom 149950)
+- Polypodium laciniatum Lam., 1779 (cd_nom 114974)
+- Polypodium vulgare subsp. cambricum (L.) Arcang., 1882 (cd_nom 139151)
+- Polypodium vulgare var. cambricum (L.) Lightf., 1777 (cd_nom 149955)

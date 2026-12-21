@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Luzula hispanica auct. non Chrtek & Křísa, 1965 (cd_nom 619888)
+- Luzula spicata subsp. conglomerata (W.D.J.Koch) Murr, 1930 (cd_nom 789273)
+- Luzula spicata subsp. mutabilis Chrtek & Křísa, 1962 (cd_nom 137518)

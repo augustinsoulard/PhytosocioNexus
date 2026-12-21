@@ -41,3 +41,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Festuca montana Sternb. & Hoppe, 1818 (cd_nom 98385)
+- Poa chaixii var. hybrida (Gaudin) Korsh., 1898 (cd_nom 149646)
+- Poa hybrida subsp. vallesiaca (Bornm.) O.Schwarz, 1949 (cd_nom 138980)
+- Poa hybrida var. vallesiaca Bornm., 1920 (cd_nom 149688)
+- Poa jurana Genty, 1887 (cd_nom 114251)
+- Poa longifolia Trin., 1836 (cd_nom 620231)
+- Poa scabra var. hybrida (Gaudin) Friche-Joset & Montandon, 1856 (cd_nom 154498)
+- Poa silvatica var. longifolia Cariot & St.-Lag. (cd_nom 149820)
+- Poa sudetica subsp. hybrida (Gaudin) Bonnier & Layens, 1894 (cd_nom 139019)
+- Poa sudetica subsp. hybrida (Gaudin) R.C.V.Douin, 1934 (cd_nom 620232)
+- Poa sudetica var. acutifolia Neilr., 1859 (cd_nom 149823)
+- Poa sudetica var. hybrida (Gaudin) Griseb., 1852 (cd_nom 149827)
+- Poa sudetica var. laxa G.Mey., 1836 (cd_nom 149828)
+- Poa sylvatica var. longifolia Cariot & St.-Lag., 1889 (cd_nom 617030)

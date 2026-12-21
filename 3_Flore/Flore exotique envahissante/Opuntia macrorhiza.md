@@ -48,3 +48,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Opuntia compressa var. grandiflora (Engelm.) D. Weniger, 1970 (cd_nom 984925)
+- Opuntia humifusa auct. non (Raf.) Raf., 1830 (cd_nom 984948)
+- Opuntia macrorhiza var. grandiflora (Engelm.) Bulot, 2002 (cd_nom 984938)
+- Opuntia rafinesquei var. grandiflora Engelm., 1856 (cd_nom 984934)

@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cheiranthus paniculatus Lam., 1788 (cd_nom 90629)
+- Cheirinia repanda (L.) Link, 1822 (cd_nom 90649)
+- Crucifera repanda (L.) E.H.L.Krause, 1902 (cd_nom 93404)
+- Erysimum comperianum Turcz., 1854 (cd_nom 97189)
+- Erysimum patens Loscos, 1885 (cd_nom 97244)
+- Erysimum ramosissimum Crantz, 1762 (cd_nom 97256)
+- Erysimum rigidum DC., 1821 (cd_nom 97260)

@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Acrostichum catanense Cosent., 1827 (cd_nom 80120)
+- Acrostichum lanuginosum Desf., 1799 (cd_nom 80125)
+- Cheilanthes catanensis (Cosent.) H.P.Fuchs, 1961 (cd_nom 90579)
+- Gymnogramma lanuginosa (Desf.) A.Braun, 1854 (cd_nom 100646)
+- Notholaena lanuginosa (Desf.) Desv., 1816 (cd_nom 109704)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium lycopifolium subsp. lycopifolium Froël., 1838 (cd_nom 162560)
+- Hieracium prenanthoides subsp. elatum Bonnier & Layens, 1894 (cd_nom 136244)
+- Hieracium rapunculoides subsp. parisianum Zahn, 1921 (cd_nom 136315)

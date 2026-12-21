@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Argussiera rhamnoides (L.) Bubani, 1897 (cd_nom 83718)
+- Elaeagnus rhamnoides (L.) A.Nelson, 1935 (cd_nom 949251)
+- Hippophae littoralis Salisb., 1796 (cd_nom 102862)
+- Rhamnoides hippophae Moench, 1794 (cd_nom 117525)

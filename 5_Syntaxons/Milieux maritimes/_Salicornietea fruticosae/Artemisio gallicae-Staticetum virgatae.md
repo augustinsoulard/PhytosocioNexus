@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à Statice virgata et Artemisia gallica Braun-Blanq. 1931 ; Artemisio gallicae - Limonietum virgati Braun-Blanq. 1933 ; incl. Limonietum girardiano-virgati Géhu et al. 1992. 
 
 Physionomie : Végétation herbacée vivace au recouvrement moyen (50-60%), dominée par les Limonium entre les touffes desquels se développe parfois une strate thérophytique d’espèces transgressives des [[Saginetea maritimae]] et des [[Thero-Suaedetea splendentis]]. 
 
@@ -27,3 +26,8 @@ Note : le Limonietum girardiano-virgati Géhu et al. 1992 ne semble représenter
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Artemisio%20gallicae-Staticetum%20virgatae.png)
+
+## Synonymes
+- Ass. à Statice virgata et Artemisia gallica Braun-Blanq. 1931
+- Artemisio gallicae - Limonietum virgati Braun-Blanq. 1933
+- incl. Limonietum girardiano-virgati Géhu et al. 1992

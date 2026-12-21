@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Quercus lanuginosa subsp. virgiliana (Ten.) Jáv., 1924 (cd_nom 139578)
+- Quercus pubescens subsp. virgiliana (Ten.) Soó, 1964 (cd_nom 139586)
+- Quercus robur var. virgiliana Ten., 1831 (cd_nom 1010414)
+- Quercus sessiliflora subsp. virgiliana (Ten.) Nyman, 1881 (cd_nom 139600)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Trifolium carteiense Coincy, 1899 (cd_nom 127263)
+- Trifolium lappaceum subsp. brevidens (Halácsy) H.Lindb., 1946 (cd_nom 141865)
+- Trifolium nervosum C.Presl, 1826 (cd_nom 127401)
+- Trifolium rhodense Pamp., 1925 (cd_nom 127459)
+- Triphylloides rigida Moench, 1794 (cd_nom 127611)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Esula aleppica (L.) Fourr., 1869 (cd_nom 97355)
+- Euphorbia pinifolia Willd., 1814 (cd_nom 1009473)
+- Tithymalus aleppicus (L.) Klotzsch & Garcke, 1860 (cd_nom 126711)

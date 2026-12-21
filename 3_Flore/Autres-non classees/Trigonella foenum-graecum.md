@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Buceras foenum-graecum (L.) All., 1785 (cd_nom 86854)
+- Buceras odoratissima Medik., 1787 (cd_nom 86857)
+- Foenugraecum officinale Moench, 1794 (cd_nom 98757)
+- Foenugraecum sativum Medik., 1787 (cd_nom 98758)
+- Folliculigera foenum-graecum (L.) Pasq., 1867 (cd_nom 98761)
+- Medicago foenum-graecum (L.) E.H.L.Krause, 1901 (cd_nom 107613)
+- Telis foenum-graecum (L.) Kuntze, 1891 (cd_nom 125858)

@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cardia quadriloba Dulac, 1867 (cd_nom 88035)
+- Cochlidiosperma hederifolium (L.) Opiz, 1839 (cd_nom 92072)
+- Cochlidiosperma lappago (Schrank) Opiz, 1839 (cd_nom 92073)
+- Pocilla hederifolia (L.) Fourr., 1869 (cd_nom 114448)
+- Veronica buxbaumii F.W.Schmidt, 1791 (cd_nom 128821)
+- Veronica hederifolia subsp. hederifolia L., 1753 (cd_nom 142147)
+- Veronica hederifolia subsp. insularis Gamisans, 1992 (cd_nom 142148)
+- Veronica lappago Schrank, 1789 (cd_nom 128899)

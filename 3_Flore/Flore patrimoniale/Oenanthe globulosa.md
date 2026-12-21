@@ -38,3 +38,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Globocarpus oenanthoides Caruel, 1889 (cd_nom 100333)
+- Oenanthe diffusa Lag., 1816 (cd_nom 109865)
+- Oenanthe globulosa subsp. globulosa L., 1753 (cd_nom 138142)
+- Oenanthe globulosa subsp. olbiensis Rouy & E.G.Camus, 1901 (cd_nom 138143)
+- Oenanthe globulosa var. olbiensis (Rouy & E.G.Camus) P.Fourn., 1937 (cd_nom 148940)
+- Phellandrium globulosum (L.) Bertol., 1837 (cd_nom 113108)

@@ -38,3 +38,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Buccaferrea variifolia Bubani, 1902 (cd_nom 86851)
+- Potamogeton gramineus subsp. heterophyllus (Schreb.) K.Richt., 1890 (cd_nom 139189)
+- Potamogeton gramineus var. gramineus L. (cd_nom 773292)
+- Potamogeton gramineus var. heterophyllus (Schreb.) Fr., 1828 (cd_nom 150015)
+- Potamogeton gramineus var. lacustris Fr., 1828 (cd_nom 150016)
+- Potamogeton gramineus var. maximus Morong (cd_nom 773087)
+- Potamogeton gramineus var. myriophyllus J.W.Robbins, 1867 (cd_nom 773088)
+- Potamogeton gramineus var. riparius Fr., 1828 (cd_nom 150017)
+- Potamogeton gramineus var. stagnalis Fr., 1828 (cd_nom 150018)
+- Potamogeton gramineus var. terrestris Fr., 1828 (cd_nom 150019)
+- Potamogeton heterophyllus Schreb., 1771 (cd_nom 115262)
+- Potamogeton hybridus Petagna, 1787 (cd_nom 115264)
+- Potamogeton nigrescens Fr., 1842 (cd_nom 115281)
+- Potamogeton proteus var. heterophyllus (Schreb.) Cham. & Schltdl., 1827 (cd_nom 150039)
+- Potamogeton rufescens subsp. nigrescens (Fr.) Nyman, 1882 (cd_nom 139211)

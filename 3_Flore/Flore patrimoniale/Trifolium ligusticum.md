@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium aristatum Willd. ex Schltdl., 1813 (cd_nom 127227)
+- Trifolium aristatum Willd. ex Link, 1822 (cd_nom 127228)
+- Trifolium arrectisetum Brot., 1816 (cd_nom 127229)
+- Trifolium conicum Lag., 1816 (cd_nom 127279)
+- Trifolium gemellum Savi, 1808 (cd_nom 127316)
+- Trifolium lagascanum Ser., 1825 (cd_nom 127355)

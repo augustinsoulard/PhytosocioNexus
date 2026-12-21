@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Poecilodermis populnea Schott & Endl., 1832 (cd_nom 621300)

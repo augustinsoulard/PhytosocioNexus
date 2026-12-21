@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Leiosandra crassifolia (DC.) Raf., 1838 (cd_nom 105417)
+- Thapsus montanus (Schrad.) Raf., 1838 (cd_nom 126252)
+- Verbascum crassifolium DC., 1805 (cd_nom 128561)
+- Verbascum dubium Roem. & Schult., 1819 (cd_nom 128569)
+- Verbascum macranthum Hoffmanns. & Link, 1811 (cd_nom 128604)
+- Verbascum montanum Schrad., 1809 (cd_nom 128610)
+- Verbascum thapsus subsp. crassifolium (DC.) Murb., 1933 (cd_nom 142107)
+- Verbascum thapsus subsp. semidecurrens Čelak., 1871 (cd_nom 142110)
+- Verbascum thapsus var. montanum P.Fourn., 1937 (cd_nom 152375)
+- Verbascum thapsus var. montanum (Schrad.) Cariot & St.-Lag., 1889 (cd_nom 152376)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Calobotrya sanguinea (Pursh) Spach, 1835 (cd_nom 87502)
+- Ribes sanguineum var. atrorubens Loudon, 1838 (cd_nom 150588)
+- Ribes tubulosum Eschsch., 1826 (cd_nom 117786)

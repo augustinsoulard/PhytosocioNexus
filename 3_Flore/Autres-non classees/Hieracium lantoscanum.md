@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 7
+
+## Synonymes
+- Hieracium pallidiflorum auct. non Jord. ex Hausm., 1858 (cd_nom 719010)
+- Hieracium pallidiflorum subsp. lantoscanum (Burnat & Gremli) Zahn, 1905 (cd_nom 136069)
+- Schlagintweitia huteri subsp. lantoscana (Burnat & Gremli) Gottschl. & Greuter (cd_nom 811073)

@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Ophrys arachnites var. speculum Durazzo, 1804 (cd_nom 621416)
+- Ophrys aurelia P.Delforge & Devillers-Tersch., 1989 (cd_nom 110350)
+- Ophrys benacensis (Reisigl) O.Danesch, E.Danesch, H.Ehrend. & Ehrend., 1975 (cd_nom 621415)
+- Ophrys bertolonii subsp. aurelia (P.Delforge, Devillers-Tersch. & Devillers) Kreutz, 2004 (cd_nom 159480)
+- Ophrys bertolonii subsp. benacensis (Reisigl) P.Delforge, 1982 (cd_nom 159479)
+- Ophrys bertoloniiformis subsp. benacensis Reisigl, 1972 (cd_nom 621417)
+- Ophrys saratoi subsp. benacensis (Reisigl) Del Prete, 1984 (cd_nom 621414)
+- Ophrys sordida Ruppert, 1926 (cd_nom 110707)
+- Ophrys speculum Bertol., 1804 (cd_nom 110475)

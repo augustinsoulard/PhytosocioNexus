@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Salvia lavandulifolia Vahl, 1804 (cd_nom 120659)
+- Salvia lavandulifolia subsp. lavandulifolia Vahl, 1804 (cd_nom 140505)
+- Salvia lavandulifolia subsp. pyrenaeorum W.Lippert, 1979 (cd_nom 140507)
+- Salvia lavandulifolia var. pyrenaeorum (W.Lippert) Figuerola, Stübing & Peris, 1990 (cd_nom 1028237)
+- Salvia officinalis f. lavandulifolia (Vahl) Pau, 1916 (cd_nom 1028236)
+- Salvia officinalis proles lavandulifolia (Vahl) Rouy, 1909 (cd_nom 153950)
+- Salvia officinalis var. lavandulifolia (Vahl) O.Bolòs & Vigo, 1995 (cd_nom 718767)
+- Salvia officinalis var. pyrenaeorum (W. Lippert) O. Bolòs & Vigo, 1995 (cd_nom 718768)
+- Salvia officinalis var. tenuior Desf. ex Roem. & Schult., 1817 (cd_nom 1008689)
+- Salvia tenuior Desf., 1815 (cd_nom 1028239)

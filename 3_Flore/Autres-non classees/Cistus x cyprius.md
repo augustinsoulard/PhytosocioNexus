@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Cistus x souliei H.J.Coste, 1908 (cd_nom 974418)

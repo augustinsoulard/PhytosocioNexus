@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Evaiezoa biflora (All.) Raf., 1837 (cd_nom 97875)
+- Saxifraga biflora subsp. biflora All., 1773 (cd_nom 140601)

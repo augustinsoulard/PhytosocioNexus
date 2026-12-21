@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Gentiana x gaudiniana E. Thomas ex W.D.J. Koch, 1846 (cd_nom 99961)
+- Gentiana x gaudinii E.Thomas ex Hegetschw. & Heer, 1839 (cd_nom 99962)

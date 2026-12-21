@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Atriplex portulacoides L., 1753 (cd_nom 85110)
+- Chenopodium portulacoides (L.) Thunb., 1823 (cd_nom 90787)
+- Halimus portulacoides (L.) Dumort., 1827 (cd_nom 100733)
+- Obione portulacoides (L.) Moq., 1840 (cd_nom 109787)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Centaurea x brosseana Bonnet, 1880 (cd_nom 89757)
+- Centaurea x tricacantha auct. non Spreng., 1826, sensu Delastre, 1842 (cd_nom 89829)

@@ -38,3 +38,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Cineraria cacaliiformis Lam., 1779 (cd_nom 91228)
+- Cineraria sibirica (L.) L., 1763 (cd_nom 91251)
+- Hoppea sibirica (L.) Rchb., 1824 (cd_nom 102932)
+- Ligularia bucovinensis Nakai, 1944 (cd_nom 105905)
+- Ligularia lydiae Minderova, 1957 (cd_nom 105906)
+- Ligularia ucrainica Minderova, 1957 (cd_nom 105909)
+- Othonna sibirica L., 1753 (cd_nom 111848)
+- Senecillis sibirica (L.) Simonk., 1887 (cd_nom 122537)
+- Senecio cacaliifolius Sch.Bip., 1845 (cd_nom 122564)
+- Senecio cacaliifolius var. cebennensis Rouy, 1903 (cd_nom 151483)
+- Senecio cacaliiformis Rchb.f., 1854 (cd_nom 122565)
+- Senecio ligularia Hook.f., 1881 (cd_nom 122652)
+- Senecio sibiricus (L.) Clarke, 1876 (cd_nom 122719)

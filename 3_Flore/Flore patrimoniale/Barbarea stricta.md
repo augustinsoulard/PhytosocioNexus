@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Barbarea palustris Hegetschw., 1839 (cd_nom 85540)
+- Barbarea parviflora Fr., 1828 (cd_nom 85541)
+- Barbarea vulgaris subsp. stricta (Andrz.) Arcang., 1882 (cd_nom 132076)
+- Campe stricta (Andrz.) W.Wight, 1906 (cd_nom 87759)
+- Crucifera stricta (Andrz.) E.H.L.Krause, 1902 (cd_nom 93419)

@@ -23,3 +23,12 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Campanula lanceolata Lapeyr., 1813 (cd_nom 87665)
+- Campanula lanceolata var. tenuifolia Rouy, 1908 (cd_nom 145013)
+- Campanula linifolia Lam., 1785 (cd_nom 87670)
+- Campanula recta Dulac, 1867 (cd_nom 87713)
+- Campanula rotundifolia subsp. lanceolata (Lapeyr.) Bonnier & Layens, 1894 (cd_nom 132506)
+- Campanula rotundifolia subsp. linifolia Bonnier & Layens, 1894 (cd_nom 132507)
+- Campanula serrata subsp. recta (Dulac) Podlech, 1965 (cd_nom 154755)

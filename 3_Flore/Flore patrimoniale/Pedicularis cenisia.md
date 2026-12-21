@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Pedicularis bonjeanii Colla, 1835 (cd_nom 112571)
+- Pedicularis fasciculata subsp. cenisia (Gaudin) Bonnier & Layens, 1894 (cd_nom 138629)
+- Pedicularis gyroflexa auct. non Vill., 1787, sensu Gren. & Godr., 1850 (cd_nom 620108)
+- Pedicularis gyroflexa subsp. cenisia (Gaudin) R.C.V.Douin, 1926 (cd_nom 138631)
+- Pedicularis rostrata auct. non L., 1753, sensu Benth., 1846 (cd_nom 112596)

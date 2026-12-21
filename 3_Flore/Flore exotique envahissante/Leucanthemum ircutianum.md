@@ -50,3 +50,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Leucanthemum ircutianum subsp. ircutianum DC., 1838 (cd_nom 137248)
+- Leucanthemum vulgare subsp. ircutianum (DC.) Tzvelev, 1994 (cd_nom 137261)

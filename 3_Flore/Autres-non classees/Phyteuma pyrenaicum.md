@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Phyteuma pyrenaicum subsp. betonicoides Rich.Schulz, 1904 (cd_nom 138768)
+- Phyteuma pyrenaicum subsp. cordifolium Rich.Schulz, 1904 (cd_nom 138769)

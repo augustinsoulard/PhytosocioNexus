@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Abies kaempferi (Lamb.) Lindl., 1833 (cd_nom 79336)
+- Abies leptolepis Siebold & Zucc., 1842 (cd_nom 79339)
+- Larix leptolepis (Siebold & Zucc.) Siebold ex Gordon & Glend., 1858 (cd_nom 105045)
+- Pinus kaempferi Lamb., 1828 (cd_nom 1047788)

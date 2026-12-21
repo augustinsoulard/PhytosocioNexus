@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Mnemion elegans Spach, 1836 (cd_nom 108657)
+- Mnemion sudeticum (Willd.) Fourr., 1868 (cd_nom 108663)
+- Viola lutea subsp. elegans (Kirschl.) Nyman (cd_nom 142345)
+- Viola lutea subsp. elegans W.Becker, 1905 (cd_nom 142346)
+- Viola lutea subsp. sudetica (Willd.) Nyman, 1878 (cd_nom 142348)
+- Viola lutea var. elegans (Kirschl.) Nyman, 1889 (cd_nom 616924)
+- Viola sudetica Willd., 1814 (cd_nom 129708)
+- Viola tricolor var. grandiflora W.D.J.Koch, 1844 (cd_nom 152572)
+- Viola tricolor var. sudetica (Willd.) Rouy & Foucaud, 1896 (cd_nom 152591)
+- Viola tricolor var. unguiculata Rouy & Foucaud, 1896 (cd_nom 152594)
+- Viola tricoloroides H.Lév., 1917 (cd_nom 129724)

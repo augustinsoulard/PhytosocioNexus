@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus gremlii Burnat, 1896 (cd_nom 84845)
+- Astragalus purpureus subsp. gremlii (Burnat) Asch. & Graebn., 1909 (cd_nom 131924)

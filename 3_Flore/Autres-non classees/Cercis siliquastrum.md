@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cercis florida Salisb., 1796 (cd_nom 90233)
+- Cercis siliquastrum subsp. siliquastrum L., 1753 (cd_nom 133169)
+- Cercis siliquosa St.-Lag., 1880 (cd_nom 90235)
+- Siliquastrum orbiculatum Moench, 1794 (cd_nom 123699)

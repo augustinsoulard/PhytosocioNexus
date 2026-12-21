@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Euphrasia gracilis (Fr.) Drejer, 1837 (cd_nom 97757)
+- Euphrasia gracilis Fr., 1842 (cd_nom 619442)
+- Euphrasia nemorosa subsp. gracilis (Fr.) Asch. & Graebn., 1899 (cd_nom 134434)
+- Euphrasia officinalis subsp. gracilis (Fr.) Bonnier, 1926 (cd_nom 134442)
+- Euphrasia tenella Kütz. ex Rchb., 1832 (cd_nom 97815)

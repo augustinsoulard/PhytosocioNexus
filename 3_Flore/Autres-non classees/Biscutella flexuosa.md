@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella flexuosa var. scabrida Rouy & Foucaud, 1895 (cd_nom 144296)
+- Biscutella laevigata proles flexuosa (Jord.) Rouy & Foucaud, 1895 (cd_nom 152837)
+- Biscutella laevigata subsp. flexuosa (Jord.) Romo, 1989 (cd_nom 132151)
+- Biscutella macroclada Sennen, 1930 (cd_nom 86052)
+- Biscutella scaposa Sennen ex Mach.-Laur., 1926 (cd_nom 86065)
+- Biscutella timbalii Giraudias, 1888 (cd_nom 86070)

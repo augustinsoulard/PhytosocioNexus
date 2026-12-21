@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Anacamptis x alata (Fleury) P. Antonetti, Brugel, F. Kessler, J.-P. Barbe & Tort, 2006 (cd_nom 1054239)
+- Orchis x alata Fleury, 1819 (cd_nom 111022)

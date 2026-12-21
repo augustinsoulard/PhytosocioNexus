@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Sedum villosum subsp. nevadense (Coss.) Nyman, 1879 (cd_nom 140902)
+- Sedum villosum subsp. nevadense (Coss.) Batt., 1889 (cd_nom 140903)

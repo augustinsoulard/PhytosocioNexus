@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Caprifolium caeruleum (L.) Lam., 1779 (cd_nom 87821)
+- Chamaecerasus caeruleus (L.) Delarbre, 1800 (cd_nom 90401)
+- Euchylia caerulea (L.) Dulac, 1867 (cd_nom 97414)
+- Isika caerulea (L.) Medik., 1789 (cd_nom 103823)
+- Xylosteon caeruleum (L.) Dum.Cours., 1811 (cd_nom 130563)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hypericum burseri (DC.) Spach, 1836 (cd_nom 103253)
+- Hypericum fimbriatum var. burseri DC., 1815 (cd_nom 147794)
+- Hypericum obtusum Dulac, 1867 (cd_nom 103309)
+- Hypericum richeri proles burseri (DC.) Rouy & Foucaud, 1896 (cd_nom 153347)

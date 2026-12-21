@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dianthus boissieri Willk., 1853 (cd_nom 94702)
+- Dianthus caryophyllus subsp. longicaulis (Ten.) Arcang., 1894 (cd_nom 133830)
+- Dianthus caryophyllus var. longicaulis (Ten.) P.Fourn., 1936 (cd_nom 154353)
+- Dianthus contractus (Guss.) Lojac., 1889 (cd_nom 94725)
+- Dianthus sylvestris subsp. garganicus (Ten.) Pignatti, 1973 (cd_nom 133887)
+- Dianthus sylvestris subsp. longicaulis (Ten.) Greuter & Burdet, 1982 (cd_nom 133889)
+- Dianthus sylvestris subsp. siculus auct. non (C.Presl) Tutin, 1963 (cd_nom 896661)
+- Dianthus sylvestris var. garganicus Ten. (cd_nom 619262)
+- Dianthus tarentinus Lacaita, 1911 (cd_nom 94837)

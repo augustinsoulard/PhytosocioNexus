@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ophrys aranifera var. quadriloba Rchb.f., 1851 (cd_nom 148993)

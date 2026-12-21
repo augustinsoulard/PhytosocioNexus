@@ -51,3 +51,8 @@ sources:
 * **Salinité** : 3
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cotula integrifolia Hook.f., 1856 (cd_nom 92724)
+- Cotula montevidensis Spreng., 1826 (cd_nom 92725)
+- Lancisia coronopifolia (L.) Rydb., 1916 (cd_nom 104926)

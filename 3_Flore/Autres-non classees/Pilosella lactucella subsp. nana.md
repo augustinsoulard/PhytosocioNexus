@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium auricula proles serpillifolium (Fr.) Rouy, 1905 (cd_nom 154619)
+- Hieracium lactucella subsp. nanum (Scheele) P.D.Sell, 1976 (cd_nom 135819)
+- Hieracium nanum Scheele, 1862 (cd_nom 102242)
+- Hieracium serpyllifolium Fr., 1862 (cd_nom 102533)

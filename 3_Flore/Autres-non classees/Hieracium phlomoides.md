@@ -29,3 +29,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium eriocerinthe subsp. phlomoides (Froel.) H.J.Coste, 1906 (cd_nom 154805)
+- Hieracium mixtum subsp. phlomoides (Froel.) Bonnier, 1924 (cd_nom 135928)

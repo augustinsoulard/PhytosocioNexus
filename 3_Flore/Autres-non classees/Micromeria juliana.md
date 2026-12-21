@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Clinopodium julianum (L.) Kuntze, 1891 (cd_nom 91907)
+- Micromeria minoa Coustur. & Gand., 1917 (cd_nom 108508)
+- Sabbatia corymbosa Moench, 1794 (cd_nom 119734)
+- Satureja juliana L., 1753 (cd_nom 120903)
+- Satureja spicata Salisb., 1796 (cd_nom 120919)
+- Satureja spicata Crantz, 1766 (cd_nom 1031567)

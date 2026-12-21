@@ -36,3 +36,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ciconium clarum Hoffmanns., 1824 (cd_nom 91177)
+- Ciconium cocciniflorum Hoffmanns., 1824 (cd_nom 91178)
+- Ciconium crenatum (Link) Hoffmanns., 1824 (cd_nom 91179)
+- Ciconium densiflorum Eckl. & Zeyh., 1834 (cd_nom 91180)
+- Ciconium leucanthum Hoffmanns., 1824 (cd_nom 91182)
+- Ciconium rosula Hoffmanns., 1824 (cd_nom 91183)
+- Ciconium stenopetalum (Ehrh.) Hoffmanns., 1824 (cd_nom 91184)
+- Ciconium zonale (L.) Hoffmanns., 1824 (cd_nom 91185)
+- Geraniospermum zonale (L.) Kuntze, 1891 (cd_nom 100010)
+- Geranium zonale L., 1753 (cd_nom 100182)
+- Pelargonium crenatum Link, 1822 (cd_nom 1013361)
+- Pelargonium stenopetalum Ehrh., 1792 (cd_nom 1013358)

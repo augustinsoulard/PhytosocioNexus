@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Balsamita annua (L.) DC., 1805 (cd_nom 85514)
+- Balsamita multifida Clemente, 1807 (cd_nom 85518)
+- Chrysanthemum annuum (L.) Hayek ex P.Fourn., 1939 (cd_nom 91018)
+- Chrysanthemum annuum (L.) Fiori, 1903 (cd_nom 811048)
+- Psanacetum annuum (L.) Fourr., 1869 (cd_nom 116188)
+- Tanacetum annuum L., 1753 (cd_nom 125454)

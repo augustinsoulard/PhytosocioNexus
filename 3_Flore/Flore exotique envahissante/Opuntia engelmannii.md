@@ -38,14 +38,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **En Afrique du Sud, l'espèce concurrence les espèces indigènes et empêche la libre circulation de la faune sauvage. Elle est capable de créer des formations denses, ce qui est problématique lorsque des habitats fragiles sont colonisés.
-**Impacts sanitaires** : **D'après la bibliographie : **Les épines de cette espèce peuvent blesser.
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***Opuntia engelmannii* est répertorié comme une "mauvaise herbe" problématique en Afrique du Sud (plantes réglementées qui doivent être contrôlées). La plante abaisse la valeur des pâturages et réduit également le déplacement des animaux (créant une gêne à la circulation lorsque les fourrés sont denses).
-**Aspects positifs** : **D'après la bibliographie : **Elle est cultivée comme une plante ornementale. Son fruit est comestible.
+**Impacts écologiques** : **D'après la bibliographie:** En Afrique du Sud, l'espèce concurrence les espèces indigènes et empêche la libre circulation de la faune sauvage. Elle est capable de créer des formations denses, ce qui est problématique lorsque des habitats fragiles sont colonisés.
+**Impacts sanitaires** : **D'après la bibliographie:** Les épines de cette espèce peuvent blesser.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *Opuntia engelmannii* est répertorié comme une "mauvaise herbe" problématique en Afrique du Sud (plantes réglementées qui doivent être contrôlées). La plante abaisse la valeur des pâturages et réduit également le déplacement des animaux (créant une gêne à la circulation lorsque les fourrés sont denses).
+**Aspects positifs** : **D'après la bibliographie:** Elle est cultivée comme une plante ornementale. Son fruit est comestible.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce en milieux naturel et semi-naturels.
-- **Méthodes de contrôle ou d’éradication manuelles** : Les oponces peuvent être** arrachées manuellement** sur les zones peu accessibles ou lorsque les plants sont jeunes. Les semis et les plants provenant de boutures ne doivent cependant être enlevés que si l'on est sûr de retirer toutes les parties de la plante et de les évacuer. Les opérateurs doivent être équipés de matériel spécifique de protection.
+- **Méthodes de contrôle ou d’éradication manuelles** : Les oponces peuvent être **arrachées manuellement** sur les zones peu accessibles ou lorsque les plants sont jeunes. Les semis et les plants provenant de boutures ne doivent cependant être enlevés que si l'on est sûr de retirer toutes les parties de la plante et de les évacuer. Les opérateurs doivent être équipés de matériel spécifique de protection.
 - **Méthodes de contrôle ou d’éradication mécaniques** : L'**arrachage mécanique** peut se faire au tractopelle ou à la pelle araignée (sur les zones accessibles) ou par traction à l'aide d'un câble et d'un treuil. Le traitement par **gyrobroyage**, suivi ou non d'un **décapage **et d'un **dessouchage **(qui augmente l'efficacité du traitement) est également possible.
 - **Méthodes de contrôle ou d’éradication chimiques** : L'injection de glyphosate dans les tiges avant maturation des fruits a été envisagée : cependant, les herbicides ne se révèlent efficaces sur les oponces que lorsqu'ils sont utilisés en grande quantité, d'autres méthodes doivent donc être privilégiées. L'injection phytocide à la seringue a été testé à La Réunion sur *Opuntia* sp. Cette méthode par injection est efficace mais laborieuse à mettre en œuvre. Il faut traiter chaque « raquette » individuellement, en faisant attention aux épines. Il est *a priori* nécessaire de répéter l’injection aux moins deux fois. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Plusieurs méthodes de lutte biologique ont été testées d'après la bibliographie dont la **mite *Cactoblastis cactorum***, utilisée comme agent de contrôle biologique de plusieurs espèces d'*Opuntia* spp. à travers le monde. *Cactoblastis cactorum* se nourrit de cette plante lors de ses stades larvaires et peut aider à contrôler *Opuntia engelmannii* dans le cadre d'un programme de contrôle intégré. Cette espèce a été utilisée en Tanzanie mais ne s'est jamais été établie. Il est probable que certaines espèces de cochenilles qui se nourrissent d'espèces d'*Opuntia* spp. ont été introduites en Afrique de l'Est. **Attention! La lutte biologique avec ces agents biologiques ne peut être envisagée en France, du fait des risques induits par leur introduction qui n'ont pas encore été étudiés par les organismes de recherche habilités. L'impact de l'introduction de ces nouvelles espèces exotiques sur le territoire métropolitain (notamment vis à vis de la biodiversité locale) n'est à ce jour pas caractérisé**.
@@ -73,9 +73,9 @@ Afin de limiter toute dispersion des graines, la période définie pour mener le
 - **ONF, 2016**. Ile de La Réunion. Méthodes de lutte contre les plantes envahissantes-Fiches techniques. Groupe Espèces Invasives de La Réunion, DEAL Réunion, Office National des Forêts. 63 p.
 - **Tison J., Jauzein P. & Michaud H., 2014**. Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.). 1432p.
 
-**Citation recommandée** : ** CBNMed, 2021.** Opuntia engelmannii [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MH, KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Opuntia engelmannii* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=610564)
 
@@ -84,3 +84,6 @@ Afin de limiter toute dispersion des graines, la période définie pour mener le
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Opuntia engelmannii Salm-Dyck, 1850 (cd_nom 621575)

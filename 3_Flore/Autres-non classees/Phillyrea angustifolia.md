@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Olea angustifolia (L.) Salisb., 1796 (cd_nom 110000)
+- Phillyrea angustifolia (L.) Greene (cd_nom 159780)
+- Phillyrea angustifolia var. brachiata Aiton, 1789 (cd_nom 154492)
+- Phillyrea angustifolia var. lanceolata Aiton, 1789 (cd_nom 154493)
+- Phillyrea angustifolia var. rosmarinifolia Aiton, 1789 (cd_nom 154494)
+- Phillyrea brachiata Stokes, 1830 (cd_nom 113143)
+- Phillyrea media var. virgata Aiton, 1789 (cd_nom 149364)
+- Phillyrea minor Zumagl., 1849 (cd_nom 113152)
+- Phillyrea rosmarinifolia Mill., 1768 (cd_nom 113159)

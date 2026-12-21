@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Esula dendroides (L.) Haw., 1812 (cd_nom 97363)
+- Tithymalus arboreus Lam., 1779 (cd_nom 126716)
+- Tithymalus dendroides (L.) Hill, 1768 (cd_nom 126730)

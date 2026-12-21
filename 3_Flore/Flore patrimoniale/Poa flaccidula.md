@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Poa balearica Porta, 1897 (cd_nom 114126)
+- Poa trivialis f. balearica (Porta) Knoche, 1921 (cd_nom 620230)
+- Poa ventalloi Sennen, 1978 (cd_nom 620229)
+- Poa zapateri Sennen, 1978 (cd_nom 620228)

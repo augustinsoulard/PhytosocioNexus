@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Vicia carnea Kotschy, 1865 (cd_nom 129136)
+- Vicia gracilior (Popov) Popov, 1948 (cd_nom 129183)
+- Vicia leptophylla Raf., 1810 (cd_nom 129214)
+- Vicia megalosperma M.Bieb., 1808 (cd_nom 129231)
+- Vicia monanthos Viv., 1824 (cd_nom 129244)
+- Vicia pedunculata Shuttlew. ex Roux, 1881 (cd_nom 994553)
+- Vicia peregrina subsp. megalosperma (M.Bieb.) Ponert, 1973 (cd_nom 142223)
+- Vicia peregrina var. angustifolia Rouy, 1899 (cd_nom 152462)
+- Vicia peregrina var. gracilior Popov, 1927 (cd_nom 621021)
+- Vicia peregrina var. latifolia Rouy, 1899 (cd_nom 152463)

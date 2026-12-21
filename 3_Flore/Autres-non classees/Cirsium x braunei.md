@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium x freyerianum W.D.J.Koch, 1846 (cd_nom 91497)
+- Cirsium x kirschlegeri Sch.Bip., 1843 (cd_nom 91525)

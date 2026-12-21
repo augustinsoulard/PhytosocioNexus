@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Orchis militaris subsp. purpurea (Huds.) Bonnier & Layens, 1894 (cd_nom 138400)
+- Orchis militaris var. purpurea (Huds.) Huds., 1778 (cd_nom 1054549)

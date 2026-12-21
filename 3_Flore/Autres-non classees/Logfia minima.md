@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Filago minima (Sm.) Pers., 1807 (cd_nom 98689)
+- Filago minima (Sm.) Fr. (cd_nom 161857)
+- Filago minor Bubani, 1899 (cd_nom 98690)
+- Gnaphalium minimum Sm., 1800 (cd_nom 100484)
+- Logfia lanceolata Cass., 1823 (cd_nom 106450)
+- Oglifa minima (Sm.) Rchb.f., 1853 (cd_nom 619485)
+- Xerotium minimum (Sm.) Bluff & Fingerh., 1825 (cd_nom 130535)
+- Xerotium montanum (L.) Bluff & Fingerh., 1825 (cd_nom 130536)

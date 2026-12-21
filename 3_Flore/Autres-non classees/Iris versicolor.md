@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Limniris versicolor (L.) Rodion., 2007 (cd_nom 789079)
+- Xiphion versicolor (L.) Alef., 1863 (cd_nom 1050611)

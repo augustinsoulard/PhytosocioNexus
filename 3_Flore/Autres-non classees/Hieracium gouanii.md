@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium cordatum subsp. praecordatum (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135563)
+- Hieracium cordifolium subsp. gouanii (Arv.-Touv.) Zahn, 1921 (cd_nom 135569)
+- Hieracium praecordatum Arv.-Touv. & Gaut., 1899 (cd_nom 719011)

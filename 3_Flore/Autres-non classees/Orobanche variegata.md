@@ -36,3 +36,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Catodiacrum variegatum (Wallr.) Dulac, 1867 (cd_nom 89366)
+- Orobanche condensata Moris, 1828 (cd_nom 111514)
+- Orobanche condensata subsp. spartii (Guss.) Batt., 1890 (cd_nom 138460)
+- Orobanche condensata subsp. variegata (Wallr.) Batt., 1890 (cd_nom 138461)
+- Orobanche cytisi-laburni F.W.Schultz, 1830 (cd_nom 111526)
+- Orobanche foetida auct. non Poir., 1789, sensu DC., 1815 (cd_nom 111540)
+- Orobanche foetida subsp. variegata (Wallr.) Ball, 1878 (cd_nom 138463)
+- Orobanche grandiflora C.Presl, 1826 (cd_nom 111558)
+- Orobanche satyrus De Not., 1844 (cd_nom 111668)
+- Orobanche sicula Lojac., 1882 (cd_nom 111676)
+- Orobanche spartii Guss., 1828 (cd_nom 111677)
+- Orobanche superba De Not., 1846 (cd_nom 111683)

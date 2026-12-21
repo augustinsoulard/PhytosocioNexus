@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Alchemilla glaberrima var. incisa (Buser) E.G.Camus, 1900 (cd_nom 143170)

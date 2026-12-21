@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x macra Lindl., 1843 (cd_nom 111149)
+- x Orchiaceras macra (Lindl.) E.G.Camus, Bergon & A.Camus, 1908 (cd_nom 130352)
+- x Orchiaceras meilsheimeri (Rouy) P.Fourn., 1928 (cd_nom 130353)

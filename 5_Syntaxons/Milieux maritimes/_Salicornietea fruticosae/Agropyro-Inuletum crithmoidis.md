@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Salicornietum fruticosae inuletosum Braun-Blanq. 1931. 
 
 Physionomie : Végétation herbacée vivace, peu diversifiée, constituée de petits fourrés espacés d’espèces crassulescentes ([[Sarcocornia fruticosa]], [[Limbardia crithmoides subsp. longifolia]]) associant des graminées halophiles et, si la salinité est réduite, de grands joncs. 
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Camargue.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Agropyro-Inuletum%20crithmoidis.png)
+
+## Synonymes
+- Salicornietum fruticosae inuletosum Braun-Blanq. 1931

@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Diaphyllum longifolium (L.) Hoffm., 1814 (cd_nom 94891)

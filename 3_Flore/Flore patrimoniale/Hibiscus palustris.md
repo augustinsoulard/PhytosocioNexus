@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Althaea grandiflora Scop., 1788 (cd_nom 81843)
+- Hibiscus aquaticus DC., 1815 (cd_nom 101534)
+- Hibiscus moscheutos L., 1753 (cd_nom 159696)
+- Hibiscus moscheutos subsp. palustris (L.) R.T.Clausen, 1949 (cd_nom 1015674)
+- Hibiscus moscheutos subsp. roseus (Thore ex Loisel.) P.Fourn., 1936 (cd_nom 154938)
+- Hibiscus palustris proles roseus (Thore ex Loisel.) Rouy & E.G.Camus, 1901 (cd_nom 153289)
+- Hibiscus roseus Thore ex Loisel., 1807 (cd_nom 101542)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Rumex divaricatus auct. non L., 1762 (cd_nom 119482)
+- Rumex pulcher subsp. divaricatus auct. non (L.) Murbeck, 1891, sensu Rech.f., 1964 (cd_nom 140382)
+- Rumex pulcher subsp. verrucifer Font Quer, 1947 (cd_nom 140385)
+- Rumex pulcher var. hirtus Gren. & Godr., 1856 (cd_nom 151027)
+- Rumex woodsii De Not., 1876 (cd_nom 119612)

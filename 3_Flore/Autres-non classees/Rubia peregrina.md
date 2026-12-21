@@ -37,3 +37,18 @@ Sous-espèce : [[Rubia peregrina subsp. peregrina]]
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubia angustifolia L., 1767 (cd_nom 118907)
+- Rubia bocconei Petagna, 1787 (cd_nom 118909)
+- Rubia erratica Bubani, 1899 (cd_nom 118912)
+- Rubia longifolia Poir., 1812 (cd_nom 620496)
+- Rubia lucida L., 1767 (cd_nom 161804)
+- Rubia peregrina subsp. longifolia (Poir.) O.Bolòs, 1969 (cd_nom 140174)
+- Rubia peregrina subsp. peregrina L., 1753 (cd_nom 140175)
+- Rubia peregrina subsp. requienii (Duby) Cardona & Sierra, 1981 (cd_nom 140176)
+- Rubia peregrina var. angustifolia (L.) Gren., 1850 (cd_nom 1076864)
+- Rubia peregrina var. intermedia Gren., 1850 (cd_nom 150985)
+- Rubia peregrina var. latifolia Gren., 1850 (cd_nom 1076863)
+- Rubia requienii Duby, 1828 (cd_nom 118917)
+- Rubia splendens Hoffmanns. & Link, 1824 (cd_nom 118918)

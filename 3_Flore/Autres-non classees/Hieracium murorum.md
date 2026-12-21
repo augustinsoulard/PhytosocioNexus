@@ -36,3 +36,31 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium bruyeranum Biau, 1912 (cd_nom 101744)
+- Hieracium cardiophyllum Jord. (cd_nom 162068)
+- Hieracium exotericum Jord. ex Boreau, 1857 (cd_nom 101954)
+- Hieracium grandidens Dahlst., 1893 (cd_nom 102030)
+- Hieracium maculatum subsp. platybasis Zahn, 1921 (cd_nom 135918)
+- Hieracium murale Salisb., 1796 (cd_nom 102231)
+- Hieracium murorum subsp. cardiophyllum Jord. ex Sudre, 1902 (cd_nom 135960)
+- Hieracium murorum subsp. exotericum (Jord. ex Boreau) Sudre, 1902 (cd_nom 135970)
+- Hieracium murorum subsp. grandidens (Dahlst.) Zahn, 1921 (cd_nom 135975)
+- Hieracium murorum subsp. punctidens Zahn, 1921 (cd_nom 135989)
+- Hieracium murorum subsp. scabripes (Jord. ex Boreau) Zahn, 1921 (cd_nom 135991)
+- Hieracium murorum subsp. serratifolium (Jord. ex Boreau) Zahn, 1921 (cd_nom 135994)
+- Hieracium murorum subsp. silvularum (Jord. ex Boreau) Zahn, 1921 (cd_nom 135996)
+- Hieracium murorum subsp. sylvaticum (Lam.) Bonnier & Layens, 1894 (cd_nom 135995)
+- Hieracium murorum subsp. sylvaticum (L.) Arcang., 1882 (cd_nom 136004)
+- Hieracium murorum subsp. viridicollum (Jord. ex Boreau) Zahn, 1921 (cd_nom 136009)
+- Hieracium murorum var. pilosissimum Gren. & Godr., 1850 (cd_nom 619666)
+- Hieracium murorum var. sylvaticum L., 1763 (cd_nom 619667)
+- Hieracium scabripes Jord. ex Boreau, 1857 (cd_nom 102508)
+- Hieracium serratifolium Jord. ex Boreau, 1857 (cd_nom 102534)
+- Hieracium silvularum Jord. (cd_nom 102548)
+- Hieracium silvularum Jord. ex Boreau (cd_nom 614583)
+- Hieracium sparsum Jord. ex Boreau, 1857 (cd_nom 102557)
+- Hieracium sylvaticum (L.) L., 1754 (cd_nom 102623)
+- Hieracium sylvularum Jord. ex Boreau, 1857 (cd_nom 102549)
+- Hieracium viridicollum Jord. ex Boreau, 1857 (cd_nom 102710)

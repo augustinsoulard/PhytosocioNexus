@@ -40,3 +40,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Baeothryon pumilum (Vahl) Á.Löve & D.Löve, 1965 (cd_nom 85482)
+- Eleogiton elongantha A.Dietr., 1832 (cd_nom 95946)
+- Eriophorella pumila (Vahl) Kit Tan, 1985 (cd_nom 96842)
+- Isolepis elongata C.A.Mey., 1829 (cd_nom 103860)
+- Isolepis oligantha C.A.Mey., 1831 (cd_nom 103877)
+- Isolepis pumila (Vahl) Roem. & Schult., 1817 (cd_nom 103889)
+- Limnochloa alpina Rchb., 1830 (cd_nom 106020)
+- Scirpus alpinus Schleich. ex Gaudin, 1828 (cd_nom 121680)
+- Scirpus atrichus (Palla) Dalla Torre & Sarnth., 1906 (cd_nom 121684)
+- Scirpus pumilus Vahl, 1805 (cd_nom 121771)
+- Trichophorum atrichum Palla, 1889 (cd_nom 620951)

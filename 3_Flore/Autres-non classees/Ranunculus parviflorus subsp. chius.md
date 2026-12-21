@@ -21,3 +21,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
+
+## Synonymes
+- Ranunculus chius DC., 1817 (cd_nom 116975)
+- Ranunculus incrassatus Guss., 1844 (cd_nom 117073)
+- Ranunculus parviflorus subsp. incrassatus (Guss.) Arcang., 1882 (cd_nom 139768)
+- Ranunculus schraderianus Fisch. & C.A.Mey., 1838 (cd_nom 117225)

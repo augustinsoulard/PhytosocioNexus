@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Sarothra mutila (L.) Y.Kimura, 1951 (cd_nom 985181)

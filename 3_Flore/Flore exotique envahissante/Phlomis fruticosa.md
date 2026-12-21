@@ -51,3 +51,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Beloakon luteum Raf., 1837 (cd_nom 85753)
+- Phlomis collina Salisb., 1796 (cd_nom 113238)
+- Phlomis salviifolia Stokes, 1812 (cd_nom 113244)

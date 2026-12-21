@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Cardia montana (L.) Dulac, 1867 (cd_nom 88026)
+- Coerulinia montana (L.) Fourr., 1869 (cd_nom 92100)
+- Veronica procumbens Bubani, 1897 (cd_nom 128974)
+- Veronica subbiscutata Crantz, 1769 (cd_nom 129014)
+- Veronica subhirsuta Crantz (cd_nom 129015)

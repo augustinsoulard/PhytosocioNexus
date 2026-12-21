@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Centranthus ruber subsp. angustifolius (Mill.) Bonnier & Layens, 1894 (cd_nom 133060)
+- Ocymastrum angustifolium (Mill.) Kuntze, 1891 (cd_nom 109812)
+- Valeriana angustifolia Mill., 1768 (cd_nom 128381)
+- Valeriana monandra Vill., 1787 (cd_nom 128414)

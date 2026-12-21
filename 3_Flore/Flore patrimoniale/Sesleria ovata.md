@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Cynosurus microcephalus Hoffm. (cd_nom 620687)
+- Cynosurus ovatus Hoppe, 1799 (cd_nom 93876)
+- Psilathera ovata (Hoppe) Deyl, 1946 (cd_nom 116220)
+- Sesleria microcephala (Hoffm.) DC., 1805 (cd_nom 123081)
+- Sesleria tenella Host, 1802 (cd_nom 123086)

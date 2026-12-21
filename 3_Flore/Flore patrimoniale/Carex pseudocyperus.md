@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex longibracteata Dulac, 1867 (cd_nom 88644)
+- Carex reversa Gilib., 1792 (cd_nom 88826)
+- Carex reversa Gilib. ex Bubani, 1902 (cd_nom 88827)
+- Trasus brachystachys Gray, 1821 (cd_nom 127089)
+- Trasus chlorostachys Gray, 1821 (cd_nom 127091)

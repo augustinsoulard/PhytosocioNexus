@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Anagallis linifolia L., 1762 (cd_nom 82332)
+- Anagallis monelli L., 1753 (cd_nom 82336)
+- Anagallis monelli subsp. linifolia (L.) Maire, 1939 (cd_nom 131337)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula elatior Hoffmanns. & Link, 1820 (cd_nom 87635)
+- Campanula esculenta Salisb., 1796 (cd_nom 87638)
+- Campanula rapunculus subsp. rapunculus L., 1753 (cd_nom 132501)
+- Campanula verruculosa Hoffmanns. & Link, 1820 (cd_nom 87749)
+- Rapunculus verus Fourr., 1869 (cd_nom 117406)

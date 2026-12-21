@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Esula falcata (L.) Haw., 1812 (cd_nom 97367)
+- Euphorbia mucronata Lam., 1788 (cd_nom 97582)
+- Keraselma falcata (L.) Raf., 1838 (cd_nom 104476)
+- Tithymalus falcatus (L.) Klotzsch & Garcke ex Garcke, 1858 (cd_nom 126736)
+- Tithymalus mucronatus Bubani, 1897 (cd_nom 126750)

@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caucalis daucoides L., 1753 (cd_nom 89384)
+- Caucalis grandiflora L., 1753 (cd_nom 89394)
+- Caucalis maritima Lam., 1779 (cd_nom 89407)
+- Caucalis tenuifolia Salisb., 1796 (cd_nom 89427)
+- Daucus grandiflorus (L.) Scop., 1771 (cd_nom 94517)
+- Muitis daucoides (L.) Raf., 1840 (cd_nom 108850)
+- Nigera daucoides (L.) Bubani, 1899 (cd_nom 109642)
+- Orlaya adpressa Simonk. (cd_nom 111293)
+- Orlaya daucoides (L.) Greuter, 1967 (cd_nom 111295)
+- Orlaya grandiflora subvar. pusilla Coss. & Germ., 1861 (cd_nom 620055)
+- Orlaya grandiflora var. pusilla (Coss. & Germ.) Rouy & E.G.Camus, 1901 (cd_nom 149080)
+- Platyspermum grandiflorum (L.) Mert. & W.D.J.Koch, 1826 (cd_nom 114042)
+- Selinum grandiflorum (L.) E.H.L.Krause, 1904 (cd_nom 122348)

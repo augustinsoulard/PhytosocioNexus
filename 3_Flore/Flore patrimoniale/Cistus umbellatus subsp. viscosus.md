@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cistus anthurus Link, 1805 (cd_nom 91635)
+- Cistus verticillatus Brot., 1804 (cd_nom 91730)
+- Halimium escrichei Sennen, 1936 (cd_nom 100721)
+- Halimium umbellatum subsp. viscosum (Willk.) O.Bolòs & Vigo, 1974 (cd_nom 135144)
+- Halimium umbellatum var. viscosum Willk., 1859 (cd_nom 147534)
+- Halimium verticillatum (Brot.) Sennen, 1931 (cd_nom 100729)
+- Halimium viscosum (Willk.) P.Silva, 1964 (cd_nom 100730)
+- Helianthemum umbellatum var. viscosum (Willk.) P.Fourn., 1936 (cd_nom 147610)
+- Helianthemum umbellatum var. viscosum (Willk.) Foucaud & Rouy, 1895 (cd_nom 147611)
+- Helianthemum verticillatum (Brot.) Sennen, 1931 (cd_nom 101005)
+- Helianthemum verticillatum Colmeiro ex Gand. (cd_nom 101006)

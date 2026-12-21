@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Chamaedrys latifolia (L.) Raf., 1837 (cd_nom 90427)
+- Teucrium angustifolium Salisb., 1796 (cd_nom 125968)
+- Teucrium boeticum Bubani, 1897 (cd_nom 125975)
+- Teucrium fruticans subsp. fruticans L., 1753 (cd_nom 141568)
+- Teucrium fruticans subsp. latifolium (L.) Arcang., 1882 (cd_nom 141569)
+- Teucrium fruticans subsp. prostratum Gattef. & Maire, 1941 (cd_nom 989180)
+- Teucrium latifolium L., 1753 (cd_nom 126001)

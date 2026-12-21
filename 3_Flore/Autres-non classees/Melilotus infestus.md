@@ -22,3 +22,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Melilotus rigidus Pomel, 1874 (cd_nom 107957)
+- Melilotus sulcatus subsp. infestus (Guss.) Bonnier & Layens, 1894 (cd_nom 137738)
+- Melilotus sulcatus var. major Cambess., 1827 (cd_nom 148681)
+- Trigonella infesta (Guss.) Coulot & Rabaute, 2013 (cd_nom 788816)

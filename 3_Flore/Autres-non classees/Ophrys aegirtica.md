@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys fuciflora subsp. aestuariensis J.-P.Ring, J.-C.Querré, Biron & Fouquet, 2020 (cd_nom 1053577)
+- Ophrys truncata auct. non Dulac, 1867 (cd_nom 110488)

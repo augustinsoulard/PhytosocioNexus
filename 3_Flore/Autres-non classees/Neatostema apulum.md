@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lithospermum apulum (L.) Vahl, 1791 (cd_nom 106378)
+- Lithospermum strigosum M.Bieb., 1819 (cd_nom 106406)
+- Margarospermum apulum (L.) Decne., 1844 (cd_nom 107356)
+- Myosotis apula L., 1753 (cd_nom 108992)
+- Myosotis lutea Lam., 1779 (cd_nom 109050)
+- Rhytispermum apulum (L.) Link, 1829 (cd_nom 117737)

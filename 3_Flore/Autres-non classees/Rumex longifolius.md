@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Rumex alpinus Hook.f., 1831 (cd_nom 119438)
+- Rumex aquaticus subsp. domesticus (Hartm.) R.C.V.Douin, 1927 (cd_nom 140346)
+- Rumex bucephalophorus subsp. domesticus (Hartm.) Bonnier & Layens, 1894 (cd_nom 140354)
+- Rumex distans Dumort., 1827 (cd_nom 119481)
+- Rumex domesticus Hartm., 1820 (cd_nom 119485)
+- Rumex hippolapathum Fr., 1828 (cd_nom 119505)
+- Rumex kunthii Campd., 1819 (cd_nom 119516)

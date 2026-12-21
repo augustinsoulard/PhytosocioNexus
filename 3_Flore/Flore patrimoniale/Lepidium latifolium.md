@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Cardaria latifolia (L.) Spach, 1838 (cd_nom 88013)
+- Crucifera latifolia (L.) E.H.L.Krause, 1902 (cd_nom 93376)
+- Lepia latifolia (L.) Desv., 1815 (cd_nom 105573)
+- Lepidium affine Ledeb., 1821 (cd_nom 105594)
+- Lepidium dioscoridis Bubani, 1901 (cd_nom 105616)
+- Lepidium latifolium subsp. sibiricum (Schweigg.) Thell., 1906 (cd_nom 137227)
+- Lepidium sibiricum Schweigg., 1812 (cd_nom 105677)
+- Nasturtiastrum latifolium (L.) Gillet & Magne, 1863 (cd_nom 109384)
+- Nasturtium latifolium (L.) Kuntze, 1891 (cd_nom 109416)

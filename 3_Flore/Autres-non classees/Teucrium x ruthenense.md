@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Teucrium x chamaedryoides H. Lév., 1917 (cd_nom 126048)

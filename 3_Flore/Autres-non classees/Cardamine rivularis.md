@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Cardamine amethystea Pančić, 1886 (cd_nom 87893)
+- Cardamine pratensis subsp. rivularis (Schur) Nyman, 1878 (cd_nom 132569)
+- Cardamine pratensis subsp. ullepiciana (Borbás) Jáv. ex Soó (cd_nom 132570)

@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Ruta buxbaumii Poir., 1804 (cd_nom 119709)

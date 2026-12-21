@@ -43,18 +43,18 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'hydrocotyle fausse-renoncule forme des tapis denses à la surface de l'eau, privant le milieu de lumière, ce qui tend à impacter par exclusion compétitive les espèces indigènes submergées. Ainsi, par son fort développement, l'hydrocotyle fausse-renoncule entre en compétition (et remplace) les populations d'espèces végétales indigènes dans les milieux envahis.
+**Impacts écologiques** : **D'après la bibliographie:** L'hydrocotyle fausse-renoncule forme des tapis denses à la surface de l'eau, privant le milieu de lumière, ce qui tend à impacter par exclusion compétitive les espèces indigènes submergées. Ainsi, par son fort développement, l'hydrocotyle fausse-renoncule entre en compétition (et remplace) les populations d'espèces végétales indigènes dans les milieux envahis.
 
 Les tapis denses diminuent également les échanges gazeux avec l'atmosphère (diminution de l'oxygène dissous disponible dans l'eau, eutrophisation des milieux impactés), ce qui peut entraîner la mort de nombreuses espèces indigènes, notamment les poissons.
 
 Ses populations denses accélèrent aussi la sédimentation des matières organiques et réduisent l'écoulement des cours d'eau.
-**Impacts sanitaires** : **D'après la bibliographie : **Il semblerait que pour les personnes sensibles, l'espèce peut entraîner des démangeaisons mineures par contact direct sur la peau.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'hydrocotyle fausse-renoncule, suite au développement de populations en forte densité, parvient à obstruer certains cours d'eau, pouvant entrainer des risques d'inondation.
+**Impacts sanitaires** : **D'après la bibliographie:** Il semblerait que pour les personnes sensibles, l'espèce peut entraîner des démangeaisons mineures par contact direct sur la peau.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'hydrocotyle fausse-renoncule, suite au développement de populations en forte densité, parvient à obstruer certains cours d'eau, pouvant entrainer des risques d'inondation.
 
 L'espèce peut aussi rendre impossible la pratique des activités nautiques et de pêche par obstruction des cours d'eau (empêchant *de facto* la circulation de poissons).
 
 Le bétail peut ingérer cette plante mais elle entraînerait en grande quantité des problèmes de gonflement intestinaux chez les vaches. De plus, son aspect dense à la surface de l'eau pourrait entrainer des risques de chute pour le bétail.
-**Aspects positifs** : **D'après la bibliographie : **Cette espèce peut être utilisée en phytoremédiation, du fait de sa capacité à accumuler les métaux lourds et le phosphore.
+**Aspects positifs** : **D'après la bibliographie:** Cette espèce peut être utilisée en phytoremédiation, du fait de sa capacité à accumuler les métaux lourds et le phosphore.
 
 **Gestion** :
 - **Prévention** : Ne pas rejeter dans la nature. La vente et la possession d'hydrocotyle fausse-renoncule est déjà interdite dans plusieurs pays d'Europe (Pays-Bas, Royaume-Uni, Suisse, Irlande, etc.), dont la France. En effet, cette espèce est inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -101,7 +101,7 @@ En 2007 aux Pays-Bas, la gestion de l'hydrocotyle fausse-renoncule a coûté plu
 - **Dortel F., Lacroix P. & Magnanon S., 2011**. Plan de lutte contre l'Hydrocotyle fausse-renoncule (*Hydrocotyle ranunculoides* L.f.) en Région Pays de la Loire. Conservatoire botanique national de Brest. 85 p.
 - **FCBN, 2010.** *Hydrocotyle ranunculoides *L.f. [en ligne]. Fédération des Conservatoires botaniques nationaux. 4 p. Disponible sur : http://www.fcbn.fr/sites/fcbn.fr/files/ressource_telechargeable/fiche_hydrocotyle_ranunculoides_sr.pdf (page consultée le 26/04/2021)
 - **Fried G., 2012.** Guide des plantes invasives.* Belin*, Paris. 272 p.
-- **Gobierno de ****España, 2013.** *Hydrocotyle ranunculoides *[en ligne]. Catalogo espanol de especies exoticas invasoras. Disponible sur : https://www.miteco.gob.es/es/biodiversidad/temas/conservacion-de-especies/Hycdrocotyle_ranunculoides_2013_tcm30-69836.pdf (page consultée le 26/04/2021)
+- **Gobierno de España, 2013.** *Hydrocotyle ranunculoides *[en ligne]. Catalogo espanol de especies exoticas invasoras. Disponible sur : https://www.miteco.gob.es/es/biodiversidad/temas/conservacion-de-especies/Hycdrocotyle_ranunculoides_2013_tcm30-69836.pdf (page consultée le 26/04/2021)
 - **GT IBMA, 2016.** *Hydrocotyle ranuculoides*. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France et Onema. Disponible sur : http://especes-exotiques-envahissantes.fr/espece/hydrocotyle-ranunculoides/
 - **Haury J., Hudin S., Matrat R., Anras L. *et al*., 2010.** Manuel de gestion des plantes exotiques envahissant les milieux aquatiques et les berges du bassin Loire-Bretagne. Fédération des conservatoires d'espaces naturels, 136 p.
 - **Hussner A., Denys L. & van Valkenburg J., 2012.** NOBANIS – Invasive Alien Species Fact Sheet –* Hydrocotyle ranunculoides.* Online Database of the European Network on Invasive Alien Species. 13 p.
@@ -110,9 +110,9 @@ En 2007 aux Pays-Bas, la gestion de l'hydrocotyle fausse-renoncule a coûté plu
 - **Sarat E., Mazaubert E., Dutartre A., Poulet N. & Soubeyran Y., 2015.** Les espèces exotiques envahissantes dans les milieux aquatiques : connaissances pratiques et expériences de gestion. Volume 2 - Expériences de gestion. Onema, Collection Comprendre pour agir, 240 p.
 - **Val'hor, 2020**. *Hydrocotyle ranunculoides* [en ligne]. Code de conduite plantes envahissantes.  Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Hydrocotyle ranunculoides [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Hydrocotyle ranunculoides* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=103139)
 
@@ -134,3 +134,10 @@ En 2007 aux Pays-Bas, la gestion de l'hydrocotyle fausse-renoncule a coûté plu
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Hydrocotyle adoensis Hochst., 1841 (cd_nom 103126)
+- Hydrocotyle americana Walter, 1788 (cd_nom 103127)
+- Hydrocotyle batrachioides DC., 1830 (cd_nom 103128)
+- Hydrocotyle cymbalariifolia Muhl., 1813 (cd_nom 103130)
+- Hydrocotyle natans Cirillo, 1788 (cd_nom 103134)

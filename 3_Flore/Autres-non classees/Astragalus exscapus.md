@@ -34,3 +34,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragaloides syphilitica Moench, 1794 (cd_nom 84787)
+- Astragalus angustiflorus subsp. hellenicus (Boiss.) Ponert, 1973 (cd_nom 154714)
+- Astragalus exscapus subsp. exscapus L., 1771 (cd_nom 131910)
+- Astragalus hellenicus Boiss., 1872 (cd_nom 84848)
+- Astragalus leiocarpus Shuttlew., 1838 (cd_nom 84858)
+- Myobroma exscapa (L.) Steven, 1856 (cd_nom 108973)
+- Tragacantha exscapa (L.) Kuntze, 1891 (cd_nom 126972)

@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Biauricularia panduriformis (Pourr.) Bubani, 1901 (cd_nom 85929)
+- Biauricularia pinnatifida Bubani, 1901 (cd_nom 85930)
+- Crucifera pinnata (L.) E.H.L.Krause, 1902 (cd_nom 93394)
+- Iberis amara proles panduriformis (Pourr.) Rouy & Foucaud, 1895 (cd_nom 153357)
+- Iberis amara subsp. panduriformis (Pourr.) Bonnier & Layens, 1894 (cd_nom 136800)
+- Iberis amara var. panduriformis (Pourr.) Gaut., 1912 (cd_nom 147832)
+- Iberis panduriformis Pourr., 1788 (cd_nom 103472)
+- Iberis pinnata proles costei Foucaud & Rouy, 1895 (cd_nom 153367)
+- Iberis pinnata var. bicorymbifera Rouy & Foucaud, 1895 (cd_nom 147839)
+- Iberis rollii Chiov., 1892 (cd_nom 103485)
+- Thlaspi pinnatum (L.) Noulet, 1837 (cd_nom 126379)

@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Odontites ruber auct. non Pers. ex Besser, 1809, sensu Gren., 1850 (cd_nom 162447)

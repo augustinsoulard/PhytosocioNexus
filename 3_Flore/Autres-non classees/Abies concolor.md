@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Abies concolor var. concolor (Gordon & Glend.) Lindl. ex Hildebrandt, 1861 (cd_nom 613442)
+- Abies concolor var. lowiana (Gordon) Lemmon, 1895 (cd_nom 613443)
+- Abies lowiana (Gordon) A.Murray bis, 1863 (cd_nom 159901)
+- Picea concolor Gordon & Glend., 1858 (cd_nom 160019)
+- Picea lowiana Gordon, 1862 (cd_nom 621332)

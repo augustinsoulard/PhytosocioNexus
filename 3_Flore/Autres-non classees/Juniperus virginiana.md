@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Juniperus arborescens Moench, 1794 (cd_nom 104394)
+- Juniperus fragrans Salisb., 1796 (cd_nom 104399)

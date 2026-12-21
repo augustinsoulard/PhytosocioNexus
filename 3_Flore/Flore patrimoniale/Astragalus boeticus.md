@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus boeticus var. siliquosus Rouy, 1899 (cd_nom 144031)
+- Astragalus deflexus Pall., 1779 (cd_nom 84830)
+- Astragalus uncinatus Moench, 1794 (cd_nom 84914)
+- Triquetra boetica (L.) Medik., 1787 (cd_nom 127629)

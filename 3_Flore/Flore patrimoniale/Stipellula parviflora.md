@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Stipa ilorcitana Sennen, 1932 (cd_nom 125151)
+- Stipa parviflora Desf., 1798 (cd_nom 125172)
+- Stipa parviflora subsp. contorta (Lange) Malag., 1973 (cd_nom 141477)
+- Stipa parviflora var. contorta Lange, 1860 (cd_nom 620872)
+- Stipella parviflora (Desf.) Röser & Hamasha, 2012 (cd_nom 717571)

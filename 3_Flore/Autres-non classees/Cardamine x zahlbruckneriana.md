@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Cardamine x hydrophila Merino, 1909 (cd_nom 87993)

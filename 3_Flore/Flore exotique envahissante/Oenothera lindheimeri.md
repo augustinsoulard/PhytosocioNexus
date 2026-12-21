@@ -51,3 +51,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gaura lindheimeri Engelm. & A.Gray, 1845 (cd_nom 160929)

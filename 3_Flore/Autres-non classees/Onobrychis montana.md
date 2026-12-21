@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hedysarum montanum (DC.) Pers., 1807 (cd_nom 100842)
+- Onobrychis alpicola Arv.-Touv., 1871 (cd_nom 110107)
+- Onobrychis montana subsp. montana DC., 1805 (cd_nom 138169)
+- Onobrychis sativa subsp. montana (DC.) Nyman, 1878 (cd_nom 138170)
+- Onobrychis transsilvanica Simonk., 1886 (cd_nom 110138)
+- Onobrychis viciifolia proles montana (DC.) Rouy, 1899 (cd_nom 153542)
+- Onobrychis viciifolia subsp. montana (DC.) Gams, 1924 (cd_nom 138174)

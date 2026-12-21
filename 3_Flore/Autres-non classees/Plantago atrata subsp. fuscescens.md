@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Plantago argentea subsp. fuscescens (Jord.) Bonnier & Layens, 1894 (cd_nom 138871)
+- Plantago fuscescens Jord., 1846 (cd_nom 113859)
+- Plantago montana subsp. fuscescens (Jord.) Murr, 1924 (cd_nom 154972)
+- Plantago sericea Schltdl. (cd_nom 113959)

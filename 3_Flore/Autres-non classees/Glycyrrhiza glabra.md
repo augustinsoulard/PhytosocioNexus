@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Glycyrrhiza brachycarpa Boiss., 1843 (cd_nom 100426)
+- Glycyrrhiza glabra subsp. glandulifera (Waldst. & Kit.) Ponert, 1973 (cd_nom 135120)
+- Glycyrrhiza glandulifera Waldst. & Kit., 1802 (cd_nom 100428)
+- Glycyrrhiza hirsuta L., 1753 (cd_nom 100429)
+- Glycyrrhiza officinalis Lepech., 1800 (cd_nom 100430)
+- Glycyrrhiza pallida Boiss. & Noë, 1856 (cd_nom 100431)
+- Glycyrrhiza violacea Boiss. & Noë, 1856 (cd_nom 100432)
+- Liquiritia officinalis Moench, 1794 (cd_nom 106362)
+- Liquiritia officinarum Medik., 1787 (cd_nom 106363)

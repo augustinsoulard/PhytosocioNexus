@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Dichromena alba (L.) J.F.Macbr., 1929 (cd_nom 772071)
+- Phaeocephalum album (L.) House, 1920 (cd_nom 112925)
+- Rhynchospora luguillensis Britton (cd_nom 772072)
+- Schoenus albus L., 1753 (cd_nom 121563)
+- Scirpus albus (L.) Clairv., 1811 (cd_nom 121678)
+- Triodon albus (L.) Farw., 1917 (cd_nom 772073)

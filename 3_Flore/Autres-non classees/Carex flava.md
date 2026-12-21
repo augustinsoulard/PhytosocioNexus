@@ -39,3 +39,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex flava subsp. alpina (Kneuck.) O.Bolòs & Vigo, 1988 (cd_nom 132709)
+- Carex flava subsp. flava L., 1753 (cd_nom 132712)
+- Carex flava subsp. macrorrhyncha Čelak., 1867 (cd_nom 132714)
+- Carex flava subsp. vulgaris (Döll) Hegi (cd_nom 132720)
+- Carex flava var. alpina Kneuck., 1899 (cd_nom 145162)
+- Carex flava var. fertilis Peck, 1896 (cd_nom 772581)
+- Carex flava var. flava L., 1753 (cd_nom 145164)
+- Carex flava var. gaspensis Fernald, 1906 (cd_nom 772582)
+- Carex flava var. laxior (Kük.) Gleason (cd_nom 772583)
+- Carex flavella V.I.Krecz., 1933 (cd_nom 88513)
+- Carex laxior (Kük.) Mack. (cd_nom 771611)
+- Carex nevadensis subsp. flavella (V.I.Krecz.) Patzke & Podlech, 1959 (cd_nom 132759)
+- Carex patula Host, 1801 (cd_nom 88757)
+- Carex viridis Honck., 1792 (cd_nom 88948)
+- Trasus flavus (L.) Gray, 1821 (cd_nom 127098)

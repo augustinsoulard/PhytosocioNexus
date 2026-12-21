@@ -38,3 +38,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lathyrus multiflorus Peterm., 1849 (cd_nom 105227)
+- Lathyrus variegatus (Ten.) Godr., 1849 (cd_nom 105277)
+- Orobus aestivalis Schur, 1860 (cd_nom 111713)
+- Orobus multiflorus Sieber, 1821 (cd_nom 111738)
+- Orobus pyrenaicus auct. non L., 1753, sensu Scop., 1772 (cd_nom 111749)
+- Orobus serotinus C.Presl, 1822 (cd_nom 111751)
+- Orobus variegatus Ten., 1815 (cd_nom 111759)
+- Orobus venetus Mill., 1768 (cd_nom 111760)

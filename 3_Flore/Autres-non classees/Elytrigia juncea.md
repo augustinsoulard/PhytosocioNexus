@@ -35,3 +35,23 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Agropyron farctum (Viv.) Rothm., 1943 (cd_nom 80454)
+- Agropyron junceum (L.) P.Beauv., 1812 (cd_nom 80471)
+- Agropyron junceum subsp. mediterraneum Simonet, 1938 (cd_nom 130898)
+- Agropyron junceum var. mediterraneum (Simonet) Maire & Weiller, 1939 (cd_nom 142720)
+- Agropyron lepturoides Lojac., 1909 (cd_nom 80479)
+- Agropyron repens subsp. junceum (L.) Bonnier & Layens, 1894 (cd_nom 130907)
+- Braconotia juncea (L.) Godr., 1844 (cd_nom 86321)
+- Bromus truncatus Scop., 1771 (cd_nom 86788)
+- Elymus farctus (Viv.) Runemark ex Melderis, 1978 (cd_nom 96002)
+- Elytrigia farcta (Viv.) Holub, 1973 (cd_nom 96033)
+- Elytrigia juncea subsp. mediterranea (Simonet) Hyl., 1953 (cd_nom 134088)
+- Elytrigia mediterranea (Simonet) Prokudin, 1954 (cd_nom 96039)
+- Festuca juncea (L.) Moench, 1794 (cd_nom 98311)
+- Frumentum junceum (L.) E.H.L.Krause, 1898 (cd_nom 98992)
+- Thinopyrum junceum (L.) Á.Löve, 1980 (cd_nom 126317)
+- Thinopyrum runemarkii Á.Löve, 1980 (cd_nom 126319)
+- Triticum farctum Viv., 1808 (cd_nom 127730)
+- Triticum junceum L., 1755 (cd_nom 127757)

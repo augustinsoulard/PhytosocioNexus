@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Daphne paniculata Lam., 1779 (cd_nom 94440)
+- Laureola gnidium (L.) Samp. ex Pereira, 1932 (cd_nom 105291)
+- Mistralia gnidium (L.) Fourr., 1869 (cd_nom 108646)
+- Thymelaea gnidium (L.) All., 1785 (cd_nom 126467)

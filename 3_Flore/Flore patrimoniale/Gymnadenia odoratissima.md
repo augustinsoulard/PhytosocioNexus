@@ -39,3 +39,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gymnadenia erubescens Zuccagni, 1828 (cd_nom 100610)
+- Orchis conopsea subsp. odoratissima (L.) Bonnier & Layens, 1894 (cd_nom 138365)
+- Orchis odoratissima L., 1759 (cd_nom 110939)
+- Satyrium odoratissimum (L.) Wahlenb., 1824 (cd_nom 120945)

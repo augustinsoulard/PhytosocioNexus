@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Scleranthus x polycarpoides H.Lév., 1917 (cd_nom 121855)

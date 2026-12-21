@@ -28,3 +28,11 @@ sources:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Cactus dillenii Ker Gawl., 1818 (cd_nom 632031)
+- Cactus opuntia West. non L., 1753 (cd_nom 637638)
+- Opuntia horrida Salm-Dyck ex DC., 1828 (cd_nom 635196)
+- Opuntia stricta var. dillenii (Ker Gawl.) L.D.Benson, 1969 (cd_nom 639333)
+- Opuntia tuna auct. non (L.) Mill., 1768, sensu Eggers, 1768 (cd_nom 635201)
+- Opuntia vulgaris auct. non Mill., 1768, sensu Krebs (cd_nom 637829)

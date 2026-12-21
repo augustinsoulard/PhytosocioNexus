@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Cardiaca sylvatica Lam., 1779 (cd_nom 88044)
+- Galeobdolon luteum Huds., 1778 (cd_nom 99267)
+- Galeobdolon umbrosum Wibel, 1799 (cd_nom 99269)
+- Galeopsis galeobdolon L., 1753 (cd_nom 99294)
+- Lamiastrum galeobdolon (L.) Ehrend. & Polatschek, 1966 (cd_nom 104848)
+- Lamium galeobdolon (L.) Crantz, 1769 (cd_nom 161980)
+- Leonurus galeobdolon (L.) Scop., 1771 (cd_nom 105551)
+- Neckeria galeobdolon (L.) Forsyth f., 1794 (cd_nom 1036684)
+- Pollichia galeobdolon (L.) Schrank, 1782 (cd_nom 114491)

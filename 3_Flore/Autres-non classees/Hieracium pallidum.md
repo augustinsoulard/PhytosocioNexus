@@ -21,3 +21,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium eriosclerum Arv.-Touv., 1913 (cd_nom 101944)
+- Hieracium pallidum subsp. floccosum Zahn (cd_nom 159920)
+- Hieracium pallidum subsp. pallidum Biv., 1838 (cd_nom 162574)
+- Hieracium rupicola sensu H.J.Coste, 1903 (cd_nom 102479)

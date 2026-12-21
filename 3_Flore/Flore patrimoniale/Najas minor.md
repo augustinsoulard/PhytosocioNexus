@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Aegle fragilis Dulac, 1867 (cd_nom 80313)
+- Caulinia fragilis Willd., 1801 (cd_nom 89432)
+- Caulinia minor (All.) Coss. & Germ., 1845 (cd_nom 89434)
+- Ittnera minor (All.) C.C.Gmel., 1808 (cd_nom 103919)
+- Najas fragilis Rostk. & W.L.E. Schmidt, 1824 (cd_nom 109205)
+- Najas fragilis Delile, 1813 (cd_nom 1050494)
+- Najas heteromorpha Griff. ex Voigt, 1845 (cd_nom 109209)
+- Najas subulata Thuill., 1799 (cd_nom 109222)

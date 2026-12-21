@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium insigne Sauzé & Maillard, 1880 (cd_nom 102071)
+- Hieracium maculatum Sm., 1810 (cd_nom 102190)

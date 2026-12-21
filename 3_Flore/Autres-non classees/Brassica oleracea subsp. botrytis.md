@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Brassica botrytis (L.) Mill., 1768 (cd_nom 86342)
+- Brassica oleracea (Botrytis Gp) (cd_nom 152849)
+- Brassica oleracea subsp. botrytis (L.) Schübl. & G.Martens, 1834 (cd_nom 132204)

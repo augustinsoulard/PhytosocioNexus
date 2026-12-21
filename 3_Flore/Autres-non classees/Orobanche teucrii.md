@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Catodiacrum rubidum Dulac, 1867 (cd_nom 89364)
+- Orobanche atropurpurea F.W.Schultz, 1840 (cd_nom 111468)
+- Orobanche atrorubens F.W.Schultz, 1840 (cd_nom 1002715)
+- Orobanche congesta Rchb.f., 1862 (cd_nom 111515)
+- Orobanche teucrii var. aurea Teyber (cd_nom 620069)
+- Orobanche teucrii var. teucrii Holandre, 1829 (cd_nom 620070)
+- Orobanche teucrionepiphyta St.-Lag., 1880 (cd_nom 111687)

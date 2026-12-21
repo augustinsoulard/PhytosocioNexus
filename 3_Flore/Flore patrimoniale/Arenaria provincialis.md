@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria gouffeia Chaub., 1838 (cd_nom 83583)
+- Arenaria massiliensis Gren., 1847 (cd_nom 83608)
+- Gouffeia arenarioides Robill. & Castagne ex DC., 1815 (cd_nom 100557)

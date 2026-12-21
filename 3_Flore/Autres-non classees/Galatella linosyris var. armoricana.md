@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Aster armoricanus (Rouy) A.W.Hill, 1926 (cd_nom 84630)
+- Aster linosyris proles armoricanus Rouy, 1903 (cd_nom 152794)
+- Aster linosyris subsp. armoricanus (Rouy) Kerguélen, 1987 (cd_nom 131885)
+- Aster linosyris var. armoricanus (Rouy) P.Fourn., 1939 (cd_nom 144028)
+- Crinitina linosyris subsp. armoricana (Rouy) Holub, 1998 (cd_nom 133535)
+- Galatella linosyris subsp. armoricana (Rouy) Greuter, 2003 (cd_nom 612472)

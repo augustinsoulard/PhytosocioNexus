@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Galium brandegei A.Gray, 1877 (cd_nom 99392)
+- Galium ruprechtii Pobed., 1958 (cd_nom 99525)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carex buschiorum V.I.Krecz. ex Kolak., 1938 (cd_nom 88403)
+- Carex clandestina Gooden., 1794 (cd_nom 88429)
+- Carex gesneri Suter, 1807 (cd_nom 88536)
+- Carex humilis Leyss., 1761 (cd_nom 88583)
+- Carex prostrata All., 1785 (cd_nom 88789)
+- Carex scariosa Lam., 1793 (cd_nom 88855)
+- Trasus clandestinus (Gooden.) Gray, 1821 (cd_nom 127092)

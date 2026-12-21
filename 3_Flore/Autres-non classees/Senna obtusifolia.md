@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Cassia obtusifolia L., 1753 (cd_nom 89291)
+- Cassia tora auct. non L., 1753 (cd_nom 637649)
+- Emelista tora sensu Britton & Rose ex Britton & Wils., 1924 (cd_nom 633308)

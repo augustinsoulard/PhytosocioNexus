@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Arabis bellidifolia subsp. subcoriacea (Gren.) Rouy & Foucaud, 1893 (cd_nom 131535)
+- Arabis bellidifolia var. subcoriacea (Gren.) Nyman, 1878 (cd_nom 143716)
+- Arabis jacquini Beck, 1884 (cd_nom 83338)
+- Arabis lucens Dulac, 1867 (cd_nom 83346)
+- Arabis soyeri subsp. jacquini (Beck) B.M.G.Jones, 1964 (cd_nom 131558)
+- Arabis subcoriacea Gren., 1853 (cd_nom 83413)

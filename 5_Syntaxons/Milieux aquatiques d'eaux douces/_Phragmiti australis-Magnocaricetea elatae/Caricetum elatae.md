@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Scutellario galericulatae-Caricetum elatae H. Passarge 1964 ; Leucojo aestivi-Caricetum ripariae Braun-Blanq. 1936 caricetosum elatae Braun-Blanq. in Braun-Blanq. et al. 1952
 
 **Description :** Végétation herbacée vivace dense, marquée par les gros touradons de [[Carex elata]] qui domine le plus souvent.
 
@@ -24,3 +23,7 @@ Chorologie BdR (13) : Crau humide.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Caricetum%20elatae.png)
+
+## Synonymes
+- Scutellario galericulatae-Caricetum elatae H. Passarge 1964
+- Leucojo aestivi-Caricetum ripariae Braun-Blanq. 1936 caricetosum elatae Braun-Blanq. in Braun-Blanq. et al. 1952

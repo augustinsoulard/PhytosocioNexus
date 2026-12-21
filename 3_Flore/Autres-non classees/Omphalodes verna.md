@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cynoglossum omphaloides L., 1753 (cd_nom 93841)
+- Cynoglossum vernale Salisb., 1796 (cd_nom 93849)
+- Omphalium vernum (Moench) Roth, 1827 (cd_nom 110067)
+- Omphalodes omphaloides (L.) Voss, 1895 (cd_nom 1003563)
+- Omphalodes repens Schrank, 1812 (cd_nom 620014)
+- Picotia verna (Moench) Roem. & Schult., 1819 (cd_nom 113451)

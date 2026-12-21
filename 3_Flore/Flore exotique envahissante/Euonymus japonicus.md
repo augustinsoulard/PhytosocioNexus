@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Alerte ; Pyrénées : Alerte ; Méd. Occ. : Alerte ; Méd. PACA : Alerte ; Massif Central : Alerte ; Alpine : Prévention
 
 **Description** :
-- ** Port** : arbrisseau ou arbuste.
+- **Port** : arbrisseau ou arbuste.
 
 **Milieux** : **Milieux anthropiques ; Prairies, pelouses sèches et garrigues**
 
@@ -42,12 +42,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le fusain du Japon, largement planté sous forme de divers cultivars à des fins ornementales depuis plusieurs décennies en France, parvient à s'établir dans la nature. Il n'y forme cependant que rarement des grandes populations subspontanées.
+**Impacts écologiques** : **D'après la bibliographie:** Le fusain du Japon, largement planté sous forme de divers cultivars à des fins ornementales depuis plusieurs décennies en France, parvient à s'établir dans la nature. Il n'y forme cependant que rarement des grandes populations subspontanées.
 
 Il ne montre aucun signe d'envahissement important au sein de l'Union européenne (soit peu d'impacts négatifs recensés qui démontrent que l'espèce peut causer des dommages environnementaux), contrairement au comportement observé en Amérique du Nord.
-**Impacts sanitaires** : **D'après la bibliographie : **Toutes les parties du fusain du Japon sont considérées comme toxiques lorsqu'elles sont ingérées, provoquant des vomissements, de la diarrhée, une faiblesse, des frissons et pour les formes plus graves, un coma et des convulsions.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique connu actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Le fusain du Japon est une plante médicinale. Cette plante est largement cultivée et plantée, souvent utilisée pour les plantations de haies par exemple.
+**Impacts sanitaires** : **D'après la bibliographie:** Toutes les parties du fusain du Japon sont considérées comme toxiques lorsqu'elles sont ingérées, provoquant des vomissements, de la diarrhée, une faiblesse, des frissons et pour les formes plus graves, un coma et des convulsions.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Le fusain du Japon est une plante médicinale. Cette plante est largement cultivée et plantée, souvent utilisée pour les plantations de haies par exemple.
 
 **Gestion** :
 - **Prévention** : Éviter de planter le fusain du Japon en milieux naturels et semi-naturels.
@@ -65,9 +65,9 @@ Il faut exercer une **pression permanente** et assidue sur l’espèce de maniè
 - **GISD, 2015.** Euonymus Species profile [en ligne]. Global Invasive Species Database. Disponible sur : http://www.iucngisd.org/gisd/species.php?sc=575 (page consultée le 18/02/19)
 - **Groom Q., 2010.** *Euonymus japonicus* [en ligne]. Manual of the Alien Plants of Belgium. Disponible sur : http://alienplantsbelgium.be/content/euonymus-japonicus (page consultée le 18/02/19)
 
-**Citation recommandée** : ** CBNMed, 2021**. Euonymus japonicus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Euonymus japonicus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=448138)
 
@@ -89,3 +89,8 @@ Il faut exercer une **pression permanente** et assidue sur l’espèce de maniè
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Euonymus japonicus var. macrophyllus Siebold (cd_nom 146608)
+- Euonymus japonicus var. microphyllus Siebold (cd_nom 146609)
+- Evonymus japonicus L.f., 1780 (cd_nom 97899)

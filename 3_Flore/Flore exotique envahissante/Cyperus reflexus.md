@@ -51,3 +51,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cyperus fraternus Kunth, 1837 (cd_nom 770562)
+- Cyperus reflexus var. fraternus (Kunth) Kuntze, 1898 (cd_nom 789317)

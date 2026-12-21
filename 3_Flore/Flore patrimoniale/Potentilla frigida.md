@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Potentilla frigida var. suffruticosa Pourr. ex Poir., 1816 (cd_nom 150107)
+- Potentilla glacialis Haller f., 1818 (cd_nom 115493)
+- Potentilla helvetica Schleich., 1797 (cd_nom 115508)
+- Potentilla verna var. frigida (Vill.) Fiori, 1898 (cd_nom 150189)
+- Potentilla verna var. incerta (Vill.) All., 1785 (cd_nom 150192)

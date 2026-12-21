@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Cephalanthera x ensifolioides H. Lév., 1917 (cd_nom 89929)
+- Cephalanthera x salaevensis Rouy, 1912 (cd_nom 89931)

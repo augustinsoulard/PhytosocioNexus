@@ -11,7 +11,6 @@ sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
   - "[[PhytosocioNexus/2_Catalogues-referentiels/Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais|Choisnet - 2019 - Approche phytosociologique et symphytosociologique des végétations et des paysages du Bas-Vivarais]]"
 ---
-Syn. : Brachypodietum ramosi Braun-Blanq. 1924 ; ass. à Brachypodium ramosum et Phlomis lychnitis Braun-Blanq. 1924.
 
 **Description :** Végétation herbacée vivace dominée par des hémicryptophytes ou de petits chaméphytes avec omniprésence de Brachypodium retusum. Le recouvrement des espèces vivaces est variable mais laisse généralement s'exprimer une importante communauté d'espèces annuelles méditerranéennes, en particulier de la classe des [[Stipo capensis-Trachynietea distachyae]].
 
@@ -46,3 +45,7 @@ Bien que le Phlomido lychnitidis-Brachypodietum retusi Braun-Blanq. 1925 soit un
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Phlomido%20lychnitidis-Brachypodietum%20retusi.png)
+
+## Synonymes
+- Brachypodietum ramosi Braun-Blanq. 1924
+- ass. à Brachypodium ramosum et Phlomis lychnitis Braun-Blanq. 1924

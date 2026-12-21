@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium x gamingense Beck, 1892 (cd_nom 91499)
+- Cirsium x killiasii Brügger, 1880 (cd_nom 91524)
+- Cirsium x sarntheimii Murr, 1894 (cd_nom 91575)
+- Cirsium x triste A.Kern., 1889 (cd_nom 91605)

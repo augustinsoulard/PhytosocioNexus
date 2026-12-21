@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Asphodelus albus subsp. delphinensis (Gren. & Godr.) Z. Díaz & Valdés, 1996 (cd_nom 131779)
+- Asphodelus albus var. delphinensis (Gren. & Godr.) Rouy, 1910 (cd_nom 143950)
+- Asphodelus albus var. monticola (Jord.) Rouy, 1910 (cd_nom 1049804)
+- Asphodelus albus var. pyrenaicus (Jord.) Rouy, 1910 (cd_nom 1049805)
+- Asphodelus delphinensis Gren. & Godr., 1854 (cd_nom 84353)
+- Asphodelus monticola Jord., 1862 (cd_nom 1049803)
+- Asphodelus neglectus Schult. & Schult.f., 1829 (cd_nom 84365)
+- Asphodelus pyrenaicus Jord., 1862 (cd_nom 84371)
+- Asphodelus ramosus auct. non L., 1753, sensu Lapeyr., 1813 (cd_nom 1049808)
+- Asphodelus subalpinus Gren. & Godr., 1855 (cd_nom 84379)

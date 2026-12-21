@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Alopecurus maritimus (Willd.) Poir., 1808 (cd_nom 81645)
+- Polypogon maritimus subsp. maritimus Willd., 1801 (cd_nom 139156)
+- Polypogon maritimus var. acutiflorus Guss., 1832 (cd_nom 149960)
+- Polypogon maritimus var. paniceus Griseb., 1852 (cd_nom 149963)
+- Polypogon monspeliensis subsp. maritimus Husn., 1897 (cd_nom 139158)
+- Polypogon monspeliensis subsp. maritimus (Willd.) Ball, 1878 (cd_nom 139159)
+- Polypogon monspeliensis var. maritimus (Willd.) Coss. & Durieu, 1855 (cd_nom 149969)
+- Santia maritima (Willd.) Fior.-Mazz., 1828 (cd_nom 120779)

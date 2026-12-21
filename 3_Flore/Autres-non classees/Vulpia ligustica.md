@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Bromus incrassatus auct. non Lam., 1785, sensu Poir., 1789 (cd_nom 86638)
+- Bromus ligusticus All., 1785 (cd_nom 86656)
+- Bromus ligusticus var. major Savi, 1808 (cd_nom 144584)
+- Festuca ligustica (All.) Bertol., 1819 (cd_nom 98339)
+- Festuca stipoides var. intermedia Mutel, 1834 (cd_nom 147031)
+- Festuca stipoides var. ligustica (All.) Lamotte, 1847 (cd_nom 147032)
+- Loretia ligustica (All.) Duval-Jouve, 1880 (cd_nom 106618)
+- Vulpia hispidula De Not. ex Parl., 1850 (cd_nom 621051)
+- Vulpia ligustica subsp. hispidula (De Not. ex Parl.) Arcang., 1882 (cd_nom 142464)

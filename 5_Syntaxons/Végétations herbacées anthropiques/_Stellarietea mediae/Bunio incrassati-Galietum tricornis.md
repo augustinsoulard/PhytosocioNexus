@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à Galium tricorne et Bunium incrassatum Br.-Bl. 1931
 
 Physionomie : Végétation annuelle, plutôt basse caractérisée par la présence de [[Galium tricornutum]] associé à un cortège d’espèces messicoles assez diversifié comportant un nombre important de représentants des brassicacées. 
 
@@ -25,3 +24,6 @@ Chorologie BdR (13) : Communauté la plus commune de la classe et certainement l
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Bunio%20incrassati-Galietum%20tricornis.png)
+
+## Synonymes
+- Ass. à Galium tricorne et Bunium incrassatum Br.-Bl. 1931

@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Q
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Plantago lanceolata subsp. altissima (L.) Nyman, 1881 (cd_nom 138890)
+- Plantago meneghinii Bég., 1908 (cd_nom 113908)

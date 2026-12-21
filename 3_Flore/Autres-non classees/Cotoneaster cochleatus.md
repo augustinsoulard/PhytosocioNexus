@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Cotoneaster buxifolius f. cochleatus Franch., 1890 (cd_nom 993885)
+- Cotoneaster cashmiriensis G.Klotz, 1963 (cd_nom 92645)
+- Cotoneaster microphyllus var. cochleatus (Franchet) Rehder & E.H.Wilson, 1912 (cd_nom 993872)

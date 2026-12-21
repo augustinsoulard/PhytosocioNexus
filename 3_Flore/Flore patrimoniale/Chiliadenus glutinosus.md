@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Chiliadenus saxatilis (Lam.) Brullo, 1979 (cd_nom 90870)
+- Chrysocoma verticalis Lag., 1816 (cd_nom 91110)
+- Erigeron glutinosus L., 1767 (cd_nom 161859)
+- Inula saxatilis Lam., 1779 (cd_nom 103649)
+- Jasonia glutinosa (L.) DC., 1836 (cd_nom 104047)
+- Jasonia saxatilis (Lam.) Guss., 1844 (cd_nom 104050)

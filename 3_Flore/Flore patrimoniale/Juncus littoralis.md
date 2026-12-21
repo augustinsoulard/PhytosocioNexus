@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Juncus acutomaritimus E.Mey., 1852 (cd_nom 104102)
+- Juncus acutus [rang non précisé] tyraicus Pacz., 1914 (cd_nom 136898)
+- Juncus acutus proles tommasinii (Parl.) Rouy, 1912 (cd_nom 153390)
+- Juncus acutus subsp. tommasinii (Parl.) Arcang., 1882 (cd_nom 136897)
+- Juncus acutus var. heldreichianus (T.Marsson ex Buchenau) Rouy, 1912 (cd_nom 147889)
+- Juncus acutus var. tommasinii (Parl.) Asch. & Graebn., 1904 (cd_nom 147891)
+- Juncus heldreichianus T.Marsson ex Parl., 1857 (cd_nom 619775)
+- Juncus procerus Bianca, 1846 (cd_nom 104300)
+- Juncus tommasinii Parl., 1857 (cd_nom 104356)
+- Juncus tyraicus (Pacz.) V.I.Krecz. & Gontsch., 1935 (cd_nom 104365)

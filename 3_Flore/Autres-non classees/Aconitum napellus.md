@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aconitum anglicum Stapf, 1926 (cd_nom 80006)
+- Aconitum napellus subsp. napellus L., 1753 (cd_nom 130788)
+- Aconitum napellus var. giganteum (Dumort. ex Thielens) J.Duvign., 1991 (cd_nom 142562)
+- Aconitum napellus var. napellus L., 1753 (cd_nom 142563)
+- Aconitum pyramidale var. giganteum Dumort. ex Thielens, 1875 (cd_nom 142568)

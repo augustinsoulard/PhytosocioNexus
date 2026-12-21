@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Crucifera umbellata (L.) E.H.L.Krause, 1902 (cd_nom 93432)
+- Iberis amoena Jord., 1847 (cd_nom 103416)
+- Iberis corymbosa Moench, 1794 (cd_nom 103437)
+- Iberis hortensis Jord., 1847 (cd_nom 103454)
+- Iberis pulchra Salisb., 1796 (cd_nom 103482)
+- Iberis umbellata proles amoena (Jord.) Rouy & Foucaud, 1895 (cd_nom 153372)
+- Iberis umbellata proles platyptera (Burnat) Rouy & Foucaud, 1895 (cd_nom 153373)
+- Iberis umbellata subsp. umbellata L., 1753 (cd_nom 160017)
+- Iberis umbellata var. platyptera Burnat, 1892 (cd_nom 619749)
+- Thlaspi umbellatum (L.) Crantz, 1762 (cd_nom 126404)

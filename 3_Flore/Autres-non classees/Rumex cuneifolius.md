@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Rumex arenarius Poepp. ex Endl., 1848 (cd_nom 119449)
+- Rumex chilensis Moris, 1835 (cd_nom 119467)
+- Rumex frutescens auct. non Thou, 1808, sensu Rech.f., 1964 (cd_nom 119494)
+- Rumex montevidensis Spreng., 1827 (cd_nom 119542)
+- Rumex peruanus Meyen ex Endl., 1848 (cd_nom 119560)

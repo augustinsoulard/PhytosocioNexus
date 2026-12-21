@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Barkhausia albida (L.) Cass. ex Castagne, 1845 (cd_nom 85562)
+- Barkhausia albida (L.) Bonnier & Layens, 1894 (cd_nom 85563)
+- Hieracioides albidum (Vill.) Kuntze, 1891 (cd_nom 101549)
+- Lepicaune albida (Vill.) Lapeyr., 1813 (cd_nom 105576)
+- Paleya albida (Vill.) Cass., 1826 (cd_nom 112053)
+- Picridium albidum (Vill.) DC., 1805 (cd_nom 113452)
+- Rhynchopappus albidus (Vill.) Dulac, 1867 (cd_nom 117725)

@@ -33,3 +33,11 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Amaryllis pudica Ker Gawl., 1817 (cd_nom 82063)
+- Amaryllis rosea Lam., 1783 (cd_nom 82064)
+- Amaryllis verecunda Salisb., 1796 (cd_nom 82065)
+- Belladonna pudica Sweet, 1830 (cd_nom 85700)
+- Brunsvigia rosea (Lam.) Hannibal, 1943 (cd_nom 86822)
+- Callicore rosea Link, 1829 (cd_nom 87454)

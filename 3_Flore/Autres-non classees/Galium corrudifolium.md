@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Galium adriaticum Ronniger, 1920 (cd_nom 99364)
+- Galium ericoides Arv.-Touv., 1871 (cd_nom 99421)
+- Galium lucidum subsp. corrudifolium O.Bolòs & Vigo, 1983 (cd_nom 134880)
+- Galium lucidum subsp. corrudifolium (Vill.) Bonnier, 1922 (cd_nom 134881)
+- Galium mollugo subsp. corrudifolium (Vill.) Rouy, 1903 (cd_nom 134885)
+- Galium mollugo var. pallidulum (Jord.) Briq. & Cavill., 1915 (cd_nom 147283)
+- Galium pallidulum Jord., 1852 (cd_nom 99492)
+- Galium simplex Arv.-Touv., 1871 (cd_nom 99545)
+- Galium tenuifolium All., 1785 (cd_nom 979891)
+- Galium virens Arv.-Touv., 1872 (cd_nom 99587)

@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Primula x anisiaca Stapf, 1886 (cd_nom 115928)
+- Primula x digenea var. anisiaca (Stapf) Rouy, 1908 (cd_nom 150245)
+- Primula x murbeckii N.Lundq., 1939 (cd_nom 115950)
+- Primula x pallens Arv.-Touv., 1883 (cd_nom 115952)

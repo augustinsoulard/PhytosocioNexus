@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cenchrus linearis Lam., 1779 (cd_nom 89487)
+- Cenchrus racemosus L., 1753 (cd_nom 89495)
+- Lappago decipiens Fig. & De Not., 1854 (cd_nom 104999)
+- Lappago racemosa (L.) Honck., 1792 (cd_nom 105000)
+- Nazia racemosa (L.) Kuntze, 1891 (cd_nom 109464)
+- Phalaris muricata Forssk., 1775 (cd_nom 113009)
+- Tragus adriaticus Gand., 1883 (cd_nom 127059)
+- Tragus arenarius Bremek. & Obermayer, 1935 (cd_nom 127060)
+- Tragus brevicaulis Boiss., 1853 (cd_nom 127063)
+- Tragus decipiens (Fig. & De Not.) Boiss., 1884 (cd_nom 127064)
+- Tragus echinatus Cav., 1803 (cd_nom 127065)
+- Tragus muricatus Moench, 1794 (cd_nom 127067)
+- Tragus pallens Gand., 1883 (cd_nom 127068)
+- Tragus paucispinus Hack., 1901 (cd_nom 127069)

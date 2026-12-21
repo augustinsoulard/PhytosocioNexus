@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Luzula maxima subsp. sieberi (Tausch) P.Fourn., 1928 (cd_nom 137505)
+- Luzula sieberi Tausch, 1836 (cd_nom 106857)
+- Luzula sylvatica var. sieberi (Tausch) Buchenau, 1890 (cd_nom 148457)

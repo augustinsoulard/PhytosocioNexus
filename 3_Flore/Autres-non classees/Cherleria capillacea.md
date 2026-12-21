@@ -40,3 +40,14 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alsine bauhinorum J.Gay ex Lamotte, 1877 (cd_nom 81706)
+- Alsine liniflora Hegetschw., 1839 (cd_nom 81751)
+- Alsine liniflora Hegetschw. ex H.J.Coste, 1900 (cd_nom 81752)
+- Arenaria capillacea All., 1785 (cd_nom 83553)
+- Arenaria eriocalycina Jan, 1826 (cd_nom 83571)
+- Arenaria laricifolia subsp. bauhinorum Bonnier & Layens, 1894 (cd_nom 131597)
+- Minuartia capillacea (All.) Graebn., 1918 (cd_nom 108587)
+- Minuartia liniflora auct. non (L.) Schinz & Thell., 1907, sensu P.Fourn., 1936 (cd_nom 108603)
+- Sabulina capillacea (All.) Rchb., 1832 (cd_nom 119740)

@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Asarum hypocistis L., 1753 (cd_nom 84231)
+- Thyrsine hypocistus (L.) Gled., 1764 (cd_nom 126609)

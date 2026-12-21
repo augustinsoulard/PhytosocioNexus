@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla glacialis Ósk., 1953 (cd_nom 81090)
+- Alchemilla vulgaris subsp. glomerulans (Buser) Ahlfv., 1901 (cd_nom 131107)
+- Alchemilla vulgaris subsp. glomerulans (Buser) O.Bolòs & Vigo, 1974 (cd_nom 131108)
+- Alchemilla vulgaris var. glomerulans (Buser) E.G.Camus, 1900 (cd_nom 143206)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Festuca pulchella subsp. jurana (Gren.) Markgr.-Dann., 1981 (cd_nom 134602)
+- Festuca pulchella var. angustifolia (Ducommun) Bech., 1928 (cd_nom 146939)
+- Festuca pulchella var. jurana Gren., 1869 (cd_nom 146940)
+- Festuca scheuchzeri var. angustifolia Ducommun, 1869 (cd_nom 147014)

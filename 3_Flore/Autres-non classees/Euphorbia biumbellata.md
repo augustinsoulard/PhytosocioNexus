@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Esula biumbellata (Poir.) Haw., 1812 (cd_nom 97358)
+- Euphorbia vinyalsii Sennen, 1931 (cd_nom 97701)
+- Tithymalus biumbellata (Poir.) Klotzsch & Garcke, 1860 (cd_nom 126719)

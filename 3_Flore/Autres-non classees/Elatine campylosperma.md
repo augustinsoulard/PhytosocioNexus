@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Elatine hydropiper proles campylosperma (Seub.) Rouy & Foucaud, 1896 (cd_nom 153104)
+- Elatine hydropiper subsp. campylosperma (Seub.) P.Fourn., 1936 (cd_nom 134040)
+- Elatine hydropiper var. pedunculata Moris, 1837 (cd_nom 146325)
+- Elatine macropoda subsp. campylosperma (Seub.) Nyman, 1878 (cd_nom 134046)
+- Elatine paludosa subsp. campylosperma (Seub.) Bonnier & Layens, 1894 (cd_nom 134049)

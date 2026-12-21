@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca alpina var. intercedens Hack., 1892 (cd_nom 146625)
+- Festuca ovina var. intercedens Hack., 1884 (cd_nom 146886)

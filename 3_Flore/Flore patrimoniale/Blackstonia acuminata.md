@@ -39,3 +39,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Blackstonia perfoliata subsp. acuminata (W.D.J.Koch & Ziz) Dostál, 1949 (cd_nom 132165)
+- Blackstonia perfoliata subsp. serotina (W.D.J.Koch ex Rchb.) Vollm., 1914 (cd_nom 132170)
+- Blackstonia serotina (W.D.J.Koch ex Rchb.) Beck, 1893 (cd_nom 86088)
+- Centaurium serotinum (W.D.J. Koch ex Rchb.) E.H.L. Krause, 1903 (cd_nom 89855)
+- Chlora acuminata W.D.J.Koch & Ziz, 1814 (cd_nom 90899)
+- Chlora perfoliata subsp. serotina (W.D.J.Koch ex Rchb.) Arcang., 1882 (cd_nom 133254)
+- Chlora perfoliata subsp. serotina (W.D.J. Koch ex Rchb.) Bonnier & Layens, 1894 (cd_nom 133255)
+- Chlora perfoliata var. acuminata (W.D.J.Koch & Ziz) Griseb., 1838 (cd_nom 145499)
+- Chlora serotina W.D.J.Koch ex Rchb., 1825 (cd_nom 90906)

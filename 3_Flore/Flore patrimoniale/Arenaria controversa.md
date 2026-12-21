@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Arenaria conimbricensis J. Gay ex Gren., 1847 (cd_nom 161535)
+- Arenaria hispida subsp. controversa (Boiss.) Bonnier & Layens, 1894 (cd_nom 131594)

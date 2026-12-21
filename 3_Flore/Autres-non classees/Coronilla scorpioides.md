@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arthrothamnus scorpioides (L.) Desv. (cd_nom 84093)
+- Astrolobium scorpioides (L.) Desv., 1813 (cd_nom 614947)
+- Aviunculus scorpioides (L.) Fourr., 1868 (cd_nom 85448)
+- Coronilla trifoliolata Bubani, 1899 (cd_nom 92542)
+- Ornithopodium scorpioides (L.) Scop., 1772 (cd_nom 111402)
+- Ornithopodium triphyllum Moench, 1794 (cd_nom 111403)
+- Ornithopus scorpioides L., 1753 (cd_nom 111425)
+- Ornithopus trifoliatus Lam., 1779 (cd_nom 111426)
+- Scorpioides matthioli Bonnier & Layens, 1894 (cd_nom 121916)
+- Scorpius scorpioides (L.) Medik., 1787 (cd_nom 121934)

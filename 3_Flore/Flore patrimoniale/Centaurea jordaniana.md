@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Centaurea balbisiana subsp. jordaniana (Godr. & Gren.) Kerguélen, 1993 (cd_nom 132877)
+- Centaurea procumbens subsp. jordaniana (Godr.) Rouy, 1905 (cd_nom 132995)
+- Centaurea procumbens var. jordaniana (Godr.) Gugler, 1903 (cd_nom 145340)
+- Jacea jordaniana (Godr. & Gren.) Holub, 1973 (cd_nom 103965)

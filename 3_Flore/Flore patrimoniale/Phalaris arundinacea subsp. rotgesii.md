@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Baldingera arundinacea var. rotgesii Foucaud & Mandon ex Husn., 1899 (cd_nom 144227)
+- Phalaris arundinacea proles rotgesii (Foucaud & Mandon ex Husn.) Rouy, 1913 (cd_nom 153620)
+- Phalaris arundinacea var. rotgesii (Foucaud & Mandon ex Husn.) Litard., 1922 (cd_nom 149331)
+- Phalaris rotgesii (Foucaud & Mandon ex Husn.) Litard., 1910 (cd_nom 113024)
+- Phalaris rotgesii (Foucaud & Mandon ex Husn.) Baldini, 1993 (cd_nom 113025)
+- Phalaroides arundinacea subsp. rotgesii (Foucaud & Mandon ex Husn.) Valdés & H.Scholz, 2006 (cd_nom 789280)
+- Phalaroides rotgesii (Foucaud & Mandon ex Husn.) Holub, 1977 (cd_nom 113046)
+- Typhoides arundinacea subsp. rotgesii (Foucaud & Mandon ex Husn.) Pignatti, 1977 (cd_nom 142018)
+- Typhoides arundinacea var. rotgesii (Foucaud & Mandon ex Husn.) Guin., 1978 (cd_nom 152294)

@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Franca pulverulenta (L.) Vis., 1871 (cd_nom 1010581)
+- Frankenia pampeana Speg., 1913 (cd_nom 98902)
+- Frankenia pulverulenta subsp. pulverulenta L., 1753 (cd_nom 980758)

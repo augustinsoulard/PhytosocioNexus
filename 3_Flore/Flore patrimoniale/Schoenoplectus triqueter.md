@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cyperus triqueter (L.) Missbach & E.H.L.Krause, 1900 (cd_nom 94029)
+- Eleogiton triqueter (L.) Fourr., 1869 (cd_nom 95953)
+- Scirpus mucronatus auct. non L., 1753, sensu Pollich, 1776 (cd_nom 121752)
+- Scirpus pollichii Godr. & Gren., 1856 (cd_nom 121765)
+- Scirpus trigonus Roth, 1802 (cd_nom 121798)
+- Scirpus triqueter L., 1767 (cd_nom 121799)

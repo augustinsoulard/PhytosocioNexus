@@ -39,3 +39,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 2
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Cyperus pungens (Vahl) Missbach & E.H.L.Krause, 1900 (cd_nom 94004)
+- Eleocharis leptophylla Schult., 1824 (cd_nom 95909)
+- Schoenoplectus americanus auct. non (Pers.) Volkart ex Schinz & R.Keller, 1905 (cd_nom 121547)
+- Scirpus americanus var. pungens (Vahl) Barros & Osten, 1931 (cd_nom 773464)
+- Scirpus pungens Vahl, 1805 (cd_nom 121772)
+- Scirpus rothii Hoppe, 1814 (cd_nom 121781)
+- Scirpus tenuifolius DC., 1815 (cd_nom 121794)
+- Scirpus triqueter subsp. rothii (Hoppe) Bonnier & Layens, 1894 (cd_nom 140779)

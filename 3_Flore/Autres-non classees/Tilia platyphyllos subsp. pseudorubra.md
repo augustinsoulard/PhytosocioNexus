@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tilia corylifolia Host, 1831 (cd_nom 126631)
+- Tilia flava Wolny ex Rochel, 1828 (cd_nom 126634)
+- Tilia hoffmanniana Opiz, 1852 (cd_nom 126636)
+- Tilia hosteana Borbás, 1887 (cd_nom 126637)
+- Tilia hostii Opiz, 1852 (cd_nom 126638)
+- Tilia intermedia Host, 1841 (cd_nom 1015845)
+- Tilia obliqua Host, 1831 (cd_nom 126644)
+- Tilia officinarum subsp. flava (Wolny ex Rochel) Hayek, 1927 (cd_nom 141762)
+- Tilia praecox Host, 1831 (cd_nom 126652)
+- Tilia pseudorubra (C.K.Schneid.) J.Wagner, 1933 (cd_nom 126653)
+- Tilia pyramidalis Host, 1831 (cd_nom 126654)

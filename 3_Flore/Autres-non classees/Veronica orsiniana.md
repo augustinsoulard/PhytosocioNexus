@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Veronica austriaca subsp. dubia (Chaix ex Lapeyr.) Kerguélen, 1993 (cd_nom 142138)
+- Veronica austriaca var. dubia (Chaix ex Lapeyr.) O.Bolòs & Vigo, 1983 (cd_nom 991759)
+- Veronica catalaunica Sennen & Pau ex Watzl., 1910 (cd_nom 991737)
+- Veronica chaixii Lapeyr., 1818 (cd_nom 128831)
+- Veronica latifolia var. dubia Chaix ex Lapeyr., 1813 (cd_nom 154601)
+- Veronica praetutiana Moretti, 1833 (cd_nom 128971)
+- Veronica teucrium proles chaixii (Lapeyr.) Rouy, 1909 (cd_nom 154187)
+- Veronica teucrium subsp. dubia (Chaix ex Lapeyr.) Nyman, 1881 (cd_nom 142175)
+- Veronica teucrium subsp. orsiniana (Ten.) Watzl, 1910 (cd_nom 142178)
+- Veronica teucrium var. catalaunica Sennen & Pau ex Watzl., 1910 (cd_nom 991758)

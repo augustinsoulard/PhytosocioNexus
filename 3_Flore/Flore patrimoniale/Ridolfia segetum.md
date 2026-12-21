@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anethum segetum auct. non L., 1771, sensu Bonnier & Layens, 1894 (cd_nom 82698)
+- Foeniculum segetum (Guss.) C.Presl, 1826 (cd_nom 98755)
+- Meum segetum Guss., 1827 (cd_nom 108468)

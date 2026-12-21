@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Saponaria alsinoides Viv., 1830 (cd_nom 120811)
+- Saponaria ocymoides var. alsinoides (Viv.) Nyman, 1878 (cd_nom 151184)
+- Saponaria ocymoides var. alsinoides (Viv.) Gürke, 1903 (cd_nom 151185)
+- Saponaria ocymoides var. gracilior Bertol., 1840 (cd_nom 151186)

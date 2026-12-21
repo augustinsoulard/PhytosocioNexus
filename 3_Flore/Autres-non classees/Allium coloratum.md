@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium carinatum auct. non L., 1753 p.p. (cd_nom 81337)
+- Allium carinatum subsp. pulchellum (G.Don) Bonnier & Layens, 1894 (cd_nom 131154)
+- Allium cirrhosum Vand., 1771 (cd_nom 81344)
+- Allium flavum subsp. pulchellum (G.Don) K.Richt., 1890 (cd_nom 131162)
+- Allium fontanesii J.Gay, 1847 (cd_nom 81382)
+- Allium pulchellum G.Don, 1827 (cd_nom 81487)
+- Codonoprasum pulchellum (G.Don) Fourr., 1869 (cd_nom 92091)

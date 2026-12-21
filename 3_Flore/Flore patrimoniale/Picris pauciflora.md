@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crepis lappacea Willd., 1803 (cd_nom 93077)
+- Medicusia lappacea (Willd.) Rchb., 1831 (cd_nom 107770)
+- Picris chaixii Poir., 1816 (cd_nom 113466)
+- Picris hispida Aiton (cd_nom 113477)

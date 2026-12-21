@@ -34,3 +34,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Helianthus esculentus Warsz., 1852 (cd_nom 101035)
+- Helianthus serotinus Tausch, 1828 (cd_nom 101052)
+- Helianthus subcanescens (A.Gray) E.Watson, 1929 (cd_nom 101054)
+- Helianthus tuberosus var. subcanescens A.Gray, 1884 (cd_nom 619582)

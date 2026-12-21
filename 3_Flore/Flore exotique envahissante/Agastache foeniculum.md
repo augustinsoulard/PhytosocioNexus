@@ -27,3 +27,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Stachys foeniculum Pursh, 1813 (cd_nom 1019558)

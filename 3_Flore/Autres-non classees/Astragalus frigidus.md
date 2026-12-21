@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Astragalus frigidus subsp. frigidus (L.) A.Gray, 1864 (cd_nom 131911)
+- Colutea alpina (L.) Lam., 1785 (cd_nom 92195)
+- Colutea frigida (L.) Poir., 1810 (cd_nom 92201)
+- Phaca alpina L., 1753 (cd_nom 112899)
+- Phaca frigida L., 1759 (cd_nom 112905)
+- Phaca ochreata Crantz, 1769 (cd_nom 112912)
+- Tragacantha frigida (L.) Kuntze, 1891 (cd_nom 126973)

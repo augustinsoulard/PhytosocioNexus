@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aloe ciliaris Haw., 1825 (cd_nom 81592)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Atragene alpina L., 1753 (cd_nom 85028)
+- Atragene austriaca Scop., 1771 (cd_nom 85029)
+- Atragene clematides Crantz, 1763 (cd_nom 85031)
+- Clematis alpina var. triternata Kuntze, 1885 (cd_nom 145617)
+- Clematis atragene Kitt., 1837 (cd_nom 91855)

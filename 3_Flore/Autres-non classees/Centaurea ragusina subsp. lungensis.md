@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Centaurea lungensis Ginzb., 1916 (cd_nom 160356)
+- Centaurea ragusina f. baumgarteni (Ginzb.) Hayek (cd_nom 160368)
+- Centaurea ragusina f. padelini (Ginzb.) Hayek (cd_nom 160369)

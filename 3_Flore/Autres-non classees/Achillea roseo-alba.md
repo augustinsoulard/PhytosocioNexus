@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Achillea millefolium subsp. roseo-alba (Ehrend.) Guin. & R.Vilm., 1984 (cd_nom 130737)

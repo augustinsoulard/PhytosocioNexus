@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Critesion geniculatum Raf., 1819 (cd_nom 93183)
+- Critesion jubatum (L.) Nevski, 1934 (cd_nom 93185)
+- Elymus crinitus M.Bieb., 1808 (cd_nom 95996)
+- Elymus jubatus Link, 1827 (cd_nom 96006)
+- Hordeum jubatum subsp. intermedium Bowden, 1962 (cd_nom 718236)
+- Hordeum jubatum subsp. jubatum L., 1753 (cd_nom 136663)

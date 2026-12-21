@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Quercus esculus L., 1753 (cd_nom 116648)
+- Quercus robur var. petraea Matt., 1779 (cd_nom 150401)

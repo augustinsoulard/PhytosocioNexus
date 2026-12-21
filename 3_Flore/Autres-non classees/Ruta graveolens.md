@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Ruta altera Mill., 1768 (cd_nom 119706)
+- Ruta ciliata Mill., 1768 (cd_nom 119712)
+- Ruta divaricata Ten., 1815 (cd_nom 119715)
+- Ruta graveolens subsp. divaricata (Ten.) P.Fourn., 1936 (cd_nom 140405)
+- Ruta graveolens subsp. hortensis (Mill.) P.Fourn., 1936 (cd_nom 140406)
+- Ruta hortensis Mill., 1768 (cd_nom 119717)

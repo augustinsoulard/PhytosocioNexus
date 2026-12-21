@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Soldanella montana auct. non Willd., 1809, sensu H.J.Coste, 1906 (cd_nom 124141)
+- Soldanella montana subsp. villosa (Darracq ex Labarrère) Nyman, 1881 (cd_nom 141286)
+- Soldanella montana subsp. villosa (Darracq ex Labarrère) Lüdi, 1927 (cd_nom 620769)
+- Soldanella montana var. villosa (Darracq ex Labarrère) Rouy, 1908 (cd_nom 151909)
+- Soldanella montana var. villosa (Darracq ex Labarrère) Grinț., 1908 (cd_nom 620768)

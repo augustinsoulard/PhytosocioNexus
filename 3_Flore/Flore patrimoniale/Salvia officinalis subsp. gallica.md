@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Salvia lavandulifolia subsp. gallica W.Lippert, 1979 (cd_nom 140504)
+- Salvia officinalis f. gallica (W.Lippert) O.Bolòs & Vigo, 1983 (cd_nom 1028245)
+- Salvia officinalis subsp. minor auct. non (C.C.Gmel.) Gams, 1927, sensu P.Fourn., 1937 (cd_nom 140517)
+- Salvia officinalis var. gallica (W.Lippert) O.Bolòs & Vigo, 1995 (cd_nom 1028240)

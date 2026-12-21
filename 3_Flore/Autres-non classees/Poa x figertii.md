@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Poa nemoralis var. loiseaui Portal, 2005 (cd_nom 613635)

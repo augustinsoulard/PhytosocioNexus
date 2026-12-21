@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cytisogenista scoparia (L.) Rothm., 1940 (cd_nom 94090)
+- Genista hirsuta Moench, 1794 (cd_nom 99759)
+- Genista scoparia (L.) Lam., 1779 (cd_nom 99814)
+- Genista vulgaris Gray, 1821 (cd_nom 99835)
+- Sarothamnus scoparius (L.) Wimm. ex W.D.J.Koch, 1837 (cd_nom 120867)
+- Sarothamnus vulgaris Wimm., 1832 (cd_nom 120869)
+- Spartium scoparium L., 1753 (cd_nom 124467)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dortiguea alpestris Bubani, 1897 (cd_nom 95253)
+- Erinus alpinus var. glabratus Lange, 1863 (cd_nom 146493)
+- Erinus alpinus var. hirsutus Gren. & Godr., 1850 (cd_nom 146494)
+- Erinus hirsutus Lapeyr. (cd_nom 619407)

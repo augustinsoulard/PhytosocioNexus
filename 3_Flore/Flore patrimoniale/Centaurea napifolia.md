@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Calcitrapa napifolia (L.) Moench, 1794 (cd_nom 87404)
+- Calcitrapoides napifolia (L.) Holub, 1973 (cd_nom 87415)
+- Centaurea romana L., 1753 (cd_nom 89690)
+- Cistrum napifolium (L.) Hill, 1762 (cd_nom 91626)
+- Cyanus napifolius (L.) Gaertn., 1791 (cd_nom 93675)
+- Seridia napifolia (L.) Sweet, 1826 (cd_nom 122891)

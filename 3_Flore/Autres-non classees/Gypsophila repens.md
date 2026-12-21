@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gypsophila alpestris Jord. & Fourr., 1866 (cd_nom 100670)
+- Gypsophila erectiuscula Jord. & Fourr., 1866 (cd_nom 100675)
+- Gypsophila muralis subsp. repens (L.) Bonnier & Layens, 1894 (cd_nom 135137)
+- Gypsophila prostrata All., 1785 (cd_nom 100683)
+- Gypsophila repens var. alpestris (Jord. & Fourr.) Rouy & Foucaud, 1896 (cd_nom 147531)
+- Gypsophila repens var. erectiuscula (Jord. & Fourr.) Rouy & Foucaud, 1896 (cd_nom 147532)
+- Gypsophila repens var. pygmaea (Beauverd) P.Fourn. (cd_nom 619568)
+- Gypsophila repens var. sabauda (Jord. & Fourr.) Rouy & Foucaud, 1896 (cd_nom 147533)
+- Gypsophila sabauda Jord. & Fourr., 1866 (cd_nom 100688)
+- Saponaria diffusa Lam., 1779 (cd_nom 120814)
+- Silene repens (L.) E.H.L.Krause, 1901 (cd_nom 123615)

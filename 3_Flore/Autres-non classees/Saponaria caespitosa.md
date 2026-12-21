@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Saponaria elegans Lapeyr., 1813 (cd_nom 120816)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : [[Schoeno nigricantis-Plantaginetum crassifoliae]], faciès à [[Juncus acutus]] sensu Molin. & Tallon 1965. 
 
 Physionomie : Végétation herbacée haute et dense, d’extension le plus souvent linéaire, parfois colonisant de petites surfaces, fortement dominée par [[Juncus acutus]] qui ne laisse que peu de place pour l’expression d’une strate basse. 
 
@@ -26,3 +25,6 @@ Précision dynamique : Se situe topographiquement en position intermédiaire ent
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Juncetum%20acuti.png)
+
+## Synonymes
+- [[Schoeno nigricantis-Plantaginetum crassifoliae]], faciès à [[Juncus acutus]] sensu Molin. & Tallon 1965

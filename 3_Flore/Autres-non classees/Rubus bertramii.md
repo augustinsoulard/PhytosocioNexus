@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus biformis Boulay ex Rouy & E.G.Camus, 1900 (cd_nom 118976)
+- Rubus opacus Bertram, 1881 (cd_nom 119249)

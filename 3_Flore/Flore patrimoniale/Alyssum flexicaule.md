@@ -23,3 +23,6 @@ auteurs:
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Protection** : régionale
 * **Intérêt patrimonial PACA** : TRES FORT
+
+## Synonymes
+- Alyssum cuneifolium auct. non Ten., 1815 p.p. (cd_nom 937904)

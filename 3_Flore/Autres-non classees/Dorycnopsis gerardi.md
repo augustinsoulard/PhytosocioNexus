@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anthyllis gerardi L., 1767 (cd_nom 82976)
+- Dorycnium procumbens Lapeyr., 1813 (cd_nom 976348)
+- Miediega procumbens Bubani, 1899 (cd_nom 108524)
+- Vulneraria nudiflora Lam., 1779 (cd_nom 129986)

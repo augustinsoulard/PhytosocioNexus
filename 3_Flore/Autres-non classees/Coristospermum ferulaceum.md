@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Ligusticum ferulaceum All., 1773 (cd_nom 105928)
+- Ligusticum ferulaceum var. nanum Rouy & E.G.Camus, 1901 (cd_nom 148196)

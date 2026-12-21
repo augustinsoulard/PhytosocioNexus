@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Hieracium helveticum Brügger ex Dalla Torre, 1882 (cd_nom 102044)
+- Hieracium nigrescens subsp. rhaeticum (Fr.) Christener, 1863 (cd_nom 136019)

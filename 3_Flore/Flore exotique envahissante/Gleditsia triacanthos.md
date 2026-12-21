@@ -50,3 +50,18 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Caesalpiniodes triacanthos (L.) Kuntze, 1891 (cd_nom 87186)
+- Gleditsia brachycarpa Pursh, 1814 (cd_nom 100323)
+- Gleditsia elegans Salisb., 1796 (cd_nom 100324)
+- Gleditsia ferox Desf., 1809 (cd_nom 100325)
+- Gleditsia inermis L., 1759 (cd_nom 100326)
+- Gleditsia laevis hort. ex G. Don, 1830 (cd_nom 1018471)
+- Gleditsia meliloba Walter, 1788 (cd_nom 100327)
+- Gleditsia polyspermum Stokes, 1812 (cd_nom 100328)
+- Gleditsia spinosa Marshall, 1785 (cd_nom 100329)
+- Gleditsia triacanthos var. bujotii Rehder (cd_nom 147443)
+- Gleditsia triacanthos var. inermis (L.) Pursh, 1814 (cd_nom 147444)
+- Gleditsia triacanthos var. inermis (L.) Castigl., 1790 (cd_nom 613529)
+- Gleditsia triacanthos var. triacanthos L., 1753 (cd_nom 613528)

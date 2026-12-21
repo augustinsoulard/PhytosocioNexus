@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ozanonia montana (Chaix) Gand., 1883 (cd_nom 112006)
+- Rosa arvensis var. montana (Chaix) Lindl., 1820 (cd_nom 150651)
+- Rosa burmiensis Cornaz, 1891 (cd_nom 118061)
+- Rosa communis subsp. montana (Chaix) Rouy & E.G.Camus, 1900 (cd_nom 140048)
+- Rosa communis var. alpestriformis Rouy & E.G.Camus, 1900 (cd_nom 150700)
+- Rosa communis var. portentosa Rouy & E.G.Camus, 1900 (cd_nom 150734)
+- Rosa communis var. tardata (Gren.) Rouy & E.G.Camus, 1900 (cd_nom 150743)
+- Rosa glauca subsp. montana (Chaix) Perrier, 1917 (cd_nom 140070)
+- Rosa tardata Gren., 1876 (cd_nom 118545)

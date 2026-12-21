@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arachnites luteus (Cav.) Tod., 1842 (cd_nom 83447)
+- Ophrys lutea subsp. murbeckii auct. non (H.Fleischm.) Soó, 1927 (cd_nom 937908)
+- Ophrys murbeckii auct. non H.Fleischm., 1925 (cd_nom 950356)

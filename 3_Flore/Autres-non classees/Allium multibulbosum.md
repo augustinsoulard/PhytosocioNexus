@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Allium nigrum subsp. multibulbosum (Jacq.) Holmboe, 1914 (cd_nom 131169)
+- Allium nigrum var. multibulbosum (Jacq.) Rouy, 1910 (cd_nom 143248)
+- Allium nigrum var. multibulbosum (Jacq.) P. Fourn., 1935 (cd_nom 1041020)

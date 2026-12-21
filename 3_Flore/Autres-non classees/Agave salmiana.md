@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Agave atrovirens Karw. ex Salm-Dyck, 1834 (cd_nom 789212)
+- Agave ferox K.Koch, 1860 (cd_nom 789211)

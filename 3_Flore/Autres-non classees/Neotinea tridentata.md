@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Neotinea tridentata subsp. tridentata (Scop.) R.M.Bateman, Pridgeon & M.W.Chase, 1997 (cd_nom 109500)
+- Odontorchis tridentata (Scop.) D.Tyteca & E.Klein, 2008 (cd_nom 719075)
+- Orchis brevilabris Fisch. & C.A.Mey., 1854 (cd_nom 110812)
+- Orchis cercopitheca Poir., 1798 (cd_nom 110818)
+- Orchis columnae F.W. Schmidt, 1791 (cd_nom 110825)
+- Orchis simia auct. non Lam., 1779, sensu Vill., 1787 (cd_nom 110988)
+- Orchis taurica Lindl., 1830 (cd_nom 111002)
+- Orchis tephrosanthos Vill., 1779 (cd_nom 111004)
+- Orchis tridentata Scop., 1771 (cd_nom 111010)
+- Orchis tridentata subsp. tridentata Scop., 1771 (cd_nom 138427)
+- Orchis tridentata var. burnatii Rouy, 1912 (cd_nom 149064)
+- Orchis variegata All., 1785 (cd_nom 111013)

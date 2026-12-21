@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus ceretanus Sennen, 1927 (cd_nom 88093)
+- Carduus ceretanus Sennen, 1930 (cd_nom 88094)
+- Carduus vivariensis Jord., 1846 (cd_nom 88220)
+- Carduus vivariensis subsp. vivariensis Jord., 1846 (cd_nom 132623)

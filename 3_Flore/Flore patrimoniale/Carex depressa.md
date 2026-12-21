@@ -40,3 +40,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex basilaris Jord., 1846 (cd_nom 88374)
+- Carex depressa subsp. basilaris (Jord.) Kerguélen, 1987 (cd_nom 132676)
+- Carex depressa subsp. depressa Link, 1800 (cd_nom 132677)
+- Carex depressa var. basilaris (Jord.) P.Fourn., 1935 (cd_nom 145132)
+- Carex depressa var. neyrautii Rouy ex Neyraut, 1904 (cd_nom 145133)
+- Carex dimorpha Brot., 1804 (cd_nom 88471)
+- Carex halleriana subsp. depressa (Link) Nyman, 1882 (cd_nom 132734)
+- Carex laxiflora Merino, 1897 (cd_nom 88617)
+- Carex merinoi Gand., 1898 (cd_nom 88670)

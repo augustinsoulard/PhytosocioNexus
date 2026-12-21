@@ -20,3 +20,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Trifolium angustifolium subsp. gibellianum Pignatti, 1973 (cd_nom 141833)
+- Trifolium angustifolium var. intermedium (Guss.) Gibelli & Belli, 1889 (cd_nom 141834)
+- Trifolium intermedium Guss., 1821 (cd_nom 127343)

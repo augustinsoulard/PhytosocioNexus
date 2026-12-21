@@ -40,3 +40,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Acrostichum nemorale Lam., 1779 (cd_nom 80127)
+- Acrostichum spicant (L.) Willd., 1787 (cd_nom 80130)
+- Asplenium spicant (L.) Bernh., 1799 (cd_nom 958796)
+- Asplenium spicant (L.) Ehrh., 1788 (cd_nom 1043314)
+- Blechnum boreale Sw., 1801 (cd_nom 86095)
+- Blechnum spicant (L.) Roth, 1794 (cd_nom 86101)
+- Blechnum spicant (L.) Sm., 1793 (cd_nom 1043312)
+- Lomaria borealis Link, 1833 (cd_nom 106529)
+- Lomaria spicant (L.) Desv., 1811 (cd_nom 106530)
+- Lomaria sylvestris Bubani, 1902 (cd_nom 106531)
+- Lonchitis-aspera spicant (L.) Farw., 1931 (cd_nom 106544)
+- Onoclea spicant (L.) Borkh., 1798 (cd_nom 110148)
+- Onoclea spicant (L.) Hoffm., 1796 (cd_nom 1043300)
+- Osmunda borealis Salisb., 1796 (cd_nom 111806)
+- Osmunda spicant L., 1753 (cd_nom 111818)
+- Spicanta borealis C. Presl, 1851 (cd_nom 124608)

@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium bifidum subsp. eurysphaericum Zahn, 1921 (cd_nom 135445)
+- Hieracium caesioides subsp. lobophorum Zahn, 1916 (cd_nom 135497)
+- Hieracium caesioides subsp. prasinops Touton & Zahn (cd_nom 135501)
+- Hieracium caesioides subsp. subbifidum Zahn, 1916 (cd_nom 135504)
+- Hieracium incisum subsp. subpulchelliforme Zahn, 1921 (cd_nom 135770)
+- Hieracium prasinops subsp. prasinops Touton & Zahn, 1907 (cd_nom 162586)
+- Hieracium prasinops subsp. supraglaucum E.P.Bicknell & Zahn, 1907 (cd_nom 136234)

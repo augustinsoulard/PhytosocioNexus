@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Typha juncifolia Čelak., 1866 (cd_nom 128076)
+- Typha latifolia subsp. laxmanii (Lepech.) R.C.V.Douin, 1931 (cd_nom 142011)
+- Typha martinii Aitch. (cd_nom 128081)
+- Typha minima subsp. laxmanii (Lepech.) Nyman, 1882 (cd_nom 142014)
+- Typha minuta Rohrb., 1869 (cd_nom 128087)
+- Typha stenophylla Fisch. & C.A.Mey., 1845 (cd_nom 128093)

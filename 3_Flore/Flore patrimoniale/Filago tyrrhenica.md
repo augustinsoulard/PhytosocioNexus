@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Evax pygmaea subsp. rotundata (Moris) Bonnier & Layens, 1894 (cd_nom 134473)
+- Evax rotundata Moris, 1841 (cd_nom 97893)

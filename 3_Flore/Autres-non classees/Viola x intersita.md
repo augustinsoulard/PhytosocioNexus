@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Viola x baltica W.Becker, 1910 (cd_nom 129748)
+- Viola x chevalieri H. Lév., 1898 (cd_nom 1012390)
+- Viola x recensita E.G.Camus, 1898 (cd_nom 129842)
+- Viola x weinhartii W.Becker, 1899 (cd_nom 129872)

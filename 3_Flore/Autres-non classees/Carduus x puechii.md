@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carduus x nutantiformis Shuttlew. ex Rouy, 1905 (cd_nom 88277)
+- Carduus x nutantiformis subsp. puechii (H.J.Coste) Arènes, 1949 (cd_nom 132630)

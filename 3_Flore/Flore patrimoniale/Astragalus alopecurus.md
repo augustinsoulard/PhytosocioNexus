@@ -41,3 +41,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus alopecuroides auct. non L., 1753 (cd_nom 84789)
+- Astragalus centralpinus Braun-Blanq., 1968 (cd_nom 84813)
+- Astragalus dasysemius (D.F.Chamb. & V.A.Matthews) Ponert, 1973 (cd_nom 350697)
+- Astragalus maximus Willd., 1802 (cd_nom 84866)
+- Astragalus maximus var. dasysemius D.F.Chamb. & V.A.Matthews, 1969 (cd_nom 350696)
+- Tragacantha alopecurus (Pall.) Kuntze, 1891 (cd_nom 126964)

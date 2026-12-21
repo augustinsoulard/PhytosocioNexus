@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pinus laricio subsp. nigra (J.F.Arnold) K.Richt., 1890 (cd_nom 138832)
+- Pinus nigricans subsp. nigra (J.F.Arnold) Cif. & Giacom., 1950 (cd_nom 138845)

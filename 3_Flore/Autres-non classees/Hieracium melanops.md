@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium adusticeps Zahn, 1916 (cd_nom 101597)
+- Hieracium adusticeps subsp. subadusticeps Zahn, 1921 (cd_nom 135350)

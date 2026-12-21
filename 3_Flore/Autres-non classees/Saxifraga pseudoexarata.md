@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Saxifraga exarata subsp. pseudoexarata (Braun-Blanq.) D.A.Webb, 1987 (cd_nom 140630)
+- Saxifraga moschata subsp. pseudoexarata Braun-Blanq., 1922 (cd_nom 140657)

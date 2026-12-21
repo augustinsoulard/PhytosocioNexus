@@ -41,3 +41,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cephalaria allionii A.Kern. ex Strobl, 1882 (cd_nom 89935)
+- Cephalaria sillingeri Domin, 1930 (cd_nom 1017717)
+- Lepicephalus transylvanicus (L.) Lag., 1816 (cd_nom 614961)
+- Scabiosa transylvanica L., 1753 (cd_nom 121413)
+- Succisa pentaphylla Moench, 1794 (cd_nom 125292)
+- Xetola transylvanica (L.) Raf., 1838 (cd_nom 130538)
+- Xetola trenta Raf., 1838 (cd_nom 130539)

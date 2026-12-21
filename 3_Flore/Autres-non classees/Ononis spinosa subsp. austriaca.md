@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Ononis austriaca Beck, 1891 (cd_nom 110166)
+- Ononis foetens All., 1773 (cd_nom 110188)
+- Ononis repens subsp. austriaca (Beck) Asch. & Graebn., 1907 (cd_nom 138199)
+- Ononis repens subsp. austriaca Greuter & Burdet, 1987 (cd_nom 138200)
+- Ononis spinosa subsp. foetens (All.) Širj., 1932 (cd_nom 138209)

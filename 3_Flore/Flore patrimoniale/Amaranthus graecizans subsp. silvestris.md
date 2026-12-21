@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus angustifolius subsp. silvestris (Vill.) Wacht., 1934 (cd_nom 131283)
+- Amaranthus angustifolius var. silvestris (Vill.) Thell., 1923 (cd_nom 618730)
+- Amaranthus blitum auct. non L., 1753 (cd_nom 81964)
+- Amaranthus graecizans var. silvestris (Vill.) Asch. & Schweinf., 1867 (cd_nom 618732)
+- Amaranthus minor (Moq.) Sennen, 1936 (cd_nom 82004)
+- Amaranthus silvestris Vill., 1807 (cd_nom 82020)
+- Amaranthus silvestris f. parvifolius Gonzalo ex Sennen, 1936 (cd_nom 82012)
+- Amaranthus sylvestris Desf., 1804 (cd_nom 1039162)
+- Euxolus deflexus var. minor Moq., 1849 (cd_nom 618731)
+- Pyxidium sylvestre Friche-Joset & Montandon, 1856 (cd_nom 116631)

@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Anchusa angustifolia L., 1753 (cd_nom 82367)
+- Anchusa arvalis Rchb., 1825 (cd_nom 82368)
+- Anchusa microcalyx Vis., 1829 (cd_nom 82387)
+- Anchusa officinalis f. angustifolia V.Rastetter, 1966 (cd_nom 987579)
+- Anchusa officinalis subsp. angustifolia (L.) Bjelčić, 1960 (cd_nom 131346)
+- Anchusa officinalis subsp. officinalis L., 1753 (cd_nom 612390)
+- Anchusa officinalis var. arvalis (Rchb.) Rouy, 1908 (cd_nom 143491)
+- Anchusa officinalis var. officinalis L., 1753 (cd_nom 996801)
+- Anchusa osmanica Velen., 1885 (cd_nom 82393)
+- Buglossum angustifolium (L.) Moench, 1794 (cd_nom 86897)
+- Buglossum officinale (L.) Lam., 1779 (cd_nom 86900)

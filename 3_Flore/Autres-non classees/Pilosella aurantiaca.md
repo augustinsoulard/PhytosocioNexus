@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium aurantiacum L., 1753 (cd_nom 101667)
+- Hieracium aurantiacum subsp. aureopurpureum Nägeli & Peter, 1885 (cd_nom 135405)
+- Hieracium aurantiacum subsp. claropurpureum Nägeli & Peter, 1885 (cd_nom 135407)
+- Hieracium aurantiacum subsp. flammans Nägeli & Peter, 1885 (cd_nom 135408)
+- Hieracium aurantiacum subsp. hinterhuberi (Sch.Bip.) Zahn, 1923 (cd_nom 135409)
+- Hieracium aurantiacum subsp. pseudaurantiacum Nägeli & Peter, 1885 (cd_nom 135410)
+- Hieracium aurantiacum subsp. pyrrhophorum Nägeli & Peter, 1885 (cd_nom 135411)
+- Hieracium hinterhuberi Sch.Bip., 1851 (cd_nom 102050)
+- Hieracium speciosum Salisb., 1796 (cd_nom 102560)

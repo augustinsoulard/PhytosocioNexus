@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Potentilla terglouensis Hacq., 1782 (cd_nom 115675)

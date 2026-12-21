@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Androsace imbricata auct. non Lam., 1779 (cd_nom 82507)
+- Androsace tomentosa Clairv., 1811 (cd_nom 82539)
+- Androsace tomentosa var. minor Gaud., 1828 (cd_nom 994476)
+- Androsace vandellii auct. non Chiov., 1919 (cd_nom 82542)
+- Aretia argentea C.F.Gaertn., 1805 (cd_nom 83686)
+- Aretia tomentosa (Clairv.) Hegetschw., 1822 (cd_nom 994472)
+- Aretia tomentosa Schleich., 1802 (cd_nom 994481)
+- Aretia tomentosa Schleich. ex Murith, 1810 (cd_nom 994484)

@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alopecias alopecuroides (L.) Steven, 1832 (cd_nom 81607)

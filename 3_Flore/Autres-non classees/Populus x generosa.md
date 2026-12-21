@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Populus x wettsteinii Hämet-Ahti, 1989 (cd_nom 115181)

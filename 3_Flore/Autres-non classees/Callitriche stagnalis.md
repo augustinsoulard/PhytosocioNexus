@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Callitriche aquatica subsp. stagnalis (Scop.) Bonnier & Layens, 1894 (cd_nom 132431)
+- Callitriche palustris subsp. stagnalis (Scop.) Schinz & Thell., 1905 (cd_nom 132439)
+- Stellina stagnalis (Scop.) Bubani, 1897 (cd_nom 125085)

@@ -50,3 +50,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bignonia radicans L., 1753 (cd_nom 456001)
+- Campsis radicans (L.) Seem., 1867 (cd_nom 87773)
+- Tecoma radicans (L.) Juss., 1789 (cd_nom 125821)

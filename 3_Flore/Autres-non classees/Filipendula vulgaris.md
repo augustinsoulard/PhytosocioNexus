@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Filipendula hexapetala Gilib., 1782 (cd_nom 98714)
+- Filipendula hexapetala Gilib. ex Maxim., 1879 (cd_nom 98715)
+- Filipendula pubescens (DC.) Fourr., 1868 (cd_nom 98716)
+- Spiraea filipendula L., 1753 (cd_nom 124636)
+- Spiraea gigantea Gand., 1883 (cd_nom 124640)
+- Spiraea noeana Gand., 1883 (cd_nom 124656)
+- Spiraea pubescens DC., 1815 (cd_nom 124663)
+- Spiraea tuberosa Salisb., 1796 (cd_nom 124673)
+- Spiraea vulgaris Gray, 1821 (cd_nom 124679)
+- Ulmaria filipendula (L.) Hill, 1768 (cd_nom 128143)
+- Ulmaria filipendula A.Braun ex Asch., 1860 (cd_nom 128144)

@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Aristolochia durior auct. non Hill, 1770 (cd_nom 83779)
+- Aristolochia sipho L'Hér., 1785 (cd_nom 83795)

@@ -15,3 +15,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : régionale
+
+## Synonymes
+- Astragalus pelecinus subsp. pelecinus (L.) Barneby, 1964 (cd_nom 718312)

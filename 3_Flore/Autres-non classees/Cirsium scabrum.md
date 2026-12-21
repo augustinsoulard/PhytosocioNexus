@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus giganteum Desf., 1799 (cd_nom 619120)
+- Carduus scaber Poir., 1789 (cd_nom 619121)
+- Cirsium giganteum (Desf.) Spreng., 1826 (cd_nom 91336)
+- Cnicus giganteus (Desf.) Willd., 1803 (cd_nom 91966)

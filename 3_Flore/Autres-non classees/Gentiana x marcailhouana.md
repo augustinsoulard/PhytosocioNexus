@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Gentiana x planchonii Dörfl. & Ronniger, 1898 (cd_nom 99973)

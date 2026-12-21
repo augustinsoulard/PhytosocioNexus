@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Pinus verticillata (Thunb.) Siebold, 1830 (cd_nom 1037984)
+- Podocarpus verticillata (Thunb.) Jacques, 1837 (cd_nom 1037980)
+- Taxus verticillata Thunb., 1784 (cd_nom 621360)

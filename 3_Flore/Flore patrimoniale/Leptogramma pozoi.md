@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Cyclosorus pozoi (Lag.) C.M.Kuo, 2002 (cd_nom 611647)
+- Hemionitis pozoi Lag., 1816 (cd_nom 101246)
+- Pleurosorus pozoi (Lag.) Diels, 1899 (cd_nom 114061)
+- Pleurosorus pozoi (Lag.) Trevis., 1874 (cd_nom 1046656)
+- Polypodium eliasii Sennen & Pau, 1909 (cd_nom 114957)
+- Stegnogramma pozoi (Lag.) K.Iwats., 1963 (cd_nom 124956)
+- Thelypteris pozoi (Lag.) C.V.Morton, 1959 (cd_nom 126278)

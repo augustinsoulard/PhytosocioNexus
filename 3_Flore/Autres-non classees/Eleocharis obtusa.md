@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : J
+
+## Synonymes
+- Scirpus obtusus Willd., 1809 (cd_nom 1079521)

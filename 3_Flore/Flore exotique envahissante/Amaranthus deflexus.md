@@ -51,3 +51,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Albersia deflexa (L.) Fourr., 1869 (cd_nom 81007)
+- Albersia prostrata (Bellardi ex Balb.) Kunth, 1838 (cd_nom 81009)
+- Amarantellus argentinus Speg., 1901 (cd_nom 81953)
+- Amaranthus prostratus Bellardi ex Balb., 1803 (cd_nom 82016)
+- Euxolus deflexus (L.) Raf., 1837 (cd_nom 97868)
+- Galliaria prostrata (Bellardi ex Balb.) Bubani, 1897 (cd_nom 99629)
+- Glomeraria deflexa (L.) Cav., 1802 (cd_nom 100362)

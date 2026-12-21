@@ -22,3 +22,7 @@ sources:
 * **Indigénat (TAXREF v18)** : I
 * **Statut ZNIEFF PACA** : D
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Cotoneaster tomentosus proles intermedius (Lecoq & Lamotte) Rouy & E.G.Camus, 1901 (cd_nom 153023)
+- Cotoneaster tomentosus var. intermedius Lecoq & Lamotte, 1847 (cd_nom 145724)

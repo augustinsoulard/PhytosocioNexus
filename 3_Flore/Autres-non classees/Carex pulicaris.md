@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex psyllophora Ehrh. ex L.f., 1782 (cd_nom 88797)
+- Caricinella pulicaris (L.) St.-Lag., 1889 (cd_nom 89142)
+- Psyllophora pulicaris (L.) Schur, 1866 (cd_nom 116250)
+- Psyllophora puliciformis Friche-Joset & Montandon, 1856 (cd_nom 116251)
+- Psyllophora vulgaris Heuff., 1844 (cd_nom 116253)
+- Vignea pulicaris (L.) Rchb., 1830 (cd_nom 129401)

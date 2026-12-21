@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Beta decumbens Moench, 1794 (cd_nom 85808)
+- Beta marina Crantz, 1766 (cd_nom 85812)
+- Beta maritima L., 1762 (cd_nom 85813)
+- Beta perennis (L.) Halácsy, 1904 (cd_nom 85814)
+- Beta perennis (L.) Freyn, 1877 (cd_nom 1022167)
+- Beta vulgaris subsp. perennis (L.) Aellen, 1960 (cd_nom 132120)
+- Beta vulgaris var. perennis L., 1753 (cd_nom 144275)

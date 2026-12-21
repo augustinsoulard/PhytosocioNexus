@@ -38,3 +38,24 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Gymnadenia comigera Rchb., 1830 (cd_nom 100606)
+- Gymnadenia conopsea proles alpina (Rchb.f.) Rouy, 1912 (cd_nom 153266)
+- Gymnadenia conopsea proles pseudoconopsea (Gren.) Rouy, 1912 (cd_nom 153268)
+- Gymnadenia conopsea subsp. comigera (Rchb.) K.Richt., 1890 (cd_nom 135131)
+- Gymnadenia conopsea subsp. conopsea (L.) R.Br., 1813 (cd_nom 135132)
+- Gymnadenia conopsea var. alpina Rchb.f., 1851 (cd_nom 619558)
+- Gymnadenia conopsea var. conopsea (L.) R.Br., 1813 (cd_nom 619559)
+- Gymnadenia ornithis (Jacq.) Rich., 1818 (cd_nom 100615)
+- Gymnadenia sibirica Turcz. ex Lindl., 1840 (cd_nom 100617)
+- Gymnadenia transsilvanica Schur, 1866 (cd_nom 100619)
+- Habenaria gymnadenia Druce, 1897 (cd_nom 972448)
+- Orchis conopsea L., 1753 (cd_nom 110831)
+- Orchis ornithis Jacq., 1774 (cd_nom 110943)
+- Orchis suaveolens Salisb., 1796 (cd_nom 110998)
+- Orchis x dominiana E.G.Camus, Bergon & A.Camus, 1908 (cd_nom 111070)
+- Satyrium conopseum (L.) Wahlenb., 1824 (cd_nom 120935)
+- x Dactylodenia comigera (Rchb.) Aver., 1986 (cd_nom 130230)
+- x Dactylogymnadenia comigera (Rchb.) Rauschert, 1969 (cd_nom 130257)
+- x Orchigymnadenia comigera (Rchb.) Asch. & Graebn., 1907 (cd_nom 130395)

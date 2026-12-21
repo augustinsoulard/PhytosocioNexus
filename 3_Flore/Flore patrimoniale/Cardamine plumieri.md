@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Cardamine bocconei Viv., 1825 (cd_nom 87903)
+- Cardamine hederacea DC., 1821 (cd_nom 87924)
+- Cardamine plumieri proles hederacea (DC.) Rouy & Foucaud, 1893 (cd_nom 152893)
+- Cardamine thalictroides All., 1785 (cd_nom 87979)

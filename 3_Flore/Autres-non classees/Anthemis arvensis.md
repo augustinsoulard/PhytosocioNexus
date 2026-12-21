@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Anthemis agrestis Wallr., 1822 (cd_nom 82812)
+- Anthemis arvensis proles agrestis (Wallr.) Rouy, 1903 (cd_nom 152731)
+- Anthemis arvensis var. humilis Rouy, 1903 (cd_nom 143560)
+- Anthemis chevalieri Sennen (cd_nom 82826)
+- Anthemis granatensis Boiss., 1838 (cd_nom 82847)
+- Anthemis haynaldii Janka, 1856 (cd_nom 82850)
+- Anthemis inodora Gilib., 1782 (cd_nom 1014798)
+- Anthemis sallei Sennen & Elías, 1929 (cd_nom 82878)
+- Chamaemelum agreste (Wallr.) Godr., 1843 (cd_nom 90446)
+- Chamaemelum arvense (L.) All., 1785 (cd_nom 90449)
+- Matricaria arvensis (L.) Baill., 1882 (cd_nom 107434)

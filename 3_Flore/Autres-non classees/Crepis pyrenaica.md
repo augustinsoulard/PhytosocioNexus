@@ -39,3 +39,22 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Catonia blattarioides (L.) Cass., 1817 (cd_nom 89367)
+- Catonia sagittata Moench, 1794 (cd_nom 89369)
+- Crepis austriaca Jacq., 1762 (cd_nom 93005)
+- Crepis austriaca var. grandidentata Rouy, 1905 (cd_nom 145755)
+- Crepis blattariifolia St.-Lag., 1889 (cd_nom 93016)
+- Crepis blattarioides (L.) Vill., 1786 (cd_nom 93017)
+- Crepis foliosa Dulac, 1867 (cd_nom 93046)
+- Hapalostephium austriacum Sweet, 1827 (cd_nom 100741)
+- Hapalostephium pyrenaicum (L.) D.Don, 1829 (cd_nom 100744)
+- Hieracioides pyrenaicum (L.) Kuntze, 1891 (cd_nom 101572)
+- Hieracium blattarioides L., 1753 (cd_nom 101718)
+- Hieracium laxum Clairv., 1811 (cd_nom 102140)
+- Hieracium pyrenaicum L., 1753 (cd_nom 102440)
+- Lepicaune blattarioides (L.) Fourr., 1869 (cd_nom 993888)
+- Lepicaune multicaulis Lapeyr., 1813 (cd_nom 105580)
+- Lepicaune turbinata Lapeyr., 1813 (cd_nom 105583)
+- Soyeria blattarioides (L.) Monnier, 1829 (cd_nom 124397)

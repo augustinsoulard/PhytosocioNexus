@@ -35,3 +35,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Brassica blancoana Boiss., 1854 (cd_nom 161299)
+- Brassica rouyana Janka, 1882 (cd_nom 161297)
+- Diplotaxis brassicoides sensu H.J.Coste, 1900 (cd_nom 95105)
+- Diplotaxis brassicoides Rouy, 1877 (cd_nom 161191)
+- Diplotaxis brassicoides var. brevifolia Rouy, 1882 (cd_nom 146192)
+- Diplotaxis brassicoides var. intermedia Rouy, 1882 (cd_nom 146193)
+- Diplotaxis galissieri Giraudias, 1892 (cd_nom 95112)
+- Diplotaxis leucanthemifolia Jord., 1864 (cd_nom 95118)
+- Diplotaxis nudicaulis sensu P.Fourn., 1936 (cd_nom 95123)
+- Diplotaxis rouyanum Bonnier & Layens (cd_nom 161280)
+- Erucastrum repandum subsp. rouyanum (Janka) Bonnier, 1912 (cd_nom 161298)
+- Erucastrum rouyanum (Janka) A.W.Hill, 1938 (cd_nom 161296)

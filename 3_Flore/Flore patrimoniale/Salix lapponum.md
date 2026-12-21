@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Diplima stuartiana (Sm.) Raf., 1838 (cd_nom 95086)
+- Salix cistifolia Tausch ex Opiz, 1823 (cd_nom 119992)
+- Salix comosa Wahlenb. (cd_nom 119998)
+- Salix glaucophylla Besser, 1821 (cd_nom 120047)
+- Salix helvetica subsp. marrubiifolia (Tausch ex Andersson) Flod., 1943 (cd_nom 140457)
+- Salix lactea Bray, 1818 (cd_nom 120084)
+- Salix lapponica St.-Lag., 1880 (cd_nom 120090)
+- Salix lapponum subsp. lapponum L., 1753 (cd_nom 160989)
+- Salix leucophylla Willd., 1811 (cd_nom 120100)
+- Salix marrubiifolia Tausch ex Andersson, 1868 (cd_nom 620574)
+- Salix stuartiana Sm., 1814 (cd_nom 120229)
+- Salix sudetica Host, 1828 (cd_nom 120235)

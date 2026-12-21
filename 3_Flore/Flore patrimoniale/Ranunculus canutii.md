@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ranunculus chaerophyllos subsp. canutii (Coss. ex Ardoino) Bonnier & Layens, 1894 (cd_nom 155026)
+- Ranunculus garganicus auct. non Ten., 1830 (cd_nom 952391)
+- Ranunculus garganicus proles canutii (Coss. ex Ardoino) Rouy & Foucaud, 1893 (cd_nom 153821)

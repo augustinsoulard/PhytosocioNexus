@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Roccardia purpurea Raf., 1838 (cd_nom 117868)
+- Serratula conica Lam., 1779 (cd_nom 122944)
+- Serratula dubia (L.) Brot., 1804 (cd_nom 122949)
+- Staehelina rosmarinifolia Cass., 1827 (cd_nom 124843)

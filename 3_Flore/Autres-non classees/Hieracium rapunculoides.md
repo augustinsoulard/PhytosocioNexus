@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium rapunculoides subsp. rapunculoides Arv.-Touv., 1876 (cd_nom 162592)
+- Hieracium rapunculoides subsp. subcontractum Zahn, 1921 (cd_nom 136316)
+- Hieracium rapunculoides subsp. tridentatiflorum Zahn, 1921 (cd_nom 136317)

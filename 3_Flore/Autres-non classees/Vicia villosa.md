@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cracca villosa (Roth) Godr. & Gren., 1848 (cd_nom 92772)
+- Ervum villosum (Roth) Trautv., 1875 (cd_nom 97131)
+- Vicia godronii (Rouy) A.W.Hill, 1926 (cd_nom 129182)
+- Vicia plumosa (Martrin-Donos) Martrin-Donos, 1864 (cd_nom 129278)
+- Vicia polyphylla Waldst. & Kit., 1812 (cd_nom 129281)
+- Vicia reuteriana Boiss. & Buhse, 1860 (cd_nom 129293)
+- Vicia unguiculata subsp. villosa (Roth) Bonnier & Layens, 1894 (cd_nom 142247)
+- Vicia varia subsp. villosa (Roth) H.J.Coste, 1906 (cd_nom 142249)
+- Vicia villosa proles godronii Rouy, 1899 (cd_nom 154204)
+- Vicia villosa subsp. villosa Roth, 1793 (cd_nom 142258)

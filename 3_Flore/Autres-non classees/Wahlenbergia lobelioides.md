@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula lobelioides L.f., 1782 (cd_nom 621054)

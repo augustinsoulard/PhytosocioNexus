@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chrysanthemum adustum (W.D.J.Koch) Fritsch, 1897 (cd_nom 91016)
+- Chrysanthemum leucanthemum subsp. adustum (W.D.J.Koch) Guin., 1982 (cd_nom 133267)
+- Chrysanthemum leucanthemum subsp. cuneifolium (Le Grand ex H.J.Coste) P.Fourn., 1939 (cd_nom 133271)
+- Chrysanthemum leucanthemum subsp. montanum sensu P.Fourn., 1939 (cd_nom 133274)
+- Chrysanthemum leucanthemum subsp. saxicola (W.D.J.Koch) Hayek (cd_nom 133277)
+- Chrysanthemum montanum All. (cd_nom 619841)
+- Chrysanthemum montanum var. adustum W.D.J.Koch, 1838 (cd_nom 154329)
+- Leucanthemum atratum auct. non (Jacq.) DC., 1838 (cd_nom 946315)
+- Leucanthemum cuneifolium Le Grand ex H.J.Coste, 1903 (cd_nom 105785)
+- Leucanthemum maximum sensu Gren. & Godr., 1850 (cd_nom 619846)
+- Leucanthemum montanum Gren. & Godr., 1850 (cd_nom 619845)
+- Leucanthemum vulgare subsp. montanum Briq. & Cavill., 1916 (cd_nom 811172)

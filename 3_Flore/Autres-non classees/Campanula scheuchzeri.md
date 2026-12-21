@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Campanula rotundifolia subsp. scheuchzeri (Vill.) Čelak., 1871 (cd_nom 132517)
+- Campanula rotundifolia subsp. scheuchzeri (Vill.) Lapeyr., 1813 (cd_nom 960732)

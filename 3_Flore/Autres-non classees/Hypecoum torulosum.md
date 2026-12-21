@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Hypecoum littorale Clementi, 1855 (cd_nom 103230)

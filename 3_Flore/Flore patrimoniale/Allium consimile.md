@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium carinatum auct. non L., 1753 p.p. (cd_nom 924350)
+- Allium carinatum var. consimile Gren., 1855 (cd_nom 143243)

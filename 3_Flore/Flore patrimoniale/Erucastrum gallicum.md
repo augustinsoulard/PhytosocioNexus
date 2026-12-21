@@ -38,3 +38,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Brassica bracteata (Godr.) Gillet & Magne, 1879 (cd_nom 86344)
+- Brassica ochroleuca (Gaudin) Soy.-Will., 1834 (cd_nom 86403)
+- Brassica pollichii (K.F.Schimp. & Spenn.) Shuttlew., 1838 (cd_nom 86413)
+- Crucifera pollichii (K.F.Schimp. & Spenn.) E.H.L.Krause, 1902 (cd_nom 93396)
+- Diplotaxis bracteata Godr., 1847 (cd_nom 95103)
+- Diplotaxis bracteata var. luteiflora Rouy & Foucaud, 1895 (cd_nom 146191)
+- Diplotaxis erucastrum proles stenocarpa Rouy & Foucaud, 1895 (cd_nom 153077)
+- Erucastrum bracteatum St.-Lag., 1889 (cd_nom 97057)
+- Erucastrum inodorum Rchb., 1832 (cd_nom 97068)
+- Erucastrum ochroleucum Calest., 1908 (cd_nom 97074)
+- Erucastrum pollichii K.F.Schimp. & Spenn., 1829 (cd_nom 97075)
+- Erucastrum vulgare Endl., 1830 (cd_nom 97082)
+- Hirschfeldia gallica (Willd.) Fritsch, 1922 (cd_nom 102874)
+- Hirschfeldia pollichii (K.F.Schimp. & Spenn.) Fritsch ex Janch., 1907 (cd_nom 102880)
+- Sinapis erucastrum Pollich (cd_nom 123727)
+- Sisymbrium gallicum Willd., 1809 (cd_nom 123829)

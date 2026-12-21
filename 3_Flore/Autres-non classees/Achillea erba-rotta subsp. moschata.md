@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Achillea genipi Murray, 1785 (cd_nom 79891)
+- Achillea livea Scop., 1788 (cd_nom 79904)
+- Achillea moschata Wulfen, 1878 (cd_nom 79910)
+- Achillea moschata subsp. olympica Heimerl, 1884 (cd_nom 130743)
+- Ptarmica moschata (Wulfen) DC., 1838 (cd_nom 116259)

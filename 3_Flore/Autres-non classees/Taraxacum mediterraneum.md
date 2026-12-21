@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Taraxacum dargilanicum Sonck, 1985 (cd_nom 125563)
+- Taraxacum mediterraneiforme Soest, 1961 (cd_nom 125661)
+- Taraxacum sublime Sonck, 1983 (cd_nom 125766)

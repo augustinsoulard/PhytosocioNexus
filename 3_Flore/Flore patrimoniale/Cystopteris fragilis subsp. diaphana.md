@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium viridulum Desv., 1811 (cd_nom 84446)
+- Asplenium diaphanum (Bory) Lojac., 1909 (cd_nom 84479)
+- Cystopteris atrovirens C.Presl, 1851 (cd_nom 94057)
+- Cystopteris canariensis C.Presl, 1836 (cd_nom 94060)
+- Cystopteris diaphana (Bory) Blasdell, 1963 (cd_nom 94062)
+- Cystopteris fragilis auct. non (L.) Bernh., 1805 (cd_nom 785069)
+- Cystopteris fragilis proles viridula (Desv.) Rouy, 1913 (cd_nom 153042)
+- Cystopteris fragilis subsp. canariensis (C.Presl) Christ ex Jahand. & Maire, 1931 (cd_nom 133617)
+- Cystopteris fragilis subsp. canariensis (C.Presl) Christ, 1900 (cd_nom 1038639)
+- Cystopteris viridula (Desv.) Desv., 1827 (cd_nom 94073)
+- Polypodium diaphanum Bory, 1804 (cd_nom 114953)

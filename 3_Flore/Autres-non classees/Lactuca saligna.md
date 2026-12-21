@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chondrilla crepoides Lapeyr., 1813 (cd_nom 90946)
+- Lactuca caucasica K.Koch, 1844 (cd_nom 104743)
+- Lactuca salicifolia Salisb., 1796 (cd_nom 104769)
+- Lactuca saligna var. runcinata Gren., 1850 (cd_nom 148026)
+- Lactuca saligna var. ruppiana Wallr., 1822 (cd_nom 984009)
+- Lactuca spiciformis Dulac, 1867 (cd_nom 104777)
+- Lactuca tommasiniana Sch.Bip., 1842 (cd_nom 104783)
+- Lactuca wallrothii Spreng., 1813 (cd_nom 104788)

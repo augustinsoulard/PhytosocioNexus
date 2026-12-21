@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Danubiunculus acaulis Sailer, 1845 (cd_nom 94409)
+- Limosella annua Lindern, 1847 (cd_nom 106127)
+- Limosella aquatica f. fluitans V.Rastetter, 1966 (cd_nom 987685)
+- Limosella aquatica var. diandra Rouy, 1909 (cd_nom 148209)
+- Limosella diandra Krock., 1790 (cd_nom 106130)
+- Limosella tenuifolia Hoffm., 1800 (cd_nom 106132)
+- Plantaginella aquatica (L.) Moench, 1794 (cd_nom 113796)

@@ -21,3 +21,11 @@ sources:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Lathyrus ensifolius Badarò, 1824 (cd_nom 105185)
+- Lathyrus latifolius subsp. ensifolius (Badarò) Nyman, 1878 (cd_nom 137123)
+- Lathyrus latifolius var. angustifolius W.D.J.Koch, 1846 (cd_nom 148083)
+- Lathyrus latifolius var. ensifolius (Badarò) Rouy, 1899 (cd_nom 148084)
+- Lathyrus membranaceus C.Presl, 1822 (cd_nom 105223)
+- Lathyrus sylvestris subsp. ensifolius (Badarò) Nyman, 1878 (cd_nom 137151)

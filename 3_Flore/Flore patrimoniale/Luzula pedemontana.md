@@ -37,3 +37,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Juncoides pedemontana (Boiss. & Reut.) Kuntze, 1891 (cd_nom 104095)
+- Luzula nivea subsp. pedemontana (Boiss. & Reut.) Bonnier & Layens, 1894 (cd_nom 137513)

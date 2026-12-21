@@ -38,3 +38,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cineraria capitata Wahlenb., 1814 (cd_nom 91231)
+- Senecio aurantiacus auct. non (Hoppe ex Willd.) Less., 1834 (cd_nom 122552)
+- Senecio aurantiacus (Hoppe ex Willd.) DC., 1837 (cd_nom 521647)
+- Senecio aurantiacus var. flavus Cariot, 1884 (cd_nom 154551)
+- Senecio campestris proles aurantiacus sensu Rouy, 1903 (cd_nom 153981)
+- Senecio capitatus (Wahlenb.) Steud., 1841 (cd_nom 122570)
+- Senecio fuscatus (Jord. & Fourr.) Hayek, 1917 (cd_nom 122610)
+- Senecio integrifolius subsp. capitatus (Wahlenb.) Cufod., 1933 (cd_nom 140960)
+- Senecio lanuginosus Jord. (cd_nom 122647)
+- Senecio spathulifolius var. aurantiacus sensu Cariot & St.-Lag., 1889 (cd_nom 151520)
+- Senecio spathulifolius var. flavus Cariot & St.-Lag., 1889 (cd_nom 151521)
+- Senecio spathulifolius var. flosculosus Cariot & St.-Lag., 1889 (cd_nom 151522)
+- Tephroseris capitata (Wahlenb.) Griseb. & Schenk, 1852 (cd_nom 620895)
+- Tephroseris fuscata Jord. & Fourr. (cd_nom 1011476)
+- Tephroseris lanuginosa Jord. (cd_nom 162286)

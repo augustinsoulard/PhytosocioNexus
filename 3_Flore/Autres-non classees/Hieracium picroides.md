@@ -23,3 +23,11 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Hieracium ochroleucum Schleich. ex W.D.J.Koch, 1846 (cd_nom 102278)
+- Hieracium ochroleucum sensu H.J.Coste, 1903 (cd_nom 102279)
+- Hieracium picroides sensu Gren. & Godr., 1850 (cd_nom 619670)
+- Hieracium picroides subsp. ochroleucum Zahn, 1901 (cd_nom 136106)
+- Hieracium picroides subsp. ochroleucum (W.D.J.Koch) Zahn, 1906 (cd_nom 968127)
+- Hieracium picroides subsp. picroides Vill., 1812 (cd_nom 162577)

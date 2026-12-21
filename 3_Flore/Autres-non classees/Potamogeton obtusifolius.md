@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Buccaferrea obtusifolia (Mert. & W.D.J.Koch) Bubani, 1902 (cd_nom 86847)
+- Potamogeton obtusifolius var. angustifolius Fieber, 1838 (cd_nom 150026)
+- Potamogeton tataricus Less., 1834 (cd_nom 115323)

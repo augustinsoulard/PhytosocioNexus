@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Andryala pontana (L.) Vill., 1779 (cd_nom 82570)
+- Crepis bocconei P.D. Sell, 1976 (cd_nom 93018)
+- Crepis montana (L.) Tausch, 1828 (cd_nom 93089)
+- Crepis pontana sensu P.Fourn., 1940 (cd_nom 93109)
+- Crepis pontana auct. non Dalla Torre, 1882 (cd_nom 621591)
+- Geracium pontanum (L.) Rchb., 1828 (cd_nom 100004)
+- Hieracioides montanum (L.) Kuntze, 1891 (cd_nom 101566)
+- Hieracioides pontanum (L.) Kuntze, 1891 (cd_nom 101568)
+- Hieracium montanum Jacq., 1774 (cd_nom 102224)
+- Hypocaeris pontana L., 1763 (cd_nom 621592)
+- Soyeria montana Bonnier & Layens, 1894 (cd_nom 124401)

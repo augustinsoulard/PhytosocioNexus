@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à [[Artemisia glutinosa]] et [[Teucrium maritimum]] Molin. & Tallon 1965. 
 
 **Description :** Végétation herbacée vivace ouverte, structurée par des chaméphytes, où [[Artemisia campestris subsp. glutinosa]] et [[Teucrium dunense]] dominent associés à un cortège d’espèces annuelles psammophiles : [[Silene conica]], [[Cerastium semidecandrum]], etc. 
 
@@ -26,3 +25,6 @@ Note Catalogue BdR (13) : Cette association montre certaines affinités avec la 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Artemisio%20glutinosae-Teucrietum%20maritimi.png)
+
+## Synonymes
+- Ass. à [[Artemisia glutinosa]] et [[Teucrium maritimum]] Molin. & Tallon 1965

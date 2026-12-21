@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Achillea cuneata Sch.Bip., 1847 (cd_nom 79879)
+- Achillea nobilis subsp. ligustica (All.) P.Fourn., 1939 (cd_nom 130744)
+- Achillea nobilis subsp. ligustica (All.) Bonnier, 1922 (cd_nom 130745)
+- Achillea sicula Raf., 1814 (cd_nom 79928)
+- Achillea silvatica Ten., 1830 (cd_nom 79929)

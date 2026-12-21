@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Scirpus atrovirens var. atrovirens Willd., 1809 (cd_nom 613602)
+- Scirpus atrovirens var. pycnocephalus Fernald, 1906 (cd_nom 773108)

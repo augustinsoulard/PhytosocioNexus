@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Achillea ptarmica var. ptarmica L., 1753 (cd_nom 162462)
+- Achillea ptarmica var. pubescens DC., 1805 (cd_nom 142544)
+- Achillea ptarmica var. vulgaris Heimerl, 1884 (cd_nom 142545)

@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Callianthemum bipinnatum auct. non Dulac, 1867, sensu Dulac, 1867 (cd_nom 87452)
+- Callianthemum coriandrifolium subsp. berardi P. Fourn., 1936 (cd_nom 132425)
+- Callianthemum coriandrifolium subsp. berardi P. Fourn., 1935 (cd_nom 1079768)
+- Callianthemum rutifolium auct. non C.A.Mey., 1830 (cd_nom 614200)
+- Callianthemum rutifolium subsp. coriandrifolium (Rchb.) Domin, 1935 (cd_nom 154749)
+- Ranunculus berardi Vill., 1789 (cd_nom 116943)
+- Ranunculus rutifolius auct. non L., 1753 (cd_nom 117218)

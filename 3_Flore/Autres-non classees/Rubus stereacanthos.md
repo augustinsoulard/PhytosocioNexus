@@ -21,3 +21,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus stereacanthos P.J.Müll., 1861 (cd_nom 789169)
+- Rubus villicaulis subsp. stereacanthos (P.J.Müll. ex Boulay) Boulay, 1900 (cd_nom 140315)

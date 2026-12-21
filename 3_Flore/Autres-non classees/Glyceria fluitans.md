@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Festuca fluitans L., 1753 (cd_nom 98235)
+- Glyceria fluitans var. festucacea Fr., 1839 (cd_nom 147469)
+- Hydrochloa fluitans (L.) Host, 1827 (cd_nom 103125)
+- Melica fluitans (L.) Raspail, 1825 (cd_nom 107860)
+- Molinia fluitans (L.) Hartm., 1820 (cd_nom 108721)
+- Panicularia brachyphylla Nash, 1897 (cd_nom 112077)
+- Panicularia fluitans (L.) Kuntze, 1891 (cd_nom 112079)
+- Panicularia occidentalis Piper, 1915 (cd_nom 112081)
+- Poa fluitans (L.) Scop., 1771 (cd_nom 114213)
+- Porrotheranthe drummondii Steud., 1854 (cd_nom 115186)

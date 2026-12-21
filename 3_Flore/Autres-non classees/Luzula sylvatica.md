@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Juncoides sylvatica (Huds.) Kuntze, 1891 (cd_nom 104098)
+- Juncus maximus Reichard, 1778 (cd_nom 104249)
+- Juncus sylvaticus Huds., 1762 (cd_nom 104346)
+- Luciola sylvatica (Huds.) Sm., 1824 (cd_nom 106740)
+- Luzula maxima (Reichard) DC., 1805 (cd_nom 106841)

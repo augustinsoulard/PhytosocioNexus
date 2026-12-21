@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Abies alba subsp. cephalonica (Loudon) K.Richt., 1890 (cd_nom 130693)
+- Abies apollinis Link, 1841 (cd_nom 79322)
+- Abies cephalonica var. apollinis (Link) Beissn., 1887 (cd_nom 1040817)

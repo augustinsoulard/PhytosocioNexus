@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Kopsia caerulea (Vill.) Dumort., 1822 (cd_nom 104702)
+- Kopsia purpurea (Jacq.) Bég., 1902 (cd_nom 104705)
+- Orobanche arenaria auct. non Borkh., 1794 (cd_nom 620131)
+- Orobanche caerulea Vill., 1787 (cd_nom 111489)
+- Orobanche pareysii Beck, 1881 (cd_nom 620130)
+- Orobanche purpurascens J.F.Gmel., 1792 (cd_nom 111640)
+- Orobanche purpurea Jacq., 1762 (cd_nom 111641)
+- Orobanche vagabunda F.W.Schultz, 1830 (cd_nom 1002719)
+- Phelipanche caerulea (Vill.) Pomel, 1874 (cd_nom 113092)
+- Phelypaea caerulea (Vill.) C.A.Mey., 1831 (cd_nom 113115)
+- Phelypaea caesia Reut., 1847 (cd_nom 620132)
+- Phelypaea pareysii (Beck) Boiss., 1888 (cd_nom 113126)
+- Phelypaea purpurea (Jacq.) Asch., 1864 (cd_nom 113128)

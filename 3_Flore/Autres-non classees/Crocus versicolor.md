@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crocus cristensis Eugène, 1869 (cd_nom 93218)
+- Crocus fragrans Haw., 1812 (cd_nom 93225)
+- Crocus meridionalis Risso, 1844 (cd_nom 93242)
+- Crocus reinwardtii Rchb., 1832 (cd_nom 93262)
+- Crocus tommasinianus auct. non Herb., 1847 (cd_nom 619182)
+- Crocus versicolor subsp. cristensis (Eugène) Nyman, 1882 (cd_nom 133545)
+- Crocus versicolor var. cristensis (Eugène) Baker, 1877 (cd_nom 145769)

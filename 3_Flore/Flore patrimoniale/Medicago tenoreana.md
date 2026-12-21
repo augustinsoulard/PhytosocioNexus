@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Medicago cancellata Ten., 1815 (cd_nom 107586)

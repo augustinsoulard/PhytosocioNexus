@@ -15,3 +15,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : régionale
+
+## Synonymes
+- Plantago brachyphylla Roem. & Schult., 1818 (cd_nom 113820)
+- Plantago pungens Lapeyr., 1813 (cd_nom 113938)

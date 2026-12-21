@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Acer commutatum C.Presl, 1822 (cd_nom 79739)
+- Acer illyricum J.Jacq., 1827 (cd_nom 79753)
+- Acer monspessulanum proles martinii (Jord.) Rouy, 1897 (cd_nom 152646)
+- Acer monspessulanum subsp. glabrescens Schwer., 1893 (cd_nom 130704)
+- Acer monspessulanum subsp. martinii (Jord.) P.Fourn., 1936 (cd_nom 130706)
+- Acer monspessulanum subsp. monspessulanum L., 1753 (cd_nom 130707)
+- Acer rectangulum Dulac, 1867 (cd_nom 79784)
+- Acer trifolium Duhamel, 1755 (cd_nom 79798)
+- Acer trilobum Moench, 1794 (cd_nom 79799)
+- Acer x martinii Jord., 1852 (cd_nom 79809)

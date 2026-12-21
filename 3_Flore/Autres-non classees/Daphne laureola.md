@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Daphne major Lam., 1779 (cd_nom 94434)
+- Daphne sempervirens Salisb., 1796 (cd_nom 94448)
+- Thymelaea laureola (L.) Scop., 1771 (cd_nom 126470)

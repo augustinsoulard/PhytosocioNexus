@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Symphytum armeniacum Buckn., 1913 (cd_nom 125339)
+- Symphytum asperrimum Donn ex Sims, 1806 (cd_nom 125340)
+- Symphytum asperum var. armeniacum (Buckn.) Kurtto, 1982 (cd_nom 1026518)

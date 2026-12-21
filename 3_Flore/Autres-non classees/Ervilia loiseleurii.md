@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Endiusa loiseleurii (M.Bieb.) Alef., 1859 (cd_nom 96073)
+- Ervum loiseleurii M.Bieb., 1819 (cd_nom 97106)
+- Ervum sardoum Spreng., 1827 (cd_nom 97118)
+- Ervum terronii Ten., 1826 (cd_nom 97127)
+- Vicia litvinovii Boriss., 1960 (cd_nom 129221)
+- Vicia loiseleurii (M.Bieb.) Litv., 1932 (cd_nom 129222)
+- Vicia meyeri Boiss., 1872 (cd_nom 129234)
+- Vicia terronei (Ten.) H.Lindb., 1906 (cd_nom 129324)
+- Vicia terronii (Ten.) Burnat (cd_nom 621019)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rumex x dejterianus Bihari, 1928 (cd_nom 119628)
+- Rumex x mornetii M.L.Lambert, 1923 (cd_nom 119658)
+- Rumex x nillsonii Bihari, 1928 (cd_nom 119660)

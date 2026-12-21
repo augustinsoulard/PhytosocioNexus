@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Ononis alopecuroides auct. non L., 1753, sensu H.J.Coste, 1901 (cd_nom 110152)
+- Ononis exalopecuroides G.López, 1986 (cd_nom 110187)

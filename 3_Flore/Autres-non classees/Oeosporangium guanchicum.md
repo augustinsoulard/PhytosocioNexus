@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Allosorus guanchicus (Bolle) Christenh., 2012 (cd_nom 717070)
+- Cheilanthes guanchica Bolle, 1859 (cd_nom 90585)
+- Cheilanthes odora auct. non Sw., 1806 p.p. (cd_nom 1046444)
+- Cheilanthes pteridioides auct. non (Reichard) C.Chr., 1905 p.p. (cd_nom 1046445)
+- Cheilanthes pteridioides subsp. guanchica (Bolle) O.Bolòs, Vigo, Massales & Ninot, 1990 (cd_nom 1046953)
+- Cheilanthes x sventenii Benl, 1966 (cd_nom 90592)
+- Hemionitis guanchica (Bolle) Christenh., 2018 (cd_nom 959207)

@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria saxifraga (Bertol.) Gren., 1847 (cd_nom 83651)
+- Stellaria saxifraga Bertol. (cd_nom 618800)

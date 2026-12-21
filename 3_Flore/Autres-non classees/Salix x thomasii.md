@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x eichenfeldii Gander ex K.Richt., 1891 (cd_nom 120348)
+- Salix x rhaetica Rouy, 1904 (cd_nom 120508)

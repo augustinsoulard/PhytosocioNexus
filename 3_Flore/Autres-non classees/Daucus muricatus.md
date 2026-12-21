@@ -22,3 +22,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Artedia muricata L., 1753 (cd_nom 83930)
+- Ballimon muricatus (L.) Raf., 1838 (cd_nom 85492)
+- Daucus bessarabicus DC., 1830 (cd_nom 94498)

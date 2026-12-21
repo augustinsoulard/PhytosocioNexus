@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arabis collina subsp. muricola (Jord.) O.Bolòs & Vigo, 1990 (cd_nom 131541)
+- Arabis muralis Bertol., 1806 (cd_nom 83355)
+- Arabis muralis var. rosella Gaut., 1898 (cd_nom 143740)
+- Arabis muralis var. rosella (Jord.) Rouy & Foucaud, 1893 (cd_nom 143741)
+- Arabis muralis var. saxigena (Jord.) Rouy & Foucaud, 1893 (cd_nom 143742)
+- Arabis muricola Jord., 1861 (cd_nom 83357)
+- Arabis rosella Jord., 1861 (cd_nom 83394)
+- Arabis saxigena Jord., 1861 (cd_nom 83401)
+- Turritis muralis Fourr., 1868 (cd_nom 128018)

@@ -21,3 +21,10 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium inuloides subsp. subinuloides Arv.-Touv. & Gaut. ex Zahn (cd_nom 135779)
+- Hieracium inuloides subsp. subinuloides Arv.-Touv. ex Zahn, 1923 (cd_nom 611916)
+- Hieracium laurinum Arv.-Touv., 1879 (cd_nom 102136)
+- Hieracium prenanthoides subsp. transalpinum (Arv.-Touv.) Zahn, 1921 (cd_nom 136257)
+- Hieracium transalpinum Arv.-Touv., 1888 (cd_nom 102654)

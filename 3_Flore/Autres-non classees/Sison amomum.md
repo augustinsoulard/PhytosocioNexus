@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Apium amomum (L.) Stokes, 1812 (cd_nom 83184)
+- Apium junceum Stokes, 1812 (cd_nom 83198)
+- Cicuta amomum Crantz, 1767 (cd_nom 91186)
+- Seseli amomum (L.) Scop., 1771 (cd_nom 122997)
+- Sison aromaticum Dulac, 1867 (cd_nom 123775)
+- Sison erectum Salisb., 1796 (cd_nom 123778)
+- Sison heterophyllum Moench, 1794 (cd_nom 123780)
+- Sium amomum (L.) Gaterau, 1789 (cd_nom 123937)
+- Sium amomum Roth, 1789 (cd_nom 123938)
+- Sium aromaticum Lam., 1779 (cd_nom 123942)

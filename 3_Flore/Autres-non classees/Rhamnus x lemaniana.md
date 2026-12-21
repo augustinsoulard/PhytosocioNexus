@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Atadinus x lemanianus (Briq.) J.-M.Tison, 2021 (cd_nom 1076297)
+- Oreoherzogia x lemaniana (Briq.) W.Vent, 1962 (cd_nom 1076300)

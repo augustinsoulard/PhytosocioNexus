@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Centaurea x druentica Rouy, 1905 (cd_nom 89772)
+- Centaurea x fabrei Bonnet ex Rouy, 1882 (cd_nom 89775)

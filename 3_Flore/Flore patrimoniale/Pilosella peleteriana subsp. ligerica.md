@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium peleterianum subsp. ligericum Zahn, 1923 (cd_nom 136091)

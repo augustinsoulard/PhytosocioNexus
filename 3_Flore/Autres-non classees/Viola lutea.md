@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Viola lutea sensu H.J.Coste, 1900 (cd_nom 621034)
+- Viola tricolor subsp. lutea (Huds.) Rouy & Foucaud, 1896 (cd_nom 142415)

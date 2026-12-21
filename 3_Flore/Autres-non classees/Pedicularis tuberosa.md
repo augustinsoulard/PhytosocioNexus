@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Pedicularis tuberosa var. minor Gaudin, 1829 (cd_nom 149281)

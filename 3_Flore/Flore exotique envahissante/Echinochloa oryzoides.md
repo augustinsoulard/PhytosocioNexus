@@ -49,3 +49,29 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Echinochloa coarctata Kossenko, 1941 (cd_nom 95668)
+- Echinochloa coarctata var. elatior Kossenko, 1941 (cd_nom 146280)
+- Echinochloa coarctata var. ferax Kossenko, 1941 (cd_nom 146281)
+- Echinochloa coarctata var. macrocarpa Kossenko, 1941 (cd_nom 146282)
+- Echinochloa coarctata var. tenuis Kossenko, 1941 (cd_nom 146283)
+- Echinochloa commutata Schult., 1824 (cd_nom 95670)
+- Echinochloa crus-galli subsp. hostii (M.Bieb.) K.Richt., 1890 (cd_nom 134000)
+- Echinochloa crus-galli subsp. oryzoides (Ard.) Cif. & Giacom., 1950 (cd_nom 134002)
+- Echinochloa crus-galli var. hostii (M.Bieb.) Podp., 1926 (cd_nom 146289)
+- Echinochloa crus-galli var. longiseta (Döll) Borza, 1947 (cd_nom 146290)
+- Echinochloa crus-galli var. macrocarpa (Vasinger) Ohwi, 1942 (cd_nom 146291)
+- Echinochloa crus-galli var. stagnina Schur, 1866 (cd_nom 146295)
+- Echinochloa hostii (M.Bieb.) Link, 1833 (cd_nom 95676)
+- Echinochloa macrocarpa Vasinger, 1934 (cd_nom 95677)
+- Oplismenus crus-galli var. commutatus (Schult.) Heynh., 1840 (cd_nom 154448)
+- Panicum crus-galli proles hostii (M.Bieb.) Rouy, 1913 (cd_nom 154643)
+- Panicum crus-galli var. hostii (M.Bieb.) Cout., 1913 (cd_nom 154474)
+- Panicum crus-galli var. longiaristatum Gaudin ex Ducommun, 1869 (cd_nom 154475)
+- Panicum crus-galli var. longisetum Döll, 1857 (cd_nom 154476)
+- Panicum crus-galli var. oryzoides (Ard.) Fiori, 1923 (cd_nom 154481)
+- Panicum erectum Pollacci, 1908 (cd_nom 112136)
+- Panicum hostii M.Bieb., 1819 (cd_nom 112164)
+- Panicum oryzinum J.F.Gmel., 1791 (cd_nom 112209)
+- Panicum oryzoides Ard., 1764 (cd_nom 112210)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus thyrsiflorus proles elatior (Focke) Boulay, 1900 (cd_nom 153919)

@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Galliaria albida Bubani, 1897 (cd_nom 99625)

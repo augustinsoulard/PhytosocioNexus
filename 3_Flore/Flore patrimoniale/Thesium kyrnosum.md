@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Thesium humifusum subsp. italicum sensu Rouy, 1910 (cd_nom 141646)
+- Thesium italicum auct. non A.DC., 1857 p.p. (cd_nom 126302)

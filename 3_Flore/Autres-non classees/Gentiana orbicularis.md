@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Calathiana orbicularis (Schur) Holub, 1973 (cd_nom 87376)
+- Gentiana brachyphylla subsp. favratii (Rittener) Tutin, 1971 (cd_nom 135018)
+- Gentiana favratii (Rittener) Favrat, 1887 (cd_nom 99886)
+- Gentiana verna subsp. favratii (Rittener) P.Fourn., 1938 (cd_nom 135046)
+- Gentiana verna var. favratii Rittener, 1887 (cd_nom 1010814)
+- Gentiana x vernoides H. Lév., 1917 (cd_nom 99954)

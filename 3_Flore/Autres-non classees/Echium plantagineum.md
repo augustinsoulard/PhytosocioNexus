@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Echium latifolium Bubani, 1897 (cd_nom 95762)
+- Echium lycopsis auct. non L., 1754, sensu Jovet & R.Vilm., 1975 (cd_nom 95764)
+- Echium maritimum Willd., 1798 (cd_nom 95767)
+- Echium murale Hill, 1756 (cd_nom 95770)
+- Echium plantaginoides Roem. & Schult., 1819 (cd_nom 95775)
+- Echium sennenii Pau, 1924 (cd_nom 95787)
+- Echium violaceum auct. non L., 1767 (cd_nom 95792)

@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Senecio incanus Lapeyr., 1813 (cd_nom 122631)
+- Senecio leucophyllus DC., 1813 (cd_nom 122651)
+- Senecio palmatus Lapeyr., 1818 (cd_nom 122677)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Bulbocodium columnae (Sebast. & Mauri) Kuntze, 1891 (cd_nom 86937)
+- Romulea bulbocodium subsp. columnae (Sebast. & Mauri) Bonnier & Layens, 1894 (cd_nom 139980)
+- Romulea parviflora Bubani, 1902 (cd_nom 117914)
+- Trichonema columnae (Sebast. & Mauri) Rchb., 1830 (cd_nom 162410)

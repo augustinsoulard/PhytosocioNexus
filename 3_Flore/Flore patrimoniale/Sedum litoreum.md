@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Sedum annuum subsp. litoreum (Guss.) Bonnier & Layens, 1894 (cd_nom 140855)
+- Sedum marichalii J.Lloyd, 1854 (cd_nom 1009871)
+- Sedum rhytidocalyx P.Candargy, 1897 (cd_nom 122240)

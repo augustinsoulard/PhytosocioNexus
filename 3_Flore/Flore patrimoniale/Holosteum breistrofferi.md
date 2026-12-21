@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Holosteum umbellatum subsp. hirsutum (Mutel) Breistr., 1970 (cd_nom 136656)
+- Holosteum umbellatum var. hirsutum Mutel, 1834 (cd_nom 147734)

@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Daphne florida Salisb., 1796 (cd_nom 94425)
+- Daphne mezereum var. alba Aiton (cd_nom 146027)
+- Daphne mezereum var. grandiflora Dippel (cd_nom 146029)
+- Daphne rechingeri Wendelbo, 1960 (cd_nom 94446)
+- Mezereum officinarum C.A.Mey., 1843 (cd_nom 108475)
+- Thymelaea mezereum (L.) Scop., 1771 (cd_nom 126471)

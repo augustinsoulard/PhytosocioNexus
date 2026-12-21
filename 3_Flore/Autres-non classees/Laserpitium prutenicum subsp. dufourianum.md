@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Lacellia prutenica sensu Bubani, 1899 (cd_nom 104729)
+- Laserpitium dufourianum auct. non Rouy & E.G.Camus, 1901 (cd_nom 162441)
+- Laserpitium prutenicum proles dufourianum Rouy & E.G.Camus, 1901 (cd_nom 153414)
+- Laserpitium prutenicum var. dufourianum (Rouy & E.G.Camus) P.Fourn., 1937 (cd_nom 148055)
+- Laserpitium prutenicum var. glabratum DC., 1830 (cd_nom 619815)

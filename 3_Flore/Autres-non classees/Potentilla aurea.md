@@ -35,3 +35,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Dynamidium aureum (L.) Fourr., 1868 (cd_nom 95640)
+- Dynamidium erodorum (Jord.) Fourr., 1868 (cd_nom 95644)
+- Fragaria aurea (L.) Crantz, 1763 (cd_nom 98801)
+- Potentilla alpina (Willk.) Zimmeter, 1884 (cd_nom 115399)
+- Potentilla aurea var. alpina Willk., 1863 (cd_nom 150075)
+- Potentilla aurea var. latiloba (Ser.) Rouy & E.G.Camus, 1900 (cd_nom 150076)
+- Potentilla aurea var. minor (Ser.) Lehm., 1851 (cd_nom 150077)
+- Potentilla erodora Jord., 1856 (cd_nom 115471)
+- Potentilla halleri Haller f., 1820 (cd_nom 115504)
+- Potentilla halleri var. latiloba Ser., 1825 (cd_nom 150114)
+- Potentilla halleri var. minor Ser., 1825 (cd_nom 150115)
+- Potentilla heeri Brügger, 1880 (cd_nom 115506)
+- Potentilla minima Clairv., 1811 (cd_nom 115555)
+- Potentilla myrioclada Gand., 1880 (cd_nom 115564)

@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium centaureifolium Arv.-Touv., 1897 (cd_nom 101790)
+- Hieracium rapunculoides auct. non Arv.-Touv., 1876 p.p. (cd_nom 984737)
+- Hieracium rapunculoides subsp. columnare (Arv.-Touv.) Rouy, 1905 (cd_nom 136313)
+- Hieracium rapunculoides subsp. columnare (Arv.-Touv.) Zahn, 1921 (cd_nom 136314)
+- Hieracium turritifolium subsp. centaureifolium (Arv.-Touv.) Zahn, 1924 (cd_nom 136445)

@@ -49,3 +49,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Brassica barrelieri subsp. tournefortii (Gouan) Malag., 1882 (cd_nom 154738)
+- Brassica sabularia auct. non Brot., 1800, sensu Moris, 1837 (cd_nom 86436)
+- Brassica stocksii Hook.f. & Thomson, 1861 (cd_nom 86443)
+- Eruca erecta Lag., 1816 (cd_nom 97018)
+- Erucastrum minutiflorum Pau & Font Quer, 1928 (cd_nom 97070)
+- Erucastrum tournefortii (Gouan) Link, 1829 (cd_nom 97080)
+- Sinapis mesopotamica Spreng., 1801 (cd_nom 123743)

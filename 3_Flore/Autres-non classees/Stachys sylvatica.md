@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Stachys canariensis Jacq., 1787 (cd_nom 124757)
+- Stachys glaucescens Muss.Puschk. ex Spreng., 1825 (cd_nom 124772)
+- Stachys trapezuntea Boiss., 1859 (cd_nom 124818)

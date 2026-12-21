@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Asperula rotundifolia L., 1771 (cd_nom 84321)

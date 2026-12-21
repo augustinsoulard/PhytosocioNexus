@@ -42,3 +42,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carduus lycopifolius Vill., 1779 (cd_nom 88146)
+- Carduus nitidus Waldst. & Kit., 1802 (cd_nom 88166)
+- Klasea heterophylla (Desf.) Cass., 1826 (cd_nom 104509)
+- Serratula heterophylla Desf., 1804 (cd_nom 122952)
+- Serratula heterophylla Desf. ex Poir., 1817 (cd_nom 122953)
+- Serratula heterophylla Desf. ex Bonnier & Layens, 1894 (cd_nom 122954)
+- Serratula lycopifolia (Vill.) A.Kern., 1872 (cd_nom 122959)
+- Serratula nitida (Waldst. & Kit.) Besser, 1821 (cd_nom 122962)

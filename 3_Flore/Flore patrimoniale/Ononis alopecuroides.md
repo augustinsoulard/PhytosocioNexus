@@ -21,3 +21,6 @@ auteurs:
 * **Liste rouge nationale** : NA
 * **Protection** : régionale
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Bugranopsis alopecuroides (L.) Pomel, 1874 (cd_nom 86905)

@@ -38,3 +38,22 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Salicornia annua Sm., 1796 (cd_nom 119875)
+- Salicornia appressa Dumort., 1866 (cd_nom 119876)
+- Salicornia appressa x Salicornia obscura (cd_nom 611538)
+- Salicornia brachystachya (G.Mey.) D.König, 1960 (cd_nom 119877)
+- Salicornia herbacea proles annua (Sm.) Rouy, 1910 (cd_nom 153933)
+- Salicornia herbacea var. brachystachya G.Mey., 1824 (cd_nom 620565)
+- Salicornia herbacea var. pusilla Hook.f., 1870 (cd_nom 952581)
+- Salicornia herbacea var. ramosissima Hook.f., 1870 (cd_nom 952559)
+- Salicornia obscura P.W.Ball & Tutin, 1959 (cd_nom 119889)
+- Salicornia obscura x Salicornia ramosissima (cd_nom 159502)
+- Salicornia pusilla J. Woods, 1851 (cd_nom 119896)
+- Salicornia pusilla (Hook.f.) J.Woods ex W.A.Clarke & E.S.Marshall, 1908 (cd_nom 952574)
+- Salicornia ramosissima (Hook.f.) J. Woods ex P.W. Ball, 1964 (cd_nom 119898)
+- Salicornia ramosissima J. Woods, 1851 (cd_nom 119899)
+- Salicornia ramosissima (Hook.f.) J. Woods ex P. Fourn., 1936 (cd_nom 618582)
+- Salicornia ramosissima (Hook.f.) J.Woods ex W.A.Clarke & E.S.Marshall, 1908 (cd_nom 952552)
+- Salicornia smithiana Moss, 1911 (cd_nom 119901)

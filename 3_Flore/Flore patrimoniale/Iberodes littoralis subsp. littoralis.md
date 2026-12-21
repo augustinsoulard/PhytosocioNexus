@@ -18,3 +18,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : E
 * **Directive Habitats** : CDH2, CDH4
 * **Protection** : nationale
+
+## Synonymes
+- Omphalodes littoralis subsp. littoralis Lehm., 1818 (cd_nom 138164)

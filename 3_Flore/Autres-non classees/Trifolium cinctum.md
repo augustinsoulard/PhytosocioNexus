@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Trifolium maritimum subsp. cinctum (DC.) Gibelli & Belli, 1889 (cd_nom 141866)
+- Trifolium succinctum Vis., 1829 (cd_nom 127499)

@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 3
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Bolboschoenus maritimus subsp. yagara (Ohwi) Jauzein, 2010 (cd_nom 612414)
+- Scirpus yagara Ohwi, 1944 (cd_nom 621764)

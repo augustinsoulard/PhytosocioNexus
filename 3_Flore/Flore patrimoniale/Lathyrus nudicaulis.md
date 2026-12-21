@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus palustris subsp. nudicaulis (Willk.) P.W.Ball, 1968 (cd_nom 963938)
+- Lathyrus palustris var. nudicaulis Willk., 1851 (cd_nom 621529)

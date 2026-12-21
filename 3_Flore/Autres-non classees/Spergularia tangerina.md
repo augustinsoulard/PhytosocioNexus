@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Spergula tangerina (P.Monnier) G.López, 2010 (cd_nom 717563)

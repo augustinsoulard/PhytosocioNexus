@@ -38,3 +38,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Epipactis bugacensis subsp. rhodanensis (Gévaudan & Robatsch) Wucherpf., 2003 (cd_nom 619330)

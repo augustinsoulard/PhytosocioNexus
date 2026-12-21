@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Polygonum corsicanum Link, 1829 (cd_nom 114696)
+- Polygonum equisetiforme sensu Gren. & Godr., 1856 (cd_nom 620299)
+- Polygonum equisetiforme subsp. scoparium (Req. ex Loisel.) Arcang., 1882 (cd_nom 155018)

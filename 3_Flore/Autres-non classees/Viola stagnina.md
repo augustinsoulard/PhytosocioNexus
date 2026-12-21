@@ -35,3 +35,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Viola billotiana F.Schultz ex Nyman, 1878 (cd_nom 1012389)
+- Viola billottii F.W.Schultz, 1840 (cd_nom 129521)
+- Viola canina proles kutzingiana Rouy & Foucaud, 1896 (cd_nom 154661)
+- Viola canina subsp. stagnina (Kit. ex Schult.) Döll, 1862 (cd_nom 142320)
+- Viola canina subsp. stagnina (Kit. ex Schult.) Rouy & Foucaud, 1896 (cd_nom 142321)
+- Viola canina subsp. stagnina (Kit. ex Schult.) Wigand, 1859 (cd_nom 142322)
+- Viola canina var. billottii (F.W.Schultz) Gren. & Godr., 1848 (cd_nom 152515)
+- Viola persicifolia Schreb., 1771 (cd_nom 129643)
+- Viola persicifolia Roth, 1789 (cd_nom 129644)
+- Viola recta Garcke, 1854 (cd_nom 129665)
+- Viola ruppii F.W.Schmidt, 1794 (cd_nom 129676)

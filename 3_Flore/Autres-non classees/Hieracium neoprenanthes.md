@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium lycopifolium proles neoprenanthes (Arv.-Touv.) Rouy, 1905 (cd_nom 153318)
+- Hieracium symphytaceum subsp. neoprenanthes Arv.-Touv., 1886 (cd_nom 136418)

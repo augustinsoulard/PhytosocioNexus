@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Lamium archangelica Garsault, 1764 (cd_nom 1036549)
+- Lamium berengueri Pau, 1924 (cd_nom 104857)
+- Lamium flexuosum var. pubescens (Sibth. ex Benth.) Bég., 1903 (cd_nom 1036551)
+- Lamium pubescens Sibth. ex Benth., 1834 (cd_nom 104902)

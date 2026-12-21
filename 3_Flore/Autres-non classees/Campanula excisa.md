@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Campanula pusilla subsp. excisa (Schleich. ex Murith) R.C.V.Douin, 1924 (cd_nom 132496)

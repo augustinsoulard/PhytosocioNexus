@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Drosera longifolia subsp. obovata (Mert. & W.D.J.Koch) Bonnier, 1913 (cd_nom 133964)

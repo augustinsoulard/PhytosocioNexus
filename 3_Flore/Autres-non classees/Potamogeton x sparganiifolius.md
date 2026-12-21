@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Potamogeton x tiselii K.Richt., 1890 (cd_nom 115380)

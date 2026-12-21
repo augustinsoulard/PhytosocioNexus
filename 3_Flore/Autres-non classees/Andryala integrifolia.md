@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Andryala aestivalis Pomel, 1874 (cd_nom 82557)
+- Andryala corymbosa Lam., 1783 (cd_nom 82559)
+- Andryala dentata Sm., 1813 (cd_nom 82560)
+- Andryala integrifolia subsp. tenuifolia (Tineo) Thell., 1919 (cd_nom 131385)
+- Andryala integrifolia var. sinuata (L.) L., 1767 (cd_nom 143517)
+- Andryala lanata Vill., 1788 (cd_nom 82565)
+- Andryala mollis Asso, 1881 (cd_nom 948410)
+- Andryala parviflora Lam., 1779 (cd_nom 82569)
+- Andryala runcinata Pers., 1807 (cd_nom 82573)
+- Andryala sinuata L., 1753 (cd_nom 82574)
+- Andryala tenuifolia (Tineo) DC., 1838 (cd_nom 82575)
+- Andryala uniflora Schrank, 1789 (cd_nom 82580)
+- Andryala variifolia Lagr.-Foss., 1847 (cd_nom 82581)
+- Rothia cheiranthifolia Roth, 1797 (cd_nom 118881)
+- Rothia lanata Bubani, 1899 (cd_nom 118882)
+- Rothia runcinata Roth, 1797 (cd_nom 118885)
+- Rothia tenuifolia Tineo, 1827 (cd_nom 618759)

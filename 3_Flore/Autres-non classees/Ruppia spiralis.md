@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Ruppia cirrhosa auct. non (Petagna) Grande, 1918 (cd_nom 1054754)
+- Ruppia maritima auct. non L., 1753 (cd_nom 119692)
+- Ruppia maritima subsp. spiralis (L. ex Dumort.) Rouy, 1912 (cd_nom 140400)
+- Ruppia maritima subsp. spiralis (L. ex Dumort.) Asch. & Graebn., 1897 (cd_nom 1054741)
+- Ruppia maritima var. spiralis (L. ex Dumort.) Moris, 1827 (cd_nom 620561)

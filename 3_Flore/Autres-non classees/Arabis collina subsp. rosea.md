@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arabis collina sensu B.M.G.Jones, 1964 (cd_nom 83307)
+- Arabis muralis subsp. collina sensu P.Fourn., 1936 (cd_nom 131552)
+- Arabis muralis subsp. rosea (DC.) Nyman, 1878 (cd_nom 131553)
+- Arabis rosea DC., 1821 (cd_nom 83393)
+- Turrita collina Bubani, 1901 (cd_nom 127994)

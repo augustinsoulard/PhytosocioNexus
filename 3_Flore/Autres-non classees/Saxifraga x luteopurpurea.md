@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Chondrosea x luteopurpurea (Lapeyr.) Haw., 1821 (cd_nom 90999)
+- Saxifraga x ambigua DC., 1815 (cd_nom 121213)
+- Saxifraga x benthamii Engl. & Irmsch., 1919 (cd_nom 121218)

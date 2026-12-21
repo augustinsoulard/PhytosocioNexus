@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Centranthus latifolius Dufr., 1811 (cd_nom 89883)
+- Centranthus marinus Gray, 1821 (cd_nom 89885)
+- Ocymastrum rubrum (L.) Kuntze, 1891 (cd_nom 109814)
+- Valeriana alba Mazziari, 1834 (cd_nom 128378)
+- Valeriana calcarata Clairv., 1811 (cd_nom 128387)
+- Valeriana florida Salisb., 1796 (cd_nom 128399)
+- Valeriana rubra L., 1753 (cd_nom 128432)

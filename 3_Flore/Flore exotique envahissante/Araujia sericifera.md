@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Cette espèce grimpante étouffe la végétation sur laquelle elle s'appuie pour sa croissance. Elle peut ainsi modifier la structure d'une communauté végétale (Queensland Government, 2016). Les tapis denses d’Araujia porte-soie peuvent gêner la régénération des espèces indigènes. Enfin, on la surnomme la "Liane cruelle" car de nombreux insectes venant la butiner voient leur trompe se coincer dans les fleurs, ce qui peut causer leur mort (Fried, 2012 ; Stearns, 1887).
+**Impacts écologiques** : **D'après la bibliographie:** Cette espèce grimpante étouffe la végétation sur laquelle elle s'appuie pour sa croissance. Elle peut ainsi modifier la structure d'une communauté végétale (Queensland Government, 2016). Les tapis denses d’Araujia porte-soie peuvent gêner la régénération des espèces indigènes. Enfin, on la surnomme la "Liane cruelle" car de nombreux insectes venant la butiner voient leur trompe se coincer dans les fleurs, ce qui peut causer leur mort (Fried, 2012 ; Stearns, 1887).
 Les peuplements denses peuvent gêner la régénération des espèces indigènes. De plus, on la surnomme la "Plante cruelle" car de nombreux insectes venant butiner ses fleurs restent englués dans le pollen et meurent (Fried, 2012).
-**Impacts sanitaires** : **D'après la bibliographie : **La sève est toxique, elle provoque des irritations de la peau et des yeux, allant jusqu'à causer des allergies (Queensland Government, 2016; Fried, 2012).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Cette espèce est une adventice des vergers en Californie et en Espagne (Fried, 2012).
+**Impacts sanitaires** : **D'après la bibliographie:** La sève est toxique, elle provoque des irritations de la peau et des yeux, allant jusqu'à causer des allergies (Queensland Government, 2016; Fried, 2012).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Cette espèce est une adventice des vergers en Californie et en Espagne (Fried, 2012).
 
 **Gestion** :
 - **Prévention** : Éviter de le planter.
@@ -58,7 +58,7 @@ Si l'arrachage et l'extraction des parties souterrraines n'est pas possible, la 
 Couper et exporter les fruits chaque année avant qu'ils ne soient murs peut permettre de limiter la dispersion de l'espèce.
 - **Méthodes de contrôle ou d’éradication mécaniques** : Cette méthode n’est pas appropriée car cette espèce colonise des zones de végétations denses, dans lesquels la gestion mécanique peut entraîner de forts impacts secondaires.
 - **Méthodes de contrôle ou d’éradication chimiques** : Il n'y a actuellement aucun retour d'expérience connu sur l'efficacité de l'utilisation de techniques chimiques sur cette espèce.**
-**
+
 
 **Attention! L’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives. **De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Dans les zones où des travaux d'éradication ont été réalisés, la réintroduction d'espèces indigènes adaptées au milieu permet de combler la niche écologique vacante et ainsi empêcher ou limiter la recolonisation d'*Araujia sericifera.*
@@ -79,9 +79,9 @@ Couper et exporter les fruits chaque année avant qu'ils ne soient murs peut per
 - **Tison J-M., Jauzein P., Michaud H., 2014**. Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen. Naturalia publications: p 1543.
 - **Weeds Australia, 2021**. Araujia sericifera Brot. [en ligne]. https://profiles.ala.org.au/opus/weeds-australia/profile/Araujia%20sericifera (page consultée le 10/06/2021)
 
-**Citation recommandée** : **CBNMed, 2026**. Araujia sericifera [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr/ * *Auteurs CBNMed : KD, MH, CC, CS, TDS, IS* *Révision : 2026*
-**Auteurs CBNMed** : KD, MH, CC, CS, TDS, IS* *Révision : 2026*
-**Révision** : 2026*
+**Citation recommandée** : **CBNMed, 2026**. *Araujia sericifera* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : https://invmed.fr/
+**Auteurs CBNMed** : KD, MH, CC, CS, TDS, IS
+**Révision** : 2026
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=83469)
 
@@ -103,3 +103,8 @@ Couper et exporter les fruits chaque année avant qu'ils ne soient murs peut per
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Araujia albens (Mart.) G.Don, 1837 (cd_nom 160211)
+- Araujia sericofera Brot., 1818 (cd_nom 984354)
+- Physianthus albens Mart., 1824 (cd_nom 113334)

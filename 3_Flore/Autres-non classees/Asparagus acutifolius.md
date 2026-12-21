@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Asparagus ambiguus De Not., 1844 (cd_nom 84268)
+- Asparagus commutatus Ten., 1829 (cd_nom 84272)
+- Asparagus corruda Scop., 1771 (cd_nom 84273)

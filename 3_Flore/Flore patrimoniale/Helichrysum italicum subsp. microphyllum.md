@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Gnaphalium microphyllum Willd., 1803 (cd_nom 100483)
+- Helichrysum angustifolium subsp. microphyllum (Willd.) Rouy, 1903 (cd_nom 135250)
+- Helichrysum argyreum Jord. & Fourr., 1868 (cd_nom 101064)
+- Helichrysum chloroticum Jord. & Fourr., 1868 (cd_nom 101070)
+- Helichrysum microphyllum (Willd.) Cambess., 1827 (cd_nom 101087)

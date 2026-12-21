@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Cervispina saxatilis (Jacq.) Fourr., 1868 (cd_nom 90282)
+- Lithoplis saxatilis (Jacq.) Raf., 1838 (cd_nom 106377)
+- Rhamnus infectoria subsp. saxatilis (Jacq.) Bonnier & Layens, 1894 (cd_nom 139876)

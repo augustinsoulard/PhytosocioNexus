@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Veronica alpina subsp. apennina (Tausch) Arcang., 1882 (cd_nom 142129)
+- Veronica apennina Tausch, 1828 (cd_nom 128796)
+- Veronica balcanica Velen., 1891 (cd_nom 128805)
+- Veronica borealis Kirschl. (cd_nom 621010)
+- Veronica herniarioides Pourr. ex Lapeyr., 1818 (cd_nom 1012372)
+- Veronica humifusa Dicks., 1794 (cd_nom 128883)
+- Veronica serpyllifolia proles humifusa (Dicks.) Rouy, 1909 (cd_nom 154183)
+- Veronica serpyllifolia subsp. apennina (Tausch) Rouy, 1909 (cd_nom 142158)
+- Veronica serpyllifolia subsp. apennina P.Fourn., 1937 (cd_nom 142159)
+- Veronica serpyllifolia subsp. nummularioides Peev, 1978 (cd_nom 142161)
+- Veronica serpyllifolia subsp. nummularioides (Lecoq & Lamotte) Dostál, 1949 (cd_nom 142162)

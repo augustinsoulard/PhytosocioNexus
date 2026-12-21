@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Alno incanae - Salicetum albae Varèse 1994.
 
 
 **Description :** Végétation arborescente forestière dominée par Salix alba et Alnus incana, plus rarement A. glutinosa, intégrant une strate herbacée d'espèces hygrophiles. Populus alba peut être présent en strate arbustive.
@@ -26,3 +25,6 @@ Précision dynamique : Evolution possible vers une frênaie ou frênaie-ormaie q
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Alno%20incanae-Salicetum%20albae.png)
+
+## Synonymes
+- Alno incanae - Salicetum albae Varèse 1994

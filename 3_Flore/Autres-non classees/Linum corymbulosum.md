@@ -22,3 +22,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Cathartolinum corymbulosum (Rchb.) Rchb., 1837 (cd_nom 89355)
+- Linum gallicum proles corymbulosum (Rchb.) Bonnier, 1913 (cd_nom 161736)
+- Linum strictum subsp. corymbulosum (Rchb.) Rouy, 1897 (cd_nom 137380)
+- Linum strictum var. laxiflorum Gren., 1848 (cd_nom 148255)

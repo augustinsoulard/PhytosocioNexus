@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Catananche caerulea var. armerioides Debeaux, 1891 (cd_nom 145268)
+- Catananche propinqua Pomel, 1874 (cd_nom 89332)
+- Cupidonia caerulea (L.) Bubani, 1899 (cd_nom 93568)

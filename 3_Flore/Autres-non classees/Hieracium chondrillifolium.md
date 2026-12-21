@@ -24,3 +24,16 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Hieracium arenicola Godet ex Gremli, 1881 (cd_nom 101640)
+- Hieracium arvetii Verl. ex Arv.-Touv., 1888 (cd_nom 101655)
+- Hieracium chondrillifolium subsp. chondrillifolium Fr., 1862 (cd_nom 162524)
+- Hieracium chondrillifolium subsp. delasoiei (Lagger ex De la Soie) Zahn (cd_nom 135534)
+- Hieracium chondrilloides auct. non L., 1758, sensu Vill., 1788 (cd_nom 101814)
+- Hieracium chondrilloides subsp. castellae Zahn, 1921 (cd_nom 135536)
+- Hieracium delasoiei Lagger ex De la Soie, 1868 (cd_nom 101893)
+- Hieracium glaucum subsp. arvetii (Verl. ex Arv.-Touv.) Zahn, 1921 (cd_nom 135742)
+- Hieracium glaucum var. arvetii (Verl. ex Arv.-Touv.) Rouy, 1905 (cd_nom 147681)
+- Hieracium saxetanum Arv.-Touv., 1879 (cd_nom 102502)
+- Hieracium subspeciosum subsp. delasoiei (Lagger ex De la Soie) Zahn, 1906 (cd_nom 136410)

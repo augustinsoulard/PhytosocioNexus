@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rumex hydrolapathum var. maximus Cariot & St.-Lag., 1889 (cd_nom 151023)
+- Rumex x acutus Schultz, 1819 (cd_nom 119614)
+- Rumex x bastelaeri Beck, 1904 (cd_nom 119619)
+- Rumex x maximus Schreb., 1811 (cd_nom 119655)

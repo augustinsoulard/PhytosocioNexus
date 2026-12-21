@@ -42,10 +42,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M ***A*** **M** **J** **J** ***A*** S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'espèce est connue pour envahir les zones côtières et est capable de former de vastes tapis. *Gazania rigens* a le potentiel d'avoir un impact sur les espèces rares et patrimoniales des zones côtières par exclusion compétitive.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement. Les espèces de *Gazania* sont en général considérée comme plantes hôtes pour l'escargot blanc italien *Theba pisana*, qui peut contenir un parasite nocif pour la santé humaine si ingéré (gastro-entérite). En effet, cet escargot est l'hôte intermédiaire du parasite trématode terrestre *Brachylaima cribbi*pouvant être transmis à l'Homme par ingestion.
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***Gazania rigens* peut former des peuplements conséquents impactant la naturalité des paysages (notamment en zones côtières). Les gazanias sont signalés comme exotiques envahissants en Australie.
-**Aspects positifs** : **D'après la bibliographie : ***Gazania rigens* est utilisé comme plante ornementale. Certaines parties de la plante sont consommées par les lapins.
+**Impacts écologiques** : **D'après la bibliographie:** L'espèce est connue pour envahir les zones côtières et est capable de former de vastes tapis. *Gazania rigens* a le potentiel d'avoir un impact sur les espèces rares et patrimoniales des zones côtières par exclusion compétitive.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement. Les espèces de *Gazania* sont en général considérée comme plantes hôtes pour l'escargot blanc italien *Theba pisana*, qui peut contenir un parasite nocif pour la santé humaine si ingéré (gastro-entérite). En effet, cet escargot est l'hôte intermédiaire du parasite trématode terrestre *Brachylaima cribbi*pouvant être transmis à l'Homme par ingestion.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *Gazania rigens* peut former des peuplements conséquents impactant la naturalité des paysages (notamment en zones côtières). Les gazanias sont signalés comme exotiques envahissants en Australie.
+**Aspects positifs** : **D'après la bibliographie:** *Gazania rigens* est utilisé comme plante ornementale. Certaines parties de la plante sont consommées par les lapins.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** cette espèce en milieux naturels et semi-naturels.
@@ -68,9 +68,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Victoria States, 2020.** *Gazania rigens* [en ligne]. État de Victoria (Agriculture Victoria), Analyse d'impact - Gazania (*Gazania rigens*) à Victoria. Disponible sur : http://vro.agriculture.vic.gov.au/dpi/vro/vrosite.nsf/pages/impact_gazania_rigens (page consultée le 12/08/2020)
 - **Weeds of Australia, 2020.** *Gazania rigens* [en ligne]. Biosecurity Queensland Edition Fact Sheet, *Gazania rigens* (L.) Gaertn. Disponible sur : https://keyserver.lucidcentral.org/weeds/data/media/Html/gazania_rigens.htm (page consultée le 12/08/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Gazania rigens [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Gazania rigens* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=99700)
 
@@ -92,3 +92,19 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 2
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Gazania leucolaena DC., 1838 (cd_nom 99699)
+- Gazania pavonia (Andrews) R.Br., 1813 (cd_nom 1041781)
+- Gazania rigens var. uniflora (L.f.) Rössler, 1959 (cd_nom 147356)
+- Gazania splendens Hend. & A.A.Hend., 1859 (cd_nom 99701)
+- Gazania uniflora (L.f.) Sims, 1821 (cd_nom 99702)
+- Gorteria pavonia Andrews, 1808 (cd_nom 1041783)
+- Gorteria rigens L., 1763 (cd_nom 100554)
+- Gorteria spectabilis Salisb., 1796 (cd_nom 100555)
+- Gorteria uniflora L.f., 1782 (cd_nom 100556)
+- Melanchrysum rigens (L.) Cass., 1823 (cd_nom 107808)
+- Meridiana rigens (L.) Kuntze, 1891 (cd_nom 108379)
+- Meridiana tesselata Hill, 1768 (cd_nom 108380)
+- Meridiana uniflora (L.f.) Kuntze, 1891 (cd_nom 108381)
+- Mussinia uniflora (L.f.) Willd., 1803 (cd_nom 108915)

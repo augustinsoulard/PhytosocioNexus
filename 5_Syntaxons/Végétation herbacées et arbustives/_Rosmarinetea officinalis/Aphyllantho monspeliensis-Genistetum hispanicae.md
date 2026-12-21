@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à [[Genista hispanica]] et [[Euphorbia nicaeensis]] Archiloque et al. 1970. 
 
 Physionomie : Végétation herbacée vivace d’aspect assez homogène et au recouvrement presque total, riche en chaméphytes, dominée le plus souvent par [[Genista hispanica]] avec parfois une strate arbustive ou arborescente lâche qui se superpose. 
 
@@ -26,3 +25,6 @@ Précision dynamique : En relation dynamique avec les pinèdes de pin d’Alep q
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Aphyllantho%20monspeliensis-Genistetum%20hispanicae.png)
+
+## Synonymes
+- ass. à [[Genista hispanica]] et [[Euphorbia nicaeensis]] Archiloque et al. 1970

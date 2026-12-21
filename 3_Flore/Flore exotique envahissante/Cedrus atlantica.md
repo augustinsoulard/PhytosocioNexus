@@ -51,3 +51,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cedrus libani subsp. atlantica (Endl.) Batt. & Trab., 1905 (cd_nom 619036)
+- Cedrus libanotica subsp. atlantica (Endl.) Jahand. & Maire, 1931 (cd_nom 132867)
+- Pinus atlantica Endl., 1847 (cd_nom 113644)

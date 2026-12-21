@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Acosta urgellensis (Sennen) Holub, 1974 (cd_nom 80105)
+- Centaurea paniculata subsp. urgellensis Arènes (cd_nom 132977)
+- Centaurea paniculata var. urgellensis (Sennen) Guin., 1982 (cd_nom 145333)

@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria muscosa subsp. dasyphylla sensu Bonnier & Layens, 1894 (cd_nom 131602)
+- Moehringia papulosa auct. non Bertol., 1840, sensu G.Halliday, 1964 (cd_nom 108688)
+- Moehringia sedifolia Freyn, 1876 (cd_nom 161673)

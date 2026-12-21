@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Phyteuma angustifolium Ledeb., 1846 (cd_nom 113357)
+- Phyteuma canescens Waldst. & Kit., 1802 (cd_nom 113363)
+- Phyteuma halleri All., 1785 (cd_nom 113380)
+- Phyteuma urticifolium Clairv., 1811 (cd_nom 113409)
+- Rapunculus ovatus Bubani, 1899 (cd_nom 117400)

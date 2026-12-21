@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus nessensis subsp. scissoides H.E.Weber, 1973 (cd_nom 140243)
+- Rubus scissoides H.E. Weber ex G.H. Loos, 2007 (cd_nom 811035)
+- Rubus scissus auct. non W.C.R.Watson, 1937 (cd_nom 985177)
+- Rubus suberectus var. micrandrus Neuman (cd_nom 811211)
+- Rubus suberectus var. polyacanthus T.Marsson, 1869 (cd_nom 811210)

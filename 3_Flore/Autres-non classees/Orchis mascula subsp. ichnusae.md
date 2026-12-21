@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Androrchis ichnusae (Corrias) D.Tyteca & E.Klein, 2008 (cd_nom 718886)
+- Orchis ichnusae (Corrias) Devillers-Tersch. & Devillers, 1991 (cd_nom 110882)
+- Orchis olbiensis subsp. ichnusae (Corrias) Buttler, 1986 (cd_nom 138406)

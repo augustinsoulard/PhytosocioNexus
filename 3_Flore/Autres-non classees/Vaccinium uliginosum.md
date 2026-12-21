@@ -34,3 +34,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 6
+
+## Synonymes
+- Myrtillus grandis Bubani, 1899 (cd_nom 109174)
+- Myrtillus uliginosa (L.) Drejer, 1838 (cd_nom 109177)
+- Vaccinium rubrum Gilib., 1782 (cd_nom 128352)

@@ -50,3 +50,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Jasminoides flaccida Moench, 1794 (cd_nom 104029)
+- Lycium floridum Salisb., 1796 (cd_nom 106970)
+- Lycium halimifolium Mill., 1768 (cd_nom 106971)
+- Lycium trewianum Roem. & Schult., 1819 (cd_nom 106982)
+- Lycium turbinatum Loisel., 1830 (cd_nom 106983)
+- Lycium vulgare Dunal, 1852 (cd_nom 106984)
+- Teremis elliptica Raf., 1838 (cd_nom 125914)

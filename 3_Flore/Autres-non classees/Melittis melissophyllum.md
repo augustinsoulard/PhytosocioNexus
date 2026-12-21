@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Melissa sylvestris Lam., 1779 (cd_nom 107997)
+- Melissophyllum silvaticum St.-Lag., 1889 (cd_nom 107999)
+- Oenonea melissifolia Bubani, 1897 (cd_nom 109903)

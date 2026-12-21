@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hyoscyamus albus proles major (Mill.) Rouy, 1908 (cd_nom 153344)
+- Hyoscyamus albus subsp. major (Mill.) Batt., 1890 (cd_nom 136718)
+- Hyoscyamus albus subsp. major Bonnier & Layens, 1894 (cd_nom 136719)
+- Hyoscyamus albus var. major (Mill.) P.Fourn., 1937 (cd_nom 147782)
+- Hyoscyamus aureus auct. non L., 1753, sensu Gouan, 1762 (cd_nom 969424)
+- Hyoscyamus luridus Salisb., 1796 (cd_nom 103182)
+- Hyoscyamus major Mill., 1768 (cd_nom 103183)
+- Hyoscyamus minor Mill., 1768 (cd_nom 103184)
+- Hyoscyamus varians Vis., 1829 (cd_nom 103191)

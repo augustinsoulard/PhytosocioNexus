@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Veronica verna subsp. dillenii (Crantz) P.Fourn., 1940 (cd_nom 142152)

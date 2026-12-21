@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Gaya pyrenaica Gaudin, 1828 (cd_nom 99697)
+- Seseli montanum var. nanum (Dufour) Soy.-Will. (cd_nom 161796)
+- Seseli nanum Dufour, 1821 (cd_nom 123039)

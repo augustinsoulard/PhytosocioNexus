@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus canescens proles bauhinii (Genty) Rouy, 1899 (cd_nom 153416)
+- Lathyrus ensifolius (Lapeyr.) J.Gay, 1857 (cd_nom 105186)
+- Lathyrus filiformis subsp. ensifolius (Lapeyr.) Nyman, 1878 (cd_nom 137115)
+- Lathyrus filiformis subsp. ensifolius (Lapeyr.) Gams, 1924 (cd_nom 137116)
+- Lathyrus nicolai Rohlena, 1904 (cd_nom 105229)
+- Menkenia ensifolia (Lapeyr.) Bubani, 1899 (cd_nom 108012)
+- Orobus ensifolius Lapeyr., 1815 (cd_nom 111726)

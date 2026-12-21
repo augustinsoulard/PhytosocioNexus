@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caprifolium balearicum Dum.Cours., 1811 (cd_nom 87820)
+- Caprifolium implexum (Aiton) Dum.Cours., 1811 (cd_nom 87829)
+- Lonicera adenocarpa Guss., 1832 (cd_nom 106549)
+- Lonicera balearica (Dum.Cours.) DC., 1815 (cd_nom 106552)
+- Lonicera caprifolium subsp. implexa (Aiton) Bonnier & Layens, 1894 (cd_nom 137430)
+- Lonicera implexa subsp. adenocarpa (Guss.) Arcang., 1882 (cd_nom 137431)
+- Lonicera valentina Willk., 1891 (cd_nom 106589)

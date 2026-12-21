@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Galeobdolon flavidum (F.Herm.) Holub, 1970 (cd_nom 161604)
+- Lamiastrum flavidum (F.Herm.) Ehrend., 1973 (cd_nom 161603)
+- Lamium flavidum F.Herm., 1958 (cd_nom 161605)
+- Lamium galeobdolon subsp. pallidum F. Herm., 1858 (cd_nom 161602)
+- Lamium pallidum F. Herm., 1956 (cd_nom 161606)

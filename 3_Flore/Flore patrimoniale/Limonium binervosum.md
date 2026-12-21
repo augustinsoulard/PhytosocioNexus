@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium binervosum subsp. binervosum (G.E.Sm.) C.E.Salmon, 1907 (cd_nom 137291)
+- Limonium binervosum subsp. occidentale (J.Lloyd) P.Fourn., 1937 (cd_nom 137293)
+- Limonium occidentale (J.Lloyd) Kuntze, 1891 (cd_nom 106092)
+- Limonium salmonis (Sennen & Elías) Pignatti, 1962 (cd_nom 106101)
+- Statice binervosa G.E.Sm., 1830 (cd_nom 124863)
+- Statice bubanii Girard, 1844 (cd_nom 124867)
+- Statice dodartii subsp. occidentalis (J.Lloyd) Bonnier & Layens, 1894 (cd_nom 141426)
+- Statice occidentalis J.Lloyd, 1844 (cd_nom 124915)
+- Statice salmonis Sennen & Elías, 1936 (cd_nom 124929)
+- Statice spathulata Hook., 1830 (cd_nom 124935)

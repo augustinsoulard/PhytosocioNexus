@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium juranum subsp. fontanalbae C.Bicknell & Zahn, 1921 (cd_nom 135794)
+- Hieracium juranum subsp. hemiplecoides (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135796)

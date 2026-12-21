@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Geranium ibericum subsp. ibericum Cav., 1787 (cd_nom 135057)
+- Geranium montanum Hablitz ex Pall., 1784 (cd_nom 1003564)

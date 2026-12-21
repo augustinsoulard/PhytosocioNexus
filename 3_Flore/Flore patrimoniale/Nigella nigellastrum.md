@@ -41,3 +41,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Garidella anethifolia Salisb., 1796 (cd_nom 99655)
+- Garidella nigellastrum L., 1753 (cd_nom 99656)
+- Nigella garidella Spenn., 1829 (cd_nom 109630)

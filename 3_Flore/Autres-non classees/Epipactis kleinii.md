@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Epipactis atrorubens subsp. parviflora A.Niesch. & C.Niesch., 1971 (cd_nom 134140)
+- Epipactis parviflora (A.Niesch. & C.Niesch.) E.Klein, 1979 (cd_nom 96466)

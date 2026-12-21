@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Pinguicula grandiflora subsp. rosea (Mutel) Casper, 1962 (cd_nom 138817)
+- Pinguicula grandiflora var. rosea Mutel, 1835 (cd_nom 149487)

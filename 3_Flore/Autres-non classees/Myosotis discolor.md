@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Myosotis arvensis var. versicolor Pers., 1805 (cd_nom 619972)
+- Myosotis collina Hoffm., 1791 (cd_nom 109008)
+- Myosotis discolor subsp. discolor Pers., 1797 (cd_nom 137911)
+- Myosotis fallacina Jord., 1857 (cd_nom 109023)
+- Myosotis versicolor (Pers.) Sm., 1813 (cd_nom 109110)
+- Myosotis versicolor var. fallacina (Jord.) St.-Lag., 1889 (cd_nom 148831)
+- Myosotis versicolor var. minor Gaudin, 1828 (cd_nom 148833)

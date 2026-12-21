@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Phyteuma carestiae Loisel., 1827 (cd_nom 113364)

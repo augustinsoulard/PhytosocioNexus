@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Borago cordifolia Moench, 1802 (cd_nom 1026619)
+- Borago inflata Salisb., 1796 (cd_nom 1026618)
+- Borago orientalis L., 1753 (cd_nom 86157)
+- Nordmannia cordifolia Steven ex Nordm., 1837 (cd_nom 109696)
+- Nordmannia orientalis (L.) Steven, 1851 (cd_nom 109697)
+- Psilostemon orientalis (L.) DC. ex DC. & A.DC., 1846 (cd_nom 116222)

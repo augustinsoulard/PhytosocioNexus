@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Chone heterophylla Dulac, 1867 (cd_nom 91000)
+- Cunigunda vulgaris Bubani, 1899 (cd_nom 93567)
+- Eupatorium cannabifolium Salisb., 1796 (cd_nom 97433)
+- Eupatorium caucasicum Steven, 1856 (cd_nom 97435)
+- Eupatorium hyrcanicum Steven, 1856 (cd_nom 97440)
+- Eupatorium lemassonii Biau, 1908 (cd_nom 97441)
+- Eupatorium nodiflorum Wall., 1831 (cd_nom 97442)
+- Eupatorium syriacum Jacq., 1781 (cd_nom 97445)

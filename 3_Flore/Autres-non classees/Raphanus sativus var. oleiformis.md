@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Raphanus sativus subsp. oleiferus (Stokes) Metzg. (cd_nom 621472)

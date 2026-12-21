@@ -19,3 +19,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Directive Habitats** : CDH2
 * **Protection** : nationale
+
+## Synonymes
+- Diplocomium longisetum (Hedw.) F.Weber & D.Mohr, 1803 (cd_nom 786732)

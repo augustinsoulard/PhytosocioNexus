@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium conspicuum Jord. ex Boreau, 1857 (cd_nom 101847)
+- Hieracium creperiforme Üksip, 1959 (cd_nom 101866)
+- Hieracium laevigatum subsp. magistri (Godr.) Zahn, 1916 (cd_nom 135845)
+- Hieracium magistri Godr., 1857 (cd_nom 102193)
+- Hieracium rigidum sensu H.J.Coste, 1903 (cd_nom 102468)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à Helianthemum hirtum et Onobrychis caput-galli Braun-Blanq. 1924 ; ass. à Barbula gracilis et Onobrychis caput-galli Braun-Blanq. 1931 ; ass. à Barbula gracilis et Onobrychis caput-galli Bharucha 1933 ; ass. à Onobrychis caput-galli et Astragalus sesameus Molin. 1934 ; Barbuletum gracilis Soroceanu 1936 ; Barbuletum gracilis Braun-Blanq. et al. 1947.
 
 **Description :** Végétation annuelle rase, d'extension souvent réduite, d'expression vernale, marquée par la présence de nombreux thérophytes associés à des bryophytes et en particulier à Didymodon acutus (= Barbula gracilis).
 
@@ -25,3 +24,11 @@ Le groupement des Bouches-du-Rhône se caractérise par la présence d'Hedysarum
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Onobrychido%20capitis-galli-Barbuletum%20gracilis.png)
+
+## Synonymes
+- ass. à Helianthemum hirtum et Onobrychis caput-galli Braun-Blanq. 1924
+- ass. à Barbula gracilis et Onobrychis caput-galli Braun-Blanq. 1931
+- ass. à Barbula gracilis et Onobrychis caput-galli Bharucha 1933
+- ass. à Onobrychis caput-galli et Astragalus sesameus Molin. 1934
+- Barbuletum gracilis Soroceanu 1936
+- Barbuletum gracilis Braun-Blanq. et al. 1947

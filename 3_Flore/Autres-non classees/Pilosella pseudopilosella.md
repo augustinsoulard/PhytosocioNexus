@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium capillatum Arv.-Touv., 1912 (cd_nom 101779)
+- Hieracium pseudopilosella Ten. ex Nägeli & Peter, 1885 (cd_nom 102413)
+- Hieracium pseudopilosella Ten., 1811 (cd_nom 147688)
+- Hieracium pseudopilosella subsp. plantaginoides Nägeli & Peter, 1885 (cd_nom 136263)
+- Hieracium pseudopilosella subsp. pseudopilosella (Ten.) Nägeli & Peter, 1885 (cd_nom 136264)
+- Hieracium pseudopilosella subsp. tenuicaule Nägeli & Peter, 1885 (cd_nom 136265)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Genista cinerea subsp. ausetana O.Bolòs & Vigo, 1974 (cd_nom 134965)
+- Genista javalambrensis Pau, 1926 (cd_nom 99769)
+- Genista multicaulis Lam., 1788 (cd_nom 99787)
+- Spartium sphaerocarpum Lapeyr., 1813 (cd_nom 124469)

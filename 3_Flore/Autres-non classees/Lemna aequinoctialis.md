@@ -35,3 +35,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lemna angolensis Welw., 1865 (cd_nom 634404)
+- Lemna aoukikusa T.Beppu & Murata, 1985 (cd_nom 634405)
+- Lemna blatteri McCann, 1942 (cd_nom 634406)
+- Lemna eleanorae McCann, 1942 (cd_nom 634407)
+- Lemna minima Blatt. & Hallb., 1921 (cd_nom 634408)
+- Lemna obcordata auct. non Vahl, 1791 (cd_nom 708489)
+- Lemna paucicostata Hegelm., 1868 (cd_nom 105436)
+- Lemna perpusilla auct. non Torr., 1843 (cd_nom 637795)
+- Lemna perpusilla var. trinervis Austin, 1867 (cd_nom 1048305)
+- Lemna trinervis (Austin) Small, 1903 (cd_nom 634411)

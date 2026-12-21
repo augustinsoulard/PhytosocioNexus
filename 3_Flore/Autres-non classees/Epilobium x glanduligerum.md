@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium x mutabile Hausskn., 1884 (cd_nom 96378)
+- Epilobium x rubneri Domin, 1935 (cd_nom 96405)

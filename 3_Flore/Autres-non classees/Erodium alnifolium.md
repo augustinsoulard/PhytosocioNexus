@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Erodium malacoides subsp. crassifolium P.Fourn., 1937 (cd_nom 134254)
+- Erodium malacoides var. crassifolium Brumh., 1905 (cd_nom 146511)
+- Geranium crassifolium Cav., 1787 (cd_nom 100047)

@@ -31,3 +31,7 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Amaranthus x galii Sennen & Gonzalo, 1929 (cd_nom 82041)
+- Amaranthus x ozanonii Thell. ex Priszter, 1949 (cd_nom 82042)

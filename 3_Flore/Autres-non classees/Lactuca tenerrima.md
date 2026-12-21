@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Lactuca perennis subsp. tenerrima (Pourr.) Bonnier & Layens, 1894 (cd_nom 137052)
+- Lactuca segusiana Balb., 1801 (cd_nom 104774)
+- Wiestia tenerrima (L.) Sch.Bip., 1841 (cd_nom 130087)

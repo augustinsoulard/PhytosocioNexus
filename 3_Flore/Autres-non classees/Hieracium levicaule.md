@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium divisum proles levicaule (Jord.) Rouy, 1905 (cd_nom 153308)
+- Hieracium divisum subsp. levicaule (Jord.) Sudre, 1902 (cd_nom 135640)

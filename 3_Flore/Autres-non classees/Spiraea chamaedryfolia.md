@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Spiraea belgica Dumort., 1827 (cd_nom 124623)
+- Spiraea chamaedryfolia subsp. chamaedryfolia L., 1753 (cd_nom 141390)
+- Spiraea chamaedryfolia subsp. ulmifolia (Scop.) J.Duvign., 1975 (cd_nom 141391)
+- Spiraea flexuosa Fisch. ex Cambess., 1824 (cd_nom 124638)
+- Spiraea ulmifolia Scop., 1771 (cd_nom 124675)

@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella laevigata subsp. corsica Rouy, 1903 (cd_nom 132149)

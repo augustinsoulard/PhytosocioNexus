@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Rubus villicaulis subsp. gratus (Focke) Nyman, 1878 (cd_nom 140311)

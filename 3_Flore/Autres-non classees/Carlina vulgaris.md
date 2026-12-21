@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carlina orophila Lamotte, 1881 (cd_nom 89166)
+- Carlina rigida Formánek, 1898 (cd_nom 89171)
+- Carlina semiamplexicaulis Formánek, 1890 (cd_nom 89172)
+- Carlina striata Formánek, 1898 (cd_nom 89174)
+- Carlina sylvestris Bubani, 1899 (cd_nom 89176)
+- Carlina taurica Klokov, 1962 (cd_nom 89177)
+- Carlina tristis Salisb., 1796 (cd_nom 89178)
+- Carlina vulgaris proles maritima Rouy, 1903 (cd_nom 152933)
+- Carlina vulgaris proles orophila (Lamotte) Rouy, 1903 (cd_nom 152934)
+- Carlina vulgaris subsp. orophila (Lamotte) R.C.V.Douin, 1923 (cd_nom 132849)
+- Carlina vulgaris subsp. vulgaris L., 1753 (cd_nom 132851)
+- Carlina vulgaris var. semiamplexicaulis Beck, 1893 (cd_nom 145252)
+- Chromatolepis vulgaris (L.) Dulac, 1867 (cd_nom 91007)

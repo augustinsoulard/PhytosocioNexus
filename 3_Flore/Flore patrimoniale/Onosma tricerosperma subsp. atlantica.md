@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Onosma fastigiata subsp. atlantica Braun-Blanq. ex Kerguélen, 1985 (cd_nom 138237)

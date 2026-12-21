@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Cerinthe alpina Kit., 1814 (cd_nom 90244)
+- Cerinthe aspera subsp. alpina (Kit.) Bonnier & Layens, 1894 (cd_nom 133170)
+- Cerinthe glabra subsp. pyrenaica (Arv.-Touv.) Kerguélen, 1993 (cd_nom 133174)
+- Cerinthe glabra subsp. tatrica Hadač, 1960 (cd_nom 133175)
+- Cerinthe glabra var. alpina (Kit.) St.-Lag., 1889 (cd_nom 145440)
+- Cerinthe pyrenaica Arv.-Touv., 1871 (cd_nom 90261)

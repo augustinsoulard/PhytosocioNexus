@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella laevigata proles nicaeensis (Jord.) Rouy & Foucaud, 1895 (cd_nom 152833)
+- Biscutella nicaeensis Jord., 1864 (cd_nom 86057)

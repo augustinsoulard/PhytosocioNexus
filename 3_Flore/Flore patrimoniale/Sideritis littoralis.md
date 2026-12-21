@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Sideritis endressii subsp. littoralis (Timb.-Lagr.) D.Rivera & Obón, 1994 (cd_nom 154931)
+- Sideritis endressii var. littoralis (Timb.-Lagr.) Gaut., 1897 (cd_nom 151687)
+- Sideritis endressii var. littoralis (Timb.-Lagr.) Nyman, 1881 (cd_nom 154566)
+- Sideritis hirsuta auct. non L., 1753, sensu Timb.-Lagr., 1872 (cd_nom 160091)
+- Sideritis platyphylla Gand., 1889 (cd_nom 123313)
+- Sideritis ruscinonensis Gand., 1889 (cd_nom 123327)

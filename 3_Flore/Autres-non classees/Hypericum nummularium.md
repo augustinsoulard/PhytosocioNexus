@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Adenosepalum nummularium (L.) Fourr., 1868 (cd_nom 80178)
+- Hypericum nummulariifolium Bubani, 1901 (cd_nom 103307)

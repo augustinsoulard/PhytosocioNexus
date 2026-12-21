@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La lentille d'eau minuscule montre une croissance exponentielle et donc une grande productivité de biomasse. Les tapis denses de plusieurs centimètres d'épaisseur peuvent provoquer des cas d'anoxie en empêchant les échanges gazeux entre l'air et l'eau et en filtrant le passage de la lumière. Ils peuvent entraîner la disparition de la faune et la flore aquatiques indigènes locales.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Cette espèce limite fortement les potentialités d'activités piscicoles et de pêche et crée une gène physique pour les activités de baignade et de navigation.
-**Aspects positifs** : **D'après la bibliographie : **Du fait de leurs similitudes morphologiques et écologiques, il est fort probable que cette espèce ait les mêmes effets positifs que les lentilles d'eau indigènes, mais peu d’études ont été menées à ce sujet pour l’instant.
+**Impacts écologiques** : **D'après la bibliographie:** La lentille d'eau minuscule montre une croissance exponentielle et donc une grande productivité de biomasse. Les tapis denses de plusieurs centimètres d'épaisseur peuvent provoquer des cas d'anoxie en empêchant les échanges gazeux entre l'air et l'eau et en filtrant le passage de la lumière. Ils peuvent entraîner la disparition de la faune et la flore aquatiques indigènes locales.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Cette espèce limite fortement les potentialités d'activités piscicoles et de pêche et crée une gène physique pour les activités de baignade et de navigation.
+**Aspects positifs** : **D'après la bibliographie:** Du fait de leurs similitudes morphologiques et écologiques, il est fort probable que cette espèce ait les mêmes effets positifs que les lentilles d'eau indigènes, mais peu d’études ont été menées à ce sujet pour l’instant.
 
 **Gestion** :
 - **Prévention** : **Éviter** d'introduire cette espèce dans les milieux naturels.
@@ -77,9 +77,9 @@ En ce qui concerne le devenir des plantes récoltées, l’épandage agricole pe
 - **Vivian-Smith G., Stiles E.W., 1994**. Dispersal of salt marsh seeds on the feet and feathers of waterfowl. *Wetlands,* 14, 316–319 (1994). https://doi.org/10.1007/BF03160638
 - **Zambettakis C., 2016**. Lentille d’eau minuscule [en ligne]. Conservatoire botanique national de Brest. 4 p. Disponible sur : http://www.cbnbrest.fr/site/pdf/Lentilles.pdf (page consultée le 6 octobre 2016)
 
-**Citation recommandée** : **CBNMed, 2021**. Lemna minuta [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Lemna minuta* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, MR, MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=105433)
 
@@ -101,3 +101,12 @@ En ce qui concerne le devenir des plantes récoltées, l’épandage agricole pe
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lemna abbreviata (Hegelm.) Hegelm., 1895 (cd_nom 1048304)
+- Lemna minima Humb. ex Phil., 1864 (cd_nom 619823)
+- Lemna minima (Hegelm.) Phil. ex Hegelm., 1895 (cd_nom 639291)
+- Lemna minuscula Herter, 1954 (cd_nom 105432)
+- Lemna valdiviana auct. non Phil., 1864, sensu Lawalrée, 1980 (cd_nom 105443)
+- Lemna valdiviana var. abbreviata Hegelm., 1878 (cd_nom 637796)
+- Lemna valdiviana var. minima Hegelm., 1868 (cd_nom 637797)

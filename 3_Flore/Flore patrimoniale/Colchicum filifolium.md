@@ -39,3 +39,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Merendera bulbocodium subsp. filifolia (Cambess.) Bonnier & Layens, 1894 (cd_nom 137800)
+- Merendera filifolia Cambess., 1827 (cd_nom 108374)

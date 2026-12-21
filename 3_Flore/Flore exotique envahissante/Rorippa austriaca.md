@@ -50,3 +50,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Armoracia austriaca (Crantz) Wimm., 1841 (cd_nom 83864)
+- Brachiolobos austriacus (Crantz) Schur, 1866 (cd_nom 86230)
+- Chamaelinum austriacum (Crantz) Host, 1831 (cd_nom 90444)
+- Cochlearia austriaca (Crantz) Vis., 1850 (cd_nom 92034)
+- Crucifera roripa E.H.L.Krause, 1902 (cd_nom 93406)
+- Leioligo austriacum (Crantz) Opiz, 1852 (cd_nom 105414)
+- Myagrum austriacum (Crantz) Jacq., 1764 (cd_nom 108926)
+- Myagrum crantzii Vitman, 1790 (cd_nom 108936)
+- Nasturtium austriacum Crantz, 1762 (cd_nom 109397)
+- Nasturtium camelinae Fisch. & C.A.Mey., 1835 (cd_nom 109402)

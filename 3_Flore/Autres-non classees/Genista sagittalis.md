@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Chamaespartium sagittale (L.) P.E.Gibbs, 1968 (cd_nom 90526)
+- Chamaespartium sagittale subsp. sagittale (L.) P.E.Gibbs, 1968 (cd_nom 619525)
+- Cytisus sagittalis (L.) W.D.J.Koch, 1837 (cd_nom 94162)
+- Genista herbacea Lam., 1779 (cd_nom 99757)
+- Genista minima Bubani, 1899 (cd_nom 99782)
+- Genista sagittalis subsp. sagittalis L., 1753 (cd_nom 134989)
+- Genistella racemosa Moench, 1794 (cd_nom 99845)
+- Genistella sagittalis (L.) Gams, 1923 (cd_nom 99846)
+- Genistella sagittalis subsp. delphinensis (Verl.) P.Fourn., 1936 (cd_nom 134999)
+- Pterospartum sagittale (L.) Willk., 1877 (cd_nom 116303)
+- Salzwedelia sagittalis (L.) G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 120710)
+- Spartium sagittale (L.) Roth, 1788 (cd_nom 124466)
+- Syspone sagittalis (L.) Griseb., 1843 (cd_nom 125393)
+- Telinaria sagittalis (L.) C.Presl, 1845 (cd_nom 125852)

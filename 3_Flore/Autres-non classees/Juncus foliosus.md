@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Agathryon foliosum (Desf.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052333)
+- Juncus bufonius subsp. foliosus (Desf.) Arcang., 1882 (cd_nom 136923)
+- Juncus bufonius var. major Boiss., 1842 (cd_nom 147902)
+- Juncus riphaenus Pau & Font Quer, 1930 (cd_nom 104313)

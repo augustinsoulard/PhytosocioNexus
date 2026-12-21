@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Dactylorhiza elata subsp. ambigua (Martrin-Donos) Kreutz, 2004 (cd_nom 719228)
+- Dactylorhiza elata var. ambigua (Martrin-Donos) Soó, 1962 (cd_nom 719324)
+- Dactylorhiza elata var. occitanica (Geniez, Melki, Pain & Soca) P.Delforge, 2011 (cd_nom 1054644)
+- Orchis ambigua Martrin-Donos, 1864 (cd_nom 1054645)
+- Orchis elata subsp. ambigua (Martrin-Donos) Soó, 1927 (cd_nom 138372)
+- Orchis latifolia var. ambigua (Martrin-Donos) Rouy, 1912 (cd_nom 154451)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Valeriana celtica subsp. pennina Vierh. (cd_nom 620994)
+- Valeriana saxatilis auct. non L., 1753, sensu Vill., 1787 (cd_nom 128436)
+- Valeriana verticillata Clairv., 1811 (cd_nom 128450)

@@ -19,3 +19,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Serapias x forestieri Rouy, 1912 (cd_nom 122850)
+- Serapias x grenieri K.Richt., 1890 (cd_nom 122853)
+- Serapias x linguoides H. Lév., 1917 (cd_nom 122859)
+- Serapias x philippi Rouy, 1912 (cd_nom 122864)
+- Serapias x semicolumnae E.G.Camus & A.Camus, 1927 (cd_nom 122871)

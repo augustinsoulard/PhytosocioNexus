@@ -40,3 +40,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Allium anguinum Bubani, 1902 (cd_nom 81315)
+- Allium longibulbum Dulac, 1867 (cd_nom 81420)
+- Allium plantagineum Lam., 1779 (cd_nom 81478)
+- Allium reticulatum St.-Lag., 1880 (cd_nom 81494)
+- Anguinum victorialis (L.) Fourr., 1869 (cd_nom 82745)
+- Berenice victorialis (L.) Salisb., 1866 (cd_nom 1041049)
+- Caloscordum victorialis (L.) Banfi & Galasso, 2011 (cd_nom 1040997)
+- Cepa victorialis (L.) Moench, 1794 (cd_nom 89916)
+- Geboscon lanceolatum Raf., 1840 (cd_nom 99703)
+- Geboscon triphylum Raf., 1840 (cd_nom 99705)
+- Loncostemon victorialis (L.) Raf., 1837 (cd_nom 106547)

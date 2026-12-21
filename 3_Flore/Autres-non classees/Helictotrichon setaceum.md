@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Arrhenatherum sempervirens subsp. setaceum (Vill.) Breistr., 1961 (cd_nom 131696)
+- Arrhenatherum setaceum (Vill.) Potztal, 1951 (cd_nom 83925)
+- Avena intermedia Belli ex Colla, 1836 (cd_nom 85281)
+- Avena leiocolea Gola, 1912 (cd_nom 85289)
+- Avena sempervirens var. leiocolea (Gola) Fiori, 1923 (cd_nom 144196)
+- Avena sempervirens var. setacea (Vill.) Fiori & Paol., 1896 (cd_nom 144198)
+- Avena setacea Vill., 1779 (cd_nom 85368)
+- Avena subulata Lam., 1791 (cd_nom 85380)
+- Avenastrum setaceum (Vill.) Vierh., 1914 (cd_nom 85414)
+- Avenula setacea (Vill.) Dumort. ex E.Salisb., 1947 (cd_nom 85444)
+- Helictotrichon setaceum var. leiocoleum (Gola) Gervais, 1973 (cd_nom 147624)
+- Helictotrichon setaceum var. setaceum (Vill.) Henrard, 1940 (cd_nom 160084)
+- Heuffelia setacea (Vill.) Schur, 1866 (cd_nom 101526)
+- Stipavena setacea (Vill.) Vierh., 1906 (cd_nom 125202)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Leontodon hastilis var. opimus W.D.J.Koch (cd_nom 719344)

@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cupressus fragrans Kellogg, 1856 (cd_nom 93575)
+- Cupressus lawsoniana A.Murray bis, 1855 (cd_nom 93582)

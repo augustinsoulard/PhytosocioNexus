@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium cerinthoides subsp. brachycerinthe Zahn, 1921 (cd_nom 135514)
+- Hieracium decipiens Monnier ex Froel., 1838 (cd_nom 101891)
+- Hieracium godronianum Timb.-Lagr. & Jeanb., 1879 (cd_nom 102025)
+- Hieracium grenieri Jeanb. & Timb.-Lagr., 1864 (cd_nom 102035)
+- Hieracium milleri Link, 1822 (cd_nom 102212)
+- Hieracium panduriforme Timb.-Lagr., 1871 (cd_nom 102305)
+- Hieracium scotocerinthe Arv.-Touv., 1913 (cd_nom 102520)

@@ -41,3 +41,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Stachys hirta var. parviflora de Noé ex Bory & Durieu, 1848 (cd_nom 1036892)

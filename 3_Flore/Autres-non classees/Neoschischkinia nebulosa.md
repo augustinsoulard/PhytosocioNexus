@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Agrostis nebulosa Boiss. & Reut., 1842 (cd_nom 80683)

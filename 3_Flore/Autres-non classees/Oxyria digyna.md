@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Acetosa digyna (L.) Mill., 1768 (cd_nom 79834)
+- Donia digyna (L.) R.Br., 1821 (cd_nom 95201)
+- Donia sapida R.Br., 1843 (cd_nom 95202)
+- Lapathum digynum (L.) Lam., 1779 (cd_nom 104951)
+- Oxyria acida Hook. & Arn., 1850 (cd_nom 111959)
+- Oxyria elatior Meisn., 1832 (cd_nom 111961)
+- Oxyria reniformis Hook., 1821 (cd_nom 111962)
+- Oxyria rotundifolia Gray, 1821 (cd_nom 111963)
+- Rheum digynum (L.) Wahlenb., 1812 (cd_nom 1006664)
+- Rumex digynus L., 1753 (cd_nom 119479)
+- Rumex reniformis Radde, 1861 (cd_nom 119576)

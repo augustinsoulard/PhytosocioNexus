@@ -33,3 +33,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Genista europaea (L.) E.H.L.Krause, 1901 (cd_nom 99752)
+- Ulex talenceanus Gand., 1885 (cd_nom 1012275)

@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 2
+
+## Synonymes
+- Cervaria alsatica (L.) Gaudin, 1828 (cd_nom 90272)
+- Cnidium alsaticum (L.) Spreng., 1813 (cd_nom 92009)
+- Johrenia pichleri Boiss., 1888 (cd_nom 104055)
+- Peucedanum alsaticum L., 1762 (cd_nom 112839)
+- Peucedanum lubimenkoanum Kotov, 1938 (cd_nom 112862)
+- Pteroselinum alsaticum (L.) Rchb., 1832 (cd_nom 116296)
+- Selinum alsaticum (L.) Crantz, 1767 (cd_nom 122312)
+- Taeniopetalum peucedanoides Bunge, 1851 (cd_nom 125399)

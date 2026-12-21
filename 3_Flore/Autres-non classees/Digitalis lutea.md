@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Digitalis acuta Moench, 1794 (cd_nom 94937)
+- Digitalis nutans Gaterau, 1789 (cd_nom 94953)
+- Digitalis parviflora Lam., 1779 (cd_nom 94957)

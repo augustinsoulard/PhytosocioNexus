@@ -36,3 +36,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine glabella Jord. & Fourr., 1868 (cd_nom 81735)
+- Alsine pallida Dumort., 1827 (cd_nom 81765)
+- Stellaria abortiva Naudin, 1846 (cd_nom 124962)
+- Stellaria apetala auct. non Ucria, 1796 (cd_nom 162643)
+- Stellaria boraeana Jord., 1852 (cd_nom 124975)
+- Stellaria glabella Jord. & Fourr., 1866 (cd_nom 124994)
+- Stellaria media proles boraeana (Jord.) Bonnier (cd_nom 161686)
+- Stellaria media subsp. alsinoides Schleich. ex Gremli, 1874 (cd_nom 141438)
+- Stellaria media subsp. apetala Čelak., 1881 (cd_nom 141439)
+- Stellaria media subsp. boraeana (Jord.) Sudre, 1907 (cd_nom 141440)
+- Stellaria media subsp. humilis Sarato ex Arcang., 1882 (cd_nom 141445)
+- Stellaria media subsp. pallida (Dumort.) Asch. & Graebn., 1898 (cd_nom 141451)
+- Stellaria media var. apetala auct. non (Ucria) Gaudin, 1828, sensu P.Fourn., 1936 (cd_nom 152040)
+- Stellaria media var. glabella Rouy & Foucaud, 1896 (cd_nom 152044)
+- Stellaria media var. minor Rouy & Foucaud, 1896 (cd_nom 152045)
+- Stellaria media var. pallida (Dumort.) P.Fourn., 1936 (cd_nom 152048)

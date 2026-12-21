@@ -49,3 +49,19 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Cataputia major Ludw., 1760 (cd_nom 89342)
+- Cataputia minor Ludw., 1760 (cd_nom 89343)
+- Ricinus africanus Mill., 1768 (cd_nom 117804)
+- Ricinus badius Rchb., 1824 (cd_nom 117805)
+- Ricinus europaeus T.Nees, 1835 (cd_nom 117807)
+- Ricinus glaucus Hoffmanns., 1824 (cd_nom 117808)
+- Ricinus inermis Mill., 1768 (cd_nom 117809)
+- Ricinus lividus Jacq., 1781 (cd_nom 117810)
+- Ricinus minor Mill., 1768 (cd_nom 117811)
+- Ricinus rugosus Mill., 1768 (cd_nom 117812)
+- Ricinus scaber Bertol. ex Moris, 1827 (cd_nom 117813)
+- Ricinus speciosus Burm.f., 1768 (cd_nom 117814)
+- Ricinus spectabilis Blume, 1825 (cd_nom 117815)
+- Ricinus viridis Willd., 1805 (cd_nom 117816)

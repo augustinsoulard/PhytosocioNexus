@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cardia prostrata (L.) Dulac, 1867 (cd_nom 88034)
+- Uranostachys prostrata (L.) Fourr., 1869 (cd_nom 128245)
+- Veronica austriaca var. prostrata (L.) Kauffm., 1866 (cd_nom 963504)
+- Veronica pilosa L., 1763 (cd_nom 128959)
+- Veronica prostrata subsp. prostrata L., 1762 (cd_nom 142156)
+- Veronica teucrium subsp. prostrata (L.) Bonnier & Layens, 1894 (cd_nom 142179)
+- Veronica teucrium subsp. prostrata (L) Rouy, 1909 (cd_nom 1037167)

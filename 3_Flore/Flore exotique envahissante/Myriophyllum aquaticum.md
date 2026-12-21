@@ -39,10 +39,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Les populations denses de myriophylle du Brésil monopolisent rapidement l'espace et les ressources (notamment en lumière en surface) des milieux colonisés (soit des milieux stagnants ou à faible courant : mares, fossés, étangs, bras morts, méandres, etc.). Elles entrent ainsi en concurrence avec les espèces indigènes et peuvent diminuer la diversité spécifique locale, ce qui est problématique pour les habitats fragiles de zones humides. Elles menacent la faune aquatique en causant une asphyxie du milieu aquatique due aux tapis denses qui limitent la diffusion de l'oxygène de l'air dans l'eau. La plante accélère l'eutrophisation et l'envasement du milieu aquatique car elle dépérit en partie l'hiver.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les populations denses peuvent réduire la valeur récréative des plans d'eau (qui ont tendance à s'envaser et se combler). Ces populations denses rendent difficile l'écoulement de l'eau et des sédiments ce qui gène le tourisme nautique (la circulation sur les voies d'eau), les activités de loisir (la pêche, la chasse, etc.) et la gestion hydraulique des zones aquatiques envahies (drainage par exemple). Le myriophylle du Brésil, en gênant l'écoulement de l'eau, peut entraîner des risques d'inondation.
-**Aspects positifs** : **D'après la bibliographie : **Cette espèce a beaucoup été utilisée en aquariophilie pour l'ornementation des bassins et aquariums.
+**Impacts écologiques** : **D'après la bibliographie:** Les populations denses de myriophylle du Brésil monopolisent rapidement l'espace et les ressources (notamment en lumière en surface) des milieux colonisés (soit des milieux stagnants ou à faible courant : mares, fossés, étangs, bras morts, méandres, etc.). Elles entrent ainsi en concurrence avec les espèces indigènes et peuvent diminuer la diversité spécifique locale, ce qui est problématique pour les habitats fragiles de zones humides. Elles menacent la faune aquatique en causant une asphyxie du milieu aquatique due aux tapis denses qui limitent la diffusion de l'oxygène de l'air dans l'eau. La plante accélère l'eutrophisation et l'envasement du milieu aquatique car elle dépérit en partie l'hiver.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les populations denses peuvent réduire la valeur récréative des plans d'eau (qui ont tendance à s'envaser et se combler). Ces populations denses rendent difficile l'écoulement de l'eau et des sédiments ce qui gène le tourisme nautique (la circulation sur les voies d'eau), les activités de loisir (la pêche, la chasse, etc.) et la gestion hydraulique des zones aquatiques envahies (drainage par exemple). Le myriophylle du Brésil, en gênant l'écoulement de l'eau, peut entraîner des risques d'inondation.
+**Aspects positifs** : **D'après la bibliographie:** Cette espèce a beaucoup été utilisée en aquariophilie pour l'ornementation des bassins et aquariums.
 
 **Gestion** :
 - **Prévention** : Éviter d'acheter cette espèce pour l'ornement des étangs, bassins et des aquariums. Le myriophylle du Brésil est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -118,9 +118,9 @@ De même, l'arrachage manuel présente des avantages (impact faible sur le milie
 - **Val'hor, 2020.** *Myriophyllum aquaticum* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Vermeil M., 2004.** Elaboration d'un outil d'évaluation de l'impact des végétaux exotiques envahissants sur les communautés et espèces végétales autochtones. DESS Biodiversité et Ingénierie des zons humides. Université d'Angers. 42 p. + annexes.
 
-**Citation recommandée** : **CBNMed, 2021**. Myriophyllum aquaticum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Myriophyllum aquaticum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, PS, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=109141)
 
@@ -142,3 +142,8 @@ De même, l'arrachage manuel présente des avantages (impact faible sur le milie
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Enydria aquatica Vell., 1829 (cd_nom 96097)
+- Myriophyllum brasiliense Cambess., 1830 (cd_nom 109142)
+- Myriophyllum proserpinacoides Gillies ex Hook. & Arn., 1833 (cd_nom 109148)

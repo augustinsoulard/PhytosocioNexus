@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Hyacinthoides x variabilis P.D.Sell, 1996 (cd_nom 621483)
+- Scilla campanulata sensu hort. (cd_nom 789173)

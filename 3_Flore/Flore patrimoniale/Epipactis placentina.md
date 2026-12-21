@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Epipactis muelleri subsp. cerritae Grasso, 1994 (cd_nom 134161)

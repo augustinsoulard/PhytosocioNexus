@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus aristatus subsp. nevadensis auct. non (Boiss.) Bonnier, 1914, sensu Bonnier (cd_nom 131903)
+- Astragalus nevadensis auct. non Boiss., 1843 (cd_nom 84874)
+- Astragalus nevadensis subsp. catalaunicus Braun-Blanq., 1945 (cd_nom 154715)
+- Astragalus sempervirens subsp. nevadensis auct. non (Boiss.) P.Monts., 1949, sensu Cartier & Guin., 1984 (cd_nom 131927)

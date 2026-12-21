@@ -49,3 +49,21 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Chaetochloa ambigua (Guss.) Scribn. & Merr., 1900 (cd_nom 90363)
+- Chamaeraphis italica var. ambigua (Guss.) Kuntze, 1891 (cd_nom 145468)
+- Panicum ambiguum (Guss.) Hausskn., 1875 (cd_nom 112090)
+- Panicum decipiens E.H.L.Krause, 1912 (cd_nom 112128)
+- Panicum verticillatum var. ambiguum Guss., 1827 (cd_nom 149203)
+- Setaria ambigua (Guss.) Guss., 1843 (cd_nom 123104)
+- Setaria ambigua var. major Bujor., 1942 (cd_nom 151627)
+- Setaria decipiens K.F.Schimp., 1857 (cd_nom 123110)
+- Setaria decipiens K.F.Schimp. ex Asch., 1864 (cd_nom 620700)
+- Setaria glauca var. ambigua (Guss.) Bouvier, 1878 (cd_nom 154553)
+- Setaria gussonei Kerguélen, 1975 (cd_nom 123120)
+- Setaria verticillata subsp. ambigua (Guss.) Arcang., 1882 (cd_nom 141061)
+- Setaria verticilliformis Dumort., 1827 (cd_nom 123155)
+- Setaria viridis subsp. ambigua (Guss.) Trab., 1895 (cd_nom 141064)
+- Setaria viridis var. ambigua (Guss.) Coss. & Durieu, 1855 (cd_nom 151658)
+- Setaria viridoides H.Lév., 1917 (cd_nom 123157)

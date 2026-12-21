@@ -20,3 +20,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Spergula echinosperma (Čelak.) E.H.L.Krause, 1901 (cd_nom 999655)
+- Spergula rubra subsp. radiata Maire, 1932 (cd_nom 141362)
+- Spergularia rubra subsp. echinosperma Čelak., 1881 (cd_nom 141377)

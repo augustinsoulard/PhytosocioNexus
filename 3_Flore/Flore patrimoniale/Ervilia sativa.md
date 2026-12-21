@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ervum ervilia L., 1753 (cd_nom 97098)
+- Ervum plicatum Moench, 1794 (cd_nom 97115)
+- Rhynchium plicatum Dulac, 1867 (cd_nom 117724)
+- Vicia ervilia (L.) Willd., 1802 (cd_nom 129166)

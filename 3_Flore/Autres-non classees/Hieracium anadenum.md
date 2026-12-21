@@ -21,3 +21,8 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium armerioides subsp. anadenum (Burnat & Gremli) Zahn, 1916 (cd_nom 135392)
+- Hieracium subnivale proles anadenum (Burnat & Gremli) Rouy, 1905 (cd_nom 153334)
+- Hieracium subnivale var. anadenum Burnat & Gremli, 1883 (cd_nom 619705)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Artemisia gallica Willd., 1803 (cd_nom 83971)
+- Artemisia maritima proles gallica (Willd.) Rouy, 1903 (cd_nom 152780)
+- Artemisia maritima subsp. gallica (Willd.) Corb., 1894 (cd_nom 131728)
+- Artemisia maritima subsp. gallica P.Fourn., 1939 (cd_nom 131729)
+- Artemisia maritima var. gallica (Willd.) W.D.J.Koch, 1844 (cd_nom 143891)
+- Seriphidium caerulescens subsp. gallicum (Willd.) Soják, 1983 (cd_nom 141015)
+- Seriphidium caerulescens var. gallicum (Willd.) Y.R.Ling, 1991 (cd_nom 618813)

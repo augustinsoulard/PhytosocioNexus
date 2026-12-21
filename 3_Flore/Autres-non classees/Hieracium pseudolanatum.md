@@ -30,3 +30,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium colophyllum subsp. pseudolanatum (Arv.-Touv.) Nägeli & Peter, 1889 (cd_nom 968379)
+- Hieracium pellitum subsp. pseudolanatum (Arv.-Touv.) Zahn, 1907 (cd_nom 968592)
+- Hieracium pseudolanatum Arv.-Touv., 1913 (cd_nom 136099)

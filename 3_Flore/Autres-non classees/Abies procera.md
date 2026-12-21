@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Abies nobilis (Douglas ex D. Don) Lindl., 1833 (cd_nom 79344)
+- Pinus nobilis Douglas ex D.Don, 1832 (cd_nom 618642)

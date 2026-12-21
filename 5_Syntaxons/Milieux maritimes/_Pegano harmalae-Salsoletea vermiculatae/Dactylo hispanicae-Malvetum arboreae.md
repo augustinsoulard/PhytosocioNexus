@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : groupement nitrophile à Lavatera arborea et Dactylis hispanica Knoerr 1960 nom. inval. (art. 3c). 
 
 **Description :** Végétation exubérante, au recouvrement presque total, structurée par [[Malva arborea]] autour de laquelle une strate herbacée pérenne dominée par [[Dactylis glomerata subsp. hispanica]] se développe. 
 
@@ -26,3 +25,6 @@ Précision dynamique : Cette végétation semble dériver, par eutrophisation, d
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Dactylo%20hispanicae-Malvetum%20arboreae.png)
+
+## Synonymes
+- groupement nitrophile à Lavatera arborea et Dactylis hispanica Knoerr 1960 nom. inval. (art. 3c)

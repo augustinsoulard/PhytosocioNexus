@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Taraxacum erythrospermum subsp. brachyglossum Dahlst., 1905 (cd_nom 141515)

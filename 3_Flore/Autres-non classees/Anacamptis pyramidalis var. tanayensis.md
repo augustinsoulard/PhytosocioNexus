@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anacamptis pyramidalis subsp. tanayensis (Chenevard) P.Quentin, 1993 (cd_nom 131323)

@@ -20,3 +20,6 @@ auteurs:
 * **Indigénat (TAXREF v18)** : S
 * **Liste rouge nationale** : VU
 * **Protection** : nationale
+
+## Synonymes
+- Pimpinella cantabrica Bubani, 1899 (cd_nom 113560)

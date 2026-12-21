@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Frankenia ericifolia Salisb., 1796 (cd_nom 98896)
+- Frankenia hirsuta subsp. laevis (L.) P.Fourn., 1936 (cd_nom 134705)
+- Frankenia hirsuta var. laevis (L.) Boiss., 1867 (cd_nom 147159)
+- Frankenia laevis subsp. laevis L., 1753 (cd_nom 134707)

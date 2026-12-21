@@ -21,3 +21,10 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Hieracium pedatifolium auct. non Omang, 1910 (cd_nom 942686)
+- Hieracium umbrosum subsp. crepidopsis Zahn, 1906 (cd_nom 136461)
+- Hieracium umbrosum subsp. subexilentiforme Zahn, 1916 (cd_nom 136464)
+- Hieracium umbrosum subsp. subexilentum Zahn, 1906 (cd_nom 136465)
+- Hieracium umbrosum subsp. wimmeriforme Zahn (cd_nom 136467)

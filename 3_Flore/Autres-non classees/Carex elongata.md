@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex canescens Lam., 1789 (cd_nom 88409)
+- Carex divergens Thuill., 1799 (cd_nom 88479)
+- Carex elongata proles gebhardii (Willd.) Rouy, 1912 (cd_nom 152914)
+- Carex elongata subsp. gebhardii (Willd.) K.Richt., 1890 (cd_nom 132697)
+- Carex elongata var. gebhardii (Willd.) Asch., 1864 (cd_nom 145151)
+- Carex gebhardii Willd., 1805 (cd_nom 88533)
+- Carex multiceps Gaudin, 1804 (cd_nom 88696)
+- Carex multiculmis Ehrh., 1791 (cd_nom 88697)
+- Caricina elongata (L.) St.-Lag., 1889 (cd_nom 89129)
+- Vignea elongata (L.) Rchb., 1830 (cd_nom 129382)
+- Vignea gebhardii (Willd.) Rchb., 1830 (cd_nom 129384)

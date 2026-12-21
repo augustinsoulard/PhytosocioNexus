@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca halleri var. borderei (Hack.) Gaut., 1898 (cd_nom 146806)
+- Festuca ovina subsp. borderei Hack., 1882 (cd_nom 134573)

@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Sonchus asper subsp. nymanii (Tineo & Guss.) Hegi (cd_nom 160284)
+- Sonchus giganteus Shuttlew. (cd_nom 620775)
+- Sonchus glaucescens Jord., 1847 (cd_nom 124247)
+- Sonchus glaucescens subsp. giganteus Shuttlew. ex Rouy, 1905 (cd_nom 141306)
+- Sonchus glaucescens subsp. kralikii Rouy, 1905 (cd_nom 141307)
+- Sonchus nymanii Tineo & Guss., 1844 (cd_nom 124260)

@@ -35,3 +35,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Folliculigera caerulea (L.) Pasq., 1867 (cd_nom 98760)
+- Grammocarpus caeruleus (L.) Gasp., 1853 (cd_nom 100571)
+- Melilotus caeruleus (L.) Desr., 1798 (cd_nom 107900)
+- Melilotus hortensis Gaterau, 1789 (cd_nom 107913)
+- Sertula caerulea (L.) Kuntze, 1891 (cd_nom 122975)
+- Teliosma caerulea (L.) Alef. (cd_nom 125856)
+- Telis caerulea (L.) Kuntze, 1891 (cd_nom 125857)
+- Trifoliastrum caeruleum (L.) Moench, 1794 (cd_nom 127209)
+- Trifolium caeruleum L., 1753 (cd_nom 127254)
+- Trifolium melilotus-caeruleus L., 1753 (cd_nom 615068)

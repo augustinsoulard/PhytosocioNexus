@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lentiscus terebinthus (L.) Kuntze, 1891 (cd_nom 105473)
+- Lentiscus vulgaris Garsault, 1764 (cd_nom 1023680)
+- Pistacia crassifolia Salisb., 1796 (cd_nom 113742)
+- Pistacia terebinthina St.-Lag., 1880 (cd_nom 113747)
+- Pistacia terebinthus subsp. terebinthus L., 1753 (cd_nom 138859)
+- Pistacia terebinthus var. angustifolia Lecoq & Lamotte ex Lamotte, 1877 (cd_nom 1023682)
+- Pistacia terebinthus var. vulgaris Engl., 1883 (cd_nom 1023683)
+- Pistacia therebinthus Scop., 1771 (cd_nom 1023678)
+- Terebinthus vulgaris Fourr., 1868 (cd_nom 125906)
+- Terebinthus vulgaris Dum.Cours., 1811 (cd_nom 1023662)

@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Pinguicula crystallina subsp. crystallina Sm., 1806 (cd_nom 718594)

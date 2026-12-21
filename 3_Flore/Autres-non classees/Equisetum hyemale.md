@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Equisetum hyemale var. vulgare Döll, 1843 (cd_nom 1045613)
+- Hippochaete hyemalis (L.) Milde ex Bruhin, 1868 (cd_nom 102828)
+- Presla hyemalis (L.) Dulac, 1867 (cd_nom 115825)

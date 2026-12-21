@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Anaxeton foetidum (L.) Gaertn., 1791 (cd_nom 82363)
+- Gnaphalium argenteum Mill., 1768 (cd_nom 100441)
+- Gnaphalium foetidum L., 1753 (cd_nom 162323)
+- Xeranthemum corymbosum Lam., 1789 (cd_nom 130514)

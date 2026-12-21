@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera columnae (Jacq.) E.H.L.Krause, 1902 (cd_nom 93347)
+- Hesperis columnae (Jacq.) Kuntze, 1891 (cd_nom 101442)
+- Hesperis orientalis (L.) Kuntze, 1891 (cd_nom 101467)
+- Pachypodium columnae (Jacq.) Webb, 1838 (cd_nom 112012)
+- Phryne columnae (Jacq.) Bubani, 1901 (cd_nom 113281)
+- Sisymbrium columnae Jacq., 1776 (cd_nom 123810)
+- Sisymbrium columnae var. orientale (L.) DC., 1821 (cd_nom 151861)

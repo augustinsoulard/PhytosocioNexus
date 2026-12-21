@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Salicornietum emerici O. Bolòs 1962 ; Arthrocnemo glauci - Salicornietum emerici (O. Bolòs 1962) Géhu et al. 1978. 
 
 Physionomie : Végétation annuelle de 20-30 cm, d’extension réduite et d’expression estivo-automnale, largement dominée par [[Salicornia procumbens]] qui forme souvent des peuplements monospécifiques, prenant une teinte rougeâtre caractéristique à la fin de l’été. 
 
@@ -27,3 +26,7 @@ Précision dynamique : Végétation pionnière sans évolution potentielle dans 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Salicornietum%20emerici.png)
+
+## Synonymes
+- Salicornietum emerici O. Bolòs 1962
+- Arthrocnemo glauci - Salicornietum emerici (O. Bolòs 1962) Géhu et al. 1978

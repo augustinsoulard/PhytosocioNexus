@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens frondosa var. anomala Porter ex Fernald, 1903 (cd_nom 144286)
+- Bidens frondosa var. frondosa L., 1753 (cd_nom 144287)
+- Bidens melanocarpa Wiegand, 1899 (cd_nom 85969)

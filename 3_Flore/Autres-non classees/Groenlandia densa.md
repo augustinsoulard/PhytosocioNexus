@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Buccaferrea densa (L.) Bubani, 1902 (cd_nom 86843)
+- Potamogeton densus L., 1753 (cd_nom 115249)
+- Potamogeton densus subsp. oppositifolius (DC.) Bonnier & Layens, 1894 (cd_nom 139185)
+- Potamogeton densus subsp. serratus (L.) Arcang., 1882 (cd_nom 139186)
+- Potamogeton densus subsp. serratus K.Richt., 1890 (cd_nom 139187)
+- Potamogeton densus subsp. setaceus (L.) K.Richt., 1890 (cd_nom 139188)
+- Potamogeton densus var. angustifolius Mert. & W.D.J.Koch, 1823 (cd_nom 150008)
+- Potamogeton densus var. lancifolius Mert. & W.D.J.Koch, 1814 (cd_nom 150009)
+- Potamogeton densus var. laxifolius Gren. & Godr., 1856 (cd_nom 150010)
+- Potamogeton densus var. major G.Mey., 1836 (cd_nom 150011)
+- Potamogeton densus var. serratus Asch., 1864 (cd_nom 150012)
+- Potamogeton oppositifolius DC., 1805 (cd_nom 115289)
+- Potamogeton pauciflorus Lam., 1779 (cd_nom 115294)
+- Potamogeton serotinus W.D.J.Koch, 1844 (cd_nom 115312)
+- Potamogeton serratus L., 1753 (cd_nom 115315)

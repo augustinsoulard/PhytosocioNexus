@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Pulmonaria angustifolia auct. non L., 1753 (cd_nom 116411)
+- Pulmonaria angustifolia var. australis Murr, 1903 (cd_nom 620365)
+- Pulmonaria azurea auct. non Besser, 1809 (cd_nom 116413)
+- Pulmonaria visianii auct. non Degen & Lengyel, 1888 (cd_nom 952365)

@@ -49,3 +49,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Conyza blakei (Cabrera) Cabrera, 1953 (cd_nom 92376)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Z
+
+## Synonymes
+- Tulipa perrieri Marj. ex P.Fourn., 1935 (cd_nom 127949)

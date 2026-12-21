@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Androsace aretioides Heer ex Duby, 1844 (cd_nom 82482)
+- Androsace carnea subsp. obtusifolia (All.) Bonnier & Layens, 1894 (cd_nom 131369)

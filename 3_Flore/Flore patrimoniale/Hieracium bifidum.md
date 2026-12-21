@@ -22,3 +22,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Intérêt patrimonial PACA** : MODERE
+
+## Synonymes
+- Hieracium bifidum Kit., 1815 (cd_nom 101711)
+- Hieracium bifidum subsp. bifidum Kit. ex Hornem., 1815 (cd_nom 135437)
+- Hieracium bifidum subsp. pourriacense Zahn, 1916 (cd_nom 135459)

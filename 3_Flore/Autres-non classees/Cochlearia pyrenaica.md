@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Alyssum borzaeanum Coman & Nyár., 1927 (cd_nom 619145)
+- Cochlearia alpina (Bab.) H.C.Watson, 1847 (cd_nom 92027)
+- Cochlearia borzaeana (Coman & Nyár.) Pobed., 1971 (cd_nom 92036)
+- Cochlearia excelsa Zahlbr. ex Fritsch, 1908 (cd_nom 92041)
+- Cochlearia macrorrhiza (Schur) Pobed., 1968 (cd_nom 92051)
+- Cochlearia officinalis subsp. alpina (Bab.) Hook.f. (cd_nom 619144)
+- Cochlearia officinalis subsp. pyrenaica (DC.) Rouy & Foucaud, 1895 (cd_nom 133393)
+- Cochlearia officinalis var. alpina Bab., 1843 (cd_nom 619143)
+- Cochlearia officinalis var. macrorrhiza Schur, 1877 (cd_nom 619146)
+- Cochlearia officinalis var. pyrenaica (DC.) Gren. & Godr., 1848 (cd_nom 145639)
+- Cochlearia pyrenaica subsp. alpina (Bab.) Dalby, 1990 (cd_nom 133396)

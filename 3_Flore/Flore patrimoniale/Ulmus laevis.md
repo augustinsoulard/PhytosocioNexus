@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Ulmus ciliata Ehrh., 1790 (cd_nom 128159)
+- Ulmus effusa Willd., 1787 (cd_nom 128164)
+- Ulmus pedunculata Foug., 1787 (cd_nom 128182)
+- Ulmus racemosa Borkh., 1800 (cd_nom 128189)

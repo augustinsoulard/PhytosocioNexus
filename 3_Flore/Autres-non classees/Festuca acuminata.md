@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca frigidorum Gand., 1891 (cd_nom 98238)
+- Festuca pumila var. rigida Ducommun, 1869 (cd_nom 146947)
+- Festuca varia auct. non Haenke, 1788 (cd_nom 98597)
+- Festuca varia subsp. acuminata (Gaudin) K.Richt., 1890 (cd_nom 134648)
+- Festuca varia var. acuminata Hack., 1903 (cd_nom 147060)
+- Festuca varia var. acuminata (Gaudin) Nyman, 1855 (cd_nom 147061)
+- Festuca varia var. flavescens Nyman, 1882 (cd_nom 147066)

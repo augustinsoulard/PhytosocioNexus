@@ -34,3 +34,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Oncostema verna (Huds.) Speta, 1987 (cd_nom 110094)
+- Petranthe verna (Huds.) Salisb., 1866 (cd_nom 1048984)
+- Scilla alliifolia Lapeyr., 1813 (cd_nom 121599)
+- Scilla verna Huds., 1778 (cd_nom 121665)
+- Scilla vernalis Salisb., 1796 (cd_nom 121666)
+- Stellaris verna (Huds.) Bubani, 1902 (cd_nom 125065)

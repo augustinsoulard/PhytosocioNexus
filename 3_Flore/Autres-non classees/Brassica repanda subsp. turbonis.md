@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Brassica saxatilis var. turbonis P.Monts., 1953 (cd_nom 144399)

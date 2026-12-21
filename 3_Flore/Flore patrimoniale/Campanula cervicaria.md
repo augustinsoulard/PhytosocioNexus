@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula cerviana Pall., 1776 (cd_nom 87619)
+- Campanula echiifolia Gilib., 1782 (cd_nom 87632)
+- Campanula echiifolia Rupr., 1856 (cd_nom 87633)
+- Syncodon cervicaria (L.) Fourr., 1869 (cd_nom 125376)

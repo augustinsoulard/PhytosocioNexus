@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Adiantum capillaceum Dulac, 1867 (cd_nom 80197)
+- Adiantum capillus-veneris var. microphyllum Rey-Pailh., 1895 (cd_nom 967553)
+- Adiantum coriandrifolium Lam., 1779 (cd_nom 80199)
+- Adiantum cuneifolium Stokes, 1812 (cd_nom 80200)
+- Adiantum fontanum Salisb., 1796 (cd_nom 80201)
+- Adiantum modestum Underw., 1901 (cd_nom 80203)
+- Adiantum trifidum Willd. ex Bolle, 1855 (cd_nom 80206)

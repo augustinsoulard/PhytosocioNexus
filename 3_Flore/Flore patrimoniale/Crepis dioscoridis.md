@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Choeroseris heterosperma Link, 1829 (cd_nom 90937)
+- Crepis croatica Hornem., 1819 (cd_nom 93028)
+- Crepis dentata Gaterau, 1789 (cd_nom 93034)
+- Crepis globifera Haller f., 1818 (cd_nom 93048)
+- Crepis tomentosa Moench, 1794 (cd_nom 93145)
+- Crepis tubiformis Halácsy, 1902 (cd_nom 93149)
+- Endoptera dioscoridis (L.) DC., 1838 (cd_nom 96076)
+- Gatyona dioscoridis (L.) Dumort., 1827 (cd_nom 99672)
+- Gatyona globulifera Cass., 1820 (cd_nom 99673)
+- Hieracioides dioscoridis (L.) Kuntze, 1891 (cd_nom 101557)

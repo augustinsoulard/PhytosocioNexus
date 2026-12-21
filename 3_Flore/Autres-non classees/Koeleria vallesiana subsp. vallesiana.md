@@ -36,3 +36,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Airochloa pubescens Link, 1827 (cd_nom 80942)
+- Koeleria alpicola Godr. & Gren., 1856 (cd_nom 104599)
+- Koeleria cristata var. pubescens (Link) Mutel, 1837 (cd_nom 154420)
+- Koeleria linkii Kunth, 1833 (cd_nom 104641)
+- Koeleria setacea var. alpicola (Godr. & Gren.) Fiori, 1896 (cd_nom 148001)
+- Koeleria setacea var. ciliata Godr., 1856 (cd_nom 148002)
+- Koeleria setacea var. glabra Godr., 1856 (cd_nom 148003)
+- Koeleria setacea var. lobulata Bonhomme ex A.Bras, 1877 (cd_nom 148005)
+- Koeleria vallesiana subsp. alpicola (Godr. & Gren.) Asch. & Graebn., 1900 (cd_nom 137040)
+- Koeleria vallesiana var. acuminata Domin, 1907 (cd_nom 148007)
+- Koeleria vallesiana var. alpicola (Godr. & Gren.) Husn., 1897 (cd_nom 148008)
+- Koeleria vallesiana var. ciliata (Godr.) Domin, 1904 (cd_nom 148009)
+- Koeleria vallesiana var. ciliata (Godr.) Carreras, 1986 (cd_nom 148010)
+- Koeleria vallesiana var. cinerea Bouvier, 1878 (cd_nom 148011)
+- Koeleria vallesiana var. elatior Domin, 1904 (cd_nom 148012)
+- Koeleria vallesiana var. glabriuscula Bouvier, 1878 (cd_nom 148013)
+- Koeleria vallesiana var. mutelii Gaudin ex Mutel, 1837 (cd_nom 148014)
+- Koeleria vallesiana var. tomentosa Mutel, 1837 (cd_nom 148016)
+- Koeleria vallesiana var. vallesiana (Honck.) Gaudin, 1808 (cd_nom 148018)

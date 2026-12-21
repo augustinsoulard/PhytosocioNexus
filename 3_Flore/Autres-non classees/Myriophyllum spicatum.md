@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Myriophyllum montanum Martrin-Donos, 1862 (cd_nom 109146)
+- Myriophyllum spicatum subsp. montanum (Martrin-Donos) Rouy & E.G.Camus, 1901 (cd_nom 137957)
+- Myriophyllum verticillatum subsp. spicatum (L.) Bonnier & Layens, 1894 (cd_nom 137960)

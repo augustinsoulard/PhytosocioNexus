@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Carduus acarna L., 1753 (cd_nom 88060)
+- Carlina acarna (L.) M.Bieb., 1808 (cd_nom 89146)
+- Carthamus canescens Lam., 1779 (cd_nom 89223)
+- Chamaeleon acarna (L.) Tausch, 1828 (cd_nom 90442)
+- Cirsium acarna (L.) Moench, 1802 (cd_nom 91273)
+- Cirsium canescens Lam. (cd_nom 91299)
+- Cirsium pisidium Wettst., 1890 (cd_nom 91388)
+- Cnicus acarna (L.) L., 1759 (cd_nom 91942)
+- Picnomon canescens Bubani, 1899 (cd_nom 113447)
+- Picnomon spinosum St.-Lag., 1880 (cd_nom 113448)

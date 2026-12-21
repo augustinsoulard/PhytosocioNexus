@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens boullui Rouy, 1903 (cd_nom 85942)
+- Bidens cannabina Lam., 1778 (cd_nom 85945)
+- Bidens hybrida Thuill., 1799 (cd_nom 85963)
+- Bidens orientalis Velen. ex Bornm., 1888 (cd_nom 85971)
+- Bidens pygmaea Kitt., 1844 (cd_nom 85976)
+- Bidens repens D.Don, 1825 (cd_nom 85979)
+- Bidens shimadai Hayata, 1919 (cd_nom 85980)
+- Bidens taquetii H.Lév. & Vaniot, 1910 (cd_nom 85982)
+- Bidens trifida Roxb., 1832 (cd_nom 85985)
+- Bidens tripartita f. minor Wimm. & Grab. (cd_nom 618872)

@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Conyza saxatilis L., 1763 (cd_nom 92396)
+- Gnaphalium uniflorum Mill., 1768 (cd_nom 100522)
+- Gnaphalon saxatile (L.) Lowe, 1868 (cd_nom 100529)
+- Phagnalon lagascae Cass., 1819 (cd_nom 112931)
+- Phagnalon methanicum Hausskn., 1887 (cd_nom 112932)
+- Phagnalon saxatile proles lagascae (Cass.) Rouy, 1903 (cd_nom 153617)
+- Phagnalon saxatile proles telonense (Jord. & Fourr.) Rouy, 1903 (cd_nom 153618)
+- Phagnalon saxatile var. lagascae (Cass.) P.Fourn., 1939 (cd_nom 149317)
+- Phagnalon saxatile var. telonense (Jord. & Fourr.) P.Fourn., 1939 (cd_nom 149318)
+- Phagnalon sordidum subsp. telonense (Jord. & Fourr.) Marnac & A.Reyn. (cd_nom 138679)
+- Phagnalon subdentatum Cass., 1826 (cd_nom 112937)
+- Phagnalon telonense Jord. & Fourr., 1868 (cd_nom 112938)

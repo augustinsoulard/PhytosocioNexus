@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus caesius var. pseudoidaeus Weihe, 1824 (cd_nom 150987)
+- Rubus x idaeoides Ruthe ex Focke, 1877 (cd_nom 119395)
+- Rubus x pseudoidaeus (Weihe) Lej., 1825 (cd_nom 119397)

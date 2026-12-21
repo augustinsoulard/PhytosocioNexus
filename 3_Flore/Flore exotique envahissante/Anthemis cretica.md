@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Anthemis montana L., 1763 (cd_nom 82860)

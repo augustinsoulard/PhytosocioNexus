@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 6
+
+## Synonymes
+- Stelin album (L.) Bubani, 1897 (cd_nom 124959)
+- Viscum album subsp. mali (Tubeuf) Janch., 1942 (cd_nom 142444)
+- Viscum album var. mali Tubeuf, 1923 (cd_nom 152610)
+- Viscum album var. platyspermum R.Keller, 1890 (cd_nom 152612)

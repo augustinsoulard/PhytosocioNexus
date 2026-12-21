@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Euphorbia dulcis subsp. angulata (Jacq.) Bonnier & Layens, 1894 (cd_nom 134360)
+- Euphorbia dulcis subsp. angulata (Jacq.) Rouy, 1910 (cd_nom 1009521)
+- Euphorbia nemoralis Kit., 1864 (cd_nom 97590)
+- Tithymalus angulatus (Jacq.) Raf., 1838 (cd_nom 126714)
+- Tithymalus angulatus (Jacq.) Dulac, 1867 (cd_nom 126715)

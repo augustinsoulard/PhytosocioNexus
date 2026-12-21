@@ -34,3 +34,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Chrysanthemum crassifolium (Lange) Guinea, 1980 (cd_nom 91036)
+- Chrysanthemum leucanthemum subsp. crassifolium (Lange) P.Fourn., 1939 (cd_nom 133270)
+- Leucanthemum ircutianum subsp. crassifolium (Lange) Vogt, 1991 (cd_nom 137247)
+- Leucanthemum pallens var. crassifolium Lange, 1861 (cd_nom 148171)
+- Leucanthemum vulgare subsp. crassifolium (Lange) Rouy, 1903 (cd_nom 137256)
+- Leucanthemum vulgare var. crassifolium (Lange) Merino, 1906 (cd_nom 148177)

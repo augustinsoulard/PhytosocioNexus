@@ -23,3 +23,8 @@ auteurs:
 * **Liste rouge nationale** : VU
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
 * **Intérêt patrimonial PACA** : TRES FORT
+
+## Synonymes
+- Erysimum aurigeranum Jeanb. & Timb.-Lagr., 1879 (cd_nom 97172)
+- Erysimum hieracifolium subsp. aurigeranum (Timb.-Lagr.) Bonnier, 1912 (cd_nom 134308)
+- Erysimum incanum auct. non Kunze, 1846 (cd_nom 97220)

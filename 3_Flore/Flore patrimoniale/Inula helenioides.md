@@ -41,3 +41,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Helenium helenioides (DC.) Kuntze, 1891 (cd_nom 100868)

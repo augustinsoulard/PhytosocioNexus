@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x arbostii E.G.Camus, 1891 (cd_nom 111030)
+- x Orchidactyla arbostii (E.G. Camus) Borsos & Soó, 1966 (cd_nom 130367)

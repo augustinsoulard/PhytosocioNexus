@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Oenothera lipsiensis Rostański & Gutte, 1971 (cd_nom 621479)

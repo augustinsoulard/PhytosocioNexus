@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Myosotis discolor subsp. balbisiana (Jord.) O.Bolòs & Vigo, 1983 (cd_nom 137910)
+- Myosotis lutea auct. non (Cav.) Pers, 1805, sensu Balbis, 1827 (cd_nom 1027249)
+- Myosotis lutea subsp. balbisiana (Jord.) Braun-Blanq., 1933 (cd_nom 154833)
+- Myosotis versicolor proles balbisiana (Jord.) Rouy, 1908 (cd_nom 153512)
+- Myosotis versicolor var. balbisiana (Jord.) Corb., 1894 (cd_nom 148830)
+- Myosotis versicolor var. lutea sensu St.-Lag., 1889 (cd_nom 148832)

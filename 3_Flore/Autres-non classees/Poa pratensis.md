@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Paneion pratense (L.) Lunell, 1915 (cd_nom 112074)
+- Poa angustifolia subsp. pratensis (L.) K.Richt., 1890 (cd_nom 138945)
+- Poa angustifolia var. pratensis (L.) Simonk., 1896 (cd_nom 621249)
+- Poa pratensis var. alpestris sensu P.Fourn., 1928 (cd_nom 149767)
+- Poa pratensis var. latifolia sensu P.Fourn., 1928 (cd_nom 149786)
+- Poa reptans Wulfen, 1858 (cd_nom 114352)

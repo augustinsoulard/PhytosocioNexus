@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 8
+
+## Synonymes
+- Androsaemum foetidum Castagne ex Bonnier & Layens, 1894 (cd_nom 82552)
+- Hypericum hircinum var. majus Aiton, 1789 (cd_nom 147795)

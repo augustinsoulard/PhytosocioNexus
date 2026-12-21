@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Festuca paniculata subsp. longiglumis (Litard.) Kerguélen, 1983 (cd_nom 134596)
+- Festuca paniculata subvar. longiglumis Litard., 1945 (cd_nom 153196)
+- Festuca spadicea subsp. longiglumis (Litard.) Kerguélen, 1975 (cd_nom 134637)

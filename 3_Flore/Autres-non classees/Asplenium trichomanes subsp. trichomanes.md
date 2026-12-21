@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium linnaei Soó, 1963 (cd_nom 84499)
+- Asplenium melanocaulon Willd., 1809 (cd_nom 84503)
+- Asplenium trichomanes subsp. bivalens D.E.Mey., 1962 (cd_nom 131847)
+- Asplenium trichomaniforme H.P. Fuchs, 1963 (cd_nom 84535)

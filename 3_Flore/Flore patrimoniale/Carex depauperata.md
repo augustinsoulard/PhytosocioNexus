@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Carex depauperata Gooden., 1794 (cd_nom 161930)
+- Carex monilifera Thuill., 1799 (cd_nom 88690)
+- Carex triflora Willd., 1794 (cd_nom 88920)
+- Carex ventricosa Curtis, 1790 (cd_nom 88937)
+- Trasus depauperatus (With.) Gray, 1821 (cd_nom 127093)

@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Erodium althaeoides Jord., 1852 (cd_nom 96881)
+- Erodium glutinosum Dulac, 1867 (cd_nom 96905)
+- Erodium malacoides subsp. malacoides (L.) L'Hér., 1789 (cd_nom 134255)
+- Erodium malacoides var. althaeoides (Jord.) Rouy, 1897 (cd_nom 146512)
+- Erodium malacoides var. althaeoides (Jord.) Nyman, 1878 (cd_nom 146513)
+- Erodium malacoides var. malacoides (L.) L'Hér., 1789 (cd_nom 146514)
+- Erodium malvaceum Jord., 1852 (cd_nom 96920)
+- Erodium subtrilobum Jord., 1852 (cd_nom 96947)
+- Geranium malacoides L., 1753 (cd_nom 100089)

@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carex maxima Scop., 1772 (cd_nom 88665)
+- Carex mutabilis Willd., 1787 (cd_nom 88707)
+- Trasus pendulus (Huds.) Gray, 1821 (cd_nom 127108)

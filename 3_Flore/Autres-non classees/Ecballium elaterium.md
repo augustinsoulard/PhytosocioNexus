@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Ecballium agreste Rchb., 1831 (cd_nom 95661)
+- Ecballium officinarum Bubani, 1899 (cd_nom 95663)
+- Elaterium cordifolium Moench, 1794 (cd_nom 95846)
+- Momordica aspera Lam., 1779 (cd_nom 108744)
+- Momordica elastica Salisb., 1796 (cd_nom 108745)
+- Momordica elaterium L., 1753 (cd_nom 108746)

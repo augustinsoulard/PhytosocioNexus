@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Paspalum laeviglume Scribn. ex Nash, 1903 (cd_nom 112496)

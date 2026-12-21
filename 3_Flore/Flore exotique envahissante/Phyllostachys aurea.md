@@ -36,14 +36,14 @@ sources:
 **Type de reproduction / propagation** : Le bambou doré se reproduit par multiplication végétative grâce à ses rhizomes, qui peuvent s'allonger de 4 à 7 m par an. Les fragments de rhizomes peuvent être transportés par l'eau ou par les activités humaines. La reproduction sexuée par graines est très rare, mais peut parfois avoir lieu. La pollinisation se fait par le vent.
 **Type(s) biologique** : Géophyte à rhizome
 
-**Impacts écologiques** : **Local : **En région PACA : Le bambou doré commence à envahir les ripisylves, impactant fortement la biodiversité de ce type de milieu.
+**Impacts écologiques** : **Local:** En région PACA : Le bambou doré commence à envahir les ripisylves, impactant fortement la biodiversité de ce type de milieu.
 
-**D'après la bibliographie : **Le bambou doré a une croissance très rapide et se propage rapidement grâce à ses rhizomes. Il peut donc former des stations monospécifiques et impacter la végétation indigène par compétition pour la lumière. Il produit une importante litière de feuilles qui peut changer les processus écosystémiques et empêcher la germination des autres espèces végétales indigènes.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement. Des oiseaux vecteurs de l'histoplasmose nichent dans les bambous dorés aux États-Unis, qui sont donc un vecteur indirect de cette maladie.
-**Impacts sur les activités humaines** : **Local : **En région PACA : Le bambou doré colonise les ripisylves, et peut provoquer des gênes à l'écoulement de l'eau et au maintien des berges, favorisant le risque d’embâcles et de crues.
+**D'après la bibliographie:** Le bambou doré a une croissance très rapide et se propage rapidement grâce à ses rhizomes. Il peut donc former des stations monospécifiques et impacter la végétation indigène par compétition pour la lumière. Il produit une importante litière de feuilles qui peut changer les processus écosystémiques et empêcher la germination des autres espèces végétales indigènes.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement. Des oiseaux vecteurs de l'histoplasmose nichent dans les bambous dorés aux États-Unis, qui sont donc un vecteur indirect de cette maladie.
+**Impacts sur les activités humaines** : **Local:** En région PACA : Le bambou doré colonise les ripisylves, et peut provoquer des gênes à l'écoulement de l'eau et au maintien des berges, favorisant le risque d’embâcles et de crues.
 
-**D'après la bibliographie : **Aux États-Unis, le bambou doré à un impact économique, car les propriétés qui en sont envahies perdent de leur valeur. Dans les zones urbaines, il peut déformer les voiries et les trottoirs.
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est commercialisée pour ses capacités à résister au froid et à constituer un bon écran (barrière visuelle), plantée en haies persistantes ou en fond de massif.
+**D'après la bibliographie:** Aux États-Unis, le bambou doré à un impact économique, car les propriétés qui en sont envahies perdent de leur valeur. Dans les zones urbaines, il peut déformer les voiries et les trottoirs.
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est commercialisée pour ses capacités à résister au froid et à constituer un bon écran (barrière visuelle), plantée en haies persistantes ou en fond de massif.
 
 **Gestion** :
 - **Prévention** : La meilleure méthode pour éviter la propagation du bambou doré est la **prévention**. Il faut éviter de planter cette espèce, et ne pas le rejeter dans la nature.  **Sensibiliser** les acheteurs potentiels à ne pas planter des bambous en milieux naturels et semi-naturels.
@@ -73,9 +73,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Texas Invasive Species Institute, 2014**. Golden bamboo *Phyllostachys aurea* [en ligne]. Disponible sur : http://www.tsusinvasives.org/home/database/phyllostachys-aurea (page consultée le 05/03/2019)
 - **USDA, 2012**. Weed Risk Assessment for *Phyllostachys aurea* Carr. ex A. & C. Rivière (Poaceae) – Golden bamboo. United States Department of Agriculture, Animal and Plant Health Inspection Service, 17 p.
 
-**Citation recommandée** : **CBNMed, 2021**. **Phyllostachys aurea** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Phyllostachys aurea* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=611604)
 

@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Juncoides lutea (All.) Kuntze, 1891 (cd_nom 104090)
+- Juncus aureus Pourr., 1788 (cd_nom 104133)
+- Juncus luteus All., 1785 (cd_nom 104240)
+- Juncus multiflorus (Ehrh.) Ehrh. ex Hoffm., 1800 (cd_nom 104263)
+- Juncus multiflorus Retz., 1795 (cd_nom 104264)
+- Luzula lutea subsp. lutea (All.) DC., 1805 (cd_nom 137499)
+- Luzula lutea subsp. pyrenaica P.Monts., 1964 (cd_nom 137500)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Aretia integrifolia (L.) Link, 1829 (cd_nom 83694)
+- Auricula integrifolia (L.) Spach, 1838 (cd_nom 85182)
+- Primula candolleana Rchb., 1828 (cd_nom 115845)
+- Primula incisa Lam., 1779 (cd_nom 115881)

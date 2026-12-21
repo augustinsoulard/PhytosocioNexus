@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Calcitrapa nicaeensis (All.) Holub, 1973 (cd_nom 87405)
+- Centaurea fuscata Desf., 1799 (cd_nom 89599)
+- Centaurea marginata Ten., 1815 (cd_nom 89638)
+- Centaurea nicaeensis All., 1785 (cd_nom 89652)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Orchis x bruniana Brügger, 1880 (cd_nom 111048)
+- x Leucororchis bruniana (Brügger) Cif. & Giacom., 1950 (cd_nom 130341)

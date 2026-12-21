@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Melica ciliata var. intermedia Rouy, 1885 (cd_nom 148632)
+- Melica ciliata var. macrostachya Lecoq & Lamotte, 1847 (cd_nom 148634)
+- Melica ciliata var. magnolii (Godr. & Gren.) Pant., 1872 (cd_nom 148635)
+- Melica ciliata var. major Ball, 1878 (cd_nom 148636)
+- Melica ciliata var. typhina (Boreau) Husn. ex Briq., 1910 (cd_nom 148647)
+- Melica ciliata var. vulgaris Coss. & Durieu, 1855 (cd_nom 148645)
+- Melica magnolii Godr. & Gren., 1856 (cd_nom 162319)
+- Melica nebrodensis var. magnolii (Godr. & Gren.) Asch. & Graebn., 1900 (cd_nom 148653)
+- Melica typhina Boreau, 1857 (cd_nom 107879)

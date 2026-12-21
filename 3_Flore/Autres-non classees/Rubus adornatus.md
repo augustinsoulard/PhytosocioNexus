@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus fuckelii subsp. adornatus (P.J.Müll. ex Wirtg.) Nyman, 1878 (cd_nom 155049)
+- Rubus oigocladus proles adornatus (P.J.Müll. ex Wirtg.) Boulay, 1900 (cd_nom 153907)

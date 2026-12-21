@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Atriplex kuzenevae N.Semenova, 1956 (cd_nom 85078)
+- Atriplex prostrata var. longipes (Drejer) Meijden, 1982 (cd_nom 144069)

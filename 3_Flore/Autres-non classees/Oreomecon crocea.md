@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Papaver croceum Ledeb., 1830 (cd_nom 112301)
+- Papaver nudicaule hort. (cd_nom 112337)

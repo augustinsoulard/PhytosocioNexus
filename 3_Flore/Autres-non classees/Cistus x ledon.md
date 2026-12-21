@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Cistus monspeliensis subsp. ledon (Lam.) Bonnier & Layens, 1894 (cd_nom 133361)
+- Cistus x glaucus Pourr., 1788 (cd_nom 91758)
+- Cistus x monspeliensioides H.Lév., 1915 (cd_nom 91771)
+- Cistus x recognitus Rouy & Foucaud, 1895 (cd_nom 91789)

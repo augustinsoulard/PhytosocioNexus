@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cochlearia glastifolia L., 1753 (cd_nom 92042)
+- Glaucocochlearia glastifolia (L.) Pobed., 1968 (cd_nom 100300)

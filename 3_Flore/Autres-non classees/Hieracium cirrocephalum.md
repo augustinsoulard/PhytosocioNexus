@@ -22,3 +22,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Hieracium cirritum Arv.-Touv., 1873 (cd_nom 101825)
+- Hieracium cirritum subsp. cirritum Arv.-Touv., 1873 (cd_nom 162525)
+- Hieracium cirritum subsp. elisum (Arv.-Touv.) Zahn, 1921 (cd_nom 135543)
+- Hieracium elisum Arv.-Touv., 1880 (cd_nom 101926)

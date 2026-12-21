@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Epipactis helleborine var. neerlandica Verm., 1949 (cd_nom 146395)
+- Epipactis neerlandica (Verm.) Devillers-Tersch. & Devillers, 1991 (cd_nom 96458)

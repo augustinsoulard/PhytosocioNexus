@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Erysimum aurosicum Jord., 1864 (cd_nom 97173)
+- Erysimum helveticum subsp. montosicola (Jord.) Favarger, 1965 (cd_nom 134307)
+- Erysimum longifolium proles montosicola (Jord.) Rouy & Foucaud, 1895 (cd_nom 153138)
+- Erysimum rigens Jord., 1864 (cd_nom 97259)

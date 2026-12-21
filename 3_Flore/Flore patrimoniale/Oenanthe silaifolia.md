@@ -39,3 +39,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Karsthia carniolica Raf., 1840 (cd_nom 104454)
+- Oenanthe biebersteini Simon, 1903 (cd_nom 162427)
+- Oenanthe heldreichii Boiss., 1872 (cd_nom 109877)
+- Oenanthe karsthia Hacq., 1782 (cd_nom 109880)
+- Oenanthe lachenalii subsp. silaifolia (M.Bieb.) Bonnier, 1921 (cd_nom 138144)
+- Oenanthe longifoliata Schischk., 1950 (cd_nom 109882)
+- Oenanthe media auct. non Griseb., 1842, sensu Boreau, 1857 (cd_nom 109885)
+- Oenanthe media auct. non Griseb., 1842, sensu Coste (cd_nom 162444)
+- Oenanthe media Griseb., 1842 (cd_nom 620009)
+- Oenanthe peucedanifolia subsp. silaifolia (M.Bieb.) Bonnier & Layens, 1894 (cd_nom 138146)
+- Oenanthe silaifolia subsp. media (Griseb.) P.Fourn., 1937 (cd_nom 138147)
+- Phellandrium lobelii Bubani, 1899 (cd_nom 113109)

@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Ephedra delacourii Nouviant, 1997 (cd_nom 159905)
+- Ephedra dubia Regel, 1879 (cd_nom 159904)
+- Ephedra macrocephala Bertol., 1862 (cd_nom 96105)
+- Ephedra polygonoides Pall., 1815 (cd_nom 96112)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 4
+
+## Synonymes
+- Adenostyles briquetii Gamisans, 1973 (cd_nom 80185)
+- Adenostyles glabra subsp. briquetii (Gamisans) Wagenitz & I.Müll., 1983 (cd_nom 130836)
+- Cacalia alpina subsp. briquetii (Gamisans) Kerguélen, 1993 (cd_nom 132367)
+- Cacalia briquetii (Gamisans) Gamisans, 1993 (cd_nom 87150)

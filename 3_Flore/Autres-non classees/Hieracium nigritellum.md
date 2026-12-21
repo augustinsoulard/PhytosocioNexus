@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium armerioides subsp. nigritellum (Arv.-Touv.) Zahn, 1921 (cd_nom 135398)
+- Hieracium armerioides subsp. ustulatum (Arv.-Touv.) Zahn, 1921 (cd_nom 135400)
+- Hieracium biscutellifolium Arv.-Touv., 1913 (cd_nom 101714)
+- Hieracium cirritum subsp. ustulatum (Arv.-Touv.) Nägeli & Peter, 1889 (cd_nom 135548)
+- Hieracium favreanum Arv.-Touv., 1888 (cd_nom 968388)
+- Hieracium piliferum proles ustulatum Rouy, 1905 (cd_nom 153328)
+- Hieracium ustulatum Arv.-Touv., 1873 (cd_nom 102676)

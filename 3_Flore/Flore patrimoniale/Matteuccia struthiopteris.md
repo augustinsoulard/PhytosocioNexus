@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Onoclea struthiopteris (L.) Roth, 1794 (cd_nom 110149)
+- Osmunda struthiopteris L., 1753 (cd_nom 111819)
+- Pteretis struthiopteris (L.) Nieuwl., 1914 (cd_nom 116264)
+- Struthiopteris filicastrum All., 1785 (cd_nom 125235)
+- Struthiopteris germanica Willd., 1809 (cd_nom 125236)

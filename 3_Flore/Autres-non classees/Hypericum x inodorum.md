@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Androsaemum parviflorum Spach, 1836 (cd_nom 82555)
+- Hypericum anglicum Bertol., 1852 (cd_nom 103339)
+- Hypericum elatum Aiton, 1789 (cd_nom 103341)
+- Hypericum x persistens Fr. Schneid., 1965 (cd_nom 103348)
+- Hypericum x urberuagae Devillers & S.Dupont, 1958 (cd_nom 103351)

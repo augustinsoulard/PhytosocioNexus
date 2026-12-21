@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Mariscus rigens (C.Presl) C.B.Clarke ex Chodat, 1903 (cd_nom 107375)

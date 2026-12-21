@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Orobanche alpestris F.W.Schultz, 1840 (cd_nom 111450)
+- Orobanche salvifixa St.-Lag., 1889 (cd_nom 111662)
+- Orobanche salviihaerens St.-Lag., 1883 (cd_nom 111663)
+- Orobanche sylvatica F.W.Schultz, 1840 (cd_nom 111684)

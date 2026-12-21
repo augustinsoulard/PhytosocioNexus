@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Q
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Diosanthos sylvestre (Wulfen) Bubani, 1901 (cd_nom 95043)
+- Silene sylvestris (Wulfen) E.H.L.Krause, 1901 (cd_nom 123654)

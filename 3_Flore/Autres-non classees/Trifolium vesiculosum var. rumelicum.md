@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Trifolium multistriatum W.D.J.Koch, 1846 (cd_nom 127397)
+- Trifolium rumelicum (Griseb.) Halácsy, 1900 (cd_nom 127464)
+- Trifolium vesiculosum subsp. multistriatum (W.D.J.Koch) Arcang., 1894 (cd_nom 141928)
+- Trifolium vesiculosum subsp. multistriatum (W.D.J.Koch) Gibelli & Belli, 1891 (cd_nom 141929)

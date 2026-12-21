@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus lanceolatus L., 1753 (cd_nom 88138)
+- Carduus vulgaris Savi, 1798 (cd_nom 88221)
+- Cirsium alpestrivagum Gand., 1884 (cd_nom 91280)
+- Cirsium auriculatum E.G.Camus ex Belèze, 1895 (cd_nom 974338)
+- Cirsium lanceolatum (L.) Scop., 1772 (cd_nom 91356)
+- Cirsium linkii Nyman, 1855 (cd_nom 91362)
+- Cirsium parietinum Gand., 1875 (cd_nom 91385)
+- Cirsium strigosum Cout., 1939 (cd_nom 91413)
+- Cnicus lanceolatus (L.) Roth, 1788 (cd_nom 91974)
+- Cnicus strigosus Hoffmanns. & Link, 1824 (cd_nom 91995)
+- Eriolepis lanceolata (L.) Fourr., 1869 (cd_nom 96840)

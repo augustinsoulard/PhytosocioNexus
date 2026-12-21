@@ -15,3 +15,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
+
+## Synonymes
+- Dinacrusa cretica subsp. cretica (Cav.) G.Krebs, 1994 (cd_nom 1015326)
+- Malva hirsuta Ten., 1815 (cd_nom 107261)

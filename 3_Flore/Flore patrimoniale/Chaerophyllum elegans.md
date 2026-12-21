@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Chaerophyllum hirsutum subsp. elegans (Gaudin) Ces., 1844 (cd_nom 133200)
+- Chaerophyllum hirsutum var. elegans (Gaudin) DC., 1830 (cd_nom 145460)
+- Selinum elegans (Gaudin) E.H.L.Krause, 1904 (cd_nom 122345)

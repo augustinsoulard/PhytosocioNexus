@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ferula campestris Besser, 1821 (cd_nom 98017)
+- Ferula ferulago L., 1753 (cd_nom 98021)
+- Ferula galbanifera Mill., 1768 (cd_nom 98022)
+- Ferula nodiflora Jacq., 1773 (cd_nom 98028)
+- Ferulago galbanifera W.D.J.Koch, 1837 (cd_nom 98033)
+- Ferulago nodosa auct. non Boiss., 1849, sensu Thell. (cd_nom 98034)
+- Ferulago sulcata auct. non (Desf.) Ledeb., 1844, sensu Ledeb., 1844 (cd_nom 98035)

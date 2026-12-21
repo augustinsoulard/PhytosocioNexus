@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Glechoma hederacea subsp. sardoa (Bég.) Soó, 1965 (cd_nom 135095)
+- Glechoma hederacea var. sardoa Bég., 1903 (cd_nom 147442)

@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Genista humifusa Thore, 1803 (cd_nom 99764)
+- Genista pilosa proles jordanii Shuttlew. ex Rouy & Foucaud, 1897 (cd_nom 153252)
+- Genista pilosa subsp. jordanii (Shuttlew. ex Rouy & Foucaud) Braun-Blanq., 1952 (cd_nom 134982)
+- Genista pilosa subsp. jordanii (Shuttlew. ex Rouy & Foucaud) Braun-Blanq. ex Kerguélen, 1987 (cd_nom 134983)
+- Genista pilosa var. jordanii (Shuttlew. ex Rouy & Foucaud) P.Fourn., 1936 (cd_nom 147366)
+- Genista pilosa var. microphylla Rouy, 1897 (cd_nom 789320)
+- Genista pilosa var. subalpina Rouy, 1897 (cd_nom 789319)
+- Genista repens Lam., 1779 (cd_nom 99809)
+- Genistoides tuberculata Moench, 1794 (cd_nom 99850)

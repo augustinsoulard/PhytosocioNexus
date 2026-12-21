@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Ophioglossum lusitanicum var. latifolium Rouy, 1913 (cd_nom 148969)
+- Ophioglossum lusitanicum var. longepedunculum Rouy, 1913 (cd_nom 148970)
+- Ophioglossum vulgatum subsp. lusitanicum (L.) Bonnier & Layens, 1894 (cd_nom 138247)
+- Ophioglossum vulgatum subsp. lusitanicum (L.) Hook.f., 1870 (cd_nom 138248)
+- Ophioglossum vulgatum var. lusitanicum (L.) Hook. & Arn., 1855 (cd_nom 148973)

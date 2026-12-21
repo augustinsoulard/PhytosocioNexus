@@ -38,3 +38,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Carex axillaris L., 1759 (cd_nom 88366)
+- Carex axillaris Moench, 1794 (cd_nom 88367)
+- Carex remota subsp. axillaris K.Richt., 1890 (cd_nom 132801)
+- Caricina remota (L.) St.-Lag., 1889 (cd_nom 89136)
+- Diemisa remota (L.) Raf., 1840 (cd_nom 94934)
+- Vignea remota (L.) Rchb., 1830 (cd_nom 129402)

@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Agrimonia canescens Dumort., 1827 (cd_nom 80408)
+- Agrimonia elata Salisb., 1796 (cd_nom 80409)
+- Agrimonia eupatoria subsp. officinalis Gams, 1923 (cd_nom 130879)
+- Agrimonia minor Mill., 1768 (cd_nom 80413)
+- Agrimonia officinalis Gaterau, 1789 (cd_nom 80415)
+- Agrimonia officinarum Lam., 1779 (cd_nom 80416)
+- Agrimonia sulcata Dulac, 1867 (cd_nom 80422)
+- Agrimonia vulgaris Gray, 1821 (cd_nom 80423)
+- Eupatorium dioscoridis Bubani, 1899 (cd_nom 97438)

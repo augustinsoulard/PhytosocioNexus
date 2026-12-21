@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Sisymbrium columnae subsp. gaussenii Chouard, 1949 (cd_nom 141245)
+- Sisymbrium longisiliquosum Willk., 1893 (cd_nom 123850)
+- Sisymbrium macroloma Pomel, 1874 (cd_nom 123852)
+- Sisymbrium orientale subsp. gaussenii (Chouard) O.Bolòs & Vigo, 1974 (cd_nom 141248)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Genista x villarsioides H.Lév., 1917 (cd_nom 99844)

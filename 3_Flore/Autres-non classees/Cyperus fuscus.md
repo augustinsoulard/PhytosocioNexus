@@ -37,3 +37,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cyperus calidus A.Kern., 1864 (cd_nom 93904)
+- Cyperus compressus Krock., 1787 (cd_nom 93910)
+- Cyperus diandrus Biv., 1838 (cd_nom 93917)
+- Cyperus ferrugineus Forssk., 1775 (cd_nom 93926)
+- Cyperus forskhalii A.Dietr., 1832 (cd_nom 93934)
+- Cyperus fuscus subsp. virescens (Hoffm.) Arcang., 1882 (cd_nom 133606)
+- Cyperus fuscus var. virescens (Hoffm.) Vahl, 1805 (cd_nom 145860)
+- Cyperus protractus Delile, 1813 (cd_nom 94001)
+- Cyperus sabaudus Billiet ex Gave, 1906 (cd_nom 975234)
+- Cyperus virescens Hoffm., 1791 (cd_nom 94034)
+- Cyperus viridis Krock., 1787 (cd_nom 94035)
+- Eucyperus fuscus (L.) Rikli, 1895 (cd_nom 97420)

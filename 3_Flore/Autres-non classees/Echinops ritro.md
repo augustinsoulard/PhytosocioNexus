@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Echinops minor St.-Lag., 1889 (cd_nom 95705)
+- Echinops pauciflorus Lam., 1779 (cd_nom 95708)
+- Echinops ritro subsp. ritro L., 1753 (cd_nom 134012)
+- Echinops ruthenicus M.Bieb., 1819 (cd_nom 95710)
+- Echinopus minor Bubani, 1899 (cd_nom 95720)
+- Echinopus ritro (L.) Scop., 1772 (cd_nom 95721)
+- Sphaerocephalus ritro (L.) Kuntze, 1891 (cd_nom 124597)

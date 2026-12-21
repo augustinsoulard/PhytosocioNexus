@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Sedum alpestre proles repens (Schleich. ex DC.) Rouy & E.G.Camus, 1901 (cd_nom 153969)
+- Sedum repens Schleich. ex DC., 1815 (cd_nom 122237)
+- Sedum saxatile All., 1785 (cd_nom 122249)

@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Achyrophorus ambiguus DC., 1838 (cd_nom 79980)
+- Achyrophorus discolor Godr., 1854 (cd_nom 79981)
+- Achyrophorus oxydontus DC., 1838 (cd_nom 79984)
+- Achyrophorus serioloides DC., 1838 (cd_nom 79987)
+- Baldingeria urens F.W.Schmidt, 1795 (cd_nom 85490)
+- Fabera cretensis (L.) Sch.Bip., 1845 (cd_nom 97924)
+- Hypochaeris cretensis subsp. pinnatifida (Ten.) P.Fourn., 1940 (cd_nom 136779)
+- Hypochaeris pinnatifida (Ten.) Cirillo ex Ten., 1830 (cd_nom 103372)
+- Metabasis cretensis (L.) DC., 1838 (cd_nom 108446)
+- Metabasis neapolitana Nyman, 1879 (cd_nom 108447)
+- Seriola cretensis L., 1763 (cd_nom 122897)

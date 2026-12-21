@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Crocus serbicus A.Kern. ex Maw, 1881 (cd_nom 93264)
+- Crocus vernus var. tommasinianus (Herb.) Nyman, 1882 (cd_nom 1040315)

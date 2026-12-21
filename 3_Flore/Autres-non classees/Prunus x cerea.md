@@ -34,3 +34,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Prunus domestica subsp. cerea (L.) Werneck (cd_nom 139431)
+- Prunus domestica subsp. syriaca (Borkh.) Janch. ex Mansf., 1959 (cd_nom 139436)
+- Prunus domestica subsp. syriaca (Borkh.) Janch., 1959 (cd_nom 139437)
+- Prunus domestica var. cerea L., 1753 (cd_nom 150277)
+- Prunus insititia subsp. cerea (L.) Schübl. & G.Martens, 1834 (cd_nom 139438)
+- Prunus x syriaca Borkh., 1803 (cd_nom 116173)

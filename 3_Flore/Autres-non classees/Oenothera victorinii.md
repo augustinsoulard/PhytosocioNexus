@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Oenothera nissensis Rostański, 1965 (cd_nom 719078)
+- Oenothera rostanskii V.Jehlík, 1985 (cd_nom 1039816)

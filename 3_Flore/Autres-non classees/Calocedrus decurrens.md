@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Heyderia decurrens (Torr.) K.Koch, 1873 (cd_nom 101532)
+- Libocedrus decurrens Torr., 1854 (cd_nom 105900)
+- Thuja craigana Balf., 1853 (cd_nom 126443)

@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Taraxacum brachycranum (Dahlst.) Dahlst., 1921 (cd_nom 125523)
+- Taraxacum fulvum var. brachycranum Dahlst. (cd_nom 620890)

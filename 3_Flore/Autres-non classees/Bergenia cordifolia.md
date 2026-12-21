@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Saxifraga cordifolia Haw., 1803 (cd_nom 621433)

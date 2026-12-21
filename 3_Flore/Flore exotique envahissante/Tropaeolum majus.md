@@ -44,8 +44,8 @@ Les graines de Grande Capucine peuvent être dispersées par l'eau (Beckett, 198
 **Phénologie** :
 - **Floraison** : J F **M** **A** **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Cette espèce est une plante grimpante, qui peut étouffer la végétation au fur et à mesure de sa croissance (Wagner et al., 1999) et supplanter les semis de plantes indigènes (Weedbusters, 2020).
-**Aspects positifs** : **D'après la bibliographie : **La Grande Capucine est une plante ornementale, alimentaire et médicinale. L'huile des graines peut être utilisée dans la fabrication de peintures.
+**Impacts écologiques** : **D'après la bibliographie:** Cette espèce est une plante grimpante, qui peut étouffer la végétation au fur et à mesure de sa croissance (Wagner et al., 1999) et supplanter les semis de plantes indigènes (Weedbusters, 2020).
+**Aspects positifs** : **D'après la bibliographie:** La Grande Capucine est une plante ornementale, alimentaire et médicinale. L'huile des graines peut être utilisée dans la fabrication de peintures.
 
 **Gestion** :
 - **Prévention** : **Eviter de planter** la Grande Capucine, et ne pas la rejeter dans la nature ou a proximité d'un cours d'eau.
@@ -67,9 +67,9 @@ Une replantation dense des sites traités peut être recommandée afin de limite
 - **Wagner, W.L., Herbst, D.R., Sohmer, S.H., 1999.** Manual of the flowering plants of Hawaii. Revised edition Honolulu, Hawaii, USA: University of Hawaii Press and Bishop Museum Press.
 - **Weedbusters, 2020.** Weedbusters. Nasturtium. https://www.weedbusters.org.nz/ [consulté le 18/02/2025]
 
-**Citation recommandée** : **CBNMed, 2021**. Tropaeolum majus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen. Disponible sur : [https://invmed.fr](http://www.invmed.fr)/* *Auteurs CBNMed : MLB, MF Révision : 2025*
+**Citation recommandée** : **CBNMed, 2021**. *Tropaeolum majus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen. Disponible sur : [https://invmed.fr](http://www.invmed.fr)/
 **Auteurs CBNMed** : MLB, MF
-**Révision** : 2025*
+**Révision** : 2025
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=127885)
 
@@ -91,3 +91,10 @@ Une replantation dense des sites traités peut être recommandée afin de limite
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cardamindum majus (L.) Moench, 1802 (cd_nom 87890)
+- Tropaeolum elatum Salisb., 1796 (cd_nom 127884)
+- Tropaeolum repandifolium Stokes, 1812 (cd_nom 127887)
+- Tropaeolum schilligii P.Vilm., 1865 (cd_nom 127888)
+- Trophaeum majus (L.) Kuntze, 1891 (cd_nom 127889)

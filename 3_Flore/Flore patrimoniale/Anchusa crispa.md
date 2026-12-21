@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Anchusa capellii Moris ex Arcang., 1882 (cd_nom 82375)
+- Anchusa capellii Moris, 1828 (cd_nom 618755)
+- Anchusa hybrida subsp. capellii (Moris) Nyman, 1881 (cd_nom 131344)

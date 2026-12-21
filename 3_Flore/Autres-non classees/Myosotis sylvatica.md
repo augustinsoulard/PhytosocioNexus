@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Myosotis alpestris hort. (cd_nom 108986)
+- Myosotis montana Besser, 1809 (cd_nom 109060)
+- Myosotis myriantha Domin, 1939 (cd_nom 109064)
+- Myosotis sylvatica subsp. subarvensis Grau, 1964 (cd_nom 811066)
+- Myosotis sylvatica subsp. sylvatica Ehrh. ex Hoffm., 1791 (cd_nom 137954)
+- Myosotis sylvatica var. montana Rouy, 1908 (cd_nom 148829)

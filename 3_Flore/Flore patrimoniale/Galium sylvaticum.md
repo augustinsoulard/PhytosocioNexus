@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Galium sylvaticum var. brevifolium Cariot & St.-Lag., 1889 (cd_nom 147324)
+- Galium sylvaticum var. longifolium Cariot & St.-Lag., 1889 (cd_nom 147325)
+- Galium sylvaticum var. sylvaticum L., 1762 (cd_nom 147327)

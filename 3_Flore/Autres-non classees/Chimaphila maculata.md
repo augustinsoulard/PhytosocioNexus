@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Pyrola maculata L., 1753 (cd_nom 116539)

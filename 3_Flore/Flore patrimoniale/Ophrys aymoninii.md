@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys insectifera subsp. aymoninii Breistr., 1981 (cd_nom 138305)
+- Ophrys muscifera var. bombifera Bréb. ex Virot & Aymonin, 1960 (cd_nom 149006)

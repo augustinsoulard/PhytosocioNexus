@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Meum pyrenaicum J.Gay ex DC., 1830 (cd_nom 108467)

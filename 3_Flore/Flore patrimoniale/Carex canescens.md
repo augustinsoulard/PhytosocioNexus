@@ -41,3 +41,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex brizoides Huds., 1762 (cd_nom 88394)
+- Carex brizoides L., 1759 (cd_nom 88396)
+- Carex cinerea Pollich, 1777 (cd_nom 88428)
+- Carex compressa Hoppe, 1797 (cd_nom 88437)
+- Carex curta Gooden., 1794 (cd_nom 88449)
+- Carex hylaea V.I.Krecz., 1935 (cd_nom 88587)
+- Carex lagopina W.Boott (cd_nom 88610)
+- Carex richardii Thuill., 1799 (cd_nom 88830)
+- Facolos curta (Gooden.) Raf., 1840 (cd_nom 97927)

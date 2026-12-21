@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Salvia cypria Unger & Kotschy, 1865 (cd_nom 620589)
+- Salvia libanotica Boiss. & Gaill., 1859 (cd_nom 120662)
+- Salvia lobryana Azn., 1902 (cd_nom 120665)
+- Salvia triloba L.f., 1782 (cd_nom 120697)
+- Salvia triloba subsp. calpeana (Dautez & Debeaux) P.Silva, 1958 (cd_nom 140523)
+- Salvia triloba subsp. cypria (Kotschy) Holmboe, 1914 (cd_nom 140524)
+- Salvia triloba subsp. libanotica (Boiss. & Gaill.) Holmboe, 1914 (cd_nom 140525)
+- Salvia triloba var. calpeana Dautez & Debeaux, 1889 (cd_nom 1027987)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chelidonium haematodes Moench, 1794 (cd_nom 90666)
+- Chelidonium murale P. Renault, 1804 (cd_nom 90675)
+- Chelidonium ruderale Salisb., 1796 (cd_nom 90672)
+- Chelidonium umbelliferum Stokes, 1812 (cd_nom 90673)

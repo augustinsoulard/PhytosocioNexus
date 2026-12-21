@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Ballota acuta Murb., 1898 (cd_nom 959663)
+- Ballota hispanica (L.) Benth., 1834 (cd_nom 85500)
+- Marrubium hispanicum L., 1753 (cd_nom 107387)
+- Pseudodictamnus acutus Moench, 1794 (cd_nom 959666)

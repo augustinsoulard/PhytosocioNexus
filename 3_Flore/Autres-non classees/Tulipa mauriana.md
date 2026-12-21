@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Z
+
+## Synonymes
+- Tulipa fransoniana subsp. mauriana (Jord. & Fourr.) Nyman, 1890 (cd_nom 141997)
+- Tulipa mauriannensis Didier, 1875 (cd_nom 1012271)
+- Tulipa mauritiana Jord., 1858 (cd_nom 127944)
+- Tulipa praecox var. mauriana (Jord. & Fourr.) R.C.V.Douin, 1929 (cd_nom 152286)

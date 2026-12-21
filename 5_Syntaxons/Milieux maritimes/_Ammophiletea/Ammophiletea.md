@@ -12,7 +12,6 @@ auteurs:
 sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
-**Syn** : Helichryso-Crucianelletea et Ammophiletea
 
 **Description :** Végétation herbacée vivace chaméphytique ou suffrutescente, halotolérante, des garrigues primaires des littoraux sableux ou rocheux de l'Europe atlantique et de la Méditerranée.  
 
@@ -25,3 +24,5 @@ Ordres :
 - [[Crucianelletalia maritimae]]
 
 
+## Synonymes
+- Helichryso-Crucianelletea et Ammophiletea

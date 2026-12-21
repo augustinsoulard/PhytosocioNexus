@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arnoglossum subulatum (L.) Gray, 1821 (cd_nom 83884)
+- Plantaginella subulata (L.) Fourr., 1869 (cd_nom 113800)
+- Plantago triquetra Pers., 1805 (cd_nom 113984)

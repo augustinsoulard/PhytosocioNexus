@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bubon rigidior L., 1753 (cd_nom 86836)
+- Ferula anatriches (Kotschy) Sint., 1881 (cd_nom 98013)
+- Ferula brevifolia Hoffmanns. & Link, 1824 (cd_nom 98016)
+- Ferula communis var. brevifolia Mariz, 1897 (cd_nom 146621)
+- Ferula lobeliana Vis., 1870 (cd_nom 98025)
+- Ferula nodiflora L., 1753 (cd_nom 98029)
+- Ferula nodiflora var. monspeliensis Gren. & Godr. (cd_nom 161790)
+- Ferula verticillata DC., 1805 (cd_nom 98031)
+- Ferulago nodiflora (L.) W.D.J. Koch, 1824 (cd_nom 979363)
+- Peucedanum ferula Baill., 1879 (cd_nom 112849)

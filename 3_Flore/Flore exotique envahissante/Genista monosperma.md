@@ -49,3 +49,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lygos monospermum (L.) Heywood, 1968 (cd_nom 107051)
+- Retama monosperma (L.) Boiss., 1840 (cd_nom 117494)
+- Retama monosperma subsp. monosperma (L.) Boiss., 1840 (cd_nom 139868)
+- Retama webbii (Spach) Webb, 1853 (cd_nom 117495)
+- Spartium monospermum L., 1753 (cd_nom 124457)

@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J A **S** **O** **N** D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'espèce peut former des populations denses (après un feu ou quand les milieux forestiers sont ouverts) et entre en compétition avec les espèces végétales indigènes (Weber, 2003).
-**Impacts sanitaires** : **D'après la bibliographie : **Le tagète des décombres peut provoquer des irritations de la peau à cause de sa sève irritante.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le tagète des décombres peut envahir des cultures (haricot, maïs, vergers) et pâturages. Il produit des composés allélopathiques pouvant inhiber la croissance des espèces végétales cultivées, et peut servir d'hôte à certaines maladies des cultures (CABI, 2019).
-**Aspects positifs** : **D'après la bibliographie : **Le tagète des décombres est cultivé comme arôme pour l'alimentation humaine et pour la production d'huiles essentielles. Il a des propriétés médicinales, ainsi qu'insecticides, nématicides, bactéricides et fongicides. Il est également utilisé comme plante ornementale ou de cérémonies (CABI, 2019).
+**Impacts écologiques** : **D'après la bibliographie:** L'espèce peut former des populations denses (après un feu ou quand les milieux forestiers sont ouverts) et entre en compétition avec les espèces végétales indigènes (Weber, 2003).
+**Impacts sanitaires** : **D'après la bibliographie:** Le tagète des décombres peut provoquer des irritations de la peau à cause de sa sève irritante.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le tagète des décombres peut envahir des cultures (haricot, maïs, vergers) et pâturages. Il produit des composés allélopathiques pouvant inhiber la croissance des espèces végétales cultivées, et peut servir d'hôte à certaines maladies des cultures (CABI, 2019).
+**Aspects positifs** : **D'après la bibliographie:** Le tagète des décombres est cultivé comme arôme pour l'alimentation humaine et pour la production d'huiles essentielles. Il a des propriétés médicinales, ainsi qu'insecticides, nématicides, bactéricides et fongicides. Il est également utilisé comme plante ornementale ou de cérémonies (CABI, 2019).
 
 **Gestion** :
 - **Prévention** : **Éviter de** **participer à la dispersion** du tagète des décombres : ne pas accepter de recevoir de la terre dont on ignore la provenance. Ne pas la planter en milieux naturels et semi-naturels. Ne pas laisser les sols à nu à proximité des sites envahis par cette espèce.
@@ -64,9 +64,9 @@ sources:
 - **Queensland Government., 2016**. *Tagetes minuta* L. [en ligne]. Weeds of Australia. Biosecurity Queensland Edition. Disponible sur : https://keyserver.lucidcentral.org/weeds/data/media/Html/tagetes_minuta.htm (page consultée le 27/03/20)
 - **Weber E., 2003.** Invasive plant species of the world – a reference guided to environmental weeds. CABI Publishing. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021.** **Tagetes minuta** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Tagetes minuta* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=125404)
 
@@ -88,3 +88,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tagetes bonariensis Pers., 1807 (cd_nom 125400)
+- Tagetes glandulifera Schrank, 1822 (cd_nom 125402)
+- Tagetes glandulosa Schrank ex Link, 1822 (cd_nom 125403)
+- Tagetes porophylla Vell., 1831 (cd_nom 125406)

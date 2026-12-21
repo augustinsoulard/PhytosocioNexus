@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x ambigua subsp. maritima (A.Camus & E.G.Camus) Lambinon, 1983 (cd_nom 140487)
+- Salix x ambigua var. maritima A.Camus & E.G.Camus, 1904 (cd_nom 151125)

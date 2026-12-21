@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Dactylorhiza gemmana (Pugsley) Aver., 1984 (cd_nom 110865)
+- Dactylorhiza incarnata f. brevibracteata (Landwehr) P.Delforge, 2006 (cd_nom 719393)
+- Dactylorhiza incarnata subsp. pyrenaica Balayer, 1986 (cd_nom 133680)
+- Dactylorhiza incarnata var. brevibracteata Landwehr, 1975 (cd_nom 718676)
+- Dactylorhiza incarnata var. latissima (Zapał.) Hyl., 1966 (cd_nom 146005)
+- Dactylorhiza strictifolia (Opiz) Rauschert ex Hudziok, 1965 (cd_nom 94284)
+- Orchis incarnata subsp. lanceata (A. Dietr.) O. Schwarz, 1949 (cd_nom 138379)
+- Orchis incarnata subsp. lanceata (A.Dietr.) E.G.Camus, 1908 (cd_nom 1054640)
+- Orchis incarnata var. latissima Zapał., 1906 (cd_nom 149029)
+- Orchis lanceata A.Dietr., 1833 (cd_nom 110892)
+- Orchis latifolia var. gemmana Pugsley, 1935 (cd_nom 160530)
+- Orchis strictifolia Opiz, 1825 (cd_nom 110997)

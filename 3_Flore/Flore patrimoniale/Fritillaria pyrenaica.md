@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fritillaria aquitanica Mill., 1768 (cd_nom 98966)
+- Fritillaria leiophylla Doumenjou, 1846 (cd_nom 98973)
+- Fritillaria linophylla Doumenjou, 1846 (cd_nom 98975)
+- Fritillaria lurida Salisb., 1796 (cd_nom 98976)
+- Fritillaria meleagris subsp. pyrenaica (L.) Bonnier & Layens, 1894 (cd_nom 134734)
+- Fritillaria nervosa Willd., 1809 (cd_nom 98980)
+- Fritillaria nigra Mill., 1768 (cd_nom 98981)

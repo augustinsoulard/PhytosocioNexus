@@ -44,11 +44,11 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M ***J*** ***J*** **A** **S** **O** **N** D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'ambroisie à feuilles d'armoise est principalement présente en milieux anthropisés et agricoles. Ses populations denses peuvent rentrer en compétition avec les espèces cultivées dans les champs agricoles. La compétition avec les espèces indigènes des milieux naturels ou semi-naturels est faible.
-**Impacts sanitaires** : **D'après la bibliographie : **L'ambroisie à feuilles d'armoise provoque des allergies ayant des symptômes semblables à ceux du rhume des foins (rhinite, conjonctivite, trachéite, asthme, urticaire, eczéma, etc.), chez 6 à 12% de la population française. 2 à 3 milliards de grains de pollen sont émis par un pied en une journée, et il suffit de 5 grains de pollen par mètre cube d'air pour que les symptômes se manifestent. Le pic d'allergie se situe en septembre.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Des coûts médicaux importants liés aux allergies et liés à la gestion de l'espèce sont mobilisés. Elle diminue les rendements agricoles des cultures de printemps telles que le tournesol, le pois, le soja, le sorgho, le maïs, et divers légumes, mais ne pose pas de problèmes sérieux aux cultures céréalières du fait de la différence de leurs cycles.
+**Impacts écologiques** : **D'après la bibliographie:** L'ambroisie à feuilles d'armoise est principalement présente en milieux anthropisés et agricoles. Ses populations denses peuvent rentrer en compétition avec les espèces cultivées dans les champs agricoles. La compétition avec les espèces indigènes des milieux naturels ou semi-naturels est faible.
+**Impacts sanitaires** : **D'après la bibliographie:** L'ambroisie à feuilles d'armoise provoque des allergies ayant des symptômes semblables à ceux du rhume des foins (rhinite, conjonctivite, trachéite, asthme, urticaire, eczéma, etc.), chez 6 à 12% de la population française. 2 à 3 milliards de grains de pollen sont émis par un pied en une journée, et il suffit de 5 grains de pollen par mètre cube d'air pour que les symptômes se manifestent. Le pic d'allergie se situe en septembre.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Des coûts médicaux importants liés aux allergies et liés à la gestion de l'espèce sont mobilisés. Elle diminue les rendements agricoles des cultures de printemps telles que le tournesol, le pois, le soja, le sorgho, le maïs, et divers légumes, mais ne pose pas de problèmes sérieux aux cultures céréalières du fait de la différence de leurs cycles.
 Les impacts économiques sont importants à l’échelle de la région Auvergne-Rhône-Alpes, le coût global de la consommation de soins relative à l’allergie à l’ambroisie (incluant les arrêts de travail) est estimé à plus de 40,6 millions d’euros en 2017 (ORS et ARS Auvergne-Rhône-Alpes, 2018).
-**Aspects positifs** : **D'après la bibliographie : **Aucun aspect positif connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Aucun aspect positif connu actuellement.
 
 **Gestion** :
 - **Prévention** : L'utilisation de graines pour oiseaux ou gibier est à éviter si la traçabilité n'est pas établie. Vérifier la présence de la plante sous les mangeoires alimentées de graines pour oiseaux.
@@ -143,9 +143,9 @@ Pour plus d'informations, ne pas hésiter à consulter la plateforme ambroisies 
 - **UICN France, 2015.** Les espèces exotiques envahissantes sur les sites d’entreprises. Livret 2 : Identifier et gérer les principales espèces. Union internationale pour la conservation de la nature, Paris, 96 p.
 - **Val'hor, 2020.** Code de conduite plantes envahissantes [en ligne]. https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021.** ***Ambrosia artemisiifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : EK, MLB, LF, KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Ambrosia artemisiifolia* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, MLB, LF, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=82080)
 
@@ -167,3 +167,12 @@ Pour plus d'informations, ne pas hésiter à consulter la plateforme ambroisies 
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ambrosia artemisiifolia var. diversifolia Piper, 1906 (cd_nom 143451)
+- Ambrosia elata Salisb., 1796 (cd_nom 82083)
+- Ambrosia elatior L., 1753 (cd_nom 82084)
+- Ambrosia elatior var. artemisiifolia (L.) Farw., 1913 (cd_nom 143452)
+- Ambrosia media Rydb., 1910 (cd_nom 82088)
+- Ambrosia paniculata Michx., 1803 (cd_nom 948051)
+- Iva monophylla Walter, 1788 (cd_nom 103923)

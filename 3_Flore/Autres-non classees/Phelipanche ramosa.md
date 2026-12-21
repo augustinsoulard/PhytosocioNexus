@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Kopsia ramosa (L.) Dumort., 1822 (cd_nom 104706)
+- Orobanche micrantha Wallr., 1822 (cd_nom 111613)
+- Orobanche ramosa L., 1753 (cd_nom 111644)
+- Orobanche ramosa subsp. ramosa L., 1753 (cd_nom 138478)
+- Phelipanche ramosa subsp. ramosa (L.) Pomel, 1874 (cd_nom 612242)
+- Phelypaea albiflora Gren. & Godr., 1850 (cd_nom 620133)
+- Phelypaea ramosa (L.) C.A.Mey., 1831 (cd_nom 113129)

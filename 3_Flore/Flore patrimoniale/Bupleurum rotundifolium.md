@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bupleurum agrestinum Gand., 1880 (cd_nom 87019)
+- Bupleurum perfoliatum Lam., 1779 (cd_nom 87079)
+- Diatropa rotundifolia (L.) Dumort., 1827 (cd_nom 94902)
+- Tenoria rotundifolia (L.) Bubani, 1899 (cd_nom 125888)

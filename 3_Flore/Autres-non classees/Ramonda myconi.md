@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Chaixia myconi (L.) Lapeyr., 1818 (cd_nom 90396)
+- Lobirota pyrenaica Dulac, 1867 (cd_nom 106437)
+- Myconia borraginea Lapeyr., 1813 (cd_nom 108963)
+- Ramonda pyrenaica Pers., 1805 (cd_nom 116877)
+- Ramonda scapiflora J.St.-Hil., 1805 (cd_nom 116878)
+- Verbascum alpinum Salisb., 1796 (cd_nom 128532)
+- Verbascum myconi L., 1753 (cd_nom 128612)

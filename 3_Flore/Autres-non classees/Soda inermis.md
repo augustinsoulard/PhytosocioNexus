@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Kali inerme Moench, 1794 (cd_nom 966386)
+- Kali soda (L.) Scop., 1771 (cd_nom 104448)
+- Salsola longifolia Lam., 1779 (cd_nom 120596)
+- Salsola soda L., 1753 (cd_nom 120608)

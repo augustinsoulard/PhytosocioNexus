@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ornithopus x martinii Giraudias, 1883 (cd_nom 111432)
+- Ornithopus x perpusilloides H.Lév., 1917 (cd_nom 111433)

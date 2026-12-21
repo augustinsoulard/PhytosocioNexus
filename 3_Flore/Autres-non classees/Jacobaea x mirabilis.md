@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Senecio x adonidifolioides H.Lév., 1917 (cd_nom 122746)
+- Senecio x mirabilis Gaut. ex Rouy, 1903 (cd_nom 122769)

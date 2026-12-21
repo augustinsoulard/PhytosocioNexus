@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chamaedrys ovalifolia Jord. & Fourr., 1866 (cd_nom 90433)
+- Chamaedrys pulverulenta Jord. & Fourr., 1866 (cd_nom 90436)
+- Chamaedrys virescens Jord. & Fourr., 1866 (cd_nom 90438)

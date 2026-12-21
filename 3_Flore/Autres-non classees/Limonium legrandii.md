@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium dodartii auct. non (Girard) Kuntze, 1891 (cd_nom 984782)
+- Statice companyonis subsp. legrandii (Gaut. & Timb.-Lagr.) Nyman, 1881 (cd_nom 141425)
+- Statice confusa var. minor Rouy, 1903 (cd_nom 152018)
+- Statice dodartii sensu H.J.Coste, 1904 (cd_nom 124882)
+- Statice legrandii Gaut. & Timb.-Lagr., 1877 (cd_nom 124900)

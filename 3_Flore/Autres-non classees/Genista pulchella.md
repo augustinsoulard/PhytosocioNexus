@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Genista humifusa Vill., 1779 (cd_nom 979916)
+- Genista pilosa subsp. villarsii (Clementi) Bonnier, 1913 (cd_nom 134985)
+- Genista pulchella Vis. ex Gren. & Godr., 1848 (cd_nom 619523)
+- Genista pulchella subsp. pulchella Vis., 1830 (cd_nom 134986)
+- Genista pulchella subsp. villarsiana (Jord.) F.Conti, 2007 (cd_nom 718232)
+- Genista pulchella subsp. villarsii (Clementi) Kerguélen, 1993 (cd_nom 134987)
+- Genista villarsiana Jord., 1847 (cd_nom 962443)
+- Genista villarsii auct. non Clementi, 1841 (cd_nom 99831)
+- Genista villarsii Clementi, 1841 (cd_nom 99832)
+- Genista villarsii subsp. pulchella (Vis.) Nyman, 1878 (cd_nom 134998)

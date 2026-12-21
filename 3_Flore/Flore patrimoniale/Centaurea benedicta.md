@@ -38,3 +38,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Benedicta officinalis Bernh., 1800 (cd_nom 85757)
+- Calcitrapa benedicta (L.) Dum.Cours., 1811 (cd_nom 87389)
+- Calcitrapa benedicta (L.) Sweet, 1827 (cd_nom 87390)
+- Calcitrapa lanuginosa Lam., 1779 (cd_nom 87399)
+- Carbeni benedicta (L.) Arcang., 1882 (cd_nom 87889)
+- Cardosanctus officinalis Bubani, 1899 (cd_nom 88049)
+- Cnicus benedictus L., 1753 (cd_nom 91949)
+- Cnicus kotschyi Sch.Bip., 1857 (cd_nom 91972)
+- Hierapicra benedicta (L.) Kuntze, 1891 (cd_nom 102790)

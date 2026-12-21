@@ -38,3 +38,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 2
+
+## Synonymes
+- Asplenium elongatum Salisb., 1796 (cd_nom 84481)
+- Blechnum linguifolium Stokes, 1812 (cd_nom 86099)
+- Glossopteris scolopendrium (L.) Raf., 1815 (cd_nom 100365)
+- Phyllitis scolopendrium (L.) Newman, 1844 (cd_nom 113301)
+- Phyllitis vulgaris Hill, 1757 (cd_nom 113302)
+- Phyllitis vulgaris Bubani, 1902 (cd_nom 1042677)
+- Scolopendrium lingua Cav., 1802 (cd_nom 121887)
+- Scolopendrium officinale DC., 1805 (cd_nom 121888)
+- Scolopendrium officinarum Sw., 1801 (cd_nom 121889)
+- Scolopendrium phyllitis Roth, 1799 (cd_nom 121890)
+- Scolopendrium vulgare Sm., 1793 (cd_nom 121894)

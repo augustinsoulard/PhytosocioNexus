@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Erigeron alpinus subsp. frigidus sensu Rouy, 1903 (cd_nom 134205)
+- Erigeron aragonensis Vierh., 1906 (cd_nom 96741)
+- Erigeron frigidus auct. non Boiss. ex DC., 1838, sensu Freyn & Gaut., 1881 (cd_nom 96759)
+- Erigeron uniflorus subsp. frigidus sensu P.Fourn., 1939 (cd_nom 134219)

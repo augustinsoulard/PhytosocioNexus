@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurea cineraria auct. non L., 1753, sensu H.J.Coste, 1903 (cd_nom 89552)
+- Centaurea leucophaea subsp. controversa (Briq. & Cavill.) Kerguélen, 1987 (cd_nom 132925)
+- Centaurea leucophaea subsp. pseudocoerulescens (Briq.) Dostál, 1976 (cd_nom 132928)
+- Centaurea paniculata subsp. controversa Briq. & Cavill., 1931 (cd_nom 132962)
+- Centaurea paniculata subsp. pseudocineraria (Fiori) Arènes, 1951 (cd_nom 132973)
+- Centaurea paniculata var. pseudocineraria Fiori (cd_nom 145330)
+- Centaurea paniculata var. pseudocoerulescens Briq., 1902 (cd_nom 145331)
+- Centaurea pseudocineraria Rouy, 1905 (cd_nom 89677)

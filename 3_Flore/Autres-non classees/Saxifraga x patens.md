@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Saxifraga x aizoidiformis Engl. & Irmsch., 1919 (cd_nom 121212)
+- Saxifraga x aretioides Sternb., 1810 (cd_nom 121216)
+- Saxifraga x erdingeri Huter, 1905 (cd_nom 121233)
+- Saxifraga x pallens Fritsch, 1899 (cd_nom 121272)
+- Saxifraga x sulphurea Arv.-Touv., 1871 (cd_nom 121289)

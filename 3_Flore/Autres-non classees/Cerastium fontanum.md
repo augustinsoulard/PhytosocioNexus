@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cerastium triviale subsp. fontanum (Baumg.) Rouy & Foucaud, 1896 (cd_nom 133155)
+- Cerastium triviale var. alpinum W.D.J.Koch (cd_nom 161701)
+- Cerastium vulgatum proles fontanum (Baumg.) Bonnier (cd_nom 161700)

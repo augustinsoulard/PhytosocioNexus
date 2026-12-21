@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dianthus x arvernensis Rouy & Foucaud, 1896 (cd_nom 94853)
+- Dianthus x sylvatico-monspessulanus Godr. (cd_nom 94887)

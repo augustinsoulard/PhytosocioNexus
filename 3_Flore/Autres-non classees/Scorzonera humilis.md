@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Scorzonera candollei Vis., 1847 (cd_nom 121942)
+- Scorzonera candollei subsp. tenuifolia (Schrad. ex DC.) Nyman, 1879 (cd_nom 140806)
+- Scorzonera clusii Asso, 1779 (cd_nom 121944)
+- Scorzonera glastifolia Hegetschw., 1839 (cd_nom 121954)
+- Scorzonera humilis subsp. tenuifolia (Schrad. ex DC.) Arcang., 1882 (cd_nom 140812)
+- Scorzonera humilis var. macrorhiza Rouy, 1908 (cd_nom 151341)
+- Scorzonera humilis var. plantaginea (Gaudin) Schur, 1866 (cd_nom 151342)
+- Scorzonera lanata Schrank, 1789 (cd_nom 121963)
+- Scorzonera nervosa Lam., 1779 (cd_nom 121969)
+- Scorzonera plantaginea Gaudin, 1829 (cd_nom 121976)
+- Scorzonera tenuifolia Schrad. ex DC., 1838 (cd_nom 121985)

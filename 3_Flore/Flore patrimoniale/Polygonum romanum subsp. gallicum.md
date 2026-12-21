@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Polygonum flagellare auct. non Bonnier & Layens, 1894 (cd_nom 114727)
+- Polygonum flagelliforme Loisel., 1827 (cd_nom 114728)
+- Polygonum flagelliforme Bertol. (cd_nom 162404)
+- Polygonum gallicum Raffaelli, 1979 (cd_nom 114731)
+- Polygonum romanum auct. non Jacq., 1768 (cd_nom 114855)

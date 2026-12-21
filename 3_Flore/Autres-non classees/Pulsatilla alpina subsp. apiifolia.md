@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Anemone alpina subsp. apiifolia (Scop.) O.Bolòs & Vigo, 1974 (cd_nom 131387)
+- Anemone alpina subsp. sulphurea auct. non (L.) Arcang., 1882, sensu Arcang., 1882 (cd_nom 1080052)
+- Anemone alpina var. apiifolia (Scop.) Bonnier, 1912 (cd_nom 161120)
+- Anemone alpina var. flavescens DC., 1817 (cd_nom 143518)
+- Anemone alpina var. sulphurea auct. non (L.) Rouy & Foucaud, 1893, sensu Rouy & Foucaud, 1893 (cd_nom 1080055)
+- Anemone apiifolia Scop., 1771 (cd_nom 82599)
+- Anemone sulphurea auct. non L., 1767 (cd_nom 1080053)
+- Preonanthus apiifolius (Scop.) Skalický, 1985 (cd_nom 115820)
+- Pulsatilla alpina subsp. sulphurea auct. non (L.) P.Fourn., 1936, sensu P.Fourn., 1936 (cd_nom 139517)
+- Pulsatilla apiifolia (Scop.) Schult., 1814 (cd_nom 116443)
+- Pulsatilla apiifolia (Scop.) Chaz., 1790 (cd_nom 1056173)

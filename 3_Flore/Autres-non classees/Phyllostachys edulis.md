@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Phyllostachys heterocycla (Carrière) Matsum., 1895 (cd_nom 717372)
+- Phyllostachys mitis Rivière & C.Rivière, 1878 (cd_nom 161055)

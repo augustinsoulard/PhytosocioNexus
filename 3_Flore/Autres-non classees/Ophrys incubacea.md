@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arachnites atratus (Rchb.f.) Bubani, 1902 (cd_nom 83440)
+- Arachnites atratus (Rchb.f.) Tod., 1886 (cd_nom 950354)
+- Ophrys aranifera subsp. atrata (Rchb.f.) Arcang., 1882 (cd_nom 138265)
+- Ophrys aranifera subsp. incubacea (Bianca) Soó, 1938 (cd_nom 138270)
+- Ophrys aranifera var. atrata Rchb.f., 1851 (cd_nom 950350)
+- Ophrys atrata Lindl., 1836 (cd_nom 110348)
+- Ophrys ligustica Romolini & Soca, 2011 (cd_nom 717340)
+- Ophrys majellensis auct. non (Helga Daiss & Herm.Daiss) P.Delforge, 1998 (cd_nom 950349)
+- Ophrys sphegodes subsp. atrata (Rchb.f.) E. Mayer, 1952 (cd_nom 138331)
+- Ophrys sphegodes subsp. atrata (Rchb.f.) A.Bolòs, 1950 (cd_nom 950353)

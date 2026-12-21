@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 6
+
+## Synonymes
+- Linnaea serpyllifolia Rydb., 1907 (cd_nom 106261)
+- Obolaria borealis (L.) Kuntze, 1891 (cd_nom 109788)

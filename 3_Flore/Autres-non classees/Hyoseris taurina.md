@@ -21,3 +21,7 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hyoseris lucida subsp. taurina (Pamp.) Peruzzi & Vangelisti, 2010 (cd_nom 811186)
+- Robertia taraxacoides var. taurina Pamp., 1948 (cd_nom 928438)

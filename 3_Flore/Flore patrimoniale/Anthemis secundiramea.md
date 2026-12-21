@@ -38,3 +38,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Anthemis cossyrensis Guss., 1844 (cd_nom 82830)
+- Anthemis lopadusana Lojac., 1903 (cd_nom 82855)
+- Anthemis maritima subsp. secundiramea (Biv.) Bonnier & Layens, 1894 (cd_nom 131435)
+- Anthemis secundiramea subsp. secundiramea Biv., 1806 (cd_nom 131436)

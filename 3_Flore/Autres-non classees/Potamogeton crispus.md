@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Buccaferrea crispata Bubani, 1902 (cd_nom 86842)
+- Potamogeton crenulatus D.Don, 1825 (cd_nom 115244)
+- Potamogeton crispus var. planifolius G.Mey., 1836 (cd_nom 150006)
+- Potamogeton crispus var. sinuatus Fr., 1828 (cd_nom 150007)
+- Potamogeton lactucaceus Friche-Joset & Montandon, 1856 (cd_nom 115266)
+- Potamogeton serratus Huds., 1762 (cd_nom 115314)
+- Potamogeton serratus Lam., 1779 (cd_nom 115316)
+- Potamogeton tuberosus Roxb., 1820 (cd_nom 115328)

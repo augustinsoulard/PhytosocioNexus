@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dalucum bauhinii (All.) Bubani, 1902 (cd_nom 94383)
+- Melica bauhinii All., 1789 (cd_nom 107846)
+- Melica bauhinii var. setacea (Pers.) Papp, 1932 (cd_nom 148625)
+- Melica ciliata subsp. bauhinii (All.) Bonnier & Layens, 1894 (cd_nom 137718)

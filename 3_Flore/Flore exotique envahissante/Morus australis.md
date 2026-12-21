@@ -32,3 +32,7 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Morus bombycis Koidz., 1915 (cd_nom 108812)
+- Morus kagayamae Koidz., 1915 (cd_nom 608163)

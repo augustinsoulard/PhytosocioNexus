@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Sedum acre subsp. boloniense (Loisel.) Bonnier & Layens, 1894 (cd_nom 140844)
+- Sedum acre subsp. sexangulare (L.) O.Schwarz, 1949 (cd_nom 140845)
+- Sedum acre var. sexangulare (L.) P.Fourn., 1936 (cd_nom 151370)
+- Sedum boloniense Loisel., 1809 (cd_nom 122130)
+- Sedum hexangulare J.Fisch. (cd_nom 122180)
+- Sedum hillebrandii Fenzl, 1856 (cd_nom 122181)
+- Sedum insipidum Godet, 1852 (cd_nom 122188)
+- Sedum mite Gilib., 1782 (cd_nom 122207)
+- Sedum mite Gilib. ex Rouy & E.G.Camus, 1901 (cd_nom 122208)
+- Sedum schistosum Lej., 1811 (cd_nom 122252)
+- Sedum sexangulare subsp. boloniense (Loisel.) Nyman, 1879 (cd_nom 140889)
+- Sedum sexangulare subsp. montenegrinum Horák, 1898 (cd_nom 140890)

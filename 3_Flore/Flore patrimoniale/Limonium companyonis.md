@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium duriusculum sensu Pignatti, 1972 (cd_nom 106069)
+- Limonium duriusculum sensu Pignatti & Guin., 1973 (cd_nom 619855)
+- Limonium duriusculum subsp. companyonis (Gren. & Billot) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 137300)
+- Statice companyonis Gren. & Billot, 1855 (cd_nom 124871)
+- Statice echioides H.Lév., 1917 (cd_nom 124887)

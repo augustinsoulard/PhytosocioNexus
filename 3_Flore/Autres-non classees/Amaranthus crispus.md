@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Amaranthus crispus (Lesp. & Thévenau) N.Terracc., 1890 (cd_nom 81974)
+- Amaranthus cristulatus Speg., 1901 (cd_nom 81975)
+- Euxolus crispus Lesp. & Thévenau, 1859 (cd_nom 97867)

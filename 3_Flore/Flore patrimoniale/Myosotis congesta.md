@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Myosotis senneniana Maire, 1933 (cd_nom 109094)
+- Myosotis stricta var. congesta (Shuttlew.) Rouy, 1908 (cd_nom 148827)

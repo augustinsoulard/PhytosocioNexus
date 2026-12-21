@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Carya alba Nutt., 1818 (cd_nom 610676)
+- Carya alba (L.) Nutt. ex Elliott, 1824 (cd_nom 995183)
+- Juglans alba L., 1753 (cd_nom 621347)
+- Juglans tomentosa Lam., 1798 (cd_nom 995185)

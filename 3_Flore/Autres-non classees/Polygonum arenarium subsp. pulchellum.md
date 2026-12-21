@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Polygonum arenarium auct. non Waldst. & Kit., 1802 (cd_nom 114653)
+- Polygonum aviculare subsp. pulchellum (Loisel.) O.Bolòs & Vigo, 1990 (cd_nom 139100)
+- Polygonum debeauxii Le Grand, 1883 (cd_nom 114700)
+- Polygonum patulum subsp. pulchellum (Loisel.) Leblebici, 1985 (cd_nom 139136)
+- Polygonum pulchellum Loisel., 1827 (cd_nom 114839)

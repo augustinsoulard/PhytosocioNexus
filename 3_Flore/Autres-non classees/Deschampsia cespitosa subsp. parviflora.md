@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Aira cespitosa subsp. parviflora (Thuill.) Schübl. & G.Martens, 1834 (cd_nom 131022)
+- Aira cespitosa var. pallida W.D.J.Koch, 1838 (cd_nom 143113)
+- Aira cespitosa var. parviflora (Thuill.) Loisel., 1806 (cd_nom 143114)
+- Aira parviflora Thuill., 1799 (cd_nom 80908)
+- Deschampsia cespitosa subsp. parviflora Jáv. & Soó, 1951 (cd_nom 133796)
+- Deschampsia cespitosa subsp. parviflora (Thuill.) K.Richt., 1890 (cd_nom 771237)
+- Deschampsia cespitosa var. pallida Gren. & Godr., 1856 (cd_nom 146085)
+- Deschampsia cespitosa var. pallida Cariot & St.-Lag., 1889 (cd_nom 146086)
+- Deschampsia cespitosa var. parviflora (Thuill.) Coss. & Germ., 1861 (cd_nom 146087)
+- Deschampsia parviflora (Thuill.) P.Beauv., 1812 (cd_nom 94636)

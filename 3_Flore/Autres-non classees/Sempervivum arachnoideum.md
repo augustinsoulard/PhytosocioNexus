@@ -35,3 +35,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Sedum arachnoideum (L.) E.H.L.Krause, 1902 (cd_nom 122120)
+- Sempervivum arachnoideum subsp. arachnoideum L., 1753 (cd_nom 140907)
+- Sempervivum arachnoideum subsp. doellianum (C.B.Lehm.) Schinz & Thell., 1923 (cd_nom 140908)
+- Sempervivum arachnoideum subsp. doellianum (C.B.Lehm.) Nyman, 1879 (cd_nom 140909)
+- Sempervivum arachnoideum subsp. sanguineum (Jeanb. & Timb.-Lagr.) H.Marcailhou & Marcailhou, 1902 (cd_nom 140912)
+- Sempervivum arachnoideum subsp. tomentosum (C.B.Lehm. & Schnittsp.) Schinz & Thell., 1923 (cd_nom 140913)
+- Sempervivum arachnoideum var. arachnoideum L., 1753 (cd_nom 613151)
+- Sempervivum arachnoideum var. glabrescens Willk., 1882 (cd_nom 151442)
+- Sempervivum arachnoideum var. sanguineum (Jeanb. & Timb.-Lagr.) Rouy & E.G.Camus, 1901 (cd_nom 151444)
+- Sempervivum arachnoideum var. tomentosum (C.B.Lehm. & Schnittsp.) Cariot & St.-Lag., 1889 (cd_nom 151445)
+- Sempervivum arachnoideum var. tomentosum (C.B.Lehm. & Schnittsp.) P.Fourn., 1936 (cd_nom 151446)
+- Sempervivum doellianum C.B.Lehm., 1850 (cd_nom 122442)
+- Sempervivum laggeri Schott, 1853 (cd_nom 122455)
+- Sempervivum moggridgei De Smet ex Hook.f., 1882 (cd_nom 122466)
+- Sempervivum sanguineum Jeanb. & Timb.-Lagr., 1879 (cd_nom 122484)
+- Sempervivum tomentosum C.B.Lehm. & Schnittsp., 1856 (cd_nom 122494)
+- Sempervivum webbianum hort. ex C.B.Lehm. & Schnittsp., 1855 (cd_nom 122500)

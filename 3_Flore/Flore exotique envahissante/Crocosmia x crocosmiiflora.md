@@ -47,3 +47,12 @@ sources:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Montbretia x crocosmiaeflora Lemoine ex André, 1882 (cd_nom 634936)
+- Montbretia x crocosmiiflora Lemoine, 1880 (cd_nom 108776)
+- Montbretia x crocosmiiflora Lemoine ex Burb. & Dean, 1881 (cd_nom 108777)
+- Montbretia x crocosmiiflora Lemoine ex André, 1882 (cd_nom 108778)
+- Montbretia x crocosmiiflora Lemoine ex E.Morren, 1881 (cd_nom 634937)
+- Tritonia pottsii auct. non (Baker) Benth. ex Baker, 1883, sensu Questel (cd_nom 637922)
+- Tritonia x crocosmiiflora (Lemoine) G.Nicholson, 1887 (cd_nom 127850)

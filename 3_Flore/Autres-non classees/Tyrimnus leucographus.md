@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus leucographus L., 1753 (cd_nom 88142)
+- Carduus peregrinus Retz., 1779 (cd_nom 88176)
+- Cirsium maculatum Lam., 1779 (cd_nom 91365)
+- Cnicus leucographus (L.) Roth, 1794 (cd_nom 91975)

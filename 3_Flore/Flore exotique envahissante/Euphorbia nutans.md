@@ -50,3 +50,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chamaesyce nutans (Lag.) Small, 1903 (cd_nom 90536)
+- Chamaesyce preslii (Guss.) Arthur, 1911 (cd_nom 90539)
+- Euphorbia gibraltarica Wolley-Dod, 1914 (cd_nom 97526)
+- Euphorbia preslii Guss., 1827 (cd_nom 97622)
+- Euphorbia refracta Lowe, 1838 (cd_nom 97638)
+- Tithymalus nutans (Lag.) Samp., 1931 (cd_nom 126753)

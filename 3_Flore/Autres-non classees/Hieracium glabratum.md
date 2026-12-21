@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium glabratum subsp. glabratum Hoppe ex Willd., 1803 (cd_nom 162541)
+- Hieracium scorzonerifolium subsp. glabratum (Hoppe ex Willd.) Arcang., 1882 (cd_nom 136381)

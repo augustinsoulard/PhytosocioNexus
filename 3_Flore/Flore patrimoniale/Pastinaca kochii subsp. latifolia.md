@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pastinaca kochii var. latifolia Duby, 1828 (cd_nom 789376)
+- Pastinaca latifolia (Duby) DC., 1828 (cd_nom 112545)

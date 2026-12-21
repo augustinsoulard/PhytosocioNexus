@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Antirrhinum calycinum Lam., 1798 (cd_nom 83026)
+- Antirrhinum elegans Ten., 1832 (cd_nom 83036)
+- Antirrhinum orontium subsp. calycinum Arcang., 1882 (cd_nom 131504)
+- Antirrhinum orontium var. grandiflorum Chav., 1833 (cd_nom 143661)
+- Misopates orontium var. grandiflorum (Chav.) Valdés, 1986 (cd_nom 148747)
+- Orontium calycinum (Lam.) Pers., 1806 (cd_nom 111767)

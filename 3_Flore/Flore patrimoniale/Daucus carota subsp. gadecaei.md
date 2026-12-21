@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Daucus communis proles gadecaei Rouy & E.G.Camus, 1901 (cd_nom 153057)
+- Daucus communis var. breviaculeatus Rouy & E.G.Camus, 1901 (cd_nom 146044)

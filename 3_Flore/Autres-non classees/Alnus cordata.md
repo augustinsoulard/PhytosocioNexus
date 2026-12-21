@@ -37,3 +37,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alnus cordata Desf., 1815 (cd_nom 161938)
+- Betula cordata Loisel., 1810 (cd_nom 85885)

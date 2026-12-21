@@ -31,3 +31,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Hordeum murinum var. angustifolium Opiz, 1836 (cd_nom 147742)
+- Hordeum murinum var. arenarium Bab., 1839 (cd_nom 147743)
+- Hordeum murinum var. glaucescens Zapał., 1904 (cd_nom 147745)
+- Hordeum murinum var. glaucescens Rchb. ex Döll, 1859 (cd_nom 147746)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ranunculus glacialis var. aconitoides DC., 1824 (cd_nom 971518)
+- Ranunculus x aconitoides DC. ex Rouy, 1893 (cd_nom 117275)

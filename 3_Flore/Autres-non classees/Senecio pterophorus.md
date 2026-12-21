@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Senecio grisebachii auct. non Baker, 1884 (cd_nom 985225)

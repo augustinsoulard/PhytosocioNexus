@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Juncus glaucus subsp. diffusus (Hoppe) Bonnier & Layens, 1894 (cd_nom 136942)
+- Juncus x inflexoides H. Lév., 1917 (cd_nom 104382)

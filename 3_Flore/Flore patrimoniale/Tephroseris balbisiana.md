@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Cineraria balbisiana (DC.) Bertol., 1854 (cd_nom 91225)
+- Cineraria balbisiana Nyman, 1855 (cd_nom 91226)
+- Cineraria balbisiana var. pedemontana DC. (cd_nom 161623)
+- Senecio balbisianus DC., 1838 (cd_nom 122556)

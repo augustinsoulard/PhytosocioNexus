@@ -20,3 +20,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium wilczekianum Arv.-Touv., 1897 (cd_nom 102722)
+- Hieracium wilczekianum subsp. grandimontis Zahn, 1906 (cd_nom 136584)
+- Hieracium wilczekianum subsp. wilczekianum Arv.-Touv., 1897 (cd_nom 162633)

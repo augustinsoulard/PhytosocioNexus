@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Nigella amoena Salisb., 1796 (cd_nom 109619)
+- Nigella arvensis subsp. hispanica (L.) Bonnier & Layens, 1894 (cd_nom 138071)
+- Nigella hispanica subsp. confusa Salle ex Nyman, 1878 (cd_nom 138073)

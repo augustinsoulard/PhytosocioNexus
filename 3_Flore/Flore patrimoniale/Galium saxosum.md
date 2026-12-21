@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Asperula saxosa Chaix, 1785 (cd_nom 84324)
+- Galium megalospermum auct. non All., 1785, sensu Vill., 1787 (cd_nom 99466)
+- Galium villarsii Req. ex Guérin, 1813 (cd_nom 99585)

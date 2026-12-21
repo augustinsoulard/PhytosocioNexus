@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x kovatsii A.Kern., 1860 (cd_nom 120417)
+- Salix x speciosa Host, 1828 (cd_nom 120537)
+- Salix x subtriandra (Neilr.) A.Kern., 1860 (cd_nom 120548)
+- Salix x subtriandra Neilr., 1851 (cd_nom 620568)

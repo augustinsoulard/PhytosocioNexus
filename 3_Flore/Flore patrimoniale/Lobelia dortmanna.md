@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Dortmanna lacustris G.Don, 1834 (cd_nom 95254)
+- Lobelia lacustris Salisb., 1796 (cd_nom 106431)
+- Rapuntium dortmanna (L.) C.Presl, 1836 (cd_nom 117409)

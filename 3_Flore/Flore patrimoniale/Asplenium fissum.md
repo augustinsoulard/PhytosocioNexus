@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium cuneatum Schkuhr, 1809 (cd_nom 84398)
+- Asplenium angustifolium Guss., 1826 (cd_nom 84463)
+- Asplenium tenuifolium Guss., 1826 (cd_nom 84532)
+- Asplenium trettenerianum Jan, 1835 (cd_nom 84533)
+- Athyrium cuneatum (Schkuhr) Heufl., 1856 (cd_nom 84996)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Carex corsica Degl. ex Loisel., 1828 (cd_nom 88442)
+- Carex laevigata auct. non Sm., 1800, sensu Duby (cd_nom 88607)

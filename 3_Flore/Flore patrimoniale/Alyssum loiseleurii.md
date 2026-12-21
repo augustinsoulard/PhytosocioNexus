@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Alyssum arenarium Loisel., 1807 (cd_nom 81882)
+- Alyssum montanum subsp. arenarium Rouy & Foucaud, 1895 (cd_nom 131269)

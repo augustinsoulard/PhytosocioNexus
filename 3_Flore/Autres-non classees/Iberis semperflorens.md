@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Crucifera semperflorens (L.) E.H.L.Krause, 1902 (cd_nom 93413)
+- Iberis cuneata Moench, 1794 (cd_nom 103440)
+- Iberis florida Salisb., 1796 (cd_nom 103446)
+- Iberis humilis C.Presl, 1822 (cd_nom 103455)

@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hypericum corifolium Salisb., 1796 (cd_nom 103259)
+- Hypericum verticillatum Lam., 1779 (cd_nom 103334)

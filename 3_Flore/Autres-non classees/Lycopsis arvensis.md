@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Anchusa arvensis (L.) M.Bieb., 1808 (cd_nom 82369)
+- Anchusa arvensis subsp. arvensis (L.) M.Bieb., 1808 (cd_nom 131341)
+- Anchusa arvensis subsp. occidentalis (Kusn.) Nordh., 1940 (cd_nom 131342)
+- Buglossa arvensis (L.) Gray, 1821 (cd_nom 86886)
+- Buglossites arvensis (L.) Bubani, 1897 (cd_nom 86888)
+- Lycopsis arvensis subsp. occidentalis Kusn., 1911 (cd_nom 137539)

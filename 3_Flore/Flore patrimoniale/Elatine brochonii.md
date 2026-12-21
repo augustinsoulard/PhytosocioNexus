@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Elatine hexandra subsp. brochonii (Clavaud) Nyman, 1889 (cd_nom 134036)
+- Elatine hexandra subsp. brochonii (Clavaud) P.Fourn., 1936 (cd_nom 134037)
+- Elatine paludosa subsp. brochonii (Clavaud) Bonnier, 1913 (cd_nom 134048)
+- Elatinopsis brochonii (Clavaud) Clavaud, 1884 (cd_nom 95887)

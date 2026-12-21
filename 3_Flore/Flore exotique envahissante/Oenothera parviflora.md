@@ -52,3 +52,13 @@ sources:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Oenothera cruciata Nutt. ex G.Don, 1832 (cd_nom 109919)
+- Oenothera cruciata var. sabulonensis Fernald, 1949 (cd_nom 772823)
+- Oenothera muricata auct. non L., 1767, sensu H.J.Coste, 1903 (cd_nom 109940)
+- Oenothera muricata auct. non L., 1767, sensu Bonnier & Layens, 1894 (cd_nom 138149)
+- Oenothera muricata subsp. parviflora (L.) P.Fourn., 1936 (cd_nom 138155)
+- Oenothera novae-scotiae R.R.Gates, 1936 (cd_nom 109941)
+- Oenothera pachycarpa Renner ex Rudloff, 1930 (cd_nom 109946)
+- Onagra chrysantha Spach, 1836 (cd_nom 110077)

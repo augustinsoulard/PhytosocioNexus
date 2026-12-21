@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Carex sempervirens proles firma (Mygind ex Host) Rouy, 1912 (cd_nom 152932)
+- Carex sempervirens subsp. firma (Mygind ex Host) Bonnier & Layens, 1894 (cd_nom 132807)
+- Carex spadicea J.F.Gmel., 1791 (cd_nom 88877)

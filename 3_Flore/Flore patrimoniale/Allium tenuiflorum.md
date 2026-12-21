@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Allium pallens subsp. tenuiflorum (Ten.) Stearn, 1978 (cd_nom 131176)
+- Allium paniculatum subsp. tenuiflorum (Ten.) K.Richt., 1890 (cd_nom 131183)
+- Allium paniculatum var. tenuiflorum (Ten.) Regel, 1875 (cd_nom 143258)

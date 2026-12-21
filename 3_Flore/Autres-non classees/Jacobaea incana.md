@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Senecio corymbosus Dalla Torre, 1882 (cd_nom 122582)
+- Senecio incanus L., 1753 (cd_nom 122632)
+- Senecio incanus var. parviflorus (All.) Rouy, 1903 (cd_nom 151506)
+- Senecio leucophyllus subsp. incanus (L.) Bonnier & Layens, 1894 (cd_nom 140975)
+- Senecio parviflorus All., 1785 (cd_nom 122683)

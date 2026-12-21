@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Alchemilla gracilis Opiz, 1838 (cd_nom 81093)
+- Alchemilla opizii Hadač, 1958 (cd_nom 81135)
+- Alchemilla pascualis E.Fröhner, 1964 (cd_nom 81138)
+- Alchemilla pastoralis Buser, 1892 (cd_nom 81139)
+- Alchemilla silvestris F.W.Schmidt, 1794 (cd_nom 161112)
+- Alchemilla vulgaris subsp. monticola (Opiz) Soó (cd_nom 131119)
+- Alchemilla vulgaris subsp. pastoralis (Buser) Hayek (cd_nom 131121)
+- Alchemilla vulgaris subsp. silvestris (F.W.Schmidt) E.G.Camus, 1900 (cd_nom 131126)
+- Alchemilla vulgaris var. pastoralis (Buser) B.Boivin, 1966 (cd_nom 772941)
+- Alchemilla vulgaris var. silvestris F.W.Schmidt, 1794 (cd_nom 143215)

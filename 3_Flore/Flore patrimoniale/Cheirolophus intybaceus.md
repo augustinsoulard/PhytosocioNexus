@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Centaurea intybacea Lam., 1785 (cd_nom 89616)
+- Centaurea leucantha Pourr., 1788 (cd_nom 89628)
+- Cheirolophus pinnatifidus Cass., 1828 (cd_nom 90655)
+- Ptosimopappus intybaceus (Lam.) Boiss., 1845 (cd_nom 116335)

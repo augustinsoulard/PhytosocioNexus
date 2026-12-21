@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Elaeagnus x ebbingei hort. ex J. Door., 1952 (cd_nom 161574)
+- Elaeagnus x submacrophylla 'Ebbingei' (cd_nom 613862)

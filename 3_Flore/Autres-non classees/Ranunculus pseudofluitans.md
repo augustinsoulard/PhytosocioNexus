@@ -36,3 +36,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 8
+
+## Synonymes
+- Ranunculus aquatilis subsp. pseudofluitans (Syme) Clapham, 1952 (cd_nom 139632)
+- Ranunculus aquatilis subsp. pseudofluitans (Syme) P.Fourn., 1928 (cd_nom 139633)
+- Ranunculus aquatilis var. pseudofluitans Syme, 1863 (cd_nom 620417)
+- Ranunculus calcareus Butcher, 1960 (cd_nom 116959)
+- Ranunculus diversifolius proles pseudofluitans (Syme) Rouy & Foucaud, 1893 (cd_nom 153803)
+- Ranunculus diversifolius proles vaginatus (Freyn) Rouy & Foucaud, 1893 (cd_nom 153808)
+- Ranunculus heterophyllus subsp. pseudofluitans (Syme) Moore & More, 1866 (cd_nom 139720)
+- Ranunculus peltatus subsp. pseudofluitans (Syme) Franco, 1971 (cd_nom 139773)
+- Ranunculus peltatus var. vaginatus Freyn, 1880 (cd_nom 117264)
+- Ranunculus penicillatus subsp. pseudofluitans (Syme) S.D.Webster, 1988 (cd_nom 139776)
+- Ranunculus penicillatus var. calcareus (Butcher) C.D.K.Cook, 1966 (cd_nom 150507)
+- Ranunculus penicillatus var. pseudofluitans (Syme) S.D.Webster, 1988 (cd_nom 620418)

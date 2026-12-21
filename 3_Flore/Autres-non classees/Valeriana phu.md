@@ -22,3 +22,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Valeriana hortensis Lam., 1779 (cd_nom 128406)
+- Valeriana laeta Salisb., 1796 (cd_nom 128410)
+- Valeriana laevicaulis Stokes, 1812 (cd_nom 128411)
+- Valeriana uliginosa Wender., 1846 (cd_nom 128448)

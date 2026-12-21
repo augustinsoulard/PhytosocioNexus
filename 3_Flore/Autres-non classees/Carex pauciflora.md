@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex leucoglochin Ehrh. ex L.f., 1782 (cd_nom 88629)
+- Carex patula Huds., 1778 (cd_nom 88758)
+- Caricinella pauciflora (Lightf.) St.-Lag., 1889 (cd_nom 89141)
+- Leucoglochin pauciflorus (Lightf.) Heuff., 1844 (cd_nom 105825)
+- Psyllophora pauciflora (Lightf.) Schur, 1866 (cd_nom 116249)
+- Trasus pauciflorus (Lightf.) Gray, 1821 (cd_nom 127107)

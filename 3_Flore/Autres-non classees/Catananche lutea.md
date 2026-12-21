@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Piptocephalum carpholepis Sch.Bip., 1860 (cd_nom 113729)
+- Piptocephalum luteum (L.) Sch.Bip., 1860 (cd_nom 113730)

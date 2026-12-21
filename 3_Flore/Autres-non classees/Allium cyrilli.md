@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium cyrilli subsp. cyrilli Ten., 1827 (cd_nom 1041029)
+- Allium multibulbosum auct. non Jacq., 1773 (cd_nom 984342)
+- Allium nigrum auct. non L., 1762 (cd_nom 1041028)
+- Allium nigrum var. cyrilli (Ten.) Fiori, 1896 (cd_nom 1041025)
+- Allium nigrum var. multibulbosum auct. non (Jacq.) P.Fourn., 1935, sensu P.Fourn., 1935 (cd_nom 143249)
+- Caloscordum cyrilli (Ten.) Banfi & Galasso, 2011 (cd_nom 1041026)

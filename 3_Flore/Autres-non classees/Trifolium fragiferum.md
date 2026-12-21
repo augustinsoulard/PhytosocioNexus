@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 3
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Galearia fragifera (L.) C.Presl, 1832 (cd_nom 99253)
+- Trifolium bonannii C.Presl, 1822 (cd_nom 127245)
+- Trifolium congestum Link, 1834 (cd_nom 127278)
+- Trifolium fragiferum subsp. bonannii (C.Presl) Soják, 1963 (cd_nom 141854)
+- Trifolium fragiferum subsp. pulchellum (Lange) Ponert, 1973 (cd_nom 141855)
+- Trifolium fragiferum var. pulchellum Lange, 1865 (cd_nom 152179)
+- Trifolium involucratum Dulac, 1867 (cd_nom 127345)
+- Trifolium neglectum C.A.Mey., 1844 (cd_nom 127398)
+- Trifolium resupinatum Less., 1834 (cd_nom 127455)
+- Xerosphaera fragifera (L.) Soják, 1986 (cd_nom 130531)

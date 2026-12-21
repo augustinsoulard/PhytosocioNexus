@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Bellium corsicum Simon, 1978 (cd_nom 85748)

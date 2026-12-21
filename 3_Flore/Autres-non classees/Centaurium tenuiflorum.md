@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Centaurium pulchellum subsp. tenuiflorum (Hoffmanns. & Link) Maire, 1928 (cd_nom 133045)
+- Erythraea pulchella subsp. tenuiflora (Hoffmanns. & Link) Arcang., 1882 (cd_nom 134341)
+- Erythraea tenuiflora Hoffmanns. & Link, 1820 (cd_nom 97316)

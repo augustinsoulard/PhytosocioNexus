@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Agathryon sorrentinoi (Parl.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052340)

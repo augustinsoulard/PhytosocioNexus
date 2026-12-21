@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Jujuba mediterranea Bubani, 1901 (cd_nom 104078)
+- Mansana arborea J.F.Gmel., 1791 (cd_nom 107345)
+- Rhamnus zizyphus L., 1753 (cd_nom 117563)
+- Ziziphus officinarum Medik., 1783 (cd_nom 130659)
+- Ziziphus sativa Gaertn., 1788 (cd_nom 130661)
+- Ziziphus vulgaris Lam., 1789 (cd_nom 130662)
+- Ziziphus zizyphus (L.) Meikle, 1977 (cd_nom 130663)
+- Ziziphus zizyphus (L.) H. Karst., 1882 (cd_nom 719211)

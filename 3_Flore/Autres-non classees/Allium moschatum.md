@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium capillare Cav., 1795 (cd_nom 81335)
+- Allium cupanii Guss., 1826 (cd_nom 81361)
+- Allium setaceum Waldst. & Kit., 1802 (cd_nom 81514)
+- Allium tenuissimum Hablitz, 1788 (cd_nom 81532)
+- Scorodon moschatum (L.) Fourr., 1869 (cd_nom 121907)

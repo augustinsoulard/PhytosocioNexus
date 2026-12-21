@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carduus agrestis A. Kern., 1895 (cd_nom 88063)
+- Carduus crispus subsp. agrestis Vollm., 1914 (cd_nom 132587)
+- Carduus personata subsp. agrestis Janch., 1958 (cd_nom 132613)
+- Polyacantha crispa (L.) Hill, 1769 (cd_nom 114505)

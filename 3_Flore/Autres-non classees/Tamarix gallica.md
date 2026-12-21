@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Tamariscus gallicus (L.) All., 1785 (cd_nom 125409)
+- Tamariscus pentander Lam., 1779 (cd_nom 125411)
+- Tamarix algeriensis hort. ex G. Nicholson, 1894 (cd_nom 636938)
+- Tamarix anglica Webb, 1841 (cd_nom 125413)
+- Tamarix brachystylis J.Gay ex Batt., 1889 (cd_nom 125415)
+- Tamarix canariensis auct. non Willd., 1816 (cd_nom 954427)
+- Tamarix esperanzana Pau & Villar, 1927 (cd_nom 125422)
+- Tamarix gallica subsp. anglica (Webb) Bonnier & Layens, 1894 (cd_nom 141503)
+- Tamarix lagunae Caball., 1915 (cd_nom 125431)
+- Tamarix narbonensis Bubani, 1899 (cd_nom 125434)
+- Tamarix pentandra Salisb., 1796 (cd_nom 125438)
+- Tamarix pentandra Pall., 1788 (cd_nom 620884)
+- Tamarix riojana Sennen & Elías, 1928 (cd_nom 125440)
+- Tamarix siretii Sennen, 1932 (cd_nom 125443)

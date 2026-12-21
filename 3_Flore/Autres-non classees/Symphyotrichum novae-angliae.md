@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster altissimus Moench, 1794 (cd_nom 84623)
+- Aster novae-angliae L., 1753 (cd_nom 84684)
+- Diplactis novae-angliae (L.) Raf., 1837 (cd_nom 95083)
+- Lasallea novae-angliae (L.) Semple & Brouillet, 1980 (cd_nom 105052)
+- Virgulus novae-angliae (L.) Reveal & Keener, 1981 (cd_nom 129883)

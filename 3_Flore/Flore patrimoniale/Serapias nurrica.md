@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Serapias nurrica subsp. argensii M.Gerbaud & O.Gerbaud, 1997 (cd_nom 141007)
+- Serapias nurrica subsp. nurrica Corrias, 1982 (cd_nom 141008)

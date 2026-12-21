@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Fumaria agraria subsp. embergeri (Pugsley) Maire, 1965 (cd_nom 134749)
+- Fumaria embergeri Pugsley, 1932 (cd_nom 99074)

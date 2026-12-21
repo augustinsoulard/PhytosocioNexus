@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Phyteuma betonicifolium Vill., 1785 (cd_nom 113361)
+- Phyteuma cordifolium Dulac, 1867 (cd_nom 113370)
+- Phyteuma michelii subsp. betonicifolium (Vill.) Nyman, 1879 (cd_nom 138756)
+- Phyteuma michelii subsp. scaposum (Rich.Schulz) P.Fourn., 1939 (cd_nom 138757)
+- Phyteuma scaposum Rich.Schulz, 1904 (cd_nom 113401)
+- Phyteuma spicatum subsp. betonicifolium (Vill.) Bonnier & Layens, 1894 (cd_nom 138774)

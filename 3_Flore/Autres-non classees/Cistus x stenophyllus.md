@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Cistus x loretii Rouy & Foucaud, 1895 (cd_nom 91767)
+- Cistus x loretii var. albiflorus Rouy & Foucaud, 1895 (cd_nom 145613)
+- Cistus x loretii var. maculatus Rouy & Foucaud, 1895 (cd_nom 145614)
+- Cistus x monspeliensioides Sennen, 1931 (cd_nom 91772)

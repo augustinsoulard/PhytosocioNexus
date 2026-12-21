@@ -18,3 +18,12 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rosa x andorae Burnat & Gremli, 1883 (cd_nom 118613)
+- Rosa x duffortii H.J.Coste & Pons ex Charb., 1933 (cd_nom 118664)
+- Rosa x duffortii Pons, 1897 (cd_nom 118665)
+- Rosa x pervirens Gren. ex Crép., 1869 (cd_nom 118767)
+- Rosa x pervirens var. ovalifolia Rouy & E.G.Camus, 1900 (cd_nom 154524)
+- Rosa x pervirens var. oxyphylla Rouy & E.G.Camus, 1900 (cd_nom 154525)
+- Rosa x pervirens var. parvifolia Rouy & E.G.Camus, 1900 (cd_nom 154526)

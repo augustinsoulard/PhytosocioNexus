@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Medicago aculeata Willd., 1802 (cd_nom 107563)
+- Medicago doliata var. doliata Carmign., 1810 (cd_nom 148528)
+- Medicago doliata var. muricata (Benth.) Heyn, 1970 (cd_nom 148529)
+- Medicago globulosa Desv., 1814 (cd_nom 107619)
+- Medicago muricata auct. non (L.) All., 1785, sensu Benth., 1826 (cd_nom 107667)
+- Medicago neglecta Guss., 1828 (cd_nom 107670)
+- Medicago oliviformis Guss., 1826 (cd_nom 107675)
+- Medicago turbinata auct. non (L.) All., 1785 (cd_nom 107741)
+- Medicago turbinata subsp. aculeata (Willd.) Nyman, 1878 (cd_nom 137687)
+- Medicago turbinata subsp. oliviformis (Guss.) Nyman, 1878 (cd_nom 137688)
+- Medicago turbinata var. aculeata Moris, 1837 (cd_nom 148613)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga furcata Lapeyr. ex Steud., 1821 (cd_nom 1009791)
+- Saxifraga x pedatifidoides H.J.Coste, 1917 (cd_nom 121276)
+- Saxifraga x souliei H.J.Coste ex Engl. & Irmsch., 1919 (cd_nom 121286)

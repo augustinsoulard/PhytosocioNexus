@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Oenanthe apiifolia Brot., 1804 (cd_nom 109859)
+- Oenanthe crocata subsp. apiifolia (Brot.) Arcang., 1882 (cd_nom 138140)
+- Oenanthe crocata var. crocata L., 1753 (cd_nom 613551)
+- Oenanthe crocata var. longissima Reduron, 2008 (cd_nom 613552)
+- Oenanthe macrosciadia Willk., 1852 (cd_nom 109883)
+- Phellandrium plinii Bubani, 1899 (cd_nom 113112)

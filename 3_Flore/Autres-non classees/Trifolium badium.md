@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Amarenus badius (Schreb.) C.Presl, 1832 (cd_nom 82053)
+- Chrysaspis badia (Schreb.) Greene, 1897 (cd_nom 91087)
+- Trifolium badium subsp. badium Schreb., 1804 (cd_nom 141843)
+- Trifolium badium subsp. pseudobadium (Velen.) Kožuharov, 1976 (cd_nom 141844)
+- Trifolium pseudobadium Velen., 1890 (cd_nom 127447)
+- Trifolium spadiceum auct. non L., 1755, sensu Vill., 1788 (cd_nom 127484)

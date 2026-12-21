@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Trifolium pratense subsp. maritimum (Zabel) Rothm., 1963 (cd_nom 141889)
+- Trifolium pratense var. villosum auct. non DC., 1805, sensu P.Fourn., 1936 (cd_nom 152215)

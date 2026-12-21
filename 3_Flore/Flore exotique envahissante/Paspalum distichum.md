@@ -44,14 +44,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Dans les milieux naturels, il forme des tapis denses qui concurrencent la végétation indigène. Il peut coloniser et dégrader certains habitats d'intérêt communautaire (3170 "Mares temporaires méditerranéennes", 3270 "Rivières avec berges vaseuses avec végétation du *Chenopodion rubri* p.p. et du *Bidention* p.p.", etc.). Le paspale à deux épis tend à uniformiser la végétation des milieux humides sur les sols argileux particulièrement favorable à son établissement. En Inde, sa présence en bord de cours d'eau à été localement identifiée comme responsable de la diminution des populations de poisson.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **Local : **En région PACA : Adventice des rizières en Camargue, elle peut poser certaines années de réels problèmes dans les riz biologiques en formant des tâches abondantes et monospécifiques (dans Muller, 2004).
+**Impacts écologiques** : **D'après la bibliographie:** Dans les milieux naturels, il forme des tapis denses qui concurrencent la végétation indigène. Il peut coloniser et dégrader certains habitats d'intérêt communautaire (3170 "Mares temporaires méditerranéennes", 3270 "Rivières avec berges vaseuses avec végétation du *Chenopodion rubri* p.p. et du *Bidention* p.p.", etc.). Le paspale à deux épis tend à uniformiser la végétation des milieux humides sur les sols argileux particulièrement favorable à son établissement. En Inde, sa présence en bord de cours d'eau à été localement identifiée comme responsable de la diminution des populations de poisson.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **Local:** En région PACA : Adventice des rizières en Camargue, elle peut poser certaines années de réels problèmes dans les riz biologiques en formant des tâches abondantes et monospécifiques (dans Muller, 2004).
 
-**D'après la bibliographie : **Le paspale à deux épis est une adventice nuisible dans 61 pays, principalement des rizières. Lorsqu'il est présent en grandes populations, il peut diminuer les récoltes, et parfois étouffer la totalité de la culture (dans le cas de rizières cultivées en agriculture biologique). Il est également cité comme adventice secondaire du maïs et du tournesol. Il engendre par ailleurs des problèmes dans la gestion de l'eau.
-**Aspects positifs** : **Local : **En région PACA : En Camargue, il est consommé par le canard colvert et la sarcelle d'hiver.
+**D'après la bibliographie:** Le paspale à deux épis est une adventice nuisible dans 61 pays, principalement des rizières. Lorsqu'il est présent en grandes populations, il peut diminuer les récoltes, et parfois étouffer la totalité de la culture (dans le cas de rizières cultivées en agriculture biologique). Il est également cité comme adventice secondaire du maïs et du tournesol. Il engendre par ailleurs des problèmes dans la gestion de l'eau.
+**Aspects positifs** : **Local:** En région PACA : En Camargue, il est consommé par le canard colvert et la sarcelle d'hiver.
 
-**D'après la bibliographie : **Le paspale à deux épis est utilisé en protection contre l'érosion grâce à son réseau de stolons. Il est utilisé comme plante fourragère et pâturé.
+**D'après la bibliographie:** Le paspale à deux épis est utilisé en protection contre l'érosion grâce à son réseau de stolons. Il est utilisé comme plante fourragère et pâturé.
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion du paspale à deux épis** : ne pas accepter de recevoir de la terre dont on ignore la provenance. Ne pas laisser les sols à nu à proximité des sites envahis par cette espèce.
@@ -61,7 +61,7 @@ sources:
 Le **travail du sol** pendant la saison sèche est une méthode de contrôle qui permet de dessécher les structures pérennes de la plante. Dans les zones tempérées, les tubercules et rhizomes ramenés à la surface du sol sont tués par le froid (Ampong-Nyarko & De Datta, 1991). En Camargue, cette technique (assèchement des sols, retournement de la plante, exposition des racines de la plante au soleil) a permis d’éradiquer la plante en deux ans à condition de ne pas approvisionner d’eau sur le site en gestion, ce qui présente l’inconvénient de laisser la terre improductive (Gros, 1986).
 
 En Espagne, la **solarisation des sols** a donné de bons résultats dans le contrôle de *Paspalum distichum* mais peut affecter la végétation indigène.
-- **Méthodes de contrôle ou d’éradication chimiques** : Le paspale à deux épis est** résistant aux herbicides**. Toutefois, en Australie, des herbicides (glyphosate, dalapon, cyalofop‐butyl, basfapon, etc.) sont utilisés pour lutter contre le paspale à deux épis, avec plus ou moins de succès. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
+- **Méthodes de contrôle ou d’éradication chimiques** : Le paspale à deux épis est **résistant aux herbicides**. Toutefois, en Australie, des herbicides (glyphosate, dalapon, cyalofop‐butyl, basfapon, etc.) sont utilisés pour lutter contre le paspale à deux épis, avec plus ou moins de succès. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Des **pratiques agricoles adaptées** peuvent être efficaces pour la gestion de *Paspalum distichum* dans les milieux agricoles, noamment les rizières :
 
 Précautions : trier les graines avant le semis et après la récolte, ne pas utiliser l’eau de colature des rizières, ne pas pomper l’eau dans les canaux de drainage, éliminer la plante sur les bourrelets clos, maintenir une bande de sécurité sur les marges des rizières et exercer une surveillance.
@@ -104,9 +104,9 @@ Le coût des opérations d'arrachage manuel est de l'ordre de 20 à 45 €/h à 
 - **Sarat E., Mazaubert E., Dutartre A., Poulet N. & Soubeyran Y., 2015**. Les espèces exotiques envahissantes dans les milieux aquatiques : connaissances pratiques et expériences de gestion. Volume 2 - Expériences de gestion. Onema, *Collection Comprendre pour agir*, 240 p.
 - **Val'hor, 2020**. *Paspalum distichum* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021.** Paspalum distichum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : EK, MR, MLB, AC, MH, KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Paspalum distichum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : EK, MR, MLB, AC, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=112483)
 
@@ -129,3 +129,26 @@ Le coût des opérations d'arrachage manuel est de l'ordre de 20 à 45 €/h à 
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Anastrophus paspalodes (Michx.) Nash, 1901 (cd_nom 82361)
+- Digitaria disticha (L.) Fiori & Paol., 1896 (cd_nom 94979)
+- Digitaria paspaliformis J.Woods, 1850 (cd_nom 94992)
+- Digitaria paspalodes Michx., 1803 (cd_nom 94993)
+- Digitaria vaginata auct. non (Sw.) Magnier, 1887 (cd_nom 95000)
+- Milium paspalodes (Michx.) Elliott, 1816 (cd_nom 108548)
+- Panicum digitaria (Poir.) Laterr., 1825 (cd_nom 1002732)
+- Panicum paspaliforme J.Presl, 1830 (cd_nom 112213)
+- Panicum polyrrhizum J.Presl, 1830 (cd_nom 112218)
+- Paspalum chepica Steud., 1854 (cd_nom 112478)
+- Paspalum digitaria Poir., 1816 (cd_nom 112481)
+- Paspalum distichum subsp. digitaria (Poir.) P.Fourn., 1934 (cd_nom 138617)
+- Paspalum distichum subsp. distichum L., 1759 (cd_nom 612536)
+- Paspalum distichum subsp. paspalodes (Michx.) Thell., 1912 (cd_nom 138618)
+- Paspalum distichum var. digitaria (Poir.) Hack., 1906 (cd_nom 149270)
+- Paspalum elliotti S.Watson, 1890 (cd_nom 112485)
+- Paspalum fernandezianum Colla, 1830 (cd_nom 112487)
+- Paspalum michauxianum Kunth, 1829 (cd_nom 112499)
+- Paspalum paspalodes (Michx.) Scribn., 1894 (cd_nom 112502)
+- Paspalum schaffneri Griseb., 1886 (cd_nom 112510)
+- Paspalum vaginatum var. pubescens Döll, 1877 (cd_nom 149275)

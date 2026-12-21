@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 7
+
+## Synonymes
+- Cardamine latifolia Vahl, 1791 (cd_nom 87935)
+- Cardamine latifolia var. legionensis DC., 1821 (cd_nom 971902)
+- Cardamine pyrenaica (L. ex Loefl.) Rothm., 1940 (cd_nom 87968)
+- Cardamine raphanifolia subsp. raphanifolia Pourr., 1788 (cd_nom 132571)
+- Ghinia raphanifolia (Pourr.) Bubani, 1901 (cd_nom 100246)
+- Sisymbrium pyrenaicum L. ex Loefl., 1758 (cd_nom 123880)

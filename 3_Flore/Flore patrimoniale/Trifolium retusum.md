@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amoria parviflora (Ehrh.) C.Presl, 1831 (cd_nom 82157)
+- Trifolium parviflorum Ehrh., 1792 (cd_nom 127427)

@@ -21,3 +21,7 @@ date_maj: "2026-11-26"
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : MODERE
+
+## Synonymes
+- Scrophularia canina subsp. lucida sensu Bonnier & Layens, 1894 (cd_nom 140826)
+- Scrophularia lucida subsp. provincialis (Rouy) P.Fourn., 1937 (cd_nom 140829)

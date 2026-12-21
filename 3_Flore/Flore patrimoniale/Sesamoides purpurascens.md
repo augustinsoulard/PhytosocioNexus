@@ -34,3 +34,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Astrocarpa clusii (Biehler) J.Gay, 1842 (cd_nom 934642)
+- Astrocarpa purpurascens (L.) Dumort., 1822 (cd_nom 84948)
+- Astrocarpa sesamoides subsp. purpurascens (L.) Rouy & Foucaud, 1895 (cd_nom 131939)
+- Reseda clusii Biehler, 1807 (cd_nom 117434)
+- Reseda purpurascens L., 1753 (cd_nom 117475)
+- Sesamoides canescens auct. non (L.) Kuntze, 1891, sensu Heywood, 1964 (cd_nom 122983)
+- Sesamoides clusii (Biehler) Greuter & Burdet, 1989 (cd_nom 122984)
+- Sesamoides purpurascens subsp. purpurascens (L.) G.López, 1986 (cd_nom 141029)

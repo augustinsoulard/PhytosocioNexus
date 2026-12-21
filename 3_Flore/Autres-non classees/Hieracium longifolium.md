@@ -28,3 +28,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium briquetianum Arv.-Touv., 1894 (cd_nom 101739)
+- Hieracium cerinthoides proles longifolium Rouy, 1905 (cd_nom 153300)
+- Hieracium longifolium Schleich. ex Froel., 1838 (cd_nom 102171)

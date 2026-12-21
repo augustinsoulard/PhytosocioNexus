@@ -38,12 +38,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : Dans les Alpes-Maritimes, son comportement laisse penser que l'espèce a un potentiel d'envahissement important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
+**Impacts écologiques** : **Local:** En région PACA : Dans les Alpes-Maritimes, son comportement laisse penser que l'espèce a un potentiel d'envahissement important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
 
-**D'après la bibliographie : **En Australie et en Amérique du Nord, l'espèce peut représenter des groupements quasi monospécifiques où la végétation indigène est relictuelle.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les peuplements denses de l'espèce modifie les paysages, bien visibles sur les zones envahies.
-**Aspects positifs** : **D'après la bibliographie : **Plante ornementale, dont au moins 3 variétés sont aujourd'hui commercialisées chez les pépiniéristes et les jardineries.
+**D'après la bibliographie:** En Australie et en Amérique du Nord, l'espèce peut représenter des groupements quasi monospécifiques où la végétation indigène est relictuelle.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les peuplements denses de l'espèce modifie les paysages, bien visibles sur les zones envahies.
+**Aspects positifs** : **D'après la bibliographie:** Plante ornementale, dont au moins 3 variétés sont aujourd'hui commercialisées chez les pépiniéristes et les jardineries.
 
 **Gestion** :
 - **Prévention** : Éviter de le planter en milieux naturels et semi-naturels.
@@ -63,12 +63,16 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 - **O’Shea E. M. & Kirkpatrick J. B., 2000.** The impact of suburbanisation on remnant coastal vegetation in Hobart, Tasmania. Applied Vegetation Science 3: 243-252.
 - **Victorian Resources Online, 2020.** Golden aeonium (*Aeonium arboreum*) [en ligne]. Dispnonible sur : http://vro.agriculture.vic.gov.au/dpi/vro/vrosite.nsf/pages/weeds_golden-aeonium (page consultée le 07/04/2021)
 
-**Citation recommandée** : **CBNMed, 2021**. Aeonium arboreum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Aeonium arboreum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=80331)
 
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Aeonium korneliuslemsii J.H.Liu, 1989 (cd_nom 80333)
+- Sempervivum arboreum L., 1753 (cd_nom 122420)

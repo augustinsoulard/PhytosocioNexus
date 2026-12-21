@@ -20,3 +20,10 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Bougainvillea bracteata Pers., 1805 (cd_nom 86212)
+- Bougainvillea peruviana Nees & Mart., 1823 (cd_nom 86214)
+- Bougainvillea speciosa Schnizl., 1843 (cd_nom 86215)
+- Josepha augusta Vell., 1829 (cd_nom 104066)
+- Tricycla spectabilis (Willd.) Poir., 1817 (cd_nom 127203)

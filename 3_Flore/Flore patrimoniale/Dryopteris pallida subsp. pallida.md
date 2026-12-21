@@ -32,3 +32,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium nivale Bory ex Fée, 1852 (cd_nom 1044899)
+- Aspidium rigidum var. australe Ten., 1830 (cd_nom 1044896)
+- Lastrea nivalis T. Moore, 1858 (cd_nom 1044900)
+- Polystichum rigidum var. australe (Ten.) P. Fourn., 1934 (cd_nom 149980)
+- Polystichum rigidum var. australe (Ten.) Willk., 1861 (cd_nom 1044895)

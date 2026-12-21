@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium dolomiticum (Lovis & Reichst.) Á.Löve & D.Löve, 1974 (cd_nom 84480)
+- Asplenium eberlei D.E.Mey., 1962 (cd_nom 618835)

@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Guizotia oleifera DC., 1836 (cd_nom 100597)
+- Helianthus oleifer Wall., 1831 (cd_nom 101044)
+- Polymnia abyssinica L.f., 1782 (cd_nom 114921)
+- Ramtilia abyssinica (L.f.) DC., 1833 (cd_nom 116879)
+- Ramtilia oleifera DC., 1834 (cd_nom 116880)
+- Tetragonotheca abyssinica (L.f.) Ledeb., 1824 (cd_nom 125947)
+- Verbesina sativa Roxb. ex Sims, 1807 (cd_nom 128775)
+- Veslingia scabra Vis., 1840 (cd_nom 129069)

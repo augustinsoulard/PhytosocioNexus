@@ -38,3 +38,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fragaria elatior Ehrh., 1792 (cd_nom 98816)
+- Fragaria elatior var. magna (Thuill.) Mutel, 1834 (cd_nom 147115)
+- Fragaria elatior var. moschata (Weston) Sm., 1810 (cd_nom 147116)
+- Fragaria grandiflora Chevall., 1827 (cd_nom 98819)
+- Fragaria magna Thuill., 1799 (cd_nom 98824)
+- Fragaria moschata Duchesne, 1766 (cd_nom 98831)
+- Fragaria muricata Mill., 1768 (cd_nom 98833)
+- Fragaria pratensis (L.) Duchesne, 1788 (cd_nom 98844)
+- Fragaria reversa Kit., 1864 (cd_nom 98846)
+- Fragaria vesca subsp. elatior (Thuill.) Bonnier & Layens, 1894 (cd_nom 134699)
+- Fragaria vesca var. elatior Thuill., 1790 (cd_nom 147135)
+- Fragaria vesca var. magna (Thuill.) DC., 1805 (cd_nom 147139)
+- Fragaria vesca var. pratensis L., 1763 (cd_nom 619494)
+- Fragaria zapateriana Pau, 1889 (cd_nom 98878)
+- Potentilla moschata (Weston) Prantl, 1884 (cd_nom 115562)

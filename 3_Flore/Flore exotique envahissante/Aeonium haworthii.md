@@ -46,10 +46,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : Dans les Alpes-Maritimes, son comportement laisse penser que l'espèce a un potentiel d'envahissement important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les peuplements denses de l'espèce modifie les paysages, bien visibles sur les zones envahies.
-**Aspects positifs** : **D'après la bibliographie : **Plante ornementale encore aujourd'hui commercialisée chez les pépiniéristes et les jardineries.
+**Impacts écologiques** : **Local:** En région PACA : Dans les Alpes-Maritimes, son comportement laisse penser que l'espèce a un potentiel d'envahissement important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les peuplements denses de l'espèce modifie les paysages, bien visibles sur les zones envahies.
+**Aspects positifs** : **D'après la bibliographie:** Plante ornementale encore aujourd'hui commercialisée chez les pépiniéristes et les jardineries.
 
 **Gestion** :
 - **Prévention** : Éviter de le planter en milieux naturels et semi-naturels.
@@ -68,9 +68,9 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 - **Silva V., Figueiredo E. & Smith G. F., 2015.** Alien succulents naturalised and cultivated on the central west coast of Portugal. Bradleya 33: 58-81.
 - **Tison J., Jauzein P. & Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen. Naturalia publications (ed.), 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Aeonium haworthii [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Aeonium haworthii* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, KD, MH, CC,CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=80332)
 
@@ -92,3 +92,6 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Sempervivum haworthii Hort. Angl. ex Salm-Dyck, 1834 (cd_nom 1005675)

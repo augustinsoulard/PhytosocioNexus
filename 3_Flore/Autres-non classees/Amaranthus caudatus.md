@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus dussii Sprenger, 1896 (cd_nom 631442)
+- Amaranthus edulis Speg., 1917 (cd_nom 992350)
+- Amaranthus leucocrous S.Watson, 1875 (cd_nom 81998)
+- Amaranthus mantegazzianus Pass., 1865 (cd_nom 992349)
+- Euxolus caudatus (L.) Moq., 1849 (cd_nom 97866)

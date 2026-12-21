@@ -34,3 +34,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Origanum herba-barona (Loisel.) Kuntze, 1891 (cd_nom 111269)
+- Thymus herba-barona var. herba-barona Loisel., 1807 (cd_nom 152131)
+- Thymus herba-barona var. mabilleanus Ronniger, 1955 (cd_nom 152132)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Sonchus dianae Lacaita ex Willk., 1892 (cd_nom 124241)
+- Sonchus italus Spreng., 1826 (cd_nom 124251)
+- Sonchus pectinatus DC., 1808 (cd_nom 124266)
+- Sonchus tener Salisb., 1796 (cd_nom 124277)
+- Sonchus tenuifolius Nutt., 1841 (cd_nom 124279)

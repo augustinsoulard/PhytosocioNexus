@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Valeriana glauca Lapeyr., 1813 (cd_nom 128400)
+- Valeriana globulariifolia Ramond ex DC., 1805 (cd_nom 128401)
+- Valeriana heterophylla Loisel., 1806 (cd_nom 128404)
+- Valeriana rupicola Lag., 1805 (cd_nom 128433)

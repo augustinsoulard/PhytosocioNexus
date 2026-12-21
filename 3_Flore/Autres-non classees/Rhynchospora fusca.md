@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Phaeocephalum fuscum (L.) House, 1920 (cd_nom 112926)
+- Rhynchospora alba var. fusca (L.) Vahl, 1805 (cd_nom 773114)
+- Schoenus fuscus L., 1763 (cd_nom 121571)
+- Schoenus setaceus Thuill., 1799 (cd_nom 121584)

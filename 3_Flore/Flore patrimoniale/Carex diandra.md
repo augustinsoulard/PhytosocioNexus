@@ -42,3 +42,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex bernardina Parish, 1906 (cd_nom 88378)
+- Carex ehrhartiana Hoppe ex Boott, 1829 (cd_nom 88490)
+- Carex racemosa Borkh., 1796 (cd_nom 88808)
+- Carex teretiuscula Gooden., 1794 (cd_nom 88913)
+- Carex teretiuscula var. major W.D.J.Koch, 1838 (cd_nom 145234)
+- Caricina teretiuscula (Gooden.) St.-Lag., 1889 (cd_nom 89138)
+- Physiglochis teretiuscula (Gooden.) Raf., 1840 (cd_nom 113338)
+- Vignea diandra (Schrank) Soják, 1980 (cd_nom 129375)
+- Vignea teretiuscula (Gooden.) Rchb., 1830 (cd_nom 129407)

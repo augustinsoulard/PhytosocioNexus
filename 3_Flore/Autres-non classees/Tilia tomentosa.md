@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Tilia alba Aiton, 1789 (cd_nom 126621)
+- Tilia argentea Desf. ex DC., 1813 (cd_nom 126623)
+- Tilia pallida Salisb., 1796 (cd_nom 126647)
+- Tilia petiolaris DC., 1824 (cd_nom 126673)
+- Tilia rotundifolia Vent., 1800 (cd_nom 126655)
+- Tilia tomentosa 'Pendula' (cd_nom 617342)
+- Tilia tomentosa 'Petiolaris' (cd_nom 617242)
+- Tilia tomentosa subsp. petiolaris (DC.) Soó, 1978 (cd_nom 160287)
+- Tilia tomentosa var. petiolaris (DC.) Petz. & G.Kirchn., 1864 (cd_nom 620933)
+- Tilia tomentosa var. tomentosa Moench, 1785 (cd_nom 1015821)

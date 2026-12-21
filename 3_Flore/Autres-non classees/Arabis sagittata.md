@@ -37,3 +37,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arabis contracta subsp. sagittata (Bertol.) Čelak., 1875 (cd_nom 131545)
+- Arabis hirsuta proles rigidula (Jord.) Rouy & Foucaud, 1893 (cd_nom 152760)
+- Arabis hirsuta subsp. sagittata (Bertol.) Nyman, 1878 (cd_nom 131551)
+- Arabis hirsuta var. microstyla Rouy & Foucaud, 1893 (cd_nom 143730)
+- Arabis hirsuta var. permixta (Jord.) Rouy & Foucaud, 1893 (cd_nom 143731)
+- Arabis hirsuta var. rigidula (Jord.) Rouy & Foucaud, 1893 (cd_nom 143736)
+- Arabis hirsuta var. sagittata (Bertol.) Burnat, 1892 (cd_nom 143737)
+- Arabis hirsuta var. virescens (Jord.) Rouy & Foucaud, 1893 (cd_nom 143739)
+- Arabis longisiliqua Wallr., 1822 (cd_nom 83344)
+- Arabis permixta Jord., 1861 (cd_nom 83369)
+- Arabis procera Jord., 1861 (cd_nom 83376)
+- Arabis rigidula Jord., 1861 (cd_nom 83392)
+- Arabis rubricaulis Jord., 1861 (cd_nom 83395)
+- Arabis virescens Jord., 1861 (cd_nom 161706)
+- Turritis sagittata Bertol., 1804 (cd_nom 128031)

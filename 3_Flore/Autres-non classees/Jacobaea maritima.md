@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 2
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Cineraria acanthifolia Rchb., 1827 (cd_nom 91219)
+- Cineraria dubia Weigel, 1782 (cd_nom 91238)
+- Cineraria maritima (L.) L., 1763 (cd_nom 91246)
+- Jacobaea tomentosa Moench, 1794 (cd_nom 104002)
+- Leucoseris maritimus (L.) Fourr., 1869 (cd_nom 105851)
+- Othonna cineraria L., 1753 (cd_nom 111843)
+- Senecio bicolor subsp. cineraria (DC.) Chater, 1974 (cd_nom 140930)
+- Senecio cineraria DC., 1838 (cd_nom 122574)
+- Senecio cineraria subsp. cineraria DC., 1838 (cd_nom 140935)
+- Senecio maritimus (L.) Rchb., 1829 (cd_nom 1009898)

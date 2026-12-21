@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys fuciflora subsp. annae (Devillers-Tersch. & Devillers) Engel & Quentin, 1996 (cd_nom 138281)
+- Ophrys holosericea subsp. annae (Devillers-Tersch. & Devillers) H.Baumann & Giotta & Künkele & R.Lorenz & Piccitto, 1995 (cd_nom 138300)

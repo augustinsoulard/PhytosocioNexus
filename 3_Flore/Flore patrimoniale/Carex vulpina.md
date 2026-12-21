@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carex compacta Lam., 1779 (cd_nom 88435)
+- Carex glomerata Bubani, 1902 (cd_nom 88541)
+- Caricina compacta (Lam.) St.-Lag., 1889 (cd_nom 89124)
+- Edritria vulpina (L.) Raf., 1840 (cd_nom 95822)
+- Vignea vulpina (L.) Rchb., 1830 (cd_nom 129409)

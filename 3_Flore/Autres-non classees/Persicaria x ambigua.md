@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Persicaria x subglandulosa (Borbás) Soják, 1974 (cd_nom 112773)
+- Polygonum x ambiguum Personnat, 1867 (cd_nom 114898)
+- Polygonum x martinianum Hy, 1909 (cd_nom 114912)
+- Polygonum x subglandulosum Borbás, 1884 (cd_nom 114918)

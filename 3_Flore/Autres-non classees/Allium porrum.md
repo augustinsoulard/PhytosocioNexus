@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Allium ampeloprasum var. porrum (L.) J. Gay, 1847 (cd_nom 446103)
+- Allium atroviolaceum auct. non Boiss., 1846, sensu J.P.Chabert, 1995 (cd_nom 81323)
+- Allium laetum Salisb., 1796 (cd_nom 81412)
+- Allium porrum subsp. porrum L., 1753 (cd_nom 612386)
+- Porrum commune Rchb., 1830 (cd_nom 115190)
+- Porrum sativum Mill., 1768 (cd_nom 115195)

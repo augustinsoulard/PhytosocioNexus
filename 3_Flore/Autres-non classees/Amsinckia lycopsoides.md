@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Amsinckia arenaria Suksd., 1900 (cd_nom 82189)
+- Amsinckia glomerata Suksd., 1931 (cd_nom 82192)
+- Amsinckia menziesii (Lehm.) A.Nelson & J.F.Macbr., 1916 (cd_nom 618749)
+- Echium menziesii Lehm., 1830 (cd_nom 618750)
+- Lithospermum lycopsoides Lehm., 1830 (cd_nom 618748)

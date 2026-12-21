@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Agrostis canina proles decipiens (H.J.Coste & Soulié) Rouy, 1913 (cd_nom 152662)
+- Agrostis canina var. decipiens (H.J.Coste & Soulié) Bonnier, 1931 (cd_nom 612783)
+- Agrostis decipiens H.J.Coste & Soulié, 1898 (cd_nom 80606)

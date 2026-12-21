@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Medicago falcata subsp. glandulosa (W.D.J.Koch) Greuter & Burdet, 1989 (cd_nom 137606)
+- Medicago falcata subsp. glomerata (Balb.) Soják, 1982 (cd_nom 137607)
+- Medicago falcata var. glandulosa W.D.J.Koch, 1839 (cd_nom 148533)
+- Medicago glomerata Balb., 1801 (cd_nom 107620)
+- Medicago glutinosa M.Bieb., 1798 (cd_nom 107621)
+- Medicago glutinosa subsp. glomerata (Balb.) Nyman, 1878 (cd_nom 137611)
+- Medicago sativa subsp. glandulosa (W.D.J.Koch) Arcang., 1882 (cd_nom 137667)

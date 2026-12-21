@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Allium paniculatum subsp. salinum (Debeaux) Botté & Kerguélen, 1987 (cd_nom 131182)
+- Allium paniculatum var. salinum Debeaux, 1891 (cd_nom 143257)

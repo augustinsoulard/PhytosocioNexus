@@ -51,3 +51,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Vicia buxbaumii A.Kern., 1885 (cd_nom 129133)
+- Vicia heracleotica Juz., 1951 (cd_nom 129188)
+- Vicia stenophylla (Boiss.) Grecescu, 1898 (cd_nom 129315)
+- Vicia tenuifolia subsp. dalmatica (A.Kern.) Asch. & Graebn., 1909 (cd_nom 142240)

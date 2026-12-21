@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Salicetum elaeagno - daphnoidis (Braun-Blanq. 1940) Moor 1958.
 
 
 **Description :** Végétation arbustive haute de 2 à 4 m, assez dense, dominée par l'épineux Hippophae rhamnoides, montrant une strate herbacée assez conséquente.
@@ -26,3 +25,6 @@ Précision dynamique : Végétation pionnière assez mature succédant au Myrica
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Salici%20incanae-Hippophaetum%20fluviatilis.png)
+
+## Synonymes
+- Salicetum elaeagno - daphnoidis (Braun-Blanq. 1940) Moor 1958

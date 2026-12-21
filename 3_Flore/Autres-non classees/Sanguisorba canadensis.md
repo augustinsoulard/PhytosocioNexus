@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Sanguisorba canadensis subsp. canadensis L. (cd_nom 773748)

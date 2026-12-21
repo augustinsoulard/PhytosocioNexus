@@ -35,3 +35,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragalus glaucoides S.G.Gmel., 1774 (cd_nom 84841)
+- Callistephane varia (L.) Fourr., 1868 (cd_nom 87463)
+- Coronilla haussknechtii Reut. ex Boiss., 1872 (cd_nom 92522)
+- Coronilla pallescens Gand., 1875 (cd_nom 974824)
+- Coronilla pendula Kit., 1864 (cd_nom 92532)
+- Coronilla petraea Gand., 1875 (cd_nom 974833)
+- Coronilla pyrenaica Mailho ex Giraudias, 1890 (cd_nom 92533)
+- Coronilla varia subsp. orientalis Jahn, 1974 (cd_nom 133441)
+- Coronilla varia var. pyrenaica (Mailho ex Giraudias) Rouy, 1899 (cd_nom 145691)
+- Ornithopus varius (L.) Hornem., 1815 (cd_nom 111428)
+- Securigera varia (L.) Lassen, 1989 (cd_nom 122098)
+- Securigera varia subsp. varia (L.) Lassen, 1989 (cd_nom 140842)

@@ -50,3 +50,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Elaeagnus 'Quicksilver' (cd_nom 1007287)
+- Elaeagnus angustifolia var. caspica Sosn., 1912 (cd_nom 160241)
+- Elaeagnus angustifolia var. orientalis (L.) Dippel, 1893 (cd_nom 146320)
+- Elaeagnus angustifolia var. orientalis (L.) Kuntze, 1887 (cd_nom 1007278)
+- Elaeagnus argentea Moench, 1794 (cd_nom 95832)
+- Elaeagnus caspica (Sosn.) Grossh., 1949 (cd_nom 95833)
+- Elaeagnus hortensis M. Bieb., 1808 (cd_nom 95834)
+- Elaeagnus incana Lam., 1779 (cd_nom 95835)
+- Elaeagnus inermis Mill., 1768 (cd_nom 95836)
+- Elaeagnus orientalis L., 1767 (cd_nom 95838)
+- Elaeagnus spinosa L., 1756 (cd_nom 95840)
+- Elaeagnus tomentosa Moench, 1794 (cd_nom 1007272)

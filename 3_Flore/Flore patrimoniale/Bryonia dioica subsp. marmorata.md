@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Bryonia corsica (Maire) A.W.Hill, 1926 (cd_nom 86826)
+- Bryonia cretica subsp. marmorata (E.Petit) Jauzein, 1995 (cd_nom 612122)
+- Bryonia dioica f. corsica Maire, 1904 (cd_nom 936247)
+- Bryonia dioica proles corsica (Maire) Rouy, 1908 (cd_nom 152863)
+- Bryonia dioica subsp. angulosa (Mabille) Contandr., 1964 (cd_nom 132321)
+- Bryonia dioica var. angulosa Mabille, 1877 (cd_nom 936249)
+- Bryonia dioica var. corsica (Maire) P.Fourn., 1939 (cd_nom 144816)
+- Bryonia marmorata E.Petit, 1889 (cd_nom 86829)

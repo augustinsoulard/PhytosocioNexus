@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Luzula exspectata Bačič & Jogan, 2007 (cd_nom 1052422)
+- Luzula sudetica proles alpina (Hoppe) Asch. & Graebn., 1904 (cd_nom 153458)

@@ -30,3 +30,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium ucenicum subsp. ucenicum Arv.-Touv., 1888 (cd_nom 162621)

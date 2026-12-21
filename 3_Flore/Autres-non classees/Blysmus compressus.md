@@ -37,3 +37,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Aplostemon compressus (L.) Raf., 1819 (cd_nom 83229)
+- Blysmus compressus var. aristatus Chatenier ex Rouy, 1912 (cd_nom 144302)
+- Blysmus distichus Friche-Joset & Montandon, 1856 (cd_nom 86125)
+- Carex uliginosa L., 1753 (cd_nom 88926)
+- Cyperus compressus (L.) Missbach & E.H.L.Krause, 1900 (cd_nom 93912)
+- Cyperus horizontalis Salisb., 1796 (cd_nom 93950)
+- Nemochloa compressa (L.) Beetle (cd_nom 109487)
+- Schoenus compressus L., 1753 (cd_nom 121566)
+- Scirpus cariciformis Vest, 1805 (cd_nom 618881)
+- Scirpus caricinus Schrad., 1806 (cd_nom 121695)
+- Scirpus caricis Retz., 1779 (cd_nom 121696)
+- Scirpus compressus (L.) Borkh., 1796 (cd_nom 121702)
+- Scirpus compressus (L.) Pers., 1805 (cd_nom 121704)
+- Scirpus distichus Peterm., 1844 (cd_nom 121708)
+- Scirpus planifolius Grimm, 1767 (cd_nom 121763)

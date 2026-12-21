@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acarna cancellata (L.) All., 1785 (cd_nom 79725)
+- Atractylis caespitosa Viv., 1824 (cd_nom 85019)
+- Atractylis cancellata subsp. cancellata L., 1753 (cd_nom 131943)
+- Carthamus cancellatus (L.) Lam., 1779 (cd_nom 89222)
+- Cirsellium cancellatum (L.) Gaertn., 1791 (cd_nom 91269)

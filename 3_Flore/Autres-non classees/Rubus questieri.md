@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus acuminatus Genev., 1860 (cd_nom 118929)
+- Rubus calvatus sensu Boreau (cd_nom 118999)
+- Rubus fallax Chaboiss. ex P.J.Müll., 1859 (cd_nom 119083)
+- Rubus propinquus P.J.Müll., 1859 (cd_nom 611511)
+- Rubus silvaticus subsp. questieri (P.J.Müll. & Lefèvre) Tourlet, 1908 (cd_nom 140287)

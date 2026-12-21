@@ -33,7 +33,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Majeure ; Pyrénées : Alerte ; Méd. Occ. : Majeure ; Méd. PACA : Modérée ; Massif Central : Alerte ; Alpine : Absente
 
 **Description** :
-- ** Port** : Plante annuelle robuste.
+- **Port** : Plante annuelle robuste.
 - **Confusions possibles** : Avec les autres *Xanthium* spp. (3 espèces présentes en France méditerranéenne continentale, dont 2 exotiques), dont il se distingue par ses fruits mûrs dépassant 20 mm de longueur à maturité. Il se distingue de l'autre sous-espèce *Xanthium orientale* subsp. *orientale* par ses fruits densément velus mais assez peu glanduleux, hérissés d'épines serrées, fines, droites ou peu courbées sauf l'extrémité crochue.
 
 **Milieux** : **Berges et ripisylves ; Dunes côtières et plages de sable ; Milieux agricoles ; Milieux anthropiques**
@@ -44,12 +44,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La lampourde d'Italie peut envahir des milieux naturels et semi-naturels et entrer en compétition avec la végétation indigène. Elle produit des composés allélopathiques qui peuvent inhiber la germination et la croissance des espèces indigènes.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun cas d'intoxication humaine n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La lampourde d'Italie est une adventice des cultures, difficile à désherber en raison de sa germination échelonnée dans le temps. Elle produit des composés allélopathiques qui peuvent inhiber la germination et la croissance des cultures.
+**Impacts écologiques** : **D'après la bibliographie:** La lampourde d'Italie peut envahir des milieux naturels et semi-naturels et entrer en compétition avec la végétation indigène. Elle produit des composés allélopathiques qui peuvent inhiber la germination et la croissance des espèces indigènes.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun cas d'intoxication humaine n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La lampourde d'Italie est une adventice des cultures, difficile à désherber en raison de sa germination échelonnée dans le temps. Elle produit des composés allélopathiques qui peuvent inhiber la germination et la croissance des cultures.
 
 L'espèce est toxique pour les porcs, les moutons et les vaches, le risque réside uniquement en cas de consommation de foins contaminés par les fruits (Bruneton, 2005 *in* Vuillemenot, 2022).
-**Aspects positifs** : **D'après la bibliographie : **La lampourde d'Italie est utilisée comme plante médicinale.
+**Aspects positifs** : **D'après la bibliographie:** La lampourde d'Italie est utilisée comme plante médicinale.
 
 **Gestion** :
 - **Prévention** : La prévention et la **détection précoce** (avec arrachage rapide) des nouvelles populations sont les stratégies les plus efficaces pour éviter l'installation de grandes populations de lampourdes d'Italie. **Éviter de planter** la lampourde d'Italie en milieux naturels et semi-naturels (ne pas la rejeter dans la nature).
@@ -71,9 +71,9 @@ Plus d'informations : http://www.infloweb.fr/lampourde-a-gros-fruits
 - **Tang J.S., Ma M., 2020**. Genetic diversity and genetic differentiation of invasive weed *Xanthium italicum* in China. *Comptes Rendus Biologies*, 343: 63-72
 - **Vuillemenot M., 2022**. État des lieux des espèces végétales exotiques envahissantes ou potentiellement envahissantes problématiques pour la santé humaine en Franche-Comté (hors ambroisies) [en ligne]. Conservatoire botanique national de Franche-Comté – Observatoire régional de invertébrés, 27 p. + annexes. Disponible sur : http://cbnfc-ori.org/sites/cbnfc-ori.org/files/documentaton/files/471_rapport_eee_enjeu_sanitaire_2022_web_0.pdf
 
-**Citation recommandée** : **CBNMed, 2021**. Xanthium orientale *subsp*. italicum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Xanthium orientale subsp. italicum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=612629)
 
@@ -95,3 +95,12 @@ Plus d'informations : http://www.infloweb.fr/lampourde-a-gros-fruits
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Xanthium cavanillesii Schouw, 1849 (cd_nom 811164)
+- Xanthium echinatum subsp. italicum (Moretti) O.Bolòs & Vigo, 1987 (cd_nom 154831)
+- Xanthium echinatum var. italicum (Moretti) O.Bolòs & Vigo, 1988 (cd_nom 617142)
+- Xanthium italicum Moretti, 1822 (cd_nom 130481)
+- Xanthium macrocarpum subsp. italicum Bonnier & Layens, 1894 (cd_nom 142495)
+- Xanthium macrocarpum subsp. italicum (Moretti) Nyman, 1879 (cd_nom 142496)
+- Xanthium strumarium subsp. italicum (Moretti) D.Löve, 1976 (cd_nom 142497)

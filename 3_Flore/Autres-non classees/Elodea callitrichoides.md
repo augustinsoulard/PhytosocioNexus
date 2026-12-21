@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Anacharis callitrichoides Rich., 1814 (cd_nom 82294)
+- Elodea ernstiae H.St.John, 1963 (cd_nom 95982)

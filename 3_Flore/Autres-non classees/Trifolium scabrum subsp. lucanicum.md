@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium compactum Post, 1896 (cd_nom 127277)
+- Trifolium dalmaticum auct. non Vis., 1829, sensu H.J.Coste, 1901 (cd_nom 127287)
+- Trifolium lucanicum Gasp. ex Guss., 1828 (cd_nom 127371)
+- Trifolium scabrum subsp. turcicum Velen., 1894 (cd_nom 141912)
+- Trifolium scabrum var. lucanicum (Gasp. ex Guss.) Gibelli & Belli, 1889 (cd_nom 152233)
+- Trifolium striatum subsp. dalmaticum sensu Bonnier & Layens, 1894 (cd_nom 141921)

@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Delphinastrum fissum (Waldst. & Kit.) Spach, 1839 (cd_nom 94566)

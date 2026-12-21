@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acetosa nebroides (Campd.) Holub, 1973 (cd_nom 79837)
+- Rumex acetosa var. alpinus Boiss., 1879 (cd_nom 151008)
+- Rumex gussonei Arcang., 1882 (cd_nom 119500)
+- Rumex nebroides Campd., 1819 (cd_nom 119545)

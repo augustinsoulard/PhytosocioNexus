@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Alsine langei G.Reuss, 1853 (cd_nom 81747)
+- Alsine laricifolia var. villosissima Rouy & Foucaud, 1896 (cd_nom 143405)
+- Arenaria macrocarpa Kit. ex Ser., 1824 (cd_nom 619939)
+- Minuartia laricifolia subsp. laricifolia (L.) Schinz & Thell., 1907 (cd_nom 137827)
+- Minuartia laricifolia var. macrocarpa (Kit. ex Ser.) P.Fourn., 1936 (cd_nom 148741)

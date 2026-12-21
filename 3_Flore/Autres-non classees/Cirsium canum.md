@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Carduus canus L., 1767 (cd_nom 88088)
+- Cirsium biebersteinii Kharadze, 1963 (cd_nom 91293)
+- Cirsium louisii J.Thiébaut, 1928 (cd_nom 91364)
+- Cirsium pseudopannonicum Schur, 1866 (cd_nom 91393)
+- Cnicus canus (L.) Roth, 1788 (cd_nom 91951)
+- Cnicus serratuloides Baumg., 1816 (cd_nom 91990)

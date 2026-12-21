@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Tragopogon porrifolius subsp. angustifolium (Bellardi ex Willd.) R.C.V.Douin, 1923 (cd_nom 141812)
+- Tragopogon stenophyllus Jord., 1849 (cd_nom 127037)

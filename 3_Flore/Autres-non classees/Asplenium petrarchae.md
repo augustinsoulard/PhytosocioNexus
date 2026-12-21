@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium glandulosum Loisel., 1810 (cd_nom 84489)
+- Asplenium trichomanes var. pubescens Gren., 1856 (cd_nom 618834)
+- Asplenium vallisclausae Req. ex Guérin, 1813 (cd_nom 84538)
+- Asplenium viride subsp. petrarchae (Guérin) Bonnier & Layens, 1894 (cd_nom 131865)
+- Polypodium petrarchae Guérin, 1804 (cd_nom 114992)
+- Trichomanes glandulosum Bubani, 1902 (cd_nom 127169)

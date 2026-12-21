@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Asplenium x verbanense Tavel, 1920 (cd_nom 84610)

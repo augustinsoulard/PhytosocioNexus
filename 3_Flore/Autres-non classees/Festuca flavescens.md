@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca cenisia Gand., 1891 (cd_nom 98136)
+- Festuca dumetorum var. alpina Chaub., 1833 (cd_nom 146693)
+- Festuca elegantula Gand., 1891 (cd_nom 98208)
+- Festuca fusca var. flavescens (Bellardi) Mutel, 1834 (cd_nom 146765)
+- Festuca pumila var. flavescens (Bellardi) Fiori, 1896 (cd_nom 146944)
+- Festuca varia subsp. flavescens (Bellardi) Hack., 1881 (cd_nom 134650)
+- Festuca varia var. flavescens (Bellardi) W.D.J.Koch, 1838 (cd_nom 147064)

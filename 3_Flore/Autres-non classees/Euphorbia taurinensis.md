@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Esula taurinensis (All.) Fourr., 1869 (cd_nom 97386)
+- Euphorbia graeca Boiss. & Spruner, 1844 (cd_nom 97532)
+- Tithymalus taurinensis (All.) Klotzsch & Garcke, 1860 (cd_nom 126780)

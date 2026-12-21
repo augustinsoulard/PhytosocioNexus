@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Chamaecytisus ratisbonensis (Schaeff.) Rothm., 1944 (cd_nom 160492)
+- Cytisus biflorus L'Hér., 1791 (cd_nom 159621)

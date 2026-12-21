@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus fuscus subsp. pallidus (Weihe) Tourlet, 1908 (cd_nom 140201)
+- Rubus radula proles pallidus (Weihe) Boulay, 1900 (cd_nom 153910)

@@ -22,3 +22,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : D
 * **Liste rouge nationale** : CR
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
+
+## Synonymes
+- Smyrnium dodonaei Spreng., 1813 (cd_nom 123997)
+- Smyrnium matthioli C.Presl, 1822 (cd_nom 124000)
+- Smyrnium ramosum d'Urv., 1822 (cd_nom 124005)
+- Smyrnium rotundifolium Mill., 1768 (cd_nom 124006)

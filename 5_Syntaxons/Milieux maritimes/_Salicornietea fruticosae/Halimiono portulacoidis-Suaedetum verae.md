@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Obioneto - Suaedetum fruticosae Molin. & Tallon (1969) 1970. 
 
 Physionomie : Végétation sous-arbustive haute d’environ 1 mètre tendant à former des buissons denses, dominés par [[Suaeda vera]] et [[Halimione portulacoides]], accompagnés d’une strate thérophytique relevant des [[Saginetea maritimae]]. 
 
@@ -27,3 +26,6 @@ Note catalogue BdR : Association souvent confondue avec le [[Suaedetum fruticosa
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Halimiono%20portulacoidis-Suaedetum%20verae.png)
+
+## Synonymes
+- Obioneto - Suaedetum fruticosae Molin. & Tallon (1969) 1970

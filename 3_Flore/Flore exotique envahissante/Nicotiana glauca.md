@@ -39,10 +39,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **De nombreuses études ont montré que *Nicotiana glauca* pousse rapidement et forme des peuplements denses qui entrent en compétition avec la végétation indigène, pouvant empêcher la croissance et la germination des espèces végétales indigènes.
-**Impacts sanitaires** : **D'après la bibliographie : **L'ingestion de *Nicotiana glauca* par les humains peut entraîner la mort par paralysie respiratoire due à un composé, l'anabasine, plus toxique que la nicotine chez l'homme (Steenkamp *et al.* 2002).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'espèce est répertoriée dans le Compendium mondial des "weeds" en tant que mauvaise herbe agricole, mauvaise herbe environnementale et mauvaise herbe nocive pour la santé humaine (GCW, 2013). Dans plusieurs études au Mexique et en Californie, *Nicotiana glauca* s'est révélé être un réservoir potentiel de virus importants de plantes cultivées (concombre, pomme de terre, tomate, etc.) (Aviña-Padilla *et al.* 2008 ; Jones, 2001).
-**Aspects positifs** : **Local : **En région PACA : Cette espèce ornementale est aujourd'hui vendue de manière marginale chez les pépiniéristes et les jardineries.
+**Impacts écologiques** : **D'après la bibliographie:** De nombreuses études ont montré que *Nicotiana glauca* pousse rapidement et forme des peuplements denses qui entrent en compétition avec la végétation indigène, pouvant empêcher la croissance et la germination des espèces végétales indigènes.
+**Impacts sanitaires** : **D'après la bibliographie:** L'ingestion de *Nicotiana glauca* par les humains peut entraîner la mort par paralysie respiratoire due à un composé, l'anabasine, plus toxique que la nicotine chez l'homme (Steenkamp *et al.* 2002).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'espèce est répertoriée dans le Compendium mondial des "weeds" en tant que mauvaise herbe agricole, mauvaise herbe environnementale et mauvaise herbe nocive pour la santé humaine (GCW, 2013). Dans plusieurs études au Mexique et en Californie, *Nicotiana glauca* s'est révélé être un réservoir potentiel de virus importants de plantes cultivées (concombre, pomme de terre, tomate, etc.) (Aviña-Padilla *et al.* 2008 ; Jones, 2001).
+**Aspects positifs** : **Local:** En région PACA : Cette espèce ornementale est aujourd'hui vendue de manière marginale chez les pépiniéristes et les jardineries.
 
 **Gestion** :
 - **Prévention** : La première étape d'une mesure préventive est de **limiter la plantation** et d'**enlever systématiquement les individus détectés en milieu naturel**.
@@ -76,9 +76,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Steenkamp P. A, van Heerden F. R., van Wyk B. E., 2002**. Accidental fatal poisoning by *Nicotiana glauca*: identification of anabasine by high performance liquid chromatography/photodiode array/mass spectrometry. *Forensic Science International*, 127:208-217.
 - **Tison J., Jauzein P. & Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen. Naturalia publications (ed.) 2078 p.Florentine SK, Weller S, Graz PF, Westbrooke M, Florentine A, Javaid M,
 
-**Citation recommandée** : **CBNMed, 2026.** Nicotiana glauca [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : KD, MH, CC, CS, IS* *Révision : 2026*
-**Révision** : 2026*
+**Citation recommandée** : **CBNMed, 2026.** *Nicotiana glauca* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : KD, MH, CC, CS, IS
+**Révision** : 2026
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=109608)
 
@@ -100,3 +100,7 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Nicotidendron glaucum (Graham) Griseb., 1874 (cd_nom 109617)
+- Siphaulax glabra Raf., 1837 (cd_nom 123770)

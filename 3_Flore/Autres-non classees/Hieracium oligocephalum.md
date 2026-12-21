@@ -30,3 +30,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium farinulentiforme Zahn, 1916 (cd_nom 101961)
+- Hieracium mattiroloanum subsp. farinulentiforme (Zahn) Greuter, 2007 (cd_nom 719258)
+- Hieracium pellitum subsp. oligocephalum (Arv.-Touv.) Zahn, 1921 (cd_nom 136095)
+- Hieracium pellitum subsp. semilanatum (Arv.-Touv.) Zahn, 1921 (cd_nom 968603)
+- Hieracium semilanatum Arv.-Touv., 1888 (cd_nom 136101)

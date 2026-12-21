@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Euphorbia gibelliana Peola, 1892 (cd_nom 97525)
+- Euphorbia hyberna subsp. canutii (Parl.) Tutin, 1968 (cd_nom 134391)
+- Tithymalus hybernus subsp. canutii (Parl.) Soják, 1972 (cd_nom 141781)

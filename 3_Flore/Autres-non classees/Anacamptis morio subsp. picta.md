@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anacamptis picta (Loisel.) R.M.Bateman, 2003 (cd_nom 162153)
+- Herorchis picta (Loisel.) P.Delforge, 2009 (cd_nom 718996)
+- Orchis morio proles picta (Loisel.) Rouy, 1912 (cd_nom 153565)
+- Orchis morio subsp. picta (Loisel.) K.Richt., 1890 (cd_nom 138405)
+- Orchis morio var. longecalcarata Boiss., 1842 (cd_nom 149041)
+- Orchis morio var. parviflora Cariot, 1879 (cd_nom 149043)
+- Orchis picta Loisel., 1827 (cd_nom 110956)

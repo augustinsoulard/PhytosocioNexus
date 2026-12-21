@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Astrolobium ebracteatum (Brot.) DC., 1825 (cd_nom 84091)
+- Astrolobium pinnatum (Mill.) Rendle & Britten, 1907 (cd_nom 84092)
+- Ornithopodium bracteolatum Bubani, 1899 (cd_nom 111396)
+- Ornithopus ebracteatus Brot., 1804 (cd_nom 111408)
+- Ornithopus exstipulatus Thore, 1803 (cd_nom 111409)
+- Ornithopus exstipulatus var. pygmaeus (Viv.) Rouy, 1899 (cd_nom 149087)
+- Ornithopus glaber Gand., 1875 (cd_nom 111410)
+- Ornithopus laevigatus Sm., 1813 (cd_nom 111413)
+- Ornithopus littoralis Gand., 1875 (cd_nom 111414)
+- Ornithopus microphyllus Gand., 1875 (cd_nom 111415)
+- Ornithopus nudiflorus Lag., 1805 (cd_nom 111418)
+- Ornithopus pygmaeus Viv., 1808 (cd_nom 111422)
+- Scorpiurus pinnatus Mill., 1768 (cd_nom 121927)

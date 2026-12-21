@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hippocrepis annua Lag., 1816 (cd_nom 102838)
+- Hippocrepis dicarpa M.Bieb., 1819 (cd_nom 102844)
+- Hippocrepis flexuosa Host, 1831 (cd_nom 102846)
+- Hippocrepis multisiliquosa auct. non L., 1753 (cd_nom 102852)
+- Hippocrepis multisiliquosa Vill., 1788 (cd_nom 102853)
+- Hippocrepis multisiliquosa proles ciliata (Willd.) Rouy, 1899 (cd_nom 153340)
+- Hippocrepis multisiliquosa subsp. ciliata (Willd.) Maire, 1932 (cd_nom 136644)
+- Hippocrepis multisiliquosa var. ciliata (Willd.) Rouy, 1891 (cd_nom 147698)

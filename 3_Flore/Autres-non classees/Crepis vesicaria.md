@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Barkhausia vesicaria (L.) Spreng., 1826 (cd_nom 85598)
+- Crepis muricata Viv. ex Coss., 1865 (cd_nom 93092)
+- Crepis scariosa Willd., 1803 (cd_nom 93132)
+- Crepis taraxacifolia subsp. vesicaria (L.) Batt., 1889 (cd_nom 133526)
+- Hieracioides vesicarium (L.) Kuntze, 1891 (cd_nom 101581)

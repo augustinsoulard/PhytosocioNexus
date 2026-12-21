@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Aegilops fragilis Parl., 1850 (cd_nom 80277)
+- Aegilops squarrosa var. truncata Coss. & Durieu, 1850 (cd_nom 618673)
+- Aegilops ventricosa var. comosa (Coss. & Durieu) Eig, 1929 (cd_nom 142646)
+- Aegilops ventricosa var. fragilis (Parl.) Fiori, 1896 (cd_nom 142647)
+- Aegilops ventricosa var. obscura Miczinsky, 1929 (cd_nom 142648)
+- Aegilops ventricosa var. truncata (Coss. & Durieu) Eig, 1929 (cd_nom 142649)
+- Gastropyrum ventricosum (Tausch) Á.Löve, 1982 (cd_nom 99671)
+- Triticum ventricosum (Tausch) Ces., Pass. & Gibelli, 1869 (cd_nom 127832)

@@ -39,3 +39,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Achillea gerberi M.Bieb., 1808 (cd_nom 79892)
+- Achillea sylvestris Gray, 1821 (cd_nom 79936)
+- Chamaemelum ptarmica (L.) E.H.L.Krause, 1905 (cd_nom 90473)
+- Ptarmica grandiflora DC., 1838 (cd_nom 116256)
+- Ptarmica integrifolia Gilib., 1782 (cd_nom 116257)
+- Ptarmica vulgaris DC., 1838 (cd_nom 116261)
+- Santolina ptarmica (L.) Baill., 1882 (cd_nom 120801)

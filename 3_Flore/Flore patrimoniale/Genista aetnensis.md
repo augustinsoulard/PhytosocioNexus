@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Cytisanthus aetnensis (Biv.) Cristof. & Feoli, 1977 (cd_nom 94081)
+- Dendrospartum aetnense (Biv.) Spach, 1844 (cd_nom 94612)
+- Drymospartum aetnense (Biv.) C.Presl, 1845 (cd_nom 95540)
+- Drymospartum sardum C.Presl, 1845 (cd_nom 95542)
+- Lugaion aetnense (Biv.) Raf., 1838 (cd_nom 106752)
+- Spartium aetnense Biv., 1814 (cd_nom 124441)
+- Spartium trispermum Sm., 1813 (cd_nom 124472)

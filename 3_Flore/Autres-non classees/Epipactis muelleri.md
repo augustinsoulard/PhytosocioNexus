@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Epipactis helleborine subsp. muelleri (Godfery) Soó (cd_nom 134144)
+- Epipactis helleborine subsp. muelleri (Godfery) O.Bolòs, Masalles & Vigo, 1988 (cd_nom 160166)
+- Epipactis latifolia subsp. muelleri (Godfery) P.Fourn., 1928 (cd_nom 134154)
+- Parapactis epipactoides W.Zimm., 1922 (cd_nom 719094)

@@ -49,3 +49,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Ernstamra caracasana (Kunth) Kuntze, 1891 (cd_nom 96874)
+- Hydrolea urens Ruiz & Pav., 1802 (cd_nom 1016416)
+- Wigandia caracasana Kunth, 1819 (cd_nom 130089)
+- Wigandia kunthii Choisy, 1833 (cd_nom 1016417)
+- Wigandia macrophylla Cham. & Schltdl., 1831 (cd_nom 130090)
+- Wigandia urens var. caracasana (Kunth) D.N.Gibson, 1968 (cd_nom 1016415)

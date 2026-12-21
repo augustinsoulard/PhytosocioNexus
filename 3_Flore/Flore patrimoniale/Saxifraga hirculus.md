@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Hirculus ranunculoides Haw., 1821 (cd_nom 102871)
+- Kingstonia guttata Gray, 1821 (cd_nom 104508)
+- Leptasea alaskana Small, 1905 (cd_nom 105722)
+- Leptasea hirculus (L.) Small, 1905 (cd_nom 105723)
+- Saxifraga flava Lam., 1779 (cd_nom 121052)
+- Saxifraga nutans Adams, 1834 (cd_nom 121129)
+- Saxifraga palustris Salisb., 1796 (cd_nom 121137)
+- Saxifraga reflexa St.-Lag., 1880 (cd_nom 121172)

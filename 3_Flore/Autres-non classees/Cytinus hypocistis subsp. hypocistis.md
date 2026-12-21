@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 4
+
+## Synonymes
+- Cytinus hypocistis subsp. ochraceus (Guss.) Wettst., 1917 (cd_nom 133629)
+- Hypocistis lutea Fourr., 1869 (cd_nom 103386)

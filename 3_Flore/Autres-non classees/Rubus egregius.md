@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Rubus discolor subsp. egregius (Focke) Nyman, 1879 (cd_nom 140190)
+- Rubus thyrsiflorus subsp. egregius (Focke) Nyman, 1878 (cd_nom 140294)

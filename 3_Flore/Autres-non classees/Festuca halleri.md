@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Festuca barbata Schrank, 1792 (cd_nom 98095)
+- Festuca decipiens Clairv., 1811 (cd_nom 98177)
+- Festuca gaudinii Kunth, 1833 (cd_nom 98245)
+- Festuca halleri subsp. decipiens Cif. & Giacom., 1950 (cd_nom 134531)
+- Festuca hirsuta Host, 1802 (cd_nom 98281)
+- Festuca ovina subsp. halleri (All.) Bonnier & Layens, 1894 (cd_nom 134580)
+- Festuca ovina var. halleri (All.) Hack., 1881 (cd_nom 146884)
+- Festuca spiciformis Dulac, 1867 (cd_nom 98550)

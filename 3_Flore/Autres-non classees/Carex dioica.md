@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex casteriana Heer ex Boott, 1867 (cd_nom 971931)
+- Carex dioica var. metteniana (W.D.J.Koch) Láng, 1851 (cd_nom 145134)
+- Carex dioicostrongyla St.-Lag., 1880 (cd_nom 88474)
+- Carex laevis Hoppe, 1800 (cd_nom 88609)
+- Carex linnaeana Host, 1805 (cd_nom 88635)
+- Carex linnaei Degl. ex Loisel., 1807 (cd_nom 88636)
+- Caricinella laevis St.-Lag., 1889 (cd_nom 89139)
+- Mauschkia laevis (Hoppe) Heuff., 1844 (cd_nom 107513)
+- Physiglochis dioica (L.) Raf., 1840 (cd_nom 113336)
+- Psyllophora dioica (L.) Schur, 1866 (cd_nom 116248)
+- Vignea dioica (L.) Rchb., 1830 (cd_nom 129376)

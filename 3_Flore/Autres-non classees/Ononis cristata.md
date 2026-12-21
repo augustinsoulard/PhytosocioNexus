@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ononis alpina All., 1773 (cd_nom 110154)
+- Ononis cenisia L., 1771 (cd_nom 110176)
+- Ononis cenisia var. subaristata DC., 1825 (cd_nom 789329)
+- Ononis subaristata DC. ex W.H.Baxter, 1839 (cd_nom 789109)

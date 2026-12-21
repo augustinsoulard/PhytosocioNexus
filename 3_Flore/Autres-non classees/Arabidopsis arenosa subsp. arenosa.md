@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Arabis arenosa var. brevisiliqua Rouy & Foucaud, 1893 (cd_nom 143712)
+- Arabis arenosa var. longisiliqua Rouy & Foucaud, 1893 (cd_nom 143713)
+- Arabis multijuga Borbás, 1877 (cd_nom 83354)
+- Arabis petrogena A.Kern., 1863 (cd_nom 83372)
+- Arabis segetalis Schur, 1866 (cd_nom 83404)
+- Cardaminopsis arenosa subsp. arenosa (L.) Hayek, 1908 (cd_nom 132574)
+- Cardaminopsis arenosa subsp. petrogena (A.Kern.) Soó, 1971 (cd_nom 132576)
+- Cardaminopsis arenosa var. peregrina Lawalrée (cd_nom 621780)
+- Cardaminopsis petrogena (A.Kern.) Měsíček, 1970 (cd_nom 88008)

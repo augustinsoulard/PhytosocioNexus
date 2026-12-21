@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Gentiana biloba DC., 1805 (cd_nom 99868)
+- Gentiana burseri var. biloba (DC.) Rouy, 1908 (cd_nom 147392)
+- Gentiana burseri var. villarsii Griseb., 1845 (cd_nom 147393)
+- Gentiana macrophylla Bertol., 1837 (cd_nom 99905)
+- Gentiana punctata Vill., 1787 (cd_nom 1010861)
+- Gentiana villarsii (Griseb.) Ronniger, 1901 (cd_nom 99955)

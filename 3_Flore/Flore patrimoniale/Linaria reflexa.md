@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Antirrhinum corsicum Hartmann, 1767 (cd_nom 83031)
+- Antirrhinum reflexum L., 1759 (cd_nom 619864)

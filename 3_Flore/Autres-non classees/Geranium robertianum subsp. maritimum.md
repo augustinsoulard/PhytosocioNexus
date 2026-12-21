@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Geranium robertianum var. littorale Rouy, 1897 (cd_nom 619534)
+- Geranium robertianum var. maritimum Bab., 1851 (cd_nom 147417)

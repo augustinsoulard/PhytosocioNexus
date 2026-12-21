@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Carex decipiens J.Gay, 1832 (cd_nom 88460)
+- Vignea macrostylos (Lapeyr.) Soják, 1980 (cd_nom 896130)

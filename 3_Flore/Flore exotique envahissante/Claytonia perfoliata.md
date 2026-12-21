@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Claytonia perfoliata subsp. perfoliata Donn ex Willd., 1798 (cd_nom 133375)
+- Limnia perfoliata (Donn ex Willd.) Haw., 1812 (cd_nom 106015)
+- Montia perfoliata (Donn ex Willd.) Howell, 1893 (cd_nom 108794)

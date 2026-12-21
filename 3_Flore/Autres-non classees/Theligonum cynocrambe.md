@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cynocrambe dioscoridis Bubani, 1897 (cd_nom 93798)
+- Cynocrambe prostrata Gaertn., 1788 (cd_nom 93799)
+- Theligonum alsinoideum Lam., 1779 (cd_nom 126267)
+- Theligonum dalmaticum Gand., 1883 (cd_nom 126269)
+- Theligonum parvum Gand., 1883 (cd_nom 126270)

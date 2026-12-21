@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Phleum alpinum auct. non L., 1753, sensu Guin. & R.Vilm., 1978 (cd_nom 138706)
+- Phleum alpinum auct. non L., 1753 (cd_nom 620134)
+- Phleum alpinum subsp. rhaeticum Humphries, 1978 (cd_nom 138709)
+- Phleum pratense subsp. commutatum sensu Guin. & R.Vilm., 1978 (cd_nom 138720)
+- Phleum vaginatum Sennen, 1927 (cd_nom 113233)

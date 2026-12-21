@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Phalarido arundinaceae - Populetum nigrae Varèse 1994.
 
 
 **Description :** Végétation arborescente forestière, haute de 6-8 m, dominée par Populus nigra subsp. neapolitana, associant parfois Alnus incana, hébergeant une strate arbustive avec Salix purpurea et S. elegans abondants et une strate herbacée marquée par la présence de Brachypodium phoenicoides, Agrostis stolonifera ou Phalaris arundinacea.
@@ -26,3 +25,6 @@ Précision dynamique : Végétation pouvant succéder dynamiquement aux saulaies
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Phalarido%20arundinaceae-Populetum%20nigrae.png)
+
+## Synonymes
+- Phalarido arundinaceae - Populetum nigrae Varèse 1994

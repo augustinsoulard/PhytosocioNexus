@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium maculatum subsp. arrectarium (Jord. ex Boreau) Zahn, 1921 (cd_nom 135905)

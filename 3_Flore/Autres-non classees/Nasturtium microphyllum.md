@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Dictyosperma olgae Regel & Schmalh., 1882 (cd_nom 94930)
+- Nasturtium officinale var. microphyllum Boenn., 1824 (cd_nom 148897)
+- Nasturtium uniseriatum Howard & Manton, 1946 (cd_nom 109438)
+- Pirea olgae (Regel & Schmalh.) T.Durand, 1888 (cd_nom 113738)
+- Rorippa microphylla (Boenn. ex Rchb.) Hyl. ex Á.Löve & D.Löve, 1948 (cd_nom 117941)
+- Rorippa nasturtium-aquaticum subsp. microphylla (Boenn. ex Rchb.) O.Bolòs & Vigo, 1974 (cd_nom 154849)

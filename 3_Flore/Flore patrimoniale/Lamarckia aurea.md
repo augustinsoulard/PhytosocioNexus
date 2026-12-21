@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Achyrodes aureum (L.) Kuntze, 1891 (cd_nom 79979)
+- Achyrodes aureum var. variegatum Kuntze, 1891 (cd_nom 142547)
+- Chrysurus aureus (L.) Besser, 1810 (cd_nom 91122)
+- Chrysurus aureus P.Beauv., 1812 (cd_nom 91123)
+- Chrysurus cynosuroides Pers., 1805 (cd_nom 91124)
+- Cynosurus aureus L., 1753 (cd_nom 93857)
+- Lamarckia hookeriana Griff., 1851 (cd_nom 104846)

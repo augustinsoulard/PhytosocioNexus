@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium carinatum auct. non L., 1753 p.p. (cd_nom 924349)
+- Allium carinatum subsp. violaceum (Willd. ex Schltdl.) K.Richt., 1890 (cd_nom 131155)
+- Allium carinatum var. asperum auct. non Regel, 1875, sensu Guin. & R.Vilm. (cd_nom 143242)
+- Allium carinatum var. flexifolium (Jord.) Cariot & St.-Lag., 1889 (cd_nom 143244)
+- Allium carinatum var. violaceum (Willd. ex Schltdl.) Regel, 1875 (cd_nom 143245)
+- Allium denticulatum Kit., 1864 (cd_nom 81364)
+- Allium flexifolium Jord., 1855 (cd_nom 81377)
+- Allium flexuosum Host, 1827 (cd_nom 81379)
+- Allium foetidum Willd. ex Schltdl., 1813 (cd_nom 81380)
+- Allium violaceum Willd. ex Schltdl., 1813 (cd_nom 81545)
+- Codonoprasum flexum (Waldst. & Kit.) Rchb., 1830 (cd_nom 92087)

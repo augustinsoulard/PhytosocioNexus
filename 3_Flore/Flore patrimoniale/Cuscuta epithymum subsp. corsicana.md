@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Cuscuta epithymum var. corsicana Yunck., 1955 (cd_nom 145802)

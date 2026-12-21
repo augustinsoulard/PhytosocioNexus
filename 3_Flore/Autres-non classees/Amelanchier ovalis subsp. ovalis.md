@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amelanchier ovalis subsp. embergeri Favarger & Stearn, 1983 (cd_nom 131307)
+- Amelanchier ovalis subvar. comafredensis O.Bolòs & Vigo, 1974 (cd_nom 618745)
+- Amelanchier ovalis subvar. ovalis Medik., 1793 (cd_nom 618744)
+- Amelanchier ovalis var. balearica Briq. (cd_nom 618743)
+- Amelanchier ovalis var. ovalis Medik., 1793 (cd_nom 618742)
+- Amelanchier ovalis var. rhamnoides (Litard.) Briq., 1913 (cd_nom 143454)
+- Amelanchier vulgaris proles rhamnoides Litard., 1909 (cd_nom 957270)

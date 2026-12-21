@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Rumex crispus subsp. uliginosus (Le Gall) Akeroyd, 1989 (cd_nom 140364)
+- Rumex crispus var. crispus L., 1753 (cd_nom 140362)
+- Rumex crispus var. uliginosus Le Gall, 1852 (cd_nom 151022)
+- Rumex elongatus Guss., 1826 (cd_nom 119488)
+- Rumex lingulatus Schur, 1866 (cd_nom 119524)
+- Rumex luederi Münter, 1879 (cd_nom 119527)

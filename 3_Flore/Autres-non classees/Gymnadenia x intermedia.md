@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Gymnadenia conopsea subsp. intermedia (Peterm.) K.Richt., 1890 (cd_nom 135134)
+- Gymnadenia x gracillima Schur, 1871 (cd_nom 100625)
+- Gymnadenia x hybrida Rouy, 1912 (cd_nom 100627)
+- Gymnadenia x pseudoconopsea Gren., 1865 (cd_nom 100631)

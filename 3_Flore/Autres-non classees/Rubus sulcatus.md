@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Rubus altissimus Fritsch, 1905 (cd_nom 118941)
+- Rubus fabryi A.G.Richt., 1889 (cd_nom 119080)
+- Rubus praecox A.Kern., 1871 (cd_nom 119277)
+- Rubus sulcatus subsp. altissimus (Fritsch) Nyár. (cd_nom 140292)

@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Acosta hanryi (Jord.) Holub, 1972 (cd_nom 80095)
+- Centaurea caerulescens auct. non Willd., 1803, sensu Bonnier & Layens, 1894 (cd_nom 89555)
+- Centaurea coerulescens subsp. hanryi (Jord.) Bonnier, 1923 (cd_nom 132881)
+- Centaurea limbata subsp. hanryi (Jord.) Nyman, 1879 (cd_nom 154764)
+- Centaurea paniculata subsp. hanryi Rouy, 1905 (cd_nom 132964)
+- Centaurea paniculata subsp. hanryi (Jord.) Rouy, 1904 (cd_nom 132965)
+- Centaurea spinabadia subsp. hanryi (Jord.) Dostál, 1976 (cd_nom 133011)

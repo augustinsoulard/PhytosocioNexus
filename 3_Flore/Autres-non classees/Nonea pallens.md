@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Nonea nigricans auct. non (Desr.) DC., 1805 (cd_nom 994014)
+- Nonea vesicaria auct. non (L.) Rchb., 1830, sensu Girerd, 1990 (cd_nom 161304)

@@ -36,3 +36,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga affinis D.Don, 1822 (cd_nom 120964)
+- Saxifraga cespitosa subsp. sponhemica (C.C.Gmel.) Bonnier & Layens, 1894 (cd_nom 140609)
+- Saxifraga cespitosa subsp. sternbergii (Willd.) Schübl. & G.Martens, 1834 (cd_nom 140610)
+- Saxifraga condensata C.C.Gmel., 1806 (cd_nom 121015)
+- Saxifraga confusa Lej., 1824 (cd_nom 121016)
+- Saxifraga decipiens subsp. quinquefida Braun-Blanq., 1922 (cd_nom 140619)
+- Saxifraga decipiens subsp. sternbergii (Willd.) Kerguélen, 1987 (cd_nom 140620)
+- Saxifraga denudata D.Don, 1821 (cd_nom 121038)
+- Saxifraga groenlandica var. quinquefida (Haw.) P.Fourn., 1936 (cd_nom 151234)
+- Saxifraga laetevirens D.Don, 1821 (cd_nom 121095)
+- Saxifraga petraea With., 1796 (cd_nom 121148)
+- Saxifraga quinquefida Haw., 1803 (cd_nom 121165)
+- Saxifraga rosacea subsp. sternbergii (Willd.) Kerguélen & Lambinon, 1993 (cd_nom 140687)
+- Saxifraga sponhemica C.C.Gmel., 1806 (cd_nom 121186)
+- Saxifraga sternbergii Willd., 1809 (cd_nom 121192)

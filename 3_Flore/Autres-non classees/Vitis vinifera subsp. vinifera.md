@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Vitis alemannica András., 1925 (cd_nom 129922)
+- Vitis amurensis Rupr., 1857 (cd_nom 129923)
+- Vitis antiquorum András., 1925 (cd_nom 129924)
+- Vitis bryoniifolia Bunge, 1835 (cd_nom 129930)
+- Vitis byzantina András., 1925 (cd_nom 129931)
+- Vitis corinthiaca Raf., 1830 (cd_nom 129935)
+- Vitis cylindrica Raf., 1830 (cd_nom 129936)
+- Vitis deliciosa András., 1925 (cd_nom 129937)
+- Vitis laciniosa L., 1753 (cd_nom 129952)
+- Vitis mediterranea András., 1925 (cd_nom 129953)
+- Vitis vinifera subsp. sativa (DC.) Hegi, 1925 (cd_nom 142450)

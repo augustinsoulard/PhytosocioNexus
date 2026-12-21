@@ -43,11 +43,11 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le développement rapide du grand lagarosiphon conduit à la formation d’herbiers monospécifiques denses qui concurrencent la flore aquatique indigène et induisent une diminution de la biodiversité (diminution de l'intensité lumineuse et de la concentration en oxygène dissous disponible dans l'eau, changements du pH et de la teneur en nutriments, etc.). De plus, le grand lagarosiphon est à l'origine de changements dans la composition des communautés piscicoles et des macro-invertébrés.
+**Impacts écologiques** : **D'après la bibliographie:** Le développement rapide du grand lagarosiphon conduit à la formation d’herbiers monospécifiques denses qui concurrencent la flore aquatique indigène et induisent une diminution de la biodiversité (diminution de l'intensité lumineuse et de la concentration en oxygène dissous disponible dans l'eau, changements du pH et de la teneur en nutriments, etc.). De plus, le grand lagarosiphon est à l'origine de changements dans la composition des communautés piscicoles et des macro-invertébrés.
 
 Dépérissant en partie l’hiver, le grand lagarosiphon accélère également la sédimentation des matières organiques et donc l’eutrophisation des eaux et l’envasement du milieu.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La prolifération du grand lagarosiphon peut occasionner une gêne pour la pratique des activités nautiques et de pêche.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La prolifération du grand lagarosiphon peut occasionner une gêne pour la pratique des activités nautiques et de pêche.
 
 **Gestion** :
 - **Prévention** : Éviter de **rejeter** dans les cours d'eau, plans d'eau, fossés, mares, etc. Le grand lagarosiphon est désormais inscrit sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel** du 14 février 2018 détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -90,7 +90,7 @@ Au Royaume-Uni, le coût annuel de la gestion du grand lagarosiphon est estimé 
 **Sources bibliographiques** :
 - **Agence de l'eau RMC, 2016**. Savoirs et savoir-faire sur les populations exotiques envahissantes végétales et animales et préconisations pour la mise en oeuvre des SDAGE, Volume 4 : fiches pratiques pour la mise en oeuvre des plans d'actions contre la dispersion des espèces exotiques envahissantes. Agence de l'eau Rhône Méditerranée Corse, Bassins Rhône Méditerannée et de Corse, 130 p.
 - **ARPE & CBNMed, 2009.** Plantes Envahissantes - Guide d'identification des principales espèces aquatiques et de berges en Provence et Languedoc. Agence régionale pour l'environnement PACA. 112 p.
-- **Bertrin V., Dutartre ****A. *et al*., 2014.** Evaluation de l'impact de la moisson de *Lagarosiphon major* dans l'Etang Blanc (Landes). Rapport Irstea, EABX, CARMA.
+- **Bertrin V., Dutartre A. *et al*., 2014.** Evaluation de l'impact de la moisson de *Lagarosiphon major* dans l'Etang Blanc (Landes). Rapport Irstea, EABX, CARMA.
 - **GT IBMA, 2016.** *Lagarosiphon major *[en ligne]. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France et Agence française pour la biodiversité. Disponible sur : http://especes-exotiques-envahissantes.fr/espece/lagarosiphon-major/
 - **Haury J., Hudin S., Matrat R., Anras L. *et al*., 2010.** Manuel de gestion des plantes exotiques envahissant les milieux aquatiques et les berges du bassin Loire-Bretagne. Fédération des conservatoires d'espaces naturels, 136 p.
 - **Invasoras, 2020.** *Lagarosiphon major* [en ligne]. Disponible sur : https://www.invasoras.pt/pt/planta-invasora/lagarosiphon-major (page consultée le 28/04/2021)
@@ -104,9 +104,9 @@ Au Royaume-Uni, le coût annuel de la gestion du grand lagarosiphon est estimé 
 - **Val'hor, 2020.** *Lagarosiphon major *[en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Zambettakis C., 2016.** *Lagarosiphon *[en ligne]. Conservatoire botanique national de Brest. 4 p. Disponible sur : http://www.cbnbrest.fr/site/pdf/lagarosiphon.pdf (Page consultée le 21/09/2016).
 
-**Citation recommandée** : **CBNMed, 2021**. Lagarosiphon major [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Lagarosiphon major* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=104805)
 
@@ -128,3 +128,7 @@ Au Royaume-Uni, le coût annuel de la gestion du grand lagarosiphon est estimé 
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Elodea crispa hort. (cd_nom 95981)
+- Lagarosiphon muscoides var. major Ridl., 1886 (cd_nom 154430)

@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Bistorta major Gray, 1821 (cd_nom 86080)
+- Colubrina intorta Friche-Joset & Montandon, 1856 (cd_nom 92189)
+- Persicaria bistorta (L.) Samp., 1913 (cd_nom 112731)
+- Persicaria bistorta subsp. bistorta (L.) Samp., 1913 (cd_nom 612537)
+- Polygonum amoenum Salisb., 1796 (cd_nom 114640)
+- Polygonum ampliusculum Gand., 1875 (cd_nom 114643)
+- Polygonum bistorta L., 1753 (cd_nom 114664)
+- Polygonum bistorta subsp. bistorta L., 1753 (cd_nom 139104)
+- Polygonum bistortoides Boiss., 1844 (cd_nom 114665)
+- Polygonum bourdinii Gand., 1875 (cd_nom 114667)
+- Polygonum carthusianorum Gand., 1875 (cd_nom 114680)
+- Polygonum ellipticum Willd. ex Spreng., 1825 (cd_nom 114712)
+- Polygonum pilatense Gand., 1875 (cd_nom 114826)

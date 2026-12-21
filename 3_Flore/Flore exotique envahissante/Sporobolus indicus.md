@@ -44,13 +44,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **Local : **En région PACA : L'espèce à l'air très dominante sur tous les terrains remaniés sans être particulièrement limitée par le type de sol (substrats sableux mais aussi argilo-calcaire, etc.) (Schumpp, comm. pers.).
+**Impacts écologiques** : **Local:** En région PACA : L'espèce à l'air très dominante sur tous les terrains remaniés sans être particulièrement limitée par le type de sol (substrats sableux mais aussi argilo-calcaire, etc.) (Schumpp, comm. pers.).
 
-**D'après la bibliographie : **Cette espèce forme des peuplements monospécifiques ayant une forte dynamique de propagation, ce qui peut entraîner par exclusion compétitive le déclin de certaines populations d'espèces végétales indigènes en place.
+**D'après la bibliographie:** Cette espèce forme des peuplements monospécifiques ayant une forte dynamique de propagation, ce qui peut entraîner par exclusion compétitive le déclin de certaines populations d'espèces végétales indigènes en place.
 
 Elle constitue de plus un bon matériau combustible et les peuplements denses sont en mesure de propager les incendies de forêt (GT IBMA, 2016).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'espèce a tendance à envahir les pâturages et remplace par exclusion compétitive les populations de plantes comestibles par le bétail, ce qui réduit la valeur fourragère des terres (CABI, 2019).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'espèce a tendance à envahir les pâturages et remplace par exclusion compétitive les populations de plantes comestibles par le bétail, ce qui réduit la valeur fourragère des terres (CABI, 2019).
 
 La texture des feuilles et des tiges provoque des dommages à la dentition des vaches et des chevaux lorsqu'ils tentent de la brouter (CABI, 2019).
 
@@ -73,9 +73,9 @@ La texture des feuilles et des tiges provoque des dommages à la dentition des v
 - **Heuzé V., Tran G., 2015**. Graminées à charbon (*Sporobolus* *indicus*). Feedipedia, un programme de l'INRAE, du Cirad, de l'AFZ et de la FAO. Disponible sur : https://www.feedipedia.org/node/371 (page consultée le 08/03/2021)
 - **Weber E., 2003**. Invasive plant species of the world – a reference guided to environmental weeds. *CABI Publishing*. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021**. **Sporobolus* *indicus** [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Sporobolus indicus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=124719)
 
@@ -97,3 +97,25 @@ La texture des feuilles et des tiges provoque des dommages à la dentition des v
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Agrostis elongata Lam., 1791 (cd_nom 1028630)
+- Agrostis indica L., 1753 (cd_nom 80652)
+- Agrostis tenuissima Spreng., 1824 (cd_nom 1028641)
+- Sporobolus angustus Buckley, 1862 (cd_nom 124710)
+- Sporobolus berteroanus (Trin.) Hitchc. & Chase, 1917 (cd_nom 124712)
+- Sporobolus exilis (Trin.) Balansa, 1890 (cd_nom 1028639)
+- Sporobolus fertilis auct. non (Steud.) Clayton, 1965, sensu Kerguélen, 1975 (cd_nom 124716)
+- Sporobolus indicus f. indicus (L.) R.Br., 1810 (cd_nom 1028635)
+- Sporobolus indicus subsp. indicus (L.) R.Br., 1810 (cd_nom 1028636)
+- Sporobolus indicus var. exilis (Trin.) T.Koyama, 1962 (cd_nom 1028640)
+- Sporobolus lamarckii Desv. ex Ham., 1825 (cd_nom 124721)
+- Sporobolus littoralis var. elongatus T. Durand & Schinz, 1894 (cd_nom 154581)
+- Sporobolus poiretii auct. non (Roem. & Schult.) Hitchc., 1932, sensu Hitchc., 1932 (cd_nom 764611)
+- Sporobolus tenacissimus auct. non (L.f.) P.Beauv., 1812 (cd_nom 124729)
+- Vilfa angusta Buckley, 1862 (cd_nom 1028632)
+- Vilfa berteroana Trin., 1840 (cd_nom 129432)
+- Vilfa elongata P. Beauv., 1812 (cd_nom 129438)
+- Vilfa exilis Trin., 1840 (cd_nom 129439)
+- Vilfa indica (L.) Trin. ex Steud., 1841 (cd_nom 1028631)
+- Vilfa tenacissima var. exilis (Trin.) E.Fourn., 1886 (cd_nom 1028638)

@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Smyrnium dioscoridis Spreng., 1813 (cd_nom 123996)

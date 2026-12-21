@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Centaurea balansae Boiss. & Reut., 1856 (cd_nom 611766)
+- Colymbada acaulis (L.) Holub, 1972 (cd_nom 92205)
+- Menomphalus acaulis (L.) Pomel, 1874 (cd_nom 108018)

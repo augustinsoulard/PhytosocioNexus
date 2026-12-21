@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Crocus aphyllus Ker Gawl., 1805 (cd_nom 93203)
+- Crocus fimbriatus Lapeyr., 1813 (cd_nom 93222)
+- Crocus medius Balb., 1801 (cd_nom 93241)
+- Crocus multifidus Ramond, 1800 (cd_nom 93245)
+- Crocus pyrenaeus Herb., 1847 (cd_nom 93260)
+- Crocus speciosus Wilson, 1831 (cd_nom 93270)

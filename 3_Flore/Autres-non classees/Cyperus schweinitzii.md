@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Chlorocyperus schweinitzii (Torr.) Palla, 1908 (cd_nom 90935)

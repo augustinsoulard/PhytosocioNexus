@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x bischoffii G.Koch, 1849 (cd_nom 128676)
+- Verbascum x bohemicum Borbás, 1885 (cd_nom 128677)
+- Verbascum x ramigerum subsp. denudatum (Pfund) P.Fourn., 1928 (cd_nom 142121)
+- Verbascum x reissekii A.Kern. ex Franch., 1868 (cd_nom 128730)

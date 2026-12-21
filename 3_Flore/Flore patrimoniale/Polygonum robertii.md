@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Polygonum aviculare subsp. robertii (Loisel.) O.Bolòs & Vigo, 1974 (cd_nom 139102)
+- Polygonum flagellare subsp. robertii (Loisel.) Bonnier & Layens, 1894 (cd_nom 139105)
+- Polygonum littorale sensu Gren. & Godr., 1856 (cd_nom 620298)
+- Polygonum maritimum subsp. robertii (Loisel.) A.Reyn., 1912 (cd_nom 139130)
+- Polygonum oxyspermum subsp. robertii (Loisel.) Akeroyd & D.A.Webb, 1988 (cd_nom 139135)
+- Polygonum salsuginosum Wallr., 1840 (cd_nom 114865)

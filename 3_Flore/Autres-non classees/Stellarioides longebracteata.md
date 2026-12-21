@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Albuca bracteata (Thunb.) J.C.Manning & Goldblatt, 2009 (cd_nom 789206)
+- Ornithogalum caudatum Jacq., 1789 (cd_nom 161786)
+- Ornithogalum longibracteatum Jacq., 1777 (cd_nom 161787)

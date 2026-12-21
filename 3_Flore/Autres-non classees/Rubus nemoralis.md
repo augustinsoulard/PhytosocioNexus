@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rubus laciniatus subsp. selmeri (Lindeb.) A.Beek, 1974 (cd_nom 140234)
+- Rubus selmeri Lindeb., 1885 (cd_nom 119330)
+- Rubus villicaulis subsp. selmeri (Lindeb.) Logers, 1900 (cd_nom 140314)
+- Rubus vulgaris subsp. selmeri (Lindeb.) Focke, 1902 (cd_nom 140320)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla brachetiana Buser, 1907 (cd_nom 81047)
+- Alchemilla nitida auct. non Buser, 1903 (cd_nom 81132)

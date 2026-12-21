@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arnica scorpioides L., 1753 (cd_nom 83877)
+- Doronicum cordatum Lam., 1779 (cd_nom 95218)
+- Doronicum cordifolium Stokes, 1812 (cd_nom 95220)
+- Doronicum latifolium Bubani, 1899 (cd_nom 95231)
+- Doronicum macrophyllum Bernh. (cd_nom 95232)
+- Doronicum matthioli Tausch ex Rchb., 1831 (cd_nom 95234)
+- Doronicum procurrens Dumort., 1827 (cd_nom 95242)
+- Doronicum romanum Garsault, 1764 (cd_nom 95244)
+- Doronicum scorpioides Lapeyr. ex Willk. & Lange, 1865 (cd_nom 161854)
+- Doronicum toxicarium Salisb., 1796 (cd_nom 95248)
+- Senecio pardalianches (L.) E.H.L.Krause, 1905 (cd_nom 122681)

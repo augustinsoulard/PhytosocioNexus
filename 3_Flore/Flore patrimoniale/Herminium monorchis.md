@@ -41,3 +41,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Arachnites monorchis (L.) Hoffm., 1804 (cd_nom 83448)
+- Epipactis monorchis (L.) F.W.Schmidt, 1791 (cd_nom 96455)
+- Herminiorchis monorchis (L.) Foerster, 1878 (cd_nom 101311)
+- Herminium clandestinum Gren., 1855 (cd_nom 101313)
+- Ophrys monorchis L., 1753 (cd_nom 110430)
+- Ophrys triorchis St.-Lag., 1889 (cd_nom 110486)
+- Orchis monorchis (L.) Crantz, 1769 (cd_nom 719087)
+- Satyrium monorchis (L.) Pers., 1807 (cd_nom 120943)

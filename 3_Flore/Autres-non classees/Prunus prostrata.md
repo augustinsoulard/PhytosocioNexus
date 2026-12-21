@@ -36,3 +36,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Amygdalus incana Pall., 1784 (cd_nom 82207)
+- Amygdalus prostrata (Labill.) Kunth ex Sweet, 1826 (cd_nom 82213)
+- Cerasus humilis Moris, 1827 (cd_nom 90154)
+- Cerasus prostrata (Labill.) Ser., 1825 (cd_nom 90168)
+- Microcerasus prostrata (Labill.) Roem., 1847 (cd_nom 108489)
+- Prunus bifrons Fritsch, 1892 (cd_nom 116045)
+- Prunus humilis (Moris) Colla, 1834 (cd_nom 116082)
+- Prunus prostrata subsp. discolor (Raulin) O.Schwarz, 1934 (cd_nom 139449)
+- Prunus prostrata var. concolor (Boiss.) C.K.Schneid., 1906 (cd_nom 150295)
+- Prunus prostrata var. discolor (Raulin) Tocl & Rohlena, 1902 (cd_nom 150296)
+- Prunus prostrata var. glabrifolia Moris, 1843 (cd_nom 150297)
+- Prunus prostrata var. humilis (Moris) Nyman, 1878 (cd_nom 150298)
+- Prunus prostrata var. incana Litard. & Maire, 1927 (cd_nom 150299)
+- Tubopadus prostratus (Labill.) Pomel, 1860 (cd_nom 127913)

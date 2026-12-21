@@ -21,3 +21,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Y
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Convolvulus althaeoides subsp. elegantissimus (Mill.) Quézel & Santa, 1963 (cd_nom 160521)
+- Convolvulus althaeoides subsp. tenuissimus (Sm.) Batt., 1890 (cd_nom 133420)
+- Convolvulus althaeoides subsp. tenuissimus (Sm.) Stace, 1971 (cd_nom 612342)
+- Convolvulus sericeus Forssk., 1775 (cd_nom 92354)
+- Convolvulus tenuissimus Sm., 1806 (cd_nom 92361)

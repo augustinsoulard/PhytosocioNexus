@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Anemone hupehensis (Lemoine) Lemoine, 1910 (cd_nom 82624)
+- Anemone hupehensis var. hupehensis (Lemoine) Lemoine, 1910 (cd_nom 162306)
+- Anemone japonica var. hupehensis Lemoine, 1908 (cd_nom 143542)

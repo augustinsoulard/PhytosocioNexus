@@ -50,3 +50,24 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Morus alba var. alba L., 1753 (cd_nom 993272)
+- Morus alba var. indica (L.) Bureau, 1873 (cd_nom 707226)
+- Morus alba var. latifolia (Poir.) Bureau, 1873 (cd_nom 148798)
+- Morus alba var. multicaulis (Perr.) Loudon, 1838 (cd_nom 148799)
+- Morus alba var. tatarica (L.) Ser., 1855 (cd_nom 148800)
+- Morus alba var. venosa (Delile) Spach, 1841 (cd_nom 148801)
+- Morus atropurpurea Roxb., 1832 (cd_nom 108811)
+- Morus byzantina Sieber ex Steud., 1841 (cd_nom 108813)
+- Morus constantinopolitana hort. ex Poir., 1797 (cd_nom 108814)
+- Morus heterophylla Loudon, 1838 (cd_nom 108816)
+- Morus indica L., 1753 (cd_nom 108817)
+- Morus italica Poir., 1797 (cd_nom 108818)
+- Morus latifolia Poir., 1797 (cd_nom 710379)
+- Morus multicaulis Perr., 1825 (cd_nom 108821)
+- Morus pumila Balb., 1813 (cd_nom 108824)
+- Morus tatarica L., 1753 (cd_nom 108827)
+- Morus tokwa hort. ex K.Koch, 1873 (cd_nom 108828)
+- Morus tortuosa Moretti, 1841 (cd_nom 108829)
+- Morus venosa Delile (cd_nom 1016195)

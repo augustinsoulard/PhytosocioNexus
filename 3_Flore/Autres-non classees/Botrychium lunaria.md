@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Botrychium lunatum Gray, 1822 (cd_nom 86184)
+- Botrychium racemosum Bubani, 1902 (cd_nom 86192)
+- Ophioglossum pinnatum Lam., 1779 (cd_nom 110310)
+- Osmunda lunaria L., 1753 (cd_nom 111809)
+- Osmunda lunata Salisb., 1796 (cd_nom 111810)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hypecoum aequilobum auct. non Viv., 1824, sensu H.J.Coste, 1906 (cd_nom 103224)
+- Hypecoum grandiflorum Benth., 1826 (cd_nom 103228)
+- Hypecoum procumbens subsp. aequiloba sensu Rouy & Foucaud, 1893 (cd_nom 136727)
+- Hypecoum procumbens subsp. grandiflorum (Benth.) Pau, 1892 (cd_nom 136729)
+- Mnemosilla aegyptiaca Forssk., 1775 (cd_nom 108667)

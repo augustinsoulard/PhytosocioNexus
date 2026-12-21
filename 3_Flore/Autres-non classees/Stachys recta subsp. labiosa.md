@@ -20,3 +20,12 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Stachys labiosa Bertol., 1845 (cd_nom 124780)
+- Stachys oblongifolia Reut., 1856 (cd_nom 124795)
+- Stachys recta subsp. grandiflora (Caruel) Arcang., 1882 (cd_nom 141415)
+- Stachys recta var. grandiflora Caruel, 1860 (cd_nom 152014)
+- Stachys reuteri Schröt., 1889 (cd_nom 124806)
+- Stachys subcrenata subsp. labiosa (Bertol.) Nyman, 1881 (cd_nom 154934)
+- Stachys subcrenata var. labiosa (Bertol.) Vis., 1847 (cd_nom 1036908)

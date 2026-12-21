@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera diversifolia E.H.L.Krause, 1902 (cd_nom 93352)

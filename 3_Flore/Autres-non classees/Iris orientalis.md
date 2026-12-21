@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Chamaeiris orientalis (Mill.) M.B.Crespo, 2011 (cd_nom 789252)
+- Iris ochroleuca L., 1771 (cd_nom 621641)
+- Iris spuria subsp. ochroleuca (L.) Dykes, 1913 (cd_nom 160453)
+- Iris spuria var. ochroleuca (L.) Ker Gawl., 1808 (cd_nom 1050950)

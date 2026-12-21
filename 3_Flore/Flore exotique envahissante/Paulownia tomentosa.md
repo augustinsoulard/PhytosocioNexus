@@ -49,3 +49,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Bignonia tomentosa Thunb., 1784 (cd_nom 86004)
+- Paulownia imperialis Siebold & Zucc., 1839 (cd_nom 112559)

@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Botrycarpum nigrum (L.) A.Rich., 1823 (cd_nom 86179)
+- Grossularia nigra (L.) Rupr., 1860 (cd_nom 100588)
+- Ribes olidum Moench, 1794 (cd_nom 117768)
+- Ribesium nigrum (L.) Medik., 1789 (cd_nom 117800)

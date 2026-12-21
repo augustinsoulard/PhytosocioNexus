@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Althaea borealis (Wallman) Alef., 1862 (cd_nom 81836)
+- Malva borealis Wallman, 1816 (cd_nom 107237)
+- Malva crenata Kit. ex Sadler, 1840 (cd_nom 107242)
+- Malva obtusa Torr. & A. Gray, 1838 (cd_nom 107287)
+- Malva parviflora Huds., 1762 (cd_nom 107296)
+- Malva rotundifolia L., 1753 (cd_nom 107311)

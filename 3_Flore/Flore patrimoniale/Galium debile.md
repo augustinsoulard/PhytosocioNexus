@@ -39,3 +39,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Galium congestum Jord., 1846 (cd_nom 99404)
+- Galium constrictum Chaub., 1821 (cd_nom 99405)
+- Galium constrictum var. congestum (Jord.) Bég., 1903 (cd_nom 147261)
+- Galium creticum Boiss. & Heldr., 1849 (cd_nom 99408)
+- Galium debile var. congestum (Jord.) Gren., 1850 (cd_nom 147262)
+- Galium elongatum subsp. debile (Desv.) Batt., 1889 (cd_nom 134874)
+- Galium krymense Pobed., 1958 (cd_nom 99450)
+- Galium palustre subsp. constrictum (Chaub.) Corb., 1894 (cd_nom 134898)
+- Galium palustre subsp. debile (Desv.) Berher, 1887 (cd_nom 134899)
+- Galium tetraphyllum Chevall., 1827 (cd_nom 99560)

@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Diploma pyrenaica (L.) Raf., 1837 (cd_nom 95090)
+- Ericala pyrenaica (L.) G.Don, 1838 (cd_nom 96717)
+- Ericoila pyrenaica (L.) Borkh., 1796 (cd_nom 96731)
+- Gentiana dshimilensis K.Koch, 1850 (cd_nom 99883)
+- Gentiana laciniata Kit., 1862 (cd_nom 99897)
+- Hippion pyrenaicum (L.) F.W.Schmidt, 1796 (cd_nom 102819)
+- Holubogentia pyrenaica (L.) Á.Löve & D.Löve, 1978 (cd_nom 102922)
+- Lexipyretum pyrenaicum (L.) Dulac, 1867 (cd_nom 105866)

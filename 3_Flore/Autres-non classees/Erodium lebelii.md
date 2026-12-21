@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Erodium bipinnatum auct. non Willd., 1800 (cd_nom 619412)
+- Erodium cicutarium subsp. bipinnatum auct. non Tourlet, 1907, sensu P.Fourn., 1937 (cd_nom 134237)
+- Erodium cicutarium subsp. lebelii (Jord.) Tourlet (cd_nom 159948)
+- Erodium cicutarium var. albidum Picard, 1837 (cd_nom 619413)
+- Erodium glutinosum Dumort., 1865 (cd_nom 96906)
+- Erodium lebelii subsp. lebelii Jord., 1852 (cd_nom 134251)
+- Erodium neglectum Baker f. & C.E.Salmon, 1920 (cd_nom 96927)
+- Erodium sabulicola Lange, 1878 (cd_nom 96941)

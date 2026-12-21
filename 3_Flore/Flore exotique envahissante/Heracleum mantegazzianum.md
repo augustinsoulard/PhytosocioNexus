@@ -45,24 +45,24 @@ Cette espèce disperse ses graines généralement via les cours d'eau (mais auss
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La berce du Caucase est une espèce très compétitive qui, par sa croissance rapide et sa grande taille, monopolise rapidement l’espace, les ressources nutritives et la lumière nécessaires à l’établissement et à la survie de la végétation herbacée et des jeunes ligneux. Ce phénomène de monopolisation des ressources induit ainsi la disparition locale des populations d'espèces indigènes. Il amplifie également l’érosion au niveau des berges des cours d’eau lorsque celles-ci sont dépourvues de ripisylve.
+**Impacts écologiques** : **D'après la bibliographie:** La berce du Caucase est une espèce très compétitive qui, par sa croissance rapide et sa grande taille, monopolise rapidement l’espace, les ressources nutritives et la lumière nécessaires à l’établissement et à la survie de la végétation herbacée et des jeunes ligneux. Ce phénomène de monopolisation des ressources induit ainsi la disparition locale des populations d'espèces indigènes. Il amplifie également l’érosion au niveau des berges des cours d’eau lorsque celles-ci sont dépourvues de ripisylve.
 
 La berce du Caucase peut se propager dans les milieux humides, espaces souvent fragiles et abritant une forte richesse spécifique. Germant généralement avant la plupart des espèces végétales indigènes, elle peut ainsi former des populations importantes à partir d'un seul individu (en moyenne 500 à 700 plantules par m² à proximité des pieds-mères) et occupe rapidement l'espace au détriment des espèces végétales, ce qui induit une diminution de la richesse spécifique et de la diversité des communautés végétales indigènes.
 
 Il est à noter qu'il existe un risque d'hybridation de la berce du Caucase avec la berce commune (*Heracleum sphondylium*, indigène).
-**Impacts sanitaires** : **Local : **En région PACA : la berce du Caucase a colonisé les berges du lac de Thorenc, lac artificiel d'un hectare dans les Préalpes issu d'un barrage sur le cours d'eau de la Lane, à Andon (Alpes-Maritimes). Cette plante présentait un risque sécuritaire pour les activités récréatives liées au site (sorties familiales, aires de pique-nique, etc.).
+**Impacts sanitaires** : **Local:** En région PACA : la berce du Caucase a colonisé les berges du lac de Thorenc, lac artificiel d'un hectare dans les Préalpes issu d'un barrage sur le cours d'eau de la Lane, à Andon (Alpes-Maritimes). Cette plante présentait un risque sécuritaire pour les activités récréatives liées au site (sorties familiales, aires de pique-nique, etc.).
 
-**D'après la bibliographie : ***Heracleum mantegazzianum* provoque de graves brûlures cutanées. Cette espèce produit une toxine phototoxique appelée furanocoumarine. Ces molécules sont activées par la lumière solaire (substance photosensibilisante) et occasionnent des lésions de la peau. Celle-ci devient rouge, gonflée et de grandes cloques apparaissent au bout d’un ou deux jours. Ces lésions ont l’aspect de brûlures qui peuvent être graves.
+**D'après la bibliographie:** *Heracleum mantegazzianum* provoque de graves brûlures cutanées. Cette espèce produit une toxine phototoxique appelée furanocoumarine. Ces molécules sont activées par la lumière solaire (substance photosensibilisante) et occasionnent des lésions de la peau. Celle-ci devient rouge, gonflée et de grandes cloques apparaissent au bout d’un ou deux jours. Ces lésions ont l’aspect de brûlures qui peuvent être graves.
 
 La réaction se manifeste généralement dès 15 minutes après exposition de la peau (qui a été en contact avec la sève de la plante) aux rayons ultra-violets du soleil, avec une pointe de sensibilité entre 30 minutes et 2 heures. En l’absence d’exposition au soleil, la réaction peut être plus tardive, les symptômes apparaissant parfois qu’après 24 à 48h après contact (Thiele & Otte, 2007 ; Pfurtscheller & Trop, 2014 in Freudenreich & Albert, 2019).
-**Impacts sur les activités humaines** : **Local : **En région PACA : cette espèce limite l'accès à certains espaces récréatifs.
+**Impacts sur les activités humaines** : **Local:** En région PACA : cette espèce limite l'accès à certains espaces récréatifs.
 
-**D'après la bibliographie : **Les grandes populations qu’elle peut former, notamment le long des cours d’eau, représentent une entrave à l’accès et à la circulation des usagers des sites envahis (pêcheurs, promeneurs, etc.). Même si elle semble non toxique quand elle est consommée au stade juvénile, entre autres par les vaches et les chevaux, des cas de brûlure sur ces animaux ont été rapportés avec des plantes adultes.
+**D'après la bibliographie:** Les grandes populations qu’elle peut former, notamment le long des cours d’eau, représentent une entrave à l’accès et à la circulation des usagers des sites envahis (pêcheurs, promeneurs, etc.). Même si elle semble non toxique quand elle est consommée au stade juvénile, entre autres par les vaches et les chevaux, des cas de brûlure sur ces animaux ont été rapportés avec des plantes adultes.
 
 Elle diminue aussi la visibilité le long des routes.
 
 Cette plante est un hôte connu d’organismes nuisibles pour les cultures (*Psila rosea* et de *Sclerotinia sclerotiorum* par exemple).
-**Aspects positifs** : **D'après la bibliographie : **C’est une plante fourragère, ornementale et mellifère.
+**Aspects positifs** : **D'après la bibliographie:** C’est une plante fourragère, ornementale et mellifère.
 
 **Gestion** :
 - **Prévention** : La berce du Caucase est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêté ministériel du 14 février 2018** détaillant la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -143,9 +143,9 @@ Pour plus d'informations, ne pas hésiter à consulter la plateforme des plantes
 - **Vuillemenot M., 2022**. État des lieux des espèces végétales exotiques envahissantes ou potentiellement envahissantes problématiques pour la santé humaine en Franche-Comté (hors ambroisies) [en ligne]. Conservatoire botanique national de Franche-Comté – Observatoire régional de invertébrés, 27 p. + annexes. Disponible sur : http://cbnfc-ori.org/sites/cbnfc-ori.org/files/documentaton/files/471_rapport_eee_enjeu_sanitaire_2022_web_0.pdf (page consultée le 13/09/2022)
 - **Val'hor, 2020.** *Heracleum mantegazzianum* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Heracleum mantegazzianum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : EK, MR, KD, MH, CC, CS Révision : 2022 *
+**Citation recommandée** : **CBNMed, 2021**. *Heracleum mantegazzianum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, MR, KD, MH, CC, CS
-**Révision** : 2022 *
+**Révision** : 2022
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=101286)
 
@@ -167,3 +167,7 @@ Pour plus d'informations, ne pas hésiter à consulter la plateforme des plantes
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Heracleum circassicum Manden., 1970 (cd_nom 101271)
+- Heracleum giganteum Fisch. ex Hornem., 1819 (cd_nom 101279)

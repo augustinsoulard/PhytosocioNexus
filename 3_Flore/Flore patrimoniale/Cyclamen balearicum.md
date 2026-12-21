@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cyclamen repandum proles balearicum (Willk.) Rouy, 1908 (cd_nom 153034)
+- Cyclamen repandum subsp. balearicum (Willk.) Nyman, 1881 (cd_nom 133582)

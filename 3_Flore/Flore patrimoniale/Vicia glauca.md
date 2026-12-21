@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Ervum glaucum (C.Presl) Stank., 1982 (cd_nom 97100)
+- Vicia glauca var. rerayensis Ball (cd_nom 621017)
+- Vicia rerayensis (Ball) Murb., 1922 (cd_nom 129292)

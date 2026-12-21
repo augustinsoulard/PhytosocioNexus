@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium lachenalii subsp. percissum (Jord. ex Boreau) Zahn (cd_nom 154819)
+- Hieracium vulgatum subsp. percissum (Jord. ex Boreau) Zahn, 1921 (cd_nom 136542)

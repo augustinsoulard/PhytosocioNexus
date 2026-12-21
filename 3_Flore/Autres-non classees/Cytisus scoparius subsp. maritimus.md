@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Cytisus scoparius var. prostratus (C.Bailey) A.B.Jacks. (cd_nom 718673)
+- Genista scoparia var. maritima Rouy, 1897 (cd_nom 147370)
+- Sarothamnus scoparius subsp. maritimus (Rouy) Ulbr., 1921 (cd_nom 140573)
+- Sarothamnus scoparius subsp. prostratus (C.Bailey) Tutin, 1952 (cd_nom 140574)

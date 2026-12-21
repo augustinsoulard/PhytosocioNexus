@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Acrostichum velleum Aiton, 1789 (cd_nom 80133)
+- Cheilanthes vellea (Aiton) F.Muell., 1866 (cd_nom 90594)
+- Notholaena plukenetii Fée, 1852 (cd_nom 109706)
+- Notholaena vellea (Aiton) Desv., 1813 (cd_nom 109708)

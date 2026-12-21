@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Eryngium alpinum L., 1771 (cd_nom 97134)
+- Eryngium leucacanthum St.-Lag., 1880 (cd_nom 97144)

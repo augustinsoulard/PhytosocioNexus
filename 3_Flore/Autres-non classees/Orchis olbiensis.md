@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Androrchis olbiensis (Reut. ex Gren.) D.Tyteca & E.Klein, 2008 (cd_nom 718888)
+- Orchis mascula proles olbiensis (Reut. ex Gren.) Rouy, 1912 (cd_nom 153563)
+- Orchis mascula subsp. olbiensis (Reut. ex Gren.) Asch. & Graebn., 1907 (cd_nom 138394)

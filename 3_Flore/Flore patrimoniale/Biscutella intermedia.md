@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella angustifolia Timb.-Lagr., 1892 (cd_nom 618877)
+- Biscutella brevifolia (Rouy & Foucaud) Guinea, 1963 (cd_nom 86022)
+- Biscutella laevigata proles brevifolia Rouy & Foucaud, 1895 (cd_nom 152836)
+- Biscutella laevigata proles saxatilis (Schleich. ex DC.) Rouy & Foucaud, 1895 (cd_nom 152840)
+- Biscutella laevigata subsp. pyrenaica (A.Huet) Rouy & Foucaud, 1895 (cd_nom 132157)
+- Biscutella lucida auct. non Balb. ex DC., 1811 (cd_nom 618874)
+- Biscutella pyrenaica A.Huet, 1853 (cd_nom 86062)
+- Biscutella saxatilis Schleich. ex DC., 1815 (cd_nom 618878)
+- Biscutella saxatilis var. angustifolia (Timb.-Lagr.) Rouy & Foucaud, 1895 (cd_nom 144290)
+- Biscutella valentina subsp. pyrenaica (A.Huet) Grau & Klingenb., 1992 (cd_nom 618876)

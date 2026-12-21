@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Biauricularia linifolia (L.) Bubani, 1901 (cd_nom 85928)
+- Iberis linifolia var. macrodonta Burnat (cd_nom 619747)
+- Iberis macrodonta (Burnat) G.Vidal, 1897 (cd_nom 103464)
+- Iberis roseopurpurea Sagorski, 1901 (cd_nom 103486)

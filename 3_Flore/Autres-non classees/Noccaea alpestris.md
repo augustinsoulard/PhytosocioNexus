@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cruciundula minima (Ard.) Raf., 1837 (cd_nom 93438)
+- Thlaspi alpestre Jacq., 1762 (cd_nom 126324)

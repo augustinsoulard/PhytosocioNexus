@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Iris aphylla auct. non L., 1753 (cd_nom 789985)
+- Iris perrieri Simonet ex P. Fourn., 1935 (cd_nom 103768)

@@ -37,3 +37,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Acetosa rosea (L.) Mill., 1768 (cd_nom 79841)
+- Acetosa tingitana (L.) Fourr., 1869 (cd_nom 79846)
+- Rumex pictus auct. non Forssk., 1775, sensu Ball, 1878 (cd_nom 119561)
+- Rumex sinuatus L., 1759 (cd_nom 119589)
+- Rumex tingitanus L., 1759 (cd_nom 119597)

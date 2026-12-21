@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anemone alba Patrin ex Juss., 1804 (cd_nom 82594)
+- Anemonoides sylvestris (L.) Galasso, Banfi & Soldano, 2005 (cd_nom 1079960)
+- Oriba sylvestris (L.) Opiz, 1852 (cd_nom 111256)

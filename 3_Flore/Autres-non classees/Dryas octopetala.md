@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Dryadea octopetala (L.) Kuntze, 1891 (cd_nom 95455)
+- Dryas alpina Salisb., 1796 (cd_nom 95456)
+- Dryas babingtonii Porsild, 1959 (cd_nom 95457)
+- Dryas chamaedrifolia Gray, 1821 (cd_nom 95458)
+- Dryas eriopoda Gand., 1883 (cd_nom 95459)
+- Dryas lepida Gand., 1883 (cd_nom 95460)
+- Geum chamaedryfolium Crantz, 1763 (cd_nom 100196)
+- Ptilotum octopetalum (L.) Dulac, 1867 (cd_nom 116334)

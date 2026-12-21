@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Rhus amoena Salisb., 1796 (cd_nom 117709)
+- Rhus sumac O.Targ.Tozz., 1831 (cd_nom 117721)
+- Toxicodendron coriaria (L.) Kuntze, 1891 (cd_nom 126911)

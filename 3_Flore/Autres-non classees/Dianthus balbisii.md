@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dianthus balbisii proles glaucophyllus Hornem. (cd_nom 617207)
+- Dianthus balbisii var. medius Rouy & Foucaud, 1896 (cd_nom 146113)
+- Dianthus ferrugineus auct. non Mill., 1768 (cd_nom 94735)

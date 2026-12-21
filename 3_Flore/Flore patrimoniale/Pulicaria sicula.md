@@ -42,3 +42,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Conyza sicula (L.) Willd., 1803 (cd_nom 92397)
+- Deinosmos siculus (L.) Raf., 1837 (cd_nom 94559)
+- Erigeron siculus L., 1753 (cd_nom 96811)
+- Inula chrysocomoides Poir., 1789 (cd_nom 103603)
+- Inula sicula (L.) Bonnier & Layens, 1894 (cd_nom 103650)
+- Jasonia discoidea Cass., 1822 (cd_nom 104046)
+- Jasonia sicula (L.) DC. ex Decne., 1834 (cd_nom 104051)
+- Solidago pratensis Savi, 1798 (cd_nom 124192)

@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gelasia jacquini Cass., 1822 (cd_nom 99706)
+- Geropogon calyculatus Jacq., 1797 (cd_nom 100184)
+- Geropogon hirsutus (L.) All. ex Sm., 1811 (cd_nom 100186)
+- Hieracium capillaceum All., 1785 (cd_nom 101778)
+- Lasiospora hirsuta (L.) Cass., 1822 (cd_nom 105108)
+- Tragopogon hirsutus (L.) Gouan, 1764 (cd_nom 127011)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asperula capillacea (Lange) R. Vilm., 1975 (cd_nom 84299)
+- Asperula cynanchica subsp. capillacea (Lange) Rouy, 1901 (cd_nom 131767)
+- Asperula cynanchica var. capillacea Lange, 1868 (cd_nom 143937)

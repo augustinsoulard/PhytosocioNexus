@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Erica bianorii Sennen (cd_nom 96661)
+- Erica umbellifera Loisel., 1809 (cd_nom 96696)
+- Ericodes multiflorum (L.) Kuntze, 1891 (cd_nom 96724)
+- Gypsocallis multiflora (L.) D.Don, 1834 (cd_nom 100667)

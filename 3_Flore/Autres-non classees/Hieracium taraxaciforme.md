@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium basicuneatum Zahn, 1906 (cd_nom 619613)
+- Hieracium bifidum subsp. basicuneatum (Zahn) Zahn, 1921 (cd_nom 135436)
+- Hieracium bifidum subsp. taraxacifolium (Arv.-Touv.) Zahn, 1916 (cd_nom 135472)
+- Hieracium murorum subsp. wulfenii Zahn (cd_nom 136010)
+- Hieracium taraxacifolium Arv.-Touv., 1888 (cd_nom 102628)

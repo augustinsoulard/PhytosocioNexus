@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Pedicularis incarnata auct. non L., 1753, sensu Lapeyr., 1813 (cd_nom 112582)
+- Pedicularis pyrenaica subsp. praetermissa I.Soriano, M.Bernal & Sánchez-Cux., 2006 (cd_nom 984325)
+- Pedicularis pyrenaica var. donnayi Bonati, 1906 (cd_nom 149277)

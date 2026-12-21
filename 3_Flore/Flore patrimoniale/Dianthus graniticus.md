@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 4
+
+## Synonymes
+- Dianthus hirtus subsp. graniticus (Jord.) Rouy & Foucaud, 1896 (cd_nom 133846)
+- Dianthus vivariensis Jord. ex Boreau, 1857 (cd_nom 94851)

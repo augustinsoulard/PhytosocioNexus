@@ -51,3 +51,9 @@ sources:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Tamarix cretica Bunge, 1852 (cd_nom 125419)
+- Tamarix lucronensis Sennen & Elías, 1928 (cd_nom 125433)
+- Tamarix rubella Batt., 1907 (cd_nom 125441)
+- Tamarix tetrandra hort. non Pall. ex M.Bieb., 1808 (cd_nom 954441)

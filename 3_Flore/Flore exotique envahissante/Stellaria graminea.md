@@ -51,3 +51,20 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Alsine graminea (L.) Britton, 1894 (cd_nom 81739)
+- Cerastium gramineum (L.) Crantz, 1766 (cd_nom 90024)
+- Larbrea graminea (L.) Godr., 1843 (cd_nom 105037)
+- Larbrea graminea (L.) Fuss, 1866 (cd_nom 105038)
+- Larbrea graminea var. latifolia Godr., 1843 (cd_nom 148043)
+- Stellaria arvensis Hoffm., 1791 (cd_nom 124972)
+- Stellaria brevifolia (Roth) Borkh., 1793 (cd_nom 124978)
+- Stellaria graminea var. latifolia (Godr.) Rouy & Foucaud, 1896 (cd_nom 152033)
+- Stellaria graminea var. macropetala Wiesb., 1886 (cd_nom 152034)
+- Stellaria graminifolia Salisb., 1796 (cd_nom 125001)
+- Stellaria grandiflora Gilib., 1782 (cd_nom 125004)
+- Stellaria paniculata Pall., 1797 (cd_nom 125026)
+- Stellaria scapigera Willd., 1799 (cd_nom 125038)
+- Stellaria subulata Roebers ex Schltdl., 1816 (cd_nom 125040)
+- Stellularia graminea (L.) Kuntze, 1891 (cd_nom 125086)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Carduus italicus (DC.) Savi, 1818 (cd_nom 88133)
+- Cnicus italicus (DC.) Sebast. & Mauri, 1818 (cd_nom 91971)
+- Epitrachys vulgaris K.Koch, 1851 (cd_nom 96502)

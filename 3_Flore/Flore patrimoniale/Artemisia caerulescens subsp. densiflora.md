@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Artemisia caerulescens subsp. densiflora (Viv.) Gamisans, 1985 (cd_nom 131707)
+- Artemisia caerulescens var. densiflora (Viv.) Gamisans, 1993 (cd_nom 143850)
+- Artemisia densiflora Viv., 1830 (cd_nom 83961)
+- Seriphidium densiflorum (Viv.) Soldano, 1998 (cd_nom 811044)

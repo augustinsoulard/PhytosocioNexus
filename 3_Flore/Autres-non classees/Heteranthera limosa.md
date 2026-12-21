@@ -21,3 +21,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Heteranthera alismoides Willd. ex Kunth, 1843 non Kunth ex Link, 1820 (cd_nom 101501)
+- Heteranthera alismoides Kunth ex Link, 1820 (cd_nom 614165)
+- Leptanthus ovalis Michx., 1803 (cd_nom 105719)
+- Pontederia limosa Sw., 1788 (cd_nom 115097)
+- Schollera limosa (Sw.) Kuntze, 1891 (cd_nom 121588)

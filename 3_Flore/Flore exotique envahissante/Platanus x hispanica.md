@@ -51,3 +51,20 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Platanus acerifolia var. minor Ten. (cd_nom 149562)
+- Platanus cuneata Willd., 1805 (cd_nom 114022)
+- Platanus densicoma Dode, 1908 (cd_nom 114023)
+- Platanus hybrida Brot., 1804 (cd_nom 114025)
+- Platanus occidentalis auct. non L., 1753, sensu P.Fourn., 1935 (cd_nom 114026)
+- Platanus occidentalis sensu H.J.Coste (cd_nom 620188)
+- Platanus occidentalis var. densicoma (Dode) Château & Chassignol, 1936 (cd_nom 149563)
+- Platanus orientalis subsp. occidentalis auct. non (L.) Arcang., 1882 (cd_nom 138924)
+- Platanus orientalis var. acerifolia Aiton, 1789 (cd_nom 149564)
+- Platanus orientalis var. pyramidalis Wesmael, 1868 (cd_nom 789395)
+- Platanus pyramidalis A.Henry (cd_nom 114030)
+- Platanus vulgaris sensu H.J.Coste, 1905 (cd_nom 114033)
+- Platanus x acerifolia (Aiton) Willd., 1805 (cd_nom 114020)
+- Platanus x hispanica var. hispanica Mill. ex Münchh., 1770 (cd_nom 789023)
+- Platanus x hispanica var. pyramidalis (Wesmaerl) Vigouroux ex Geerinck, 2001 (cd_nom 789024)

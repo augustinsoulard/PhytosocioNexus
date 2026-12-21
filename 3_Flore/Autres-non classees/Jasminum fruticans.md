@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Jasminum collinum Salisb., 1796 (cd_nom 104035)
+- Jasminum heterophyllum Moench, 1794 (cd_nom 104038)
+- Jasminum syriacum Boiss. & Gaill., 1859 (cd_nom 104043)

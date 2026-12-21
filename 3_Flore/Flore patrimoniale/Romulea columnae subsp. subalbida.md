@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Romulea columnae subsp. subalbida (Jord. & Fourr.) Moret, 2000 (cd_nom 139991)
+- Romulea columnae var. subalbida (Jord. & Fourr.) Nyman, 1882 (cd_nom 1051000)
+- Romulea subalbida Jord. & Fourr., 1868 (cd_nom 117924)

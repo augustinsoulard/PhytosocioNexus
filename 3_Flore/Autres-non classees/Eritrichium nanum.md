@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Lappula nana (L.) Caruel, 1886 (cd_nom 105007)
+- Myosotis nana L. ex Clairv., 1811 (cd_nom 109065)
+- Myosotis nana L., 1756 (cd_nom 109066)
+- Omphalodes nana (L.) A.Gray, 1885 (cd_nom 110071)

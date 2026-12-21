@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Juncus congestus Thuill., 1799 (cd_nom 104159)
+- Luciola congesta (Thuill.) Sm., 1824 (cd_nom 106735)
+- Luzula campestris subsp. congesta (Thuill.) K.Richt., 1890 (cd_nom 137486)
+- Luzula campestris subsp. congesta J.Kern & Reichg., 1947 (cd_nom 137487)
+- Luzula erecta proles congesta (Thuill.) Rouy, 1912 (cd_nom 153455)
+- Luzula multiflora subsp. congesta (Thuill.) Arcang., 1882 (cd_nom 137506)
+- Luzula multiflora var. congesta (Thuill.) Cariot & St.-Lag., 1889 (cd_nom 148449)

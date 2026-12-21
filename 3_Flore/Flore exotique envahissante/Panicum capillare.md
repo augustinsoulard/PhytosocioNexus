@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Majeure ; Pyrénées : Modérée ; Méd. Occ. : Modérée ; Méd. PACA : Modérée ; Massif Central : Emergente ; Alpine : Alerte
 
 **Description** :
-- ** Port** : plante annuelle dressée ou en touffes fasciculées.
+- **Port** : plante annuelle dressée ou en touffes fasciculées.
 - **Confusions possibles** : avec les autres panics (7 espèces en France méditerranéenne continentale, tous exotiques sauf *Panicum repens*) dont la détermination est délicate. *P. capillare *se distingue par ses gaines hérissées de poils, sa panicule fine à rameaux étalés, et ses fleurons fertiles à petite cicatrice basale. Il est très proche de *P. hillmannii*, lequel est considéré comme l'une de ses sous-espèce par certains auteurs.
 
 **Milieux** : **Berges et ripisylves ; Milieux agricoles ; Milieux anthropiques**
@@ -43,9 +43,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Aucun impact écologique n'est connu actuellement au sein des milieux naturels. L’espèce n’est abondante que dans les lits asséchés de rivière.
-**Impacts sanitaires** : **D'après la bibliographie : **D'après la bibliographie, le panic capillaire serait toxique pour les kangourous (les impacts sanitaires sur le bétail n'est pas connu à ce jour).
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le panic capillaire a des impacts sur les activités agricoles, c'est une adventice des champs cultivés (maïs, soja, blé d'hiver, sorgho) en Amérique du Nord et en Europe.
+**Impacts écologiques** : **D'après la bibliographie:** Aucun impact écologique n'est connu actuellement au sein des milieux naturels. L’espèce n’est abondante que dans les lits asséchés de rivière.
+**Impacts sanitaires** : **D'après la bibliographie:** D'après la bibliographie, le panic capillaire serait toxique pour les kangourous (les impacts sanitaires sur le bétail n'est pas connu à ce jour).
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le panic capillaire a des impacts sur les activités agricoles, c'est une adventice des champs cultivés (maïs, soja, blé d'hiver, sorgho) en Amérique du Nord et en Europe.
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion **du panic capillaire : ne pas accepter de recevoir de la terre dont on ignore la provenance.
@@ -66,9 +66,9 @@ sources:
 - **Verloove F., 2001**. A revision of the genus *Panicum* (Poaceae, Paniceae) in Belgium. Systematics and *Geography of Plants*, 53-72.
 - **Verloove F., 2011**. *Panicum capillare* [en ligne]. Manual of the Alien Plants of Belgium. Disponible sur : http://alienplantsbelgium.be/content/panicum-capillare (page consultée le 13/02/2020)
 
-**Citation recommandée** : **CBNMed, 2021.** Panicum capillare [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MLB, KD, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Panicum capillare* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=112111)
 
@@ -90,3 +90,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Chasea capillaris (L.) Nieuwl., 1911 (cd_nom 90568)
+- Leptoloma capillaris (L.) Smyth, 1916 (cd_nom 105742)
+- Milium capillare (L.) Moench, 1794 (cd_nom 108531)
+- Milium sparsum Mill., 1768 (cd_nom 108554)
+- Panicum bobartii Lam., 1798 (cd_nom 112103)
+- Panicum capillare subsp. capillare L., 1753 (cd_nom 620091)
+- Panicum capillare var. agreste Gatt., 1887 (cd_nom 149155)
+- Panicum capillare var. capillare L., 1753 (cd_nom 149156)

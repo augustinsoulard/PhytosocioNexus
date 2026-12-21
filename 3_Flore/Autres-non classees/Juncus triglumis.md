@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Alpinojuncus triglumis (L.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052239)
+- Tristemon simplex Raf., 1840 (cd_nom 127688)

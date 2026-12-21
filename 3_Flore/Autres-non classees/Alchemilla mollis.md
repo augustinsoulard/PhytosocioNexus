@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla acutiloba var. mollis Buser, 1896 (cd_nom 621426)

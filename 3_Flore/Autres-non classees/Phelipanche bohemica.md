@@ -22,3 +22,7 @@ auteurs:
 * **Statut ZNIEFF PACA** : D
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Orobanche bohemica Čelak., 1874 (cd_nom 111479)
+- Phelipanche purpurea subsp. bohemica (Čelak.) Zázvorka, 2008 (cd_nom 612542)

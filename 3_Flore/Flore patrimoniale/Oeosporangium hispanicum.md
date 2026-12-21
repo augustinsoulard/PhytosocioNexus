@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Allosorus hispanicus (Mett.) Christenh., 2012 (cd_nom 717071)
+- Cheilanthes hispanica Mett., 1859 (cd_nom 90586)
+- Hemionitis hispanica (Mett.) Christenh., 2018 (cd_nom 959210)

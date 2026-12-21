@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Carex muricata subsp. cesanensis Molina Gonz., Acedo & Llamas, 2008 (cd_nom 612427)
+- Carex muricata subsp. muricata L., 1753 (cd_nom 612428)
+- Carex pairae subsp. borealis Hyl., 1966 (cd_nom 132778)
+- Vignea muricata (L.) Rchb., 1830 (cd_nom 129393)

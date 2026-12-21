@@ -39,3 +39,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Chaetocladus distachys J. Nelson, 1866 (cd_nom 90382)
+- Ephedra equisetiformis subsp. distachya (L.) Bonnier & Layens, 1894 (cd_nom 134103)
+- Ephedra maritima St.-Lag., 1883 (cd_nom 96107)
+- Ephedra minor Host, 1831 (cd_nom 96109)
+- Ephedra vulgaris Rich., 1826 (cd_nom 96115)

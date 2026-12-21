@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Potentilla prostrata subsp. floccosa Soják, 1989 (cd_nom 139306)

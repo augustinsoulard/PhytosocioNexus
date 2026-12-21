@@ -51,3 +51,6 @@ sources:
 * **Salinité** : 3
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Anacyclus australis Sieber ex Spreng., 1826 (cd_nom 619167)

@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Anserina urbica (L.) Friche-Joset & Montandon, 1856 (cd_nom 82793)
+- Atriplex urbica (L.) Crantz, 1766 (cd_nom 85137)
+- Chenopodium chrysomelanospermum Zuccagni, 1806 (cd_nom 90712)
+- Chenopodium deltoideum Lam., 1779 (cd_nom 90717)
+- Chenopodium melanospermum Wallr., 1822 (cd_nom 90762)
+- Chenopodium microspermum Wallr., 1822 (cd_nom 90764)
+- Chenopodium urbicum L., 1753 (cd_nom 90828)
+- Chenopodium urbicum proles microspermum (Wallr.) Rouy, 1910 (cd_nom 152977)
+- Chenopodium urbicum subsp. deltoideum Čelak., 1871 (cd_nom 133250)
+- Vulvaria deltoidea Bubani, 1897 (cd_nom 130056)

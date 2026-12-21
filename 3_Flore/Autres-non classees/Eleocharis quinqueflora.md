@@ -39,3 +39,26 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 9
+
+## Synonymes
+- Baeothryon pauciflorum (Lightf.) A.Dietr., 1833 (cd_nom 85481)
+- Clavula baeothryon (Ehrh. ex L.f.) Dumort., 1827 (cd_nom 91837)
+- Cyperus pauciflorus (Lightf.) Missbach & E.H.L.Krause, 1900 (cd_nom 93995)
+- Eleocharis baeothryon (L.f.) Nees, 1834 (cd_nom 95893)
+- Eleocharis fernaldii (Svenson) Á.Löve, 1954 (cd_nom 771644)
+- Eleocharis pauciflora (Lightf.) Link, 1827 (cd_nom 95924)
+- Eleocharis pauciflora var. fernaldii Svenson, 1934 (cd_nom 772638)
+- Eleocharis pauciflora var. pauciflora (Lightf.) Link (cd_nom 773461)
+- Eleocharis quinqueflora subsp. fernaldii (Svenson) Hultén, 1967 (cd_nom 773692)
+- Eleocharis quinqueflora subsp. quinqueflora (Hartm.) Schwarz (cd_nom 773767)
+- Eleocharis quinqueflora var. quinqueflora (Hartm.) Schwarz (cd_nom 773462)
+- Eleocharis vierhapperi Bojke, 1930 (cd_nom 95934)
+- Limnochloa baeothryon (L.f.) Rchb., 1835 (cd_nom 106021)
+- Limnochloa pauciflora (Lightf.) Peterm., 1841 (cd_nom 106023)
+- Scirpus baeothryon Ehrh. ex L.f., 1782 (cd_nom 121688)
+- Scirpus halleri Vill., 1787 (cd_nom 121726)
+- Scirpus pauciflorus Lightf., 1777 (cd_nom 121761)
+- Scirpus pauciflorus var. fernaldii (Svenson) Hiitonen, 1950 (cd_nom 773308)
+- Scirpus quinqueflorus Hartmann, 1767 (cd_nom 121776)
+- Scirpus sepium Honck., 1782 (cd_nom 121784)
+- Trichophorum pauciflorum (Lightf.) Pignatti, 1958 (cd_nom 772197)

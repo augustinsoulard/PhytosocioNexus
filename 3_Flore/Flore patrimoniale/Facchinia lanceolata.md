@@ -21,3 +21,12 @@ auteurs:
 * **Statut ZNIEFF PACA** : D
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Intérêt patrimonial PACA** : FORT
+
+## Synonymes
+- Alsine clementei Huter, 1904 (cd_nom 81717)
+- Alsine lanceolata (All.) Mert. & W.D.J.Koch, 1826 (cd_nom 81746)
+- Arenaria lanceolata All., 1785 (cd_nom 83593)
+- Minuartia lanceolata (All.) Mattf., 1921 (cd_nom 108599)
+- Minuartia lanceolata subsp. clementei (Huter) Mattf., 1921 (cd_nom 1000451)
+- Minuartia rupestris subsp. clementei (Huter) G.Halliday ex Greuter & Burdet, 1984 (cd_nom 137844)
+- Sabulina lanceolata (All.) Rchb., 1832 (cd_nom 119746)

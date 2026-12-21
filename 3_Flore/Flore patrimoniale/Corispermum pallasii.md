@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Corispermum hyssopifolium auct. non L., 1753 (cd_nom 92482)
+- Corispermum hyssopifolium var. leptopterum Asch., 1898 (cd_nom 621450)
+- Corispermum leptopterum (Asch.) Iljin, 1929 (cd_nom 92484)

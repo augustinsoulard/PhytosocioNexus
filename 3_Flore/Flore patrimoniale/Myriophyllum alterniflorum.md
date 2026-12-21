@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Myriophyllum alterniflorum var. alterniflorum DC., 1815 (cd_nom 773280)
+- Myriophyllum alterniflorum var. americanum Pugsley, 1938 (cd_nom 773281)
+- Myriophyllum alternifolium DC. ex J.M. Macoun, 1894 (cd_nom 109140)
+- Myriophyllum verticillatum subsp. alterniflorum (DC.) Bonnier & Layens, 1894 (cd_nom 137958)

@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cochleata scutellata (L.) Medik., 1789 (cd_nom 92067)
+- Medica scutellata (L.) Moench, 1794 (cd_nom 107554)
+- Medicago polymorpha var. scutellata L., 1753 (cd_nom 148593)

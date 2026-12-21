@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Knautia salvadoris auct. non Sennen ex Szabó, 1934, sensu P.Fourn., 1939 (cd_nom 104551)
+- Trichera lebrunii (J.Prudhomme) Holub, 1998 (cd_nom 127139)

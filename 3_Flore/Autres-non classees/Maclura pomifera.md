@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ioxylon maclura Raf., 1838 (cd_nom 918924)
+- Ioxylon pomiferum Raf., 1817 (cd_nom 103674)
+- Maclura aurantiaca Nutt., 1818 (cd_nom 107129)
+- Toxylon maclura Raf., 1838 (cd_nom 126917)
+- Toxylon pomiferum Raf., 1838 (cd_nom 1016146)

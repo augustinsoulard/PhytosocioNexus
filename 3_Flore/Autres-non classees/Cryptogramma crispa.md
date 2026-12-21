@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Acrostichum crispum (L.) Vill., 1789 (cd_nom 80121)
+- Allosorus crispus (L.) Röhl., 1813 (cd_nom 81556)
+- Allosorus crispus (L.) Bernh., 1806 (cd_nom 1046432)
+- Blechnum crispum (L.) Hartm., 1820 (cd_nom 86096)
+- Onoclea crispa (L.) Hoffm., 1796 (cd_nom 110146)
+- Osmunda crispa L., 1753 (cd_nom 111807)
+- Osmunda rupestris Salisb., 1796 (cd_nom 111816)
+- Phorolobus crispus (L.) Desv., 1827 (cd_nom 113257)
+- Polypodium crispum (L.) Roth, 1794 (cd_nom 114949)
+- Pteris crispa (L.) All., 1785 (cd_nom 116273)
+- Pteris tenuifolia Lam., 1779 (cd_nom 116284)
+- Stegania onocleoides Gray, 1822 (cd_nom 124952)
+- Struthiopteris crispa (L.) Wallr., 1831 (cd_nom 125234)

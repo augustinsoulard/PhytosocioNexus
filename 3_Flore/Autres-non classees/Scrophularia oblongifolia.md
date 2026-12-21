@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Scrophularia alata auct. non Gilib., 1782 (cd_nom 121994)
+- Scrophularia aquatica subsp. oblongifolia (Loisel.) P.Fourn., 1937 (cd_nom 140818)

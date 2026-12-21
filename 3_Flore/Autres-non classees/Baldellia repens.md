@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Alisma ranunculoides proles repens (Lam.) Rouy, 1912 (cd_nom 152683)
+- Alisma ranunculoides var. repens (Lam.) Duby, 1828 (cd_nom 143237)
+- Alisma repens Lam., 1788 (cd_nom 81274)
+- Baldellia ranunculoides subsp. repens (Lam.) Á.Löve & D.Löve, 1961 (cd_nom 132058)
+- Baldellia repens (Lam.) Ooststr. ex Lawalrée, 1973 (cd_nom 85487)
+- Baldellia repens (Lam.) Ooststr., 1956 (cd_nom 1036227)
+- Echinodorus ranunculoides f. repens (Lam.) Markgr., 1983 (cd_nom 162434)
+- Echinodorus ranunculoides subsp. repens (Lam.) K.Richt., 1890 (cd_nom 134011)

@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula petraea auct. non L., 1759 (cd_nom 87694)
+- Tracheliopsis albicans Buser, 1894 (cd_nom 126928)

@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Salicornia patula Duval-Jouve, 1869 (cd_nom 119891)

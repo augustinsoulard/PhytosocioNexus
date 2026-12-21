@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Rhus cotinus L., 1753 (cd_nom 117713)
+- Rhus cotinus var. purpurea Rehder (cd_nom 150582)
+- Rhus simplicifolia Salisb., 1796 (cd_nom 117720)

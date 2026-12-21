@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Antirrhinum micranthum Cav., 1791 (cd_nom 619863)
+- Linaria arvensis subsp. micrantha (Cav.) P.Fourn., 1937 (cd_nom 137325)
+- Linaria arvensis subsp. parviflora (Desf.) Rouy, 1909 (cd_nom 137326)
+- Linaria parviflora Desf., 1799 (cd_nom 106200)

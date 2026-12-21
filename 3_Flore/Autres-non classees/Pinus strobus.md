@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Leucopitys strobus (L.) Nieuwl., 1913 (cd_nom 105846)
+- Pinus tenuifolia Salisb., 1796 (cd_nom 113706)
+- Strobus weymouthiana Opiz, 1854 (cd_nom 125230)

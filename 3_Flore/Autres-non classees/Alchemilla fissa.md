@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla fissa subsp. fissa Günther & Schummel, 1819 (cd_nom 618695)
+- Alchemilla fissa subsp. pyrenaica (Dufour) O.Bolòs & Vigo, 1974 (cd_nom 131073)
+- Alchemilla fissa var. pyrenaica (Dufour) Nyman, 1878 (cd_nom 143165)
+- Alchemilla glaberrima (F.W.Schmidt) Opiz, 1838 (cd_nom 81087)
+- Alchemilla glaberrima subsp. glabra (DC.) Gams, 1923 (cd_nom 131075)
+- Alchemilla glabra (DC.) Buser, 1891 (cd_nom 81089)
+- Alchemilla pyrenaica Dufour, 1821 (cd_nom 81150)
+- Alchemilla vulgaris subsp. pyrenaica (Dufour) Berher, 1887 (cd_nom 131124)
+- Alchemilla vulgaris var. glaberrima F.W.Schmidt, 1794 (cd_nom 143202)
+- Alchemilla vulgaris var. glabra DC., 1805 (cd_nom 143204)

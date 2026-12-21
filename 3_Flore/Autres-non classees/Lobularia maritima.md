@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Aduseton maritimum (L.) Link, 1822 (cd_nom 80250)
+- Alyssum maritimum (L.) Lam., 1783 (cd_nom 81917)
+- Alyssum minimum L., 1753 (cd_nom 81921)
+- Clypeola maritima L., 1753 (cd_nom 91933)
+- Glyce maritima (L.) Lindl., 1829 (cd_nom 100370)
+- Koniga maritima (L.) R.Br., 1826 (cd_nom 104696)
+- Octadenia maritima (L.) Fisch. & C.A.Mey., 1837 (cd_nom 109810)

@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Ulex europaeus var. humilis Cout., 1913 (cd_nom 152296)
+- Ulex europaeus var. latebracteatus Mariz, 1884 (cd_nom 152297)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium eremogenes Gand., 1875 (cd_nom 91325)
+- Cirsium x bohemicum B.Fleisch., 1898 (cd_nom 91452)
+- Cirsium x csepeliense Borbás, 1878 (cd_nom 91475)

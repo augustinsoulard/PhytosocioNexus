@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphorbia duvalii subsp. duvalii Lecoq & Lamotte, 1847 (cd_nom 134364)
+- Euphorbia duvalii subsp. ruscinonensis (Boiss.) Kerguélen, 1993 (cd_nom 134365)
+- Euphorbia duvalii var. lanceolata Timb.-Lagr., 1892 (cd_nom 146568)
+- Euphorbia flavicoma var. ruscinonensis (Boiss.) O.Bolòs & Vigo, 1974 (cd_nom 146576)
+- Euphorbia papillosa Pouzolz ex Godr., 1855 (cd_nom 97603)
+- Euphorbia ruscinonensis Boiss., 1860 (cd_nom 97653)
+- Tithymalus papillosus Klotzsch & Garcke, 1860 (cd_nom 126756)
+- Tithymalus pouzolzii Bubani, 1897 (cd_nom 126763)
+- Tithymalus ruscinonensis (Boiss.) Soják, 1972 (cd_nom 126771)

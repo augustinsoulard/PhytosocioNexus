@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Asparagopsis densiflora Kunth, 1850 (cd_nom 621521)
+- Protasparagus densiflorus (Kunth) Oberm., 1983 (cd_nom 710052)

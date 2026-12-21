@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Aithales cespitosa (Cav.) Webb & Berthel., 1840 (cd_nom 80956)
+- Crassula cespitosa Cav., 1791 (cd_nom 92789)
+- Crassula diffusa Lam., 1779 (cd_nom 92792)
+- Crassula magnolii DC., 1815 (cd_nom 92798)
+- Crassula verticillaris L., 1768 (cd_nom 92808)
+- Procrassula magnolii (DC.) Griseb., 1843 (cd_nom 115970)
+- Sedum deserti-hungarici Simonk., 1890 (cd_nom 122153)
+- Sedum erythrocarpum Pau, 1906 (cd_nom 122160)
+- Sedum magnolii (DC.) Bubani, 1899 (cd_nom 122199)
+- Sedum rubens subsp. cespitosum (Cav.) Bonnier & Layens, 1894 (cd_nom 140875)
+- Sedum rubrum (L.) Thell., 1912 (cd_nom 122244)
+- Tillaea cespitosa (Cav.) Fourr. (cd_nom 161625)
+- Tillaea rubra Gouan, 1762 (cd_nom 126684)
+- Tillaea rubra L., 1753 (cd_nom 620655)

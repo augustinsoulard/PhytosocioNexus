@@ -22,3 +22,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : VU
+
+## Synonymes
+- Sorbus latifolia var. remensis (Cornier) Jauzein, 2013 (cd_nom 975606)
+- Sorbus remensis Cornier, 2009 (cd_nom 611483)
+- Sorbus semiincisa auct. non (Borbás) Borbás, 1887, sensu J.Duvign. (cd_nom 621562)
+- Sorbus semiincisa auct. non (Borbás) Borbás, 1887, sensu Lambinon, 1992 (cd_nom 621563)

@@ -40,3 +40,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cressa australis R.Br., 1810 (cd_nom 93170)
+- Cressa cretica var. villosa Choisy, 1845 (cd_nom 145765)
+- Cressa humifusa Lam., 1779 (cd_nom 93172)
+- Cressa indica Retz., 1786 (cd_nom 93173)
+- Cressa loscosii Trémols, 1877 (cd_nom 93174)
+- Cressa microphylla St.-Lag., 1880 (cd_nom 93175)
+- Cressa monosperma Stokes, 1812 (cd_nom 93176)
+- Cressa villosa Hoffmanns. & Link, 1820 (cd_nom 93177)

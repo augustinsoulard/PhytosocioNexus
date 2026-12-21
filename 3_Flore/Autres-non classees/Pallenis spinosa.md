@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Asteriscus spinosus (L.) Sch.Bip., 1844 (cd_nom 84745)
+- Asteriscus spinosus (L.) Gren. & Godr., 1850 (cd_nom 161871)
+- Athalmum spinosum (L.) Kuntze, 1891 (cd_nom 84955)
+- Bubonium spinosum (L.) Hill, 1761 (cd_nom 86839)
+- Buphthalmum asteroideum Viv., 1824 (cd_nom 87004)
+- Buphthalmum spinosum L., 1753 (cd_nom 87012)

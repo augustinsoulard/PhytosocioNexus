@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Sesleria caerulea subsp. insularis (Sommier) Bég. & Vacc., 1929 (cd_nom 141052)
+- Sesleria caerulea var. corsica Hack., 1910 (cd_nom 151604)
+- Sesleria caerulea var. insularis (Sommier) Fiori, 1923 (cd_nom 151607)
+- Sesleria corsica (Hack.) Ujhelyi, 1938 (cd_nom 123073)

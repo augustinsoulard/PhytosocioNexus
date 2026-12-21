@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Bunium pyrenaeum Loisel., 1806 (cd_nom 87001)
+- Conopodium denudatum subsp. daucifolium Rouy & E.G.Camus, 1901 (cd_nom 133409)
+- Conopodium majus subsp. mutabile (Miégev.) P.Fourn., 1937 (cd_nom 133411)
+- Conopodium majus subsp. richteri (Rouy) P.Fourn., 1937 (cd_nom 133412)
+- Conopodium mutabile Miégev., 1874 (cd_nom 161801)
+- Conopodium paui (Pau & Merino ex Merino) Merino, 1905 (cd_nom 92244)
+- Conopodium richteri Rouy & E.G.Camus, 1901 (cd_nom 92246)

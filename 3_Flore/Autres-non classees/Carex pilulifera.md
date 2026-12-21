@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Carex bastardiana DC., 1815 (cd_nom 88376)
+- Carex decumbens Ehrh., 1791 (cd_nom 88461)
+- Trasus piluliferus (L.) Gray, 1821 (cd_nom 127109)

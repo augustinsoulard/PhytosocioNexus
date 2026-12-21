@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Euphorbia esula subsp. tristis sensu Rouy, 1910 (cd_nom 134375)
+- Euphorbia esula var. loreyi (Jord.) R.C.V.Douin, 1929 (cd_nom 146570)
+- Euphorbia esuloides Jord., 1855 (cd_nom 97510)
+- Euphorbia pinifolia auct. non Lam., 1788, sensu Lorey, 1831 (cd_nom 160073)
+- Euphorbia tristis auct. non Besser, 1811 (cd_nom 97691)

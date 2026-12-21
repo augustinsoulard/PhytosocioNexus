@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Dianthus nanteuilii Burnat, 1892 (cd_nom 94784)
+- Kohlrauschia nanteuilii (Burnat) P.W.Ball & Heywood, 1962 (cd_nom 104689)
+- Kohlrauschia prolifera subsp. nanteuilii (Burnat) Laínz (cd_nom 137045)
+- Petrorhagia prolifera subsp. nanteuilii (Burnat) O.Bolòs & Vigo, 1974 (cd_nom 138655)
+- Tunica nanteuilii (Burnat) Gürke, 1903 (cd_nom 127980)
+- Tunica prolifera proles nanteuilii (Burnat) Rouy & Foucaud, 1896 (cd_nom 154167)
+- Tunica prolifera subsp. nanteuilii (Burnat) Graebn., 1914 (cd_nom 142007)
+- Tunica prolifera var. nanteuilii (Burnat) P.Fourn., 1936 (cd_nom 152289)

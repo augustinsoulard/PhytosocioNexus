@@ -48,3 +48,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Spiraea bumalda Burv. (cd_nom 620857)
+- Spiraea callosa Lindl., 1851 (cd_nom 124624)
+- Spiraea callosa Thunb., 1784 (cd_nom 124625)
+- Spiraea fortunei Planch., 1853 (cd_nom 124639)
+- Spiraea japonica f. albiflora (Miq.) Geerinck, 2001 (cd_nom 620858)
+- Spiraea japonica f. bumalda (Burv.) Geerinck, 2001 (cd_nom 620859)
+- Spiraea japonica f. japonica L.f., 1782 (cd_nom 620860)
+- Spiraea japonica var. acuminata Franch., 1886 (cd_nom 152001)
+- Spiraea japonica var. fortunei (Planch.) Rehder, 1902 (cd_nom 152002)
+- Spiraea laxissima Koehne, 1893 (cd_nom 124652)
+- Spiraea pumila Zabel, 1893 (cd_nom 124664)

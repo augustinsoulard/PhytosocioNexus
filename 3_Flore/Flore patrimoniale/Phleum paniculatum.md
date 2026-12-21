@@ -39,3 +39,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Chilochloa annua (M.Bieb.) Roem. & Schult., 1817 (cd_nom 90871)
+- Phalaris aspera Retz., 1786 (cd_nom 112976)
+- Phalaris paniculata (Huds.) Salisb., 1796 (cd_nom 113015)
+- Phleum annuum M.Bieb., 1808 (cd_nom 113177)
+- Phleum asperum Jacq., 1786 (cd_nom 113180)
+- Phleum asperum subsp. annuum (M.Bieb.) K.Richt., 1890 (cd_nom 138712)
+- Phleum asperum var. annuum (M.Bieb.) Griseb., 1852 (cd_nom 149372)
+- Phleum asperum var. japonicum (Franch. & Sav.) Hack. ex Matsum., 1897 (cd_nom 149373)
+- Phleum japonicum Franch. & Sav., 1879 (cd_nom 113206)
+- Phleum paniculatum var. annuum (M.Bieb.) G.Westb., 1905 (cd_nom 149391)
+- Phleum paniculatum var. biebersteinii Grossh., 1925 (cd_nom 149392)
+- Phleum viride All., 1785 (cd_nom 113235)
+- Plantinia aspera (Vill.) Bubani, 1902 (cd_nom 114003)

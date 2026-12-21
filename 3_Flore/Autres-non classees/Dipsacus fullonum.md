@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Dipsacus fullonum subsp. sylvestris (Huds.) P.Fourn., 1939 (cd_nom 133916)
+- Dipsacus horridus Opiz, 1852 (cd_nom 95150)
+- Dipsacus microcephalus Martrin-Donos, 1864 (cd_nom 95152)
+- Dipsacus palustris Salisb., 1796 (cd_nom 95153)
+- Dipsacus sylvestris Mill., 1768 (cd_nom 95156)
+- Dipsacus sylvestris Huds., 1762 (cd_nom 619281)
+- Dipsacus vulgaris C.C.Gmel., 1805 (cd_nom 95157)

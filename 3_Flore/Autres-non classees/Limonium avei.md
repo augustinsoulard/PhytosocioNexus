@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium echioides subsp. exaristatum (Murb.) Maire, 1934 (cd_nom 137301)
+- Limonium exaristatum (Murb.) P.Fourn., 1937 (cd_nom 106071)
+- Limonium longespicatum Erben, 1978 (cd_nom 106085)
+- Statice avei De Not., 1846 (cd_nom 124859)
+- Statice echioides subsp. exaristata Murb., 1899 (cd_nom 152021)

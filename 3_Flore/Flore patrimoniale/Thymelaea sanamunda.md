@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chlamydanthus thymelaea (L..) C.A.Mey., 1843 (cd_nom 90897)
+- Daphne thymelaea L., 1753 (cd_nom 94452)
+- Passerina thymelaea (L.) DC., 1815 (cd_nom 112533)
+- Sanamunda myrsinites Fourr., 1869 (cd_nom 120733)
+- Thymelaea bauhinii Endl., 1848 (cd_nom 126460)
+- Thymelaea cneorum Rchb., 1849 (cd_nom 126463)

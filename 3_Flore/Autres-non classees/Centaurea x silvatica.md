@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Centaurea x scabiosoides H.Lév., 1915 (cd_nom 89814)
+- Centaurea x sordida E.G.Camus, 1888 (cd_nom 89820)
+- Colymbada x silvatica (Pourr.) Holub, 1973 (cd_nom 92212)

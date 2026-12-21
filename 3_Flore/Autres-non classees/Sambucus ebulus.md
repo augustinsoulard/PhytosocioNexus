@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ebulum humile Garcke, 1865 (cd_nom 95660)
+- Sambucus ebulus 'Laciniata' (cd_nom 153951)
+- Sambucus ebulus subsp. laciniata Arcang., 1882 (cd_nom 140537)
+- Sambucus ebulus var. laciniata DC., 1815 (cd_nom 162426)
+- Sambucus herbacea Gilib., 1782 (cd_nom 120713)
+- Sambucus herbacea Stokes, 1812 (cd_nom 120714)
+- Sambucus humilis Mill., 1768 (cd_nom 120715)
+- Sambucus paucijuga Steven, 1848 (cd_nom 120718)

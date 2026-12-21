@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Onosma helvetica auct. non (A.DC.) Boiss., 1849, sensu P.W.Ball, 1972 (cd_nom 110295)
+- Onosma taurica subsp. delphinensis Braun-Blanq., 1917 (cd_nom 154837)
+- Onosma taurica subsp. helvetica auct. non (A.DC.) Braun-Blanq., 1975, sensu Guin. & R.Vilm., 1975 (cd_nom 1025696)

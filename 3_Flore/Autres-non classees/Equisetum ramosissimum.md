@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Equisetum multiforme Vaucher, 1822 (cd_nom 96531)
+- Equisetum variegatum auct. non Schleich. ex F.Weber & D.Mohr, 1807 (cd_nom 162010)
+- Hippochaete ramosissima (Desf.) Börner, 1912 (cd_nom 102829)
+- Hippochaete ramosissima (Desf.) Milde ex Bruhin, 1868 (cd_nom 1045706)
+- Presla ramosissima (Desf.) Dulac, 1867 (cd_nom 115828)

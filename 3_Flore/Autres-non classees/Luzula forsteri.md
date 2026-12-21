@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Juncoides forsteri (Sm.) Kuntze, 1891 (cd_nom 104089)
+- Juncus forsteri Sm., 1804 (cd_nom 104193)
+- Juncus vernalis Brot., 1804 (cd_nom 104371)
+- Luciola forsteri (Sm.) Sm., 1824 (cd_nom 106736)
+- Luzula forsteri subsp. catalaunica P.Monts., 1963 (cd_nom 137495)
+- Luzula gesneri Bubani, 1902 (cd_nom 106829)
+- Luzula vernalis subsp. forsteri (Sm.) Bonnier & Layens, 1894 (cd_nom 137523)
+- Nemorinia forsteri (Sm.) Fourr., 1869 (cd_nom 109490)

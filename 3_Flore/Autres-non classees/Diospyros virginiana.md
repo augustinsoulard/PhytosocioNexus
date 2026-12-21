@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Diospyros calycina Audib. ex Spach, 1840 (cd_nom 1003297)
+- Diospyros caroliniana Muhl. ex Raf., 1817 (cd_nom 1003298)
+- Diospyros ciliata Raf., 1838 (cd_nom 1003299)
+- Diospyros concolor Moench, 1794 (cd_nom 1003300)
+- Diospyros digyna Loudon, 1842 (cd_nom 1003301)
+- Diospyros distyla K.Koch, 1873 (cd_nom 1003302)
+- Diospyros fertilis G.Lodd. ex Loudon, 1838 (cd_nom 1003304)
+- Diospyros guaiacana C.C.Robin, 1807 (cd_nom 1003305)
+- Diospyros intermedia Loudon, 1842 (cd_nom 1003303)
+- Diospyros persimon Wikstr., 1834 (cd_nom 1003306)
+- Diospyros pubescens Pursh, 1813 (cd_nom 1003308)

@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Alsinella ciliata (L.) Gray, 1821 (cd_nom 81806)
+- Arenaria ciliata subsp. bernensis Favarger, 1963 (cd_nom 131582)
+- Arenaria ciliata subsp. hybernica Ostenf. & O.C.Dahl (cd_nom 131585)
+- Arenaria ciliata var. longipes Rouy, 1896 (cd_nom 143759)
+- Arenaria ciliata var. tenella sensu P.Fourn., 1936 (cd_nom 143762)
+- Arenaria tenella auct. non Kit., 1814 (cd_nom 618801)

@@ -24,3 +24,7 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium beyeri Zahn, 1921 (cd_nom 101708)
+- Hieracium ucenicum subsp. bicknellianum (Belli & Arv.-Touv. ex Murr, Zahn & Poell) de Retz (cd_nom 136449)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Hieracium aurantiacum subsp. carpathicola Nägeli & Peter, 1885 (cd_nom 135406)
+- Hieracium brunneocroceum Pugsley, 1921 (cd_nom 101743)

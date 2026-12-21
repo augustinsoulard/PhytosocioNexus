@@ -38,3 +38,6 @@ Ecologie : Plante calcicole, xérophile, saxicline des pelouses steppiques ([[Fe
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Stipa ucranica Lam., 1791 (cd_nom 125196)

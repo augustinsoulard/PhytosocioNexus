@@ -19,3 +19,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Viola x multicaulis var. chatenieri Rouy & Foucaud, 1896 (cd_nom 152603)
+- Viola x multicaulis var. grandifolia Rouy & Foucaud, 1896 (cd_nom 152604)
+- Viola x pluricaulis Borbás, 1890 (cd_nom 129835)
+- Viola x pluricaulis Borbás, 1891 (cd_nom 129836)
+- Viola x variegata Vuk., 1878 (cd_nom 129867)

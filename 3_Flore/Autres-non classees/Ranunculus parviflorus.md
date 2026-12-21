@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Notophilus parviflorus (L.) Fourr., 1868 (cd_nom 109721)
+- Ranunculus apetalus Augier (cd_nom 161221)
+- Ranunculus muricatus Moench, 1794 (cd_nom 117130)
+- Ranunculus parviflorus var. apetalus (Augier) Bonnier (cd_nom 161220)
+- Ranunculus parviflorus var. subapetalus Gren., 1847 (cd_nom 150506)
+- Ranunculus subapetalus Duby, 1828 (cd_nom 117242)

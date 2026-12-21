@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cerinthe auriculata Ten., 1830 (cd_nom 90248)
+- Cerinthe glabra var. auriculata (Ten.) St.-Lag., 1889 (cd_nom 145441)
+- Cerinthe maculata L., 1753 (cd_nom 90257)
+- Cerinthe maculata subsp. auriculata (Ten.) Nyman, 1881 (cd_nom 133178)
+- Cerinthe minor proles auriculata (Ten.) Rouy, 1908 (cd_nom 152971)
+- Cerinthe minor subsp. auriculata (Ten.) Domac, 1972 (cd_nom 1025616)
+- Cerinthe minor var. auriculata (Ten.) P.Fourn., 1937 (cd_nom 145444)

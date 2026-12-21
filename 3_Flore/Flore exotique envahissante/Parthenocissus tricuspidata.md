@@ -50,3 +50,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Ampelopsis tricuspidata Siebold & Zucc., 1846 (cd_nom 82182)
+- Ampelopsis veitchii Hort, 1868 (cd_nom 161343)
+- Cissus thunbergii Siebold & Zucc., 1846 (cd_nom 91619)
+- Cissus tricuspidata Siebold & Zucc., 1846 (cd_nom 91620)
+- Cissus veitchii Carrière, 1877 (cd_nom 160180)
+- Parthenocissus veitchii (Carrière) Graebn., 1928 (cd_nom 112468)
+- Psedera tricuspidata (Siebold & Zucc.) Greene, 1906 (cd_nom 116191)
+- Quinaria veitchii (Carrière) Koehne, 1892 (cd_nom 160179)
+- Vitis inconstans Miq., 1863 (cd_nom 129949)
+- Vitis taquetii H.Lév., 1910 (cd_nom 129965)
+- Vitis veitchii (Carrière) hort. ex C.K.Schneid., 1909 (cd_nom 129966)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Medicago orbicularis subsp. castellana (Casellas) P.Monts., 1972 (cd_nom 137653)

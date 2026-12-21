@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Taraxacum hamatifrons Dahlst., 1926 (cd_nom 125621)

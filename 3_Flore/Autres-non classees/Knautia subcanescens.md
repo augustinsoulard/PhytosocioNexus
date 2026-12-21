@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Knautia subcanescens var. consolatii Briq. & Cavill., 1915 (cd_nom 147961)
+- Knautia subcanescens var. cravinae Briq. & Cavill., 1915 (cd_nom 147962)

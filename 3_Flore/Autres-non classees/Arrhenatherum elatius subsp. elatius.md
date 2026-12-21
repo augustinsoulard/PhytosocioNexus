@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Arrhenatherum elatius var. elatius (L.) P.Beauv. ex J.Presl & C.Presl (cd_nom 772864)
+- Arrhenatherum elatius var. subhirsutum (Asch.) Podp., 1926 (cd_nom 143842)
+- Avena elatior var. subhirsuta Asch., 1864 (cd_nom 144108)

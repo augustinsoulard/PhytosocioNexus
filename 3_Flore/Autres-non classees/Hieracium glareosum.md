@@ -19,3 +19,11 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
+
+## Synonymes
+- Hieracium bastrerianum Zahn, 1916 (cd_nom 101697)
+- Hieracium crocatum subsp. glareivagum Zahn (cd_nom 135577)
+- Hieracium rigidum subsp. glareosum (J.Serres) Nyman, 1879 (cd_nom 136329)
+- Hieracium sabaudiforme (Zahn) Prain, 1913 (cd_nom 788806)
+- Hieracium sabaudum subsp. sabaudiforme Zahn, 1901 (cd_nom 136355)
+- Hieracium tridentatum subsp. glareosum (J.Serres) Nyman, 1879 (cd_nom 136440)

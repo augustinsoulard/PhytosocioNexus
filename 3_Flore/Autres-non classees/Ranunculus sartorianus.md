@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Ranunculus villarsii subsp. sartorianus (Boiss. & Heldr.) Nyman, 1878 (cd_nom 139832)

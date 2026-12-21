@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Chamaedrys lucida (L.) Moench, 1794 (cd_nom 90428)

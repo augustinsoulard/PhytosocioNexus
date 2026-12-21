@@ -21,3 +21,8 @@ date_maj: "2026-11-26"
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
 * **Intérêt patrimonial PACA** : MODERE
+
+## Synonymes
+- Ophrys classica Devillers-Tersch. & Devillers, 2000 (cd_nom 621125)
+- Ophrys massiliensis Viglione & Véla, 1999 (cd_nom 110428)
+- Ophrys sphegodes subsp. massiliensis (Viglione & Véla) Kreutz, 2004 (cd_nom 621127)

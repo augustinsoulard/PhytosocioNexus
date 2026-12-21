@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Plantago capitata Ten., 1815 (cd_nom 113824)
+- Plantago lanceolata subsp. sphaerostachya ( Mert. & W.D.J.Koch) Hayek, 1912 (cd_nom 138894)
+- Plantago sphaerostachya Hegetschw., 1839 (cd_nom 113966)
+- Plantago sphaerostachya (Mert. & W.D.J.Koch) A.Kern., 1886 (cd_nom 113967)

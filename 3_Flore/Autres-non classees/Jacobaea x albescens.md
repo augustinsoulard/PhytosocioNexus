@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Senecio x albescens Burb. & Colgan, 1902 (cd_nom 122747)
+- Senecio x cinerarioides H.Lév., 1917 (cd_nom 122755)
+- Senecio x telonensis Albert, 1908 (cd_nom 122776)

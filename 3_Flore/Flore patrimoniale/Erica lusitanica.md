@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Erica arborea auct. non L., 1753, sensu Thore, 1803 (cd_nom 96660)
+- Erica arborea subsp. lusitanica (Rudolphi) Bonnier & Layens, 1894 (cd_nom 134192)
+- Erica codonodes Lindl., 1835 (cd_nom 96668)
+- Erica polytrichifolia Salisb., 1802 (cd_nom 96687)

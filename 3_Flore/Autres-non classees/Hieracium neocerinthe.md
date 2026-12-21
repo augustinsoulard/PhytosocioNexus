@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium alatum subsp. seguierianum (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135363)
+- Hieracium cordatum subsp. sennenianum (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135565)
+- Hieracium cordifolium subsp. neocerinthe (Fr.) Zahn, 1921 (cd_nom 135570)
+- Hieracium oleovirens Arv.-Touv. (cd_nom 611274)
+- Hieracium richerianum Arv.-Touv. & Gaut., 1901 (cd_nom 102465)
+- Hieracium seguierianum Arv.-Touv. & Gaut., 1904 (cd_nom 102522)
+- Hieracium sennenianum Arv.-Touv. & Gaut., 1904 (cd_nom 102528)
+- Hieracium sonchoides subsp. richerianum (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136398)

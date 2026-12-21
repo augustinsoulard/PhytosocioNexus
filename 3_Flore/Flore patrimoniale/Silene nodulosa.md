@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Silene nocturna var. pauciflora Rouy & Foucaud, 1896 (cd_nom 151813)
+- Silene pauciflora Salzm. ex Otth, 1824 (cd_nom 123586)

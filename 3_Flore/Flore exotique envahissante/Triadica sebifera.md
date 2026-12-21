@@ -31,17 +31,17 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'arbre à suif peut former des stations denses et entrer en compétition interspécifique avec la végétation indigène. Il peut accélérer la succession naturelle en transformant des milieux herbacés en milieux arborés. Ses feuilles qui tombent en automne participent à l'augmentation de la concentration en nutriments et en tanins du sol.
-**Impacts sanitaires** : **D'après la bibliographie : **Les feuilles et les fruits de l'arbre à suif sont toxiques pour l'homme. Sa sève peut être irritante pour la peau et servir de purgatif.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les feuilles et les fruits de l'arbre à suif sont toxiques pour le bétail. En effet, les feuilles contiennent entre autres de l'acide gallique, de l’astragaline, du kaempférol, de la quercétine (Jansen, 2020).
-**Aspects positifs** : **D'après la bibliographie : **La cire et l'huile des graines de l'arbre à suif sont utilisées pour la production de savon, cire de bougie, peinture, et dans l'industrie agro-alimentaire. Il est aussi utilisé comme arbre ornemental, en agroforesterie, pour son bois, comme teinture, engrais ou agrocarburant. De plus, il a des propriétés médicinales. Les graines de l'arbre à suif sont consommées par les oiseaux, et c'est une plante mellifère.
+**Impacts écologiques** : **D'après la bibliographie:** L'arbre à suif peut former des stations denses et entrer en compétition interspécifique avec la végétation indigène. Il peut accélérer la succession naturelle en transformant des milieux herbacés en milieux arborés. Ses feuilles qui tombent en automne participent à l'augmentation de la concentration en nutriments et en tanins du sol.
+**Impacts sanitaires** : **D'après la bibliographie:** Les feuilles et les fruits de l'arbre à suif sont toxiques pour l'homme. Sa sève peut être irritante pour la peau et servir de purgatif.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les feuilles et les fruits de l'arbre à suif sont toxiques pour le bétail. En effet, les feuilles contiennent entre autres de l'acide gallique, de l’astragaline, du kaempférol, de la quercétine (Jansen, 2020).
+**Aspects positifs** : **D'après la bibliographie:** La cire et l'huile des graines de l'arbre à suif sont utilisées pour la production de savon, cire de bougie, peinture, et dans l'industrie agro-alimentaire. Il est aussi utilisé comme arbre ornemental, en agroforesterie, pour son bois, comme teinture, engrais ou agrocarburant. De plus, il a des propriétés médicinales. Les graines de l'arbre à suif sont consommées par les oiseaux, et c'est une plante mellifère.
 
 **Gestion** :
 - **Prévention** : Éviter d'introduire cette espèce en milieux naturels et semi-naturels. L'arbre à suif est désormais inscrit sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêtés ministériels** du 14 février 2018 puis du 10 mars 2020 portant mise à jour de la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
 - **Méthodes de contrôle ou d’éradication manuelles** : L'**arrachage manuel** est possible pour gérer les populations d'arbre à suif au stade plantule, à condition d'enlever l'intégralité du système racinaire. Les tiges et les racines doivent être exportées hors du site car elles peuvent repartir. Le site envahi doit ensuite être surveillé pendant au moins 5 ans, et toute nouvelle plantule arrachée.
 - **Méthodes de contrôle ou d’éradication mécaniques** : L'**arrachage mécanique** est une technique de gestion envisageable sur les populations d'arbre à suif dans les petites zones envahies, à condition d'enlever l'intégralité du système racinaire. Les tiges et les racines doivent être exportées hors du site envahi car elles peuvent repartir. L'arrachage ne doit pas être réalisé avant la production des fruits pour éviter de disperser les graines. Le site envahi doit ensuite être surveillé pendant au moins 5 ans, et toute nouvelle plantule arrachée. Cette méthode peut être perturbatrice des sols et du milieu (dans le cas de milieux fragiles envahis).
 - **Méthodes de contrôle ou d’éradication chimiques** : Des herbicides (ex. aminocyclopyrachlor, aminopyralid, fluroxypyr, glyphosate, hexazinone, imazamox, imazapyr, metsulfuron-méthyl, picloram, triclopyr, etc.) sont parfois utilisés pour gérer les populations d'arbre à suif, avec des résultats variables. Ils peuvent être appliqués sur les souches après coupe des troncs, sur les troncs en enlevant un peu d'écorce, ou sur les feuilles. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
-- **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Le **coléopt****ère *Bikasha collaris***  et le **papillon de nuit *Gadirtha fusca*** sont actuellement étudiés comme agents de lutte biologique potentiels contre l'arbre à suif.
+- **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Le **coléoptère *Bikasha collaris***  et le **papillon de nuit *Gadirtha fusca*** sont actuellement étudiés comme agents de lutte biologique potentiels contre l'arbre à suif.
 - **Méthodes inefficaces ou inappropriées** : La **coupe** simple (sans dessouchage) n'est pas efficace pour gérer durablement les populations d'arbre à suif, car celui-ci rejette de souche.
 
 Le **feu** n'est pas efficace : celui-ci peut rapidement repartir.
@@ -80,8 +80,14 @@ Une fois installé, l'arbre à suif est très difficile à éliminer (parfois c'
 - **Wheeler G.S., Duncan J.G., Wright S., 2017**. Predicting spillover risk to non-target plants pre-release: *Bikasha collaris* a potential biological control agent of Chinese tallowtree (*Triadica sebifera*). *Biological control*, 108: 16-21. **Wheeler G.S., Jones E., Dyer K., Silverson N., Wright S.A., 2018**. Quarantine host range and natural history of *Gadirtha fusca*, a potential biological control agent of Chinese tallowtree (*Triadica sebifera*) in North America. *Entomologia Experimentalis et Applicata*, 166: 894-906.
 - **Zheng H., Wu Y., Ding J., Binion D., Fu W., Reardon R., 2005**. *Sapium sebiferum Triadica sebifera* Chinese tallow tree. Invasive plants established in the United States that are found in Asia and their associated natural enemies - Volume 2. USDA, Forest Service, Chinese Academy of Agricultural Sciences, 175 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Triadica sebifera [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Triadica sebifera* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=637107)
+
+## Synonymes
+- Croton sebifer L., 1753 (cd_nom 455210)
+- Sapium sebiferum (L.) Roxb., 1814 (cd_nom 448250)
+- Sapium sebiferum (L.) Dum.Cours., 1802 (cd_nom 448545)
+- Stillingia sebifera (L.) Baill. (cd_nom 637904)

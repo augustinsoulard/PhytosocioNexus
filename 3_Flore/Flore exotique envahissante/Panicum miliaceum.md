@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : plante annuelle dressée, caractéristique par son inflorescence penchée.
+- **Port** : plante annuelle dressée, caractéristique par son inflorescence penchée.
 - **Confusions possibles** : avec les autres panics (7 espèces en France méditerranéenne continentale, tous exotiques sauf *Panicum repens*) dont la détermination est délicate. *P. miliaceum* se distingue par son inflorescence penchée et à gros épillets.
 
 **Milieux** : **Milieux agricoles ; Milieux anthropiques**
@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Aucun impact écologique n'est connu actuellement au sein des milieux naturels.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le panic faux-millet est une adventice des cultures de maïs aux États-Unis et en France.
-**Aspects positifs** : **D'après la bibliographie : **Le panic faux-millet est cultivé de manière sporadique en France. Ses graines sont destinées à la nourriture des oiseaux (élevage, basse-cours et gibier).
+**Impacts écologiques** : **D'après la bibliographie:** Aucun impact écologique n'est connu actuellement au sein des milieux naturels.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le panic faux-millet est une adventice des cultures de maïs aux États-Unis et en France.
+**Aspects positifs** : **D'après la bibliographie:** Le panic faux-millet est cultivé de manière sporadique en France. Ses graines sont destinées à la nourriture des oiseaux (élevage, basse-cours et gibier).
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion du panic faux-millet** : ne pas accepter de recevoir de la terre dont on ignore la provenance.
@@ -63,7 +63,8 @@ sources:
 - **GT IBMA, 2016**. *Panicum miliaceum *[en ligne]. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France et Onema. Disponible sur : http://especes-exotiques-envahissantes.fr/espece/panicum-miliaceum/
 - **So Y.F., Williams M.M., Pataky J.K., Davis A.S., 2009**. Principal canopy factors of sweet corn and relationships to competitive ability with wild-proso millet (*Panicum miliaceum*). *Weed Science* 57: 296-303. **Verloove F., 2001**. A revision of the genus *Panicum* (Poaceae, Paniceae) in Belgium. *Systematics and Geography of Plants* 53-72.
 - **Williams M.M., Boydston R.A., Davis A.S., 2007**. Wild proso millet (*Panicum miliaceum*) suppressive ability among three sweet corn hybrids. *Weed science* 55: 245-251.
-- *Auteurs CBNMed : MLB, KD, MH, CC, CS Révision : 2021 *
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=112195)
 
@@ -86,3 +87,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Milium esculentum Moench, 1794 (cd_nom 108538)
+- Milium panicum Mill., 1768 (cd_nom 108546)
+- Panicum asperrimum Fisch. ex J.Jacq., 1820 (cd_nom 112096)
+- Panicum callosum Hochst. ex A.Rich., 1851 (cd_nom 112110)
+- Panicum densepilosum Steud., 1854 (cd_nom 112129)
+- Panicum milium Pers., 1805 (cd_nom 112197)
+- Panicum provinciale É. Huet & Chamb., 1891 (cd_nom 994507)

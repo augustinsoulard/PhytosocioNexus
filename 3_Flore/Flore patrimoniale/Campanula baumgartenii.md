@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Campanula hirta auct. non F.W.Schultz, 1864 (cd_nom 87658)
+- Campanula rotundifolia subsp. baumgartenii (Becker) Rouy, 1908 (cd_nom 132503)
+- Campanula rotundifolia var. lancifolia auct. non Mert. & W.D.J. Koch, 1826 (cd_nom 997223)

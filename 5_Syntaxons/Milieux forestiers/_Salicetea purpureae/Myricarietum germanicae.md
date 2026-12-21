@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Myricarietum germanicae Beger 1922 ; Salici elaeagni - Myricarietum germanicae Moor 1958.
 
 
 **Description :** Végétation arbustive basse dominée par Myricaria germanica accompagnée de quelques Salix en pieds isolés.
@@ -26,3 +25,7 @@ Précision dynamique : Végétation pionnière succédant aux communautés du Ch
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Myricarietum%20germanicae.png)
+
+## Synonymes
+- Myricarietum germanicae Beger 1922
+- Salici elaeagni - Myricarietum germanicae Moor 1958

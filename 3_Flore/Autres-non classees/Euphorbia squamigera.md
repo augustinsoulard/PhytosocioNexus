@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Euphorbia carthaginensis Porta & Rigo ex Willk., 1892 (cd_nom 97474)
+- Euphorbia diffusa Dufour, 1860 (cd_nom 97498)
+- Euphorbia rupicola Boiss., 1838 (cd_nom 97652)

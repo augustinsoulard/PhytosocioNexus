@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Argyrolobium argenteum (L.) Willk., 1877 (cd_nom 83720)
+- Argyrolobium linnaeanum Walp., 1839 (cd_nom 83721)
+- Argyrolobium zanonii subsp. zanonii (Turra) P.W.Ball, 1968 (cd_nom 131618)
+- Cajanus argenteus (L.) Spreng., 1826 (cd_nom 87187)
+- Chamaecytisus dalmaticus Vis., 1852 (cd_nom 90414)
+- Chasmone argentea (L.) E.Mey., 1835 (cd_nom 90572)
+- Chasmone gesneri Bubani, 1899 (cd_nom 90573)
+- Cytisus argenteus L., 1753 (cd_nom 94100)
+- Cytisus zanonii Turra, 1780 (cd_nom 94187)
+- Diaxulon argenteum (L.) Raf., 1838 (cd_nom 94903)
+- Genista argentea (L.) Noulet, 1837 (cd_nom 99725)
+- Lotophyllus argenteus (L.) Link, 1831 (cd_nom 106628)
+- Lotophyllus argenteus subsp. linnaeanus (Walp.) Maire (cd_nom 137434)
+- Lotus argenteus (L.) Brot., 1804 (cd_nom 106636)

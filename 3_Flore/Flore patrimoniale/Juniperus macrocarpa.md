@@ -34,3 +34,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Juniperus lobelii Guss., 1844 (cd_nom 104404)
+- Juniperus oxycedrus subsp. macrocarpa (Sm.) Ball, 1877 (cd_nom 136978)

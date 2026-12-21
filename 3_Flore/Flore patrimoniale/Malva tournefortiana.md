@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bismalva tournefortiana (L.) Fourr., 1868 (cd_nom 86078)
+- Malva aegyptia subsp. stipulacea (Cav.) O.Bolòs & Vigo, 1974 (cd_nom 154939)
+- Malva alcea subsp. tournefortiana (L.) Bonnier & Layens, 1894 (cd_nom 137568)
+- Malva colmeiroi Willk., 1859 (cd_nom 107241)
+- Malva cuneata Merino, 1895 (cd_nom 107245)
+- Malva hornemannii Bubani, 1901 (cd_nom 107262)
+- Malva maritima Lam., 1779 (cd_nom 107271)
+- Malva moschata subsp. tournefortiana (L.) Rouy, 1897 (cd_nom 137573)
+- Malva stipulacea Cav., 1786 (cd_nom 107317)
+- Malva tenuifolia Desr., 1792 (cd_nom 107319)
+- Malva tournefortiana var. colmeiroi (Willk.) Samp., 1911 (cd_nom 148503)

@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 3
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Agathryon subulatum (Forssk.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052392)
+- Juncus multiflorus Desf., 1798 (cd_nom 104262)
+- Juncus multiflorus var. siculus (Tineo) Nyman, 1882 (cd_nom 1052391)
+- Juncus siculus Tineo, 1844 (cd_nom 104321)
+- Juncus subulatus subsp. siculus (Tineo) K.Richt., 1890 (cd_nom 136953)
+- Tenageia multiflora Fourr., 1869 (cd_nom 125872)

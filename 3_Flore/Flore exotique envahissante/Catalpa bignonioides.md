@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 3
+
+## Synonymes
+- Bignonia catalpa L., 1753 (cd_nom 971194)
+- Catalpa cordifolia Moench, 1794 (cd_nom 1025402)
+- Catalpa syringifolia Sims, 1808 (cd_nom 89327)

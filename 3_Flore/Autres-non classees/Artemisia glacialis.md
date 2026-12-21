@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Absinthium congestum Lam., 1779 (cd_nom 79666)
+- Absinthium glaciale (L.) Gaertn., 1791 (cd_nom 79667)
+- Absinthium glaciale Poir., 1823 (cd_nom 79668)

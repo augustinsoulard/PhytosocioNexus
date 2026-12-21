@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Gymnadenia x chodatii Lendn. ex Beauverd, 1903 (cd_nom 100623)
+- x Gymnoplatanthera chodatii (Lendn. ex Beauverd) P.Fourn., 1928 (cd_nom 130308)

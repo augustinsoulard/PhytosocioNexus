@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Atriplex acuminata Waldst. & Kit., 1805 (cd_nom 85035)
+- Atriplex hermannii Willemet, 1808 (cd_nom 85071)
+- Atriplex hortensis subsp. nitens (Schkuhr) E.Pons, 1902 (cd_nom 131947)
+- Atriplex nitens Schkuhr, 1803 (cd_nom 85096)

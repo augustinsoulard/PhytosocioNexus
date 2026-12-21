@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Stellaria reichenbachii Wierzb. ex Rchb., 1842 (cd_nom 125034)

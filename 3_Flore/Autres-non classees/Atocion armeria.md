@@ -38,3 +38,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Atocion armeria var. lituanicum (Zapał.) Niketić & Stevan., 2007 (cd_nom 1002935)
+- Atocion armeroides Raf., 1840 (cd_nom 1002929)
+- Atocion lituanicum (Zapał.) Tzvelev, 2001 (cd_nom 1002937)
+- Cucubalus fasciculatus Lam., 1779 (cd_nom 93497)
+- Lychnis armoracia Scop., 1771 (cd_nom 106896)
+- Silene armeria L., 1753 (cd_nom 123396)
+- Silene armeria var. angustifolia Rchb. ex Zapał., 1911 (cd_nom 1002932)
+- Silene armeria var. berdaui (Zapał.) Kulcz., 1921 (cd_nom 1002933)
+- Silene armeria var. serpentini Beck., 1907 (cd_nom 1002927)
+- Silene armeria var. sparsiflora Schur, 1866 (cd_nom 151769)
+- Silene berdaui Zapał., 1911 (cd_nom 123409)
+- Silene glauca Salisb., 1796 (cd_nom 123492)
+- Silene latifolia Gray, 1821 (cd_nom 123521)
+- Silene lituanica Zapał., 1911 (cd_nom 123529)
+- Silene umbellata Gilib., 1782 (cd_nom 161649)
+- Silene variegata H. Leod. ex Fenzl, 1851 (cd_nom 1002926)

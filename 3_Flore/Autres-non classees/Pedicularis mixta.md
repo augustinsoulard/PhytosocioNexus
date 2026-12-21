@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Pedicularis mixta Gren. ex Godr. & Gren., 1853 (cd_nom 614196)
+- Pedicularis pyrenaica subsp. lasiocalyx (Gren. & Godr.) O.Bolòs & Vigo, 1983 (cd_nom 984313)
+- Pedicularis pyrenaica subsp. mixta (Gren.) R.C.V.Douin, 1926 (cd_nom 138635)
+- Pedicularis pyrenaica var. lasiocalyx Gren. & Godr., 1850 (cd_nom 620110)

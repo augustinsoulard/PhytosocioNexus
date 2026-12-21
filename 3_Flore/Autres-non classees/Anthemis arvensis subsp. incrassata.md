@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Anthemis arvensis subsp. acrochordona Briq. & Cavill., 1916 (cd_nom 131418)
+- Anthemis arvensis subsp. nicaeensis (Willd.) Albert & Jahand., 1908 (cd_nom 131422)
+- Anthemis arvensis subsp. nicaeensis (Willd.) Rouy, 1903 (cd_nom 131423)
+- Anthemis arvensis var. incrassata (Loisel.) Boiss., 1840 (cd_nom 143561)
+- Anthemis arvensis var. littoralis De Not., 1848 (cd_nom 143562)
+- Anthemis australis Willd., 1803 (cd_nom 82820)
+- Anthemis clavata Guss., 1845 (cd_nom 160990)
+- Anthemis diffusa Salzm. ex DC., 1838 (cd_nom 82838)
+- Anthemis gemmelarii Tineo, 1817 (cd_nom 82845)
+- Anthemis incrassata Loisel., 1810 (cd_nom 82853)
+- Anthemis nicaeensis Willd., 1803 (cd_nom 82862)

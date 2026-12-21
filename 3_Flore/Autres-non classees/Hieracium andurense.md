@@ -27,3 +27,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium phlomoides subsp. andurense (Arv.-Touv.) Zahn, 1921 (cd_nom 136104)

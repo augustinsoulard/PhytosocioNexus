@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Tetragonolobus maritimus subsp. siliquosus (L.) Murb., 1891 (cd_nom 141552)
+- Tetragonolobus maritimus var. hirsutus (Willk.) Muñoz Garm. & Pedrol, 1987 (cd_nom 152083)
+- Tetragonolobus maritimus var. siliquosus (L.) O.Bolòs & Vigo, 1974 (cd_nom 152084)
+- Tetragonolobus siliquosus var. hirsutus Willk., 1847 (cd_nom 152085)
+- Tetragonolobus siliquosus var. maritimus sensu P.Fourn., 1936 (cd_nom 152086)

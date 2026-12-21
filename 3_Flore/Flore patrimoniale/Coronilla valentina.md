@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla orbiculata Moench, 1802 (cd_nom 92529)
+- Coronilla stipularis Lam., 1786 (cd_nom 92540)
+- Coronilla suaveolens Salisb., 1796 (cd_nom 92541)
+- Coronilla valentina subsp. valentina L., 1753 (cd_nom 133440)
+- Ornithopus valentinus (L.) Hornem., 1815 (cd_nom 111427)

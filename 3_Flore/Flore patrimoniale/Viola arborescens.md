@@ -39,3 +39,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 9
 * **Matière organique** : 2
+
+## Synonymes
+- Viola arborescens var. integrifolia Ging., 1824 (cd_nom 152499)
+- Viola arborescens var. intermedia Rouy & Foucaud, 1896 (cd_nom 152500)
+- Viola arborescens var. serratifolia Ging., 1824 (cd_nom 152501)
+- Viola frutescens Dum.Cours., 1811 (cd_nom 129572)
+- Viola fruticans Bubani, 1901 (cd_nom 129573)
+- Viola saxicola Schult., 1819 (cd_nom 129682)
+- Viola suberosa Desf., 1799 (cd_nom 129705)

@@ -37,3 +37,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Fritillaria meleagris subsp. meleagris L., 1753 (cd_nom 134732)
+- Fritillaria tessellata Salisb., 1796 (cd_nom 98987)

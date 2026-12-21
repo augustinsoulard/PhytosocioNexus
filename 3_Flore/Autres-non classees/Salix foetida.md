@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Salix appropinquata Gand., 1881 (cd_nom 119934)
+- Salix arbuscula auct. non L., 1753 (cd_nom 119937)
+- Salix arbuscula subsp. foetida (Schleich. ex DC.) Braun-Blanq. (cd_nom 155059)
+- Salix michellifolia Gand., 1880 (cd_nom 120123)
+- Salix nubicola Gand., 1881 (cd_nom 120141)
+- Salix obtusiuscula Gand., 1881 (cd_nom 120147)
+- Salix venulosa auct. non Sm., 1804, sensu Rouy, 1910 (cd_nom 154650)

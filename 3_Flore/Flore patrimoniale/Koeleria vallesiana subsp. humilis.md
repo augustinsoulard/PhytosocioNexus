@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Koeleria andreanszkyi Ujhelyi, 1964 (cd_nom 104601)
+- Koeleria gandreanszkyi Kerguélen, 1975 (cd_nom 104626)
+- Koeleria setacea var. intermedia Timb.-Lagr., 1864 (cd_nom 148004)
+- Koeleria vallesiana var. intermedia (Timb.-Lagr.) P.Küpfer, 1974 (cd_nom 161956)

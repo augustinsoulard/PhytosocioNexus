@@ -50,3 +50,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Clinopodium hortense (L.) Kuntze, 1891 (cd_nom 91905)
+- Satureja densiflora Zein., 1969 (cd_nom 120894)
+- Satureja litwinowii Schmalh. ex Lipsky, 1899 (cd_nom 120905)
+- Satureja officinarum Crantz, 1766 (cd_nom 120910)
+- Satureja pachyphylla K.Koch, 1844 (cd_nom 120912)
+- Satureja viminea Burm.f., 1768 (cd_nom 120921)
+- Satureja zuvandica D.A.Kapan., 1985 (cd_nom 120925)
+- Thymus cunila E.H.L. Krause, 1903 (cd_nom 126513)

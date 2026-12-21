@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Glaucoides maritima (L.) Lunell, 1916 (cd_nom 100301)
+- Glaucoides maritima var. obtusifolia (Fernald) Lunell, 1917 (cd_nom 773381)
+- Glaux maritima L., 1753 (cd_nom 100303)
+- Glaux maritima subsp. obtusifolia (Fernald) B.Boivin, 1956 (cd_nom 773617)
+- Glaux maritima var. angustifolia B.Boivin, 1956 (cd_nom 773379)
+- Glaux maritima var. macrophylla B.Boivin, 1956 (cd_nom 773380)
+- Glaux maritima var. obtusifolia Fernald, 1902 (cd_nom 772818)
+- Vroedea maritima (L.) Bubani, 1897 (cd_nom 129977)

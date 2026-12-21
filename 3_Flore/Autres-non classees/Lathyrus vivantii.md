@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lathyrus tournefortii sensu Kerguélen, 1987 (cd_nom 105286)

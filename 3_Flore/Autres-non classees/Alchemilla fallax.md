@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla fissa var. fallax (Buser) O.Bolòs & Vigo (cd_nom 618694)
+- Alchemilla glaberrima var. fallax P.Fourn., 1937 (cd_nom 143167)
+- Alchemilla glaberrima var. fallax (Buser) Schinz & R.Keller, 1900 (cd_nom 143168)

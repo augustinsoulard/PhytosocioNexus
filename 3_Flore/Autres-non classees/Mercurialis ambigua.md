@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Mercurialis annua subsp. ambigua (L.f.) Arcang., 1882 (cd_nom 137796)
+- Mercurialis annua var. ambigua (L.f.) Duby, 1828 (cd_nom 148700)
+- Mercurialis annua var. ambigua (L.f.) Mérat, 1812 (cd_nom 1009731)
+- Mercurialis annua var. monoica Moris, 1859 (cd_nom 148702)
+- Mercurialis monoica (Moris) B.M.Durand & R.Durand, 1993 (cd_nom 108359)
+- Mercurialis pinnatifida Sennen, 1909 (cd_nom 108362)

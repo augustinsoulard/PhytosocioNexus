@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Physalis somnifera L., 1753 (cd_nom 709499)
+- Physalis somnifera var. communis Nees, 1831 (cd_nom 1078037)
+- Physalis tomentosa Thunb., 1794 (cd_nom 710386)
+- Withania somnifera var. communis (Nees) Dunal, 1852 (cd_nom 1078036)

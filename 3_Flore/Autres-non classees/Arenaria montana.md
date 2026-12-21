@@ -35,3 +35,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Willwebera montana (L.) Á.Löve & D.Löve, 1974 (cd_nom 130113)

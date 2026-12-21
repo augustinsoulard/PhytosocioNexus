@@ -27,3 +27,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Solanum reflexum auct. non Schrank, 1822 (cd_nom 1078063)

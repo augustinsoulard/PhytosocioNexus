@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Medica pourretii Bubani, 1899 (cd_nom 107549)
+- Medicago pourretii Noulet, 1837 (cd_nom 107691)
+- Trigonella hybrida Pourr., 1788 (cd_nom 127564)

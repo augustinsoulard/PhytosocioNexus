@@ -22,3 +22,12 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Callitropsis nootkatensis (D. Don) Florin, 1944 (cd_nom 1030431)
+- Chamaecyparis nootkatensis (D.Don) Spach, 1841 (cd_nom 90412)
+- Cupressus nootkatensis Lamb., 1824 (cd_nom 93586)
+- Cupressus nootkatensis D.Don, 1824 (cd_nom 614156)
+- Thujopsis borealis hort. ex Carrière, 1855 (cd_nom 126453)
+- Thujopsis cupressoides Carrière, 1865 (cd_nom 126454)
+- Xanthocyparis nootkatensis (D.Don) Farjon & D.K.Harder, 2002 (cd_nom 719209)

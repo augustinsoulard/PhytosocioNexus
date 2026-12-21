@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pedicularis jurana Steininger, 1891 (cd_nom 112583)

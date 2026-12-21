@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Plantago capitata Sternb., 1826 (cd_nom 113823)
+- Plantago gerardi Pourr., 1788 (cd_nom 113862)
+- Plantago lubennensis Formánek, 1900 (cd_nom 113897)
+- Plantago raddiana Schult. & Schult.f., 1827 (cd_nom 113943)
+- Plantago rubens Host, 1827 (cd_nom 113948)
+- Plantago sericea Waldst. & Kit., 1805 (cd_nom 113960)
+- Plantago victorialis Poir., 1804 (cd_nom 113990)

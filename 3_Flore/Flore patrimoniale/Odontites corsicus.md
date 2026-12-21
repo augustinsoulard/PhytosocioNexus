@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Euphrasia corsica Loisel., 1807 (cd_nom 97745)
+- Odontites albidulus Mabille, 1869 (cd_nom 109823)

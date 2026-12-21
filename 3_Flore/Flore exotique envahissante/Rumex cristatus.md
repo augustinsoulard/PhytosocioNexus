@@ -51,3 +51,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Rumex cristatus subsp. cristatus DC., 1813 (cd_nom 140365)
+- Rumex graecus Boiss. & Heldr., 1859 (cd_nom 119499)
+- Rumex patientia subsp. graecus (Boiss. & Heldr.) Holmboe, 1914 (cd_nom 140379)
+- Rumex undulatus Desf., 1819 (cd_nom 119603)

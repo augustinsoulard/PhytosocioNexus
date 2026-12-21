@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Juncus glabratus Hoppe ex Rostk., 1801 (cd_nom 789089)

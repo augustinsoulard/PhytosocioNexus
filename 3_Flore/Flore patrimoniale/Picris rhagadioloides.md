@@ -41,3 +41,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Choeroseris rhagadioloides Link, 1829 (cd_nom 90938)
+- Hieracium ciliatum Willd., 1803 (cd_nom 101821)
+- Medicusia aspera Moench, 1794 (cd_nom 107769)
+- Picris altissima Delile, 1813 (cd_nom 113461)
+- Picris aspera Poir., 1817 (cd_nom 113463)
+- Picris integrifolia Desf., 1804 (cd_nom 113480)
+- Picris laxa DC., 1838 (cd_nom 113481)
+- Picris rhagadioloides F.W.Schmidt (cd_nom 113488)
+- Picris rhagadioloides (L.) Pers., 1807 (cd_nom 113489)
+- Picris rigida Spreng., 1826 (cd_nom 113490)
+- Picris sprengeria auct. non (L.) Poir., 1804, sensu Bonnier & Layens, 1894 (cd_nom 113495)
+- Picris sprengeriana auct. non (L.) Chaix ex Lapeyr., 1813 (cd_nom 113496)

@@ -36,3 +36,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Atossa sepium (L.) Alef., 1861 (cd_nom 85018)
+- Faba sepium (L.) Bernh., 1800 (cd_nom 97919)
+- Vicia anomala Boenn., 1824 (cd_nom 129111)
+- Vicia oxyphylla Schur, 1866 (cd_nom 129264)
+- Vicia rotundifolia Gilib., 1782 (cd_nom 129296)
+- Vicia separia Dulac, 1867 (cd_nom 129304)
+- Vicia sepium subsp. montana (W.D.J.Koch) Hämet-Ahti (cd_nom 621026)
+- Vicia sepium var. maritimum Liger (cd_nom 621025)
+- Vicia sepium var. microphylla Schur, 1866 (cd_nom 152473)
+- Vicia sepium var. montana W.D.J.Koch, 1844 (cd_nom 152474)
+- Vicia sepium var. parvifolia Carion, 1865 (cd_nom 152475)
+- Vicia sepium var. sepium L., 1753 (cd_nom 621024)
+- Vicia sordida Salisb., 1796 (cd_nom 129310)
+- Vicia subrotunda Schur, 1866 (cd_nom 129317)
+- Vicioides sepium (L.) Moench, 1794 (cd_nom 129355)
+- Wiggersia sepium (L.) G.Gaertn., B.Mey. & Scherb., 1801 (cd_nom 130095)

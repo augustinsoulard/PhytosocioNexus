@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Salicornia fruticosa var. deflexa Rouy, 1910 (cd_nom 151058)
+- Sarcocornia fruticosa var. deflexa (Rouy) Lahondère & Gamisans, 1988 (cd_nom 151191)

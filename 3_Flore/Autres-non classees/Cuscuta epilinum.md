@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cuscuta densiflora Soy.-Will., 1822 (cd_nom 93618)
+- Epilinella cuscutoides Pfeiff., 1845 (cd_nom 96120)

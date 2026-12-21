@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Paeonia monticola Jord., 1903 (cd_nom 160559)
+- Paeonia rosea Host, 1831 (cd_nom 112048)
+- Paeonia villarsii Jord., 1903 (cd_nom 112051)

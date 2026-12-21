@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Aphyllanthes caerulea St.-Lag., 1889 (cd_nom 83168)
+- Aphyllanthes cantabrica Bubani, 1902 (cd_nom 83169)
+- Aphyllanthes juncea Salisb., 1807 (cd_nom 83170)
+- Aphyllanthes monspeliensium Vill., 1787 (cd_nom 83172)

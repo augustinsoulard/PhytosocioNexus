@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Santolina tuberculosa Lam., 1779 (cd_nom 120805)
+- Santolina variifolia Salisb., 1796 (cd_nom 120806)

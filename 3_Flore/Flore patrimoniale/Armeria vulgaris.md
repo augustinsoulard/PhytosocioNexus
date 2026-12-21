@@ -36,3 +36,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Armeria elongata (Hoffm.) W.D.J.Koch, 1823 (cd_nom 83816)
+- Armeria elongata (Hoffm.) Mert. & W.D.J. Koch, 1826 (cd_nom 83817)
+- Armeria maritima subsp. elongata (Hoffm.) Bonnier, 1927 (cd_nom 131658)
+- Armeria maritima subsp. hornburgensis (A.Schulz) Rothm., 1963 (cd_nom 131660)
+- Armeria maritima subsp. serpentini (Gauckler) Rothm., 1963 (cd_nom 131670)
+- Armeria maritima var. elongata (Hoffm.) Crép. (cd_nom 618812)
+- Armeria maritima var. serpentini Gauckler (cd_nom 618811)
+- Armeria vulgaris subsp. elongata (Hoffm.) Domin, 1935 (cd_nom 131685)
+- Armeria vulgaris var. elongata (Hoffm.) Crép. (cd_nom 161584)
+- Statice armeria subsp. elongata (Hoffm.) P.Fourn., 1937 (cd_nom 141420)
+- Statice armeria var. elongata (Hoffm.) DC., 1805 (cd_nom 152016)
+- Statice elongata Hoffm. ex W.D.J.Koch, 1837 (cd_nom 124888)
+- Statice elongata Hoffm., 1800 (cd_nom 926513)

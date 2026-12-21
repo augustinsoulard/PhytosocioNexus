@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Aizopsis hybrida (L.) Grulich, 1984 (cd_nom 80959)
+- Anacampseros hybrida (L.) Haw., 1812 (cd_nom 82240)
+- Sedum hybridum L., 1753 (cd_nom 122186)
+- Sedum sibiricum E.H.L.Krause, 1902 (cd_nom 122258)

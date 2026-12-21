@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Achyrophorus maculatus (L.) Scop., 1772 (cd_nom 79983)
+- Hypochaeris carpatica Pax, 1895 (cd_nom 103359)
+- Hypochaeris uniflora Hoffm., 1795 (cd_nom 103382)
+- Porcellites maculata (L.) Cass., 1826 (cd_nom 115184)
+- Trommsdorffia maculata (L.) Bernh., 1800 (cd_nom 127882)

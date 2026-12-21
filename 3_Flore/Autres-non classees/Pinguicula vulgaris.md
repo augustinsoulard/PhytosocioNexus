@@ -39,3 +39,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Pinguicula arctica Eastw., 1902 (cd_nom 113611)
+- Pinguicula bicolor Woł., 1887 (cd_nom 113613)
+- Pinguicula borealis Salisb., 1796 (cd_nom 113614)
+- Pinguicula gesneri Bubani, 1897 (cd_nom 113619)
+- Pinguicula gypsophila Wallr., 1841 (cd_nom 1002829)
+- Pinguicula norica Beck, 1912 (cd_nom 113629)
+- Pinguicula vulgaris f. bicolor (Nordst. ex Fr.) Neuman, 1901 (cd_nom 789039)
+- Pinguicula vulgaris subsp. bicolor (Wol.) A.Löve & D.Löve, 1961 (cd_nom 789300)
+- Pinguicula vulgaris var. alpestris P.A.Genty, 1890 (cd_nom 620159)
+- Pinguicula vulgaris var. bicolor Nordst. ex Fr., 1864 (cd_nom 789384)
+- Pinguicula vulgaris var. bicolor Nordst. ex A. Blytt, 1874 (cd_nom 789385)
+- Pinguicula vulgaris var. bicolor Nordst. ex Hartm., 1870 (cd_nom 789386)
+- Pinguicula vulgaris var. macrantha Lamotte, 1881 (cd_nom 620158)

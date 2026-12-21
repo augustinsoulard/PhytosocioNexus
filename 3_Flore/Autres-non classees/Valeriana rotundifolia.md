@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Valeriana montana var. rotundifolia (Vill.) Mutel, 1835 (cd_nom 152335)
+- Valeriana rotundifolia var. rotundifolia Vill., 1787 (cd_nom 152341)

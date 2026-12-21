@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Sarazina gibbosa Raf., 1840 (cd_nom 120835)
+- Sarazina grandiflora Raf., 1840 (cd_nom 120836)
+- Sarracenia heterophylla Eaton, 1824 (cd_nom 120874)

@@ -34,3 +34,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Cenchrus villosus (R.Br. ex Fresen.) Kuntze, 1898 (cd_nom 89501)
+- Pennisetum longistylum hort., 1863 (cd_nom 112658)
+- Pennisetum villosum R.Br. ex Fresen., 1837 (cd_nom 112667)

@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : A
+
+## Synonymes
+- Origanum x applii (Domin) Boros, 1938 (cd_nom 111292)
+- x Origanomajorana applii Domin, 1935 (cd_nom 111257)

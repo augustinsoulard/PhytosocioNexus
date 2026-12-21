@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Festuca indigesta subsp. alleizettei (Litard.) Kerguélen, 1975 (cd_nom 134538)

@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Statice sinuata L., 1753 (cd_nom 124932)
+- Taxanthema sinuata (L.) Sweet, 1826 (cd_nom 125808)

@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Marinellia cristata (L.) Bubani, 1897 (cd_nom 107369)
+- Melampyrum ronnigeri Poeverl., 1907 (cd_nom 107797)
+- Melampyrum solstitiale Ronniger, 1907 (cd_nom 107799)

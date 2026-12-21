@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Medica praecox (DC.) Bubani, 1899 (cd_nom 107550)
+- Medicago pontificalis Gennari, 1870 (cd_nom 107690)

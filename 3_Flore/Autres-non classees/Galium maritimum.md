@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Galium villosum Lam., 1788 (cd_nom 99586)

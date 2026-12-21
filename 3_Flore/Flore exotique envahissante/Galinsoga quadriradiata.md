@@ -43,12 +43,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **Local : **En région PACA : l'espèce a de faibles impacts sur la flore indigène en région méditerranéenne où elle reste peu dynamique dans les milieux naturels.
+**Impacts écologiques** : **Local:** En région PACA : l'espèce a de faibles impacts sur la flore indigène en région méditerranéenne où elle reste peu dynamique dans les milieux naturels.
 
-**D'après la bibliographie : **Le galinsoge cilié est rarement rencontré dans les milieux naturels, son impact sur les habitats et les espèces indigènes est donc négligeable.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le galinsoge cilié est considéré comme une adventice de nombreuses cultures (agrumes, ail, bananes, betteraves, blé, café, choux, coton, fraises, haricots, maïs, oignons, poivrons, pommes, pommes de terre, tabac, tomates, etc.), avec lesquelles il entre en compétition, pouvant réduire les rendements de 10 à 50%. Les galinsoges peuvent constituer un réservoir pour certains virus qui attaquent les cultures (concombre, navet, tomate, etc.). Il peuvent également abriter de nombreux insectes (cicadelles, pucerons, noctuelles) et des nématodes ravageurs des cultures.
-**Aspects positifs** : **D'après la bibliographie : **Le galinsoga cilié peut être consommé comme légume (feuilles et tiges) ou utilisé comme plante fourragère.
+**D'après la bibliographie:** Le galinsoge cilié est rarement rencontré dans les milieux naturels, son impact sur les habitats et les espèces indigènes est donc négligeable.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le galinsoge cilié est considéré comme une adventice de nombreuses cultures (agrumes, ail, bananes, betteraves, blé, café, choux, coton, fraises, haricots, maïs, oignons, poivrons, pommes, pommes de terre, tabac, tomates, etc.), avec lesquelles il entre en compétition, pouvant réduire les rendements de 10 à 50%. Les galinsoges peuvent constituer un réservoir pour certains virus qui attaquent les cultures (concombre, navet, tomate, etc.). Il peuvent également abriter de nombreux insectes (cicadelles, pucerons, noctuelles) et des nématodes ravageurs des cultures.
+**Aspects positifs** : **D'après la bibliographie:** Le galinsoga cilié peut être consommé comme légume (feuilles et tiges) ou utilisé comme plante fourragère.
 
 **Gestion** :
 - **Prévention** : Ne pas planter et surtout **ne pas utiliser de la terre contaminée** (ne pas accepter de la terre dont on ignore la provenance). Les galinsoges n’aimant pas l’ombre et étant toujours à la recherche d'espace libre, le meilleur moyen de prévenir leur développement est de garder un **couvert végétal dense**.
@@ -89,9 +89,9 @@ Les graines pouvant être diffusées à travers le déplacement des engins et ou
 - **Tison J.M., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen. *Naturalia publications* (ed.), 2078 p.
 - **Warwick S.I., Sweet R.D., 1983.** The biology of Canadian weeds. *Galinsoga parviflora* and *G. quadriradiata* (= *G. ciliata*). *Canadian Journal of Plant Science*, 63(58): 695-709.
 
-**Citation recommandée** : **CBNMed, 2021**. Galinsoga quadriradiata [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Galinsoga quadriradiata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, MLB, AC, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=99359)
 
@@ -113,3 +113,14 @@ Les graines pouvant être diffusées à travers le déplacement des engins et ou
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Adventina ciliata Raf., 1836 (cd_nom 631320)
+- Galinsoga aristulata E.P.Bicknell, 1916 (cd_nom 99354)
+- Galinsoga caracasana (DC.) Sch.Bip., 1865 (cd_nom 633714)
+- Galinsoga ciliata (Raf.) S.F.Blake, 1922 (cd_nom 99355)
+- Galinsoga hispida Benth., 1845 (cd_nom 99356)
+- Galinsoga parviflora var. hispida DC., 1836 (cd_nom 147236)
+- Galinsoga quadriradiata subsp. hispida (DC.) Thell., 1915 (cd_nom 134848)
+- Galinsoga urticifolia (Kunth) Benth., 1844 (cd_nom 99361)
+- Vargasia caracasana DC., 1836 (cd_nom 637236)

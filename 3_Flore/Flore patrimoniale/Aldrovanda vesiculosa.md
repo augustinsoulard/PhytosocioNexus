@@ -24,3 +24,7 @@ date_maj: "2026-11-26"
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Protection** : nationale
 * **Intérêt patrimonial PACA** : TRES FORT
+
+## Synonymes
+- Aldrovanda verticillata Roxb., 1824 (cd_nom 81196)
+- Aldrovanda vesiculosa var. duriaei Casp., 1859 (cd_nom 161198)

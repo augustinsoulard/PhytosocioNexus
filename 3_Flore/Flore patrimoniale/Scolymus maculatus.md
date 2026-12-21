@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Scolymus clusii Bubani, 1899 (cd_nom 121897)
+- Scolymus gymnospermus Gaertn., 1791 (cd_nom 121900)
+- Scolymus pectinatus Cass., 1825 (cd_nom 121903)

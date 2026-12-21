@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lapsana stellata L., 1753 (cd_nom 105032)
+- Rhagadiolus leiocarpus (DC.) Bonnier, 1923 (cd_nom 161882)
+- Rhagadiolus stellatus var. hebeloenus DC. (cd_nom 161883)
+- Rhagadiolus stellatus var. intermedius sensu DC., 1838 (cd_nom 117513)
+- Rhagadiolus stellatus var. leiocarpus DC., 1838 (cd_nom 161881)

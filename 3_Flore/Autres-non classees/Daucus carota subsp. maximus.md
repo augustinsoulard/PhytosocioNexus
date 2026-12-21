@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caucalis carnosa Roth, 1788 (cd_nom 89382)
+- Daucus carnosus Moench, 1794 (cd_nom 94502)
+- Daucus carota var. maximus (Desf.) Caruel, 1889 (cd_nom 146041)
+- Daucus communis proles lopadusanus (Tineo) Rouy & E.G.Camus, 1901 (cd_nom 153059)
+- Daucus communis subsp. maximus (Desf.) Rouy & E.G.Camus, 1901 (cd_nom 133750)
+- Daucus lopadusanus Tineo, 1817 (cd_nom 94528)
+- Daucus maximus Desf., 1798 (cd_nom 94537)

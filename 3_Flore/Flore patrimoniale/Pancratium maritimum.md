@@ -38,3 +38,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Pancratium angustifolium M.Roem., 1847 (cd_nom 112067)
+- Pancratium carolinianum L., 1753 (cd_nom 112068)

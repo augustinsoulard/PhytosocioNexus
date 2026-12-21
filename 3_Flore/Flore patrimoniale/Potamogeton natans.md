@@ -39,3 +39,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Buccaferrea natans (L.) Bubani, 1902 (cd_nom 86846)
+- Potamogeton corsicus Rouy, 1904 (cd_nom 115243)
+- Potamogeton morongii A.Benn., 1904 (cd_nom 115278)
+- Potamogeton natans subsp. explanatus (Mert. & W.D.J.Koch) K.Richt., 1890 (cd_nom 139197)
+- Potamogeton natans var. angustifolius G.Mey., 1836 (cd_nom 150022)
+- Potamogeton natans var. fluviatilis Fr., 1828 (cd_nom 150023)
+- Potamogeton natans var. prolixus W.D.J.Koch, 1844 (cd_nom 150024)
+- Potamogeton natans var. rotundifolius Bréb., 1859 (cd_nom 150025)
+- Potamogeton serotinus Schult. & Schult.f., 1827 (cd_nom 115313)
+- Potamogeton setaceus L., 1753 (cd_nom 115319)
+- Potamogeton x spathulatus Kirschl., 1836 (cd_nom 115375)

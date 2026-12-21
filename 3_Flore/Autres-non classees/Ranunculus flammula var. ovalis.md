@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Ranunculus filiformis var. ovalis Bigelow, 1824 (cd_nom 932370)
+- Ranunculus reptans auct. non L., 1753 (cd_nom 719127)

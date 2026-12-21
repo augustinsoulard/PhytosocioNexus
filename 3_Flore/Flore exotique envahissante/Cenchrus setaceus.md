@@ -25,20 +25,20 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Prévention ; Pyrénées : Prévention ; Méd. Occ. : Alerte ; Méd. PACA : Alerte ; Massif Central : Prévention ; Alpine : Prévention
 
 **Description** :
-- ** Port** : herbe vivace en touffe, en forme de fontaine.
+- **Port** : herbe vivace en touffe, en forme de fontaine.
 
 **Milieux** : **Forêts et maquis ; Milieux anthropiques ; Prairies, pelouses sèches et garrigues**
 **Type de reproduction / propagation** : L'herbe fontaine se reproduit presque uniquement par graines, mais peut parfois former des plantules pseudo-vivipares lorsque les inflorescences sont inondées par l'eau. La majorité des graines de l'herbe fontaine sont produites par apomixie, mais la production de graines par pollinisation (pollinisation croisée anémogame ou autopollinisation) est également possible. Les graines sont dispersées par le vent, l'eau et les activités humaines (s'accrochent aux véhicules, vêtements, bétail). Les individus peuvent produire des graines dès la première année et vivre jusqu'à 20 ans. La banque de graines du sol peut persister pendant 6-7 ans.
 **Type(s) biologique** : Hémicryptophyte
 
-**Impacts écologiques** : **D'après la bibliographie : **L'herbe fontaine a des impacts divers : grande consommatrice d'eau, elle réduit la quantité d'eau disponible pour les autres espèces et peut altérer le cycle des nutriments. Elle est connue aussi pour augmenter la fréquence des régimes des feux, en accumulant de la biomasse morte combustible, provoquant une augmentation de l'intensité et de l'étendue des feux. L'herbe fontaine est elle-même adaptée au feu, qui peut contribuer à sa propagation. Elle recolonise rapidement les zones brûlées, évinçant ainsi la végétation indigène, et pouvant former des stations monospéficiques. Ces changements dans le régimes des feux sont également néfastes pour la faune indigène (oiseaux nicheurs au sol par exemple). De plus, l'herbe fontaine a une grande plasticité phénotypique, ce qui lui permet d'envahir des milieux très différents (en altitude, température, précipitations).
+**Impacts écologiques** : **D'après la bibliographie:** L'herbe fontaine a des impacts divers : grande consommatrice d'eau, elle réduit la quantité d'eau disponible pour les autres espèces et peut altérer le cycle des nutriments. Elle est connue aussi pour augmenter la fréquence des régimes des feux, en accumulant de la biomasse morte combustible, provoquant une augmentation de l'intensité et de l'étendue des feux. L'herbe fontaine est elle-même adaptée au feu, qui peut contribuer à sa propagation. Elle recolonise rapidement les zones brûlées, évinçant ainsi la végétation indigène, et pouvant former des stations monospéficiques. Ces changements dans le régimes des feux sont également néfastes pour la faune indigène (oiseaux nicheurs au sol par exemple). De plus, l'herbe fontaine a une grande plasticité phénotypique, ce qui lui permet d'envahir des milieux très différents (en altitude, température, précipitations).
 
 C'est l'une des espèces les plus problématiques des Îles Canaries. À Hawaï, elle est considérée comme l'une des dix espèces exotiques envahissantes les plus problématiques de l'île, établissant des prairies monospécifiques excluant d'autres espèces indigènes dont l'herbe à mouton *Heteropogon contortus*, une espèce indigène de ces îles (mais également de France où elle est protégée). L'herbe fontaine produit plus de biomasse, produit 9 fois plus de graines, a un taux de germination 3 fois plus important, et repousse plus rapidement après une sécheresse, un incendie ou une fauche, que l'herbe à mouton. L'herbe fontaine peut également envahir le sous-bois des forêts tropicales sèches d'Hawaï, un habitat très menacé, où elle affecte négativement les arbres indigènes par compétition pour la ressource en eau.
 
 En Espagne, l'espèce remplace un nombre important d'espèces indigènes dont *Hyparrhenia hirta, Hyparrhenia sinaica, Cenchrus ciliaris, Aristida adscensionis* subsp. *coerulescens* et *Argyranthemum lidii* en danger selon la classification de l'Union internationale pour la conservation de la nature (UICN).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **L'herbe fontaine n'est pas consommée par le bétail (bovins, ovins) car elle a des feuilles coriaces.
-**Aspects positifs** : **D'après la bibliographie : **L'herbe fontaine est consommée par les chèvres et les dromadaires, et peut être utilisée pour stabiliser les sols. Elle était aussi utilisée comme plante ornementale pour l'aménagement paysager (ronds-points, etc.).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** L'herbe fontaine n'est pas consommée par le bétail (bovins, ovins) car elle a des feuilles coriaces.
+**Aspects positifs** : **D'après la bibliographie:** L'herbe fontaine est consommée par les chèvres et les dromadaires, et peut être utilisée pour stabiliser les sols. Elle était aussi utilisée comme plante ornementale pour l'aménagement paysager (ronds-points, etc.).
 
 **Gestion** :
 - **Prévention** : Il faut **surveiller** la propagation de l'herbe fontaine pour l'empêcher de coloniser de nouvelles zones.
@@ -88,9 +88,9 @@ Les stations bien établies d'herbe fontaine sont très difficiles à éliminer.
 - **Williams D.G., Mack R. N., Black R. A., 1995.** Ecophysiology of introduced *Pennisetum setaceum* on Hawaii: the role of phenotypic plasticity. *Ecology,* 76: 1569-1580
 - **Woodward S.L., Quinn J.A., 2011.** Crimson Fountain Grass, 458-462, in Enceyclopedia of Invasive Species: From Africanized Honey Bees to Zebra Mussels, Volume 1. ABC-CLIO, 764 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Cenchrus setaceus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MLB, AC, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Cenchrus setaceus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, AC, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=717123)
 
@@ -98,3 +98,12 @@ Les stations bien établies d'herbe fontaine sont très difficiles à éliminer.
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Pennisetum asperifolium (Desf.) Kunth, 1829 (cd_nom 635529)
+- Pennisetum atrosanguineum hort. (cd_nom 637844)
+- Pennisetum macrostachyum Fresen., 1837 (cd_nom 635531)
+- Pennisetum rueppelianum Hort, 1895 (cd_nom 635532)
+- Pennisetum ruppelii Steud., 1841 (cd_nom 635533)
+- Pennisetum setaceum (Forssk.) Chiov., 1923 (cd_nom 446331)
+- Phalaris setacea Forssk., 1775 (cd_nom 454188)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Phalaris aquatica auct. non L., 1755, sensu Aiton, 1789 (cd_nom 112973)

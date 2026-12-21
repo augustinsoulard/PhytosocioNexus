@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Spartina michauxiana Hitchc., 1908 (cd_nom 771857)
+- Spartina pectinata Bosc ex Link, 1820 (cd_nom 611493)
+- Spartina pectinata 'Aureomarginata' (cd_nom 718858)
+- Spartina pectinata var. suttiei (Farw.) Fernald, 1933 (cd_nom 773192)
+- Trachynotia cynosuroides Michx., 1803 (cd_nom 1015868)

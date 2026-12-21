@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Smilax aspera subsp. mauritanica (Poir.) Arcang., 1882 (cd_nom 141257)
+- Smilax aspera subsp. nigra (Willd.) Nyman, 1882 (cd_nom 141258)
+- Smilax aspera var. altissima Moris & De Not., 1839 (cd_nom 719369)
+- Smilax aspera var. aspera L., 1753 (cd_nom 613611)
+- Smilax aspera var. mauritanica (Poir.) Godr., 1855 (cd_nom 151877)
+- Smilax catalonica Poir., 1805 (cd_nom 123988)
+- Smilax longipes Gand., 1883 (cd_nom 123989)
+- Smilax maculata Roxb., 1820 (cd_nom 123990)
+- Smilax mauritanica Poir., 1789 (cd_nom 123991)
+- Smilax mauritanica Desf., 1799 (cd_nom 620741)
+- Smilax nigra Willd., 1806 (cd_nom 123992)
+- Smilax sagittifolia Lodd., 1832 (cd_nom 123994)
+- Smilax saxicola Gand., 1883 (cd_nom 123995)

@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Rorippa aspera subsp. praeterita (Heywood) O.Bolòs & Vigo, 1974 (cd_nom 139995)
+- Rorippa aspera var. laevigata sensu P.Fourn., 1936 (cd_nom 150609)
+- Sisymbrium laevigatum auct. non Willd., 1800, sensu Benth. (cd_nom 123844)

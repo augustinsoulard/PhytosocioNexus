@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Polygala caesalpini Bubani, 1901 (cd_nom 114538)
+- Polygala nicaeensis subsp. caesalpini McNeill, 1968 (cd_nom 139051)
+- Polygala vulgaris var. gerundensis O.Bolòs & Vigo, 1974 (cd_nom 965616)

@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus hypoleucus P.J.Müll. & Lefèvre, 1859 (cd_nom 119145)
+- Rubus hypoleucus var. adscitus (Genev.) Boulay, 1900 (cd_nom 150996)
+- Rubus vestitus subsp. adscitus (Genev.) Tourlet, 1908 (cd_nom 140304)

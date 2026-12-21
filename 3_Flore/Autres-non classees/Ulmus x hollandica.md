@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Ulmus latifolia Moench, 1794 (cd_nom 128172)
+- Ulmus minor 'Wredei' (cd_nom 718859)
+- Ulmus x dippeliana C.K.Schneid., 1904 (cd_nom 128204)
+- Ulmus x hollandica var. vegeta (Loudon) Rehder (cd_nom 152315)
+- Ulmus x vegeta (Loudon) Ley, 1910 (cd_nom 128207)

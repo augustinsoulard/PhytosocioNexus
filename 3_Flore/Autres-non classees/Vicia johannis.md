@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Vicia narbonensis auct. non L., 1753, sensu Roth (cd_nom 129253)
+- Vicia narbonensis subsp. johannis (Tamamsch.) Jauzein, 1995 (cd_nom 142217)
+- Vicia narbonensis var. lutea Freyn & Sint., 1894 (cd_nom 152457)
+- Vicia narbonensis var. platycarpos Alef., 1861 (cd_nom 152458)

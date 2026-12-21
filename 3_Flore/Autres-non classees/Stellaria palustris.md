@@ -39,3 +39,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Alsine glauca (With.) Britton, 1913 (cd_nom 81738)
+- Larbrea palustris (Retz.) Fuss, 1866 (cd_nom 105039)
+- Stellaria barthiana Schur, 1876 (cd_nom 124974)
+- Stellaria dilleniana Moench, 1777 (cd_nom 124990)
+- Stellaria glauca With., 1796 (cd_nom 124996)
+- Stellaria graminea var. palustris Roth, 1789 (cd_nom 152035)
+- Stellaria heterophylla Magnin, 1881 (cd_nom 125005)
+- Stellaria laxmannii DC., 1824 (cd_nom 125012)
+- Stellaria litigiosa Magnin, 1881 (cd_nom 125013)
+- Stellaria moenchii Magnin, 1881 (cd_nom 125015)
+- Stellaria palustris Retz., 1795 (cd_nom 125025)
+- Stellaria palustris Ehrh., 1790 (cd_nom 161689)
+- Stellaria palustris var. heterophylla (Magnin) Rouy & Foucaud, 1896 (cd_nom 152052)

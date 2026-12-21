@@ -18,3 +18,12 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Mentha stachyoides Host, 1831 (cd_nom 108319)
+- Mentha x andersoniana Heinr.Braun, 1890 (cd_nom 108204)
+- Mentha x calaminthiformis Borbás ex Briq., 1889 (cd_nom 108224)
+- Mentha x cinerascens Heinr.Braun, 1890 (cd_nom 108229)
+- Mentha x haynaldiana Borbás, 1880 (cd_nom 108253)
+- Mentha x iraziana Borbás ex Heinr.Braun, 1890 (cd_nom 108261)
+- Mentha x muelleriana subsp. stachyoides (Host) Briq., 1889 (cd_nom 137780)

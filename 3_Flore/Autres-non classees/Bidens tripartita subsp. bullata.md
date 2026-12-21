@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens bullata L., 1753 (cd_nom 85943)
+- Bidens bullata var. hirta (Jord. ex Godr.) H.J.Coste, 1903 (cd_nom 161885)
+- Bidens hirta Jord. ex Godr., 1850 (cd_nom 85962)
+- Bidens tripartita subsp. hirta (Jord. ex Godr.) Bonnier & Layens, 1894 (cd_nom 132136)

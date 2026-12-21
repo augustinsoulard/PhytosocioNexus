@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ascalea nutans (L.) Hill, 1762 (cd_nom 84237)
+- Carduus nutans var. chrysacanthoides Briq. & Cavill., 1931 (cd_nom 145109)
+- Carduus nutans var. simplex auct. non Coss. & Germ., 1845 (cd_nom 618991)
+- Onopyxus nutans (L.) Bubani, 1899 (cd_nom 110287)

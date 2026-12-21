@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Agrostis rupestris f. alpinoides Gamisans, 1974 (cd_nom 152664)

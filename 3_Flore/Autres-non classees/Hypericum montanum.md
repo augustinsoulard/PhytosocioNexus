@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Adenosepalum montanum (L.) Fourr., 1868 (cd_nom 80177)
+- Hypericopsis montana (L.) Opiz, 1852 (cd_nom 103239)
+- Hypericum confertum Moench, 1794 (cd_nom 103258)
+- Hypericum elegantissimum Crantz, 1763 (cd_nom 103271)
+- Hypericum montanum var. scabrum W.D.J.Koch, 1844 (cd_nom 147804)

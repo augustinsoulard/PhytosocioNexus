@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Alopecurus alpinus Vill., 1786 (cd_nom 81614)
+- Alopecurus capitatus Lam., 1791 (cd_nom 81628)
+- Alopecurus ciliatus Vitman, 1789 (cd_nom 81630)
+- Alopecurus villarsii Timb.-Lagr., 1875 (cd_nom 81672)
+- Colobachne caespitosa Sennen, 1927 (cd_nom 92181)
+- Colobachne gerardi (Vill.) Link, 1827 (cd_nom 92182)
+- Phleum commutatum Clairv., 1811 (cd_nom 113191)
+- Phleum gerardi All., 1785 (cd_nom 162327)
+- Plantinia tournefortii Bubani, 1902 (cd_nom 114007)

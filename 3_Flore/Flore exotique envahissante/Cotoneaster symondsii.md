@@ -50,3 +50,8 @@ sources:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cotoneaster newryensis Lem. ex Eug.Barbier, 1909 (cd_nom 92683)
+- Cotoneaster simonsii Baker, 1869 (cd_nom 92705)
+- Cotoneaster simonsii var. newryensis (Lem. ex Eug.Barbier) Bean, 1933 (cd_nom 145722)

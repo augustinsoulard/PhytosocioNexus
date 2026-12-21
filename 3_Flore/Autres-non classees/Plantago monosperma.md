@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Plantago lamarckii Jord., 1846 (cd_nom 113891)
+- Plantago monosperma subsp. monosperma Pourr., 1788 (cd_nom 612545)
+- Plantago nivalis Jord., 1846 (cd_nom 113919)
+- Plantago sericea auct. non Ruiz & Pav., 1798, sensu Benth., 1826 (cd_nom 113958)

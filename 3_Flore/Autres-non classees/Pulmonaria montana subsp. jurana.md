@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Liste rouge nationale** : DD
+
+## Synonymes
+- Pulmonaria vulgaris subsp. jurana Graber, 1924 (cd_nom 620367)

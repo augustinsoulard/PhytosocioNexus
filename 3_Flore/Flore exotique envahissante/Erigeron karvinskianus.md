@@ -39,14 +39,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F **M** **A** **M** **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **Local : **En région PACA : l'espèce forme des peuplements denses dans les habitats généralement perturbés.
+**Impacts écologiques** : **Local:** En région PACA : l'espèce forme des peuplements denses dans les habitats généralement perturbés.
 
-**D'après la bibliographie : **L'érigéron de Karvinski peut envahir de nombreux milieux naturels et semi-naturels différents à travers le monde, du niveau de la mer jusqu'à plus de 3000 m d'altitude, et remplacer certaines espèces végétales indigènes par exclusion compétitive. Dans certaines îles (Comores, Réunion, Hawaï), il forme des tapis qui ont un impact négatif très important sur la dynamique de régénération de la végétation. Il peut également favoriser l'installation d'autres espèces végétales exotiques envahissantes.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est connu actuellement.
-**Aspects positifs** : **Local : **En région PACA et Occitanie : l'érigéron de Karvinski est cultivé et planté en région pour ses qualités esthétiques.
+**D'après la bibliographie:** L'érigéron de Karvinski peut envahir de nombreux milieux naturels et semi-naturels différents à travers le monde, du niveau de la mer jusqu'à plus de 3000 m d'altitude, et remplacer certaines espèces végétales indigènes par exclusion compétitive. Dans certaines îles (Comores, Réunion, Hawaï), il forme des tapis qui ont un impact négatif très important sur la dynamique de régénération de la végétation. Il peut également favoriser l'installation d'autres espèces végétales exotiques envahissantes.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est connu actuellement.
+**Aspects positifs** : **Local:** En région PACA et Occitanie : l'érigéron de Karvinski est cultivé et planté en région pour ses qualités esthétiques.
 
-**D'après la bibliographie : **L'érigéron de Karvinski est attractif pour les abeilles. Il est également utilisé pour limiter l'érosion des sols, comme plante médicinale et comme répulsif contre les insectes.
+**D'après la bibliographie:** L'érigéron de Karvinski est attractif pour les abeilles. Il est également utilisé pour limiter l'érosion des sols, comme plante médicinale et comme répulsif contre les insectes.
 
 **Gestion** :
 - **Prévention** : Ne pas planter l'érigéron de Karvinski, surtout en milieux naturels et semi-naturels.
@@ -65,9 +65,9 @@ sources:
 - **Hind N., 2012.** 729. *Erigeron karvinskianus* Compositae. *Curtis's botanical magazine*, 29: 52-65.
 - **Invasoras, 2015.** *Erigeron karvinskianus* (Karwinsky's fleabane) [en ligne]. Disponible sur : https://invasoras.pt/pt/planta-invasora/erigeron-karvinskianus (page consultée le 11/01/19).
 
-**Citation recommandée** : **CBNMed, 2021**. Erigeron karvinskianus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Erigeron karvinskianus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : PS, MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=96775)
 
@@ -89,3 +89,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Erigeron heterophyllus Kunth & Bouché, 1845 (cd_nom 96769)
+- Erigeron karvinskianus Asch., 1900 (cd_nom 96776)
+- Erigeron karvinskianus var. mucronatus (DC.) Asch., 1900 (cd_nom 146485)
+- Erigeron leucanthemifolius Schauer, 1847 (cd_nom 96779)
+- Erigeron mucronatus DC., 1836 (cd_nom 96785)
+- Vittadinia triloba hort. (cd_nom 129970)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Digitalis x lutescens Lindl., 1821 (cd_nom 94963)
+- Digitalis x purpurascens Roth, 1806 (cd_nom 94966)
+- Digitalis x purpurascens subsp. lutescens (Lindl.) Rouy, 1875 (cd_nom 133897)

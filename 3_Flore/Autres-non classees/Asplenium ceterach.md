@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium sinuatum Salisb., 1796 (cd_nom 84529)
+- Asplenium vulgare Hill, 1757 (cd_nom 84542)
+- Blechnum squamosum Stokes, 1812 (cd_nom 86102)
+- Ceterach officinarum DC., 1805 (cd_nom 90292)
+- Ceterach officinarum Willd., 1804 (cd_nom 161073)
+- Ceterach vulgare Druce, 1914 (cd_nom 90293)
+- Grammitis ceterach (L.) Sw., 1806 (cd_nom 100569)
+- Gymnogramma ceterach (L.) Spreng., 1827 (cd_nom 100645)
+- Gymnopteris ceterach (L.) Bernh., 1806 (cd_nom 100654)
+- Scolopendrium ceterach (L.) Symons, 1798 (cd_nom 121885)

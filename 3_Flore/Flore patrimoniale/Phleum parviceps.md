@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Phleum alpinum proles parviceps (Briq.) Rouy, 1913 (cd_nom 153623)
+- Phleum alpinum var. parviceps Briq., 1910 (cd_nom 149370)
+- Phleum brachystachyum (Salis) Gamisans, Romero García & C.Morales, 1983 (cd_nom 113184)
+- Phleum pratense proles microstachyum sensu Rouy, 1913 (cd_nom 153624)
+- Phleum pratense subsp. brachystachyum (Salis) Gamisans, 1973 (cd_nom 138719)
+- Phleum pratense var. brachystachyum Salis, 1833 (cd_nom 149403)

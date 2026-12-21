@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 7
+
+## Synonymes
+- Senecio chabertii Petitm., 1896 (cd_nom 122573)
+- Senecio halleri Dandy, 1970 (cd_nom 122621)
+- Senecio uniflorus (All.) All., 1785 (cd_nom 122739)
+- Solidago uniflora All., 1773 (cd_nom 124201)

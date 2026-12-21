@@ -45,11 +45,11 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **Local : **Le souchet robuste forme des populations denses (rarement très denses) et est en extension en France mais l'espèce ne semble pas avoir d’impacts importants sur la flore indigène (Fried, 2012).
+**Impacts écologiques** : **Local:** Le souchet robuste forme des populations denses (rarement très denses) et est en extension en France mais l'espèce ne semble pas avoir d’impacts importants sur la flore indigène (Fried, 2012).
 
-**D'après la bibliographie : **Le souchet robuste modifie la structure de la végétation des communautés végétales riveraines. La diversité des espèces indigènes est réduite, et leur croissance est entravée.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le souchet robuste est capable d’obstruer les canaux d'irrigation et de drainage.
+**D'après la bibliographie:** Le souchet robuste modifie la structure de la végétation des communautés végétales riveraines. La diversité des espèces indigènes est réduite, et leur croissance est entravée.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le souchet robuste est capable d’obstruer les canaux d'irrigation et de drainage.
 
 **Gestion** :
 - **Prévention** : Ne pas planter l'espèce.
@@ -70,9 +70,9 @@ sources:
 - **Verloove F., 2014.** A conspectus of *Cyperus* s.l. (Cyperaceae) in Europe (incl. Azores, Madeira and Canary Islands), with emphasis on non-native naturalized species. Webbia:* Journal of Plant Taxonomy and Geography*, 69: 179-223
 - **Wittenberg R. (ed.), 2005.** An inventory of alien species and their threat to biodiversity and economy in Switzerland. CABI Bioscience Switzer land Centre report to the Swiss Agency for Environment, Forests and Landscape. The environment in practice no. 0629. Federal Office for the Environment, Bern. 155 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Cyperus eragrostis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MR, MLB, KD, MH, CC*, CS *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Cyperus eragrostis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=93923)
 
@@ -95,3 +95,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Chlorocyperus eragrostis (Lam.) Rikli, 1895 (cd_nom 90929)
+- Cyperus buchananii Kirk, 1878 (cd_nom 93903)
+- Cyperus compressus Jacq., 1777 (cd_nom 93911)
+- Cyperus declinatus Moench, 1794 (cd_nom 1030545)
+- Cyperus gracilis Buchanan, 1871 (cd_nom 93940)
+- Cyperus lutescens Phil., 1896 (cd_nom 93968)
+- Cyperus monandrus Roth, 1797 (cd_nom 93975)
+- Cyperus ochrocephalus Steud., 1842 (cd_nom 93985)
+- Cyperus prionotropis Steud., 1842 (cd_nom 93999)
+- Cyperus serrulatus S. Watson, 1882 (cd_nom 94015)
+- Cyperus vegetus Willd., 1797 (cd_nom 94032)

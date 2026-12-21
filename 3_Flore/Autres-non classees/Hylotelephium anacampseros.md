@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Anacampseros sempervirens Haw., 1812 (cd_nom 82263)
+- Sedum anacampseros L., 1753 (cd_nom 122113)
+- Sedum rotundifolium Lam., 1779 (cd_nom 122242)

@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Potamogeton pusillus auct. non L., 1753, sensu Bonnier & Layens, 1894 (cd_nom 115306)
+- Potamogeton pusillus auct. non L., 1753 (cd_nom 620305)
+- Potamogeton pusillus proles berchtoldii (Fieber) Rouy, 1912 (cd_nom 153692)
+- Potamogeton pusillus var. macrocarpus Rouy, 1912 (cd_nom 150042)
+- Potamogeton pusillus var. major Fr., 1828 (cd_nom 150043)
+- Potamogeton pusillus var. microcarpus Rouy, 1912 (cd_nom 150044)

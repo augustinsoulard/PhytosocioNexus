@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Galearia resupinata (L.) C.Presl, 1832 (cd_nom 99254)
+- Trifolium bicorne Forssk., 1775 (cd_nom 127241)
+- Trifolium folliculatum Lam., 1779 (cd_nom 127312)
+- Xerosphaera resupinata (L.) Soják, 1986 (cd_nom 130532)

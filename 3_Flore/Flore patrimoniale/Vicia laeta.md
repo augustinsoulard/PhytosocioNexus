@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Vicia barbazitae Ten. & Guss., 1839 (cd_nom 129122)

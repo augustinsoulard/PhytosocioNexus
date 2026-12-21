@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Ranunculus auricomus subsp. carlittensis (Sennen) Molero, J.Pujadas & Romo, 1988 (cd_nom 139650)
+- Ranunculus auricomus var. carlittensis Sennen, 1936 (cd_nom 150432)

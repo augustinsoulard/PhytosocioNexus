@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Juncinella pygmaea (Rich. ex Thuill.) Fourr., 1869 (cd_nom 104087)
+- Juncus bicephalus Viv., 1824 (cd_nom 104135)
+- Juncus minae Mattir., 1893 (cd_nom 104253)
+- Juncus nanus Dubois, 1803 (cd_nom 104267)
+- Juncus pygmaeus var. bicephalus (Viv.) Buchenau, 1906 (cd_nom 147917)
+- Juncus pygmaeus var. bicephalus sensu Guin. & R.Vilm., 1978 (cd_nom 147918)
+- Verojuncus pygmaeus (Rich. ex Thuill.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052319)

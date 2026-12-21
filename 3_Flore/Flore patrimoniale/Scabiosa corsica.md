@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Scabiosa columbaria var. corsica Litard., 1922 (cd_nom 151273)

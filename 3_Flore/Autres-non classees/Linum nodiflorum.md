@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : Y
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Linum luteolum M.Bieb., 1808 (cd_nom 106310)
+- Xantholinum nodiflorum (L.) Rchb., 1837 (cd_nom 130495)

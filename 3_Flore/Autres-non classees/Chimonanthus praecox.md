@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Calycanthus praecox L., 1762 (cd_nom 991591)
+- Chimonanthus fragrans Lindl., 1819 (cd_nom 90878)

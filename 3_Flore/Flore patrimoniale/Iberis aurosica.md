@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 1
+
+## Synonymes
+- Iberis aurosica subsp. aurosica Chaix, 1785 (cd_nom 136801)

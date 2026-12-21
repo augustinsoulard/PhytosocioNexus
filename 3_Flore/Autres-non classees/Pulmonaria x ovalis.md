@@ -20,3 +20,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Pulmonaria mollis auct. non J.P.Wolff ex Hornem., 1813, sensu Guépin, 1838 (cd_nom 162440)
+- Pulmonaria vulgaris subsp. ovalis (Bastard) Nyman, 1881 (cd_nom 139509)
+- Pulmonaria x longifolioides H. Lév., 1917 (cd_nom 116434)

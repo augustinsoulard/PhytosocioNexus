@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Poa attica Freyn, 1877 (cd_nom 114123)
+- Poa sylvicola Guss., 1854 (cd_nom 114400)
+- Poa trivialis subsp. attica Holmboe, 1914 (cd_nom 620266)
+- Poa trivialis var. sylvicola (Guss.) Hack., 1890 (cd_nom 149865)

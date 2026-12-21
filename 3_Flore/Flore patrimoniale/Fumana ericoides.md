@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cistus ericoides Cav., 1793 (cd_nom 91653)
+- Fumana ericoides subsp. ericoides (Cav.) Gand., 1883 (cd_nom 134737)
+- Fumana spachii var. ericoides (Cav.) Rouy & Foucaud, 1895 (cd_nom 147184)
+- Fumana vulgaris subsp. ericoides (Cav.) Braun-Blanq., 1924 (cd_nom 134745)
+- Helianthemum ericoides (Cav.) Dunal, 1824 (cd_nom 100912)
+- Helianthemum fumana subsp. ericoides (Cav.) Nyman, 1878 (cd_nom 135182)

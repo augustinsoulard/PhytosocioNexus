@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à Cladium mariscus et Gentiana pneumonanthe Molin. & Tallon 1948
 
 **Description :** Végétation herbacée vivace haute de plus d'un mètre, formant une prairie très dense structurée et fortement dominée par [[Cladium mariscus]] parfois accompagné de [[Molinia caerulea]], [[Schoenus nigricans]] ou [[Juncus subnodulosus]].
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Crau humide ; marais de bordure de l'étang de Berre.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Cladietum%20marisci.png)
+
+## Synonymes
+- Ass. à Cladium mariscus et Gentiana pneumonanthe Molin. & Tallon 1948

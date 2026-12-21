@@ -50,3 +50,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Brunerya biennis (L.) Bubani, 1899 (cd_nom 86819)
+- Oenothera biennis var. biennis L., 1753 (cd_nom 161032)
+- Oenothera biennis var. cruciata Kleb. (cd_nom 718727)
+- Oenothera biennis var. sulphurea Kleb. (cd_nom 718728)
+- Oenothera communis H.Lév., 1910 (cd_nom 109918)
+- Oenothera communis proles biennis (L.) H.Lév., 1910 (cd_nom 153539)
+- Onagra biennis (L.) Scop., 1771 (cd_nom 110076)
+- Onagra europaea Spach, 1835 (cd_nom 110079)
+- Onagra vulgaris Spach, 1835 (cd_nom 110081)
+- Pseudoenothera virginiana Rupr., 1860 (cd_nom 116196)

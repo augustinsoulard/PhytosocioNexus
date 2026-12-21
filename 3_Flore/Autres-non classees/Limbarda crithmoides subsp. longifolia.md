@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Inula acutifolia Pasq., 1861 (cd_nom 103590)
+- Inula crithmoides subsp. longifolia Arcang., 1882 (cd_nom 136846)
+- Inula crithmoides subsp. mediterranea Kerguélen, 1992 (cd_nom 136847)
+- Senecio succulentus Forssk., 1775 (cd_nom 122725)

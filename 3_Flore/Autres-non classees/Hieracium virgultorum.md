@@ -35,3 +35,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hieracium boreale proles virgultorum (Jord.) Rouy, 1905 (cd_nom 153297)
+- Hieracium boreale subsp. virgultorum (Jord.) Sudre, 1907 (cd_nom 135480)
+- Hieracium eminulum Sudre, 1913 (cd_nom 101932)
+- Hieracium lugdunense (Rouy) Gand., 1875 (cd_nom 102174)
+- Hieracium rigens Jord., 1849 (cd_nom 102466)
+- Hieracium sabaudum subsp. lugdunense (Rouy) Zahn, 1923 (cd_nom 136347)
+- Hieracium sabaudum subsp. rigens (Jord.) Zahn, 1923 (cd_nom 136352)
+- Hieracium sabaudum subsp. sedunense (Gremli) Zahn, 1923 (cd_nom 136357)
+- Hieracium sabaudum subsp. virescens (Sond. ex W.D.J.Koch) Zahn, 1923 (cd_nom 136362)
+- Hieracium sabaudum subsp. virgultorum (Jord.) Zahn, 1923 (cd_nom 136363)
+- Hieracium scabiosum subsp. virgultorum (Jord.) Sudre, 1902 (cd_nom 136379)
+- Hieracium sericatum Arv.-Touv. & Gaut., 1904 (cd_nom 102529)
+- Hieracium virescens Sond. ex W.D.J.Koch, 1847 (cd_nom 102704)
+- Hieracium virgultorum subsp. lugdunense Rouy (cd_nom 162339)

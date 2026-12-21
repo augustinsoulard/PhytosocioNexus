@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Campanula gracillima Podlech, 1965 (cd_nom 87654)
+- Campanula hispanica Willk., 1868 (cd_nom 87659)
+- Campanula hispanica subsp. catalanica Podlech, 1965 (cd_nom 132484)
+- Campanula hispanica subsp. hispanica Willk., 1868 (cd_nom 132485)
+- Campanula kahenae Maire, 1928 (cd_nom 87664)
+- Campanula rotundifolia proles ruscinonensis (Timb.-Lagr.) Rouy, 1908 (cd_nom 152888)
+- Campanula rotundifolia subsp. catalanica (Podlech) O.Bolòs & Vigo, 1983 (cd_nom 132504)
+- Campanula rotundifolia subsp. ruscinonensis (Timb.-Lagr.) R.C.V.Douin, 1924 (cd_nom 132516)
+- Campanula rotundifolia var. ruscinonensis (Timb.-Lagr.) P.Fourn., 1939 (cd_nom 145039)
+- Campanula ruscinonensis Timb.-Lagr., 1873 (cd_nom 87721)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Lysimachia glauca Moench, 1794 (cd_nom 107062)
+- Lysimachia monieri L., 1756 (cd_nom 107069)
+- Lysimachia otanii Asso, 1779 (cd_nom 107074)
+- Lysimachia salicifolia Mill., 1768 (cd_nom 107081)

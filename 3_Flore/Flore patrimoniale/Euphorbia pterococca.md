@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Euphorbia bialata Link, 1822 (cd_nom 97462)
+- Euphorbia stellulata Salzm., 1821 (cd_nom 97675)
+- Tithymalus pterococcus (Brot.) Klotzsch & Garcke, 1860 (cd_nom 126764)

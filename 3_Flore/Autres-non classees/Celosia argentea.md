@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : A
+
+## Synonymes
+- Celosia coccinea L., 1753 (cd_nom 884053)
+- Celosia pyramidalis auct. non Burm.f. (cd_nom 707692)

@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aconitum paniculatum auct. non Lam., 1779 (cd_nom 80048)
+- Aconitum variegatum subsp. paniculatum (Arcang.) Greuter & Burdet, 1989 (cd_nom 130802)
+- Aconitum x cammarum subsp. paniculatum Arcang., 1882 (cd_nom 130761)

@@ -40,3 +40,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus casabonae L., 1753 (cd_nom 88091)
+- Carduus elegans Salisb., 1796 (cd_nom 88112)
+- Carduus polyacanthus Lam., 1779 (cd_nom 88185)
+- Chamaepeuce casabonae (L.) DC., 1838 (cd_nom 90499)
+- Cirsium casabonae (L.) DC., 1805 (cd_nom 91304)
+- Cirsium trispinosum Moench, 1794 (cd_nom 91420)
+- Cnicus casabonae (L.) Roth, 1794 (cd_nom 91952)
+- Ixine casabonae (L.) Hill, 1762 (cd_nom 103941)
+- Lamyra triacantha Cass., 1822 (cd_nom 104925)

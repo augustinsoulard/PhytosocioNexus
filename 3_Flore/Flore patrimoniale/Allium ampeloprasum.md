@@ -51,3 +51,26 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Allium albescens Guss., 1854 (cd_nom 81301)
+- Allium ampeloprasum subsp. ampeloprasum L., 1753 (cd_nom 131147)
+- Allium ampeloprasum subsp. leucanthum (K.Koch) K.Richt., 1890 (cd_nom 131150)
+- Allium ampeloprasum subsp. paterfamilias (Boiss.) K.Richt., 1890 (cd_nom 131151)
+- Allium ampeloprasum var. ampeloprasum L., 1753 (cd_nom 143239)
+- Allium ampeloprasum var. babingtonii (Borrer) Syme (cd_nom 143240)
+- Allium ampeloprasum var. bulbillifera Syme (cd_nom 143241)
+- Allium babingtonii Borrer, 1849 (cd_nom 81325)
+- Allium bertolonii De Not., 1844 (cd_nom 81327)
+- Allium byzantinum K.Koch, 1849 (cd_nom 81331)
+- Allium getulum Batt., 1895 (cd_nom 81386)
+- Allium halleri G.Don, 1827 (cd_nom 81400)
+- Allium mogadorense Willd. ex Schult. & Schult.f., 1830 (cd_nom 81432)
+- Allium paterfamilias Boiss., 1859 (cd_nom 81471)
+- Allium polyanthum auct. non Schult. & Schult.f., 1830, sensu Gren., 1855 (cd_nom 81480)
+- Allium porraceum Gray, 1821 (cd_nom 81482)
+- Allium scorodoprasum subsp. babingtonii (Borrer) Nyman, 1882 (cd_nom 131205)
+- Allium spectabile De Not., 1844 (cd_nom 81518)
+- Allium thessalum Boiss., 1882 (cd_nom 81533)
+- Allium tortifolium Batt., 1895 (cd_nom 81535)
+- Porrum ampeloprasum (L.) Mill., 1768 (cd_nom 115187)

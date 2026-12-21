@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cotoneaster bullatus var. bullatus Bois, 1904 (cd_nom 718672)
+- Cotoneaster bullatus var. floribundus (Stapf) Rehder & E.H.Wilson (cd_nom 145714)
+- Cotoneaster bullatus var. floribundus (Stapf) L.T.Lu & Brach, 2002 (cd_nom 792116)
+- Cotoneaster bullatus var. macrophyllus Rehder & E.H.Wilson, 1912 (cd_nom 145715)
+- Cotoneaster moupinensis f. floribundus Stapf (cd_nom 811123)
+- Cotoneaster rehderi Pojark., 1955 (cd_nom 92701)

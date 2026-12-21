@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Carrichtera vellae DC., 1821 (cd_nom 89217)
+- Vella annua L., 1753 (cd_nom 128513)

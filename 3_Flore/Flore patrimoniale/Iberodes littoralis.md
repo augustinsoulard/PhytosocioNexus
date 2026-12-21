@@ -23,3 +23,8 @@ auteurs:
 * **Directive Habitats** : CDH2, CDH4
 * **Liste rouge nationale** : LC
 * **Protection** : nationale
+
+## Synonymes
+- Cynoglossum littorale (Lehm.) Spreng., 1825 (cd_nom 93836)
+- Omphalodes littoralis Lehm., 1818 (cd_nom 110070)
+- Picotia littoralis (Lehm.) Roem. & Schult., 1819 (cd_nom 113450)

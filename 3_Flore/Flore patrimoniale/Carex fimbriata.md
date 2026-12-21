@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Carex fuliginosa Host, 1809 (cd_nom 88522)
+- Carex hispidula Gaudin, 1811 (cd_nom 88572)

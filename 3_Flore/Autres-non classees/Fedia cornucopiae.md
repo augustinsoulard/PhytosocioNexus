@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Mitrophora cornucopiae (L.) Raf., 1840 (cd_nom 108652)
+- Valeriana cornucopiae L., 1753 (cd_nom 619452)

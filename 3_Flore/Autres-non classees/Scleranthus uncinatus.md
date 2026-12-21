@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Scleranthus annuus subsp. uncinatus (Schur) Bonnier, 1921 (cd_nom 140788)
+- Scleranthus annuus subsp. uncinatus (Schur) Stoj. & Stef., 1924 (cd_nom 140789)
+- Scleranthus genilius Willk., 1893 (cd_nom 121834)
+- Scleranthus hamosus Pouzolz, 1857 (cd_nom 121837)
+- Scleranthus martinii Gren., 1852 (cd_nom 121838)

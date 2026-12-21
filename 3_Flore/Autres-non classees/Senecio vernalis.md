@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Jacobaea squalida C.A.Mey., 1831 (cd_nom 104000)
+- Senecio euxinus Minderova, 1956 (cd_nom 122598)
+- Senecio leucanthemifolius subsp. vernalis (Waldst. & Kit.) Alexander, 1979 (cd_nom 140974)
+- Senecio leucanthemifolius var. vernalis (Waldst. & Kit.) Alexander, 1979 (cd_nom 620672)
+- Senecio peduncularis Griseb., 1846 (cd_nom 122684)
+- Senecio rapistroides DC., 1838 (cd_nom 122700)
+- Senecio vernus Biv., 1806 (cd_nom 122741)

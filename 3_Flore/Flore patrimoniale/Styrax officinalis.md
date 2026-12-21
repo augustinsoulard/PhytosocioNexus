@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Styrax cotinifolia Salisb., 1796 (cd_nom 125246)

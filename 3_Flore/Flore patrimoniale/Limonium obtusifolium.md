@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium acutifolium subsp. obtusifolium (Rouy) Diana, 1978 (cd_nom 137287)
+- Limonium dissitiflorum (Boiss.) Kerguélen, 1993 (cd_nom 106062)
+- Limonium minutum var. dissitiflorum (Boiss) C.E.Salmon, 1924 (cd_nom 154978)
+- Statice acutifolia var. obtusifolia Rouy, 1908 (cd_nom 152015)
+- Statice minuta subsp. dissitiflora (Boiss.) Arcang., 1882 (cd_nom 154984)
+- Statice minuta var. dissitiflora Boiss., 1848 (cd_nom 154583)
+- Statice rupicola sensu H.J.Coste, 1904 (cd_nom 124927)

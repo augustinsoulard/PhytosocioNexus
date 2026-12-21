@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Polygonum x braunianum F.W.Schultz, 1845 (cd_nom 114900)
+- Polygonum x minorifolium F.W.Schultz, 1854 (cd_nom 114914)

@@ -20,3 +20,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Melandrium dioicum subsp. zetlandicum (Compton) Baker, 1947 (cd_nom 137715)
+- Melandrium dioicum var. zetlandicum Compton, 1920 (cd_nom 148620)
+- Silene dioica subsp. zetlandica (Compton) Clapham, 1962 (cd_nom 141142)

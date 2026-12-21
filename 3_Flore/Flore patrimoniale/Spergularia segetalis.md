@@ -40,3 +40,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Alsine segetalis L., 1753 (cd_nom 81783)
+- Alsine unilateralis Moench, 1794 (cd_nom 81798)
+- Arenaria segetalis (L.) Lam., 1779 (cd_nom 83652)
+- Delia segetalis (L.) Dumort., 1827 (cd_nom 94561)
+- Lepigonum segetale (L.) G.Don, 1839 (cd_nom 105713)
+- Lepigonum segetale (L.) W.D.J.Koch, 1846 (cd_nom 105714)
+- Segetella vulgaris Desv., 1816 (cd_nom 122296)
+- Spergula segetalis (L.) Vill., 1789 (cd_nom 124534)
+- Spergularia exilis Fenzl, 1843 (cd_nom 124558)
+- Spergularia semidecandra Kitt., 1844 (cd_nom 124584)

@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Urtica arcuata Gand., 1880 (cd_nom 128261)
+- Urtica balearica L., 1759 (cd_nom 128264)
+- Urtica chesneyana Blume, 1856 (cd_nom 128266)
+- Urtica cordifolia Moench, 1794 (cd_nom 128267)
+- Urtica dodartii L., 1759 (cd_nom 128269)
+- Urtica glaucescens Gand., 1880 (cd_nom 128272)
+- Urtica insularis Gand., 1880 (cd_nom 128279)
+- Urtica integrifolia Poir., 1798 (cd_nom 128280)
+- Urtica pilulifera var. dodartii (L.) P.Fourn., 1935 (cd_nom 620985)
+- Urtica romana Bubani, 1897 (cd_nom 128295)
+- Urtica trichopoda Gand., 1880 (cd_nom 128297)

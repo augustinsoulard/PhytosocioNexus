@@ -18,3 +18,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : nationale
+
+## Synonymes
+- Duriaea notarisii (Mont.) Bory & Mont. (cd_nom 787756)
+- Sphaerocarpos notarisii Mont., 1838 (cd_nom 786822)

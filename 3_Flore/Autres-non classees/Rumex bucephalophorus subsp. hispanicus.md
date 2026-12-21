@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Bucephalophora aculeata subsp. hispanica (Steinh.) Á.Löve & B.M.Kapoor, 1967 (cd_nom 132323)
+- Rumex bucephalophorus var. hispanicus Steinh., 1838 (cd_nom 151015)

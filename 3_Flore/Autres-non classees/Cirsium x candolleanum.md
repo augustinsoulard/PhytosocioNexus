@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Cirsium x erisithaliforme Rouy, 1905 (cd_nom 91485)
+- Cirsium x oenipontanum Treuinf., 1875 (cd_nom 91551)
+- Cirsium x suberisithales Beck, 1892 (cd_nom 91594)
+- Cnicus x candolleanus (Nägeli) Arcang., 1882 (cd_nom 92000)

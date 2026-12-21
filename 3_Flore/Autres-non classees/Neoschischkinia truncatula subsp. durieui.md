@@ -35,3 +35,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Agrostis delicatula subsp. durieui Rivas Mart., 1980 (cd_nom 130965)
+- Agrostis durieui Boiss. & Reut. ex Gand., 1896 (cd_nom 80619)
+- Agrostis durieui Willk., 1893 (cd_nom 789227)
+- Agrostis hispida Brot., 1804 (cd_nom 80647)
+- Agrostis truncatula sensu Guin., 1978 (cd_nom 80783)
+- Agrostis truncatula subsp. commista Castrov. & Charpin, 1983 (cd_nom 130993)
+- Agrostis truncatula subsp. durieui K.Richt., 1890 (cd_nom 130994)
+- Agrostis truncatula subsp. durieui Nyman, 1882 (cd_nom 130995)
+- Agrostis truncatula subsp. durieui (Boiss. & Reut. ex Gand.) Asch. & Graebn., 1899 (cd_nom 130996)
+- Agrostis truncatula subsp. durieui (Willk.) Asch. & Graebn., 1899 (cd_nom 792119)
+- Agrostis truncatula var. durieui (Boiss. & Reut. ex Gand.) Henriq., 1905 (cd_nom 142998)
+- Agrostis truncatula var. durieui (Willk.) Henriq., 1905 (cd_nom 792120)

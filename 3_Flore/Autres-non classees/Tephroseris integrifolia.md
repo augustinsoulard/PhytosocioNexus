@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cineraria campestris Retz., 1779 (cd_nom 91229)
+- Cineraria heldreichii (Boiss.) Nyman, 1855 (cd_nom 91240)
+- Cineraria integrifolia (L.) L., 1763 (cd_nom 91242)
+- Cineraria pratensis Hoppe ex Rchb., 1832 (cd_nom 620896)
+- Othonna integrifolia L., 1753 (cd_nom 111845)
+- Senecio campestris (Retz.) DC., 1838 (cd_nom 122568)
+- Senecio capitatus subsp. campestris (Retz.) P.Fourn., 1940 (cd_nom 140932)
+- Senecio integrifolius (L.) Clairv., 1811 (cd_nom 122634)
+- Senecio pratensis (Hoppe ex Rchb.) DC., 1838 (cd_nom 122693)
+- Senecio spathulifolius subsp. campestris (Retz.) Bonnier, 1922 (cd_nom 140987)
+- Tephroseris campestris (Retz.) Schur, 1866 (cd_nom 125893)

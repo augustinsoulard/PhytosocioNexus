@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Caucalis fallax var. brevipes Boiss., 1872 (cd_nom 620942)
+- Torilis bracteosa Bianca, 1846 (cd_nom 126847)
+- Torilis nodosa f. homaeocarpa Thell., 1926 (cd_nom 154145)
+- Torilis nodosa f. longipedunculata Porta & Rigo, 1891 (cd_nom 620941)
+- Torilis nodosa subsp. bracteosa (Bianca) Nyman, 1879 (cd_nom 141802)
+- Torilis nodosa subsp. praecox Jury, 1978 (cd_nom 141804)
+- Torilis nodosa var. bracteosa (Bianca) Murb., 1897 (cd_nom 620940)
+- Torilis pseudonodosa Bianca, 1846 (cd_nom 126868)
+- Torilis webbii Jury, 1987 (cd_nom 126879)

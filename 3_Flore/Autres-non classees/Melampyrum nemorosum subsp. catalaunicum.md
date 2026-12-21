@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Melampyrum catalaunicum Freyn, 1884 (cd_nom 160459)
+- Melampyrum nemorosum auct. non L., 1753 p.p. (cd_nom 947812)

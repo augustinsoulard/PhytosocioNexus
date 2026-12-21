@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Lepidium hirtum subsp. oxyotum (DC.) Thell., 1906 (cd_nom 137226)
+- Lepidium humifusum Req., 1825 (cd_nom 105632)
+- Lepidium scapiflorum (Viv.) P.Fourn., 1936 (cd_nom 105675)
+- Nasturtiastrum humifusum (Req.) Gillet & Magne, 1863 (cd_nom 109383)
+- Nasturtium humifusum (Req.) Kuntze, 1891 (cd_nom 109413)
+- Thlaspi scapiflorum Viv., 1825 (cd_nom 126397)

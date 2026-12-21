@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Hymenophyllum repens Dulac, 1867 (cd_nom 103172)
+- Trichomanes pulchellum Salisb., 1796 (cd_nom 127175)
+- Trichomanes tunbrigense L., 1753 (cd_nom 127179)

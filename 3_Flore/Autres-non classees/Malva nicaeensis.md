@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Althaea nicaeensis (All.) Alef., 1862 (cd_nom 81855)
+- Malva circinnata Viv., 1825 (cd_nom 107240)
+- Malva excelsa C.Presl, 1822 (cd_nom 107251)
+- Malva montana Grossh., 1932 (cd_nom 107279)
+- Malva setosa Moench, 1802 (cd_nom 107314)

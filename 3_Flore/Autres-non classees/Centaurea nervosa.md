@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Centaurea ferdinandi Gren., 1847 (cd_nom 89594)
+- Centaurea flosculosa Balb. ex Willd., 1803 (cd_nom 89597)
+- Centaurea nervosa subsp. ferdinandi (Gren.) Nyman, 1879 (cd_nom 132944)
+- Centaurea phrygia var. helvetica Gaudin, 1829 (cd_nom 145337)
+- Centaurea plumosa (Lam.) A.Kern., 1872 (cd_nom 89667)
+- Centaurea uniflora proles ferdinandi (Gren.) Rouy, 1905 (cd_nom 152963)
+- Centaurea uniflora subsp. ferdinandi (Gren.) Bonnier, 1923 (cd_nom 133022)
+- Centaurea uniflora subsp. nervosa (Willd.) Bonnier & Layens, 1894 (cd_nom 133023)
+- Centaurea uniflora subsp. thomasiana (Gremli) Vacc. (cd_nom 160408)
+- Centaurea uniflora var. ambigua (Gaudin) Briq. & Cavill., 1931 (cd_nom 145364)
+- Centaurea uniflora var. helvetica (Gaudin) Briq. & Cavill., 1931 (cd_nom 145365)
+- Centaurea uniflora var. nervosa (Willd.) Burnat, 1902 (cd_nom 145366)
+- Jacea nervosa (Willd.) Á.Löve & D.Löve, 1961 (cd_nom 103968)
+- Jacea plumosa Lam., 1779 (cd_nom 619049)

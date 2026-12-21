@@ -40,3 +40,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Serapias elongata Tod., 1879 (cd_nom 122796)
+- Serapias laxiflora var. parviflora (Parl.) Rchb.f., 1850 (cd_nom 1053830)
+- Serapias lingua subsp. occultata (J.Gay ex Cavalier) Bonnier & Layens, 1894 (cd_nom 141003)
+- Serapias occultata J.Gay ex Cavalier, 1848 (cd_nom 122823)
+- Serapias occultata J. Gay, 1836 (cd_nom 162460)
+- Serapias parviflora subsp. occultata (J.Gay ex Cavalier) Maire & Weiller, 1960 (cd_nom 141010)
+- Serapiastrum parviflorum (Parl.) A.A.Eaton, 1908 (cd_nom 122884)

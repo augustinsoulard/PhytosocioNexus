@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium x rivulare Čelak. ex Sagorski & C.K.Schneid., 1881 (cd_nom 96401)
+- Epilobium x treuinfelsianum Ausserd., 1883 (cd_nom 96421)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Amoria micheliana (Savi) C.Presl, 1831 (cd_nom 82153)
+- Amoria nigrescens Fourr., 1868 (cd_nom 82154)
+- Trifolium macropodum Guss., 1844 (cd_nom 127376)
+- Trifolium michelianum var. minus Rouy, 1899 (cd_nom 152186)
+- Trifolium vaillantii Loisel., 1809 (cd_nom 127511)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Carex granitica Braun-Blanq., 1945 (cd_nom 88548)
+- Carex sempervirens subsp. granitica (Braun-Blanq.) Vicioso, 1959 (cd_nom 132808)
+- Carex sempervirens var. aurigerana Marcailhou, 1894 (cd_nom 145226)
+- Carex sempervirens var. pseudotristis Domin, 1931 (cd_nom 145227)
+- Carex sempervirens var. schkuhriana sensu Guin. & R.Vilm., 1978 (cd_nom 145228)

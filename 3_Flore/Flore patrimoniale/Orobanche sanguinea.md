@@ -40,3 +40,10 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche crinita Viv., 1824 (cd_nom 111518)
+- Orobanche loti-cytisoides F.W.Schultz, 1830 (cd_nom 111597)
+- Orobanche nebrodensis Tineo, 1844 (cd_nom 111618)
+- Orobanche sanguinea proles crinita (Viv.) Rouy, 1909 (cd_nom 153577)
+- Orobanche sanguinea var. crinita (Viv.) Gamisans, 1985 (cd_nom 149122)

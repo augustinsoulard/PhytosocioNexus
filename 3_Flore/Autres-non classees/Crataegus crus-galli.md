@@ -35,3 +35,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crataegus barretiana Sarg., 1908 (cd_nom 92825)
+- Crataegus bellica Sarg., 1913 (cd_nom 92827)
+- Crataegus calcarigena Salisb., 1796 (cd_nom 92832)
+- Crataegus crus-galli var. pyracanthifolia Aiton, 1789 (cd_nom 154339)
+- Crataegus crus-galli var. splendens W.T.Aiton, 1811 (cd_nom 154340)
+- Crataegus exigua Sarg., 1903 (cd_nom 92850)
+- Crataegus leptophylla Sarg., 1908 (cd_nom 92869)
+- Crataegus pachyphylla Sarg., 1908 (cd_nom 92884)
+- Mespilus crus-galli (L.) Du Roi, 1771 (cd_nom 108414)
+- Mespilus cuneifolia Moench, 1794 (cd_nom 108415)

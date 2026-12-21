@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Poa annua proles exilis (Tomm. ex Freyn) Rouy, 1913 (cd_nom 153646)
+- Poa annua subsp. exilis (Tomm. ex Freyn) Murb. ex Asch. & Graebn., 1900 (cd_nom 138947)
+- Poa annua subsp. remotiflora (Hack.) J.T.Jansen & Wacht., 1951 (cd_nom 138951)
+- Poa annua var. exilis Tomm. ex Freyn, 1878 (cd_nom 149602)
+- Poa annua var. laxiflora Sennen, 1911 (cd_nom 149606)
+- Poa annua var. plicata Sennen, 1911 (cd_nom 149610)
+- Poa annua var. remotiflora Batt. & Trab., 1895 (cd_nom 620233)
+- Poa exilis (Freyn) Murb. ex E.G.Camus, 1900 (cd_nom 114198)
+- Poa remotiflora (Batt. & Trab.) Murb., 1900 (cd_nom 114351)

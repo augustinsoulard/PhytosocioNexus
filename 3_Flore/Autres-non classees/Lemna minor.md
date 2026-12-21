@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hydrophace minor (L.) Bubani, 1902 (cd_nom 103144)
+- Lemna minima Thuill. ex P.Beauv., 1816 (cd_nom 639293)
+- Lenticula minima (Chevall.) Kurz, 1867 (cd_nom 105463)
+- Lenticula minor (L.) Scop., 1771 (cd_nom 105464)
+- Lenticula minor var. minima Chevall., 1827 (cd_nom 1048282)
+- Lenticula vulgaris Delarbre, 1800 (cd_nom 105468)
+- Lenticula vulgaris Lam., 1779 (cd_nom 105469)
+- Lenticularia monorhiza Friche-Joset & Montandon, 1856 (cd_nom 105470)

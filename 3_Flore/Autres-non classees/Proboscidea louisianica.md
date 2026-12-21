@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Martynia alternifolia Lam., 1786 (cd_nom 107414)
+- Martynia louisianica Mill., 1768 (cd_nom 107416)
+- Martynia proboscidea Gloxin, 1785 (cd_nom 107419)

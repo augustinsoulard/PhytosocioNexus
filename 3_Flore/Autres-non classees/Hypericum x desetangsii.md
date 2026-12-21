@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Hypericum acutum subsp. desetangsii (Lamotte) Rouy & Foucaud, 1896 (cd_nom 136733)
+- Hypericum quadrangulum subsp. desetangsii (Lamotte) Tourlet, 1903 (cd_nom 136746)
+- Hypericum quadrangulum subsp. desetangsii (Lamotte) Nyman, 1889 (cd_nom 136764)
+- Hypericum x mixtum Des Moul., 1867 (cd_nom 980529)

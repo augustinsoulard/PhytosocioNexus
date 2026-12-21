@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hecatonia platanifolia (L.) Schur, 1877 (cd_nom 100775)
+- Ranula platanifolia (L.) Fourr., 1868 (cd_nom 116883)
+- Ranunculus aconitifolius proles dealbatus (Lapeyr.) Rouy & Foucaud, 1893 (cd_nom 153782)
+- Ranunculus aconitifolius proles platanifolius (L.) Rouy & Foucaud, 1893 (cd_nom 153785)
+- Ranunculus aconitifolius subsp. platanifolius (L.) Berher, 1887 (cd_nom 139604)
+- Ranunculus aconitifolius var. dealbatus P.Fourn., 1936 (cd_nom 150404)
+- Ranunculus aconitifolius var. dealbatus (Lapeyr.) DC., 1817 (cd_nom 150405)
+- Ranunculus aconitifolius var. platanifolius (L.) DC., 1817 (cd_nom 150409)
+- Ranunculus dealbatus Lapeyr., 1813 (cd_nom 116995)

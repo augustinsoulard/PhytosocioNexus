@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Acer acutifolium St.-Lag., 1889 (cd_nom 79727)
+- Acer dobrudschae Pax, 1886 (cd_nom 79744)
+- Acer platanifolium Stokes, 1812 (cd_nom 79778)
+- Acer platanoides 'Reitenbachii' (cd_nom 718848)
+- Acer platanoides subsp. platanoides L., 1753 (cd_nom 130717)
+- Acer reitenbachii hort. ex Dippel, 1892 (cd_nom 718873)
+- Acer rotundum Dulac, 1867 (cd_nom 79786)
+- Acer schwedleri hort. ex K.Koch, 1893 (cd_nom 79789)
+- Euacer platanoides (L.) Opiz, 1852 (cd_nom 97395)

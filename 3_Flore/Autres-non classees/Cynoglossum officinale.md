@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cynoglossum hybridum Thuill., 1799 (cd_nom 93832)
+- Cynoglossum ruderale Salisb., 1796 (cd_nom 93845)
+- Cynoglossum vulgare Bubani, 1897 (cd_nom 93851)

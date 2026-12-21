@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-**Syn**. : Ass. à [[Potamogeton fluitans]] et [[Vallisneria spiralis]] Braun-Blanq. 1931.
 
 **Description :** Végétation herbacée vivace submergée formant un herbier dominé par [[Vallisneria spiralis]], aux longues feuilles allongées caractéristiques.
 
@@ -23,3 +22,6 @@ sources:
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Potamo%20nodosi-Vallisnerietum%20spiralis.png)
+
+## Synonymes
+- Ass. à [[Potamogeton fluitans]] et [[Vallisneria spiralis]] Braun-Blanq. 1931

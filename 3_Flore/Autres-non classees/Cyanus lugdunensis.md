@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea angustifolia auct. non Mill., 1768 (cd_nom 89520)
+- Centaurea lugdunensis Jord., 1847 (cd_nom 89633)
+- Centaurea montana subsp. lugdunensis (Jord.) Gugler, 1907 (cd_nom 132938)
+- Centaurea montana subsp. lugdunensis (Jord.) P.Fourn., 1940 (cd_nom 132939)
+- Centaurea triumfetti subsp. lugdunensis (Jord.) Dostál, 1976 (cd_nom 133017)

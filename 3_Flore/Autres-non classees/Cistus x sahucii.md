@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Cistanthemum sahucii (H.J.Coste & Soulié) P.Fourn., 1936 (cd_nom 130208)
+- x Halimiocistus sahucii (H.J.Coste & Soulié) Janch., 1939 (cd_nom 130312)

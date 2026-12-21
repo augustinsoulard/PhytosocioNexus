@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Isoetes variabilis proles boryana (Durieu) Rouy, 1913 (cd_nom 153384)
+- Isoetes variabilis subsp. boryana (Durieu) P.Fourn., 1934 (cd_nom 136875)
+- Isoetes velata var. boryana (Durieu) M.I.Romero & Real, 2005 (cd_nom 719343)

@@ -49,3 +49,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Jalapa congesta Moench, 1794 (cd_nom 104008)
+- Jalapa officinalis Crantz, 1766 (cd_nom 104010)
+- Mirabilis dichotoma L. ex Gaterau, 1789 (cd_nom 108626)
+- Mirabilis dichotoma L., 1759 (cd_nom 108627)
+- Mirabilis jalapa f. odorata (L.) Heimerl, 1896 (cd_nom 634911)
+- Mirabilis odorata L., 1755 (cd_nom 108630)
+- Mirabilis pubescens Zipp. ex Span., 1841 (cd_nom 108631)
+- Mirabilis xalapa Noronha, 1790 (cd_nom 108633)
+- Nyctago jalapa (L.) DC., 1805 (cd_nom 109745)
+- Nyctago versicolor Salisb., 1796 (cd_nom 109747)

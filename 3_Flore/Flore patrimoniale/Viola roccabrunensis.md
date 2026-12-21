@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Viola hymettia auct. non Boiss. & Heldr, 1854, sensu Espeut, 1999. (cd_nom 621304)
+- Viola tricolor f. olyssiponensis auct. non Rouy, sensu A.Albert & Jahand., 1908 (cd_nom 621305)

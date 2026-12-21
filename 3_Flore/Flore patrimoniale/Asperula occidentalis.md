@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Asperula cynanchica subsp. occidentalis (Rouy) Stace, 1989 (cd_nom 131770)
+- Asperula occidentalis var. cynanchiciformis Rouy, 1903 (cd_nom 143944)
+- Asperula occidentalis var. galiiformis Rouy, 1903 (cd_nom 143945)
+- Cynanchica pyrenaica subsp. occidentalis (Rouy) P.Caputo & Del Guacchio, 2020 (cd_nom 1076922)
+- x Asperugalium occidentale (Rouy) P.Fourn., 1939 (cd_nom 130181)

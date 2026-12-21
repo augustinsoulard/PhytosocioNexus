@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Bulbocodium requienii (Parl.) Kuntze, 1891 (cd_nom 86943)
+- Romulea atroviolacea Jord., 1903 (cd_nom 117887)
+- Romulea requienii var. parviflora Bég., 1905 (cd_nom 150604)
+- Trichonema requienii (Parl.) Marsilly, 1872 (cd_nom 127187)

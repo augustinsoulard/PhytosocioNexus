@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ankylobus hamosus (L.) Steven, 1856 (cd_nom 82773)
+- Astragalus ancistron Pomel, 1874 (cd_nom 84794)
+- Astragalus brachyceras Ledeb., 1822 (cd_nom 84807)
+- Astragalus buceras Willd. ex Schltdl., 1813 (cd_nom 84808)
+- Astragalus dorcoceras Bunge, 1868 (cd_nom 84833)
+- Astragalus hamosus subsp. brachyceras (Ledeb.) Batt., 1889 (cd_nom 131912)
+- Astragalus hamosus var. buceras (Willd. ex Schltdl.) Rouy, 1899 (cd_nom 144035)
+- Astragalus volubilitanus J.Braun & Maire, 1925 (cd_nom 84923)
+- Hamaria uncinata Fourr., 1868 (cd_nom 100738)
+- Hamosa astragalus Medik., 1787 (cd_nom 100740)
+- Tragacantha hamosa (L.) Kuntze, 1891 (cd_nom 126976)

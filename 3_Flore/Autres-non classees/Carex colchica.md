@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Carex arenaria subsp. colchica (J.Gay) Nyman, 1882 (cd_nom 132649)
+- Carex arenaria subsp. ligerica (J.Gay) Bonnier & Layens, 1894 (cd_nom 132650)
+- Carex ligerica J.Gay, 1838 (cd_nom 88631)
+- Carex ligerica Guépin ex Boreau, 1859 (cd_nom 162369)
+- Carex schreberi auct. non Schrank, 1789, sensu Desv., 1827 (cd_nom 88860)

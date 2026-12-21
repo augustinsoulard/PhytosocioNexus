@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Papaver confine Jord., 1861 (cd_nom 112300)
+- Papaver dubium proles lecoqii (Lamotte) Rouy & Foucaud, 1893 (cd_nom 153594)
+- Papaver dubium subsp. confine (Jord.) Hörandl, 1994 (cd_nom 984973)
+- Papaver dubium subsp. lecoqii (Lamotte) Syme, 1863 (cd_nom 138566)
+- Papaver dubium var. confine (Jord.) Rouy & Foucaud, 1893 (cd_nom 149227)
+- Papaver dubium var. lecoqii (Lamotte) Fedde, 1909 (cd_nom 620092)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 7
+
+## Synonymes
+- Hieracium alpinum subsp. halleri (Vill.) Zahn, 1908 (cd_nom 135370)
+- Hieracium alpinum subsp. halleri (Vill.) Čelak., 1871 (cd_nom 135371)
+- Hieracium hybridum Vill., 1789 (cd_nom 997243)

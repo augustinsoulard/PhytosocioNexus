@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Ranunculus pyrenaeus subsp. pyrenaeus L., 1771 (cd_nom 620420)
+- Ranunculus pyrenaeus var. bupleurifolius Lapeyr., 1813 (cd_nom 150515)

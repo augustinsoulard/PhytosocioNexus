@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Schoenoplectus mucronatus (L.) Palla, 1888 (cd_nom 121552)
+- Schoenoplectus mucronatus subsp. mucronatus (L.) Palla, 1888 (cd_nom 674659)
+- Scirpus glomeratus Scop., 1771 (cd_nom 121721)
+- Scirpus javanus Nees, 1834 (cd_nom 121732)
+- Scirpus mucronatus L., 1753 (cd_nom 121751)
+- Scirpus muticus D.Don, 1825 (cd_nom 121755)

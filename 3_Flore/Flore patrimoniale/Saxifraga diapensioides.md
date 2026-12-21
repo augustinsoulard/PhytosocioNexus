@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Chondrosea diapensioides (Bellardi) Haw., 1821 (cd_nom 90979)
+- Evaiezoa diapensioides (Bellardi) Raf., 1837 (cd_nom 97878)
+- Saxifraga glauca Clairv., 1811 (cd_nom 121063)

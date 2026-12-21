@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Primula bonjeanii Huguenin (cd_nom 115840)
+- Primula latifolia subsp. pedemontana (E.Thomas ex Gaudin) Rouy, 1908 (cd_nom 139372)
+- Primula pedemontana subsp. pedemontana E.Thomas ex Gaudin, 1828 (cd_nom 139380)
+- Primula viscosa subsp. pedemontana Bonnier & Layens, 1894 (cd_nom 139390)
+- Primula viscosa subsp. pedemontana (Gaudin) Arcang., 1882 (cd_nom 139391)

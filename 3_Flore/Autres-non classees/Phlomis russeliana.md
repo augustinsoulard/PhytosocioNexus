@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Phlomis lunariifolia var. russeliana Sims, 1825 (cd_nom 965822)

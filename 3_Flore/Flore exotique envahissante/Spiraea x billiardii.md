@@ -27,3 +27,8 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : J
+
+## Synonymes
+- Spiraea x bellardii hort. (cd_nom 124681)
+- Spiraea x eximia K.Koch, 1869 (cd_nom 124686)
+- Spiraea x pseudosalicifolia Silverside, 1990 (cd_nom 124692)

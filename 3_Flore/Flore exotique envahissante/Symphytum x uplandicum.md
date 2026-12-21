@@ -32,3 +32,9 @@ sources:
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Symphytum peregrinum auct. non Ledeb., 1820 (cd_nom 719167)
+- Symphytum x coeruleum Petitm. ex Thell., 1907 (cd_nom 125366)
+- Symphytum x densiflorum Buckn., 1912 (cd_nom 1011462)
+- Symphytum x discolor Buckn., 1912 (cd_nom 1011461)

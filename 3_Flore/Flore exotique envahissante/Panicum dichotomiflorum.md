@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Modérée ; Pyrénées : Non envahissante ; Méd. Occ. : Alerte ; Méd. PACA : Alerte ; Massif Central : Modérée ; Alpine : Prévention
 
 **Description** :
-- ** Port** : plante annuelle en touffes isolées.
+- **Port** : plante annuelle en touffes isolées.
 - **Confusions possibles** : avec les autres panics (7 espèces en France méditerranéenne continentale, tous exotiques sauf *Panicum repens*) dont la détermination est délicate. *P. dichotomiflorum* se distingue par ses gaines presque glabres.
 
 **Milieux** : **Berges et ripisylves**
@@ -43,9 +43,9 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Aucun impact écologique n'est recensé actuellement dans les milieux naturels.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le panic à fleurs dichotomes est une adventice importante des cultures de maïs pouvant avoir des impacts agricoles plus ou moins importants (Fried, 2012).
+**Impacts écologiques** : **D'après la bibliographie:** Aucun impact écologique n'est recensé actuellement dans les milieux naturels.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le panic à fleurs dichotomes est une adventice importante des cultures de maïs pouvant avoir des impacts agricoles plus ou moins importants (Fried, 2012).
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion du panic capillaire** : ne pas accepter de recevoir de la terre dont on ignore la provenance.
@@ -62,7 +62,8 @@ sources:
 - **GT IBMA, 2016**. *Panicum dichotomiflorum *[en ligne]. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France et Onema. Disponible sur : http://especes-exotiques-envahissantes.fr/espece/panicum-dichotomiflorum/
 - **Maslo S., Šarić Š., 2016**. Fall panicgrass *Panicum dichotomiflorum* Michx.-a new alien species in the flora of Bosnia and Herzegovina. *Herbologia* 16: 15-21.
 - **Verloove F., 2001**. A revision of the genus *Panicum* (Poaceae, Paniceae) in Belgium. *Systematics and Geography of Plants* 53-72.
-- *Auteurs CBNMed : MLB, KD, MH, CC, CS Révision : 2021*
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=112130)
 

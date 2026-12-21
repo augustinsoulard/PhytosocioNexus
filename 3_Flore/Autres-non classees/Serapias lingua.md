@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Helleborine lingua (L.) Pers., 1807 (cd_nom 101166)
+- Orchis lingua (L.) Scop., 1771 (cd_nom 110902)
+- Serapias glabra auct. non Lapeyr., 1813 (cd_nom 1053735)
+- Serapias hirsuta Lapeyr., 1813 (cd_nom 122804)
+- Serapiastrum lingua (L.) A.A.Eaton, 1908 (cd_nom 122882)

@@ -33,7 +33,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Modérée ; Pyrénées : Modérée ; Méd. Occ. : Modérée ; Méd. PACA : Modérée ; Massif Central : Modérée ; Alpine : Modérée
 
 **Description** :
-- ** Port** : plante herbacée annuelle robuste, à port en colonne.
+- **Port** : plante herbacée annuelle robuste, à port en colonne.
 - **Confusions possibles** : avec les autres vergerettes (*Erigeron *spp. incluant *Conyza *spp. : 15 espèces présentes en zone méditerranéenne française continentale, dont 8 exotiques) et en particulier *Erigeron blackei*, *Erigeron bonariensis*, *Erigeron floribundus* et *Erigeron sumatrensis*, dont il se distingue par ses ligules plus longues (visibles) et ses feuilles à soies étalées.
 
 **Milieux** : **Berges et ripisylves ; Dunes côtières et plages de sable ; Milieux agricoles ; Milieux anthropiques**
@@ -44,15 +44,15 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le conyze du Canada est une espèce pionnière qui a un fort pouvoir de colonisation (grande production de graines et propriétés allélopathiques), qui lui permet de dominer des communautés rudérales. Les composés allélopathiques qu'il produit ont un effet négatif sur la germination des graines et la croissance des plantules des autres espèces herbacées indigènes. De plus, il peut modifier les communautés microbiennes du sol. Il colonise en général les milieux anthropiques, mais également certains milieux naturels comme les berges de rivières et les dunes. Néanmoins, son développement dans ces milieux est peut être plus une conséquence de leur dégradation qu’une cause.
-**Impacts sanitaires** : **D'après la bibliographie : **Le conyze du Canada produit de grandes quantités de pollen qui peut être allergène pour les personnes sensibles.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le conyze du Canada est une mauvaise herbe recensée dans plus de 40 cultures dans 70 pays (notamment dans les vergers, vignes, prairies, foresterie, maraichage, horticulture, cultures de thé, canne à sucre, ananas, coton, soja, maïs, betterave, etc.). Il entre en compétition avec les cultures notamment par allélopathie, et il est résistant à plusieurs herbicides. C'est également un hôte de plusieurs ravageurs et maladies des cultures.
-**Aspects positifs** : **D'après la bibliographie : **Le conyze du Canada est utilisé comme plante médicinale.
+**Impacts écologiques** : **D'après la bibliographie:** Le conyze du Canada est une espèce pionnière qui a un fort pouvoir de colonisation (grande production de graines et propriétés allélopathiques), qui lui permet de dominer des communautés rudérales. Les composés allélopathiques qu'il produit ont un effet négatif sur la germination des graines et la croissance des plantules des autres espèces herbacées indigènes. De plus, il peut modifier les communautés microbiennes du sol. Il colonise en général les milieux anthropiques, mais également certains milieux naturels comme les berges de rivières et les dunes. Néanmoins, son développement dans ces milieux est peut être plus une conséquence de leur dégradation qu’une cause.
+**Impacts sanitaires** : **D'après la bibliographie:** Le conyze du Canada produit de grandes quantités de pollen qui peut être allergène pour les personnes sensibles.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le conyze du Canada est une mauvaise herbe recensée dans plus de 40 cultures dans 70 pays (notamment dans les vergers, vignes, prairies, foresterie, maraichage, horticulture, cultures de thé, canne à sucre, ananas, coton, soja, maïs, betterave, etc.). Il entre en compétition avec les cultures notamment par allélopathie, et il est résistant à plusieurs herbicides. C'est également un hôte de plusieurs ravageurs et maladies des cultures.
+**Aspects positifs** : **D'après la bibliographie:** Le conyze du Canada est utilisé comme plante médicinale.
 
 **Gestion** :
 - **Prévention** : **Éviter de laisser le sol à nu** dans les terrains envahis par la plante, semer des espèces indigènes couvrantes adaptées au milieu. Lorsque des cultures ne sont pas utilisées ou abandonnées, il est conseillé de **semer des poacées**, car les astéracées et les fabacées peuvent favoriser l'installation de l'érigéron crépu et du conyze du Canada.
 - **Méthodes de contrôle ou d’éradication manuelles** : L'**arrachage manuel** est possible pour gérer les populations de conyze du Canada dans les petites stations. Il doit être réalisé avant la maturation des fruits. Il faut enlever l'intégralité des racines (ce qui est plus facile si le sol est humide). Ces opérations doivent être répétées toutes les 3-4 semaines de mai à octobre et durant plusieurs années.
-- **Méthodes de contrôle ou d’éradication mécaniques** : Le **labour** et le** travail du sol** permettent de détruire les rosettes de conyze du Canada. La **fauche** doit être réalisée avant la floraison, et répétée très régulièrement et pendant plusieurs années.
+- **Méthodes de contrôle ou d’éradication mécaniques** : Le **labour** et le **travail du sol** permettent de détruire les rosettes de conyze du Canada. La **fauche** doit être réalisée avant la floraison, et répétée très régulièrement et pendant plusieurs années.
 - **Méthodes de contrôle ou d’éradication chimiques** : Le conyze du Canada est sensible au 2,4-D et au dicamba. Certaines populations sont devenues résistantes à certains herbicides dont le paraquat, les triazines, le chlorsulfuron, le glyphosate, le diquat, le linuron, le terbacil, etc. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Le **paillage** ou l'**utilisation de cultures** de couverture (trèfle, orge) permet de gérer les populations de conyze du Canada. Des recherches ont été effectuées sur le **diptère** *Procecidochares australis* et le **coléoptère** *Agrilus pulchellus* (orginaires d'Amérique) comme agents de lutte biologique, mais celles-ci n'ont pas aboutit.
 - **Méthodes inefficaces ou inappropriées** : Les mesures de gestion réalisées à une mauvaise période (durant la floraison / fructification) favorisent la dispersion des vergerettes.
@@ -76,9 +76,9 @@ sources:
 - **Weaver S.E., 2001.** The biology of Canadian weeds. 115. *Conyza canadensis*. *Canadian Journal of Plant Science,* 81: 867-875.
 - **Zambettakis C., 2009.** Vergerette du Canada. CBN Brest, 4 p. Disponible sur : http://www.cbnbrest.fr/site/pdf/vergerette.pdf
 
-**Citation recommandée** : **CBNMed, 2021**. Erigeron canadensis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Erigeron canadensis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=96749)
 
@@ -100,3 +100,23 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Caenotus canadensis (L.) Raf., 1837 (cd_nom 87183)
+- Caenotus pusillus Raf., 1837 (cd_nom 87184)
+- Conyza canadensis (L.) Cronquist, 1943 (cd_nom 92379)
+- Conyza canadensis var. glabrata (A.Gray) Cronquist, 1947 (cd_nom 772394)
+- Conyza canadensis var. pusilla (Nutt.) Cronq., 1943 (cd_nom 632694)
+- Conyzella canadensis (L.) Rupr., 1869 (cd_nom 92409)
+- Erigeron canadensis var. canadensis L. (cd_nom 773276)
+- Erigeron canadensis var. pusillus (Nutt.) B.Boivin, 1972 (cd_nom 772395)
+- Erigeron myriocephalus Rech.f. & Edelb., 1955 (cd_nom 96788)
+- Erigeron paniculatus Lam., 1779 (cd_nom 96792)
+- Erigeron pusillus Nutt., 1818 (cd_nom 96799)
+- Erigeron ruderalis Salisb., 1796 (cd_nom 96804)
+- Erigeron setiferus Post ex Boiss., 1888 (cd_nom 96809)
+- Inula canadensis (L.) Bernh., 1800 (cd_nom 103601)
+- Leptilon canadense (L.) Britton, 1898 (cd_nom 772191)
+- Leptilon pusillum (Nutt.) Britton, 1912 (cd_nom 634420)
+- Marsea canadensis (L.) V.M.Badillo, 1946 (cd_nom 107402)
+- Tessenia canadensis (L.) Bubani, 1899 (cd_nom 125922)

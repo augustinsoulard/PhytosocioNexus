@@ -40,11 +40,11 @@ sources:
 **Phénologie** :
 - **Floraison** : **J** **F** **M** A M J J A S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Les incendies conduisent à la libération massive de graines et stimulent leur germination, ce qui conduit à des populations de semis denses. La végétation indigène est rapidement étouffée.
+**Impacts écologiques** : **D'après la bibliographie:** Les incendies conduisent à la libération massive de graines et stimulent leur germination, ce qui conduit à des populations de semis denses. La végétation indigène est rapidement étouffée.
 
 Cette espèce forment des fourrés d'arbustes denses et impénétrables, ce qui réduit la richesse spécifique en espèces indigènes, affectant la faune, réduisant les ressources en eau de surface et augmentant les risques d'incendie. *Hakea sericea* modifie aussi fortement la structure de la végétation ce qui conduit à réduire l'abondance et la diversité des oiseaux indigènes, et affecte la structure des communautés d'arthropodes.
-**Impacts sanitaires** : **D'après la bibliographie : ***Hakea sericea*, de par sa forte inflammabilité, amplifie le risque incendie menaçant la sécurité des biens et des personnes.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Grâce à sa croissance rapide et ses formations denses, cette espèce gène la pratique de certaines activités agricoles (pastoralisme par exemple) et activités récréatives (randonnées, VTT, etc.).
+**Impacts sanitaires** : **D'après la bibliographie:** *Hakea sericea*, de par sa forte inflammabilité, amplifie le risque incendie menaçant la sécurité des biens et des personnes.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Grâce à sa croissance rapide et ses formations denses, cette espèce gène la pratique de certaines activités agricoles (pastoralisme par exemple) et activités récréatives (randonnées, VTT, etc.).
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce. L'hakéa soyeux est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêtés ministériels** du 14 février 2018 puis du 2 mars 2023 portant mise à jour de la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -58,7 +58,7 @@ différents agents de lutte biologique ont été lâchés depuis les années 197
 deux autres agents ont été introduits plus récemment (2001 et 2006) pour renforcer le contrôle biologique : *Aphanasium australe* un coléoptère qui détruit les parties végétatives des plantes, et *Dicomada rufa* un autre coléoptère qui attaque les boutons floraux.
 
 **Attention! La lutte biologique avec ces agents biologiques ne peut être envisagée en France, du fait des risques induits par leur introduction qui n'ont pas encore été étudiés par les organismes de recherche habilités. **L'impact de l'introduction de ces nouvelles espèces exotiques sur le territoire métropolitain (notamment vis à vis de la biodiversité locale) n'est à ce jour pas caractérisé.**
-**
+
 - **Méthodes inefficaces ou inappropriées** : Ne pas entreprendre une action sans suivi régulier. Le passage de **feux** intenses et répétés dans le cadre d'une gestion de l'hakéa peut avoir des conséquences néfastes pour l'écosystème.
 - **Gestion des déchets** : L'**incinération** ou éventuellement l'**enfouissement de la biomasse broyée** dans des fosses de plus de 2 m de profondeur si peu d'individus sont les solutions recommandées.
 
@@ -88,9 +88,9 @@ Les graines résistent à une température de 110°C pendant 4 heures.
 - **Tison J., Jauzein P. & Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.). 2078 p.
 - **Weber E., 2003.** Invasive plant species of the world – a reference guide to environmental weeds. CABI Publishing. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Hakea sericea [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Hakea sericea* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, LF, KD, MH, CC, CS
-**Révision** : 2022*
+**Révision** : 2022
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=100714)
 
@@ -98,3 +98,10 @@ Les graines résistent à une température de 110°C pendant 4 heures.
 
 * **Indigénat (TAXREF v18)** : I
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Banksia tenuifolia Salisb., 1796 (cd_nom 85524)
+- Conchium aciculare Sm. ex Vent., 1805 (cd_nom 619569)
+- Hakea acicularis (Sm. ex Vent.) Knight, 1809 (cd_nom 100711)
+- Hakea tenuifolia (Salisb.) Britten, 1916 (cd_nom 100715)
+- Hakea tenuifolia Dum.Cours., 1805 (cd_nom 100716)

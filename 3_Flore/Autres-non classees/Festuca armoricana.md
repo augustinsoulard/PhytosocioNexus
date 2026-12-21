@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca duriuscula var. hirsuta Ferrary, 1835 (cd_nom 146716)
+- Festuca duriuscula var. marina Mabille, 1864 (cd_nom 146726)
+- Festuca ophioliticola subsp. armoricana (Kerguélen) Auquier, 1977 (cd_nom 134568)

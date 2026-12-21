@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asphodelus approximatus Gren., 1855 (cd_nom 159978)
+- Asphodelus cirerae Sennen, 1936 (cd_nom 84347)
+- Asphodelus fistulosus proles approximatus (Gren. ex K.Richt.) Rouy, 1910 (cd_nom 152785)
+- Asphodelus fistulosus subsp. approximatus Gren. ex K.Richt., 1890 (cd_nom 131787)
+- Asphodelus fistulosus subsp. cirerae (Sennen) Romo, 1994 (cd_nom 1049835)
+- Asphodelus fistulosus var. approximatus (Gren. ex K. Richt.) P. Fourn., 1935 (cd_nom 143952)
+- Asphodelus fistulosus var. grandiflorus Gren., 1855 (cd_nom 143953)

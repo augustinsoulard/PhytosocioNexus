@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lotus corniculatus var. delortii (Timb.-Lagr. ex F.W.Schultz) Rouy, 1899 (cd_nom 148420)
+- Lotus corniculatus var. pilosus Rouy, 1899 (cd_nom 148424)
+- Lotus delortii Timb.-Lagr. ex F.W.Schultz, 1852 (cd_nom 106660)
+- Lotus pilosus Jord., 1852 (cd_nom 106701)

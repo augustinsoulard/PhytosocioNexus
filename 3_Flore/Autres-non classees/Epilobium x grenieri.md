@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Epilobium nitidum Saut., 1866 (cd_nom 96213)
+- Epilobium x salicifolium Facchini, 1855 (cd_nom 96406)

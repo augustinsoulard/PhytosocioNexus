@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Arrostia paniculata (L.) Raf., 1837 (cd_nom 83928)
+- Gypsophila parviflora Moench, 1794 (cd_nom 100679)

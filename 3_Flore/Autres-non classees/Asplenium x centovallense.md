@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Asplenium adiantum-nigrum nothosubsp. centovallense (D.E.Mey.) Fraser-Jenk. & Parris, 2021 (cd_nom 1042565)

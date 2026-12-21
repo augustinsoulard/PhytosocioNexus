@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Myricaria alopecuroides Schrenk ex Fisch. & C.A.Mey., 1841 (cd_nom 109134)
+- Myricaria germanica subsp. alopecuroides (Schrenk ex Fisch. & C.A.Mey.) Kitam., 1960 (cd_nom 949274)
+- Myricaria germanica var. bracteata (Royle) Franch., 1883 (cd_nom 148834)

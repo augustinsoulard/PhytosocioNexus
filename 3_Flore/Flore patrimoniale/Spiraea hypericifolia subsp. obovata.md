@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Spiraea crenata var. hispanica Willd., 1799 (cd_nom 954177)
+- Spiraea cuneifolia Sennen & Elías, 1928 (cd_nom 124633)
+- Spiraea flabellata Bertol. ex Guss., 1826 (cd_nom 124637)
+- Spiraea hispanica Ortega, 1784 (cd_nom 124642)
+- Spiraea hispanica (Willd.) Hoffmanns. & Link, 1840 (cd_nom 124643)
+- Spiraea hispanica Ortega ex C.Vicioso, 1946 (cd_nom 124644)
+- Spiraea hypericifolia auct. non L., 1753 (cd_nom 124645)
+- Spiraea hypericifolia subsp. obovata (Waldst. & Kit. ex Willd.) Dostál, 1968 (cd_nom 155050)
+- Spiraea microphylla Sennen & Elías, 1928 (cd_nom 124655)
+- Spiraea obovata Waldst. & Kit. ex Willd., 1809 (cd_nom 124657)
+- Spiraea rhodoclada Levier, 1881 (cd_nom 124667)

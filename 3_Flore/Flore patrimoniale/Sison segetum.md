@@ -39,3 +39,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Anisactis segetalis Dulac, 1867 (cd_nom 82749)
+- Apium segetum (L.) Dumort., 1827 (cd_nom 83218)
+- Carum segetum (L.) Kuntze, 1891 (cd_nom 89262)
+- Meum segetum Spreng., 1813 (cd_nom 108469)
+- Petroselinum segetum (L.) W.D.J.Koch, 1824 (cd_nom 112826)
+- Seseli segetum (L.) Crantz, 1767 (cd_nom 123054)
+- Sison arvense Brot., 1804 (cd_nom 123776)
+- Sison cernuum Salisb., 1796 (cd_nom 123777)
+- Sium segetum (L.) Lam., 1779 (cd_nom 123974)

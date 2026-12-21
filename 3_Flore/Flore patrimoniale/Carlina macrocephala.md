@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Carlina macrocephala subsp. macrocephala Moris, 1827 (cd_nom 132846)

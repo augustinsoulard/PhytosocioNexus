@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Avena gracilis Moris, 1827 (cd_nom 85268)
+- Trisetaria conradiae (Gamisans) Banfi & Soldano, 1996 (cd_nom 127635)
+- Trisetum conradiae Gamisans, 1971 (cd_nom 127656)
+- Trisetum morisii Steud., 1854 (cd_nom 127668)

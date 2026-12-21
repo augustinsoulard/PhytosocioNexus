@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Borckhausenia cava (L.) G.Gaertn., B.Mey. & Scherb., 1801 (cd_nom 86159)
+- Bulbocapnos cava (L.) Bernh., 1833 (cd_nom 86919)
+- Bulbocapnos tuberosa Spach, 1838 (cd_nom 86929)
+- Capnites cavus (L.) Dumort., 1827 (cd_nom 87790)
+- Capnoides cava (L.) Moench, 1794 (cd_nom 87795)
+- Corydalis bulbosa auct. non (L.) DC., sensu A.B.Mowat, 1964 (cd_nom 92580)
+- Corydalis bulbosa subsp. cava (L.) Bonnier & Layens, 1894 (cd_nom 133448)
+- Corydalis tuberosa DC., 1805 (cd_nom 92598)
+- Fumaria bulbosa subsp. cava (L.) Ehrh., 1780 (cd_nom 134756)
+- Fumaria bulbosa var. cava L., 1753 (cd_nom 147190)
+- Fumaria cava (L.) Mill., 1768 (cd_nom 99065)
+- Pistolochia cava (L.) Bernh., 1800 (cd_nom 113754)

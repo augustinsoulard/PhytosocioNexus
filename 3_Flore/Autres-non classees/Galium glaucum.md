@@ -36,3 +36,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asperula galioides auct. non M.Bieb., 1808 (cd_nom 84308)
+- Asperula galioides var. glauca (L.) Nyman, 1879 (cd_nom 1077324)
+- Asperula galioides var. pyrenaica (Gaudin) Rouy, 1903 (cd_nom 154289)
+- Asperula galioides var. saxonica (Gaudin) Rouy, 1903 (cd_nom 154290)
+- Asperula glauca (L.) Besser, 1821 (cd_nom 84309)
+- Galiopsis glauca (L.) Fourr., 1868 (cd_nom 99363)
+- Galium campanulatum Vill., 1779 (cd_nom 99393)
+- Galium glaucum var. grandiflorum Gaudin, 1828 (cd_nom 147267)
+- Galium glaucum var. lugdunense Gaudin, 1828 (cd_nom 147268)
+- Galium glaucum var. massiliense Gaudin, 1828 (cd_nom 147269)
+- Galium glaucum var. pyrenaicum Gaudin, 1828 (cd_nom 147270)
+- Galium glaucum var. saxonicum Gaudin, 1828 (cd_nom 147271)
+- Galium grandiflorum Clairv., 1811 (cd_nom 99433)
+- Galium montanum L., 1762 (cd_nom 1077323)

@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Aparinanthus verticillatus (Danthoine ex Lam.) Fourr., 1868 (cd_nom 83131)
+- Sherardia erecta Sm., 1806 (cd_nom 123166)

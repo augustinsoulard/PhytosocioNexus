@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : fougère vivace robuste, en touffes.
+- **Port** : fougère vivace robuste, en touffes.
 
 **Milieux** : **Berges et ripisylves ; Côtes rocheuses et falaises ; Milieux anthropiques**
 
@@ -42,13 +42,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M **A** **M** **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **L'espèce forme des peuplements denses qui empêchent le développement de la végétation indigène notamment les autres fougères (CABI, 2019).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique connu actuellement.
+**Impacts écologiques** : **D'après la bibliographie:** L'espèce forme des peuplements denses qui empêchent le développement de la végétation indigène notamment les autres fougères (CABI, 2019).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique connu actuellement.
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce.
-- **Méthodes de contrôle ou d’éradication manuelles** : Pour les populations de petites tailles, un** arrachage manuel** est possible.
+- **Méthodes de contrôle ou d’éradication manuelles** : Pour les populations de petites tailles, un **arrachage manuel** est possible.
 - **Méthodes de contrôle ou d’éradication mécaniques** : Il n'y a actuellement aucun retour d'expérience connu sur l'efficacité de l'utilisation de techniques mécaniques sur cette espèce.
 - **Méthodes de contrôle ou d’éradication chimiques** : Des retours d'expériences ont montré l'efficacité des herbicides (glyphosate) pour contrôler la fougère-houx. Cependant, cet herbicide non sélectif est très toxique pour l'environnement et la santé humaine. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Gestion des déchets** : Les plantes arrachées doivent être exportées des sites envahis pour éviter la dispersion des spores et **incinérées**.
@@ -64,9 +64,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Texas Government, 2008.** *Cyrtomium falcatum* Japanse netvein hollyfern [en ligne]. Texas invasive database. Disponible sur : https://www.texasinvasives.org/plant_database/detail.php?symbol=CYFA2 (page consultée le 30/05/18)
 - **Verloove F., 2010.** *Cyrtomium falcatum *[en ligne]. Manual of the alien plants of Belgium. Disponible sur : http://alienplantsbelgium.be/content/cyrtomium-falcatum (page consultée le 30/05/18)
 
-**Citation recommandée** : **CBNMed, 2021**. Cyrtomium falcatum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Cyrtomium falcatum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=94045)
 
@@ -88,3 +88,10 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 3
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Aspidium falcatum (L.f.) Sw., 1801 (cd_nom 785071)
+- Dryopteris falcata (L.f.) Kuntze, 1891 (cd_nom 785072)
+- Phanerophlebia falcata (L.f.) Copel., 1947 (cd_nom 113051)
+- Polypodium falcatum L.f., 1782 (cd_nom 114960)
+- Polystichum falcatum (L.f.) Diels, 1899 (cd_nom 115056)

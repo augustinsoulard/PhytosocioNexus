@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Erigeron alpinus proles neglectus (A.Kern.) Rouy, 1903 (cd_nom 153118)
+- Erigeron alpinus subsp. neglectus O.Bolòs & Vigo, 1983 (cd_nom 134208)
+- Erigeron alpinus subsp. neglectus (A.Kern.) Vollm., 1914 (cd_nom 134209)
+- Erigeron alpinus var. cladophorus Briq. & Cavill., 1915 (cd_nom 146470)
+- Erigeron alpinus var. neglectus (A.Kern.) Briq., 1899 (cd_nom 146478)
+- Erigeron alpinus var. polytrichus Briq. & Cavill., 1915 (cd_nom 146479)
+- Trimorpha neglecta (A.Kern.) Vierh., 1906 (cd_nom 127587)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Empetrum eamesii subsp. hermaphroditum (Hagerup) D.Löve, 1960 (cd_nom 134094)
+- Empetrum hermaphroditum Hagerup, 1927 (cd_nom 96067)
+- Empetrum nigrum f. hermaphroditum Lange, 1880 (cd_nom 1008745)
+- Empetrum nigrum var. hermaphroditum (Hagerup) T.J.Sørensen, 1933 (cd_nom 773082)

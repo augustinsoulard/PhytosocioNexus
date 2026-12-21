@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Pervinca major (L.) Scop., 1771 (cd_nom 112775)
+- Vinca grandiflora Salisb., 1796 (cd_nom 129465)
+- Vinca minor subsp. major (L.) Bonnier & Layens, 1894 (cd_nom 142265)
+- Vinca ovatifolia Stokes, 1812 (cd_nom 129471)

@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Ceramanthe vernalis (L.) Dumort., 1834 (cd_nom 89952)
+- Scrophularia lutea Gray, 1822 (cd_nom 122020)
+- Venilia vernalis (L.) Fourr., 1869 (cd_nom 128516)

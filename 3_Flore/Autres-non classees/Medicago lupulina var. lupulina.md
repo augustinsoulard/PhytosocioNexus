@@ -21,3 +21,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Medicago cupaniana Guss., 1844 (cd_nom 107598)
+- Medicago lupulina proles cupaniana (Guss.) Rouy, 1899 (cd_nom 153480)
+- Medicago lupulina subsp. cupaniana (Guss.) Nyman, 1878 (cd_nom 137637)
+- Medicago lupulina var. cupaniana (Guss.) Boiss., 1872 (cd_nom 148550)

@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Schoenus x scheuchzeri Brügger, 1880 (cd_nom 1009832)

@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Batrachium rionii (Lagger) Nyman, 1852 (cd_nom 85677)
+- Batrachium trichophyllum subsp. rionii (Lagger) C.D.K.Cook, 1960 (cd_nom 132101)
+- Ranunculus flaccidus subsp. rionii (Lagger) Hegi (cd_nom 139704)
+- Ranunculus sedunensis Rion ex F.T.Wolf, 1879 (cd_nom 117227)
+- Ranunculus trichophyllus subsp. rionii (Lagger) Jáv. ex Soó, 1951 (cd_nom 139826)
+- Ranunculus trichophyllus var. rionii (Lagger) Rikli (cd_nom 620421)

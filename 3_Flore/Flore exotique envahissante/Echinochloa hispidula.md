@@ -50,3 +50,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Echinochloa crus-galli subsp. hispidula (Retz.) Honda, 1930 (cd_nom 133999)
+- Echinochloa crusgalli subsp. hispidula (Retz.) Honda (cd_nom 448345)
+- Echinochloa phyllopogon (Stapf) Koso-Pol., 1940 (cd_nom 95683)
+- Panicum hispidulum Retz., 1788 (cd_nom 112162)
+- Panicum phyllopogon Stapf, 1901 (cd_nom 112214)

@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Geranium lugubre Salisb., 1796 (cd_nom 100086)
+- Robertium macrorrhizum (L.) Picard, 1837 (cd_nom 117837)

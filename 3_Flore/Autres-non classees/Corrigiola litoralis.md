@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Corrigiola litoralis var. litoralis L., 1753 (cd_nom 145692)
+- Furera annua Bubani, 1901 (cd_nom 99153)
+- Paronychia littoralis (L.) E.H.L.Krause, 1901 (cd_nom 112449)
+- Polygonifolia littoralis (L.) Kuntze, 1891 (cd_nom 114622)

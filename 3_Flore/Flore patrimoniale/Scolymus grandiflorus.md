@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Myscolus megacephalus Cass., 1825 (cd_nom 109199)
+- Scolymus hispanicus subsp. grandiflorus (Desf.) Rouy, 1908 (cd_nom 140799)

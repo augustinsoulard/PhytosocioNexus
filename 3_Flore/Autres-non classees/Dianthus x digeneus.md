@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dianthus x digeneus var. humilis Rouy & Foucaud, 1896 (cd_nom 146161)
+- Dianthus x paradoxus Rouy & Foucaud, 1896 (cd_nom 94880)

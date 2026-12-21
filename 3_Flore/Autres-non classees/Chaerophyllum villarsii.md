@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Chaerophyllum cicutaria subsp. villarsii (W.D.J.Koch) Rouy & E.G.Camus, 1901 (cd_nom 133198)
+- Chaerophyllum hirsutum auct. non L., 1753, sensu H.J.Coste (cd_nom 162442)
+- Chaerophyllum hirsutum subsp. villarsii (W.D.J.Koch) Bonnier & Layens, 1894 (cd_nom 133204)

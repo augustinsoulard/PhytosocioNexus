@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Erucaria hypogaea Viv., 1824 (cd_nom 97055)
+- Monanthemum acaule Scheele, 1843 (cd_nom 108748)
+- Morisia hypogea J.Gay, 1830 (cd_nom 108806)
+- Rapistrum hypogaeum (Viv.) Duby, 1828 (cd_nom 117382)
+- Sisymbrium monanthos Viv., 1824 (cd_nom 619963)

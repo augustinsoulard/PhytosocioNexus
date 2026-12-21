@@ -37,3 +37,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hypericum acutum Moench, 1794 (cd_nom 103241)
+- Hypericum acutum subsp. tetrapterum (Fr.) Maire, 1932 (cd_nom 136734)
+- Hypericum anagallidioides Jaub. & Spach, 1842 (cd_nom 103243)
+- Hypericum neapolitanum Ten., 1829 (cd_nom 103304)
+- Hypericum quadrangulum L., 1753 (cd_nom 103321)
+- Hypericum quadrangulum subsp. tetrapterum (Fr.) Hook.f., 1870 (cd_nom 136769)
+- Hypericum quadrangulum var. occidentale Franch., 1875 (cd_nom 147811)

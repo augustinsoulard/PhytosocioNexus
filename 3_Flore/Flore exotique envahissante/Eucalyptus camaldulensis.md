@@ -51,3 +51,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Eucalyptus longirostris F.Muell. ex Miq., 1856 (cd_nom 97403)
+- Eucalyptus rostrata Schltdl., 1847 (cd_nom 97410)

@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cicer arietinum subsp. eurasiaticum Popova, 1937 (cd_nom 133280)
+- Cicer grossum Salisb., 1796 (cd_nom 91138)
+- Cicer physodes Rchb., 1832 (cd_nom 91141)
+- Cicer sativum Schkuhr, 1808 (cd_nom 91142)
+- Nochotta oleracea S.G.Gmel., 1774 (cd_nom 109682)
+- Vicia arietinum (L.) E.H.L.Krause, 1901 (cd_nom 129116)

@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Corispermum declinatum auct. non Steph. ex Steven, 1817 (cd_nom 621771)

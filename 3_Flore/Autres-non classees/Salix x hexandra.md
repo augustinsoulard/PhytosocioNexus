@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x ehrhartiana G. Mey., 1836 (cd_nom 120346)
+- Salix x ehrhartiana Sm., 1819 (cd_nom 120347)

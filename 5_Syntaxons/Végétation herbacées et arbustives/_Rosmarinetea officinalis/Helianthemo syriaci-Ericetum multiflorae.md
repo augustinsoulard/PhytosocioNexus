@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à Erica multiflora et Helianthemum racemosum Molin. 1934. 
 
 Physionomie : Végétation sous-arbustive, haute de 1-1.5 m, d’aspect homogène, plutôt dense et largement dominée par Erica multiflora ou Rosmarinus officinalis lorsqu’elle est mature, plus ouverte et laissant mieux s’exprimer la strate chaméphytique (Helianthemum spp., Fumana spp.) en faciès plus jeune et pionnier.
 
@@ -27,3 +26,6 @@ Chorologie BdR (13) : Variante à Helianthemum marifolium : secteurs abrités et
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Helianthemo%20syriaci-Ericetum%20multiflorae.png)
+
+## Synonymes
+- ass. à Erica multiflora et Helianthemum racemosum Molin. 1934

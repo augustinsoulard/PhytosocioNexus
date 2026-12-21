@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Thymus angustifolius var. silvicola Wimm. & Grab., 1829 (cd_nom 620927)
+- Thymus serpyllum proles silvicola (Wimm. & Grab.) Rouy, 1909 (cd_nom 154140)
+- Thymus serpyllum subsp. praecox (Opiz) Vollm., 1914 (cd_nom 141750)
+- Thymus serpyllum var. praecox (Opiz) Briq., 1894 (cd_nom 1030890)
+- Thymus silvicola (Wimm. & Grab.) Prain, 1913 (cd_nom 126576)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Galium rubia E.H.L.Krause, 1904 (cd_nom 99519)
+- Rubia iberica (Fisch. ex DC.) K.Koch, 1851 (cd_nom 118913)
+- Rubia peregrina subsp. tinctorum (L.) Bonnier & Layens, 1894 (cd_nom 140177)
+- Rubia sylvestris Mill., 1768 (cd_nom 118919)
+- Rubia tinctorum var. iberica Fisch. ex DC., 1830 (cd_nom 1076865)

@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Statice auriculifolia DC., 1805 (cd_nom 1017010)
+- Statice densiflora Girard, 1842 (cd_nom 124877)
+- Statice girardiana Guss., 1843 (cd_nom 124892)

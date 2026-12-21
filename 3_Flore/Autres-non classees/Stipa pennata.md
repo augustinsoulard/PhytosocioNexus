@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Stipa joannis Čelak., 1884 (cd_nom 125154)
+- Stipa pennata subsp. joannis (Čelak.) K.Richt., 1890 (cd_nom 141482)

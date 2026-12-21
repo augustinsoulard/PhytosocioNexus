@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Taraxacum conjungens H.Lindb., 1917 (cd_nom 125552)
+- Taraxacum erythrospermum subsp. proximum Dahlst., 1905 (cd_nom 141517)
+- Taraxacum proximiforme Soest, 1962 (cd_nom 125703)

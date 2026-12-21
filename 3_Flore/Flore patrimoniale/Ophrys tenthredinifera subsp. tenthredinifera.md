@@ -33,3 +33,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys arachnites Link, 1800 (cd_nom 110338)
+- Ophrys grandiflora Ten., 1819 (cd_nom 110400)
+- Ophrys limbata Link, 1829 (cd_nom 110420)
+- Ophrys tenoreana Lindl., 1827 (cd_nom 110482)
+- Ophrys tenthredinifera subsp. guimaraesii D.Tyteca, 2000 (cd_nom 1053037)
+- Ophrys tenthredinifera subsp. praecox D. Tyteca, 1985 (cd_nom 138351)
+- Ophrys villosa Desf., 1807 (cd_nom 789129)

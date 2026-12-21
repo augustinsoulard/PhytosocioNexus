@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Colchicum alpinum subsp. parvulum auct. non (Ten.) Nyman, 1882 (cd_nom 939288)
+- Colchicum alpinum var. parvulum auct. non (Ten.) Baker, 1879 (cd_nom 145655)
+- Colchicum parvulum auct. non Ten., 1827, sensu Rouy, 1910 (cd_nom 153013)
+- Colchicum parvulum auct. non Ten., 1827 (cd_nom 718941)

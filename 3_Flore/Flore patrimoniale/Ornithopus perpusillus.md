@@ -37,3 +37,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Ornithopodium minus Bubani, 1899 (cd_nom 111399)
+- Ornithopodium perpusillum (L.) Medik., 1787 (cd_nom 111400)
+- Ornithopus albus Bergeret, 1784 (cd_nom 111405)
+- Ornithopus intermedius Roth, 1788 (cd_nom 1002490)
+- Ornithopus nodosus Mill., 1768 (cd_nom 111417)
+- Ornithopus perpusillus subsp. perpusillus L., 1753 (cd_nom 161066)
+- Ornithopus perpusillus var. elongatus Lamotte, 1877 (cd_nom 149088)
+- Ornithopus perpusillus var. glaber Corb., 1894 (cd_nom 149089)
+- Ornithopus perpusillus var. minimus Rouy, 1899 (cd_nom 149090)
+- Ornithopus pusillus Salisb., 1796 (cd_nom 111421)

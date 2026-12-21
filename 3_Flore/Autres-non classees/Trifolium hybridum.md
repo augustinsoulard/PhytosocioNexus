@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Amoria hybrida (L.) C.Presl, 1831 (cd_nom 82152)
+- Trifolium elegans subsp. hybridum (L.) Bonnier & Layens, 1894 (cd_nom 141850)

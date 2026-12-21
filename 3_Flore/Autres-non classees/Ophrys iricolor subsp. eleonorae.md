@@ -20,3 +20,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ophrys eleonorae Devillers-Tersch. & Devillers, 1991 (cd_nom 110383)
+- Ophrys fusca subsp. iricolor auct. non (Desf.) K.Richt., 1890 (cd_nom 138296)
+- Ophrys iricolor auct. non Desf., 1807 (cd_nom 110414)
+- Ophrys iricolor subsp. eleonorae (Devillers-Tersch. & Devillers) Paulus & Gack, 1995 (cd_nom 138312)

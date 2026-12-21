@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Borckhausenia lutea (L.) G.Gaertn., B.Mey. & Scherb., 1801 (cd_nom 86160)
+- Capnoides lutea (L.) Moench, 1794 (cd_nom 87797)
+- Capnoides lutea (L.) Gaertn., 1790 (cd_nom 161258)
+- Corydalis capnoides var. lutea (L.) DC., 1821 (cd_nom 1020443)
+- Corydalis lutea (L.) DC., 1805 (cd_nom 92591)
+- Fumaria capnoides Mill., 1768 (cd_nom 99060)
+- Fumaria lutea L., 1771 (cd_nom 99094)
+- Neckeria lutea (L.) Neck., 1790 (cd_nom 109466)

@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Aegilops aucheri Boiss., 1844 (cd_nom 80262)
+- Aegilops speltoides var. aucheri (Boiss.) Fiori, 1902 (cd_nom 142626)
+- Aegilops tournefortii De Not., 1847 (cd_nom 80299)
+- Sitopsis speltoides (Tausch) Á.Löve, 1984 (cd_nom 161894)
+- Triticum speltoides (Tausch) Asch. & Graebn., 1901 (cd_nom 789050)
+- Triticum speltoides (Tausch.) Gren. ex K.Richt., 1890 (cd_nom 926936)
+- Triticum tournefortii (De Not.) Walp., 1849 (cd_nom 127822)

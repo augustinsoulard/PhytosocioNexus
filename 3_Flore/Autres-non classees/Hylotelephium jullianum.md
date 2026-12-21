@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Sedum jullianum Boreau, 1866 (cd_nom 122189)

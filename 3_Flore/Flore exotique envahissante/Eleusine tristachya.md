@@ -49,3 +49,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Cynosurus tristachyos Lam., 1786 (cd_nom 93886)
+- Eleusine barcinonensis Costa ex Willk., 1859 (cd_nom 95956)
+- Eleusine barcinonensis var. mixta Gand., 1899 (cd_nom 146329)
+- Eleusine indica subsp. barcinonensis (Costa ex Willk.) K.Richt., 1890 (cd_nom 134065)
+- Eleusine indica var. brachystachya Trin., 1828 (cd_nom 146330)
+- Eleusine indica var. condensata Döll, 1878 (cd_nom 146331)
+- Eleusine indica var. geminata (Spreng.) Kuntze, 1891 (cd_nom 146332)
+- Eleusine indica var. oligostachya (Link) Fiori, 1896 (cd_nom 146336)
+- Eleusine indica var. tristachya (Lam.) Fiori, 1923 (cd_nom 146338)
+- Eleusine italica N.Terracc., 1872 (cd_nom 95966)
+- Eleusine oligostachya Link, 1827 (cd_nom 95970)

@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Trifolium subterraneum subsp. brachycalycinum auct. non Katzn. & F.H.W.Morley, 1965 (cd_nom 141924)
+- Trifolium subterraneum subsp. oxaloides auct. non Nyman, 1878 (cd_nom 966065)
+- Trifolium subterraneum var. longipes F.Gay, 1889 (cd_nom 152245)

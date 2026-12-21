@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Nuphar centricavata J.Schust., 1905 (cd_nom 109730)
+- Nuphar lutea subsp. pumila (Timm) Bonnier & Layens, 1894 (cd_nom 138104)
+- Nuphar lutea var. pumila (Timm) A.Gray, 1867 (cd_nom 161243)
+- Nuphar pumila var. stellatifida J.Schust., 1906 (cd_nom 148921)
+- Nuphar subpumila Miki, 1937 (cd_nom 109738)
+- Nuphar vogesiaca Hussenot, 1835 (cd_nom 109741)
+- Nymphaea lutea var. minima Willd., 1799 (cd_nom 1016635)
+- Nymphaea lutea var. pumila Timm, 1795 (cd_nom 148926)
+- Nymphozanthus pumilus (Timm) Fernald, 1919 (cd_nom 109772)

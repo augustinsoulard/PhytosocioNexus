@@ -29,7 +29,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : herbe vivace cespiteuse et rhizomateuse.
+- **Port** : herbe vivace cespiteuse et rhizomateuse.
 
 **Milieux** : **Berges et ripisylves ; Côtes rocheuses et falaises ; Dunes côtières et plages de sable ; Forêts et maquis ; Milieux anthropiques ; Prairies, pelouses sèches et garrigues**
 
@@ -39,11 +39,11 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : L'espèce, bien que ponctuelle, est à surveiller sur le territoire étant donné son caractère dynamique. Elle se retrouve principalement dans les milieux rudéraux où elle forme des tapis denses. Son impact sur la flore indigène reste modéré à large échelle.
+**Impacts écologiques** : **Local:** En région PACA : L'espèce, bien que ponctuelle, est à surveiller sur le territoire étant donné son caractère dynamique. Elle se retrouve principalement dans les milieux rudéraux où elle forme des tapis denses. Son impact sur la flore indigène reste modéré à large échelle.
 
-**D'après la bibliographie : **En Californie, l'ehrharte érigée peut modifier la composition des communautés végétales, altérer les régimes des feux et augmenter l'accumulation de matière organique. Elle a une capacité à envahir notamment les végétations de sous-bois, les dunes littorales et les zones humides. En Nouvelle-Zélande et en Australie, elle peut évincer les espèces indigènes et former des stations monospécifiques en situation ensoleillée.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est connu actuellement.
+**D'après la bibliographie:** En Californie, l'ehrharte érigée peut modifier la composition des communautés végétales, altérer les régimes des feux et augmenter l'accumulation de matière organique. Elle a une capacité à envahir notamment les végétations de sous-bois, les dunes littorales et les zones humides. En Nouvelle-Zélande et en Australie, elle peut évincer les espèces indigènes et former des stations monospécifiques en situation ensoleillée.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est connu actuellement.
 
 **Gestion** :
 - **Prévention** : La **prévention** (par la détection précoce et la réaction rapide en cas de découverte de nouvelles populations) est la stratégie la plus efficace afin d'éviter de grosses zones envahies.
@@ -69,9 +69,9 @@ Le **bâchage** avec un matériau opaque type plastique noir peut être utilisé
 - **Ray C. A., 2016.** Invading Coastal California's forests: impacts and best management practices for the perennial grass, *Erhrharta erecta*. University of California Santa-Cruz, 43 p.
 - **Ray C. A., Sherman J. J., Godinho A. L., Hanson N., Parker I.M., 2018.** Impacts and best management practices for erect veldtgrass (Ehrharta erecta). *Invasive Plant Sci. Manag.*, 11:40–48.
 
-**Citation recommandée** : **CBNMed, 2021**. Ehrharta erecta [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Ehrharta erecta* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, AC, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=710411)
 
@@ -80,3 +80,11 @@ Le **bâchage** avec un matériau opaque type plastique noir peut être utilisé
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Ehrharta abyssinica Hochst., 1855 (cd_nom 710468)
+- Ehrharta erecta var. abyssinica (Hochst.) Pilg., 1926 (cd_nom 710469)
+- Ehrharta erecta var. natalensis Stapf, 1900 (cd_nom 710470)
+- Ehrharta panicea Sm., 1789 (cd_nom 710471)
+- Ehrharta paniciformis Ness ex Trin., 1839 (cd_nom 710472)
+- Panicum deflexum Guss., 1836 (cd_nom 710473)

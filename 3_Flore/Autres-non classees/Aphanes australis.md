@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Alchemilla arvensis proles microcarpa sensu E.G.Camus, 1900 (cd_nom 152671)
+- Alchemilla arvensis subsp. microcarpa sensu Guin. & R.Vilm., 1984 (cd_nom 131065)
+- Alchemilla microcarpa sensu P.Fourn., 1936 (cd_nom 81125)
+- Aphanes inexspectata Lippert, 1984 (cd_nom 83165)
+- Aphanes microcarpa auct. non (Boiss. & Reut.) Rothm., 1937, sensu Walters, 1968 (cd_nom 83166)

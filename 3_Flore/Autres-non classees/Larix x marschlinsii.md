@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Larix x eurolepis A. Henry, 1919 (cd_nom 105047)
+- Larix x henryana Rehder, 1919 (cd_nom 105048)
+- Larix x hybrida Farquhar ex Rehder, 1917 (cd_nom 105049)

@@ -22,3 +22,11 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : VU
 * **Enjeu RESEDA Flore 2021 (CBN)** : FOR
+
+## Synonymes
+- Neotinea conica (Willd.) R.M.Bateman, 2003 (cd_nom 611040)
+- Neotinea tridentata subsp. conica (Willd.) R.M.Bateman, Pridgeon & M.W.Chase, 1997 (cd_nom 138047)
+- Odontorchis conica (Willd.) D.Tyteca & E.Klein, 2008 (cd_nom 719073)
+- Orchis broteroana Rivas Goday & Bellot, 1946 (cd_nom 110813)
+- Orchis conica Willd., 1805 (cd_nom 110830)
+- Orchis pusilla D.Tyteca, 1984 (cd_nom 110967)

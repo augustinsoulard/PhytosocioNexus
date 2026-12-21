@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Festuca duriuscula var. rivularis (Boiss.) Boiss., 1844 (cd_nom 146729)
+- Festuca rubra var. montana Lecoq & Lamotte, 1847 (cd_nom 146987)
+- Festuca rubra var. rivularis (Boiss.) Hack., 1881 (cd_nom 146999)

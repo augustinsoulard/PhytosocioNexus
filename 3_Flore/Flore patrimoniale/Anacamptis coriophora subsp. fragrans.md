@@ -42,3 +42,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Anacamptis fragrans (Pollini) R.M.Bateman, 2003 (cd_nom 717075)
+- Anteriorchis coriophora subsp. fragrans (Pollini) Jacquet, 1997 (cd_nom 131416)
+- Anteriorchis fragrans (Pollini) Szlach., 2002 (cd_nom 789188)
+- Herorchis coriophora subsp. fragrans (Pollini) D.Tyteca & E.Klein, 2008 (cd_nom 719245)
+- Orchis cassidea M.Bieb., 1819 (cd_nom 110816)
+- Orchis coriophora proles fragrans (Pollini) Rouy, 1912 (cd_nom 153561)
+- Orchis coriophora subsp. fragrans (Pollini) K.Richt., 1890 (cd_nom 138369)
+- Orchis coriophora subsp. fragrans (Pollini) Sudre, 1907 (cd_nom 789291)
+- Orchis coriophora var. fragrans (Pollini) Boiss., 1842 (cd_nom 149024)
+- Orchis coriophora var. fragrans (Pollini) Gren., 1855 (cd_nom 618752)
+- Orchis fragrans Pollini, 1811 (cd_nom 110855)
+- Orchis polliniana Spreng., 1815 (cd_nom 110959)

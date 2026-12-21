@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Althenia filiformis subsp. betpakdalensis Tzvelev, 1957 (cd_nom 621323)
+- Althenia orientalis (Tzvelev) García-Mur. & Talavera, 1986 (cd_nom 81872)
+- Althenia orientalis subsp. betpakdalensis (Tzvelev) García-Mur. & Talavera, 1986 (cd_nom 612588)
+- Althenia orientalis subsp. orientalis (Tzvelev) García-Mur. & Talavera, 1986 (cd_nom 131264)

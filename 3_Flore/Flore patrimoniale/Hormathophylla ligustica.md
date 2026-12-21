@@ -39,3 +39,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alyssum halimifolium auct. non L., 1753 (cd_nom 81906)
+- Alyssum ligusticum Breistr., 1947 (cd_nom 81913)
+- Alyssum perusianum subsp. halimifolium Bonnier & Layens, 1894 (cd_nom 131276)
+- Anodontea halimifolia Sweet, 1827 (cd_nom 82779)
+- Aurinia halimifolia (Boiss.) Cullen & T.R.Dudley, 1964 (cd_nom 85184)
+- Hormathophylla halimifolia (Boiss.) P.Küpfer, 1974 (cd_nom 103005)
+- Koniga halimifolia Rchb., 1832 (cd_nom 104694)
+- Lobularia halimifolia (Boiss.) Steud., 1841 (cd_nom 106438)
+- Ptilotrichum halimifolium Boiss., 1839 (cd_nom 116326)

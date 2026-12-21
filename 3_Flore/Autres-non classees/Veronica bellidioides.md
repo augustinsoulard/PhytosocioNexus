@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Cardia obtusifolia Dulac, 1867 (cd_nom 88029)
+- Veronica bellidioides f. bellidioides L., 1753 (cd_nom 613158)
+- Veronica bellidioides f. lilacina (F.Towns.) B.Bock, 2012 (cd_nom 613623)
+- Veronica bellidioides subsp. bellidioides L., 1753 (cd_nom 161357)
+- Veronica bellidioides subsp. lilacina (F.Towns.) Nyman, 1890 (cd_nom 142143)
+- Veronica lilacina F.Towns., 1878 (cd_nom 128904)
+- Veronica serpyllifolia proles tenella (All.) H.Marcailhou & Marcailhou, 1908 (cd_nom 154184)
+- Veronica serpyllifolia proles tenella (All.) Rouy, 1909 (cd_nom 154185)
+- Veronica serpyllifolia subsp. tenella (All.) Perrier, 1928 (cd_nom 142165)
+- Veronica serpyllifolia var. tenella (All.) Cariot & St.-Lag., 1889 (cd_nom 152414)
+- Veronica tenella All., 1785 (cd_nom 129018)

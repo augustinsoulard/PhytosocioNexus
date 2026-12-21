@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Aster bubonium Scop., 1772 (cd_nom 84640)
+- Aster pubescens Moench, 1794 (cd_nom 84695)
+- Aster squarrosus (L.) All., 1785 (cd_nom 84715)
+- Inula bubonium (Scop.) Jacq., 1775 (cd_nom 103599)
+- Inula squarrosa L., 1763 (cd_nom 103652)
+- Inula squarrosa subsp. spiraeifolia (L.) Nyman, 1879 (cd_nom 136852)

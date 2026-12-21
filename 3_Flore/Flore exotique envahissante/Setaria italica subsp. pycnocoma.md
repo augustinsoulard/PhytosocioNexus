@@ -34,3 +34,19 @@ sources:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Chaetochloa viridis var. major (Gaudin) Farw., 1921 (cd_nom 145464)
+- Panicum comosum Steud., 1854 (cd_nom 112118)
+- Panicum giganteum (Franch. & Sav.) E.H.L.Krause, 1912 (cd_nom 112149)
+- Panicum pycnocomum Steud., 1854 (cd_nom 112227)
+- Panicum viride var. giganteum Franch. & Sav., 1879 (cd_nom 149210)
+- Panicum viride var. major Gaudin, 1811 (cd_nom 149213)
+- Setaria gigantea (Franch. & Sav.) Makino, 1911 (cd_nom 123116)
+- Setaria ketzchovelii Menabde & Eritsian, 1947 (cd_nom 123124)
+- Setaria pycnocoma (Steud.) Nakai, 1939 (cd_nom 123144)
+- Setaria viridis subsp. pycnocoma (Steud.) Tzvelev, 1969 (cd_nom 141067)
+- Setaria viridis var. major Ducommun, 1869 (cd_nom 151667)
+- Setaria viridis var. major Gray, 1821 (cd_nom 151668)
+- Setaria viridis var. major (Gaudin) Peterm., 1838 (cd_nom 151669)
+- Setaria viridis var. major (Gaudin) Posp., 1897 (cd_nom 620701)

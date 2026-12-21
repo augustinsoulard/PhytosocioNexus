@@ -28,3 +28,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium halimium Arv.-Touv. & Gaut., 1904 (cd_nom 102040)
+- Hieracium sonchoides subsp. eriopogon (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 136393)

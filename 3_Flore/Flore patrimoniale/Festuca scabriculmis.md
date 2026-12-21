@@ -12,8 +12,6 @@ date_maj: "2026-11-26"
 * **Syntaxon (Baseflor)** : Festucion acuminatae Braun–Blanquet 1926
 * **Écologie (Baseflor)** : pelouses acidophiles ouvertes, alpines, mésohydriques, des adrets alpiens
 
-Syn : Festuca varia
-
 ## Répartition
 
 ![Carte de répartition départementale](https://s09.swdrive.fr/public.php/dav/files/xce75wj8JdKNQHq/Festuca%20scabriculmis.png)
@@ -37,3 +35,10 @@ Syn : Festuca varia
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 5
+
+## Synonymes
+- Festuca pumila var. scabriculmis (Hack.) Litard., 1945 (cd_nom 146950)
+- Festuca scabriculmis subsp. scabriculmis (Hack.) K.Richt., 1890 (cd_nom 134634)
+- Festuca varia proles scabriculmis (Hack.) Rouy, 1913 (cd_nom 153209)
+- Festuca varia var. scabriculmis Hack., 1882 (cd_nom 147069)
+- Festuca varia

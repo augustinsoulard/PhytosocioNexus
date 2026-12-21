@@ -32,20 +32,20 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Alerte
 
 **Description** :
-- ** Port** : arbrisseau peu dense, à rameaux dressés, non épineux, avec une racine verticale profonde en pivot et un réseau de fines racines en surface.
-- **C****onfusion possibles :**  la détermination de ce taxon peut poser quelques problèmes car il existe plusieurs hybrides horticoles. Les populations exotiques introduites en Europe ont été sélectionnées et hybridées pour l'horticulture. On retrouve aujourd'hui régulièrement un taxon hybride entre deux espèces nord-américaines, *Berberis aquifolium* *x Berberis repens*, plus vigoureux et se disséminant encore plus efficacement que ses parents.
+- **Port** : arbrisseau peu dense, à rameaux dressés, non épineux, avec une racine verticale profonde en pivot et un réseau de fines racines en surface.
+- **Confusion possibles :**  la détermination de ce taxon peut poser quelques problèmes car il existe plusieurs hybrides horticoles. Les populations exotiques introduites en Europe ont été sélectionnées et hybridées pour l'horticulture. On retrouve aujourd'hui régulièrement un taxon hybride entre deux espèces nord-américaines, *Berberis aquifolium* *x Berberis repens*, plus vigoureux et se disséminant encore plus efficacement que ses parents.
 
 **Milieux** : **Forêts et maquis ; Milieux anthropiques**
 
 **Type de reproduction / propagation** : Le mahonia à feuilles de houx est entomogame et peut produire une grande quantité de graines. Les oiseaux, qui consomment ses fruits, dispersent les graines. Localement le mahonia à feuilles de houx se répand rapidement grâce à ses drageons.
 **Type(s) biologique** : Chaméphyte
 
-**Impacts écologiques** : **Local : **En région PACA : En milieux semi-naturels et anthropiques, au sein de haies ou de broussailles, les impacts restent actuellement faibles mais à surveiller activement.
+**Impacts écologiques** : **Local:** En région PACA : En milieux semi-naturels et anthropiques, au sein de haies ou de broussailles, les impacts restent actuellement faibles mais à surveiller activement.
 
-**D'après la bibliographie : **Le mahonia à feuilles de houx peut concurrencer les espèces indigènes, et former des populations monospécifiques denses. Il peut envahir divers habitats naturels (prairies, forêts et dunes côtières) ou anthropogènes. Dans ces habitats, il peut entrer en compétition avec la végétation native et causer des impacts négatifs sur la biodiversité (EPPO, 2020).
-**Impacts sanitaires** : **D'après la bibliographie : **Les racines ont une teneur assez élevée en alcaloïdes et sont donc considérées comme toxiques.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact sur les activités humaines connu actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Le mahonia à feuilles de houx est une plante médicinale, utilisée pour ses propriétés antibactérienne, diurétique et laxative. Il est aujourd'hui utilisé pour traiter des maladies inflammatoires de la peau telles que l’eczéma et le psoriasis. Il est également utilisé comme teinture naturelle. Il a une grande tolérance aux polluants chimiques, et peut être utilisé pour les aménagements urbains et la bio-ingénierie. En horticulture, il est utilisé pour constitué des haies et est fréquemment planté dans les parcs et les jardins pour sa facilité d'entretien et ses fleurs parfumées.
+**D'après la bibliographie:** Le mahonia à feuilles de houx peut concurrencer les espèces indigènes, et former des populations monospécifiques denses. Il peut envahir divers habitats naturels (prairies, forêts et dunes côtières) ou anthropogènes. Dans ces habitats, il peut entrer en compétition avec la végétation native et causer des impacts négatifs sur la biodiversité (EPPO, 2020).
+**Impacts sanitaires** : **D'après la bibliographie:** Les racines ont une teneur assez élevée en alcaloïdes et sont donc considérées comme toxiques.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact sur les activités humaines connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Le mahonia à feuilles de houx est une plante médicinale, utilisée pour ses propriétés antibactérienne, diurétique et laxative. Il est aujourd'hui utilisé pour traiter des maladies inflammatoires de la peau telles que l’eczéma et le psoriasis. Il est également utilisé comme teinture naturelle. Il a une grande tolérance aux polluants chimiques, et peut être utilisé pour les aménagements urbains et la bio-ingénierie. En horticulture, il est utilisé pour constitué des haies et est fréquemment planté dans les parcs et les jardins pour sa facilité d'entretien et ses fleurs parfumées.
 
 **Gestion** :
 - **Prévention** : Pour gérer préventivement le mahonia à feuilles de houx, il faut **renoncer à sa plantation** dans les jardins. Afin d'éviter la propagation des populations à proximité des milieux naturels et semi-naturels, il est nécessaire d'éliminer les fruits, et de couper au fur et à mesure les éventuelles repousses.
@@ -71,9 +71,9 @@ sources:
 - **Ross C.A., Auge H., Durka W., 2008.** Genetic relationships among three native North-American *Mahonia* species, invasive *Mahonia* populations from Europe, and commercial cultivars. *Plant Syst.* Evol. 275: 219–229.
 - **Ross C.A., Faust D., Auge H., 2009.** *Mahonia* invasions in different habitats: local adaptation or general-purpose genotypes?* Biol. Invasions* 11: 441-452
 
-**Citation recommandée** : **CBNMed, 2021**. Berberis aquifolium [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : **MLB, KD, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : **MLB, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Berberis aquifolium* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=85763)
 
@@ -95,3 +95,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Mahonia aquifolium (Pursh) Nutt., 1818 (cd_nom 107154)
+- Mahonia aquifolium var. nutkana DC., 1821 (cd_nom 995153)
+- Mahonia diversifolia Sweet, 1831 (cd_nom 107155)
+- Odostemon aquifolium (Pursh) Rydb., 1906 (cd_nom 109852)
+- Odostemon nutkanus (DC.) Rydb., 1906 (cd_nom 109853)

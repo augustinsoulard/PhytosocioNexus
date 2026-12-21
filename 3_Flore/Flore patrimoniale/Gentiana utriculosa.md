@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Calathiana utriculosa (L.) Holub, 1973 (cd_nom 87379)
+- Ericala utriculosa (L.) G.Don, 1838 (cd_nom 96718)
+- Ericoila utriculosa (L.) Borkh., 1796 (cd_nom 96732)
+- Hippion utriculosum (L.) F.W.Schmidt, 1793 (cd_nom 102821)
+- Psalina utriculosa (L.) Raf., 1837 (cd_nom 116175)

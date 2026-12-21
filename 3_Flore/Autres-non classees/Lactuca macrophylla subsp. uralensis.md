@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Cicerbita macrophylla subsp. uralensis (Rouy) P.D.Sell, 1976 (cd_nom 133282)
+- Cicerbita uralensis (Rouy) Beauverd, 1910 (cd_nom 91151)
+- Mulgedium uralense Rouy, 1901 (cd_nom 108858)

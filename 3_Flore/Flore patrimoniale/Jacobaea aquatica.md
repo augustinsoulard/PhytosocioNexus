@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Jacobaea aquatica subsp. aquatica (Hill) G.Gaertn., B.Mey. & Scherb., 1801 (cd_nom 612501)
+- Senecio aquaticus Hill, 1761 (cd_nom 159831)
+- Senecio aquaticus subsp. aquaticus Hill, 1761 (cd_nom 159497)
+- Senecio aquaticus var. pinnatifidus Gren. & Godr., 1850 (cd_nom 154550)
+- Senecio divergens F.W.Schultz, 1872 (cd_nom 122591)
+- Senecio erysimifolius Chevall., 1827 (cd_nom 122597)
+- Senecio hydrophilus Hoffmanns. & Link ex Nyman, 1879 (cd_nom 122628)
+- Senecio jacobaea subsp. aquaticus (Hill) Bonnier & Layens, 1894 (cd_nom 140961)
+- Senecio jacobaea var. pinnatifidus (Gren. & Godr.) Rouy, 1903 (cd_nom 151510)
+- Senecio praealtus Bertol., 1819 (cd_nom 122692)
+- Senecio richteri F.W.Schultz (cd_nom 122703)

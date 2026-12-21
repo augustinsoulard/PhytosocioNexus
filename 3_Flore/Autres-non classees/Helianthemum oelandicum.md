@@ -34,3 +34,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cistus oelandicus L., 1753 (cd_nom 91698)
+- Helianthemum montanum Vis., 1850 (cd_nom 100948)
+- Helianthemum oelandicum (L.) Desf., 1804 (cd_nom 100961)
+- Helianthemum oelandicum (L.) DC., 1805 (cd_nom 100962)
+- Helianthemum oelandicum subsp. oelandicum (L.) Dum.Cours., 1802 (cd_nom 135227)
+- Rhodax montanus (Vis.) Spach, 1836 (cd_nom 117656)
+- Rhodax oelandicus (L.) Fuss, 1866 (cd_nom 117657)

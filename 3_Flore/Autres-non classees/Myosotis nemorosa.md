@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Myosotis multiflora Mérat, 1843 (cd_nom 109063)
+- Myosotis nemorosa subsp. nemorosa Besser, 1821 (cd_nom 137918)
+- Myosotis palustris subsp. multiflora (Mérat) Rouy, 1908 (cd_nom 137922)
+- Myosotis palustris subsp. nemorosa (Besser) Jáv., 1925 (cd_nom 137923)
+- Myosotis palustris subsp. strigulosa (Rchb.) Schübl. & G.Martens, 1834 (cd_nom 137927)
+- Myosotis palustris var. glabrescens Rouy, 1908 (cd_nom 148818)
+- Myosotis palustris var. strigulosa (Rchb.) Rouy, 1908 (cd_nom 148824)
+- Myosotis pusilla subsp. multiflora (Mérat) P.Fourn., 1928 (cd_nom 137928)
+- Myosotis scorpioides subsp. multiflora (Mérat) P.Fourn., 1937 (cd_nom 137940)
+- Myosotis strigulosa Rchb., 1822 (cd_nom 109103)

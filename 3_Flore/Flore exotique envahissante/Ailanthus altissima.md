@@ -57,19 +57,19 @@ L'ailanthe glanduleux (*Ailanthus altissima*) est une espèce exotique envahissa
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : certains milieux méditerranéens fragiles comme les pelouses sèches, les dunes et les ripisylves sont fortement impactés par la présence de l'ailante.
+**Impacts écologiques** : **Local:** En région PACA : certains milieux méditerranéens fragiles comme les pelouses sèches, les dunes et les ripisylves sont fortement impactés par la présence de l'ailante.
 
-**D'après la bibliographie : **L'ailante inhibe le développement des autres espèces par l'émission de substances allélopathiques (De Feo *et al.*, 2003 ; Vilà *et al.*, 2006). Il crée des formations monospécifiques et uniformise les paysages.
+**D'après la bibliographie:** L'ailante inhibe le développement des autres espèces par l'émission de substances allélopathiques (De Feo *et al.*, 2003 ; Vilà *et al.*, 2006). Il crée des formations monospécifiques et uniformise les paysages.
 L'ailante augmente la disponibilité en éléments nutritifs (calcium, potassium, azote) et les vitesses de recyclage de l’azote dans le sol de surface, probablement en raison de la concentration en éléments nutritifs extraordinairement élevée dans la litière de feuilles d’ailante (jusqu'à quatre fois plus élevé que dans les espèces d'arbres indigènes) (Gómez-Aparicio & Canham, 2008). Elle modifie les cycles du Carbone (C) et de l’Azote (N) ainsi que le rapport C/N dans le sol. Ces modifications sont dues aux extraits acides libérés au niveau des racines de l’arbre (Vilà *et al.*, 2006).
-**Impacts sanitaires** : **Local : **En région PACA : aucun cas d'incident n'est actuellement connu d'irritations ou d'apparition d'ampoules sur la peau suite au toucher de l'écorce de la plante.
+**Impacts sanitaires** : **Local:** En région PACA : aucun cas d'incident n'est actuellement connu d'irritations ou d'apparition d'ampoules sur la peau suite au toucher de l'écorce de la plante.
 
-**D'après la bibliographie : **La toxine produite dans l’écorce et les feuilles (ailantine) est allergisante (toxique) et peut provoquer, au toucher, des irritations cutanées (AME & CBNMed, 2003). En effet, l'écorce est vésicante (Vuillemenot, 2022).
-**Impacts sur les activités humaines** : **Local : **En région PACA : l'ailante pose des problèmes de sécurité en gênant la visibilité routière.
+**D'après la bibliographie:** La toxine produite dans l’écorce et les feuilles (ailantine) est allergisante (toxique) et peut provoquer, au toucher, des irritations cutanées (AME & CBNMed, 2003). En effet, l'écorce est vésicante (Vuillemenot, 2022).
+**Impacts sur les activités humaines** : **Local:** En région PACA : l'ailante pose des problèmes de sécurité en gênant la visibilité routière.
 
-**D'après la bibliographie : **Son puissant système racinaire et sa grande faculté de drageonner occasionnent des dommages sur les fondations, les bouches d’égout, les trottoirs et les places. L'ailante n'est plus planté en milieu urbain pour ces raisons et du fait de son odeur désagréable, en plus d'être désormais inscrite sur le Règlement européen n°1143/2014 relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes. L’ailante peut donner mauvais goût au miel fabriqué par les abeilles qui le butinent.
-**Aspects positifs** : **Local : **En région PACA et Occitanie : les qualités paysagères pour les jardins et les espaces verts sont considérées comme faibles (Filippi & Aronson, 2010).
+**D'après la bibliographie:** Son puissant système racinaire et sa grande faculté de drageonner occasionnent des dommages sur les fondations, les bouches d’égout, les trottoirs et les places. L'ailante n'est plus planté en milieu urbain pour ces raisons et du fait de son odeur désagréable, en plus d'être désormais inscrite sur le Règlement européen n°1143/2014 relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes. L’ailante peut donner mauvais goût au miel fabriqué par les abeilles qui le butinent.
+**Aspects positifs** : **Local:** En région PACA et Occitanie : les qualités paysagères pour les jardins et les espaces verts sont considérées comme faibles (Filippi & Aronson, 2010).
 
-**D'après la bibliographie : **Cette espèce était autrefois utilisée pour ses qualités ornementales comme arbre à croissance rapide pour réaliser des alignements dans les avenues et lutter contre l'érosion. Très tolérante aux conditions urbaines, elle supporte les sols très pollués. Au XIXe, elle a été utilisée pour élever un ver à soie (*Samia cynthia*) (EPPO, 2004 ; Fried, 2012 ; AME & CBNMed, 2003).
+**D'après la bibliographie:** Cette espèce était autrefois utilisée pour ses qualités ornementales comme arbre à croissance rapide pour réaliser des alignements dans les avenues et lutter contre l'érosion. Très tolérante aux conditions urbaines, elle supporte les sols très pollués. Au XIXe, elle a été utilisée pour élever un ver à soie (*Samia cynthia*) (EPPO, 2004 ; Fried, 2012 ; AME & CBNMed, 2003).
 
 **Gestion** :
 - **Prévention** : Éviter de planter cette espèce. L'ailante est désormais inscrite sur le **Règlement européen n°1143/2014** relatif à la prévention et à la gestion de l'introduction et de la propagation des espèces exotiques envahissantes, repris par **arrêtés ministériels **du 14 février 2018 puis du 10 mars 2020 portant mise à jour de la liste des espèces animales et végétales exotiques envahissantes sur le territoire métropolitain. Il est ainsi interdit d'introduire cette espèce dans le milieu naturel, de l'utiliser, de la transporter, de la détenir, de l'échanger ou de la commercialiser.
@@ -87,7 +87,7 @@ Les **coupes répétées** et le **fauchage** sont des méthodes de gestion qui 
 Bien évidemment, la **lutte intégrée** permettant une combinaison pertinente des différentes techniques est aussi à privilégier : arracher les gros individus mécaniquement, les petits à la main ou alors arracher manuellement les jeunes plants et écorcer les pieds mères, etc.
 - **Méthodes de contrôle ou d’éradication chimiques** : Attention, l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage. **Ces méthodes de lutte chimique ayant des impacts négatifs sur l’environnement et la santé humaine, il est indispensable de privilégier des méthodes alternatives.** Le cerclage ou le dessouchage mécanique (avec prélèvement du système racinaire) s'avèrent plus efficaces.
 
-Il existe plusieurs techniques de lutte chimique contre les ailantes, dont certaines intervenant après un traitement mécanique et ayant pour but de réduire au maximum les rejets survenant après l'abattage des arbres. La technique la plus efficace semble être le** badigeonnage de la souche** avec un mélange herbicide/huile dans les 5 à 15 minutes suivant l'abattage de l'arbre (Meloche & Murphy, 2006 ; Constan-Nava *et al*., 2010). Cette opération peut se réaliser de mai à septembre.
+Il existe plusieurs techniques de lutte chimique contre les ailantes, dont certaines intervenant après un traitement mécanique et ayant pour but de réduire au maximum les rejets survenant après l'abattage des arbres. La technique la plus efficace semble être le **badigeonnage de la souche** avec un mélange herbicide/huile dans les 5 à 15 minutes suivant l'abattage de l'arbre (Meloche & Murphy, 2006 ; Constan-Nava *et al*., 2010). Cette opération peut se réaliser de mai à septembre.
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Un **reboisement** après intervention permet d'améliorer l'efficacité de l'opération. Il est recommandé de semer des espèces indigènes couvrantes après intervention afin de concurrencer les semis et rejets de l'ailante (ONF, 2007), de préférence obtenues à partir de matériel génétique local (*cf*. marque Végétal Local).
 
 L’ailante a été identifiée comme espèce cible pour la **lutte biologique** classique en Europe (Sheppard *et al*., 2006). Des études ont été conduites en Chine pour définir des agents de lutte biologiques. Un approfondissement est actuellement en cours sur certains agents présélectionnés. Le charançon *Eucryptorhynchus brandti*  (Ding *et al*., 2006 ; Kok *et al*., 2008 ; Herrick *et al*., 2012) et le champignon *Verticillium albo-atrum* (Schall & Davis, 2009 ; Harris *et al.*, 2013) sont pressentis comme futurs agents de lutte biologique potentiels. En Autriche et aux États-Unis, de la lutte biologique à base du champignon *Verticillium nonalfalfae* est réalisée mais elle n’est pas autorisée en France à l’heure actuelle (Porté, comm. pers.).
@@ -150,9 +150,9 @@ Les traitements chimiques sont inappropriés dans des sites naturels protégés 
 - **Vila M., Tessier M., Suehs C.M., Brundu G., Carta L., Galanidis A., Lambdon P., Manca M., Médail F., Moragues E., Traveset A., Troumbis A.Y. & Hulme P., 2006.** Local and regional assessments of the impacts of plant invaders on vegetation structure and soil properties of Mediterranean islands. Journal of Biogeography, 33: 853-861.
 - **Vuillemenot M., 2022**. État des lieux des espèces végétales exotiques envahissantes ou potentiellement envahissantes problématiques pour la santé humaine en Franche-Comté (hors ambroisies) [en ligne]. Conservatoire botanique national de Franche-Comté – Observatoire régional de invertébrés, 27 p. + annexes. Disponible sur : http://cbnfc-ori.org/sites/cbnfc-ori.org/files/documentaton/files/471_rapport_eee_enjeu_sanitaire_2022_web_0.pdf (page consultée le 13/09/2022).
 
-**Citation recommandée** : **CBNMed & CBNPMP, 2021**. Ailanthus altissima [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed & CBNPMP, 2021**. *Ailanthus altissima* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : EK, LF, KD, CC, CS Auteurs CBNPMP : Vanina Agache, Jérôme Dao
-**Révision** : 2022* *Plus d'informations : => lien vers le webinaire "Retours d'expérience : la gestion des arbres et arbustes exotiques envahissants" (CBNPMP, CBNMed, OFB, ONF, INRAE, **Syndicat du Bassin Hers-Girou) : https://vimeo.com/706612323 => lien vers la fiche ressource associée : http://doctech.cbnpmp.fr/pee-occitanie/ressources-REX-ailanthus-altissima.pdf*
+**Révision** : 2022 *Plus d'informations : => lien vers le webinaire "Retours d'expérience : la gestion des arbres et arbustes exotiques envahissants" (CBNPMP, CBNMed, OFB, ONF, INRAE, **Syndicat du Bassin Hers-Girou) : https://vimeo.com/706612323 => lien vers la fiche ressource associée : http://doctech.cbnpmp.fr/pee-occitanie/ressources-REX-ailanthus-altissima.pdf*
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=80824)
 
@@ -174,3 +174,18 @@ Les traitements chimiques sont inappropriés dans des sites naturels protégés 
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Ailanthus altissima var. sutchuenensis (Dode) Rehder & E.H.Wilson, 1917 (cd_nom 143047)
+- Ailanthus cacodendron (Ehrh.) Schinz & Thell., 1912 (cd_nom 80825)
+- Ailanthus giraldii Dode, 1907 (cd_nom 80827)
+- Ailanthus glandulosa Desf., 1788 (cd_nom 80828)
+- Ailanthus peregrina (Buc'hoz) F.A.Barkley, 1937 (cd_nom 80829)
+- Ailanthus procera Salisb., 1796 (cd_nom 80830)
+- Ailanthus rhodoptera F.Muell., 1863 (cd_nom 80831)
+- Ailanthus sutchuenensis Dode, 1907 (cd_nom 80832)
+- Albonia peregrina Buc'hoz, 1783 (cd_nom 618690)
+- Pongelion cacodendron (Ehrh.) Degen (cd_nom 115093)
+- Rhus cacodendron Ehrh., 1783 (cd_nom 117711)
+- Rhus peregrina (Buc'hoz) Stapf (cd_nom 618689)
+- Toxicodendron altissimum Mill., 1768 (cd_nom 126909)

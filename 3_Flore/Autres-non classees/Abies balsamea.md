@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Pinus balsamea L., 1753 (cd_nom 719105)
+- Pinus taxifolia Salisb., 1796 (cd_nom 1047110)

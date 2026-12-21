@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Akylopsis suaveolens (Pursh) Lehm., 1852 (cd_nom 81002)
+- Cenocline pauciflora K.Koch, 1843 (cd_nom 89505)
+- Chamomilla discoidea (DC.) J.Gay ex A.Braun, 1852 (cd_nom 772079)
+- Chamomilla suaveolens (Pursh) Rydb., 1916 (cd_nom 90559)
+- Chrysanthemum suaveolens (Pursh) Asch., 1864 (cd_nom 973934)
+- Lepidanthus suaveolens (Pursh) Nutt., 1841 (cd_nom 105590)
+- Lepidotheca suaveolens (Pursh) Nutt., 1841 (cd_nom 105692)
+- Matricaria matricarioides auct. non (Less.) Porter, 1894 (cd_nom 107460)
+- Matricaria suaveolens (Pursh) Buchenau, 1894 (cd_nom 107478)
+- Santolina suaveolens Pursh, 1814 (cd_nom 120803)
+- Tanacetum suaveolens (Pursh) Hook., 1833 (cd_nom 125472)

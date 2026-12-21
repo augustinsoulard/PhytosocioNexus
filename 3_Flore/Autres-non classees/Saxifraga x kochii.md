@@ -18,3 +18,11 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga biflora subsp. macropetala (A.Kern.) Rouy & E.G.Camus, 1901 (cd_nom 140602)
+- Saxifraga biflora var. longipetala Cariot & St.-Lag., 1889 (cd_nom 151216)
+- Saxifraga macropetala A.Kern., 1870 (cd_nom 121108)
+- Saxifraga x bernardensis Vacc. ex Perrier, 1917 (cd_nom 121219)
+- Saxifraga x norica A.Kern., 1870 (cd_nom 121267)
+- Saxifraga x spuria A.Kern., 1870 (cd_nom 121287)

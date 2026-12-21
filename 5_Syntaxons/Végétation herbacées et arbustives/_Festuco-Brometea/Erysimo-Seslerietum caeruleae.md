@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : ass. à Sesleria caerulea et Erysimum australe f. squarrosum Molin. 1934, ass. à Sesleria caerulea var. elegantissima et Fritillaria involucrata Barbero et al. 1972.
 
 **Description :** Végétation herbacée graminéenne vivace, peu diversifiée et dominée par les hémicryptophytes, marquée par le recouvrement généralement très fort de Sesleria caerulea, souvent accompagnée de Laserpitium siler.
 
@@ -27,3 +26,6 @@ Dans le département, cette association n'est en réalité bien constituée que 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Erysimo-Seslerietum%20caeruleae.png)
+
+## Synonymes
+- ass. à Sesleria caerulea et Erysimum australe f. squarrosum Molin. 1934, ass. à Sesleria caerulea var. elegantissima et Fritillaria involucrata Barbero et al. 1972

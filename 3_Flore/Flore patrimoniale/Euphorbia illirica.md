@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Euphorbia pilosa auct. non L., 1753 (cd_nom 97611)
+- Euphorbia pilosa var. longifolia Rouy, 1883 (cd_nom 154368)
+- Euphorbia pseudovillosa Klokov, 1955 (cd_nom 97721)
+- Euphorbia reichenbachiana Willk., 1852 (cd_nom 97639)
+- Euphorbia villosa Waldst. & Kit. ex Willd., 1799 (cd_nom 97700)
+- Euphorbia villosa var. longifolia (Rouy) O.Bolòs & Vigo, 1974 (cd_nom 146588)
+- Euphorbia villosa var. villosa Waldst. & Kit. ex Willd., 1799 (cd_nom 146589)
+- Euphorbia volhynica Besser ex Racib., 1921 (cd_nom 97707)

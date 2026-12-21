@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Polygala amarella var. cantalicum (Jord.Puyf.) Rouy & Foucaud, 1896 (cd_nom 149883)
+- Polygala amarella var. lanceolatum Rouy & Foucaud, 1896 (cd_nom 149884)
+- Polygala amarella var. minus Rouy & Foucaud, 1896 (cd_nom 149885)
+- Polygala amarella var. ovatum Rouy & Foucaud, 1896 (cd_nom 149886)
+- Polygala calcarea proles corbariensis (Timb.-Lagr.) Rouy & Foucaud, 1896 (cd_nom 153658)
+- Polygala calcarea var. corbariensis Timb.-Lagr., 1892 (cd_nom 149889)
+- Polygala calcarea var. irimargarum P.Fourn., 1936 (cd_nom 149890)
+- Polygala calcarea var. timbalii Le Grand, 1881 (cd_nom 617031)
+- Polygala cantalica Jord.Puyf., 1872 (cd_nom 114541)
+- Polygala corbariensis (Timb.-Lagr.) Rouy ex A.W.Hill, 1926 (cd_nom 114546)
+- Polygala heterophylla F.W.Schultz, 1845 (cd_nom 114559)

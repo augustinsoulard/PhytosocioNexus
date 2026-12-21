@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Cineraria lanceolata var. candida Corb., 1894 (cd_nom 145533)
+- Senecio helenitis subsp. candidus (Corb.) Brunerye, 1969 (cd_nom 140954)

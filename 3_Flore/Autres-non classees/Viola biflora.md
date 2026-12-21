@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Chrysion biflorum (L.) Spach, 1836 (cd_nom 91101)
+- Viola biflora var. cuspidata Pau, 1887 (cd_nom 152506)
+- Viola kanoi Sasaki, 1929 (cd_nom 129599)
+- Viola lutea Lam., 1779 (cd_nom 129615)
+- Viola reniformis Wall., 1829 (cd_nom 129667)
+- Viola tayemonii Hayata, 1916 (cd_nom 129714)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Agrostis x intermedia C.A.Weber, 1920 (cd_nom 80815)

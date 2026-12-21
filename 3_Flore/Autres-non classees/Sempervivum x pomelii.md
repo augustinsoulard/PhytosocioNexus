@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Sempervivum x villosulum Rouy & E.G.Camus, 1901 (cd_nom 122527)

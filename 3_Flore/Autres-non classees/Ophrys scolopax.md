@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys arachnites var. scolopax (Cav.) Fiori & Paol., 1898 (cd_nom 1053613)
+- Ophrys fuciflora subsp. scolopax (Cav.) H.Sund., 1980 (cd_nom 138289)
+- Ophrys insectifera subsp. scolopax (Cav.) Moggr. & Rchb.f., 1869 (cd_nom 138310)

@@ -38,3 +38,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Convolvulus argenteus Pourr., 1788 (cd_nom 92300)
+- Convolvulus capitatus Cav., 1793 (cd_nom 92309)
+- Convolvulus lanuginosus subsp. sericeus (Boiss.) Rivas Goday & Rivas Mart., 1969 (cd_nom 133422)
+- Convolvulus lanuginosus var. argenteus Choisy, 1845 (cd_nom 145672)
+- Convolvulus lanuginosus var. canescens Choisy, 1845 (cd_nom 145673)
+- Convolvulus linearis DC., 1815 (cd_nom 161884)
+- Convolvulus saxatilis Vahl, 1794 (cd_nom 92352)
+- Convolvulus saxatilis var. sericeus Boiss., 1841 (cd_nom 1003763)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Centaurea x maculosoides H.Lév., 1915 (cd_nom 89797)

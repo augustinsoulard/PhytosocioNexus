@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 1
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Chaetocladus altissimus (Desf.) J.Nelson, 1866 (cd_nom 90381)

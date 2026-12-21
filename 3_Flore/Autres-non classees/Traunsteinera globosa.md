@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Nigritella globosa (L.) Rchb., 1830 (cd_nom 109649)
+- Orchis globosa L., 1759 (cd_nom 110869)
+- Orchis halleri Crantz, 1769 (cd_nom 110873)
+- Orchites globosus (L.) Schur, 1866 (cd_nom 111230)
+- Traunsteinera globosa subsp. globosa (L.) Rchb., 1842 (cd_nom 1054593)

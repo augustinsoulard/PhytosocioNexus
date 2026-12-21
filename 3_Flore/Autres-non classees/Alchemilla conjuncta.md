@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Alchemilla alpina subsp. conjuncta (Bab.) E.G.Camus, 1900 (cd_nom 131055)
+- Alchemilla alpina var. conjuncta (Bab.) Hook.f., 1870 (cd_nom 143152)
+- Alchemilla hoppeana subsp. conjuncta P.Fourn., 1936 (cd_nom 131078)
+- Alchemilla hoppeana subsp. conjuncta (Bab.) Gams, 1923 (cd_nom 131079)
+- Alchemilla hoppeana var. conjuncta (Bab.) Schinz & R.Keller, 1900 (cd_nom 143172)

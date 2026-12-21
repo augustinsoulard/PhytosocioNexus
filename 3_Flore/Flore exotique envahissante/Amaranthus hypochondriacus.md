@@ -49,3 +49,17 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amaranthus anardana Buch.-Ham. ex Moq., 1849 (cd_nom 992556)
+- Amaranthus chlorostachys var. erythrostachys (Moq.) Aellen, 1972 (cd_nom 618734)
+- Amaranthus cruentus auct. non L., 1759 (cd_nom 81977)
+- Amaranthus flavus L., 1759 (cd_nom 81986)
+- Amaranthus frumentaceus Buch.-Ham. ex Roxb., 1832 (cd_nom 992546)
+- Amaranthus hybridus proles erythrostachys (Moq.) Thell., Asch. & Graebn., 1914 (cd_nom 992544)
+- Amaranthus hybridus subsp. hypochondriacus (L.) Thell., 1912 (cd_nom 131297)
+- Amaranthus hybridus var. chlorostachys sensu P.Fourn., 1936 (cd_nom 143443)
+- Amaranthus hybridus var. erythrostachys Moq., 1849 (cd_nom 143447)
+- Amaranthus hybridus var. hypochondriacus (L.) B.L.Rob., 1908 (cd_nom 992543)
+- Amaranthus leucocarpus S.Watson, 1875 (cd_nom 992557)
+- Amaranthus leucospermum S. Watson, 1887 (cd_nom 992558)

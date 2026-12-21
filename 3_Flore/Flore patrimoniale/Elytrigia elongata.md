@@ -37,3 +37,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Agropyron elongatum (Host) P.Beauv., 1812 (cd_nom 80453)
+- Agropyron giganteum (Roth) Roem. & Schult., 1817 (cd_nom 80457)
+- Agropyron rigidum (Schrad.) P.Beauv., 1812 (cd_nom 80500)
+- Agropyron rigidum subsp. elongatum (Host) P.Candargy, 1901 (cd_nom 130914)
+- Braconotia rigida (Schrad.) Godr., 1844 (cd_nom 86324)
+- Elymus elongatus (Host) Runemark, 1972 (cd_nom 96000)
+- Lophopyrum elongatum (Host) Á.Löve, 1984 (cd_nom 106614)
+- Thinopyrum elongatum (Host) D.R.Dewey, 1984 (cd_nom 126314)
+- Triticum elongatum Host, 1802 (cd_nom 127729)
+- Triticum pilosum Seenus, 1805 (cd_nom 127781)
+- Triticum rigidum Schrad., 1806 (cd_nom 127794)

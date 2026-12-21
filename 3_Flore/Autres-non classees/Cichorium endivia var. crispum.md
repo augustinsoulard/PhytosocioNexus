@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Cichorium crispum Mill., 1768 (cd_nom 452587)
+- Cichorium endivia (Crispum Gp) (cd_nom 152978)
+- Cichorium endivia var. crispum (Mill.) Chev. (cd_nom 445467)

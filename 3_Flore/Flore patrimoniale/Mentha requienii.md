@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Audibertia pusilla Benth., 1829 (cd_nom 85178)
+- Menthella requienii (Benth.) Pérard, 1871 (cd_nom 108340)
+- Thymus corsicus auct. non Pers., 1806, sensu Moris, 1827 (cd_nom 126510)
+- Thymus parviflorus Req., 1825 (cd_nom 126562)

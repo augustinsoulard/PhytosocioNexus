@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Antennaria leontopodium (L.) Gaertn., 1791 (cd_nom 82801)
+- Filago leontopodium (L.) L., 1763 (cd_nom 98686)
+- Filago stellata Lam., 1779 (cd_nom 98702)
+- Gnaphalium leontopodium L., 1753 (cd_nom 100478)
+- Leontopodium alpinum Cass., 1822 (cd_nom 105544)
+- Leontopodium alpinum subsp. alpinum Cass., 1822 (cd_nom 137212)
+- Leontopodium umbellatum Bluff & Fingerh., 1825 (cd_nom 105545)
+- Simlera alpina (L.) Bubani, 1899 (cd_nom 123710)

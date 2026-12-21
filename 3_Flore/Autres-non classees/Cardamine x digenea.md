@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dentaria x digenea Gremli, 1880 (cd_nom 618987)
+- Dentaria x gremlii Rouy & Foucaud, 1897 (cd_nom 94619)
+- Dentaria x hybrida Arv.-Touv., 1883 (cd_nom 94620)

@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Lapathum limosum P.Renault, 1804 (cd_nom 104955)
+- Lapathum palustre (Sm.) Friche-Joset & Montandon, 1856 (cd_nom 104962)
+- Rumex laxiflorus St.-Lag., 1889 (cd_nom 119521)
+- Rumex limosus sensu P.Fourn., 1935 (cd_nom 119523)
+- Rumex limosus auct. non Thuill., 1799 (cd_nom 620557)
+- Rumex limosus var. palustris (Sm.) Rouy, 1910 (cd_nom 151024)
+- Rumex maritimus With., 1796 (cd_nom 119534)
+- Rumex palustris subsp. uliginosus (Guss.) Arcang., 1882 (cd_nom 140376)
+- Rumex uliginosus Guss., 1826 (cd_nom 119602)

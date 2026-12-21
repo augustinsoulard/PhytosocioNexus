@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Gentiana murbeckii Wettst., 1896 (cd_nom 99909)
+- Gentiana ramosa Hegetschw., 1831 (cd_nom 99933)

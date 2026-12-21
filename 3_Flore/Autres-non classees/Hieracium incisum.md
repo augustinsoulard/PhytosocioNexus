@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium incisum subsp. incisum Hoppe, 1815 (cd_nom 162548)
+- Hieracium murorum subsp. incisum (Hoppe) Arcang., 1882 (cd_nom 135978)

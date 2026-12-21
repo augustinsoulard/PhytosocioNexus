@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Capsella bursa-pastoris proles humilis Rouy & Foucaud, 1895 (cd_nom 152891)
+- Capsella bursa-pastoris subsp. rubella Berher, 1887 (cd_nom 132544)
+- Capsella bursa-pastoris subsp. rubella (Reut.) Hobk., 1869 (cd_nom 132545)
+- Capsella bursa-pastoris var. alpestris (Miégev.) Rouy & Foucaud, 1895 (cd_nom 145057)
+- Capsella bursa-pastoris var. crispata Rouy & Foucaud, 1895 (cd_nom 145059)
+- Capsella bursa-pastoris var. pygmaea Baen. (cd_nom 161557)
+- Capsella rubescens Personnat, 1860 (cd_nom 87863)
+- Crucifera rubella (Reut.) E.H.L.Krause, 1902 (cd_nom 93408)
+- Thlaspi bursa-pastoris var. rubellum (Reut.) Loret, 1886 (cd_nom 154591)
+- Thlaspi rubellum (Reut.) Billot, 1858 (cd_nom 126391)

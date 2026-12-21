@@ -40,3 +40,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Mentha punctata Moench, 1802 (cd_nom 108140)
+- Preslia cervina (L.) Fresen., 1828 (cd_nom 115830)
+- Preslia glabriflora Opiz, 1824 (cd_nom 1028351)
+- Pulegium cervinum (L.) Mill., 1768 (cd_nom 116379)

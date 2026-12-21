@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Oenanthe angulosa Griseb., 1843 (cd_nom 109858)
+- Oenanthe chaerophylloides Pourr., 1788 (cd_nom 109863)
+- Oenanthe diversifolia Dulac, 1867 (cd_nom 109866)
+- Oenanthe gallaecica Pau & Merino ex Merino, 1904 (cd_nom 109872)
+- Oenanthe graminifolia Gaudin, 1828 (cd_nom 109875)
+- Oenanthe incrassans Chaub., 1838 (cd_nom 109878)
+- Oenanthe patens Moench, 1794 (cd_nom 109889)
+- Oenanthe pimpinelloides var. chaerophylloides (Pourr.) DC., 1830 (cd_nom 148945)
+- Oenanthe pimpinelloides var. pimpinelloides L., 1753 (cd_nom 613553)
+- Oenanthe thracica Griseb., 1843 (cd_nom 109902)
+- Phellandrium matthioli Bubani, 1899 (cd_nom 113110)

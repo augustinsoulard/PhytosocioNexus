@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 9
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Spartina stricta subsp. townsendii (H.Groves & J.Groves) Rouy, 1913 (cd_nom 141345)
+- Spartina stricta var. townsendii (H.Groves & J.Groves) Husn., 1897 (cd_nom 151967)
+- Spartina x alternifloroides H.Lév., 1917 (cd_nom 124436)
+- Spartina x neyrautii Foucaud, 1894 (cd_nom 124437)
+- Spartina x strictoides H.Lév., 1917 (cd_nom 124438)
+- Spartina x townsendii H.Groves & J.Groves, 1881 (cd_nom 124439)
+- Spartina x townsendii var. townsendii H.Groves & J.Groves, 1881 (cd_nom 151970)

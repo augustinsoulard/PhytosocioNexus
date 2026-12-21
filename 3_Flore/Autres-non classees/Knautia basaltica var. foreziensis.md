@@ -34,3 +34,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Knautia foreziensis Chass. ex Szabó, 1934 (cd_nom 104530)
+- Trichera foreziensis (Chass. & Szabó) Soják, 1980 (cd_nom 127138)

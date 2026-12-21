@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alyssum lapeyrouseanum Jord., 1846 (cd_nom 81911)
+- Alyssum perusianum J.Gay ex Godr., 1847 (cd_nom 81929)
+- Hormathophylla lapeyrouseana subsp. lapeyrouseana (Jord.) P.Küpfer, 1974 (cd_nom 136689)
+- Koniga halimifolia subsp. perusiana (Godr.) Nyman, 1878 (cd_nom 137046)
+- Koniga perusiana (J.Gay ex Godr.) Nyman, 1855 (cd_nom 104697)
+- Ptilotrichum lapeyrouseanum (Jord.) Jord., 1903 (cd_nom 116327)
+- Ptilotrichum peyrousianum Willk., 1880 (cd_nom 116329)

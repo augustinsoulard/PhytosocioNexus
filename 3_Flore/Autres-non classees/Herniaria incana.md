@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Herniaria besseri Hornem., 1819 (cd_nom 101397)
+- Herniaria densiflora F.N.Williams, 1896 (cd_nom 101407)
+- Herniaria incana subsp. besseri (Hornem.) Nyman, 1889 (cd_nom 135320)
+- Herniaria incana subsp. incana Lam., 1789 (cd_nom 135321)
+- Herniaria macrocarpa Sm., 1806 (cd_nom 101418)
+- Herniaria millegrana Besser, 1816 (cd_nom 101420)
+- Herniaria multicaulis Kit., 1864 (cd_nom 101421)
+- Paronychia incana (Lam.) E.H.L.Krause, 1901 (cd_nom 112445)

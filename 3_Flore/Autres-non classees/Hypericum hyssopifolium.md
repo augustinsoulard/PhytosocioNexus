@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hypericum diversifolium DC., 1815 (cd_nom 103268)
+- Hypericum fasciculatum Lapeyr., 1813 (cd_nom 103277)
+- Hypericum hyssopifolium subsp. hyssopifolium Chaix, 1785 (cd_nom 136744)
+- Hypericum hyssopifolium var. latifolium Rouy & Foucaud, 1896 (cd_nom 147803)
+- Hypericum phacellophyllum Lapeyr., 1818 (cd_nom 103317)

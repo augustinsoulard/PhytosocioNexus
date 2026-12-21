@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Cheiranthus muricatus Lam., 1779 (cd_nom 90626)
+- Cheiranthus sinuatus L., 1759 (cd_nom 90632)
+- Hesperis sinuata Lam., 1789 (cd_nom 101479)
+- Matthiola oyensis Ménier & Viaud, 1877 (cd_nom 107498)
+- Matthiola sinuata f. ligurica Conti, 1900 (cd_nom 153475)
+- Matthiola sinuata proles australis Rouy & Foucaud, 1893 (cd_nom 137594)
+- Matthiola sinuata subsp. ligurica (Conti) Vierh., 1914 (cd_nom 137595)
+- Matthiola sinuata subsp. sinuata (L.) W.T.Aiton, 1812 (cd_nom 137596)
+- Matthiola sinuata var. australis (Rouy & Foucaud) P.Fourn., 1936 (cd_nom 148516)
+- Matthiola sinuata var. oyensis (Ménier & Viaud) Rouy & Foucaud, 1893 (cd_nom 148517)
+- Matthiola sinuata var. oyensis (Ménier & Viaud) P.Fourn., 1936 (cd_nom 148518)

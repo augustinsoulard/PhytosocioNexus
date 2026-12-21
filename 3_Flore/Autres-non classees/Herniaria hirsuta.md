@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Herniaria glabra var. hirsuta (L.) Kuntze, 1887 (cd_nom 147650)
+- Herniaria hirsuta var. parviflora Fenzl, 1843 (cd_nom 147658)
+- Herniaria vulgaris subsp. hirsuta (L.) Bonnier & Layens, 1894 (cd_nom 135327)
+- Paronychia hirsuta (L.) E.H.L.Krause, 1901 (cd_nom 112442)

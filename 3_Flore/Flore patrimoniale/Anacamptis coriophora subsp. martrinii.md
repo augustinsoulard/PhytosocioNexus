@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Anteriorchis coriophora subsp. martrinii (Timb.-Lagr.) Jacquet, 1997 (cd_nom 131417)
+- Herorchis coriophora subsp. martrinii (Timb.-Lagr.) D.Tyteca & E.Klein, 2008 (cd_nom 719246)
+- Orchis coriophora proles martrinii (Timb.-Lagr.) Rouy, 1912 (cd_nom 153562)
+- Orchis coriophora subsp. carpetana (Willk.) Malag., 1968 (cd_nom 138366)
+- Orchis coriophora subsp. carpetana (Willk.) K.Richt., 1890 (cd_nom 1054189)
+- Orchis coriophora subsp. martrinii (Timb.-Lagr.) Nyman, 1882 (cd_nom 138370)
+- Orchis coriophora var. carpetana Willk., 1861 (cd_nom 149023)
+- Orchis martrinii Timb.-Lagr., 1856 (cd_nom 110913)
+- Orchis x carpetana (Willk.) Pau, 1921 (cd_nom 621272)
+- x Orchidactyla carpetana (Willk.) Borsos & Soó, 1966 (cd_nom 130370)

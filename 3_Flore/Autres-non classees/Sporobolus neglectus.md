@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Sporobolus ozarkanus Fernald, 1933 (cd_nom 124726)
+- Sporobolus vaginiflorus var. neglectus (Nash) Scribn., 1954 (cd_nom 152012)

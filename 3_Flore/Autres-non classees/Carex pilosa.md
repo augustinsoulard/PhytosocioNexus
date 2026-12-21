@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Carex auriculata Franch., 1886 (cd_nom 88363)
+- Carex falcata F.Schmidt, 1860 (cd_nom 88503)
+- Carex hakodatensis H.Lév. & Vaniot, 1904 (cd_nom 88559)
+- Carex nemorensis J.F.Gmel., 1791 (cd_nom 88713)
+- Loxotrema pilosa (Scop.) Raf., 1840 (cd_nom 106733)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amaryllis lutea L., 1753 (cd_nom 82062)
+- Oporanthus luteus (L.) Herb., 1821 (cd_nom 110738)
+- Sternbergia aurantiaca Dinsm., 1934 (cd_nom 125119)

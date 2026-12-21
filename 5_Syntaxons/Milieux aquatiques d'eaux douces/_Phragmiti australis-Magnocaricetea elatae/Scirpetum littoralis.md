@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Ass. à Scirpus maritimus et Scirpus littoralis Braun-Blanq. 1931 ; Scirpetum maritimo-littoralis Braun-Blanq. & O.Bolòs 1957 ; Scirpetum compacto-littoralis Braun-Blanq. ex Rivas Mart. et al. 1980
 
 **Description :** Végétation herbacée vivace dense mais peu diversifiée, haute, d'extension souvent linéaire, dominée par [[Schoenoplectus litoralis]].
 
@@ -24,3 +23,8 @@ Chorologie BdR (13) : Embouchure du Rhône.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Scirpetum%20littoralis.png)
+
+## Synonymes
+- Ass. à Scirpus maritimus et Scirpus littoralis Braun-Blanq. 1931
+- Scirpetum maritimo-littoralis Braun-Blanq. & O.Bolòs 1957
+- Scirpetum compacto-littoralis Braun-Blanq. ex Rivas Mart. et al. 1980

@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- x Secalotriticum saratoviense J.Meister ex Kostov, 1936 (cd_nom 130463)

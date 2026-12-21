@@ -46,14 +46,14 @@ sources:
 **Phénologie** :
 - **Floraison** : **J** **F** **M** A M J J A S O **N** **D**
 
-**Impacts écologiques** : **Local : **En région PACA : cette plante lianescente vivace a une dynamique de croissance en lisière de maquis littoral varois importante et tend à concurrencer la végétation arbustive et arborescente qu’elle recouvre en les privant de lumière. Il s’est récemment naturalisé en région méditerranéenne à partir de pieds cultivés à but ornemental. Gélif, sa présence est limitée aux littoraux où le climat est suffisamment doux l’hiver.
+**Impacts écologiques** : **Local:** En région PACA : cette plante lianescente vivace a une dynamique de croissance en lisière de maquis littoral varois importante et tend à concurrencer la végétation arbustive et arborescente qu’elle recouvre en les privant de lumière. Il s’est récemment naturalisé en région méditerranéenne à partir de pieds cultivés à but ornemental. Gélif, sa présence est limitée aux littoraux où le climat est suffisamment doux l’hiver.
 
-**D'après la bibliographie : **Les peuplements très denses de *Senecio angulatus* forment des draperies recouvrant entièrement le sol. Cette espèce est capable d’étouffer la végétation indigène, faisant disparaître des groupements d’espèces végétales dans les zones envahies.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **Local : **En région PACA : les *Senecio* spp. sont en général connus pour être toxiques pour le bétail (et les humains) même si aucun incident n'a été observé en région.
+**D'après la bibliographie:** Les peuplements très denses de *Senecio angulatus* forment des draperies recouvrant entièrement le sol. Cette espèce est capable d’étouffer la végétation indigène, faisant disparaître des groupements d’espèces végétales dans les zones envahies.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **Local:** En région PACA : les *Senecio* spp. sont en général connus pour être toxiques pour le bétail (et les humains) même si aucun incident n'a été observé en région.
 
-**D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est commercialisée et utilisée à but ornemental (notamment pour garnir les haies de fleurs jaunes en hiver).
+**D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est commercialisée et utilisée à but ornemental (notamment pour garnir les haies de fleurs jaunes en hiver).
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** cette espèce en milieux naturels et semi-naturels (ou dans des haies à proximité immédiate de ceux-ci). De plus, il est recommandé d'éviter de débroussailler en bordure des peuplements car cette espèce est favorisée par la lumière.
@@ -74,9 +74,9 @@ sources:
 - **Silva V., Figueiredo E., Smith G. F., 2015**. Alien succulents naturalised and cultivated on the central west coast of Portugal. *Bradleya,* 33: 58-81.
 - **Weber E., 2003**. Invasive plant species of the world – a reference guided to environmental weeds. *CABI Publishing*. Wallingford, UK, 548 p.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Senecio angulatus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Senecio angulatus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, EK, PS, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=122545)
 

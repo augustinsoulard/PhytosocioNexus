@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Adenocarpus grandiflorus Boiss., 1838 (cd_nom 80159)
+- Cytisus telonensis Loisel., 1807 (cd_nom 94171)

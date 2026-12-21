@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Distomaea nidus-avis (L.) Spenn., 1825 (cd_nom 95177)
+- Epipactis nidus-avis (L.) Crantz, 1769 (cd_nom 96459)
+- Helleborine nidus-avis (L.) F.W.Schmidt, 1793 (cd_nom 101170)
+- Helleborine succulenta F.W.Schmidt, 1793 (cd_nom 101178)
+- Neottia macrostelis Peterm., 1844 (cd_nom 109505)
+- Neottia nidus-avis var. glandulosa Beck, 1890 (cd_nom 154442)
+- Neottia squamosa Dulac, 1867 (cd_nom 109509)
+- Neottidium nidus-avis (L.) Schltdl., 1827 (cd_nom 109510)
+- Ophrys nidus-avis L., 1753 (cd_nom 110441)

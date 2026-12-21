@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Scorpioides vermiculata (L.) Medik., 1787 (cd_nom 121919)
+- Scorpiurus purpureus Desf., 1799 (cd_nom 121928)

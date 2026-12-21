@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x adulterinum W.D.J.Koch, 1838 (cd_nom 128671)
+- Verbascum x adulterinum subsp. seminigrum (Fr.) P.Fourn., 1928 (cd_nom 142112)
+- Verbascum x seminigrum Fr., 1832 (cd_nom 128737)

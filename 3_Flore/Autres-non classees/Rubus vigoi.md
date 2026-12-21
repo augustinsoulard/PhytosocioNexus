@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Rubus weberianus Mon.-Huelin, 1993 (cd_nom 119390)

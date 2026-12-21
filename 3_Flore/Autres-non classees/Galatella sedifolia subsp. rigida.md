@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aster acris proles trinervis (Pers.) Rouy, 1903 (cd_nom 152793)
+- Aster acris subsp. trinervis (Pers.) Bonnier & Layens, 1894 (cd_nom 131882)
+- Aster acris var. trinervis Pers., 1807 (cd_nom 144022)
+- Aster sedifolius subsp. trinervis (Pers.) Thell., 1913 (cd_nom 131896)
+- Aster trinervis (Pers.) Nees, 1818 (cd_nom 84723)
+- Aster trinervis Desf., 1815 (cd_nom 161813)
+- Diplopappus asperrimus DC., 1836 (cd_nom 95092)
+- Galatea rigida (DC.) Cass. ex Less., 1832 (cd_nom 99243)
+- Galatella rigida DC., 1836 (cd_nom 161820)

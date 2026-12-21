@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Les renouées asiatiques ont une croissance très rapide et forment des peuplements denses monospécifiques. Elles entrent en compétition avec les espèces indigènes en monopolisant l'espace et les ressources (lumière, nutriments, etc.) et en secrétant des substances toxiques (composés allélopathiques). Ces peuplements denses transforment les écosystèmes fluviaux en fragilisant et en déstabilisant les sols, en favorisant l'érosion des berges (qui restent nues pendant l'hiver), en empêchant la régénération de la ripisylve, en modifiant les communautés d'invertébrés, et en déstructurant les frayères.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Les massifs de renouées asiatiques constituent une entrave à l’accès des usagers des cours d’eau (pêcheurs, promeneurs, etc.). Leurs racines très puissantes peuvent fissurer du béton et ainsi déstabiliser ou dégrader des ouvrages (barrages, ponts, digues, fondations, murs, trottoirs, etc.). Elles augmentent les risques d'inondation en entravant les écoulements (embâcles) et en endommageant les structures de prévention des inondations. Leur implantation au niveau des dépendances routières, des friches et des bords de voies ferrées peut porter atteinte à la sécurité en limitant la visibilité.
-**Aspects positifs** : **D'après la bibliographie : **En milieux urbains, la présence de renouées asiatiques attirent les insectes dans des zones dégradées où les végétaux indigènes ne pourraient pas forcément s’installer.
+**Impacts écologiques** : **D'après la bibliographie:** Les renouées asiatiques ont une croissance très rapide et forment des peuplements denses monospécifiques. Elles entrent en compétition avec les espèces indigènes en monopolisant l'espace et les ressources (lumière, nutriments, etc.) et en secrétant des substances toxiques (composés allélopathiques). Ces peuplements denses transforment les écosystèmes fluviaux en fragilisant et en déstabilisant les sols, en favorisant l'érosion des berges (qui restent nues pendant l'hiver), en empêchant la régénération de la ripisylve, en modifiant les communautés d'invertébrés, et en déstructurant les frayères.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Les massifs de renouées asiatiques constituent une entrave à l’accès des usagers des cours d’eau (pêcheurs, promeneurs, etc.). Leurs racines très puissantes peuvent fissurer du béton et ainsi déstabiliser ou dégrader des ouvrages (barrages, ponts, digues, fondations, murs, trottoirs, etc.). Elles augmentent les risques d'inondation en entravant les écoulements (embâcles) et en endommageant les structures de prévention des inondations. Leur implantation au niveau des dépendances routières, des friches et des bords de voies ferrées peut porter atteinte à la sécurité en limitant la visibilité.
+**Aspects positifs** : **D'après la bibliographie:** En milieux urbains, la présence de renouées asiatiques attirent les insectes dans des zones dégradées où les végétaux indigènes ne pourraient pas forcément s’installer.
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion de la renouée de Bohême** : en premier lieu, cela signifie de ne pas accepter de recevoir de la terre dont on ignore la provenance (soit d'éviter de transporter de la terre d’une zone envahies par les renouées asiatiques).
@@ -158,9 +158,9 @@ Pour en savoir plus (dossier complet sur les renouées asiatiques) : http://www.
 - **Tiébré M.S., Bizoux J.P., Hardy O.J. Bailey J.P. & Mahy G., 2007**. Hybridization and morphogenetic variation in the invasive alien *Fallopia* (Polygonaceae) complex in Belgium. *American Journal of Botany*, 94: 1900–1910.
 - **Val'hor, 2020**.* Reynoutria x bohemica* [en ligne]. Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. ***Reynoutria x bohemica *[en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : LF, EK, MR, MLB, MH, KD, CC, CS **Révision : 2021*
-**Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS **Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Reynoutria x bohemica* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=117507)
 
@@ -181,3 +181,7 @@ Pour en savoir plus (dossier complet sur les renouées asiatiques) : http://www.
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Fallopia x bohemica (Chrtek & Chrtková) J.P.Bailey, 1989 (cd_nom 97966)
+- Reynoutria x vivax J.Schmitz & Strank, 1985 (cd_nom 117506)

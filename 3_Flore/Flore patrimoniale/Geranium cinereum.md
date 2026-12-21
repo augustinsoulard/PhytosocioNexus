@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Geranium argenteum subsp. cinereum (Cav.) Bonnier & Layens, 1894 (cd_nom 135053)
+- Geranium cineraceum Lapeyr., 1801 (cd_nom 100041)
+- Geranium cinereum subsp. cinereum Cav., 1787 (cd_nom 135056)
+- Geranium varium L'Hér., 1792 (cd_nom 100165)

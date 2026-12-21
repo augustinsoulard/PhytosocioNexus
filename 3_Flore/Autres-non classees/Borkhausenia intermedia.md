@@ -35,3 +35,28 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aria intermedia (Ehrh.) Schur, 1866 (cd_nom 620822)
+- Aria nivea subsp. scandica (Syme) Bonnier & Layens, 1894 (cd_nom 131620)
+- Aria scandica M. Roem., 1847 (cd_nom 620815)
+- Aria suecica (L.) Koehne, 1893 (cd_nom 620812)
+- Azarolus intermedia (Ehrh.) Borkh., 1803 (cd_nom 620825)
+- Crataegus aria var. suecica L., 1753 (cd_nom 620823)
+- Crataegus intermedia (Ehrh.) Fr., 1817 (cd_nom 620813)
+- Crataegus scandica Wahlenb., 1820 (cd_nom 620810)
+- Hahnia intermedia (Ehrh.) Samp., 1931 (cd_nom 990741)
+- Hahnia suecica (L.) Dippel, 1893 (cd_nom 620817)
+- Lazarolus intermedia (Ehrh.) Borkh., 1798 (cd_nom 620811)
+- Pyrus aria subsp. intermedia (Ehrh.) Hook.f., 1870 (cd_nom 990737)
+- Pyrus aria subsp. scandica Hook.f., 1878 (cd_nom 620824)
+- Pyrus aria subsp. scandica Syme, 1864 (cd_nom 975574)
+- Pyrus intermedia Ehrh., 1784 (cd_nom 620821)
+- Pyrus scandica Bab., 1851 (cd_nom 620816)
+- Pyrus scandica Peterm., 1846 (cd_nom 990831)
+- Pyrus semipinnata Bechst., 1843 (cd_nom 620826)
+- Pyrus suecica (L.) Garcke, 1869 (cd_nom 620818)
+- Sorbus aria subsp. scandica (Syme) Rouy & E.G.Camus, 1901 (cd_nom 159849)
+- Sorbus intermedia (Ehrh.) Pers., 1806 (cd_nom 124362)
+- Sorbus scandica Fr., 1817 (cd_nom 620819)
+- Sorbus suecica (L.) Krok & Almq., 1888 (cd_nom 620814)

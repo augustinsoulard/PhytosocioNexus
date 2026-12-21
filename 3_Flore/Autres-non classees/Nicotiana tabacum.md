@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Nicotiana florida Salisb., 1796 (cd_nom 109605)
+- Nicotiana fruticosa L., 1759 (cd_nom 109606)
+- Nicotiana gigantea Hort. Dorpat. ex Lehm., 1818 (cd_nom 109607)
+- Nicotiana havanensis Hort. Matrit. ex Lehm., 1818 (cd_nom 109609)
+- Nicotiana latissima Mill., 1768 (cd_nom 109610)
+- Nicotiana macrophylla Spreng., 1807 (cd_nom 109611)
+- Nicotiana ybarrensis Kunth, 1818 (cd_nom 109616)
+- Tabacum latissimum (Mill.) Bercht. & Opiz, 1841 (cd_nom 125394)
+- Tabacum nicotianum Bercht. & Opiz, 1841 (cd_nom 125395)

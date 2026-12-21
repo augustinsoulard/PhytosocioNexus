@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Silene colpophylla Wrigley, 1986 (cd_nom 123446)
+- Silene otites proles pseudotites sensu Rouy & Foucaud, 1896 (cd_nom 154017)
+- Silene otites var. macrophylla Otth, 1824 (cd_nom 161665)
+- Silene pseudotites auct. non Besser ex Rchb., 1832 (cd_nom 123603)

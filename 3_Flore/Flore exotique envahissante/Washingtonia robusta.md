@@ -33,3 +33,16 @@ sources:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Brahea filamentosa H. Wendl., 1875 (cd_nom 86327)
+- Neowashingtonia filamentosa (H.Wendl. ex Franceschi) Sudw., 1898 (cd_nom 109511)
+- Neowashingtonia filifera (T.Moore & Mast.) Sudw., 1908 (cd_nom 109512)
+- Pritchardia filamentosa H. Wendl. ex W. Watson, 1889 (cd_nom 115965)
+- Pritchardia filamentosa H.Wendl. ex Franceschi, 1876 (cd_nom 1048445)
+- Pritchardia filifera Linden ex André, 1877 (cd_nom 115966)
+- Pritchardia filifera T.Moore & Mast., 1872 (cd_nom 1048437)
+- Washingtonia filamentosa (H.Wendl. ex Franceschi) Kuntze, 1891 (cd_nom 130073)
+- Washingtonia filifera var. filifera (T.Moore & Mast.) H.Wendl. ex de Bary, 1879 (cd_nom 1048444)
+- Washingtonia filifera var. robusta (H.Wendl.) Parish, 1907 (cd_nom 1048432)
+- Washingtonia robusta H.Wendl., 1883 (cd_nom 130075)

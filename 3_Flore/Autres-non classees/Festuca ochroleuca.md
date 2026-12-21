@@ -35,3 +35,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca altopyrenaica Fuente & Ortúñez, 1994 (cd_nom 98057)
+- Festuca duriuscula subsp. ochroleuca (Timb.-Lagr.) Nyman, 1882 (cd_nom 134512)
+- Festuca duriuscula var. ochroleuca (Timb.-Lagr.) Husn., 1898 (cd_nom 146727)
+- Festuca ochroleuca subsp. bigorronensis (St.-Yves) Kerguélen, 1975 (cd_nom 134564)
+- Festuca ochroleuca subsp. ochroleuca Timb.-Lagr., 1870 (cd_nom 134567)
+- Festuca ovina subvar. bigorronensis St.-Yves, 1924 (cd_nom 153180)
+- Festuca ovina var. ochroleuca (Timb.-Lagr.) R.C.V.Douin, 1933 (cd_nom 146894)
+- Festuca ovina var. ochroleuca (Timb.-Lagr.) Hack., 1881 (cd_nom 945029)

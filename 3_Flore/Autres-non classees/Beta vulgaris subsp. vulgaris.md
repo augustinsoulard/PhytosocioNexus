@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Beta crispa Tratt., 1812 (cd_nom 85807)
+- Beta rapa Dumort., 1827 (cd_nom 85815)
+- Beta sulcata Gasp., 1844 (cd_nom 85817)

@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
+
+## Synonymes
+- Taraxacum atrocephalum Soest, 1975 (cd_nom 125507)
+- Taraxacum catodontum Sahlin, 1984 (cd_nom 719172)

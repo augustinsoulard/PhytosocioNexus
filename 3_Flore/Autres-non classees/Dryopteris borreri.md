@@ -37,3 +37,26 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Aspidium filix-mas var. stilluppensis Sabr., 1902 (cd_nom 1038731)
+- Dryopteris abbreviata (DC.) Manton, 1950 (cd_nom 1044496)
+- Dryopteris affinis subsp. borreri (Newman) Fraser-Jenk., 1980 (cd_nom 133969)
+- Dryopteris affinis subsp. robusta Oberh. & Tavel ex Fraser-Jenk., 1980 (cd_nom 133971)
+- Dryopteris affinis subsp. stilluppensis (Sabr.) Fraser-Jenk., 1980 (cd_nom 1038730)
+- Dryopteris borreri (Newman) Oberh. & Tavel, 1937 (cd_nom 95554)
+- Dryopteris borreri var. robusta Oberh. & Tavel, 1937 (cd_nom 146274)
+- Dryopteris filix-mas subsp. abbreviata (DC.) Schidlay, 1966 (cd_nom 133979)
+- Dryopteris filix-mas subsp. borreri (Newman) Bech. & Tavel, 1934 (cd_nom 133980)
+- Dryopteris filix-mas var. abbreviata (DC.) Newman, 1854 (cd_nom 146276)
+- Dryopteris filix-mas var. borreri Newman, 1854 (cd_nom 146277)
+- Dryopteris lacunosa S.Jess., Zenner, Chr.Stark & Bujnoch, 2011 (cd_nom 1002446)
+- Dryopteris mediterranea subsp. robusta (Oberh. & Tavel ex Fraser-Jenk.) Holub, 1986 (cd_nom 133982)
+- Dryopteris paleacea auct. non (T.Moore) Hand.-Mazz., 1908 (cd_nom 1038717)
+- Dryopteris tavelii Rothm., 1945 (cd_nom 95598)
+- Lastrea filix-mas subsp. borreri (Newman) Hayw., 1872 (cd_nom 154882)
+- Lophodium abbreviatum (DC.) Newman, 1851 (cd_nom 106604)
+- Nephrodium filix-mas proles borreri (Newman) Rouy, 1913 (cd_nom 154629)
+- Nephrodium filix-mas subsp. borreri (Newman) P.Fourn., 1928 (cd_nom 155086)
+- Polystichum abbreviatum DC., 1805 (cd_nom 115039)
+- Polystichum filix-mas var. paleaceum auct. non (T.Moore) P.Fourn., sensu P.Fourn., 1934 (cd_nom 154504)

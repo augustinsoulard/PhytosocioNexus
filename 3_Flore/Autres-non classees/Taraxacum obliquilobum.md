@@ -34,3 +34,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Taraxacum similatum Dahlst., 1929 (cd_nom 125756)
+- Taraxacum tenuisquameum Dahlst. ex G.E.Haglund, 1936 (cd_nom 125773)
+- Taraxacum tortisquameum H.Lindb. (cd_nom 125777)
+- Taraxacum unguiculosum H.Lindb. & Palmgr., 1910 (cd_nom 125786)

@@ -39,3 +39,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Gagea arvensis Dumort., 1827 (cd_nom 159679)
+- Gagea baumgarteniana Schur, 1866 (cd_nom 99162)
+- Gagea callosa (Kit.) Schult. & Schult.f., 1829 (cd_nom 99170)
+- Ornithogalum arvense Pers., 1794 (cd_nom 111315)
+- Ornithogalum callosum Kit., 1814 (cd_nom 111327)
+- Ornithogalum gracile Hagen, 1819 (cd_nom 111341)
+- Ornithogalum minimum L., 1753 (cd_nom 111354)
+- Ornithogalum minutum Pall., 1773 (cd_nom 111355)
+- Ornithogalum sternbergii Hoppe, 1806 (cd_nom 111383)
+- Ornithoxanthum minimum (L.) Link, 1829 (cd_nom 111438)
+- Stellaris minima (L.) Moench, 1794 (cd_nom 125060)
+- Stellaster minimus (L.) Kuntze, 1891 (cd_nom 125071)

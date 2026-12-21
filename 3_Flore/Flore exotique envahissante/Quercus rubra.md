@@ -51,3 +51,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Erythrobalanus rubra (L.) O.Schwarz, 1936 (cd_nom 97321)
+- Quercus borealis F.Michx., 1817 (cd_nom 116660)
+- Quercus coccinea auct. non Münchh., 1770 (cd_nom 952377)
+- Quercus palustris auct. non Münchh., 1770 (cd_nom 952378)

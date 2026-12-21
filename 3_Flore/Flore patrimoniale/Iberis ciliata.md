@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Iberis linifolia subsp. ciliata (All.) O.Bolòs & Vigo, 1974 (cd_nom 136813)
+- Iberis molinerii Balb., 1813 (cd_nom 103467)
+- Iberis saxatilis Asso, 1779 (cd_nom 103491)
+- Iberis vinetorum Pau, 1887 (cd_nom 103505)

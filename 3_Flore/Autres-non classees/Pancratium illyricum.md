@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Halmyra stellaris Salisb. ex Parl., 1854 (cd_nom 100734)
+- Pancratium stellare Salisb., 1794 (cd_nom 112071)
+- Zouchia illyrica (L.) Raf., 1838 (cd_nom 130690)

@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Amesia rubiginosa (Crantz) Mousley, 1927 (cd_nom 162274)
+- Epipactis atropurpurea Raf., 1810 (cd_nom 96431)
+- Epipactis atrorubens Schult., 1814 (cd_nom 162272)
+- Epipactis helleborine subsp. viridans (Crantz) O.Schwarz, 1949 (cd_nom 134149)
+- Epipactis helleborine var. rubiginosa Crantz, 1769 (cd_nom 160243)
+- Epipactis helleborine var. viridans Crantz, 1769 (cd_nom 146398)
+- Epipactis latifolia subsp. atrorubens (Hoffm.) Schübl. & G.Martens, 1834 (cd_nom 134151)
+- Epipactis latifolia subsp. atrorubens (Hoffm.) Bonnier & Layens, 1894 (cd_nom 134152)
+- Epipactis media Fr., 1842 (cd_nom 96453)
+- Epipactis purpurea Holandre, 1829 (cd_nom 96473)
+- Epipactis viridans (Crantz) Beck, 1890 (cd_nom 96484)
+- Helleborine atropurpurea (Raf.) Schinz & Thell., 1909 (cd_nom 101161)
+- Helleborine atropurpurea f. borbasii Soó, 1927 (cd_nom 134139)
+- Helleborine rubiginosa (Crantz) Samp., 1913 (cd_nom 101175)
+- Helleborine viridans (Crantz) Samp., 1913 (cd_nom 101179)
+- Limodorum rubiginosum (Crantz) Kuntze, 1891 (cd_nom 106032)
+- Serapias latifolia [rang non précisé] atrorubens Hoffm., 1804 (cd_nom 719368)

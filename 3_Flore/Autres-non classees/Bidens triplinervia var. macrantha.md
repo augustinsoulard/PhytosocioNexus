@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Bidens ferulifolia auct. non (Jacq.) DC., 1836 (cd_nom 718913)
+- Bidens humilis var. macrantha Wedd., 1856 (cd_nom 719312)

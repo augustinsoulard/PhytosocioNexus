@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Berberis irritabilis Salisb., 1796 (cd_nom 85770)
+- Berberis orientalis C.K.Schneid., 1905 (cd_nom 85772)
+- Berberis vulgaris subsp. cantabrica Rivas Mart. & T.E.Díaz & Fern.Prieto & Loidi & Penas, 1984 (cd_nom 132110)
+- Berberis vulgaris subsp. orientalis (C.K.Schneid.) Takht., 1972 (cd_nom 132111)
+- Berberis vulgaris subsp. vulgaris L., 1753 (cd_nom 995170)
+- Berberis vulgaris var. alba DC., 1821 (cd_nom 144264)
+- Berberis vulgaris var. alpestris Rikli, 1903 (cd_nom 144265)
+- Berberis vulgaris var. asperma Willd. ex DC., 1821 (cd_nom 144266)
+- Berberis vulgaris var. asperma Willd., 1796 (cd_nom 1024642)
+- Berberis vulgaris var. lutea DC., 1821 (cd_nom 144267)
+- Berberis vulgaris var. nigra DC., 1821 (cd_nom 144268)
+- Berberis vulgaris var. purpurea DC., 1821 (cd_nom 144269)
+- Berberis vulgaris var. rubra Willd., 1796 (cd_nom 1024644)
+- Berberis vulgaris var. violacea Willd. ex DC., 1821 (cd_nom 144270)
+- Berberis vulgaris var. violacea Willd., 1796 (cd_nom 1024643)

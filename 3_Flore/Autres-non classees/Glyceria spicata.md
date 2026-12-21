@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Glyceria fluitans subsp. spicata (Biv.) Husn., 1897 (cd_nom 135114)
+- Glyceria plicata var. spicata (Biv.) Lange, 1860 (cd_nom 161004)
+- Poa spicata Biv. ex Guss., 1844 (cd_nom 619549)
+- Poa spicata Biv., 1838 (cd_nom 619550)

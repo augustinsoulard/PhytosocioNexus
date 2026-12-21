@@ -39,17 +39,17 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J **J** **A** **S** O N D
 
-**Impacts écologiques** : **Local : **En région PACA : Dans les bois frais en fond de vallons, l'espèce peut former des peuplements très denses, limitant le développement de la flore indigène.
+**Impacts écologiques** : **Local:** En région PACA : Dans les bois frais en fond de vallons, l'espèce peut former des peuplements très denses, limitant le développement de la flore indigène.
 
-**D'après la bibliographie : **L'espèce peut entrer en compétition avec les arbustes indigènes présents dans les écosystèmes forestiers et peut devenir dominante si aucune intervention de gestion n’est entreprise. La quantité importante de semences produites contribue à sa forte capacité à coloniser les milieux.
-**Impacts sanitaires** : **D'après la bibliographie : **Le pollen de troène luisant représente rarement plus de 1% du total annuel des concentrations journalières de pollen mesurées dans une ville. Cependant, dans les zones où ces arbres sont largement utilisés comme plantes ornementales, les quantités collectées peuvent être suffisamment élevées pour provoquer des symptômes d'allergie chez les personnes sensibles. L'étude dans la ville de Cordoba au sud-est de l'Espagne montre que le pollen de troène luisant devrait être considéré comme un agent causant potentiellement des problèmes d'allergie locale dans les zones où sa présence est dense et est en association avec d'autres allergènes.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Cette espèce ornementale constitue encore aujourd'hui une part importante des ventes d'arbustes pour la constitution de haies chez les pépiniéristes et les jardineries, bien que progressivement remplacée par d'autres espèces.
+**D'après la bibliographie:** L'espèce peut entrer en compétition avec les arbustes indigènes présents dans les écosystèmes forestiers et peut devenir dominante si aucune intervention de gestion n’est entreprise. La quantité importante de semences produites contribue à sa forte capacité à coloniser les milieux.
+**Impacts sanitaires** : **D'après la bibliographie:** Le pollen de troène luisant représente rarement plus de 1% du total annuel des concentrations journalières de pollen mesurées dans une ville. Cependant, dans les zones où ces arbres sont largement utilisés comme plantes ornementales, les quantités collectées peuvent être suffisamment élevées pour provoquer des symptômes d'allergie chez les personnes sensibles. L'étude dans la ville de Cordoba au sud-est de l'Espagne montre que le pollen de troène luisant devrait être considéré comme un agent causant potentiellement des problèmes d'allergie locale dans les zones où sa présence est dense et est en association avec d'autres allergènes.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Cette espèce ornementale constitue encore aujourd'hui une part importante des ventes d'arbustes pour la constitution de haies chez les pépiniéristes et les jardineries, bien que progressivement remplacée par d'autres espèces.
 
 **Gestion** :
 - **Prévention** : La première mesure préventive est de **limiter la plantation** et d'**enlever systématiquement les individus détectés en milieu naturel**. Proscrire les coupes forestières et **préserver les vallons frais** permet de maintenir une couverture végétale peu favorable au développement du troène luisant. Cette espèce est en effet favorisée en pleine lumière.
 - **Méthodes de contrôle ou d’éradication manuelles** : L’**arrachage manuel** peut être pratiqué pour les petites surfaces colonisées ou sur les individus jeunes. La racine entière doit être prélevée pour empêcher la reprise des individus.
-- **Méthodes de contrôle ou d’éradication mécaniques** : L’**arrachage ****mécanique** est préconisé pour les individus adultes de grande taille qu'il faut déssoucher lorsque cela est possible.
+- **Méthodes de contrôle ou d’éradication mécaniques** : L’**arrachage mécanique** est préconisé pour les individus adultes de grande taille qu'il faut déssoucher lorsque cela est possible.
 
 Concernant la **coupe**, les individus coupés doivent ensuite être suivis de près afin de faucher tous les rejets, jusqu'à épuisement de la souche. Les tiges doivent être coupées aussi près du sol que possible au moins une fois par cycle de croissance. Une **coupe suivie d'un dessouchage** est possible si celle-ci n'engendre pas de perturbations majeures sur les sites. En effet la coupe, même répétée, n'éliminera pas seule une station envahie par le troène luisant, mais participera au contrôle de la population.
 
@@ -72,9 +72,9 @@ La méthode consiste à couper à appliquer un traitement individuel sur les arb
 - **Langeland K. A., Ferrell J. A., Sellers B., MacDonald G. E. & Stocker R. K., 2011**. Integrated Management of Nonnative Plants in Natural Areas of Florida. University of Florida-IFAS Publication SP 242.
 - **UF/IFAS, 2021**. *Ligustrum lucidum* Glossy privet [en ligne]. University of Florida. Center for Aquatic & Invasive Plants. Disponible sur : https://plants.ifas.ufl.edu/plant-directory/ligustrum-lucidum/ (page consultée le 29/04/2021)
 
-**Citation recommandée** : **CBNMed, 2021**. Ligustrum lucidum [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Ligustrum lucidum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=105960)
 

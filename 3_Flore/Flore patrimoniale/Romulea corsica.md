@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Bulbocodium corsicum (Jord. & Fourr.) Kuntze, 1891 (cd_nom 86938)
+- Romulea linaresii auct. non Parl., 1839 (cd_nom 117905)
+- Romulea linaresii var. corsica (Jord. & Fourr.) P.Fourn., 1935 (cd_nom 620457)

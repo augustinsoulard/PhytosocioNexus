@@ -18,3 +18,8 @@ date_maj: "2026-11-26"
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : TFO
+
+## Synonymes
+- Calamagrostis corsica (Hack.) Prain, 1921 (cd_nom 87221)
+- Calamagrostis varia var. corsica Hack., 1910 (cd_nom 144970)
+- Deyeuxia varia subsp. corsica (Hack.) Kerguélen, 1975 (cd_nom 133809)

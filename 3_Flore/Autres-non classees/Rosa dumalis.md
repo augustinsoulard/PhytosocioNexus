@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rosa canina subsp. dumalis (Bechst.) Nyman, 1878 (cd_nom 140028)
+- Rosa canina var. dumalis (Bechst.) Dumort., 1867 (cd_nom 150667)
+- Rosa communis var. lansica Rouy & E.G.Camus, 1900 (cd_nom 150723)
+- Rosa communis var. obovata Rouy & E.G.Camus, 1900 (cd_nom 150728)
+- Rosa coriifolia subsp. entraunensis (Burnat) Arcang., 1882 (cd_nom 140052)
+- Rosa delasoiei Lagger & Puget, 1873 (cd_nom 118132)
+- Rosa lutetiana var. dumalis (Bechst.) Wolley-Dod, 1920 (cd_nom 150780)
+- Rosa macrocarpa Mérat, 1812 (cd_nom 118308)
+- Rosa macrocarpa var. longipedunculata Boullu, 1889 (cd_nom 150787)
+- Rosa x doliata A.Braun, 1889 (cd_nom 118660)

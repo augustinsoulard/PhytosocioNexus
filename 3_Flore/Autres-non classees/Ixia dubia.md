@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Ixia maculata auct. non L., 1763, sensu P.Fourn., 1935 (cd_nom 103933)

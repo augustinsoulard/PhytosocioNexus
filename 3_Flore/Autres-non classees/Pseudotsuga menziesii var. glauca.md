@@ -35,3 +35,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Pseudotsuga glauca (Beissn.) Mayr, 1901 (cd_nom 719121)
+- Pseudotsuga glaucescens Carrière, 1867 (cd_nom 1047396)
+- Pseudotsuga lindleyana (Roezl) Carrière, 1868 (cd_nom 116215)
+- Pseudotsuga menziesii subsp. glaucescens (Schwer.) P.D.Sell, 1990 (cd_nom 719288)
+- Pseudotsuga taxifolia subsp. glaucescens Schwer., 1922 (cd_nom 1047397)
+- Tsuga douglasii var. glauca Beissn., 1884 (cd_nom 719375)
+- Tsuga lindleyana Roezl, 1857 (cd_nom 1047393)

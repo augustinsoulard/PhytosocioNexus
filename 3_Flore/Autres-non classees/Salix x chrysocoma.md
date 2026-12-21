@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Salix alba 'Pendula' (cd_nom 161067)
+- Salix alba 'Tristis' (cd_nom 617262)
+- Salix vitellina 'Pendula' (cd_nom 161068)
+- Salix x sepulcralis var. chrysocoma (Dode) Meikle, 1985 (cd_nom 151141)

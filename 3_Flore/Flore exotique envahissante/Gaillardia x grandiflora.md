@@ -32,3 +32,6 @@ sources:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Gaillardia megapotamica auct. non (Spreng.) Baker (cd_nom 619505)

@@ -49,3 +49,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Acetosella violacea auct. non (L.) Kuntze, 1891 (cd_nom 159506)
+- Acetosella violacea subsp. latifolia (Kunth) Kuntze, 1891 (cd_nom 154673)
+- Ionoxalis intermedia (A.Rich.) Small, 1907 (cd_nom 103670)
+- Ionoxalis latifolia (Kunth) Rose, 1906 (cd_nom 103671)
+- Oxalis chiriquensis Woodson, 1937 (cd_nom 111873)
+- Oxalis intermedia A.Rich., 1841 (cd_nom 111896)
+- Oxalis lilacina Klotzsch, 1840 (cd_nom 111900)
+- Oxalis mauritiana Lodd., 1832 (cd_nom 111904)
+- Oxalis vespertilionis Zucc., 1834 (cd_nom 111930)
+- Oxalis violacea auct. non L., 1753, sensu P.Fourn., 1937 (cd_nom 111932)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus canescens (L.f.) Godr. & Gren., 1848 (cd_nom 105173)
+- Menkenia canescens (L.f.) Bubani, 1899 (cd_nom 108011)
+- Orobus angustifolius Vill., 1788 (cd_nom 984417)
+- Orobus canescens L.f., 1782 (cd_nom 111722)
+- Orobus filiformis Lam., 1779 (cd_nom 111729)

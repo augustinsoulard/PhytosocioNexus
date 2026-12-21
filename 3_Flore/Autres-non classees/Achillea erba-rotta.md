@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Ptarmica erba-rotta (All.) DC., 1838 (cd_nom 116255)

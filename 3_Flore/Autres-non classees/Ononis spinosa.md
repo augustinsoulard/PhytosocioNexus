@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bonaga spinosa (L.) Medik., 1787 (cd_nom 86141)
+- Ononis arvensis subsp. spinosa (L.) Ehrh., 1780 (cd_nom 138182)
+- Ononis confusa Boreau, 1857 (cd_nom 996191)
+- Ononis spinosa var. anisotricha Burnat, 1896 (cd_nom 148962)

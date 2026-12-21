@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Rubus koehleri subsp. apricus (Wimm.) Nyman, 1878 (cd_nom 140232)

@@ -49,3 +49,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Monilistus monilifera (Aiton) Raf., 1838 (cd_nom 108756)
+- Populus canadensis F.Michx., 1812 (cd_nom 162360)
+- Populus monilifera Aiton, 1789 (cd_nom 115142)
+- Populus nigra subsp. monilifera (Aiton) R.C.V.Douin, 1929 (cd_nom 139171)
+- Populus virginiana Dum. Cours., 1811 (cd_nom 162361)
+- Populus x euramericana (Dode) Guinier ex Piccaroli, 1953 (cd_nom 115170)
+- Populus x latifolia Moench, 1794 (cd_nom 115176)

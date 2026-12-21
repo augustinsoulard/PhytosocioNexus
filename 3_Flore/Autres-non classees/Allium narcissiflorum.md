@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Allium grandiflorum Lam., 1783 (cd_nom 81395)
+- Allium pedemontanum Willd., 1799 (cd_nom 81472)
+- Nectaroscordum narcissiflorum (Vill.) Galasso & Banfi, 2011 (cd_nom 1041041)

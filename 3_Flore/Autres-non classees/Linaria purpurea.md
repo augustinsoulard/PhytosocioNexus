@@ -20,3 +20,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Antirrhinum purpureum L., 1753 (cd_nom 621458)

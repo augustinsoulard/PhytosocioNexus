@@ -40,3 +40,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Persicaria pumila Friche-Joset & Montandon, 1856 (cd_nom 112754)
+- Persicaria pusilla Gray, 1821 (cd_nom 112755)
+- Peutalis minus (Huds.) Raf., 1837 (cd_nom 112895)
+- Polygonum angustifolium (Roth) Roth, 1789 (cd_nom 114648)
+- Polygonum humirepens Gand., 1875 (cd_nom 114744)
+- Polygonum intermedium Ehrh., 1791 (cd_nom 114751)
+- Polygonum minus Huds., 1762 (cd_nom 114784)
+- Polygonum minus var. minus Huds., 1762 (cd_nom 674643)
+- Polygonum mite subsp. minus (Huds.) Douin, 1927 (cd_nom 139131)
+- Polygonum mite subsp. pusillum (Lam.) Berher, 1887 (cd_nom 139132)
+- Polygonum persicaria subsp. minus (Huds.) Čelak., 1871 (cd_nom 139141)
+- Polygonum pusillum Lam., 1779 (cd_nom 114842)
+- Polygonum strictum All., 1773 (cd_nom 114881)

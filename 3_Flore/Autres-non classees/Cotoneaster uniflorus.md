@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cotoneaster juranus auct. non Gand., 1875 p.p. (cd_nom 942590)

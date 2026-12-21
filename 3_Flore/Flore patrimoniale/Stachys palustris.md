@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Stachys aquatica Bubani, 1897 (cd_nom 124742)
+- Stachys maeotica Postr., 1950 (cd_nom 124784)
+- Stachys palustris subsp. palustris L., 1753 (cd_nom 141414)
+- Stachys segetum K.G.Hagen, 1819 (cd_nom 124809)
+- Stachys wolgensis Wilensky, 1926 (cd_nom 124821)

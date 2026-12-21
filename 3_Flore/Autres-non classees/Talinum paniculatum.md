@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Anacampseros telephiastrum auct. non DC., 1813 (cd_nom 709304)
+- Portulaca paniculata Jacq., 1760 (cd_nom 453400)
+- Portulaca patens L., 1771 (cd_nom 453401)
+- Talinum patens Willd., 1799 (cd_nom 453408)
+- Talinum patens Juss., 1789 (cd_nom 1049240)

@@ -38,3 +38,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Carlostephania major Bubani, 1899 (cd_nom 89186)
+- Circaea lutetiana f. cordifolia Lasch, 1827 (cd_nom 1002758)
+- Circaea lutetiana f. glaberrima Lasch, 1827 (cd_nom 1002761)
+- Circaea lutetiana subsp. lutetiana L., 1753 (cd_nom 133301)
+- Circaea lutetiana subsp. mediterranea Asch. & Magnus, 1870 (cd_nom 133302)
+- Circaea major Lam., 1779 (cd_nom 91259)
+- Circaea nemoralis Salisb., 1796 (cd_nom 91261)
+- Circaea ovatifolia Stokes, 1812 (cd_nom 91262)
+- Circaea repens Wall., 1832 (cd_nom 91264)
+- Circaea vulgaris Moench, 1794 (cd_nom 91265)
+- Ocimastrum verrucarium Rupr., 1860 (cd_nom 109792)
+- Regmus lutetianus (L.) Dulac, 1867 (cd_nom 117423)

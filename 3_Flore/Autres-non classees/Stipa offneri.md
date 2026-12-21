@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Stipa juncea Baron, 1823 (cd_nom 125156)
+- Stipa juncea auct. non L., 1753 (cd_nom 125157)

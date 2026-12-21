@@ -33,3 +33,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Biscutella laevigata proles guillonii (Jord.) Rouy & Foucaud, 1895 (cd_nom 152842)
+- Biscutella laevigata subsp. guillonii (Jord.) O.Bolòs & Masclans, 1974 (cd_nom 132152)

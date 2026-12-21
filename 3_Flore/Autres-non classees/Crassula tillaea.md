@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Crassula alata subsp. muscosa (L.) Breistr., 1974 (cd_nom 155104)
+- Crassula muscosa (L.) Roth, 1827 (cd_nom 92800)
+- Mesanchum connatum Dulac, 1867 (cd_nom 108383)
+- Sedum tillaei E.H.L.Krause, 1902 (cd_nom 122273)
+- Tillaea muscosa L., 1753 (cd_nom 126683)

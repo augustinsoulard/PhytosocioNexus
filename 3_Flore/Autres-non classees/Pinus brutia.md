@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Pinus halepensis subsp. brutia (Ten.) A.E. Murray, 1983 (cd_nom 162291)
+- Pinus halepensis subsp. brutia (Ten.) Holmboe, 1914 (cd_nom 1047749)

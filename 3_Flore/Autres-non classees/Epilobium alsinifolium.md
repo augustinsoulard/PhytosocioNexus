@@ -39,3 +39,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Epilobium alatum Hegetschw., 1839 (cd_nom 96125)
+- Epilobium anceps Fr., 1814 (cd_nom 96135)
+- Epilobium fontanum Chaix ex Hausskn., 1884 (cd_nom 976690)
+- Epilobium gemmiferum Boreau, 1853 (cd_nom 96172)
+- Epilobium origanifolium Lam., 1786 (cd_nom 96224)
+- Epilobium pauciflorum Dulac, 1867 (cd_nom 96230)
+- Epilobium roseum Kit. ex Hausskn., 1884 (cd_nom 614160)
+- Epilobium stefanescui Floriano, 1885 (cd_nom 96266)
+- Epilobium sudeticum Beurl., 1851 (cd_nom 96268)
+- Epilobium winckleri A.Kern., 1876 (cd_nom 96288)

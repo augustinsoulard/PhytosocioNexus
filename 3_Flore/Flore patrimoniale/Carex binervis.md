@@ -38,3 +38,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 6
+
+## Synonymes
+- Carex distans subsp. binervis (Sm.) R.C.V.Douin, 1931 (cd_nom 132682)
+- Carex distans subsp. binervis (Sm.) Husn., 1905 (cd_nom 789264)
+- Carex sadleri E.F.Linton, 1898 (cd_nom 88847)
+- Trasus binervis (Sm.) Gray, 1821 (cd_nom 127088)

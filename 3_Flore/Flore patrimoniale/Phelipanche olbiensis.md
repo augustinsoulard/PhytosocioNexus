@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Orobanche olbiensis (Coss.) Nyman, 1855 (cd_nom 160309)
+- Phelypaea mutelii subsp. olbiensis (Coss.) Nyman, 1881 (cd_nom 138698)
+- Phelypaea olbiensis Coss., 1849 (cd_nom 113125)
+- Phelypaea ramosa subsp. olbiensis (Coss.) Bonnier, 1926 (cd_nom 160919)
+- Phelypaea ramosa var. olbiensis (Coss.) Rouy, 1909 (cd_nom 149359)

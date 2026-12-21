@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Leucanthemum vulgare var. laciniatum Huter, Porta & Rigo, 1879 (cd_nom 160972)

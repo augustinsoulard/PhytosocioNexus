@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Scabiosa squamiflora Sieber, 1827 (cd_nom 162389)

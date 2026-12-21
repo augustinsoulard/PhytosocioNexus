@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Rumex crispus subsp. uliginosus auct. non (Le Gall) Akeroyd, 1989 (cd_nom 1028175)
+- Rumex crispus var. littoreus Hardy, 1849 (cd_nom 151019)
+- Rumex crispus var. trigranulatus Syme, 1875 (cd_nom 151021)

@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Swida alba (L.) Opiz, 1852 (cd_nom 1003918)

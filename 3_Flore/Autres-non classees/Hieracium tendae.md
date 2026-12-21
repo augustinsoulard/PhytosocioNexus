@@ -29,3 +29,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium pellitiforme Sudre, 1916 (cd_nom 967753)
+- Hieracium pellitum subsp. pictifolium Zahn, 1916 (cd_nom 136096)
+- Hieracium pictiforme Belli & Arv.-Touv., 1904 (cd_nom 717252)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Milium vernale subsp. montianum (Parl.) K.Richt., 1890 (cd_nom 137812)

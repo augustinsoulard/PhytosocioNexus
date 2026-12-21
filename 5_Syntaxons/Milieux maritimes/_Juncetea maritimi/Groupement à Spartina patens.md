@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : [[Schoeno nigricantis-Plantaginetum crassifoliae]] Braun-Blanq. ex Braun-Blanq. et al. 1952 spartinetosum Molin. & Tallon 1970 p.p. 
 
 **Description** : Végétation herbacée dense, largement dominée par [[Spartina patens]] qui forme des colonies visiblement stériles peu diversifiées. 
 
@@ -22,3 +21,5 @@ Chorologie BdR (13) : Camargue.
 
 Note Catalogue BdR (13) : Géhu et al. 1992b identifient en Camargue un groupement distinct à [[Spartina patens]] d’apparence moins hygrophile et colonisateur, situé en position frontale prédunaire qu’ils intègrent aux [[Ammophiletea]].
 
+## Synonymes
+- [[Schoeno nigricantis-Plantaginetum crassifoliae]] Braun-Blanq. ex Braun-Blanq. et al. 1952 spartinetosum Molin. & Tallon 1970 p.p

@@ -31,3 +31,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Thesium castellanum Pau, 1915 (cd_nom 126291)
+- Thesium divaricatum var. gallicum A.DC., 1857 (cd_nom 154588)
+- Thesium gallicum F.W.Schultz, 1833 (cd_nom 126295)
+- Thesium hussenotii Hussenot, 1835 (cd_nom 126300)

@@ -21,3 +21,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Rubus corylifolius Sm., 1800 (cd_nom 119031)
+- Rubus sublustris Lees, 1847 (cd_nom 811038)
+- Rubus warmingii Jensen ex Neuman, 1887 (cd_nom 985178)

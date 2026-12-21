@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Cucubalus acaulis L., 1753 (cd_nom 93480)
+- Lychnis acaulis (L.) Scop., 1771 (cd_nom 106891)
+- Oncerum acaule (L.) Dulac, 1867 (cd_nom 110082)
+- Silene acaulis subsp. subacaulescens (F.N.Williams) Hultén, 1944 (cd_nom 773557)
+- Silene acaulis var. dianthiflora Rchb., 1832 (cd_nom 151765)
+- Silene acaulis var. subacaulescens (F.N.Williams) Fernald & H.St.John, 1921 (cd_nom 772537)
+- Xamilensis acaulis (L.) Tzvelev (cd_nom 772032)

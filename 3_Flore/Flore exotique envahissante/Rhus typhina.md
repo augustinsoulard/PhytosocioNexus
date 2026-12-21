@@ -51,3 +51,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Datisca hirta L., 1753 (cd_nom 94476)
+- Rhus hirta (L.) Sudw., 1892 (cd_nom 117716)
+- Rhus hirta f. typhina (L.) Reveal, 1991 (cd_nom 153875)
+- Rhus hirta var. typhina (L.) Farw., 1913 (cd_nom 620449)
+- Rhus typhina f. laciniata (Alph.Wood) Rehder, 1907 (cd_nom 1023719)
+- Rhus typhina var. laciniata Alph.Wood, 1847 (cd_nom 1023717)
+- Schmaltzia hirta (L.) Small, 1903 (cd_nom 121535)
+- Toxicodendron typhinum (L.) Kuntze, 1891 (cd_nom 126915)

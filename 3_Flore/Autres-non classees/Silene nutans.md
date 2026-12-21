@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Lychnis nutans (L.) Scop., 1771 (cd_nom 106934)
+- Oncerum nutans (L.) Dulac, 1867 (cd_nom 110089)
+- Otites nutans (L.) Opiz, 1852 (cd_nom 111851)
+- Silene nutans var. subverticillaris Rouy & Foucaud, 1896 (cd_nom 151819)
+- Viscago nutans (L.) Fourr., 1868 (cd_nom 129892)

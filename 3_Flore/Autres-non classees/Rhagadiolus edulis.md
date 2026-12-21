@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Lapsana ramosissima Crantz, 1766 (cd_nom 105030)
+- Lapsana rhagadiolus L., 1753 (cd_nom 105031)
+- Rhagadiolus intermedius Ten., 1823 (cd_nom 117514)
+- Rhagadiolus lampsanifolius Mirb., 1805 (cd_nom 117515)
+- Rhagadiolus lapsanoides Desf., 1799 (cd_nom 117516)
+- Rhagadiolus rigidus Pomel, 1874 (cd_nom 117519)
+- Rhagadiolus stellatus subsp. edulis (Gaertn.) Holmboe, 1914 (cd_nom 139869)
+- Rhagadiolus stellatus var. edulis (Gaertn.) DC., 1838 (cd_nom 150568)
+- Rhagadiolus stellatus var. edulis Rouy, 1908 (cd_nom 150569)

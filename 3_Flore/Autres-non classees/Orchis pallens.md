@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Androrchis pallens (L.) D.Tyteca & E.Klein, 2008 (cd_nom 718889)
+- Orchis pseudopallens K.Koch, 1847 (cd_nom 110964)
+- Orchis sulphurea Sims, 1825 (cd_nom 111000)

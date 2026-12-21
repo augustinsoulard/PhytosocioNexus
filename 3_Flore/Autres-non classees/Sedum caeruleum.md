@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Oreosedum caeruleum (L.) Grulich, 1984 (cd_nom 111242)
+- Sedum azureum Desf., 1798 (cd_nom 122126)
+- Sedum heptapetalum Poir., 1789 (cd_nom 122179)

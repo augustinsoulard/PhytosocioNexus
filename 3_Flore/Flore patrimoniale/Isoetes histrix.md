@@ -39,3 +39,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Calamaria histrix (Bory) Kuntze, 1891 (cd_nom 87326)
+- Cephaloceraton histrix (Bory) Gennari, 1862 (cd_nom 89947)

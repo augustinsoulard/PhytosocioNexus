@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Triticum amyleum Ser., 1818 (cd_nom 162407)
+- Triticum diccocum (Schrank) Schübl., 1818 (cd_nom 160924)
+- Triticum dicoccon Schrank, 1789 (cd_nom 608823)
+- Triticum dicoccon (Schrank) Schübl., 1818 (cd_nom 932299)
+- Triticum spelta var. dicoccon Schrank, 1789 (cd_nom 955188)

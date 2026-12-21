@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Carduus podacanthus DC., 1805 (cd_nom 88183)

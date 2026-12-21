@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x subdola F.B.White, 1890 (cd_nom 120545)
+- Salix x undulata auct. non Ehrh., 1790 (cd_nom 620571)

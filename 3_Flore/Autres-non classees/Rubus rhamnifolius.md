@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus thyrsoideus subsp. rhamnifolius (Weihe & Nees) Berher, 1887 (cd_nom 140301)

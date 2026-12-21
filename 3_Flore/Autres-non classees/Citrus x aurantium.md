@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Citrus aurantium L., 1753 (cd_nom 91803)
+- Citrus aurantium subsp. aurantium L., 1753 (cd_nom 133369)

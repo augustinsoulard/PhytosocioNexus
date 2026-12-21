@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Scrophularia aquatica subsp. megaphylla (Pau) Guinea (cd_nom 140817)
+- Scrophularia betonicifolia Lapeyr., 1813 (cd_nom 122001)
+- Scrophularia paui Merino, 1906 (cd_nom 122031)
+- Scrophularia scopolii sensu Guin. & R.Vilm., 1975 (cd_nom 122045)
+- Scrophularia scopolii subsp. alpestris (J.Gay) P.Fourn., 1937 (cd_nom 155069)

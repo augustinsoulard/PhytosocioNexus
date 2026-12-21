@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dianthus caryophyllus subsp. coronarius P.Fourn., 1936 (cd_nom 133827)
+- Dianthus caryophyllus subsp. coronarius Bonnier, 1913 (cd_nom 133828)
+- Dianthus caryophyllus var. coronarius L., 1753 (cd_nom 146128)
+- Dianthus coronarius Lam., 1779 (cd_nom 94726)
+- Dianthus coronarius (L.) Burm.f., 1768 (cd_nom 978364)
+- Dianthus rubicundus Jord. (cd_nom 94810)
+- Silene caryophyllus (L.) E.H.L.Krause, 1901 (cd_nom 123433)
+- Tunica caryophylla (L.) Scop., 1771 (cd_nom 127977)

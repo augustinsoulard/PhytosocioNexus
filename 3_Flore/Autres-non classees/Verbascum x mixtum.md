@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Verbascum x mixtum subsp. wirtgenii (Franch.) P.Fourn., 1928 (cd_nom 142118)
+- Verbascum x schottianum auct. non Schrad., 1823, sensu W.D.J.Koch, 1846 (cd_nom 128735)
+- Verbascum x wirtgenii Franch., 1868 (cd_nom 128746)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hugueninia tanacetifolia subsp. suffruticosa (H.J.Coste & Soulié) P.W.Ball, 1963 (cd_nom 136692)
+- Sisymbrium tanacetifolium var. suffruticosum H.J.Coste & Soulié, 1912 (cd_nom 151875)

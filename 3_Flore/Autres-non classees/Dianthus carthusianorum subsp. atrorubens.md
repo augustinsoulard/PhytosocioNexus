@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cylichnanthus vaginatus (Chaix) Dulac, 1867 (cd_nom 93750)
+- Dianthus atrorubens All., 1785 (cd_nom 94695)
+- Dianthus carthusianorum proles vaginatus (Chaix) Rouy & Foucaud, 1896 (cd_nom 153070)
+- Dianthus carthusianorum subsp. vaginatus (Chaix) Hegi, 1910 (cd_nom 133825)
+- Dianthus carthusianorum var. atrorubens (All.) Ser., 1824 (cd_nom 146121)
+- Dianthus vaginatus Chaix, 1785 (cd_nom 94842)
+- Diosanthos atrorubens (All.) Bubani, 1901 (cd_nom 95033)

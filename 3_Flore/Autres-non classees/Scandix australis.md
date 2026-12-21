@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acularia australis (L.) Raf., 1840 (cd_nom 80146)
+- Chaerophyllum australe Crantz, 1767 (cd_nom 90329)
+- Myrrhis australis (L.) All., 1785 (cd_nom 109154)
+- Scandix australis subsp. balcanica Vierh. (cd_nom 140744)
+- Scandix australis subsp. curvirostris (Murb.) Vierh., 1919 (cd_nom 140745)
+- Scandix australis subsp. gallica Vierh., 1919 (cd_nom 140746)
+- Scandix australis subsp. pontica Vierh. (cd_nom 140748)
+- Scandix australis var. ambiguum Rouy & E.G.Camus, 1901 (cd_nom 151287)
+- Scandix curvirostris Murb., 1905 (cd_nom 620630)
+- Scandix radiata Salisb., 1796 (cd_nom 121453)
+- Wylia australis (L.) Hoffm., 1814 (cd_nom 130135)

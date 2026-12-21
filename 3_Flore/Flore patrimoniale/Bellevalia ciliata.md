@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Busbequia ciliaris Salisb., 1866 (cd_nom 87128)
+- Hyacinthus ciliatus Cirillo, 1792 (cd_nom 103067)

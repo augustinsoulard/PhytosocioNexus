@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Swida sanguinea (L.) Opiz, 1838 (cd_nom 125320)
+- Thelycrania sanguinea (L.) Fourr., 1868 (cd_nom 126272)

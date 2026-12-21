@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trigonella corniculata auct. non (L.) L., 1759 (cd_nom 127556)
+- Trigonella corniculata proles elatior Rouy, 1899 (cd_nom 154657)
+- Trigonella corniculata subsp. occidentalis Greuter, 1967 (cd_nom 154901)
+- Trigonella corniculata var. elatior (Sm.) P.Fourn., 1936 (cd_nom 154594)
+- Trigonella corniculata var. major Rouy, 1899 (cd_nom 154595)
+- Trigonella corniculata var. stenophylla Rouy, 1899 (cd_nom 154596)
+- Trigonella elatior Sm., 1813 (cd_nom 127558)
+- Trigonella gladiata var. prostrata (DC.) Cariot & St.-Lag., 1889 (cd_nom 152251)

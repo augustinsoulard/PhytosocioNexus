@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Agrostis phleoides (Nees & Meyen) Desv., 1853 (cd_nom 80701)
+- Gastridium lendigerum var. longiaristatum Schweinf., 1894 (cd_nom 147345)
+- Gastridium oblongum Coincy, 1899 (cd_nom 99664)
+- Lachnagrostis phleoides Nees & Meyen, 1843 (cd_nom 104731)

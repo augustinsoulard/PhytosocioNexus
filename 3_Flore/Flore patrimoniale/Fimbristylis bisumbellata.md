@@ -27,3 +27,9 @@ auteurs:
 * **Indicatrice zone humide** : Oui
 * **Protection** : régionale
 * **Intérêt patrimonial PACA** : MAJEUR
+
+## Synonymes
+- Fimbristylis dichotoma auct. non (L.) Vahl, 1805 (cd_nom 98725)
+- Fimbristylis laxa Vahl, 1805 (cd_nom 98726)
+- Iria bisumbellata (Forssk.) Kuntze, 1891 (cd_nom 103697)
+- Scirpus bisumbellatus Forssk., 1775 (cd_nom 121691)

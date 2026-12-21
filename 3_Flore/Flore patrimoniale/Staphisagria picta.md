@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Delphinium pictum Willd., 1809 (cd_nom 94598)
+- Staphisagria brevipes Spach, 1838 (cd_nom 124847)
+- Staphysagria brevipes Spach, 1838 (cd_nom 1079517)

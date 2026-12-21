@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Ammannia coccinea subsp. purpurea (Lam.) Koehne, 1880 (cd_nom 131309)
+- Ammannia latifolia auct. non L., 1753, sensu Griseb., 1860 (cd_nom 631457)
+- Ammannia purpurea Lam., 1783 (cd_nom 82121)
+- Ammannia sanguinolenta Sw., 1788 (cd_nom 631459)

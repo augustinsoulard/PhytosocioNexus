@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Prévention ; Pyrénées : Prévention ; Méd. Occ. : Modérée ; Méd. PACA : Modérée ; Massif Central : Prévention ; Alpine : Prévention
 
 **Description** :
-- ** Port** : arbustif à feuillage persistant.
+- **Port** : arbustif à feuillage persistant.
 - **Confusions possibles** : avec *Pittosporum undulatum* qui se distingue par ses feuilles plus allongées à bords ondulés et par son port arborescent.
 
 **Milieux** : **Berges et ripisylves ; Côtes rocheuses et falaises ; Milieux anthropiques**
@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J **F** **M** **A** **M** **J** J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : *Pittosporum tobira* forme des peuplements assez étendus, ayant tendance à être fortement envahissant dans les fourrés proches du littoral. Il menace plusieurs habitats naturels d’intérêt communautaire en participant à la fermeture des milieux, et concurrence des espèces patrimoniales comme le statice nain *Limonium pseudominutum*, sur les falaises littorales méditerranéennes, mettant ainsi en péril la conservation des habitats et des espèces concernés.
-**Impacts sanitaires** : **Local : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **Local : **Aucun impact socio-économique n'est connu actuellement.
-**Aspects positifs** : **Local : **En région PACA et Occitanie : c'est une espèce cultivée et plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson 2010).
+**Impacts écologiques** : **Local:** En région PACA : *Pittosporum tobira* forme des peuplements assez étendus, ayant tendance à être fortement envahissant dans les fourrés proches du littoral. Il menace plusieurs habitats naturels d’intérêt communautaire en participant à la fermeture des milieux, et concurrence des espèces patrimoniales comme le statice nain *Limonium pseudominutum*, sur les falaises littorales méditerranéennes, mettant ainsi en péril la conservation des habitats et des espèces concernés.
+**Impacts sanitaires** : **Local:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **Local:** Aucun impact socio-économique n'est connu actuellement.
+**Aspects positifs** : **Local:** En région PACA et Occitanie : c'est une espèce cultivée et plantée en région pour ses qualités esthétiques et paysagères (Filippi & Aronson 2010).
 
 **Gestion** :
 - **Prévention** : **Ne pas planter** cette espèce en milieux naturels et semi-naturels.
@@ -72,9 +72,9 @@ sources:
 - **Roberti A., 2014.** Ravageurs. Fredon Paca. 6 p.
 - **Tison J., Jauzein P. & Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.) 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021.** Pittosporum tobira [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : MR, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021.** *Pittosporum tobira* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MR, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=113785)
 
@@ -96,3 +96,7 @@ sources:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Euonymus tobira Thunb., 1780 (cd_nom 97902)
+- Pittosporum makinoi Nakai, 1936 (cd_nom 113784)

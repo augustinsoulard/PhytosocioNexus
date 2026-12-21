@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Lithodora diffusa auct. non (Lag.) I.M.Johnst., 1924, sensu R.Fern., 1972 (cd_nom 106373)
+- Lithodora prostrata (Loisel.) Griseb., 1844 (cd_nom 106376)
+- Lithospermum diffusum auct. non Lag., 1805 (cd_nom 106386)
+- Lithospermum prostratum Loisel., 1806 (cd_nom 106399)
+- Rhytispermum prostratum (Loisel.) Link, 1829 (cd_nom 117742)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Tithymalus gayi (Salis) Klotzsch & Garcke, 1860 (cd_nom 126739)

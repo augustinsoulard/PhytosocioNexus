@@ -38,3 +38,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Nenuphar luteum (L.) Link, 1822 (cd_nom 109493)
+- Nuphar lutea var. sericea (Láng) Bonnier, 1912 (cd_nom 161241)
+- Nuphar lutea var. submersa Rouy & Foucaud, 1893 (cd_nom 148919)
+- Nuphar minor Dumort., 1827 (cd_nom 109734)
+- Nuphar sericea Láng, 1824 (cd_nom 161242)
+- Nuphar systyla Wallr., 1840 (cd_nom 109739)
+- Nuphar tenella Rchb., 1824 (cd_nom 109740)
+- Nymphaea lutea L., 1753 (cd_nom 109755)
+- Nymphona lutea (L.) Bubani, 1901 (cd_nom 109770)
+- Nymphozanthus luteus (L.) Fernald, 1919 (cd_nom 109771)

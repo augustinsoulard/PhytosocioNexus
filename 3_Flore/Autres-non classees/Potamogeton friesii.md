@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Potamogeton mucronatus Schrad. ex Sond., 1851 (cd_nom 115279)
+- Potamogeton oederi G.Mey., 1836 (cd_nom 115288)

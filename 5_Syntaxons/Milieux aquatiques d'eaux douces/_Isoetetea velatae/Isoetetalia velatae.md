@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
 ---
-Syn : Isoeto-Nanojuncetea
 
 **Description** : Pelouses vivaces amphibies
 
@@ -21,3 +20,6 @@ ZH : oui
 Alliances :
 - [[Antinorio agrostideae-Isoetion velatae]] (Braun-Blanquet 1936) B. Foucault 1988
 - [[Ophioglosso lusitanici-Isoetion histricis]] (Braun-Blanquet 1936) B. Foucault 1988
+
+## Synonymes
+- Isoeto-Nanojuncetea

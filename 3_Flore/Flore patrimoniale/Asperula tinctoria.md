@@ -39,3 +39,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Asterophyllum tinctorium (L.) K.F.Schimp. & Spenn., 1829 (cd_nom 84778)
+- Cynanchica tinctoria (L.) Fourr., 1868 (cd_nom 93776)
+- Galium triandrum Hyl., 1945 (cd_nom 99563)

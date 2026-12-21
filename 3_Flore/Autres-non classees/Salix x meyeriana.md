@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Salix x cuspidata Schultz, 1819 (cd_nom 120334)
+- Salix x elongata Dumort., 1862 (cd_nom 120352)
+- Salix x friesii A.Kern., 1860 (cd_nom 120373)
+- Salix x pokornii A.Kern., 1860 (cd_nom 120486)
+- Salix x tinctoria Sm., 1818 (cd_nom 120555)

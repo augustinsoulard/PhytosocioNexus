@@ -43,12 +43,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **Local : **En région PACA : l'espèce a un faible d'impact sur la flore indigène en région méditerranéenne où elle reste peu dynamique dans les milieux naturels.
+**Impacts écologiques** : **Local:** En région PACA : l'espèce a un faible d'impact sur la flore indigène en région méditerranéenne où elle reste peu dynamique dans les milieux naturels.
 
-**D'après la bibliographie : **Le galinsoge à petites fleurs est rarement rencontré dans les milieux naturels, son impact sur les habitats et les espèces indigènes est donc négligeable.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le galinsoge à petites fleurs est considéré comme une adventice de plus de 32 cultures (agrumes, ail, bananes, betteraves, blé, café, carottes, chicorées, choux, coton, endives, fraises, haricots, laitues, maïs, oignons, petits pois, poivrons, poireaux, pommes de terre, salsifis, tabac, tomates, etc.) dans 38 pays. Il peut réduire la production de haricots de 50%, de choux de 10%, de tomates de 23%, et de maïs de 77%, par exclusion compétitive. Les galinsoges peuvent constituer un réservoir pour certains virus qui attaquent différentes cultures (concombre, navet, tomate, etc.). Ils peuvent également abriter de nombreux insectes (cicadelles, pucerons, noctuelles) et des nématodes ravageurs des cultures. En France les cultures maraîchères, les cultures de betteraves et de maïs sont particulièrement touchées.
-**Aspects positifs** : **D'après la bibliographie : **Le galinsoge à petites fleurs peut être consommé comme légume (feuilles et tiges). Il est également utilisé comme plante médicinale.
+**D'après la bibliographie:** Le galinsoge à petites fleurs est rarement rencontré dans les milieux naturels, son impact sur les habitats et les espèces indigènes est donc négligeable.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le galinsoge à petites fleurs est considéré comme une adventice de plus de 32 cultures (agrumes, ail, bananes, betteraves, blé, café, carottes, chicorées, choux, coton, endives, fraises, haricots, laitues, maïs, oignons, petits pois, poivrons, poireaux, pommes de terre, salsifis, tabac, tomates, etc.) dans 38 pays. Il peut réduire la production de haricots de 50%, de choux de 10%, de tomates de 23%, et de maïs de 77%, par exclusion compétitive. Les galinsoges peuvent constituer un réservoir pour certains virus qui attaquent différentes cultures (concombre, navet, tomate, etc.). Ils peuvent également abriter de nombreux insectes (cicadelles, pucerons, noctuelles) et des nématodes ravageurs des cultures. En France les cultures maraîchères, les cultures de betteraves et de maïs sont particulièrement touchées.
+**Aspects positifs** : **D'après la bibliographie:** Le galinsoge à petites fleurs peut être consommé comme légume (feuilles et tiges). Il est également utilisé comme plante médicinale.
 
 **Gestion** :
 - **Prévention** : Ne pas planter et surtout **ne pas utiliser de la terre contaminée** (ne pas accepter de la terre dont on ignore la provenance). Les galinsoges n’aimant pas l’ombre et étant toujours à la recherche d'espace libre, le meilleur moyen de prévenir leur développement est de garder un **couvert végétal dense**.
@@ -69,7 +69,7 @@ Un **paillis** de seigle de 3-4 cm d’épaisseur permet de contrôler les galin
 
 L'augmentation de la densité des **semis** ou des plantations permet de concurrencer plus efficacement les galinsoges.
 
-L'implantation d'une** culture tardive couvre-sol** permet de concurrencer les galinsoges, notamment en utilisant des espèces aux propriétés allélopathiques (sorgho, seigle).
+L'implantation d'une **culture tardive couvre-sol** permet de concurrencer les galinsoges, notamment en utilisant des espèces aux propriétés allélopathiques (sorgho, seigle).
 
 Une **rotation** avec une prairie pendant trois ans minimum permet de détruire la banque de graines du sol. En effet, les graines étant viables pendant environ 2 ans dans le sol, il n’y aura plus de galinsoges lorsque la parcelle sera remise en culture.
 - **Méthodes de contrôle ou d’éradication chimiques** : Le galinsoge à petites fleurs est sensible à divers herbicides (2,4-D, acifluorfen, alachlor, atrazine, bentazon, bromoxynil, chloroxuron, clomazone, clopyralid, desmetryn, dicamba, dimethenamid-P, diuron, flumioxazin, fomesafen, glyphosate, halosulfuron, imazaquin, isoproturon, linuron, MCPA, mesotrione, metolachlor, metribuzin, napropamide, nitrofen, norflurazon, oxadiazon, oxyfluorfen, paraquat, phenmedipham, prometryn, rimsulfuron, simiazine,  sulfentrazone, terbacil, etc.) et plus ou moins résistant à d'autres. Cependant, les herbicides ne permettent pas d'éliminer totalement le galingose à petites fleurs sur le long terme. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
@@ -95,9 +95,9 @@ Les graines pouvant être diffusées à travers le déplacement des engins et ou
 - **Tison J.M., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.) 2078 p.
 - **Warwick S.I., Sweet R.D., 1983.** The biology of Canadian weeds. 58. *Galinsoga parviflora* and *G. quadriradiata* (= *G. ciliata*). *Canadian Journal of Plant Science*, 63: 695-709.
 
-**Citation recommandée** : **CBNMed, 2021**. Galinsoga parviflora [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Galinsoga parviflora* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, MLB, AC, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=99358)
 
@@ -119,3 +119,11 @@ Les graines pouvant être diffusées à travers le déplacement des engins et ou
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Anthemis semperflorens Schrank, 1789 (cd_nom 82881)
+- Galinsoga hirsuta Baker, 1862 (cd_nom 979659)
+- Galinsoga hispida (DC.) Hieron., 1907 (cd_nom 99357)
+- Galinsoga quinqueradiata Ruiz & Pav., 1798 (cd_nom 99360)
+- Vigolina acmella (Roth) Poir., 1808 (cd_nom 129430)
+- Wiborgia acmella Roth, 1806 (cd_nom 130085)

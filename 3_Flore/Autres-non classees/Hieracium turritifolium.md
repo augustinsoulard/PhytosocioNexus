@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium turritifolium subsp. turritifolium Arv.-Touv., 1894 (cd_nom 162620)

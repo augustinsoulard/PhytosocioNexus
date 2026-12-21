@@ -22,3 +22,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Chenopodium album var. leptophyllum Moq., 1849 (cd_nom 145491)
+- Chenopodium leptophyllum Nutt. ex Moq., 1849 (cd_nom 90754)

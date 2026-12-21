@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Helleboraster foetidus (L.) Moench, 1794 (cd_nom 101159)
+- Helleborus beugesiacus Jord. & Fourr., 1868 (cd_nom 101183)
+- Helleborus deflexifolius Jord. & Fourr., 1868 (cd_nom 101187)
+- Helleborus foetidus var. balearicus L.Chodat, 1929 (cd_nom 619587)
+- Helleborus nemoralis Jord. & Fourr., 1868 (cd_nom 1079644)
+- Helleborus rhodanicus Jord. & Fourr., 1868 (cd_nom 1079642)

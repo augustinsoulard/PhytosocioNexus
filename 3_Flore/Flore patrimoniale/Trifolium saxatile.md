@@ -42,3 +42,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Trifolium thymiflorum Vill., 1779 (cd_nom 127505)

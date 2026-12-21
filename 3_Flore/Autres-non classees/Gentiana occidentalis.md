@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Ciminalis occidentalis (Jakow.) Holub, 1973 (cd_nom 91215)
+- Gentiana angustifolia subsp. occidentalis (Jakow.) Laínz, 1962 (cd_nom 135009)
+- Gentiana clusii subsp. corbariensis Braun-Blanq., 1938 (cd_nom 135028)
+- Gentiana occidentalis subsp. corbariensis (Braun-Blanq.) J.Magnin, 1992 (cd_nom 135037)
+- Gentiana occidentalis subsp. occidentalis Jakow., 1899 (cd_nom 135038)
+- Gentiana occidentalis var. aragonensis Nègre, 1975 (cd_nom 147399)
+- Gentiana occidentalis var. occidentalis Jakow., 1899 (cd_nom 147400)

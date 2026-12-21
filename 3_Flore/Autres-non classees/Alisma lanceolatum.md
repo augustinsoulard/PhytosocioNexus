@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Alisma plantago-aquatica f. stenophyllum Asch. & Graebn., 1897 (cd_nom 618708)
+- Alisma plantago-aquatica subsp. lanceolatum (With.) Arcang., 1882 (cd_nom 131141)
+- Alisma stenophyllum (Asch. & Graebn.) Sam. (cd_nom 81276)

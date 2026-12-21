@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Aster bellis E.H.L.Krause, 1905 (cd_nom 84634)
+- Bellis alpina Hegetschw. & Heer, 1839 (cd_nom 85727)
+- Bellis armena Boiss., 1875 (cd_nom 85729)
+- Bellis hortensis Mill., 1768 (cd_nom 85735)
+- Bellis hybrida Ten., 1838 (cd_nom 85736)
+- Bellis integrifolia Lam., 1804 (cd_nom 85737)
+- Bellis perennis proles pumila (Arv.-Touv. & Dupuy) Rouy, 1903 (cd_nom 152821)
+- Bellis perennis subsp. hybrida (Ten.) Nyman, 1879 (cd_nom 132104)
+- Bellis perennis subsp. perennis L., 1753 (cd_nom 132105)
+- Bellis perennis var. caulescens Rochebr. & A.Sav., 1861 (cd_nom 144257)
+- Bellis perennis var. hirsuta Beck, 1893 (cd_nom 144258)
+- Bellis perennis var. meridionalis Favrat ex Gremli, 1885 (cd_nom 144259)
+- Bellis perennis var. perennis L., 1753 (cd_nom 144260)
+- Bellis pumila Arv.-Touv. & Dupuy, 1883 (cd_nom 85741)
+- Bellis rotundifolia proles pumila (Arv.-Touv. & Dupuy) P.Fourn., 1939 (cd_nom 152822)

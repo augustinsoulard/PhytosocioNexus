@@ -30,3 +30,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium verbascifolium subsp. mallobrachion Zahn, 1916 (cd_nom 136483)
+- Hieracium verbascifolium subsp. mallophorum Nägeli & Peter, 1889 (cd_nom 136484)
+- Hieracium verbascifolium subsp. verbascifolium Vill., 1812 (cd_nom 162626)

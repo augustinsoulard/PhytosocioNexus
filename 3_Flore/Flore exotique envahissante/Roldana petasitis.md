@@ -39,11 +39,11 @@ sources:
 **Phénologie** :
 - **Floraison** : **J** **F** **M** A M J J A S O **N** **D**
 
-**Impacts écologiques** : **D'après la bibliographie : **Le séneçon à feuilles de pétasite est capable de s'établir dans des milieux naturels ou semi-naturels : il pousse rapidement et peut exclure par compétition les autres espèces végétales en les étouffant ou en les ombrageant.
-**Impacts sanitaires** : **Local : **En région PACA et Occitanie : aucun incident n'est recensé actuellement.
+**Impacts écologiques** : **D'après la bibliographie:** Le séneçon à feuilles de pétasite est capable de s'établir dans des milieux naturels ou semi-naturels : il pousse rapidement et peut exclure par compétition les autres espèces végétales en les étouffant ou en les ombrageant.
+**Impacts sanitaires** : **Local:** En région PACA et Occitanie : aucun incident n'est recensé actuellement.
 
-**D'après la bibliographie : **Le séneçon à feuilles de pétasite est toxique et potentiellement allergène.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
+**D'après la bibliographie:** Le séneçon à feuilles de pétasite est toxique et potentiellement allergène.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
 
 **Gestion** :
 - **Prévention** : **Éviter de participer à la dispersion du séneçon à feuilles de pétasite** : ne pas accepter de recevoir de la terre dont on ignore la provenance.
@@ -61,9 +61,9 @@ sources:
 - **Northland Regional Council, 2021. **Velvet groundsel, *Roldana petasitis* [en ligne]. Disponible sur : [https://www.nrc.govt.nz/environment/weed-and-pest-control/pest-control-hub/?pwsystem=true&pwid=31](https://www.nrc.govt.nz/environment/weed-and-pest-control/pest-control-hub/?pwsystem=true&pwid=31) (page consultée le 22/03/2021)
 - **PIER, 2011**. *Roldana petasitis *[en ligne]. Pacific Island Ecosystems at Risk. Disponible sur: http://www.hear.org/pier/species/roldana_petasitis.htm (page consultée le 01/07/2020).
 
-**Citation recommandée** : **CBNMed, 2021**. **Roldana petasitis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : MLB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : MLB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Roldana petasitis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : MLB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=610857)
 
@@ -85,3 +85,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Cineraria petasitis Sims, 1813 (cd_nom 621744)
+- Senecio petasitis (Sims) DC., 1838 (cd_nom 122687)

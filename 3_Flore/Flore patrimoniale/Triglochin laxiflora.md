@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Triglochin bulbosa subsp. laxiflora (Guss.) Rouy, 1912 (cd_nom 141933)

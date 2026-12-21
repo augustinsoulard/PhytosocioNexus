@@ -18,3 +18,10 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Carduus x rigens Aiton, 1789 (cd_nom 88292)
+- Cirsium x decoloratum W.D.J.Koch, 1838 (cd_nom 91477)
+- Cirsium x jeanjeanii Arènes, 1943 (cd_nom 91522)
+- Cirsium x rigens subsp. acauliforme Čelak., 1871 (cd_nom 133347)
+- Cirsium x rigens subsp. oleraceiforme Čelak., 1871 (cd_nom 133348)

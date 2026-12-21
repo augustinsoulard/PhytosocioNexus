@@ -23,3 +23,8 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Scilla autumnalis var. gracillima Batt., 1884 (cd_nom 151297)
+- Scilla autumnalis var. pulchella (Munby) Batt., 1895 (cd_nom 151298)
+- Scilla pulchella Munby, 1855 (cd_nom 121647)

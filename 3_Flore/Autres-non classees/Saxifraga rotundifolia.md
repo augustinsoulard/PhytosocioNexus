@@ -35,3 +35,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Geum rotundifolium (L.) Moench, 1794 (cd_nom 100216)
+- Miscopetalum rotundifolium (L.) Haw., 1812 (cd_nom 108643)

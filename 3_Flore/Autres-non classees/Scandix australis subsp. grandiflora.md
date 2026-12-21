@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Scandix falcata Londes, 1811 (cd_nom 121437)
+- Scandix grandiflora L., 1753 (cd_nom 121439)
+- Wylia radians Hoffm., 1814 (cd_nom 130138)

@@ -38,3 +38,24 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cassytha major Gray, 1821 (cd_nom 89299)
+- Cuscuta brachystyla K.Koch, 1849 (cd_nom 93609)
+- Cuscuta epicnidea Bernh., 1844 (cd_nom 93619)
+- Cuscuta epitriphylla Bernh., 1844 (cd_nom 93622)
+- Cuscuta europaea subsp. nefrens (Fr.) O.Schwarz, 1949 (cd_nom 133570)
+- Cuscuta filiformis Lam., 1779 (cd_nom 93624)
+- Cuscuta halophila Engelm., 1859 (cd_nom 93629)
+- Cuscuta halophyta Fr., 1832 (cd_nom 93630)
+- Cuscuta ligustri Aresch., 1853 (cd_nom 93634)
+- Cuscuta major Gilib. ex DC., 1805 (cd_nom 93635)
+- Cuscuta major var. nefrens Fr., 1841 (cd_nom 145807)
+- Cuscuta major var. varia Gren. & Godr., 1850 (cd_nom 145808)
+- Cuscuta major var. viciae (W.D.J.Koch & Schnizl.) Engelm., 1859 (cd_nom 145809)
+- Cuscuta schkuhriana Pfeiff., 1845 (cd_nom 93646)
+- Cuscuta segetum Rota, 1847 (cd_nom 93647)
+- Cuscuta tetrandra Moench, 1794 (cd_nom 93651)
+- Cuscuta tubulosa C.Presl, 1822 (cd_nom 93654)
+- Cuscuta viciae W.D.J.Koch & Schnizl., 1845 (cd_nom 93656)
+- Cuscuta vulgaris Gaterau, 1789 (cd_nom 93657)

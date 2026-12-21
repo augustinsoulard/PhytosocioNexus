@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bakeros elatum (L.) Raf., 1840 (cd_nom 85485)
+- Seseli elatum L., 1762 (cd_nom 123017)
+- Seseli gouanii Mutel, 1835 (cd_nom 123028)
+- Seseli teres Moench, 1794 (cd_nom 123057)
+- Seselinia elata (L.) Beck, 1891 (cd_nom 123066)

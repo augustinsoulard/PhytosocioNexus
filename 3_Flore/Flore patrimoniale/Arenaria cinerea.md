@@ -40,3 +40,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arenaria ruscifolia Req. ex Guérin, 1813 (cd_nom 83646)

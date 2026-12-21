@@ -35,3 +35,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Centaurea amara auct. non L., 1763, sensu H.J.Coste, 1903 (cd_nom 89518)
+- Centaurea amara proles approximata Rouy, 1898 (cd_nom 152937)
+- Centaurea amara subsp. timbalii (Martrin-Donos) Braun-Blanq., 1924 (cd_nom 132872)
+- Centaurea approximata Gren. ex F.W.Schultz (cd_nom 619043)
+- Centaurea jacea proles approximata (Rouy) Rouy, 1905 (cd_nom 152944)
+- Centaurea jacea var. approximata (Rouy) Hayek (cd_nom 619044)
+- Centaurea timbalii Martrin-Donos, 1862 (cd_nom 89724)
+- Centaurea vinyalsii subsp. approximata (Rouy) Dostál, 1976 (cd_nom 154771)

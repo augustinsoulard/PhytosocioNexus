@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Geranium laevigatum Royle, 1835 (cd_nom 100074)
+- Geranium raii Lindl., 1829 (cd_nom 100140)
+- Robertium lucidum (L.) Picard, 1837 (cd_nom 117836)

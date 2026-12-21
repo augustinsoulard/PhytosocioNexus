@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Agrostis pungens Schreb., 1772 (cd_nom 80714)
+- Sporobolus arenarius auct. non (Gouan) Duval-Jouve, 1870, sensu Duval-Jouve, 1870 (cd_nom 124711)
+- Sporobolus virginicus auct. non (L.) Kunth, 1829, sensu Guin. & R.Vilm., 1978 (cd_nom 124731)
+- Sporobolus virginicus var. arenarius auct. non (Gouan) Maire, 1941 (cd_nom 152013)

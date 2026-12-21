@@ -49,3 +49,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Abies menziesii Mirb., 1825 (cd_nom 79342)
+- Abies taxifolia C. Presl, 1851 (cd_nom 79352)
+- Pinus taxifolia Lamb., 1803 (cd_nom 113705)

@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Carex digitata subsp. ornithopoda (Willd.) Bonnier & Layens, 1894 (cd_nom 132678)
+- Carex pedata All., 1785 (cd_nom 88765)

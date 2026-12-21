@@ -35,3 +35,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Cottetia pimpinellifolia (L.) Gand., 1883 (cd_nom 92719)
+- Rosa altaica Willd., 1809 (cd_nom 117995)
+- Rosa chamaerhodon Vill., 1788 (cd_nom 118087)
+- Rosa gentilis Sternb., 1826 (cd_nom 118196)
+- Rosa grandiflora Lindl., 1820 (cd_nom 118213)
+- Rosa mathonnetii Crép., 1869 (cd_nom 118320)
+- Rosa mitissima C.C.Gmel., 1826 (cd_nom 118337)
+- Rosa pimpinellifolia L., 1759 (cd_nom 118402)
+- Rosa pimpinellifolia var. spinosissima (L.) Borkh., 1790 (cd_nom 150810)
+- Rosa poteriifolia Besser, 1821 (cd_nom 118415)
+- Rosa rubella Sm., 1824 (cd_nom 118468)
+- Rosa scotica Mill., 1768 (cd_nom 118492)
+- Rosa spinosissima auct. non L., 1753, sensu Bonnier, 1894 (cd_nom 118520)
+- Rosa spinosissima subsp. pimpinellifolia Soó, 1963 (cd_nom 140128)
+- Rosa spinosissima subsp. pimpinellifolia (L.) Hook.f., 1870 (cd_nom 140129)
+- Rosa spinosissima var. pimpinellifolia (L.) Poir., 1804 (cd_nom 150866)
+- Rosa tchatyrdagii Chrshan., 1953 (cd_nom 118547)

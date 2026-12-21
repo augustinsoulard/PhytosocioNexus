@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Echium calycinum subsp. arenarium (Guss.) R.C.V.Douin, 1926 (cd_nom 134017)
+- Echium delileanum Lojac., 1907 (cd_nom 95752)
+- Echium sieberi Lojac., 1907 (cd_nom 95789)

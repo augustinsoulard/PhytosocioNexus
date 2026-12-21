@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Evax carpetana Lange, 1862 (cd_nom 97888)
+- Evax carpetana var. gallica Rouy, 1903 (cd_nom 162324)
+- Evax cavanillesii Rouy, 1884 (cd_nom 97889)
+- Evax cretensis (Gand.) Gand., 1916 (cd_nom 97890)
+- Evax lasiocarpa Cutanda, 1861 (cd_nom 97891)
+- Filago cretensis Gand., 1916 (cd_nom 621739)

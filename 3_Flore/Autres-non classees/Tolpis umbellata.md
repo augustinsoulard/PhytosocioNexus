@@ -35,3 +35,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Schmidtia quercifolia Rchb., 1830 (cd_nom 121538)
+- Tolpis barbata auct. non (L.) Gaertn., 1791 (cd_nom 126813)
+- Tolpis barbata subsp. umbellata (Bertol.) Jahand. & Maire, 1934 (cd_nom 141792)
+- Tolpis barbata var. concolor (Jord. & Fourr.) Rouy, 1908 (cd_nom 152143)
+- Tolpis barbata var. dichroa (Jord. & Fourr.) Rouy, 1908 (cd_nom 152144)
+- Tolpis barbata var. discolor (Jord. & Fourr.) Rouy, 1908 (cd_nom 152145)
+- Tolpis concolor Jord. & Fourr., 1868 (cd_nom 126815)
+- Tolpis dichroa Jord. & Fourr., 1868 (cd_nom 126816)
+- Tolpis discolor Jord. & Fourr., 1868 (cd_nom 126817)

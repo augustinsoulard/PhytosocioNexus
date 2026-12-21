@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Laserpitium peucedanoides Brot., 1804 (cd_nom 105084)
+- Peucedanum crouanorum Boreau, 1872 (cd_nom 112847)
+- Peucedanum lancifolium (Hoffmanns. & Link) Lange, 1865 (cd_nom 112861)
+- Peucedanum occidentale Bubani, 1899 (cd_nom 112867)
+- Peucedanum uliginosum Samp., 1913 (cd_nom 112889)
+- Selinum peucedanoides Brot., 1827 (cd_nom 122377)
+- Siler lancifolium Hoffmanns. & Link ex Lange, 1866 (cd_nom 123694)
+- Thysselinum crouanorum Boreau, 1873 (cd_nom 126611)

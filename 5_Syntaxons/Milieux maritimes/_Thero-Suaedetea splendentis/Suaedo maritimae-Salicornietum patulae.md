@@ -11,7 +11,6 @@ sources:
   - "[[Lafon et al. - 2024 - CatVeg - Catalogue de la végétation de France métropolitaine]]"
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Salicornietum patulae Brullo & Furnari 1976 ; Suaedo vulgaris - Salicornietum patulae Brullo & Furnari ex Géhu & Géhu-Franck 1984 ; Suaedo spicatae - Salicornietum patulae Brullo & Furnari ex Géhu & Géhu-Franck 1984 corr. Alcaraz et al. 1998. 
 
 Physionomie : Végétation annuelle de 20-30 cm, d’extension réduite et d’expression estivo-automnale, largement dominée par [[Salicornia perennans]] qui forme parfois des peuplements monospécifiques, prenant une teinte rougeâtre caractéristique à la fin de l’été. 
 
@@ -27,3 +26,8 @@ Précision dynamique : Végétation pionnière sans évolution potentielle dans 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Suaedo%20maritimae-Salicornietum%20patulae.png)
+
+## Synonymes
+- Salicornietum patulae Brullo & Furnari 1976
+- Suaedo vulgaris - Salicornietum patulae Brullo & Furnari ex Géhu & Géhu-Franck 1984
+- Suaedo spicatae - Salicornietum patulae Brullo & Furnari ex Géhu & Géhu-Franck 1984 corr. Alcaraz et al. 1998

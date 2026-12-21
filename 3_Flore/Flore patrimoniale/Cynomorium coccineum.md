@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Cynomorium purpureum Rupr., 1869 (cd_nom 93855)

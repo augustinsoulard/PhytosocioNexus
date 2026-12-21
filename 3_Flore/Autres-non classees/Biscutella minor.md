@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella brevicaulis auct. non Jord., 1864 (cd_nom 621263)
+- Biscutella coronopifolia auct. non L., 1771 (cd_nom 937505)
+- Biscutella laevigata proles minor (Jord.) Rouy & Foucaud, 1895 (cd_nom 152838)

@@ -40,3 +40,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Crocus medius auct. non Balb., 1801 (cd_nom 93240)
+- Crocus nudiflorus subsp. medius R.C.V.Douin, 1929 (cd_nom 133538)

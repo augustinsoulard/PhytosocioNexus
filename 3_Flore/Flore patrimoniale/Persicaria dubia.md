@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Persicaria laxiflora (Weihe) Opiz, 1852 (cd_nom 112743)
+- Persicaria mitis (Schrank) Assenov, 1966 (cd_nom 112747)
+- Polygonum braunii Bluff & Fingerh., 1825 (cd_nom 114669)
+- Polygonum dubium Stein ex A.Braun, 1824 (cd_nom 114708)
+- Polygonum hydropiper subsp. mite (Schrank) Munshi & Javeid, 1986 (cd_nom 139109)
+- Polygonum laxiflorum Weihe, 1826 (cd_nom 114763)
+- Polygonum mite Schrank, 1789 (cd_nom 114785)
+- Polygonum persicaria subsp. laxiflorum (Weihe) Čelak., 1871 (cd_nom 139140)
+- Polygonum rosellum Gand., 1882 (cd_nom 114857)

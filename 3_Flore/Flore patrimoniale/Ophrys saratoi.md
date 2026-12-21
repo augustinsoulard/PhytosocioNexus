@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys araniferobertolonii Barla & Sarato, 1868 (cd_nom 110502)
+- Ophrys barlae E.G.Camus, 1893 (cd_nom 110506)
+- Ophrys barlai Guétrot, 1927 (cd_nom 110324)
+- Ophrys bertolonii subsp. drumana (P.Delforge) Kreutz, 2004 (cd_nom 159482)
+- Ophrys bertolonii subsp. saratoi (E.G.Camus) Soca, 2001 (cd_nom 612525)
+- Ophrys bilineata Barla, 1868 (cd_nom 110511)
+- Ophrys drumana P.Delforge, 1988 (cd_nom 110381)
+- Ophrys gervannensis H.Dekker, 1989 (cd_nom 621413)

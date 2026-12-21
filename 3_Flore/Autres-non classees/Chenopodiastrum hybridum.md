@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Anserina stramoniifolia Friche-Joset & Montandon, 1856 (cd_nom 82792)
+- Atriplex hybrida (L.) Crantz, 1766 (cd_nom 85076)
+- Chenopodium angulosum Lam., 1779 (cd_nom 90685)
+- Chenopodium hybridum L., 1753 (cd_nom 90742)
+- Chenopodium stramoniifolium Chevall., 1827 (cd_nom 90816)
+- Vulvaria stramoniifolia Bubani, 1897 (cd_nom 130059)

@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : Q
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Saxifraga callosa subsp. catalaunica (Boiss. & Reut.) D.A.Webb, 1963 (cd_nom 140604)

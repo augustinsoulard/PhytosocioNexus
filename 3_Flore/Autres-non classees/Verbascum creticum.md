@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Celsia cretica L.f., 1782 (cd_nom 89462)
+- Celsia lyrata G.Don, 1838 (cd_nom 89463)
+- Celsia sinuata Cav., 1801 (cd_nom 89465)

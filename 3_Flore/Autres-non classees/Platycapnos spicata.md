@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Fumaria spicata L., 1753 (cd_nom 99130)
+- Platycapnos spicata subsp. spicata (L.) Bernh., 1833 (cd_nom 138927)
+- Platycapnos spicata var. ochroleuca Lange, 1863 (cd_nom 149565)

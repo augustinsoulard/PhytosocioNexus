@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Euphrasia longiflora Vahl, 1794 (cd_nom 620003)
+- Macrosyringion longiflorum (Vahl) Rothm., 1943 (cd_nom 620002)

@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus neurophanes Boulay & Cornet, 1877 (cd_nom 811224)

@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Picridium derbesii Castagne, 1851 (cd_nom 962573)
+- Sonchidium maritimum (L.) Pomel, 1874 (cd_nom 124221)
+- Sonchoseris maritimus (L.) Fourr., 1869 (cd_nom 124224)
+- Sonchus angustifolius Neck., 1768 (cd_nom 124230)
+- Sonchus arvensis subsp. maritimus (L.) P.Fourn., 1940 (cd_nom 141302)
+- Sonchus arvensis var. laevipes Gren. & Godr., 1850 (cd_nom 620776)
+- Sonchus hieracioides Willk., 1865 (cd_nom 124248)
+- Sonchus littoralis Rchb., 1831 (cd_nom 124254)
+- Sonchus maritimus subsp. maritimus L., 1759 (cd_nom 141309)
+- Sonchus vulgaris subsp. maritimus (L.) Rouy, 1905 (cd_nom 141313)

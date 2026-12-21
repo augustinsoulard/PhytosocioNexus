@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Brachiolobos pyrenaicus All., 1785 (cd_nom 86235)
+- Lepidium stylosum Pers., 1806 (cd_nom 105681)
+- Myagrum pyrenaicum Lam., 1785 (cd_nom 108950)
+- Nasturtium pyrenaicum (All.) W.T.Aiton, 1812 (cd_nom 109428)
+- Rorippa pyrenaica (All.) Spach, 1838 (cd_nom 161331)
+- Rorippa pyrenaica proles microcarpa Rouy & Foucaud, 1895 (cd_nom 153881)
+- Rorippa stylosa (Pers.) Mansf. & Rothm., 1940 (cd_nom 117950)
+- Sisymbrianthus linearilobatus Chevall., 1836 (cd_nom 123790)
+- Sisymbrium pyrenaicum L., 1759 (cd_nom 123878)

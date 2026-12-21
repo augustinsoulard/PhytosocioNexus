@@ -35,3 +35,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Abacosa dumetorum (L.) Alef., 1861 (cd_nom 79313)
+- Cracca dumetorum (L.) Opiz, 1852 (cd_nom 92759)
+- Orobella vicioides C.Presl, 1837 (cd_nom 111712)
+- Vicia dentata Hornem., 1815 (cd_nom 129155)
+- Vicia desertorum Link, 1822 (cd_nom 129156)
+- Vicia dumicola Dulac, 1867 (cd_nom 129161)
+- Vicia patula Moench, 1794 (cd_nom 129269)

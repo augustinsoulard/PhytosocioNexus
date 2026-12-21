@@ -24,3 +24,8 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium amplexicaule subsp. blancii (J.Serres) Zahn, 1921 (cd_nom 135377)
+- Hieracium amplexicaule subsp. pseudocerinthoidiforme Palez. & Zahn (cd_nom 135384)
+- Hieracium viscosum subsp. euoxygonoides Zahn, 1921 (cd_nom 136509)

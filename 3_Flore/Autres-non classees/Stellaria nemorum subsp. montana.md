@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Hylebia montana Holub, 1984 (cd_nom 103151)
+- Stellaria glochidisperma (Murb.) Freyn, 1892 (cd_nom 124998)
+- Stellaria montana Pierrat, 1880 (cd_nom 125017)
+- Stellaria nemorum subsp. circaeoides (A.F.Schwarz) Hegi, 1911 (cd_nom 141458)
+- Stellaria nemorum subsp. glochidisperma Murb., 1892 (cd_nom 141459)
+- Stellaria nemorum var. glochidisperma (Murb.) Gürke, 1899 (cd_nom 152050)
+- Stellaria nemorum var. montana Rouy & Foucaud, 1896 (cd_nom 152051)

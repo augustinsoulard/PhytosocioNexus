@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Batrachium sceleratum (L.) Th.Fr. ex A.Pihl, 1893 (cd_nom 85680)
+- Hecatonia palustris Lour., 1790 (cd_nom 100774)
+- Hecatonia scelerata (L.) Fourr., 1868 (cd_nom 100776)
+- Ranunculus apiifolius St.-Lag., 1880 (cd_nom 116924)
+- Ranunculus apiophyllus St.-Lag., 1889 (cd_nom 116925)
+- Ranunculus sceleratus var. anfrayi Corb., 1894 (cd_nom 150527)
+- Ranunculus sceleratus var. minimus DC., 1817 (cd_nom 150528)
+- Ranunculus sceleratus var. umbellatus DC., 1817 (cd_nom 150529)

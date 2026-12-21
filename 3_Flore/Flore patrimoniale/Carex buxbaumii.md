@@ -42,3 +42,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex buxbaumii subsp. buxbaumii Wahlenb., 1803 (cd_nom 132661)
+- Carex buxbaumii subsp. subulata Liro (cd_nom 132663)
+- Carex buxbaumii var. anticostensis Raymond, 1950 (cd_nom 772522)
+- Carex holmiana Mack., 1909 (cd_nom 88573)
+- Carex polygama Schkuhr, 1801 (cd_nom 88781)
+- Carex subulata Schumach., 1801 (cd_nom 88899)
+- Carex tarumensis Franch., 1895 (cd_nom 88906)
+- Physiglochis buxbaumii (Wahlenb.) Raf., 1840 (cd_nom 113335)

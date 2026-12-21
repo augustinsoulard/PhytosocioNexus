@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Anemone glacialis Clairv., 1811 (cd_nom 82616)
+- Anemone halleri All., 1773 (cd_nom 82619)
+- Anemone halleri subsp. villosissima (Pritz.) Rosenthal (cd_nom 131395)
+- Anemone pinnatifida Dulac, 1867 (cd_nom 82647)
+- Anemone pulsatilla subsp. halleri (All.) Bonnier & Layens, 1894 (cd_nom 131405)

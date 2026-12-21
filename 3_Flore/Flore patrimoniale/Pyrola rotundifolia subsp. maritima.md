@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Pyrola maritima Kenyon, 1847 (cd_nom 116541)
+- Pyrola rotundifolia proles serotina (Mélicot) Rouy, 1897 (cd_nom 153776)
+- Pyrola rotundifolia var. arenaria W.D.J.Koch, 1838 (cd_nom 150360)
+- Pyrola serotina Mélicoq, 1849 (cd_nom 116549)
+- Thelaia arenaria Alef., 1862 (cd_nom 126259)

@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
+
+## Synonymes
+- Hieracium mougeotii subsp. falcidens (Lamotte) Zahn, 1921 (cd_nom 135942)

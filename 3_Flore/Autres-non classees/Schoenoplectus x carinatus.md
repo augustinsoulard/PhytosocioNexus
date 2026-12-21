@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Isolepis koinolepis Steud., 1855 (cd_nom 103868)
+- Scirpus duvalii Hoppe, 1814 (cd_nom 121709)
+- Scirpus lacustris subsp. duvalii (Hoppe) Bonnier & Layens, 1894 (cd_nom 140766)
+- Scirpus triquetroides H.Lév., 1917 (cd_nom 121800)
+- Scirpus x carinatus Sm., 1809 (cd_nom 121697)

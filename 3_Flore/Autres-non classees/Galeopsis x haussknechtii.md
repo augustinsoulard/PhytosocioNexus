@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Galeopsis x ochrerythra Prahl, 1890 (cd_nom 99348)

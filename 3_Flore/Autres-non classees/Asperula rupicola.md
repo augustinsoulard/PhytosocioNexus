@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Asperula cynanchica subsp. rupicola (Jord.) Berher, 1887 (cd_nom 131772)
+- Asperula cynanchica var. rupicola (Jord.) St.-Lag., 1889 (cd_nom 143942)
+- Cynanchica rupicola (Jord.) P.Caputo & Del Guacchio, 2020 (cd_nom 1076925)

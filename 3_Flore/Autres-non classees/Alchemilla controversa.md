@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Liste rouge nationale** : DD
+
+## Synonymes
+- Alchemilla albinervia E.Fröhner, 1995 (cd_nom 81029)
+- Alchemilla gaillardiana Buser, 1907 (cd_nom 717058)

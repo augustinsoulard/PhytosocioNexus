@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium lanatellum Arv.-Touv., 1880 (cd_nom 719009)
+- Hieracium pulchellum Gren., 1850 (cd_nom 102428)
+- Hieracium pulchellum subsp. pulchellum Gren., 1853 (cd_nom 136273)
+- Hieracium pulchellum subsp. seusanum (Arv.-Touv.) Nägeli & Peter, 1889 (cd_nom 136274)
+- Hieracium seusanum Arv.-Touv., 1886 (cd_nom 102541)

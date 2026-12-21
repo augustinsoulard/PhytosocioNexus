@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Gagea foliosa auct. non (C.Presl.) Schult. & Schult.f., 1830 p.p. (cd_nom 718979)

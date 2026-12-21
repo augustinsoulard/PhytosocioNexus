@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arum crinitum Aiton, 1789 (cd_nom 84099)
+- Arum muscivorum L.f., 1782 (cd_nom 84116)
+- Arum spirale Salisb., 1796 (cd_nom 84124)
+- Dracunculus crinitus Schott, 1832 (cd_nom 95418)
+- Dracunculus minor Blume, 1849 (cd_nom 95421)
+- Dracunculus muscivorus (L.f.) Parl., 1857 (cd_nom 95422)
+- Helicodiceros crinitus Schott ex W.D.J.Koch, 1855 (cd_nom 101106)
+- Megotigea crinita Raf., 1837 (cd_nom 107782)

@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Androrchis pauciflora (Ten.) D.Tyteca & E.Klein, 2008 (cd_nom 718890)
+- Orchis provincialis proles pauciflora (Ten.) Rouy, 1912 (cd_nom 153566)
+- Orchis provincialis subsp. pauciflora (Ten.) Lindl., 1834 (cd_nom 138417)
+- Orchis provincialis var. pauciflora (Ten.) Lindl., 1835 (cd_nom 620049)

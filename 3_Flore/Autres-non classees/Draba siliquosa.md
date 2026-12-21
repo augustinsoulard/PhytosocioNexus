@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Draba borderei O.E.Schulz, 1927 (cd_nom 95301)
+- Draba carinthiaca Hoppe, 1823 (cd_nom 95303)
+- Draba carinthiaca var. glabrata W.D.J.Koch, 1844 (cd_nom 146227)
+- Draba glabrata (W.D.J.Koch) Simonk., 1886 (cd_nom 95315)
+- Draba hirta All., 1785 (cd_nom 95321)
+- Draba johannis Hoppe, 1832 (cd_nom 95324)
+- Draba johannis Host, 1831 (cd_nom 95325)
+- Draba laevigata Hoppe ex W.D.J.Koch, 1823 (cd_nom 95329)
+- Draba liljebladii auct. non Wallman, 1816, sensu Dalla Torre & Sarnth., 1909 (cd_nom 95332)
+- Draba nivalis DC., 1821 (cd_nom 95341)
+- Draba siliquosa subsp. carinthiaca (Hoppe) O.Bolòs & Vigo, 1974 (cd_nom 133945)
+- Draba tomentosa subsp. carinthiaca (Hoppe) Bonnier (cd_nom 161328)

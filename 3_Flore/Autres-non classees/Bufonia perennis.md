@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Bufonia perennis subsp. perennis Pourr., 1788 (cd_nom 967603)

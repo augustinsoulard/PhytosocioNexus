@@ -21,3 +21,12 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Ophrys arnoldii P.Delforge, 1999 (cd_nom 610975)
+- Ophrys decembris S.Moingeon & J.-M.Moingeon, 2011 (cd_nom 1052870)
+- Ophrys forestieri (Rchb.f.) Lojac., 1909 (cd_nom 110388)
+- Ophrys fusca auct. non Link, 1800 (cd_nom 620042)
+- Ophrys fusca f. forestieri (Rchb.f.) Soó, 1928 (cd_nom 153558)
+- Ophrys fusca var. forestieri Rchb.f., 1851 (cd_nom 148999)
+- Ophrys lupercalis Devillers-Tersch. & Devillers, 1994 (cd_nom 110423)

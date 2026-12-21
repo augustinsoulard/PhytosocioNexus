@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Veronica reptans D.H.Kent, 1990 (cd_nom 128987)
+- Veronica serpyllifolia subsp. repens (DC.) P.Fourn., 1937 (cd_nom 142163)
+- Veronica tenella Viv., 1824 (cd_nom 129019)

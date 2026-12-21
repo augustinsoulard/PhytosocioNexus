@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Chamaemelum myconis (L.) E.H.L.Krause, 1905 (cd_nom 90469)
+- Chrysanthemum hybridum Guss., 1821 (cd_nom 91046)
+- Chrysanthemum myconis L., 1763 (cd_nom 91061)
+- Chrysanthemum myconis var. gracile Rouy, 1903 (cd_nom 145526)
+- Chrysanthemum myconis var. hybridum (Guss.) P.Fourn., 1939 (cd_nom 145527)
+- Coleostephus hybridus Lange, 1861 (cd_nom 92174)
+- Kremeria myconis (L.) Maire, 1934 (cd_nom 104708)
+- Matricaria myconis (L.) Desr., 1792 (cd_nom 107465)
+- Myconella myconis (L.) Sprague, 1928 (cd_nom 108962)
+- Myconia chrysanthemum Sch.Bip., 1844 (cd_nom 108964)
+- Myconia myconis (L.) Briq. & Cavill., 1916 (cd_nom 108965)
+- Pyrethrum myconis (L.) Moench, 1802 (cd_nom 116512)

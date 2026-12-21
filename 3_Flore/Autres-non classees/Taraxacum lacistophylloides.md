@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Taraxacum admordum Sonck, 1985 (cd_nom 125482)
+- Taraxacum conturbatum Sonck, 1998 (cd_nom 719174)
+- Taraxacum iseranum Soest, 1961 (cd_nom 125637)
+- Taraxacum marchionii Soest, 1957 (cd_nom 125655)
+- Taraxacum pseudolacistophyllum Soest, 1956 (cd_nom 125710)
+- Taraxacum pseudoporrigens Sonck, 1998 (cd_nom 719182)
+- Taraxacum varense Soest, 1977 (cd_nom 125787)
+- Taraxacum wallonicum Soest, 1962 (cd_nom 125796)

@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Anserina candicans Friche-Joset & Montandon, 1856 (cd_nom 82787)
+- Atriplex alba (L.) Crantz, 1766 (cd_nom 85036)
+- Botrys alba (L.) Nieuwl., 1914 (cd_nom 86207)
+- Chenopodium agreste E.H.L. Krause, 1901 (cd_nom 90680)
+- Chenopodium album var. spicatum W.D.J. Koch, 1837 (cd_nom 619103)
+- Chenopodium candicans Lam., 1779 (cd_nom 90704)
+- Chenopodium leiospermum DC., 1805 (cd_nom 90752)
+- Chenopodium missouriense auct. non Aellen, 1928 (cd_nom 1022621)
+- Vulvaria albescens Bubani, 1897 (cd_nom 130053)

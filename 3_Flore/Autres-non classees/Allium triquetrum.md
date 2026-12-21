@@ -37,3 +37,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Briseis triquetra (L.) Salisb., 1866 (cd_nom 86478)
+- Nectaroscordum triquetrum (L.) Galasso & Banfi, 2011 (cd_nom 1041042)

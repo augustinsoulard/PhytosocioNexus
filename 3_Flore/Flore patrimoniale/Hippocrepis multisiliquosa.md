@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ferrum-equinum multisiliquosum (L.) Medik., 1787 (cd_nom 98012)
+- Hippocrepis confusa Pau, 1906 (cd_nom 102843)
+- Hippocrepis multiflora Schkuhr (cd_nom 102850)
+- Hippocrepis multisiliquosa subsp. confusa (Pau) Maire, 1932 (cd_nom 136645)

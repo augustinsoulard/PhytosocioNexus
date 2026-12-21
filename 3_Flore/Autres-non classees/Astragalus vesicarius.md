@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Solenotus vesicarius (L.) Steven, 1832 (cd_nom 124154)
+- Tragacantha vesicaria (L.) Kuntze, 1891 (cd_nom 126985)

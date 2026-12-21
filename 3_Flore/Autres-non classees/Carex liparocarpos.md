@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Carex alpestris Lam., 1792 (cd_nom 88331)
+- Carex alpina Suter, 1802 (cd_nom 88335)
+- Carex badia Pers., 1807 (cd_nom 88368)
+- Carex brevirostrata Poir., 1813 (cd_nom 88393)
+- Carex lamarckii Wood & Sm., 1820 (cd_nom 88612)
+- Carex nitida Host, 1801 (cd_nom 88723)
+- Carex obesa auct. non All., 1785 (cd_nom 88727)
+- Carex palentina Losa & P.Monts., 1952 (cd_nom 88746)
+- Carex verna Schkuhr, 1801 (cd_nom 88940)

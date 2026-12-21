@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Myosotis pyrenaica subsp. soleirolii Nyman, 1881 (cd_nom 137931)
+- Myosotis soleirolii Godr., 1853 (cd_nom 109097)
+- Myosotis soleirolii Godr. ex Marsilly, 1872 (cd_nom 109098)
+- Myosotis sylvatica subsp. soleirolii (Nyman) P.Fourn., 1937 (cd_nom 137952)

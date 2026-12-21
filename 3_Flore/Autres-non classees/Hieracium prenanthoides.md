@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Aracium prenanthoides (Vill.) D.Dietr., 1847 (cd_nom 83459)
+- Hieracium hypoglaucum (Litv. & Zahn) Üksip, 1960 (cd_nom 102061)
+- Hieracium panduriforme Dulac, 1867 (cd_nom 102306)
+- Hieracium prenanthoides subsp. hypoglaucum Litv. & Zahn (cd_nom 619686)
+- Hieracium prenanthoides subsp. prenanthoides Vill., 1779 (cd_nom 160116)
+- Hieracium prenanthoides subsp. pseudoprenanthes (J.Serres) Zahn, 1921 (cd_nom 136252)
+- Hieracium prenanthoides var. bupleurifolium Wimm. & Graebn. (cd_nom 619687)
+- Hieracium pseudoprenanthes J.Serres, 1855 (cd_nom 102417)

@@ -39,3 +39,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Alsinastrum macropodum (Guss.) Bubani, 1901 (cd_nom 81694)
+- Elatine fabrei Gren., 1838 (cd_nom 95855)
+- Elatine hexandra subsp. macropoda (Guss.) Rouy & Foucaud, 1896 (cd_nom 134038)
+- Elatine hydropiper subsp. macropoda (Guss.) O.Bolòs & Vigo, 1990 (cd_nom 134044)
+- Elatine macrocarpa Knoche, 1922 (cd_nom 95863)
+- Elatine major subsp. macropoda (Guss.) P.Fourn., 1936 (cd_nom 134047)
+- Elatine paludosa subsp. macropoda (Guss.) Bonnier & Layens, 1894 (cd_nom 134051)
+- Hydropiper fabrei (Gren.) Fourr., 1868 (cd_nom 103147)

@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Angelica controversa Zumagl., 1860 (cd_nom 82709)
+- Angelica venetum (Spreng.) M.Hiroe, 1979 (cd_nom 82740)
+- Peucedanum alsaticum subsp. venetum (Spreng.) Rouy & E.G.Camus, 1901 (cd_nom 138665)
+- Peucedanum flexuosum Moench, 1794 (cd_nom 112851)
+- Peucedanum venetum (Spreng.) W.D.J.Koch, 1837 (cd_nom 112890)
+- Selinum venetum (W.D.J.Koch) Spreng. (cd_nom 122406)
+- Selinum venetum Spreng., 1813 (cd_nom 614180)

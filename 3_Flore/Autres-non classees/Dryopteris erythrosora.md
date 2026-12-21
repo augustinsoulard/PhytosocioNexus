@@ -19,3 +19,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Aspidium erythrosorum D.C.Eaton, 1856 (cd_nom 621316)

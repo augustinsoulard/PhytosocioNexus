@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Viola arvensis subsp. bellidioides (DC. ex Ging.) Lojac. (cd_nom 142282)
+- Viola arvensis subsp. parvula (Tineo) W.Becker (cd_nom 142290)
+- Viola micrantha C.Presl, 1822 (cd_nom 129622)
+- Viola sosnowskyi Kapeller, 1941 (cd_nom 129697)
+- Viola tricolor subsp. bellidioides (DC. ex Ging.) Litard., 1936 (cd_nom 142408)
+- Viola tricolor subsp. parvula (Tineo) H.J.Coste, 1906 (cd_nom 142425)
+- Viola tricolor subsp. parvula (Tineo) Rouy & Foucaud, 1896 (cd_nom 142426)
+- Viola tricolor var. bellidioides DC. ex Ging., 1824 (cd_nom 152569)
+- Viola tricolor var. parvula (Tineo) Lange, 1878 (cd_nom 152584)
+- Viola tricolor var. parvula (Tineo) C.Presl, 1826 (cd_nom 152585)

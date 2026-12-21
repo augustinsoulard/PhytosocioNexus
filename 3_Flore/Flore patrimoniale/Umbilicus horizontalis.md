@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Cotyledon horizontalis Guss., 1826 (cd_nom 92730)
+- Cotyledon umbilicus-veneris subsp. horizontalis (Guss.) Batt., 1889 (cd_nom 155101)
+- Cotyliphyllum horizontale (Guss.) Link, 1831 (cd_nom 92747)
+- Umbilicus intermedius sensu Tutin (cd_nom 128212)
+- Umbilicus rupestris subsp. horizontalis (Guss.) O.Bolòs & Vigo, 1974 (cd_nom 142034)

@@ -49,3 +49,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bassia scoparia (L.) A.J. Scott, 1978 (cd_nom 1021946)
+- Bushiola scoparia (L.) Nieuwl., 1915 (cd_nom 87130)
+- Chenopodium scoparia L., 1753 (cd_nom 90806)
+- Kochia scoparia (L.) Schrad., 1809 (cd_nom 104593)

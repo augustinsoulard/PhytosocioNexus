@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lactuca grenieri Loret, 1886 (cd_nom 104755)
+- Lactuca viminea subsp. ramosissima (All.) Arcang., 1882 (cd_nom 137062)
+- Lactuca viminea var. ramosissima (All.) P.Fourn., 1940 (cd_nom 148033)
+- Phaenixopus ramosissimus (All.) Fourr., 1868 (cd_nom 112921)
+- Prenanthes ramosissima All., 1785 (cd_nom 115814)

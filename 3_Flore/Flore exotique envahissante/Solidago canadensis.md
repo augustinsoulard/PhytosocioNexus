@@ -51,3 +51,18 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Aster canadensis (L.) Kuntze, 1891 (cd_nom 84642)
+- Solidago altissima L., 1753 (cd_nom 124160)
+- Solidago canadensis subsp. altissima (L.) O.Bolòs & Vigo, 1983 (cd_nom 141289)
+- Solidago canadensis subsp. canadensis L., 1753 (cd_nom 141290)
+- Solidago canadensis var. canadensis L., 1753 (cd_nom 762357)
+- Solidago canadensis var. lepida (DC.) Cronquist, 1994 (cd_nom 151910)
+- Solidago glabra subsp. canadensis (L.) Bonnier, 1922 (cd_nom 141293)
+- Solidago humilis Mill., 1768 (cd_nom 124174)
+- Solidago lepida DC., 1836 (cd_nom 124177)
+- Solidago microglossa DC., 1836 (cd_nom 636756)
+- Solidago nervosa Gaterau, 1789 (cd_nom 124185)
+- Solidago praecox Moench, 1794 (cd_nom 124191)
+- Solidago tournefortii Tausch, 1828 (cd_nom 124200)

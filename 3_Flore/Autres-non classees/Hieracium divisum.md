@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium aurelianense Boreau, 1857 (cd_nom 101669)
+- Hieracium divisum subsp. divisum Jord., 1848 (cd_nom 162535)
+- Hieracium maculatum subsp. divisum (Jord.) Zahn, 1921 (cd_nom 135911)
+- Hieracium murorum subsp. divisum (Jord.) Bonnier, 1924 (cd_nom 135966)
+- Hieracium torticaule Arv.-Touv., 1913 (cd_nom 102651)
+- Hieracium vulgatum subsp. divisum Tourlet, 1908 (cd_nom 136529)
+- Hieracium vulgatum subsp. torticaule (Arv.-Touv.) Zahn, 1921 (cd_nom 136551)

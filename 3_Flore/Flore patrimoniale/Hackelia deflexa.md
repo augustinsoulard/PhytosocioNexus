@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Cynoglossospermum deflexum (Wahlenb.) Kuntze, 1891 (cd_nom 93822)
+- Echinospermum deflexum (Wahlenb.) Lehm., 1818 (cd_nom 95726)
+- Echinospermum pyrenaicum Willk. & Vayr., 1882 (cd_nom 95731)
+- Lappula deflexa (Wahlenb.) Garcke, 1863 (cd_nom 105002)
+- Myosotis deflexa Wahlenb., 1810 (cd_nom 109016)

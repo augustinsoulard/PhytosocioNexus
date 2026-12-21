@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Brassica catholica (L.) Brot. (cd_nom 811114)
+- Diplotaxis rivulorum Braun-Blanq. & Maire, 1925 (cd_nom 95131)
+- Sisymbrium catholicum L., 1767 (cd_nom 123808)

@@ -52,3 +52,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pinus austriaca Höss, 1830 (cd_nom 113645)
+- Pinus laricio proles austriaca (Höss) P.Fourn., 1934 (cd_nom 153634)
+- Pinus laricio subsp. nigricans (Host) Arcang., 1882 (cd_nom 138833)
+- Pinus laricio var. nigricans (Host) Parl., 1868 (cd_nom 149494)
+- Pinus nigra var. nigra J.F.Arnold, 1785 (cd_nom 718751)
+- Pinus nigricans Host, 1831 (cd_nom 113684)

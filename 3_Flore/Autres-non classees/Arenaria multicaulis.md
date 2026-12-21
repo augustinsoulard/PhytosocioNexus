@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Arenaria ciliata subsp. multicaulis (L.) Arcang., 1882 (cd_nom 131588)
+- Arenaria ciliata subsp. multicaulis (L.) Ces., 1844 (cd_nom 1027507)

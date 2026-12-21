@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Arduina sicula (L.) Kuntze, 1891 (cd_nom 83532)
+- Brignolia pastinacifolia Bertol., 1813 (cd_nom 86474)
+- Campderia sicula (L.) Lag., 1821 (cd_nom 87756)
+- Cicuta sicula Crantz, 1767 (cd_nom 91197)
+- Darion siculum (L.) Raf., 1840 (cd_nom 94460)
+- Ligusticum balearicum L., 1771 (cd_nom 105913)
+- Sium siculum L., 1753 (cd_nom 123975)

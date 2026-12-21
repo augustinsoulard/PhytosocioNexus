@@ -39,3 +39,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 3
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Calystegia asarifolia Gray, 1821 (cd_nom 87553)
+- Calystegia reniformis R.Br., 1810 (cd_nom 87559)
+- Calystegia soldanella (L.) Roem. & Schult., 1819 (cd_nom 87562)
+- Convolvulus asarifolius Salisb., 1796 (cd_nom 92303)
+- Convolvulus maritimus Lam., 1779 (cd_nom 92335)
+- Latrienda soldanella (L.) Raf., 1838 (cd_nom 105287)

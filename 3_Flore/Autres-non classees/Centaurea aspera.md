@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Calcitrapa aspera (L.) Cass., 1817 (cd_nom 87388)
+- Calcitrapoides aspera (L.) Holub, 1973 (cd_nom 87414)
+- Centaurea aspera var. subinermis DC. (cd_nom 162456)
+- Cistrum asperum (L.) Hill, 1762 (cd_nom 91624)
+- Seridia aspera (L.) Sweet, 1826 (cd_nom 122888)

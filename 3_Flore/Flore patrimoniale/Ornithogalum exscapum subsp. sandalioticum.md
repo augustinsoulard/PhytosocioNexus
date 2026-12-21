@@ -36,3 +36,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ornithogalum biflorum Jord. & Fourr., 1866 (cd_nom 111318)
+- Ornithogalum corsicum Jord. & Fourr., 1868 (cd_nom 111330)
+- Ornithogalum exscapum auct. non Ten., 1811 (cd_nom 111335)
+- Ornithogalum exscapum proles biflorum Rouy, 1910 (cd_nom 154636)
+- Ornithogalum exscapum var. biflorum (Rouy) P.Fourn., 1935 (cd_nom 154462)
+- Ornithogalum sandalioticum (Tornad. & Garbari) Zahar., 1982 (cd_nom 111374)

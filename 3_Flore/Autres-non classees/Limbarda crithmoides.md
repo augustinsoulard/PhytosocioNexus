@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Eritheis maritima Gray, 1821 (cd_nom 96869)
+- Helenium crithmoides (L.) Kuntze, 1891 (cd_nom 100864)
+- Inula crassifolia Salisb., 1796 (cd_nom 103612)
+- Inula crithmifolia Willd., 1803 (cd_nom 103613)
+- Inula crithmoides L., 1753 (cd_nom 103614)
+- Jacobaea crithmoides (L.) Merino (cd_nom 103989)
+- Limbarda tricuspis Cass., 1823 (cd_nom 106001)
+- Senecio crithmifolius Scop., 1772 (cd_nom 122584)

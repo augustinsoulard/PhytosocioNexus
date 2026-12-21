@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium confusum subsp. duriusculum (Girard) P.Fourn., 1937 (cd_nom 137296)
+- Statice duriuscula Girard, 1844 (cd_nom 124885)
+- Statice willdenowiana Rchb., 1824 (cd_nom 124941)
+- Statice willdenowii auct. non Poir., 1817, sensu Schult. (cd_nom 159471)

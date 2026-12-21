@@ -36,3 +36,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Rosa communis subsp. abietina (Gren.) Rouy & E.G.Camus, 1900 (cd_nom 140044)
+- Rosa dematranea Lagger & Puget ex Cottet, 1875 (cd_nom 161113)
+- Rosa gisleri Puget ex Déségl., 1876 (cd_nom 118200)
+- Rosa glauca subsp. abietina (Gren.) Perrier, 1917 (cd_nom 140065)
+- Rosa obtusifolia subsp. abietina (Gren.) F.Herm., 1912 (cd_nom 140092)

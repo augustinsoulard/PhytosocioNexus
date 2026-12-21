@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Koeleria brevifolia Reut. ex Barbey, 1886 (cd_nom 104609)
+- Koeleria brevifolia var. cenisia Domin, 1906 (cd_nom 147972)
+- Koeleria brevifolia var. flavida Domin, 1907 (cd_nom 147973)
+- Koeleria brevifolia var. monticola (Domin) Domin, 1907 (cd_nom 147974)
+- Koeleria cristata subsp. brevifolia (K.Richt.) Bonnier, 1934 (cd_nom 155001)
+- Koeleria gracilis var. brevifolia Reut. ex Bouvier, 1878 (cd_nom 147980)
+- Koeleria gracilis var. cenisia Domin, 1907 (cd_nom 147981)
+- Koeleria gracilis var. monticola Domin, 1906 (cd_nom 147982)
+- Koeleria hirsuta subsp. brevifolia K.Richt., 1890 (cd_nom 137033)
+- Koeleria hirsuta var. brevifolia (Reut. ex Bouvier) Fiori, 1896 (cd_nom 147988)
+- Koeleria reuteri Rouy, 1913 (cd_nom 104667)

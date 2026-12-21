@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium cinerascens subsp. cebennense (Arv.-Touv. ex B.-A.Martin) Braun-Blanq., 1933 (cd_nom 135539)
+- Hieracium pallidum subsp. costeanum Arv.-Touv. & Gaut., 1897 (cd_nom 136077)
+- Hieracium vulgatum subsp. cebennense (Arv.-Touv. ex B.-A.Martin) Zahn, 1921 (cd_nom 136524)

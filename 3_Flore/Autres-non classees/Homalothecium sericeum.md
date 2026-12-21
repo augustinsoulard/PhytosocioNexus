@@ -15,3 +15,8 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Camptothecium sericeum (Hedw.) Kindb., 1894 (cd_nom 5883)
+- Hypnum sericeum (Hedw.) With., 1801 (cd_nom 5884)
+- Leskea sericea Hedw., 1801 (cd_nom 787191)

@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hexaphylla hirta (Ramond) P.Caputo & Del Guacchio, 2020 (cd_nom 1076912)

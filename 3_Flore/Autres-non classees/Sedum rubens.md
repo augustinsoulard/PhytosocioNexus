@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Aithales rubens (L.) Webb & Berthel., 1840 (cd_nom 80957)
+- Crassula rubens (L.) L., 1759 (cd_nom 92805)
+- Procrassula mediterranea Jord. & Fourr., 1866 (cd_nom 115971)
+- Procrassula pallidiflora Jord. & Fourr., 1866 (cd_nom 115972)
+- Sedum ibicense Pau, 1900 (cd_nom 122187)
+- Sedum rubens subsp. rubens L., 1753 (cd_nom 140876)
+- Sedum rubens var. mediterraneum (Jord. & Fourr.) Rouy & E.G.Camus, 1901 (cd_nom 151394)
+- Sedum rubens var. pallidiflorum (Jord. & Fourr.) Rouy & E.G.Camus, 1901 (cd_nom 151395)

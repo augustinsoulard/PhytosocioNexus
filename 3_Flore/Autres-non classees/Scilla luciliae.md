@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Chionodoxa gigantea sensu hort., 1889 (cd_nom 718938)
+- Chionodoxa luciliae Boiss., 1844 (cd_nom 161783)

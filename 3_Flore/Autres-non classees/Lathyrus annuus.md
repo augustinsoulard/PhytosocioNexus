@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus chius Boiss. & Orph., 1859 (cd_nom 105174)
+- Lathyrus trachyspermus Webb ex Rodr., 1878 (cd_nom 105272)

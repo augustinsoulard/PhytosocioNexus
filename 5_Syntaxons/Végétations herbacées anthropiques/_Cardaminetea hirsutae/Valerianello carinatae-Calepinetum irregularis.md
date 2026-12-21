@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Valerianello carinatae - Calepinetum irregularis B. Foucault 1988.
 
 **Description :** Végétation annuelle, d'expression vernale, formant un ourlet au recouvrement assez fort mais généralement de faible extension spatiale, marquée par la dominance et la floraison blanche de Calepina irregularis accompagnée d'espèces caractéristiques de la classe et de transgressives plus héliophiles des Brometalia rubenti-tectorum.
 
@@ -25,3 +24,6 @@ Cette association décrite des Deux-Sèvres sous climat atlantique semble avoir 
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Valerianello%20carinatae-Calepinetum%20irregularis.png)
+
+## Synonymes
+- Valerianello carinatae - Calepinetum irregularis B. Foucault 1988

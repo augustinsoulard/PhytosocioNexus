@@ -28,3 +28,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium cinerascens subsp. arnicoides (Gren.) Rouy, 1905 (cd_nom 135538)
+- Hieracium murorum subsp. arnicoides (Gren.) Bonnier, 1924 (cd_nom 135955)
+- Hieracium praecox subsp. arnicoides (Gren.) Zahn, 1921 (cd_nom 136184)
+- Hieracium rotundum Dulac, 1867 (cd_nom 102475)

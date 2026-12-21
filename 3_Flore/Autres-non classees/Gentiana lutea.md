@@ -37,3 +37,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Asterias lutea (L.) Borkh., 1796 (cd_nom 84736)
+- Gentiana major Bubani, 1897 (cd_nom 99906)
+- Lexipyretum luteum (L.) Dulac, 1867 (cd_nom 105862)

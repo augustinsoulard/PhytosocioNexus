@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Avena barbata subsp. atherantha sensu Rocha Afonso, 1980 (cd_nom 131972)
+- Avena barbata subvar. lusitanica Tab.Morais, 1939 (cd_nom 154605)
+- Avena lusitanica (Tab.Morais) Baum, 1977 (cd_nom 85299)
+- Avena strigosa subsp. lusitanica (Tab.Morais) Jauzein, 1995 (cd_nom 154731)

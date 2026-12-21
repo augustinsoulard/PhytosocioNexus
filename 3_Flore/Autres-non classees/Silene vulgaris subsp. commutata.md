@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 3
+
+## Synonymes
+- Behenantha commutata (Guss.) Ikonn., 1975 (cd_nom 85696)
+- Oberna behen subsp. commutata (Guss.) Soják, 1986 (cd_nom 138114)
+- Oberna commutata (Guss.) Ikonn., 1976 (cd_nom 109778)
+- Silene commutata Guss., 1827 (cd_nom 123447)
+- Silene cucubalus subsp. commutata (Guss.) Rech.f., 1943 (cd_nom 141135)
+- Silene gobantesiana Gand. (cd_nom 123495)

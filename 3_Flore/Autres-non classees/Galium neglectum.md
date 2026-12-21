@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Galium mollugo subsp. neglectum (Le Gall ex Gren.) Nyman, 1879 (cd_nom 134894)

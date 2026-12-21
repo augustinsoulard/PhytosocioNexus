@@ -57,16 +57,16 @@ especes_indicatrices:
 **Phénologie** :
 - **Floraison** : J F M A ***M*** ***J*** ***J*** **A** **S** **O** ***N*** D
 
-**Impacts écologiques** : **Local : **En région PACA : depuis 2005, l'espèce a commencé à coloniser la région PACA, mais, comme ailleurs, elle reste cantonnée aux milieux anthropiques ou perturbés.
+**Impacts écologiques** : **Local:** En région PACA : depuis 2005, l'espèce a commencé à coloniser la région PACA, mais, comme ailleurs, elle reste cantonnée aux milieux anthropiques ou perturbés.
 
 En région Occitanie : le barbon à nœuds velus ne pénètre que très peu dans les milieux naturels non perturbés. L’espèce est à surveiller : elle pourrait encore être dans sa phase de latence.
 
-**D'après la bibliographie : **Le barbon à nœuds velus a une capacité de propagation extraordinaire, notamment le long des voies de communication (voies ferroviaires, routes, etc.). Cette espèce peut former des peuplements denses le long des accotements végétalisés de ces voies de communication (bermes, talus, etc.). Elle peut former des populations denses aussi dans les vignes au sol non travaillé, les friches et les pelouses plus ou moins rudéralisées. Son impact sur l'environnement, actuellement modéré, reste à surveiller : étant meilleure compétitrice que *Bothriochloa ischaemum*, elle pourrait exclure cette dernière de la partie de leur niche écologique qui se chevauche (Fried, 2017).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **Local : **En région Occitanie : le barbon à nœuds velus est une adventice importante dans les vignes du Languedoc.
+**D'après la bibliographie:** Le barbon à nœuds velus a une capacité de propagation extraordinaire, notamment le long des voies de communication (voies ferroviaires, routes, etc.). Cette espèce peut former des peuplements denses le long des accotements végétalisés de ces voies de communication (bermes, talus, etc.). Elle peut former des populations denses aussi dans les vignes au sol non travaillé, les friches et les pelouses plus ou moins rudéralisées. Son impact sur l'environnement, actuellement modéré, reste à surveiller : étant meilleure compétitrice que *Bothriochloa ischaemum*, elle pourrait exclure cette dernière de la partie de leur niche écologique qui se chevauche (Fried, 2017).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **Local:** En région Occitanie : le barbon à nœuds velus est une adventice importante dans les vignes du Languedoc.
 
-**D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement. L'espèce peut être consommée par les chevaux et les bovins (mais aussi par les moutons domestiques). Son appétence est plus élevé lorsque le feuillage est vert et jeune et diminue avec le séchage et l'âge.
-**Aspects positifs** : **D'après la bibliographie : **Dans son aire d'origine, l'espèce est utilisée comme fourrage et couvre-sol pour la re-végétalisation de terres défrichées. Elle est aussi utilisée comme plante ornementale (inflorescences voyantes).
+**D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement. L'espèce peut être consommée par les chevaux et les bovins (mais aussi par les moutons domestiques). Son appétence est plus élevé lorsque le feuillage est vert et jeune et diminue avec le séchage et l'âge.
+**Aspects positifs** : **D'après la bibliographie:** Dans son aire d'origine, l'espèce est utilisée comme fourrage et couvre-sol pour la re-végétalisation de terres défrichées. Elle est aussi utilisée comme plante ornementale (inflorescences voyantes).
 
 **Gestion** :
 - **Prévention** : L'espèce est encore trop peu connue pour faire ressortir des mesures de gestion adaptées. Il est essentiel de rester vigilant sur les stations émergentes et de faire remonter le plus rapidement possible les observations.
@@ -88,9 +88,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Gucker C. L., 2011.** *Bothriochloa barbinodis* [en ligne]. Fire Effects Information System (FEIS), U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station, Fire Sciences Laboratory (Producer). Disponible sur : https://www.fs.usda.gov/database/feis/plants/graminoid/botbar/all.html (page consultée le 04/03/2021).
 - **U.S. Department of Agriculture, 2015**. Conservation Release Brochure ‘Grant’ germplasm cane bluestem (*Bothriochloa barbinodis*) [en ligne]. USDA-Natural Resources Conservation Service, Los Lunas Plant Materials Center, Los Lunas, NM 87031. Disponible sur : https://www.nrcs.usda.gov/plantmaterials/nmpmcrb12604.pdf et https://plants.usda.gov/home/plantProfile?symbol=BOBA3 (page consultée le 04/03/2021).
 
-**Citation recommandée** : **CBNMed, 2021**. Bothriochloa barbinodis [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr* *Auteurs CBNMed : HP, PB, MH, CC, CS* *Révision : 2021*
-**Auteurs CBNMed** : HP, PB, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Bothriochloa barbinodis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : HP, PB, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=86167)
 
@@ -112,3 +112,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Andropogon barbinodis Lag., 1816 (cd_nom 82427)
+- Bothriochloa imperatoides auct. non (Hack.) Herter, 1940, sensu Auriault, 1975 (cd_nom 86168)
+- Dichanthium saccharoides auct. non (Sw.) Roberty, 1960, sensu Kerguélen (cd_nom 94912)
+- Dichanthium saccharoides subsp. longipaniculata (Gould) Kerguélen, 1994 (cd_nom 154989)

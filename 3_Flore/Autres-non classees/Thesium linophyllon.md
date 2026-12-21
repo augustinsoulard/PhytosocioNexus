@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Linosyris intermedia (Schrad.) Kuntze, 1891 (cd_nom 106268)
+- Linosyris linophyllon (L.) Kuntze, 1891 (cd_nom 106269)
+- Thesium adulterinum Friche-Joset & Montandon, 1856 (cd_nom 126286)
+- Thesium intermedium Schrad., 1794 (cd_nom 126301)
+- Thesium linifolium Schrank, 1786 (cd_nom 126304)
+- Thesium linophyllon subsp. intermedium (Schrad.) Čelak., 1871 (cd_nom 141647)
+- Thesium linophyllon subsp. linophyllon L., 1753 (cd_nom 718423)
+- Thesium linophyllum DC., 1805 (cd_nom 1077682)
+- Xerolophus trinervis Dulac, 1867 (cd_nom 130530)

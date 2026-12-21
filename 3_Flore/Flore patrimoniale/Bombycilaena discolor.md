@@ -21,3 +21,10 @@ auteurs:
 * **Liste rouge nationale** : NA
 * **Protection** : régionale
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Bombycilaena bombycina (Lag.) Soják, 1962 (cd_nom 86134)
+- Micropus bombicinus Lag., 1816 (cd_nom 108513)
+- Micropus bombycinus Lag., 1816 (cd_nom 614964)
+- Micropus discolor Pers., 1807 (cd_nom 108514)
+- Micropus erectus subsp. bombycinus (Lag.) Rouy, 1903 (cd_nom 137809)

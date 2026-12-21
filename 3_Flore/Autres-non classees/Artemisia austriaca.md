@@ -21,3 +21,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Absinthium trifidum Schrank, 1789 (cd_nom 79676)
+- Artemisia pseudopontica Schur, 1866 (cd_nom 84025)
+- Artemisia repens Pall. ex Willd., 1803 (cd_nom 84027)

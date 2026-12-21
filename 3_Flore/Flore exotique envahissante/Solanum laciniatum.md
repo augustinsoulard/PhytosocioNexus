@@ -49,3 +49,7 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Solanum aviculare auct. non G.Forst., 1786 (cd_nom 620744)
+- Solanum pinnatifolium Salisb., 1796 (cd_nom 124090)

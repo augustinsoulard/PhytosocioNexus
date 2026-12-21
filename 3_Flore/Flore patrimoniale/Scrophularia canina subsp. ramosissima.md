@@ -39,3 +39,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Scrophularia ramosissima Loisel., 1807 (cd_nom 122039)

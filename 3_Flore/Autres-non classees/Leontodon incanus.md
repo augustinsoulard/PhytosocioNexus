@@ -34,3 +34,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Apargia incana (L.) Scop., 1772 (cd_nom 83117)
+- Hieracium incanum L., 1753 (cd_nom 102064)
+- Leontodon incanus subsp. incanus (L.) Schrank, 1786 (cd_nom 137192)
+- Leontodon mollis Kit. ex Jáv. (cd_nom 105508)
+- Leontodon protheiformis subsp. incanus (L.) R.C.V.Douin, 1923 (cd_nom 137200)
+- Leontodon spatulifolius Schloss. & Vuk., 1857 (cd_nom 105522)
+- Virea incana (L.) Gray, 1821 (cd_nom 129879)

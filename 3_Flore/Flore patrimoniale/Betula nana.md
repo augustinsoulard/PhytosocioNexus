@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Alnus nana (L.) Clairv., 1811 (cd_nom 81575)
+- Betula alba subsp. nana (L.) Bonnier & Layens, 1894 (cd_nom 132125)
+- Betula tundrarum Perfil., 1963 (cd_nom 85907)
+- Chamaebetula nana (L.) Opiz, 1855 (cd_nom 90397)

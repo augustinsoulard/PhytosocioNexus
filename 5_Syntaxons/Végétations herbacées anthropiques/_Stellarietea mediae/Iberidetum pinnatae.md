@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Androsaco maximae - Iberidetum pinnatae Braun-Blanq. in Braun-Blanq. et al. 1936. 
 
 Physionomie : Végétation annuelle tardi-vernale se développant au sein des cultures de céréales marquée par la floraison blanche d’[[Iberis pinnata]] et les petites rosettes d’[[Androsace maxima]]. 
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Végétation principalement localisée entre Aix-en-Proven
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Iberidetum%20pinnatae.png)
+
+## Synonymes
+- Androsaco maximae - Iberidetum pinnatae Braun-Blanq. in Braun-Blanq. et al. 1936

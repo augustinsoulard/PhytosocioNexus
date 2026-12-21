@@ -22,8 +22,6 @@ Précision dynamique : Communauté azonale pionnière sans potentiel d'évolutio
 
 ## D'après Braun-Blanquet (1952)
 
-Syn. : Ass. à Phagnalon sordidum et Asplenium glandulosum Br.-Bl. 1931 em. 1951
-
 Espèces indicatrices : *[[Asplenium petrarchae]]] (IVᵉ/Vᵉ), *[[Phagnalon sordidum]] (Vᵉ/IVᵉ), *[[Parietaria lusitanica]] (I¹), [[Lavatera maritima]] (I¹), [[Melica minuta]] (I¹/V¹), [[Jasonia glutinosa]] (I¹).
 
 Écologie : fentes étroites des rochers calcaires compacts, surtout exposés au Sud, dans tout le midi de la France jusqu'à 400 m environ.
@@ -39,3 +37,6 @@ Sous-unités :
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Phagnalo%20sordidi-Asplenietum%20petrarchae.png)
+
+## Synonymes
+- Ass. à Phagnalon sordidum et Asplenium glandulosum Br.-Bl. 1931 em. 1951 (d'après Braun-Blanquet (1952))

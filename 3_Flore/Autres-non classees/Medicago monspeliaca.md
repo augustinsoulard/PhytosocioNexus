@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Buceras elliptica Moench, 1794 (cd_nom 86853)
+- Buceras monspeliaca (L.) All., 1785 (cd_nom 86855)
+- Falcatula monspeliaca (L.) Fourr., 1868 (cd_nom 97958)
+- Telis monspeliaca (L.) Kuntze, 1891 (cd_nom 125861)
+- Trigonella divaricata Clairv., 1811 (cd_nom 127557)
+- Trigonella monspeliaca L., 1753 (cd_nom 127568)

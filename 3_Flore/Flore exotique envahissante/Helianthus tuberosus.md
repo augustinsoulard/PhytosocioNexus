@@ -43,15 +43,15 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J A **S** **O** **N** D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le topinambour a une croissance rapide et produit des composés allélopathiques, lui permettant d'évincer les espèces indigènes. Il crée une concurrence au niveau de l'espace, de l'eau et des nutriments. Il forme donc des peuplements denses, voir monospécifiques, réduisant la richesse floristique. De plus, il favorise l'érosion des berges en hiver par sa décomposition rapide et précoce, laissant apparaître un sol nu.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Le topinambour engendre des gênes pour la circulation et l’accès des usagers aux rives des cours d’eau. De plus, il peut faire baisser les rendements de cultures de soja et de maïs.
-**Aspects positifs** : **D'après la bibliographie : **Diverses utilisations : le topinambour peut être utilisé pour l'alimentation (cultivé pour ses tubercules comestibles), pour l'agriculture (utilisé pour l'alimentation animale ; de plus, il produit des composés allélopathiques qui empêchent l'installation des adventices des cultures), dans le domaine de la médecine (comme plante médicinale), en tant qu'agrocarburant (pour produire de l'éthanol ou du bio-fioul) et pour l'agro-alimentaire (utilisé en industrie car il contient de l'inuline).
+**Impacts écologiques** : **D'après la bibliographie:** Le topinambour a une croissance rapide et produit des composés allélopathiques, lui permettant d'évincer les espèces indigènes. Il crée une concurrence au niveau de l'espace, de l'eau et des nutriments. Il forme donc des peuplements denses, voir monospécifiques, réduisant la richesse floristique. De plus, il favorise l'érosion des berges en hiver par sa décomposition rapide et précoce, laissant apparaître un sol nu.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Le topinambour engendre des gênes pour la circulation et l’accès des usagers aux rives des cours d’eau. De plus, il peut faire baisser les rendements de cultures de soja et de maïs.
+**Aspects positifs** : **D'après la bibliographie:** Diverses utilisations : le topinambour peut être utilisé pour l'alimentation (cultivé pour ses tubercules comestibles), pour l'agriculture (utilisé pour l'alimentation animale ; de plus, il produit des composés allélopathiques qui empêchent l'installation des adventices des cultures), dans le domaine de la médecine (comme plante médicinale), en tant qu'agrocarburant (pour produire de l'éthanol ou du bio-fioul) et pour l'agro-alimentaire (utilisé en industrie car il contient de l'inuline).
 
 **Gestion** :
 - **Prévention** : Ne pas planter au sein des espaces naturels. Proscrire les coupes forestières et préserver les ripisylves permet de maintenir une couverture végétale peu favorable au développement du topinambour. Cette espèce est en effet favorisée en pleine lumière.
 - **Méthodes de contrôle ou d’éradication manuelles** : L'**arrachage manuel** peut être pratiqué sur les zones de faibles populations, mais l'ensemble des rhizomes doit être soigneusement enlevé et détruit pour éviter toute repousse. Cette méthode, très fastidieuse, peut perturber l'habitat alluvial.
-- **Méthodes de contrôle ou d’éradication mécaniques** : Une** fauche bisannuelle** est préconisée (en juin et en août) afin d'épuiser les réserves de la plante. Les tontes répétées devraient affaiblir la plante jusqu'à la faire disparaître. 
+- **Méthodes de contrôle ou d’éradication mécaniques** : Une **fauche bisannuelle** est préconisée (en juin et en août) afin d'épuiser les réserves de la plante. Les tontes répétées devraient affaiblir la plante jusqu'à la faire disparaître. 
 
 Balogh (2006) suggère que le fauchage devrait être fait plusieurs fois par an, lorsque les plantes atteignent 50 cm de hauteur. En effet, celles-ci utilisent les réserves des tubercules principalement pour le développement de nouvelles pousses. En coupant les  nouvelles pousses régulièrement, les chances qu'elles développent de nouvelles propagules diminuent considérablement (Gobierno de España, 2020).
 - **Méthodes de contrôle ou d’éradication chimiques** : En Australie, la lutte chimique est employée par pulvérisation de **glyphosate** au stade de pré-floraison. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
@@ -73,9 +73,9 @@ Les engins et outils doivent faire l'objet d'un nettoyage, avant de traiter la z
 - **Wittenberg R. (ed.), 2005.** An inventory of alien species and their threat to biodiversity and economy in Switzerland. CABI Bioscience Switzer land Centre report to the Swiss Agency for Environment, Forests and Landscape. The environment in practice no. 0629. Federal Office for the Environment, Bern. 155 p.
 - **Zgancikova I., Veres T. & Curna V., 2012.** Monitoring of the *Helianthus tuberosus* (L.) - as an invasive weed of natural ecosystems. *Research Journal of Agricultural Science*, 44: 127-130.
 
-**Citation recommandée** : **CBNMed, 2021.** Helianthus tuberosus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021.** *Helianthus tuberosus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, MLB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=101055)
 
@@ -97,3 +97,9 @@ Les engins et outils doivent faire l'objet d'un nettoyage, avant de traiter la z
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Helianthus esculentus Warsz., 1852 (cd_nom 101035)
+- Helianthus serotinus Tausch, 1828 (cd_nom 101052)
+- Helianthus subcanescens (A.Gray) E.Watson, 1929 (cd_nom 101054)
+- Helianthus tuberosus var. subcanescens A.Gray, 1884 (cd_nom 619582)

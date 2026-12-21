@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Chromatolepis lanata (L.) Dulac, 1867 (cd_nom 91005)
+- Mitina lanata (L.) Cass., 1827 (cd_nom 108651)

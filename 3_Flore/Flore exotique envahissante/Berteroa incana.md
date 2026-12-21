@@ -52,3 +52,16 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alyssum incanum L., 1753 (cd_nom 81908)
+- Alyssum incanum var. viride (Tausch) Rouy & Foucaud, 1895 (cd_nom 143421)
+- Alyssum viride Rchb. (cd_nom 81950)
+- Berteroa incana subsp. incana (L.) DC., 1821 (cd_nom 132113)
+- Berteroa incana var. prolifera DC., 1821 (cd_nom 144271)
+- Berteroa viridis Tausch, 1828 (cd_nom 85796)
+- Crucifera berteroa E.H.L.Krause, 1902 (cd_nom 93331)
+- Draba cheiranthifolia Lam., 1786 (cd_nom 95305)
+- Draba cheirifolia Bergeret, 1786 (cd_nom 95306)
+- Farsetia incana (L.) W.T.Aiton, 1812 (cd_nom 97972)
+- Moenchia incana (L.) Roth, 1788 (cd_nom 108705)

@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Acetosa thyrsiflora (Fingerh.) Á.Löve & D.Löve, 1948 (cd_nom 79845)
+- Rumex acetosa subsp. thyrsiflorus (Fingerh.) Hayek, 1908 (cd_nom 140335)
+- Rumex thyrsiflorus subsp. thyrsiflorus Fingerh., 1829 (cd_nom 140394)

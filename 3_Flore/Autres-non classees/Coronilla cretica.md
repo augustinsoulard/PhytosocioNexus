@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Ornithopus creticus (L.) Hornem., 1815 (cd_nom 160978)
+- Securigera cretica (L.) Lassen, 1989 (cd_nom 160431)

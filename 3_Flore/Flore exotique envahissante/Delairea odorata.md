@@ -42,9 +42,9 @@ sources:
 **Phénologie** :
 - **Floraison** : **J** **F** **M** A M J J A S O **N** **D**
 
-**Impacts écologiques** : **D'après la bibliographie : **Cette plante peut former d'importantes "draperies" de plusieurs mètres de haut capables de recouvrir des espèces indigènes d'arbustes et de végétation basse, empêchant leur bon développement et leurs semis de s'établir (GT IBMA, 2016). Souvent, *Delairea odorata* est une liane exotique pionnière, première à apparaître sur le bord de buissons et soutient ensuite le développement des espèces lianescentes exotiques plus agressives ou plus hautes (par exemple *Lonicera japonica*, *Ipomoea* spp.) lorsqu'elles s'implantent dans le milieu colonisé (de préférence les habitats forestiers de basse altitude et les bords de cours d'eau (des zones côtières).
-**Impacts sanitaires** : **D'après la bibliographie : ***Delairea odorata* contient des substances toxiques pour les humains (si ingestion, les alcaloïdes contenus dans cette plante sont toxiques pour le foie), les mammifères, et en particulier pour les organismes aquatiques, diminuant la survie des poissons et des insectes aquatiques.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Lorsque la plante est présente dans les pâturages, elle réduit la qualité du fourrage.
+**Impacts écologiques** : **D'après la bibliographie:** Cette plante peut former d'importantes "draperies" de plusieurs mètres de haut capables de recouvrir des espèces indigènes d'arbustes et de végétation basse, empêchant leur bon développement et leurs semis de s'établir (GT IBMA, 2016). Souvent, *Delairea odorata* est une liane exotique pionnière, première à apparaître sur le bord de buissons et soutient ensuite le développement des espèces lianescentes exotiques plus agressives ou plus hautes (par exemple *Lonicera japonica*, *Ipomoea* spp.) lorsqu'elles s'implantent dans le milieu colonisé (de préférence les habitats forestiers de basse altitude et les bords de cours d'eau (des zones côtières).
+**Impacts sanitaires** : **D'après la bibliographie:** *Delairea odorata* contient des substances toxiques pour les humains (si ingestion, les alcaloïdes contenus dans cette plante sont toxiques pour le foie), les mammifères, et en particulier pour les organismes aquatiques, diminuant la survie des poissons et des insectes aquatiques.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Lorsque la plante est présente dans les pâturages, elle réduit la qualité du fourrage.
 
 **Gestion** :
 - **Prévention** : Ne pas laisser le sol à nu à proximité des zones envahies et planter des espèces indigènes dans les zones perturbées. Ne pas utiliser cette plante pour l'ornement.
@@ -87,9 +87,9 @@ Pour les cas où l'espèce s'étale au sol en mattes denses, il est aussi possib
 - **Stern J., 2011.** An Assessment of Control Methods for Cape ivy in Coastal Riparian Ecosystems. Doctoral dissertation, California State University Monterey Bay. 81 p.
 - **Tison J., Jauzein P. & Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen. Naturalia publications (ed.). 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Delairea odorata [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : LF, PS, KD, MH, CC, CS* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Delairea odorata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : LF, PS, KD, MH, CC, CS
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=94560)
 
@@ -111,3 +111,7 @@ Pour les cas où l'espèce s'étale au sol en mattes denses, il est aussi possib
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Senecio mikanioides Otto ex Walp., 1845 (cd_nom 122663)
+- Senecio scandens DC., 1838 (cd_nom 122715)

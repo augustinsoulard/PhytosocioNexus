@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Asteriscus citriodorus Heldr. & Halácsy, 1895 (cd_nom 84740)
+- Asteriscus morisonii Bubani, 1899 (cd_nom 84744)
+- Bubonium aquaticum (L.) Hill, 1761 (cd_nom 86837)
+- Buphthalmum aquaticum L., 1753 (cd_nom 87003)
+- Inula aquatica (L.) E.H.L.Krause, 1904 (cd_nom 103592)
+- Nauplius aquaticus (L.) Cass., 1825 (cd_nom 109459)
+- Odontospermum aquaticum (L.) Sch.Bip., 1844 (cd_nom 109850)

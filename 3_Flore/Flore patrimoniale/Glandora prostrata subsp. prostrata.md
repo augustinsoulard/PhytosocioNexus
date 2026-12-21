@@ -32,3 +32,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Lithodora prostrata subsp. prostrata (Loisel.) Griseb., 1844 (cd_nom 137390)

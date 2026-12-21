@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium adenophorum Scheele, 1863 (cd_nom 101593)
+- Hieracium cordatum subsp. cordatum Scheele ex Costa, 1864 (cd_nom 162526)
+- Hieracium cuspidatum Scheele ex Costa, 1864 (cd_nom 101881)
+- Hieracium nitidum Scheele, 1863 (cd_nom 102269)

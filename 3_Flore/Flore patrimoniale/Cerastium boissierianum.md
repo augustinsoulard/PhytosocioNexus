@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Cerastium boissieri auct. non Gren., 1841 (cd_nom 89976)
+- Cerastium boissieri var. lanuginosum Gren., 1841 (cd_nom 1000092)
+- Cerastium boissieri var. vulgare Willk., 1878 (cd_nom 154317)
+- Cerastium gibraltaricum var. lanuginosum (Gren.) F.N.Williams, 1921 (cd_nom 811088)

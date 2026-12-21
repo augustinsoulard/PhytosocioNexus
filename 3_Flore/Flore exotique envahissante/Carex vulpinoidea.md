@@ -49,3 +49,19 @@ sources:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carex microsperma Wahlenb., 1803 (cd_nom 88678)
+- Carex multiflora Muhl. ex Willd., 1805 (cd_nom 88698)
+- Carex multiflora var. microsperma (Wahlenb.) Dewey, 1826 (cd_nom 772630)
+- Carex scabrior Dewey (cd_nom 771641)
+- Carex setacea Dewey, 1825 (cd_nom 771640)
+- Carex vaginiformis Tuck., 1843 (cd_nom 88933)
+- Carex vulpiniformis Tuck., 1843 (cd_nom 88955)
+- Carex vulpinoidea var. microsperma (Wahlenb.) Dewey, 1847 (cd_nom 772626)
+- Carex vulpinoidea var. pycnocephala F.J.Herm., 1936 (cd_nom 772625)
+- Carex vulpinoidea var. scabrior (Dewey) Alph.Wood (cd_nom 772627)
+- Carex vulpinoidea var. segregata Farw., 1921 (cd_nom 772628)
+- Carex vulpinoidea var. setacea (Dewey) Kük. (cd_nom 772629)
+- Carex vulpinoidea var. vulpinoidea Michx. (cd_nom 772624)
+- Vignea vulpinoidea (Michx.) Soják, 1980 (cd_nom 129410)

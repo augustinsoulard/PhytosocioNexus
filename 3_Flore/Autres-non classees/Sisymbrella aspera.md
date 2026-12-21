@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Cardamine aspera (L.) Bubani, 1901 (cd_nom 87898)
+- Nasturtium asperum (L.) Boiss., 1839 (cd_nom 109396)
+- Nasturtium asperum Coss., 1849 (cd_nom 161154)
+- Rorippa aspera (L.) Maire, 1927 (cd_nom 117935)
+- Rorippa aspera P.Fourn., 1936 (cd_nom 117936)
+- Sisymbrium asperum L., 1753 (cd_nom 123803)

@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Androsaemum calycinum (L.) T.Lestib., 1827 (cd_nom 82551)
+- Ascyrum calycinum (L.) Poir., 1813 (cd_nom 84254)
+- Ascyrum coriaceum Moench, 1794 (cd_nom 84255)
+- Eremanthe calycina (L.) Spach, 1836 (cd_nom 96649)
+- Eremanthe venosa (Lam.) K.Koch, 1853 (cd_nom 1014104)
+- Hypericum grandiflorum Salisb., 1796 (cd_nom 103284)
+- Hypericum venosum Lam., 1797 (cd_nom 1014099)
+- Norysca calycina (L.) Blume, 1856 (cd_nom 109701)
+- Norysca venosa (Lam.) Blume, 1856 (cd_nom 109702)

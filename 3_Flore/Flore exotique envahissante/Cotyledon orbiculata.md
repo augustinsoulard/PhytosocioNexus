@@ -29,7 +29,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Alerte ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : arbrisseau ramifié, formant un buisson peu fourni.
+- **Port** : arbrisseau ramifié, formant un buisson peu fourni.
 - **Feuilles **: succulentes longues de 3 à 12 cm, groupées en fausses rosettes, vert franc fortement pruineuses, parfois teintées de pourpre sur les marges, disposées à l'extrémité des rameaux.
 - **Tige** : rameaux ligneux épais.
 - **Fleurs** : rouge-orangée, pendantes, de 15 à 25 mm, regroupées en inflorescence terminale en corymbes pauciflores lâches. Floraison printannière (mars à juillet).
@@ -44,12 +44,12 @@ sources:
 **Phénologie** :
 - **Floraison** : J F **M** **A** **M** **J** **J** A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : Dans les Alpes-Maritimes, son comportement laisse penser qu'elle a un potentiel envahissant important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
+**Impacts écologiques** : **Local:** En région PACA : Dans les Alpes-Maritimes, son comportement laisse penser qu'elle a un potentiel envahissant important. Les rares stations où elle est présente sur les rochers et falaises littorales montrent une dynamique forte et des recouvrements supérieurs à 25%.
 
-**D'après la bibliographie : **Elle présente localement de forts recouvrements dans le sud de l'Australie.
-**Impacts sanitaires** : **D'après la bibliographie : **Les feuilles contiennent un bufanolide appelé cotyledontoxine, qui est toxique pour les moutons, les chèvres, les chevaux, les bovins, les volailles et les chiens, causant une affection connue sous le nom de cotylédonose.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique connu actuellement.
-**Aspects positifs** : **D'après la bibliographie : **Plante ornementale, dont plusieurs variétés sont aujourd'hui commercialisées chez les pépiniéristes et les jardineries.
+**D'après la bibliographie:** Elle présente localement de forts recouvrements dans le sud de l'Australie.
+**Impacts sanitaires** : **D'après la bibliographie:** Les feuilles contiennent un bufanolide appelé cotyledontoxine, qui est toxique pour les moutons, les chèvres, les chevaux, les bovins, les volailles et les chiens, causant une affection connue sous le nom de cotylédonose.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique connu actuellement.
+**Aspects positifs** : **D'après la bibliographie:** Plante ornementale, dont plusieurs variétés sont aujourd'hui commercialisées chez les pépiniéristes et les jardineries.
 
 **Gestion** :
 - **Prévention** : Éviter de le planter.
@@ -68,9 +68,9 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 - **Tison J., Jauzein P. & Michaud H., 2014**. Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. Naturalia publications (ed.), 2078 p.
 - **Wickens G. E., 1998.** Ecophysiology of economic plants in arid and semi-arid lands. *Springer*, 204 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Cotyledon orbiculata [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
-**Auteurs CBNMed** : KD, MH, CC* *Révision : 2021*
-**Révision** : 2021*
+**Citation recommandée** : **CBNMed, 2021**. *Cotyledon orbiculata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Auteurs CBNMed** : KD, MH, CC
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=92734)
 
@@ -92,3 +92,12 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 * **Salinité** : 1
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Cotyledon ausana Dinter, 1928 (cd_nom 92727)
+- Cotyledon coruscans Haw., 1819 (cd_nom 92728)
+- Cotyledon decussata Sims, 1824 (cd_nom 92729)
+- Cotyledon oblonga Haw., 1812 (cd_nom 92733)
+- Cotyledon ovata Haw., 1812 (cd_nom 92735)
+- Cotyledon paniculata L.f., 1782 (cd_nom 92736)
+- Cotyledon undulata Haw., 1819 (cd_nom 92745)

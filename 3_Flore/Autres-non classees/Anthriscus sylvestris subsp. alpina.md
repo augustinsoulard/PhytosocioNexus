@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Anthriscus alpina (Vill.) Jord., 1849 (cd_nom 82930)
+- Anthriscus dupontii Sennen, 1928 (cd_nom 82936)
+- Anthriscus sylvestris proles alpina (Vill.) Rouy & E.G.Camus, 1901 (cd_nom 152736)
+- Anthriscus sylvestris subsp. alpina (Vill.) Nyman (cd_nom 616764)
+- Anthriscus sylvestris var. alpina (Vill.) Mert. & W.D.J.Koch, 1826 (cd_nom 143629)
+- Anthriscus sylvestris var. gracilis Burnat, 1906 (cd_nom 143630)
+- Anthriscus torquata DC., 1828 (cd_nom 82953)
+- Chaerophyllum alpinum Vill., 1779 (cd_nom 90326)

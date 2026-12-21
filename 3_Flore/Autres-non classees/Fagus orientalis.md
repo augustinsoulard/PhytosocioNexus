@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : I
+
+## Synonymes
+- Fagus sylvatica subsp. orientalis (Lipsky) Greuter & Burdet, 1981 (cd_nom 612592)

@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Pulmonaria collina W.Sauer, 1974 (cd_nom 718006)
+- Pulmonaria mollis subsp. alpigena W.Sauer, 1974 (cd_nom 139496)
+- Pulmonaria mollis subsp. mollis J.P.Wolff ex Hornem., 1813 (cd_nom 139497)
+- Pulmonaria montana auct. non Lej., 1811 (cd_nom 620366)
+- Pulmonaria montana subsp. mollis (J.P.Wolff ex Hornem.) Gams, 1927 (cd_nom 139499)
+- Pulmonaria tuberosa Schrank, 1818 (cd_nom 116429)
+- Pulmonaria tuberosa Schmidt ex Mart., 1817 (cd_nom 1026271)
+- Pulmonaria tuberosa subsp. tuberosa Schrank, 1818 (cd_nom 161305)

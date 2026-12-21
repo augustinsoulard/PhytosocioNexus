@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 3
+
+## Synonymes
+- Erodium cicutifolium Salisb., 1796 (cd_nom 96896)
+- Erodium hirsutum Jord. ex Boreau, 1857 (cd_nom 1030981)
+- Erodium pentalobum Dulac, 1867 (cd_nom 96931)
+- Geranium cicutarium L., 1753 (cd_nom 100040)
+- Geranium pimpinellifolium Moench, 1794 (cd_nom 100122)

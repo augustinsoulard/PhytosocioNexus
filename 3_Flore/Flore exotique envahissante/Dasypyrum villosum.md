@@ -52,3 +52,19 @@ sources:
 * **Salinité** : 2
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Agropyron caudatum (Pers.) P.Beauv., 1812 (cd_nom 80441)
+- Agropyron villosum (L.) Link, 1827 (cd_nom 80513)
+- Dasypyrum villosum var. glabratum Borbás, 1900 (cd_nom 619241)
+- Haynaldia villosa (L.) Schur, 1866 (cd_nom 100755)
+- Haynaldia villosa var. glabrata (Borbás) Anghel, 1972 (cd_nom 147535)
+- Hordeum ciliatum Lam., 1792 (cd_nom 102944)
+- Pseudosecale villosum (L.) Borbás ex Degen, 1936 (cd_nom 116212)
+- Pseudosecale villosum var. glabratum Borbás, 1897 (cd_nom 150317)
+- Pseudosecale villosum var. glabratum Borbás, 1903 (cd_nom 150318)
+- Secale villosum L., 1753 (cd_nom 122090)
+- Triticum caudatum Pers., 1805 (cd_nom 127713)
+- Triticum villosum (L.) M.Bieb., 1808 (cd_nom 127833)
+- Triticum villosum (L.) P.Beauv., 1812 (cd_nom 619242)
+- Triticum villosum var. glabratum (Borbás) Asch. & Graebn., 1901 (cd_nom 619240)

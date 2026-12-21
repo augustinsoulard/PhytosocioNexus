@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Anthelis laevipes (L.) Raf., 1815 (cd_nom 82809)
+- Cistus glaucophyllus Lam., 1779 (cd_nom 91662)
+- Cistus glaucus Salisb., 1796 (cd_nom 91663)
+- Cistus laevipes L., 1755 (cd_nom 91682)
+- Fumana laevipes var. puberula Rouy & Foucaud, 1895 (cd_nom 147183)
+- Fumanopsis laevipes (L.) Pomel, 1860 (cd_nom 99038)
+- Helianthemum laevipes (L.) Moench, 1794 (cd_nom 100939)

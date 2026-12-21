@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Dactylorhiza elata subsp. brennensis E.Nelson, 1976 (cd_nom 133665)
+- Dactylorhiza elata var. brennensis (E.Nelson) P.Delforge, 2000 (cd_nom 719325)

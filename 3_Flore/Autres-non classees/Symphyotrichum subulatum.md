@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : A
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Aster subulatus Michx., 1803 (cd_nom 84717)

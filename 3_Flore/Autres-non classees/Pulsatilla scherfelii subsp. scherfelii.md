@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Anemone scherfelii subsp. scherfelii Ullep., 1887 (cd_nom 718306)
+- Pulsatilla alpina subsp. alba Zämelis & Paegle, 1926 (cd_nom 139510)
+- Pulsatilla alpina subsp. austriaca Aichele & Schwegler, 1957 (cd_nom 139514)

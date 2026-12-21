@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alyssoides macrocarpa (DC.) Cullen & T.R.Dudley, 1965 (cd_nom 81874)
+- Alyssum macrocarpum DC., 1821 (cd_nom 81916)
+- Alyssum macrocarpum var. candolleanum (Jord. & Fourr.) Rouy & Foucaud, 1895 (cd_nom 143422)
+- Alyssum macrocarpum var. saxigenum (Jord. & Fourr.) Rouy & Foucaud, 1895 (cd_nom 143423)
+- Anodontea macrocarpa (DC.) Sweet, 1827 (cd_nom 82780)
+- Hormathophylla macrocarpa (DC.) P. Küpfer, 1974 (cd_nom 103007)
+- Koniga macrocarpa (DC.) Nyman, 1855 (cd_nom 104695)
+- Ptilotrichum candolleanum Jord. & Fourr., 1868 (cd_nom 116325)
+- Ptilotrichum macrocarpum (DC.) Boiss., 1839 (cd_nom 116328)
+- Ptilotrichum saxigenum Jord. & Fourr., 1868 (cd_nom 116331)

@@ -37,3 +37,17 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Sonchoseris arvensis (L.) Fourr., 1869 (cd_nom 124223)
+- Sonchus aquaticus Boreau (cd_nom 1010057)
+- Sonchus arvensis var. glaber Cariot & St.-Lag., 1889 (cd_nom 151928)
+- Sonchus decorus Castagne, 1845 (cd_nom 124240)
+- Sonchus glaber Schult., 1809 (cd_nom 124245)
+- Sonchus humilis Orlova, 1964 (cd_nom 124249)
+- Sonchus intermedius Bruckn. ex W.D.J.Koch, 1837 (cd_nom 1042100)
+- Sonchus nitidus Vill., 1779 (cd_nom 124259)
+- Sonchus repens Bubani, 1899 (cd_nom 124270)
+- Sonchus shzucinianus Herder, 1870 (cd_nom 124273)
+- Sonchus vulgaris subsp. arvensis (L.) Rouy, 1905 (cd_nom 141312)
+- Sonchus vulgaris var. decorus (Castagne) Rouy, 1905 (cd_nom 151934)

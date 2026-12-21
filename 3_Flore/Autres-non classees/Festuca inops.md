@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Festuca annularis Gand., 1891 (cd_nom 98063)
+- Festuca aspratilis Gand., 1891 (cd_nom 98083)
+- Festuca duriuscula subsp. gracilior (Hack.) K.Richt., 1890 (cd_nom 134508)
+- Festuca duriuscula var. gracilior (Hack.) Rouy, 1913 (cd_nom 146712)
+- Festuca gracilior (Hack.) Markgr.-Dann., 1978 (cd_nom 98263)
+- Festuca occitanica subsp. martinii Kerguélen, 1983 (cd_nom 134563)
+- Festuca ovina subvar. gracilior Hack., 1882 (cd_nom 153187)
+- Festuca ovina var. gracilior (Hack.) Hegi, 1908 (cd_nom 146882)
+- Festuca telonensis Gand., 1891 (cd_nom 98570)
+- Festuca xerotes Gand., 1891 (cd_nom 98632)

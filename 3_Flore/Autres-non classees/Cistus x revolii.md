@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Cistanthemum revolii (H.J.Coste & Soulié) P.Fourn., 1936 (cd_nom 130207)
+- x Halimiocistus revolii (H.J.Coste & Soulié) Dans., 1939 (cd_nom 161874)

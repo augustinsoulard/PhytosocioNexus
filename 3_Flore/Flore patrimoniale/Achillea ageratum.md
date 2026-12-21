@@ -38,3 +38,8 @@ tags:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Achillea viscosa Lam., 1779 (cd_nom 79942)
+- Conforata ageratum (L.) Fourr., 1869 (cd_nom 92231)
+- Santolina ageratum (L.) Baill., 1882 (cd_nom 120783)

@@ -51,3 +51,14 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Anthelis albidus (L.) Raf., 1815 (cd_nom 82807)
+- Cistus bernardi Sennen, 1931 (cd_nom 91638)
+- Cistus chevalieri Sennen, 1931 (cd_nom 91641)
+- Cistus eulaliae Sennen, 1931 (cd_nom 91655)
+- Cistus fremiotii Sennen, 1931 (cd_nom 91658)
+- Cistus lloverae Sennen, 1931 (cd_nom 91688)
+- Cistus pascalis Sennen, 1931 (cd_nom 91700)
+- Cistus tomentosus Lam., 1779 (cd_nom 91724)
+- Cistus x albidoides H.Lév., 1915 (cd_nom 91739)

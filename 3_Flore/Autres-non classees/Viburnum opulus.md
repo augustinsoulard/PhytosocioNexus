@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Opulus glandulosa Moench, 1794 (cd_nom 110743)
+- Opulus lobatofolia Gilib., 1792 (cd_nom 110744)
+- Opulus palustris Gray, 1821 (cd_nom 110746)
+- Opulus rosea Schur, 1866 (cd_nom 110747)
+- Opulus vulgaris Borkh., 1797 (cd_nom 110748)
+- Viburnum glandulosum Salisb., 1796 (cd_nom 129081)
+- Viburnum lobatum Lam., 1779 (cd_nom 129085)
+- Viburnum opulus 'Roseum' (cd_nom 154190)
+- Viburnum opulus var. roseum L., 1753 (cd_nom 1006973)
+- Viburnum opulus var. roseum Roem. & Schult., 1820 (cd_nom 1006991)
+- Viburnum opulus var. sterile DC., 1830 (cd_nom 152425)

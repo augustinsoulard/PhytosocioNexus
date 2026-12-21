@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Atractylis humilis subsp. humilis L., 1753 (cd_nom 162259)
+- Cirsellium humile (L.) Gaertn., 1791 (cd_nom 91271)
+- Crocodilina humilis (L.) Bubani, 1899 (cd_nom 93196)

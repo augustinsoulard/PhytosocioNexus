@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Abbotia pumila Raf., 1836 (cd_nom 79318)
+- Juncago chabraei sensu Bubani, 1902 (cd_nom 104079)
+- Triglochin bulbosa sensu Guin. & R.Vilm., 1978 (cd_nom 127538)
+- Triglochin bulbosa subsp. barrelieri (Loisel.) Rouy, 1912 (cd_nom 141931)

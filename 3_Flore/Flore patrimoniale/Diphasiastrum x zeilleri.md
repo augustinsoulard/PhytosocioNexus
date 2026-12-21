@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 6
+
+## Synonymes
+- Diphasiastrum complanatum subsp. zeilleri (Rouy) Kukkonen, 1986 (cd_nom 133903)
+- Diphasium x zeilleri (Rouy) Damboldt, 1963 (cd_nom 95069)
+- Lycopodium complanatum proles zeilleri Rouy, 1913 (cd_nom 153461)
+- Lycopodium x zeilleri (Rouy) Greuter & Burdet, 1980 (cd_nom 107026)

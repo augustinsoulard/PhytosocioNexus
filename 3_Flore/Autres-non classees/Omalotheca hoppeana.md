@@ -23,3 +23,7 @@ auteurs:
 * **Liste rouge nationale** : LC
 * **Enjeu RESEDA Flore 2021 (CBN)** : MOY
 * **Intérêt patrimonial PACA** : FAIBLE
+
+## Synonymes
+- Gnaphalium hoppeanum W.D.J.Koch, 1846 (cd_nom 100470)
+- Gnaphalium supinum subsp. hoppeanum (W.D.J.Koch) Neuman, 1901 (cd_nom 135122)

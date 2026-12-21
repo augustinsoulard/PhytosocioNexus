@@ -49,3 +49,13 @@ sources:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Cerastium album C.Presl, 1826 (cd_nom 89959)
+- Cerastium columnae Ten., 1815 (cd_nom 89991)
+- Cerastium elatum Ten., 1830 (cd_nom 90001)
+- Cerastium longifolium Ten., 1815 (cd_nom 90049)
+- Cerastium repens L., 1753 (cd_nom 90082)
+- Cerastium tomentosum subsp. columnae (Ten.) Arcang., 1882 (cd_nom 133152)
+- Cerastium tomentosum subsp. longifolium Arcang., 1882 (cd_nom 133153)
+- Myosotis lanata Moench, 1802 (cd_nom 109037)

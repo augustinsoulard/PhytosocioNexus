@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Onobrychis argentea subsp. argentea Boiss., 1840 (cd_nom 612606)
+- Onobrychis argentea subsp. hispanica (Širj.) P.W.Ball, 1968 (cd_nom 154899)
+- Onobrychis conferta subsp. argentea (Boiss.) Guitt. & Kerguélen, 1991 (cd_nom 621324)
+- Onobrychis conferta subsp. hispanica (Širj.) Guitt. & Kerguélen, 1991 (cd_nom 138168)
+- Onobrychis hispanica Širj., 1925 (cd_nom 110122)

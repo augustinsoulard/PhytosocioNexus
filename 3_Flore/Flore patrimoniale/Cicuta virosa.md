@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Cicuta angustifolia Kit., 1814 (cd_nom 91187)
+- Cicuta nipponica Franch. & Sav., 1879 (cd_nom 91193)
+- Cicuta orientalis Degen ex Just, 1904 (cd_nom 91196)
+- Cicuta orientalis Degen, 1896 (cd_nom 160106)
+- Cicuta tenuifolia Schrank, 1818 (cd_nom 91198)
+- Cicutaria aquatica Lam., 1779 (cd_nom 91201)
+- Cicutaria virosa (L.) Delarbre, 1800 (cd_nom 91205)
+- Coriandrum cicuta Roth, 1788 (cd_nom 92457)

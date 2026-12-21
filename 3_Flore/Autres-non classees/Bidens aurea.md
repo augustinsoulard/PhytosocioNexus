@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens arguta Kunth, 1820 (cd_nom 85938)
+- Bidens ferulifolia (Jacq.) DC., 1836 (cd_nom 929482)
+- Bidens heterophylla Ortega, 1798 (cd_nom 85960)
+- Bidens luxurians Willd., 1809 (cd_nom 85968)
+- Coreopsis arguta Pursh, 1814 (cd_nom 92438)
+- Coreopsis aurea Aiton, 1789 (cd_nom 92440)
+- Coreopsis ferulifolia Jacq., 1798 (cd_nom 929483)
+- Diodonta aurea (Aiton) Nutt., 1841 (cd_nom 95028)
+- Diodonta leptophylla Nutt., 1841 (cd_nom 95029)
+- Diodonta mitis Nutt., 1841 (cd_nom 95030)

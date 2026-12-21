@@ -57,3 +57,11 @@ especes_indicatrices:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Barkhausia balbisiana DC., 1838 (cd_nom 85565)
+- Barkhausia bursifolia (L.) Spreng., 1826 (cd_nom 85567)
+- Barkhausia erucifolia Gren. & Godr., 1850 (cd_nom 161622)
+- Crepis balbisiana F.W.Schultz, 1840 (cd_nom 93008)
+- Crepis erucifolia Gren., 1850 (cd_nom 93039)
+- Hieracioides bursifolium (L.) Kuntze, 1891 (cd_nom 101554)

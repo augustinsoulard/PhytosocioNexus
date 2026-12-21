@@ -40,3 +40,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Herorchis collina (Banks & Sol.) D.Tyteca & E.Klein, 2008 (cd_nom 718989)
+- Orchis chlorotica Woronow, 1909 (cd_nom 110821)
+- Orchis collina Banks & Sol., 1794 (cd_nom 110824)
+- Orchis fedtschenkoi Czerniak., 1922 (cd_nom 110853)
+- Orchis leucoglossa O.Schwarz, 1934 (cd_nom 110900)
+- Orchis saccata Ten., 1811 (cd_nom 110978)
+- Vermeulenia collina (Banks & Sol. ex Russell) P.Delforge, 2009 (cd_nom 789056)
+- Vermeulenia saccata (Ten.) Á.Löve & D.Löve, 1972 (cd_nom 128780)

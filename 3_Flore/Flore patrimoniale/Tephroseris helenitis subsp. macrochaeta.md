@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Cineraria longifolia var. macrochaeta Willk., 1865 (cd_nom 145534)
+- Senecio brachychaetus auct. non DC., 1838 (cd_nom 938012)
+- Senecio brachychaetus var. macrochaetus (Willk.) Rouy, 1903 (cd_nom 938391)
+- Senecio helenitis subsp. macrochaetus (Willk.) Brunerye, 1969 (cd_nom 140956)
+- Senecio macrochaetus Willk. (cd_nom 159468)

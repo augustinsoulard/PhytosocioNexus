@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Polygala nicaeensis subsp. mediterranea Chodat, 1889 (cd_nom 719287)
+- Polygala nicaeensis var. pubescens (Rohde ex Loisel.) Burnat, 1892 (cd_nom 149897)
+- Polygala rosea Desf. (cd_nom 620294)
+- Polygala rosea sensu Gren. & Godr., 1848 (cd_nom 620295)
+- Polygala vulgaris subsp. nicaeensis (Risso ex W.D.J.Koch) Rouy & Foucaud, 1896 (cd_nom 139068)
+- Polygala vulgaris var. pubescens Rohde ex Loisel., 1809 (cd_nom 149906)

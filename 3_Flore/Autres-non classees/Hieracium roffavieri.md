@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Hieracium boreale var. roffavieri Jord. ex Sudre, 1902 (cd_nom 619697)
+- Hieracium roffavieri Jord. ex Sudre, 1902 (cd_nom 1018551)

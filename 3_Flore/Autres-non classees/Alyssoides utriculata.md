@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Alyssum utriculatum L., 1767 (cd_nom 81948)
+- Cistocarpium utriculatum (L.) Spach, 1838 (cd_nom 91623)
+- Crucifera utriculata (L.) E.H.L.Krause, 1902 (cd_nom 93433)
+- Myagrum utriculatum (L.) J.P.Bergeret, 1786 (cd_nom 108956)
+- Vesicaria utriculata (L.) DC., 1805 (cd_nom 129068)

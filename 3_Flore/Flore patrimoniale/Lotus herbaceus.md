@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dorycnium diffusum Janka, 1863 (cd_nom 95263)
+- Dorycnium herbaceum Vill., 1779 (cd_nom 95268)
+- Dorycnium herbaceum subsp. herbaceum Vill., 1779 (cd_nom 133924)
+- Dorycnium herbaceum subsp. intermedium (Ledeb.) P.Fourn., 1936 (cd_nom 133925)
+- Dorycnium herbaceum subsp. sabaudum (Rchb.) Nyman, 1878 (cd_nom 133926)
+- Dorycnium intermedium Ledeb., 1820 (cd_nom 95275)
+- Dorycnium pentaphyllum subsp. herbaceum (Vill.) Bonnier & Layens, 1894 (cd_nom 133928)
+- Dorycnium plantagineum Czetz (cd_nom 95280)
+- Dorycnium sabaudum Rchb., 1832 (cd_nom 95282)
+- Dorycnium suffruticosum var. herbaceum (Vill.) Cariot & St.-Lag., 1889 (cd_nom 146220)
+- Lotus crantzii Vis., 1852 (cd_nom 106654)
+- Lotus dorycnium auct. non L., 1753 (cd_nom 984830)
+- Lotus herbaceus subsp. herbaceus (Vill.) Jauzein, 2010 (cd_nom 612660)

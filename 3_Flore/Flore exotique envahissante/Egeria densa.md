@@ -43,14 +43,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : ***Egeria densa* forme des peuplements denses colonisant la totalité des milieux aquatiques jusqu'à la surface. L'ombrage créé par ses tiges et ses feuilles peut impacter les communautés végétales et planctoniques. Elle entre donc en compétition avec les autres macrophytes, allant jusqu'à les éliminer. L'égérie dense n'est pas une espèce très appétente pour la faune aquatique, qui lui préfère généralement les espèces indigènes, et elle ne constitue pas un habitat idéal, car elle entrave la circulation de la faune piscicole. Elle semble d'ailleurs favoriser les espèces de poissons exotiques par rapport aux indigènes.
+**Impacts écologiques** : **D'après la bibliographie:** *Egeria densa* forme des peuplements denses colonisant la totalité des milieux aquatiques jusqu'à la surface. L'ombrage créé par ses tiges et ses feuilles peut impacter les communautés végétales et planctoniques. Elle entre donc en compétition avec les autres macrophytes, allant jusqu'à les éliminer. L'égérie dense n'est pas une espèce très appétente pour la faune aquatique, qui lui préfère généralement les espèces indigènes, et elle ne constitue pas un habitat idéal, car elle entrave la circulation de la faune piscicole. Elle semble d'ailleurs favoriser les espèces de poissons exotiques par rapport aux indigènes.
 
 En forte densité, l'égérie dense provoque également des impacts physico-chimiques notables comme la diminution de la luminosité accessible aux espèces immergées, l'anoxie du milieu, l'augmentation de la température de l'eau, l'altération des cycles des nutriments (eutrophisation), ainsi que l'altération de la morphologie et de l'hydrologie des cours d'eau et des plans d'eau, en réduisant les écoulements et en créant des envasements.
-**Impacts sanitaires** : **D'après la bibliographie : **Les herbiers denses d'égérie dense favoriseraient les milieux permettant le développement des moustiques.
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***Egeria densa* peut nuire aux activités récréatives et nautiques (navigation, pêche et natation), obstruer les captages d'eau, diminuer les rendements de poissons d'élevage, et augmenter les risques d'inondation en entravant l'écoulement de l'eau.
+**Impacts sanitaires** : **D'après la bibliographie:** Les herbiers denses d'égérie dense favoriseraient les milieux permettant le développement des moustiques.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *Egeria densa* peut nuire aux activités récréatives et nautiques (navigation, pêche et natation), obstruer les captages d'eau, diminuer les rendements de poissons d'élevage, et augmenter les risques d'inondation en entravant l'écoulement de l'eau.
 
 Les coûts des actions de gestion de l'égérie dense s'élèvent à plusieurs millions de dollars par an dans certains États des États-Unis (Matthews *et al*., 2014). Dans le canal de Marans à la Rochelle (Charente-Maritime), les coûts d'entretien mécanique (moisson) s’élevaient à environ 1600€/km sur la période 2009-2012 (Fonteny, 2013).
-**Aspects positifs** : **D'après la bibliographie : **Les herbiers d'*Egeria densa* peuvent fournir nourriture et abri à certaines espèces de zooplancton. Concernant les abris fournis aux poissons, ils peuvent être utiles notamment pour les juvéniles et petits poissons mais ils peuvent aussi rendre d'autres espèces de poissons plus vulnérables aux prédateurs.
+**Aspects positifs** : **D'après la bibliographie:** Les herbiers d'*Egeria densa* peuvent fournir nourriture et abri à certaines espèces de zooplancton. Concernant les abris fournis aux poissons, ils peuvent être utiles notamment pour les juvéniles et petits poissons mais ils peuvent aussi rendre d'autres espèces de poissons plus vulnérables aux prédateurs.
 
 L'égérie dense peut être utilisée comme aliment pour les volailles, elle présente un bon potentiel pour le traitement des effluents contenant des métaux, et son compost peut être utilisé comme fertilisant. Enfin, elle est utilisée pour des expérimentations scientifiques au Japon.
 
@@ -124,9 +124,9 @@ Les machines doivent être soigneusement débarrassées de tous résidus.
 - **Val'hor, 2020.** Code de conduite plantes envahissantes. Disponible sur : https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 - **Wells R.D.S., Coffrey B.T. & Lauren D.R., 1986.** Evaluation of fluridone for weed control in New Zealand. *Journal of Aquatic Plant Management*, 24: 39-42.
 
-**Citation recommandée** : **CBNMed, 2021**. Egeria densa [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Egeria densa* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : LF, EK, MR, MLB, MH, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=161057)
 
@@ -148,3 +148,7 @@ Les machines doivent être soigneusement débarrassées de tous résidus.
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Anacharis densa (Planch.) Vict., 1931 (cd_nom 82296)
+- Egeria densa Planch., 1849 (cd_nom 95823)

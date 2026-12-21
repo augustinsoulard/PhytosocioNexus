@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 3
+
+## Synonymes
+- Galeopsis blanquetii Sennen, 1932 (cd_nom 99278)
+- Galeopsis ladanum var. pyrenaica (Bartl.) O.Bolòs & Vigo, 1983 (cd_nom 1036779)
+- Galeopsis pubinervis Sennen, 1932 (cd_nom 99323)
+- Tetrahit pyrenaeum (Bartl.) Bubani, 1897 (cd_nom 125957)

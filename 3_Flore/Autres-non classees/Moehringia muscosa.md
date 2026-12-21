@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Alsine muscosa Bonnier (cd_nom 161672)
+- Arenaria muscosa (L.) Medik., 1775 (cd_nom 83621)
+- Arenaria muscosa Bonnier & Layens, 1894 (cd_nom 83623)
+- Arenaria sperguloides (Mutel) Mutel, 1834 (cd_nom 83658)
+- Moehringia muscosa var. filifolia Beck, 1890 (cd_nom 148748)
+- Moehringia muscosa var. sperguloides sensu P.Fourn., 1936 (cd_nom 148750)
+- Moehringia pichleri Huter, 1904 (cd_nom 108690)
+- Stellaria muscosa (L.) Jess., 1879 (cd_nom 125018)
+- Strophium filiforme Dulac, 1867 (cd_nom 125231)

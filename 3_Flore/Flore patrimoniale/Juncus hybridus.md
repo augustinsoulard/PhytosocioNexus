@@ -37,3 +37,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Agathryon hybridum (Brot.) Záv.Drábk. & Proćków, 2023 (cd_nom 1052332)
+- Juncus ambiguus Guss., 1827 (cd_nom 104114)
+- Juncus bufonius subsp. ambiguus (Guss.) Schinz & Thell., 1923 (cd_nom 136920)
+- Juncus bufonius subsp. fasciculatus K.Richt., 1890 (cd_nom 136922)
+- Juncus bufonius subsp. hybridus (Brot.) Arcang., 1882 (cd_nom 136924)
+- Juncus bufonius var. ambiguus (Guss.) P. Fourn., 1935 (cd_nom 147896)
+- Juncus bufonius var. ambiguus (Guss.) Husn., 1908 (cd_nom 1052066)
+- Juncus bufonius var. hybridus (Brot.) Parl., 1857 (cd_nom 147901)
+- Juncus bufonius var. hybridus (Brot.) Farw., 1904 (cd_nom 771380)
+- Juncus congdonii S.Watson, 1887 (cd_nom 104157)
+- Juncus fasciculatus Bertol., 1840 (cd_nom 104181)
+- Juncus insulanus Viv., 1824 (cd_nom 104215)
+- Juncus mutabilis auct. non Lam., 1789, sensu Savi, 1798 (cd_nom 104266)
+- Juncus mutabilis subsp. ambiguus (Guss.) Nyman, 1882 (cd_nom 136948)

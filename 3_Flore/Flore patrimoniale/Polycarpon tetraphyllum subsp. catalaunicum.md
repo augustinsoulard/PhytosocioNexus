@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Polycarpon peploides auct. non DC., 1828 (cd_nom 114513)
+- Polycarpon polycarpoides auct. non (Biv.) Zodda, 1908 (cd_nom 114514)
+- Polycarpon polycarpoides subsp. catalaunicum O.Bolòs & Vigo, 1974 (cd_nom 139028)
+- Polycarpon tetraphyllum subsp. peploides sensu Bonnier & Layens, 1894 (cd_nom 139032)

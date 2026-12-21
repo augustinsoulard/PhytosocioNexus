@@ -46,3 +46,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Mesembryanthemum cooperi Hook.f., 1877 (cd_nom 108388)

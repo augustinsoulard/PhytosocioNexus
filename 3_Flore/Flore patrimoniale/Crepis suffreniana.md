@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aegoseris suffreniana (DC.) Fourr., 1869 (cd_nom 80325)
+- Barkhausia suffreniana DC., 1813 (cd_nom 85595)
+- Crepis suffreniana subsp. suffreniana (DC.) J.Lloyd, 1844 (cd_nom 133519)
+- Hieracioides suffrenianum (DC.) Kuntze, 1891 (cd_nom 101577)

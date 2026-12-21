@@ -42,3 +42,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Botrychium kannenbergii Klinsm., 1852 (cd_nom 86181)
+- Botrychium reuteri Payot, 1860 (cd_nom 86194)
+- Botrychium simplex subsp. kannenbergii (Klinsm.) Fraser-Jenk., 2008 (cd_nom 1046178)

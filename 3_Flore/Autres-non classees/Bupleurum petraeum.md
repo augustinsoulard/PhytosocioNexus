@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Bupleurum bicalyculatum Bellardi, 1804 (cd_nom 87028)
+- Bupleurum graminifolium Vahl, 1794 (cd_nom 87057)
+- Bupleurum graminifolium var. dolichotum (Briq.) Rouy & E.G.Camus, 1901 (cd_nom 144844)
+- Bupleurum graminifolium var. globosum (Briq.) Rouy & E.G.Camus, 1901 (cd_nom 144845)
+- Bupleurum graminifolium var. lonchophorum (Briq.) Rouy & E.G.Camus, 1901 (cd_nom 144846)
+- Bupleurum petraeum var. dolichotum Briq., 1897 (cd_nom 618936)
+- Bupleurum petraeum var. globosum Briq., 1897 (cd_nom 618934)
+- Bupleurum petraeum var. lonchophorum Briq., 1897 (cd_nom 618935)

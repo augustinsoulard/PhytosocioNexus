@@ -39,3 +39,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Alisma polyspermum (Coss.) Nyman, 1855 (cd_nom 946080)
+- Damasonium alisma proles polyspermum (Coss.) Rouy, 1912 (cd_nom 153051)
+- Damasonium alisma subsp. polyspermum (Coss.) Maire, 1931 (cd_nom 160264)
+- Damasonium alisma var. polyspermum (Coss.) Guin. & R.Vilm., 1978 (cd_nom 146016)
+- Damasonium stellatum subsp. polyspermum (Coss.) R.C.V.Douin, 1929 (cd_nom 133718)
+- Damasonium stellatum var. polyspermum (Coss.) Loret & Barrandon, 1876 (cd_nom 146017)
+- Damasonium stellatum var. polyspermum (Coss.) P.Fourn., 1935 (cd_nom 146018)

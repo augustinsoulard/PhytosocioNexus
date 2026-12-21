@@ -29,3 +29,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bromus erectus subsp. erectus Huds., 1762 (cd_nom 132249)
+- Bromus heterophyllus (Klokov) Stankov (cd_nom 86627)

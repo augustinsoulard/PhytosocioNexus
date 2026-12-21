@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cuscuta calliopes Heldr. & Sart., 1849 (cd_nom 93611)
+- Cuscuta cupulata Engelm., 1846 (cd_nom 93617)
+- Cuscuta epithymum subsp. approximata (Bab.) Rouy, 1908 (cd_nom 133562)
+- Cuscuta epithymum subsp. approximata (Bab.) P.Fourn., 1937 (cd_nom 133563)
+- Cuscuta planiflora subsp. approximata (Bab.) Nyman, 1881 (cd_nom 133573)
+- Cuscuta schiraziana Boiss., 1849 (cd_nom 93645)
+- Cuscuta urceolata Kunze, 1846 (cd_nom 93655)

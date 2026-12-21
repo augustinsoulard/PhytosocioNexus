@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Crucianella catellata Klokov, 1961 (cd_nom 93296)
+- Crucianella latifolia var. latifolia L., 1753 (cd_nom 145770)
+- Crucianella latifolia var. monspeliaca (L.) Gren., 1850 (cd_nom 145771)
+- Crucianella monspeliaca L., 1753 (cd_nom 93299)
+- Crucianella monspeliensis Hill, 1764 (cd_nom 93300)
+- Crucianella vulgaris Gaterau, 1789 (cd_nom 93305)
+- Rubeola heterophylla Moench, 1794 (cd_nom 118903)
+- Rubeola latifolia (L.) Fourr., 1868 (cd_nom 118904)

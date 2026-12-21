@@ -35,3 +35,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Pulmonaria angustifolia subsp. longifolia (Bastard) P.Fourn., 1937 (cd_nom 139489)
+- Pulmonaria angustifolia subsp. longifolia (Bastard) Tourlet, 1908 (cd_nom 139490)
+- Pulmonaria angustifolia var. longifolia Bastard, 1812 (cd_nom 150334)
+- Pulmonaria officinalis subsp. angustifolia sensu Bonnier & Layens, 1894 (cd_nom 139502)
+- Pulmonaria tuberosa subsp. longifolia (Bastard) R.C.V.Douin, 1926 (cd_nom 139508)

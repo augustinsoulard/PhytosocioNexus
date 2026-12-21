@@ -34,3 +34,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Arundo bononiensis Wulfen, 1858 (cd_nom 84160)
+- Arundo collina auct. non Ten., 1822 (cd_nom 934607)
+- Arundo plinii auct. non Turra, 1765 p.p. (cd_nom 647170)
+- Calamagrostis altissima Host, 1827 (cd_nom 87207)
+- Calamagrostis donaciformis Loisel., 1828 (cd_nom 87224)

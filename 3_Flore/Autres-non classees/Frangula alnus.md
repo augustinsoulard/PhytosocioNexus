@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 5
+
+## Synonymes
+- Frangula dodonei Ard., 1766 (cd_nom 98888)
+- Frangula dodonei Ard. ex Soldano, 1994 (cd_nom 1076600)
+- Frangula nigra Samp., 1913 (cd_nom 98890)
+- Frangula vulgaris Rchb., 1832 (cd_nom 98892)
+- Rhamnus alnoides Gray, 1822 (cd_nom 117527)
+- Rhamnus frangula L., 1753 (cd_nom 117533)
+- Rhamnus nemoralis Salisb., 1796 (cd_nom 117542)

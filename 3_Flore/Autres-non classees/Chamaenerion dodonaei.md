@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Chamaenerion dodonaei (Vill.) Schur ex Fuss, 1866 (cd_nom 90486)
+- Chamaerion dodonaei (Vill.) Holub, 1972 (cd_nom 90518)
+- Chamerion dodonaei (Vill.) Holub, 1972 (cd_nom 619320)
+- Epilobium angustifolium Lam., 1779 (cd_nom 161115)
+- Epilobium dodonaei Vill., 1779 (cd_nom 96163)
+- Epilobium dodonaei subsp. dodonaei Vill., 1779 (cd_nom 134113)
+- Epilobium petioliflorum Chaix, 1785 (cd_nom 96235)
+- Epilobium rosmarinifolium Haenke, 1789 (cd_nom 96252)

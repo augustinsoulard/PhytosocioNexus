@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Hydrophace trisulca (L.) Bubani, 1902 (cd_nom 103145)
+- Lemna cruciata Roxb., 1814 (cd_nom 105426)
+- Lemna cruciata Roxb., 1832 (cd_nom 1048303)
+- Lemna intermedia Ruthe, 1834 (cd_nom 105428)
+- Lemna ramosa Clairv., 1811 (cd_nom 105439)
+- Lenticula ramosa Lam., 1779 (cd_nom 105466)
+- Lenticula trisulca (L.) Scop., 1771 (cd_nom 105467)
+- Staurogeton trisulcus (L.) Schur, 1866 (cd_nom 124951)
+- Staurogeton trisulcus (L.) Schur, 1853 (cd_nom 1048254)
+- Staurogeton trisulcus (L.) Friche-Joset & Montandon, 1856 (cd_nom 1048274)

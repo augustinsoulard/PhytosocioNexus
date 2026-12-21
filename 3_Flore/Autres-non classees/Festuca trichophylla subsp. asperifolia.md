@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Festuca rubra subsp. asperifolia (St.-Yves) Markgr.-Dann., 1976 (cd_nom 134608)
+- Festuca rubra subvar. asperifolia St.-Yves, 1913 (cd_nom 153197)

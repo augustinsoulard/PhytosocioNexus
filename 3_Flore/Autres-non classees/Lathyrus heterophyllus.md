@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus heterophyllus var. heterophyllus L., 1753 (cd_nom 148079)
+- Lathyrus heterophyllus var. unijugus W.D.J.Koch, 1846 (cd_nom 148080)
+- Lathyrus sylvestris subsp. heterophyllus (L.) Bonnier & Layens, 1894 (cd_nom 137152)
+- Lathyrus sylvestris var. unijugus (W.D.J.Koch) P.Fourn., 1937 (cd_nom 148107)
+- Pisum heterophyllum (L.) E.H.L.Krause, 1901 (cd_nom 113766)

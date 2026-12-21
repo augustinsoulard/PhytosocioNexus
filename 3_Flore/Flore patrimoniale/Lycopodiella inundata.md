@@ -40,3 +40,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Lepidotis incurva Opiz, 1819 (cd_nom 105695)
+- Lepidotis inundata (L.) Opiz, 1852 (cd_nom 105697)
+- Lepidotis inundata (L.) Börner, 1912 (cd_nom 1042425)
+- Lycopodium inundatum L., 1753 (cd_nom 107012)
+- Lycopodium palustre Lam., 1779 (cd_nom 107018)
+- Plananthus inundatus (L.) P.Beauv., 1805 (cd_nom 772192)

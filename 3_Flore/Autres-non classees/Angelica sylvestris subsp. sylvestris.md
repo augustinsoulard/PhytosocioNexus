@@ -30,3 +30,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Angelica sylvestris var. sylvestris L., 1753 (cd_nom 154284)

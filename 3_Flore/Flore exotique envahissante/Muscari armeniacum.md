@@ -48,3 +48,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Muscari armeniacum hort. Leichtlin ex Baker, 1878 (cd_nom 108866)

@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Allosorus aquilinus (L.) C.Presl, 1836 (cd_nom 81555)
+- Asplenium aquilinum (L.) Bernh., 1799 (cd_nom 84464)
+- Cincinalis aquilina (L.) Trevis., 1874 (cd_nom 91218)
+- Cincinalis aquilina (L.) Gled., 1765 (cd_nom 1043665)
+- Eupteris aquilina (L.) Newman, 1845 (cd_nom 97853)
+- Filix-foemina aquilina (L.) Farw., 1931 (cd_nom 958806)
+- Filix aquilina (L.) Woyn., 1915 (cd_nom 98719)
+- Ornithopteris aquilina (L.) J.Sm., 1875 (cd_nom 111404)
+- Pteris aquilina L., 1753 (cd_nom 116269)
+- Pteris borealis Salisb., 1796 (cd_nom 116270)
+- Pteris foemina Gray, 1822 (cd_nom 116275)

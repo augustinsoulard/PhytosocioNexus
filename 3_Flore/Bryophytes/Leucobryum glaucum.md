@@ -16,3 +16,6 @@ date_maj: "2026-11-26"
 
 * **Indigénat (TAXREF v18)** : P
 * **Directive Habitats** : CDH5
+
+## Synonymes
+- Dicranum glaucum Hedw., 1801 (cd_nom 787683)

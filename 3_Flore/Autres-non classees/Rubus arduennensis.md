@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Rubus thyrsiflorus proles arduennensis (Lib. ex Lej.) Boulay, 1900 (cd_nom 153918)

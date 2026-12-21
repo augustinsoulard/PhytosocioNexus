@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Bulbocapnos pumila (Host) Kirschl., 1836 (cd_nom 86925)
+- Corydalis fabacea proles pumila (Host) Rouy & Foucaud, 1893 (cd_nom 153021)
+- Corydalis fabacea subsp. digitata (Gren.) Arcang., 1882 (cd_nom 133452)
+- Corydalis fabacea var. digitata Gren., 1848 (cd_nom 161058)
+- Fumaria pumila Host, 1831 (cd_nom 99118)
+- Pistolochia pumila (Host) Soják, 1972 (cd_nom 113757)

@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Euphrasia jaubertiana proles viscida Rouy, 1909 (cd_nom 153156)
+- Euphrasia viscida (Rouy) Prain, 1913 (cd_nom 97825)
+- Odontites cebennensis subsp. cebennensis H.J.Coste & Soulié, 1906 (cd_nom 718383)
+- Odontites cebennensis subsp. olotensis (Pau ex Cadevall) B.Bock, 2012 (cd_nom 718252)
+- Odontites jaubertianus subsp. cebennensis (H.J.Coste & Soulié) P.Fourn., 1937 (cd_nom 138120)
+- Odontites lanceolatus subsp. olotensis (Pau ex Cadevall) O.Bolòs & Vigo, 1983 (cd_nom 138124)
+- Odontites lanceolatus var. olotensis Pau ex Cadevall, 1932 (cd_nom 148936)
+- Odontites olotensis (Pau ex Cadevall) Sennen, 1927 (cd_nom 994423)

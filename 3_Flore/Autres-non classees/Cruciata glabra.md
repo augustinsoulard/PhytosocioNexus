@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Cruciata glabra (L.) Ehrend., 1958 (cd_nom 93307)
+- Galium bauhinii Roem. & Schult., 1818 (cd_nom 99385)
+- Galium glabrum (L.) Röhl., 1812 (cd_nom 1077337)
+- Galium vernum var. bauhinii (Roem.& Schult.) DC., 1830 (cd_nom 1077349)
+- Valantia glabra L., 1763 (cd_nom 128364)

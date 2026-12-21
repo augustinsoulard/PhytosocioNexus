@@ -38,3 +38,18 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Cheiranthus pumilus Schleich. ex Gaudin, 1810 (cd_nom 90630)
+- Erysimum alpestre Jord., 1864 (cd_nom 161179)
+- Erysimum brevicaule Jord., 1864 (cd_nom 161841)
+- Erysimum cheiranthus subsp. pumilum (Schleich.) Bonnier, 1912 (cd_nom 134297)
+- Erysimum helveticum subsp. pumilum (Schleich.) P.Fourn., 1936 (cd_nom 134304)
+- Erysimum lanceolatum subsp. pumilum (Schleich.) Nyman, 1878 (cd_nom 134322)
+- Erysimum oreites Jord., 1864 (cd_nom 97237)
+- Erysimum parvulum Jord., 1864 (cd_nom 97243)
+- Erysimum pumilum (Schleich.) Gaudin, 1829 (cd_nom 97252)
+- Erysimum pumilum var. brevicaule (Jord.) Rouy & Foucaud, 1895 (cd_nom 146544)
+- Erysimum pumilum var. jugicola (Jord.) Rouy & Foucaud, 1895 (cd_nom 146545)
+- Erysimum pumilum var. oreites (Jord.) Rouy & Foucaud, 1895 (cd_nom 146546)
+- Erysimum pumilum var. parvulum (Jord.) Rouy & Foucaud, 1895 (cd_nom 146547)

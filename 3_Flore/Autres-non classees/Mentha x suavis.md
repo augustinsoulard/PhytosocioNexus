@@ -19,3 +19,13 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Mentha canescens var. mauponii (Gadeceau) Rouy, 1909 (cd_nom 1028851)
+- Mentha canescens var. maximilianea (F.W.Schultz) Rouy, 1909 (cd_nom 1028853)
+- Mentha canescens var. weissenburgensis (F.W.Schultz) Rouy, 1909 (cd_nom 1028844)
+- Mentha x amblardii Debeaux, 1892 (cd_nom 108202)
+- Mentha x mauponii Gadeceau, 1882 (cd_nom 108270)
+- Mentha x maximilianea F.W.Schultz, 1854 (cd_nom 108271)
+- Mentha x schultzii Boutigny ex F.W. Schultz, 1858 (cd_nom 108314)
+- Mentha x weissenburgensis F.W.Schultz, 1854 (cd_nom 108336)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Geum pyrenaicum Willd., 1799 (cd_nom 100213)
+- Geum sylvaticum subsp. pyrenaicum (Fisch. & C.A.Mey.) Bonnier & Layens, 1894 (cd_nom 135079)
+- Geum tournefortii Lapeyr., 1813 (cd_nom 100222)
+- Sieversia pyrenaica Rchb. ex Fisch. & C.A.Mey., 1835 (cd_nom 123357)

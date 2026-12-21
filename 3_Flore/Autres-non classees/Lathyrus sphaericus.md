@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Lathyrus angulatus L., 1771 (cd_nom 105157)
+- Lathyrus coccineus All., 1785 (cd_nom 105179)
+- Lathyrus gerardi Roth, 1800 (cd_nom 105193)
+- Lathyrus sphaericus var. neapolitanus Ten., 1830 (cd_nom 148104)
+- Lathyrus sphaericus var. stenophyllus Boiss., 1872 (cd_nom 148105)
+- Lathyrus vicioides DC. (cd_nom 105283)
+- Orobus coccineus Mill., 1768 (cd_nom 111723)
+- Orobus sphaericus (Retz.) Dulac, 1867 (cd_nom 111754)

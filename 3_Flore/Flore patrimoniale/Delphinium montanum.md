@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Delphinium elatum subsp. montanum (DC.) Nyman, 1878 (cd_nom 133768)
+- Delphinium elatum var. montanum (DC.) Rouy & Foucaud, 1893 (cd_nom 146062)
+- Delphinium montanum var. bracteosum DC., 1817 (cd_nom 146064)
+- Delphinium pyrenaicum Pourr. ex DC., 1817 (cd_nom 1079502)

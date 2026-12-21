@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 6
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Anthyllis argentea Salisb., 1796 (cd_nom 82962)
+- Anthyllis splendens Willd., 1802 (cd_nom 82993)
+- Barba-jovis argyrophylla Moench, 1794 (cd_nom 85526)
+- Vulneraria argentea Lam., 1779 (cd_nom 129979)
+- Vulneraria barba-jovis (L.) Link, 1829 (cd_nom 129980)

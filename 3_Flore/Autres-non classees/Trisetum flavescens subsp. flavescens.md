@@ -31,3 +31,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Avena flavescens var. lutescens Rchb., 1830 (cd_nom 144123)

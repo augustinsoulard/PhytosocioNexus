@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Astrantia alpina Clairv., 1811 (cd_nom 84927)
+- Astrantia digitata Moench, 1794 (cd_nom 84931)
+- Astrantia major subsp. minor (L.) Bonnier & Layens, 1894 (cd_nom 131934)

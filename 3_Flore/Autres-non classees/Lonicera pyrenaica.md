@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Caprifolium pyrenaicum (L.) Lam., 1779 (cd_nom 87835)
+- Euchylia pyrenaica (L.) Dulac, 1867 (cd_nom 97416)
+- Xylosteon pyrenaicum (L.) Dum.Cours., 1811 (cd_nom 130566)

@@ -37,3 +37,19 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 3
+
+## Synonymes
+- Chianthemum nivale (L.) Kuntze, 1891 (cd_nom 90867)
+- Galanthus imperati Bertol., 1840 (cd_nom 99231)
+- Galanthus montanus Schur, 1866 (cd_nom 99232)
+- Galanthus nivalis f. platytepalus Beck, 1894 (cd_nom 147228)
+- Galanthus nivalis f. stenotepalus Beck, 1894 (cd_nom 147229)
+- Galanthus nivalis subsp. imperati (Bertol.) Baker, 1888 (cd_nom 134811)
+- Galanthus nivalis subsp. nivalis L., 1753 (cd_nom 134812)
+- Galanthus nivalis var. alexandri Porcius, 1893 (cd_nom 99226)
+- Galanthus nivalis var. majus Ten., 1815 (cd_nom 1048235)
+- Galanthus nivalis var. montanus (Schur) Rouy, 1912 (cd_nom 147227)
+- Galanthus nivalis var. nivalis L., 1753 (cd_nom 147230)
+- Galanthus nivalis var. scharlockii Casp., 1868 (cd_nom 147231)
+- Galanthus plicatus Ten., 1831 (cd_nom 1048236)
+- Galanthus scharlockii (Casp.) Baker, 1888 (cd_nom 1048237)

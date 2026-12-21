@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Asplenium celtibericum Rivas Mart., 1967 (cd_nom 84471)
+- Asplenium celtibericum subsp. celtibericum Rivas Mart., 1967 (cd_nom 958778)
+- Asplenium seelosii subsp. celtibericum (Rivas Mart.) P.Monts., 1975 (cd_nom 131843)
+- Asplenium seelosii var. glabrum Litard. & Maire, 1929 (cd_nom 144008)

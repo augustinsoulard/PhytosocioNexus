@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus vestitus subsp. conspicuus (P.J.Müll.) Asch. & Graebn., 1904 (cd_nom 140306)

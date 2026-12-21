@@ -39,3 +39,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Alcea biennis subsp. biennis Winterl, 1788 (cd_nom 131049)
+- Alcea biennis subsp. cretica (Weinm.) Valdés, 2011 (cd_nom 1015583)
+- Alcea ficifolia auct. non L., 1753, sensu Sm., 1813 (cd_nom 81021)
+- Alcea pallida (Waldst. & Kit. ex Willd.) Waldst. & Kit., 1801 (cd_nom 81022)
+- Althaea cretica Weinm., 1828 (cd_nom 1015584)
+- Althaea meonantha Link, 1835 (cd_nom 81850)
+- Althaea pallida Waldst. & Kit. ex Willd., 1800 (cd_nom 81857)
+- Malva pallida (Waldst. & Kit. ex Willd.) E.H.L. Krause, 1902 (cd_nom 107293)

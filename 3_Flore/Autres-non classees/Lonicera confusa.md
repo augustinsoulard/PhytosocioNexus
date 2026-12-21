@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Caprifolium confusum Spach, 1839 (cd_nom 160550)
+- Lonicera multiflora Champ. ex Benth., 1852 (cd_nom 160551)
+- Nintooa confusa Sweet, 1830 (cd_nom 621138)

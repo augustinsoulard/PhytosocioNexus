@@ -31,3 +31,12 @@ auteurs:
 * **Salinité** : 8
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Salsola spicata Willd., 1798 (cd_nom 120609)
+- Schoberia spicata (Willd.) C.A.Mey., 1829 (cd_nom 121544)
+- Suaeda cavanillesiana (Lázaro Ibiza) Cout., 1935 (cd_nom 125252)
+- Suaeda fruticosa var. longespicata Lázaro Ibiza, 1920 (cd_nom 994935)
+- Suaeda maritima subsp. spicata (Willd.) O.Bolòs & Vigo, 1990 (cd_nom 141493)
+- Suaeda maritima var. cavanillesiana Lázaro Ibiza, 1920 (cd_nom 621093)
+- Suaeda maritima var. spicata (Willd.) Willk., 1862 (cd_nom 994933)

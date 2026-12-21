@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Chrysanthemum serotinum L., 1753 (cd_nom 91074)
+- Chrysanthemum uliginosum (Waldst. & Kit. ex Willd.) Pers., 1807 (cd_nom 973936)
+- Decaneurum serotinum (L.) Sch.Bip., 1844 (cd_nom 94558)
+- Matricaria serotina (L.) Desr., 1792 (cd_nom 107477)
+- Pyrethrum uliginosum Waldst. & Kit. ex Willd., 1803 (cd_nom 811192)
+- Tanacetum serotinum (L.) Sch.Bip., 1844 (cd_nom 125470)

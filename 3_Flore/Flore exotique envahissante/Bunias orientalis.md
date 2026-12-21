@@ -43,14 +43,14 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A **M** **J** **J** **A** S O N D
 
-**Impacts écologiques** : **D'après la bibliographie : **Le bunias d'Orient peut devenir dominant dans les prairies, couvrant de grandes surfaces et entrant en compétition avec les communautés végétales indigènes. Leur expansion dans les prairies et les pâturages maigres représente un risque fort pour les espèces indigènes pouvant être rares et menacées. De plus, l'abondante floraison de l'espèce attire de nombreux insectes pollinisateurs (abeilles, mouches, bourdons, etc.) qui délaissent les plantes indigènes dans les zones fortement colonisées (InfoFlora, 2019).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **Local : **En région PACA : les fruits présentant une pointe peuvent, dans les zones de pâturage, blesser les animaux et créer des infections en s'enfonçant dans leurs pattes.
+**Impacts écologiques** : **D'après la bibliographie:** Le bunias d'Orient peut devenir dominant dans les prairies, couvrant de grandes surfaces et entrant en compétition avec les communautés végétales indigènes. Leur expansion dans les prairies et les pâturages maigres représente un risque fort pour les espèces indigènes pouvant être rares et menacées. De plus, l'abondante floraison de l'espèce attire de nombreux insectes pollinisateurs (abeilles, mouches, bourdons, etc.) qui délaissent les plantes indigènes dans les zones fortement colonisées (InfoFlora, 2019).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **Local:** En région PACA : les fruits présentant une pointe peuvent, dans les zones de pâturage, blesser les animaux et créer des infections en s'enfonçant dans leurs pattes.
 
-**D'après la bibliographie : **La propagation de l'espèce a des conséquences négatives sur l'exploitation des prairies où elle peut devenir dominante et envahir durablement les surfaces. Cette tendance est renforcée par la pratique de la fauche. Les pertes de rendements des meilleures espèces fourragères peuvent donc atteindre des niveaux conséquents. De plus, ses tiges épaisses sèchent lentement d’où un risque que des moisissures se développent dans le foin (InfoFlora, 2019).
+**D'après la bibliographie:** La propagation de l'espèce a des conséquences négatives sur l'exploitation des prairies où elle peut devenir dominante et envahir durablement les surfaces. Cette tendance est renforcée par la pratique de la fauche. Les pertes de rendements des meilleures espèces fourragères peuvent donc atteindre des niveaux conséquents. De plus, ses tiges épaisses sèchent lentement d’où un risque que des moisissures se développent dans le foin (InfoFlora, 2019).
 
 L'espèce est aussi capable de prélever les substances nutritives, temporairement disponibles dans la terre retournée, plus efficacement que les autres espèces et donc de constituer des populations denses et monospécifiques (InfoFlora, 2019).
-**Aspects positifs** : **D'après la bibliographie : **Autrefois utilisé comme plante fourragère, c’est principalement l’armée russe qui l’a répandu en le servant comme complément à l’alimentation des chevaux. Ses feuilles étaient d'ailleurs traditionnellement consommées en soupe ou crues dans le Caucase. Il est aujourd’hui encore parfois proposé comme plante ornementale (InfoFlora, 2019)
+**Aspects positifs** : **D'après la bibliographie:** Autrefois utilisé comme plante fourragère, c’est principalement l’armée russe qui l’a répandu en le servant comme complément à l’alimentation des chevaux. Ses feuilles étaient d'ailleurs traditionnellement consommées en soupe ou crues dans le Caucase. Il est aujourd’hui encore parfois proposé comme plante ornementale (InfoFlora, 2019)
 
 **Gestion** :
 - **Prévention** : L'espèce se dispersant par rhizomes : éviter les mouvements de terres pouvant être contaminées par la plante.
@@ -58,7 +58,7 @@ L'espèce est aussi capable de prélever les substances nutritives, temporaireme
 
 L’**arrachage manuel** est très efficace, mais envisageable seulement pour les parcelles faiblement infestées. Les plants doivent être arrachés avant la floraison en prenant soin de prélever l'ensemble du système racinaire (déterrer l'ensemble des rhizomes : racine pivotante profonde). Il doit être suivi d'un contrôle à l'automne de la même année. L'opération est à répéter 2 ans avec un contrôle l'année qui suit la dernière intervention (InfoFlora, 2019).
 - **Méthodes de contrôle ou d’éradication mécaniques** : Le **fauchage** reste une des méthodes les plus efficaces pour les zones infestées. À renouveler plusieurs fois par an (au moins deux fois par an) et réaliser avant fructification voire avant floraison (mai à juillet) pour bloquer la formation de graines, si possible au plus près du sol et pendant au moins 5 années avec un contrôle l'année qui suit la dernière intervention (InfoFlora, 2019).
-- **Méthodes de contrôle ou d’éradication chimiques** : Il n'y a actuellement aucun retour d'expérience connu sur l'efficacité de l'utilisation de techniques chimiques sur cette espèce.** Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
+- **Méthodes de contrôle ou d’éradication chimiques** : Il n'y a actuellement aucun retour d'expérience connu sur l'efficacité de l'utilisation de techniques chimiques sur cette espèce. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
 - **Méthodes de contrôle ou d’éradication biologiques ou écologiques** : Dans les prairies envahies, le **pâturage** par du bétail (chevaux ou petit bétail) peut aider à diminuer la vitalité et l'abondance de l’espèce. Cependant, en raison du goût et de l'odeur spécifiques de la plante, elle est mal acceptée par les animaux (CABI, 2019).
 - **Méthodes inefficaces ou inappropriées** : Les fauches après fructification ont pour conséquence de favoriser la dispersion des graines.
 
@@ -85,9 +85,9 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 - **Pichet A., Terrin E., Huc S., 2011.** Le Bunias d'orient, *Bunias orientalis*. Conservatoire botanique national alpin, 4 p.
 - **Steinlein T., Dietz H., 2002.** Don't do anything ? Implications of intensive basic research for successful management of the invasive alien plant species *Bunias orientalis* L. (*Brassicaceae*). *Neobiota, *1: 159-160
 
-**Citation recommandée** : **CBNMed, 2021**. ***Bunias orientalis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Bunias orientalis* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : LF, MR, PS, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=86975)
 
@@ -109,3 +109,10 @@ Il faut exercer une pression permanente et assidue sur l’espèce de manière �
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bunias perennis Moench, 1802 (cd_nom 86976)
+- Bunias verrucosa Moench, 1794 (cd_nom 86980)
+- Laelia orientalis (L.) Desv., 1815 (cd_nom 104804)
+- Myagrum taraxacifolium Lam., 1785 (cd_nom 108955)
+- Rapistrum glandulosum Bergeret, 1786 (cd_nom 117376)

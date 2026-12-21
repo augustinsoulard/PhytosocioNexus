@@ -36,3 +36,22 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cracca calcarata (Desf.) Godr., 1849 (cd_nom 92755)
+- Dischidium biflorum (Desf.) Opiz, 1852 (cd_nom 95161)
+- Ervum calcaratum (Desf.) Trautv., 1875 (cd_nom 718962)
+- Orobus viciiformis Lag., 1816 (cd_nom 719091)
+- Vicia angulata Willk., 1847 (cd_nom 719204)
+- Vicia angustifolia Moench, 1794 (cd_nom 129110)
+- Vicia biflora Desf., 1799 (cd_nom 129126)
+- Vicia biflora subsp. calcarata (Desf.) Maire, 1932 (cd_nom 719297)
+- Vicia biflora subsp. eubiflora Maire, 1932 (cd_nom 719298)
+- Vicia calcarata Desf., 1799 (cd_nom 129134)
+- Vicia calcarata subsp. triflora (Ten.) Nyman, 1878 (cd_nom 142187)
+- Vicia loweana Steud., 1841 (cd_nom 129223)
+- Vicia monantha subsp. triflora (Ten.) B.L.Burtt & Lewis, 1950 (cd_nom 160327)
+- Vicia pauciflora (Gennari) Levier, 1885 (cd_nom 129270)
+- Vicia triflora Sieber ex Ten., 1831 (cd_nom 160328)
+- Vicia unguiculata subsp. calcarata (Desf.) Bonnier, 1914 (cd_nom 142245)
+- Vicia villosa subsp. triflora (Ten.) O.Bolòs, Vigo, Masalles & Ninot, 1990 (cd_nom 160329)

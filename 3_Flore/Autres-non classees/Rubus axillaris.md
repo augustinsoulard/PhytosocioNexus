@@ -20,3 +20,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus chlorothyrsos subsp. axillaris (Lej.) P.Fourn., 1928 (cd_nom 140189)
+- Rubus leyi Focke, 1877 (cd_nom 119189)
+- Rubus silvaticus subsp. leyi (Focke) Nyman, 1878 (cd_nom 140284)

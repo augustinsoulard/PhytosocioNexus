@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Chrysanthemum grandiflorum Lapeyr., 1813 (cd_nom 91043)
+- Leucanthemum fontanum Vayr., 1902 (cd_nom 105790)

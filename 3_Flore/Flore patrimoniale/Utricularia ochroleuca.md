@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Utricularia intermedia f. ochroleuca (R.W.Hartm.) Komiya, 1972 (cd_nom 1014862)
+- Utricularia intermedia x Utricularia minor p.p. (cd_nom 611366)
+- Utricularia occidentalis A.Gray, 1883 (cd_nom 128317)

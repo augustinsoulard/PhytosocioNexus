@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Cytisus junceus (L.) Vuk., 1875 (cd_nom 94125)
+- Genista acutifolia (Lindl.) Spach, 1845 (cd_nom 99714)
+- Genista americana (Meyen) Spach, 1845 (cd_nom 99719)
+- Genista hispanica Thell., 1908 (cd_nom 99762)
+- Genista juncea (L.) Scop., 1772 (cd_nom 99770)
+- Genista odorata Moench, 1794 (cd_nom 99791)
+- Spartianthus junceus (L.) Link, 1822 (cd_nom 124423)
+- Spartium acutifolium Lindl., 1837 (cd_nom 124440)
+- Spartium americanum Meyen, 1843 (cd_nom 124442)
+- Spartium odoratum Dulac, 1867 (cd_nom 124459)

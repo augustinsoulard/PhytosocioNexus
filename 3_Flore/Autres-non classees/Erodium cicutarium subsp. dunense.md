@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Erodium ballii Jord., 1852 (cd_nom 96883)
+- Erodium cicutarium subsp. pilosum Corb., 1894 (cd_nom 134242)
+- Erodium glutinosum subsp. dunense (Andreas) Rothm. (cd_nom 619411)

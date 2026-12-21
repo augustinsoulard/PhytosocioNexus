@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Erodium australe Salzm. ex Nyman, 1878 (cd_nom 160391)
+- Erodium dentatum Dumort., 1865 (cd_nom 160407)
+- Geranium arenarium Burm.f., 1759 (cd_nom 100022)
+- Geranium cicutarium var. moschatum L., 1753 (cd_nom 147410)
+- Geranium moschatum (L.) L., 1759 (cd_nom 100106)

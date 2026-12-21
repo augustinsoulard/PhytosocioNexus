@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : D
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Onopordum x arenesi Jeanj., 1939 (cd_nom 110276)
+- Onopordum x arenesi Jeanj. ex Arènes, 1942 (cd_nom 110277)
+- Onopordum x spinosissimum Gonz.Sierra, L.A.Pena, S.Merino & Rivas Mart., 1992 (cd_nom 110282)

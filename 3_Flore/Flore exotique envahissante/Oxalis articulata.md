@@ -64,3 +64,24 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Acetosella articulata (Savigny) Kuntze, 1891 (cd_nom 79852)
+- Acetosella platensis (A.St.-Hil. ex Naudin) Kuntze, 1891 (cd_nom 79859)
+- Acetosella rubra (A.St.-Hil.) Kuntze, 1891 (cd_nom 79860)
+- Oxalis articulata subsp. articulata Savigny, 1798 (cd_nom 138493)
+- Oxalis articulata subsp. floribunda (Link & Otto) B.Bock, 2012 (cd_nom 718263)
+- Oxalis articulata subsp. nodulosa Beauverd & Felipp., 1922 (cd_nom 138494)
+- Oxalis articulata subsp. rubra (A.St.-Hil.) Lourteig, 1983 (cd_nom 138495)
+- Oxalis articulata subsp. sericea Progel, 1877 (cd_nom 620072)
+- Oxalis articulata var. articulata Savigny, 1798 (cd_nom 149139)
+- Oxalis articulata var. hirsuta Progel, 1877 (cd_nom 149140)
+- Oxalis dumicola Arechav., 1897 (cd_nom 111882)
+- Oxalis floribunda Lehm., 1826 (cd_nom 111885)
+- Oxalis floribunda Link & Otto, 1844 (cd_nom 162429)
+- Oxalis guttata Osten ex Arechav., 1897 (cd_nom 111888)
+- Oxalis halophila Arechav., 1897 (cd_nom 111889)
+- Oxalis platensis A.St.-Hil. ex Naudin, 1842 (cd_nom 111912)
+- Oxalis rivalis Arechav., 1897 (cd_nom 111917)
+- Oxalis rubra A.St.-Hil., 1825 (cd_nom 111919)
+- Oxalis sericea (Progel) Arechav., 1897 (cd_nom 111920)

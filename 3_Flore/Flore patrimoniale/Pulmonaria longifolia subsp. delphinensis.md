@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Pulmonaria delphinensis (Bolliger) Landolt, 2010 (cd_nom 996040)

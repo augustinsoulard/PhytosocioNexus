@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium lactucifolium sensu H.J.Coste, 1903 (cd_nom 102113)
+- Hieracium ramosissimum subsp. ramosissimum Schleich. ex Hegetschw., 1831 (cd_nom 162591)

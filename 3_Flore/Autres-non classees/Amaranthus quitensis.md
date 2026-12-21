@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Amaranthus hybridus subsp. quitensis (Kunth) Costea & Carretero, 2001 (cd_nom 966841)
+- Amaranthus hybridus var. quitensis (Kunth) Covas, 1941 (cd_nom 992520)
+- Amaranthus retroflexus subsp. quitensis (Kunth) O.Bolòs & Vigo, 1817 (cd_nom 992516)

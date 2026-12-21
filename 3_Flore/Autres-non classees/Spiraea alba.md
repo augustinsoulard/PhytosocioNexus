@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Spiraea cuneifolia Borkh., 1803 (cd_nom 124631)
+- Spiraea simplex Greene, 1911 (cd_nom 124669)
+- Spiraea undulata Borkh., 1790 (cd_nom 124676)

@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Oenothera biennis subsp. suaveolens (Desf. ex Pers.) Bonnier, 1921 (cd_nom 138151)
+- Oenothera biennis subsp. suaveolens P.Fourn., 1936 (cd_nom 138152)
+- Oenothera suaveolens Desf., 1804 (cd_nom 109970)

@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Thapsia dissecta (Boiss.) Arán & Mateo, 2002 (cd_nom 789148)
+- Thapsia villosa var. dissecta Boiss., 1840 (cd_nom 789370)

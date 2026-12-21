@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 2
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Stapelia variegata L., 1753 (cd_nom 621682)

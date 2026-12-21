@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium aestivum subsp. conicum (Arv.-Touv.) Zahn, 1923 (cd_nom 135352)
+- Hieracium crocatum subsp. conicum (Arv.-Touv.) Zahn (cd_nom 135576)
+- Hieracium ephemeridifolium Arv.-Touv., 1897 (cd_nom 101933)
+- Hieracium prenanthoides subsp. ephemeridifolium (Arv.-Touv.) Zahn, 1921 (cd_nom 136245)

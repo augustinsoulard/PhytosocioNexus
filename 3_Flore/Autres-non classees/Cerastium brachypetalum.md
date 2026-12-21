@@ -38,3 +38,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cerastium barbulatum Wahlenb., 1814 (cd_nom 89972)
+- Cerastium gracile Wallr., 1840 (cd_nom 90021)
+- Stellaria brachypetala (Pers.) Jess., 1879 (cd_nom 124977)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Melandrium requienii (Otth) Rohrb., 1868 (cd_nom 107822)
+- Silene xeranthema Viv., 1824 (cd_nom 123691)

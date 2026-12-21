@@ -37,3 +37,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cyperus sylvaticus (L.) Missbach & E.H.L.Krause, 1900 (cd_nom 94021)
+- Nemocharis sylvatica (L.) Beurl., 1853 (cd_nom 109486)
+- Scirpus gramineus Neck., 1768 (cd_nom 121724)
+- Scirpus latifolius Gilib., 1792 (cd_nom 121738)
+- Scirpus sylvaticus var. dissitiflorus Sond., 1851 (cd_nom 151314)
+- Scirpus sylvaticus var. laxus Čelak., 1881 (cd_nom 151315)
+- Seidlia sylvatica (L.) Opiz, 1826 (cd_nom 122300)
+- Taphrogiton sylvaticum (L.) Friche-Joset & Montandon, 1856 (cd_nom 125476)

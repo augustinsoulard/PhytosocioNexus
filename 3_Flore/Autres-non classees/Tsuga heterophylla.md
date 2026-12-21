@@ -35,3 +35,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Abies albertiana A.Murray bis, 1863 (cd_nom 79320)
+- Abies bridgesii Kellogg, 1863 (cd_nom 79324)
+- Abies heterophylla Raf., 1832 (cd_nom 79334)
+- Tsuga albertiana (A.Murray bis) Sénécl., 1867 (cd_nom 127895)
+- Tsuga heterophylla var. argenteovariegata C.K.Schneid., 1913 (cd_nom 1047561)

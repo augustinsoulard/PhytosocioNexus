@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Sisyrinchium angustifolium auct. non Mill., 1768 (cd_nom 790046)
+- Sisyrinchium bermudiana auct. non L., 1753 p.p. (cd_nom 620740)

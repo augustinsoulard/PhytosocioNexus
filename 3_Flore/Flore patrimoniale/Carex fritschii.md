@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Carex montana subsp. fritschii (Waisb.) O.Schwarz, 1949 (cd_nom 132747)

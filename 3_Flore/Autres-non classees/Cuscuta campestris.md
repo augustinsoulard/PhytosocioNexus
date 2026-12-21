@@ -34,3 +34,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cuscuta arvensis Fiori (cd_nom 93602)
+- Cuscuta arvensis auct. non Beyr. ex Hook., 1837, sensu P.Fourn., 1937 (cd_nom 93603)
+- Cuscuta arvensis var. calycina (Engelm.) Engelm., 1859 (cd_nom 145797)
+- Cuscuta basabarica Buia (cd_nom 93607)
+- Cuscuta gymnocarpa subsp. deflexa Buia, 1859 (cd_nom 154788)
+- Cuscuta pentagona auct. non Engelm., 1842 (cd_nom 159617)
+- Cuscuta pentagona var. calycina Engelm., 1845 (cd_nom 154342)
+- Grammica campestris (Yunck.) Hadač & Chrtek, 1970 (cd_nom 100566)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Phyteuma charmelii subsp. scheuchzeri (All.) R.C.V.Douin, 1924 (cd_nom 138748)
+- Phyteuma corniculatum Clairv., 1811 (cd_nom 113372)
+- Rapunculus scheuchzeri (All.) Bubani, 1899 (cd_nom 117403)

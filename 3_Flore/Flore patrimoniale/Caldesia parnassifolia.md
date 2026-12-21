@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Alisma calophyllum Wall., 1832 (cd_nom 81256)
+- Alisma dubium Willd., 1787 (cd_nom 81259)
+- Alisma parnassifolium L., 1768 (cd_nom 81271)
+- Alisma parnassifolium Bassi, 1768 (cd_nom 789062)
+- Alisma parnassifolium var. dubium (Willd.) Rouy, 1912 (cd_nom 143231)
+- Alisma parnassifolium var. terrestris Asch. & Graebn., 1897 (cd_nom 143232)

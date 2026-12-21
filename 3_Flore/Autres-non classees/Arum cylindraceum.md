@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Arum alpinum Schott & Kotschy, 1851 (cd_nom 84095)
+- Arum alpinum subsp. danicum (Prime) Terpó, 1973 (cd_nom 131741)
+- Arum alpinum subsp. gracile (Unverr.) Terpó, 1973 (cd_nom 131742)
+- Arum gracile Unverr., 1854 (cd_nom 84104)
+- Arum intermedium Schur ex Schott, 1860 (cd_nom 84109)
+- Arum lucanum Cavara & Grande, 1913 (cd_nom 84111)
+- Arum maculatum subsp. alpinum (Schott & Kotschy) K.Richt., 1890 (cd_nom 131747)
+- Arum maculatum subsp. angustatum (Engl.) K.Richt., 1890 (cd_nom 131748)
+- Arum maculatum subsp. danicum Prime, 1961 (cd_nom 131749)
+- Arum orientale auct. non M.Bieb., 1808, sensu Gamisans & Jeanm., 1993 (cd_nom 84119)
+- Arum transsilvanicum Czetz, 1872 (cd_nom 84125)

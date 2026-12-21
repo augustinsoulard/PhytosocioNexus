@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hyacinthus albulus Jord., 1852 (cd_nom 103059)
+- Hyacinthus orientalis proles provincialis (Jord.) Rouy, 1910 (cd_nom 153343)
+- Hyacinthus orientalis subsp. provincialis (Jord.) K.Richt., 1890 (cd_nom 136706)
+- Hyacinthus orientalis var. albulus (Jord.) P.Fourn., 1935 (cd_nom 147774)
+- Hyacinthus orientalis var. albulus (Jord.) Nyman, 1882 (cd_nom 147775)
+- Hyacinthus orientalis var. provincialis (Jord.) P.Fourn., 1935 (cd_nom 147776)
+- Hyacinthus orientalis var. provincialis (Jord.) Nyman, 1882 (cd_nom 147777)
+- Hyacinthus provincialis Jord., 1852 (cd_nom 103087)
+- Scilla coronaria Salisb., 1796 (cd_nom 121611)

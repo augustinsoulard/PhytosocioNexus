@@ -38,3 +38,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Silene delicatula Bertol., 1840 (cd_nom 123468)
+- Silene ramosa Otth, 1824 (cd_nom 123612)
+- Silene sedoides subsp. sedoides Poir., 1789 (cd_nom 160312)

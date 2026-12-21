@@ -38,3 +38,22 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Agropyron elongatum proles scirpeum (C.Presl) Rouy, 1913 (cd_nom 152656)
+- Agropyron elongatum subsp. flaccidifolium (Boiss. & Heldr.) K.Richt., 1890 (cd_nom 130887)
+- Agropyron elongatum subsp. scirpeum (C.Presl) Rouy, 1927 (cd_nom 130889)
+- Agropyron elongatum var. scirpeum (C.Presl) Fiori, 1923 (cd_nom 142685)
+- Agropyron flaccidifolium (Boiss. & Heldr.) Candargy, 1901 (cd_nom 80456)
+- Agropyron scirpeum C.Presl, 1820 (cd_nom 80503)
+- Agropyron scirpeum var. flaccidifolium Boiss. & Heldr., 1859 (cd_nom 142763)
+- Agropyron scirpeum var. gracile Tineo, 1846 (cd_nom 142764)
+- Agropyron scirpeum var. involucratum Lojac., 1909 (cd_nom 142765)
+- Elymus elongatus subsp. flaccidifolius (Boiss. & Heldr.) Runemark, 1972 (cd_nom 134068)
+- Elymus flaccidifolius (Boiss. & Heldr.) Melderis, 1978 (cd_nom 96003)
+- Elytrigia elongata subsp. scirpea (C.Presl) Kerguélen ex M.A.Carreras, 1986 (cd_nom 134078)
+- Elytrigia elongata subsp. scirpea (C.Presl) Kerguélen, 1987 (cd_nom 134079)
+- Lophopyrum scirpeum (C.Presl) Á.Löve, 1984 (cd_nom 789074)
+- Thinopyrum flaccidifolium (Boiss. & Heldr.) Moustakas, 1989 (cd_nom 126315)
+- Thinopyrum scirpeum (C.Presl) D.R.Dewey, 1984 (cd_nom 126320)
+- Triticum scirpeum (C.Presl) Guss., 1827 (cd_nom 127801)

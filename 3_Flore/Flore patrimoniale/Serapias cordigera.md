@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Helleborine cordigera (L.) Pers., 1807 (cd_nom 101164)
+- Lonchitis cordigera (L.) Bubani, 1902 (cd_nom 106541)
+- Serapiastrum cordigerum (L.) A.A.Eaton, 1908 (cd_nom 122881)

@@ -42,10 +42,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** **O** N D
 
-**Impacts écologiques** : **D'après la bibliographie : **La cuscute des champs parasite les espèces indigènes, et donc peut entrer en compétition pour les ressources ainsi que les priver d'une partie de la lumière avec ses tiges denses. En effet, *Cuscuta campestris* n'a ni racines ni feuilles et vit entièrement aux dépens de ses plantes hôtes. Les tiges de *Cuscuta campestris* encerclent les tiges de l'hôte et le pénètrent d'haustoriums (qui sont des organes spécialisés qui s'insèrent dans les tissus de la plante hôte pour absorber l'eau et les nutriments contenus dans ses cellules).
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La cuscute des champs peut parasiter différentes cultures vivrières (agrume, arachide, asperge, betterave, haricot, lentille, melon, pois chiche, sésame, soja, tomate, vigne), fourragères (guizotia d'Abyssinie, luzerne, trèfle) et horticoles (chrysanthème), entrainant des pertes de rendement. Dans les pays d'Asie centrale par exemple, les espèces de *Cuscuta* spp. provoquent des pertes allant jusqu'à 50 % des rendements dans les cultures de luzerne. En Biélorussie, un envahissement de *Cuscuta* spp. entraîne parfois des pertes presque totales de la production de trèfle. Les cuscutes sont connues pour réduire la qualité des produits végétaux. Ces plantes endommagent les fibres de lin, de kénaf et de jute, réduisent la teneur en sucre de la betterave sucrière et la qualité du foin. Elles peuvent stresser et tuer les arbustes et les arbres fruitiers, plus souvent attaqués par les insectes et les maladies.
-**Aspects positifs** : **D'après la bibliographie : **La cuscute des champs est parfois utilisée pour contrôler d'autres espèces indésirables comme la liane américaine *Mikania micrantha*. Les cuscutes sont utilisées en recherche comme pont pour la transmission de maladies d'une espèce hôte à une autre.
+**Impacts écologiques** : **D'après la bibliographie:** La cuscute des champs parasite les espèces indigènes, et donc peut entrer en compétition pour les ressources ainsi que les priver d'une partie de la lumière avec ses tiges denses. En effet, *Cuscuta campestris* n'a ni racines ni feuilles et vit entièrement aux dépens de ses plantes hôtes. Les tiges de *Cuscuta campestris* encerclent les tiges de l'hôte et le pénètrent d'haustoriums (qui sont des organes spécialisés qui s'insèrent dans les tissus de la plante hôte pour absorber l'eau et les nutriments contenus dans ses cellules).
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La cuscute des champs peut parasiter différentes cultures vivrières (agrume, arachide, asperge, betterave, haricot, lentille, melon, pois chiche, sésame, soja, tomate, vigne), fourragères (guizotia d'Abyssinie, luzerne, trèfle) et horticoles (chrysanthème), entrainant des pertes de rendement. Dans les pays d'Asie centrale par exemple, les espèces de *Cuscuta* spp. provoquent des pertes allant jusqu'à 50 % des rendements dans les cultures de luzerne. En Biélorussie, un envahissement de *Cuscuta* spp. entraîne parfois des pertes presque totales de la production de trèfle. Les cuscutes sont connues pour réduire la qualité des produits végétaux. Ces plantes endommagent les fibres de lin, de kénaf et de jute, réduisent la teneur en sucre de la betterave sucrière et la qualité du foin. Elles peuvent stresser et tuer les arbustes et les arbres fruitiers, plus souvent attaqués par les insectes et les maladies.
+**Aspects positifs** : **D'après la bibliographie:** La cuscute des champs est parfois utilisée pour contrôler d'autres espèces indésirables comme la liane américaine *Mikania micrantha*. Les cuscutes sont utilisées en recherche comme pont pour la transmission de maladies d'une espèce hôte à une autre.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** la cuscute des champs, et ne pas l'introduire dans la nature. Se renseigner sur la provenance des graines afin de ne pas utiliser de graines d'espèces cultivées qui soient contaminées par la cuscute des champs.
@@ -80,9 +80,9 @@ Le **champignon pathogène*** Alternaria cuscutacidae* a été utilisé en ex-UR
 - **Tóth P., Tóthova M., Cagáň L., 2008.** Potential biological control agents of field bindweed, common teasel and field dodder from Slovakia. *Proceedings of the XII International Symposium on Biological Control of Weeds*, 216-220
 - **Yu H., Yu F.H., Miao S.L., Dong M., 2008.** Holoparasitic *Cuscuta campestris* suppresses invasive *Mikania micrantha* and contributes to native community recovery. *Biological Conservation*, 141: 2653-2661
 
-**Citation recommandée** : ** CBNMed, 2021**. Cuscuta campestris [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Cuscuta campestris* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, KD, MH, CC, CS
-**Révision** : 2021 *
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=93613)
 
@@ -104,3 +104,13 @@ Le **champignon pathogène*** Alternaria cuscutacidae* a été utilisé en ex-UR
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cuscuta arvensis Fiori (cd_nom 93602)
+- Cuscuta arvensis auct. non Beyr. ex Hook., 1837, sensu P.Fourn., 1937 (cd_nom 93603)
+- Cuscuta arvensis var. calycina (Engelm.) Engelm., 1859 (cd_nom 145797)
+- Cuscuta basabarica Buia (cd_nom 93607)
+- Cuscuta gymnocarpa subsp. deflexa Buia, 1859 (cd_nom 154788)
+- Cuscuta pentagona auct. non Engelm., 1842 (cd_nom 159617)
+- Cuscuta pentagona var. calycina Engelm., 1845 (cd_nom 154342)
+- Grammica campestris (Yunck.) Hadač & Chrtek, 1970 (cd_nom 100566)

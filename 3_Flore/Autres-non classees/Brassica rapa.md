@@ -37,3 +37,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Brassica rapa Metzg., 1833 (cd_nom 86424)
+- Brassica rapa var. oleronensis Sav., 1879 (cd_nom 144397)
+- Brassica sativa subsp. rapa (L.) Bonnier & Layens, 1894 (cd_nom 132225)
+- Crucifera rapa (L.) E.H.L.Krause, 1902 (cd_nom 93400)
+- Napus rapa (L.) K.F.Schimp. & Spenn., 1829 (cd_nom 109229)
+- Raphanus rapa (L.) Crantz, 1769 (cd_nom 117352)
+- Sinapis rapa (L.) Brot., 1804 (cd_nom 123753)

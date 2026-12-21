@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Cardia praecox (All.) Dulac, 1867 (cd_nom 88033)
+- Cochlidiosperma praecox (All.) Opiz, 1852 (cd_nom 92075)
+- Omphalospora praecox (All.) Fourr., 1869 (cd_nom 110073)
+- Veronica formanekii Heldr., 1897 (cd_nom 128869)
+- Veronica ocymifolia Thuill., 1799 (cd_nom 128937)
+- Veronica thessala Formánek, 1897 (cd_nom 129024)
+- Veronica triphyllos subsp. praecox (All.) Corb., 1894 (cd_nom 142182)

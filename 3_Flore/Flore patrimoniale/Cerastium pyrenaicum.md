@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Cerastium alpinum subsp. pyrenaicum (J.Gay) Bonnier & Layens, 1894 (cd_nom 133074)
+- Cerastium endressianum Prolongo ex F.N.Williams, 1899 (cd_nom 90004)
+- Cerastium latifolium Lapeyr., 1813 (cd_nom 161696)
+- Cerastium latifolium subsp. pyrenaicum (J.Gay) Nyman, 1878 (cd_nom 133119)

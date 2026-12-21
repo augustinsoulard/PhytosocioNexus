@@ -12,8 +12,6 @@ sources:
   - "[[Offerhaus et al. - 2026 - Notes connaissances végétations de la France méditerranéenne]]"
 ---
 
-Syn. : Verbeno-Gnaphalietum Rivas Goday 1970 (nom. invers.).
-
 **Description :** Pelouse d'annuelles d'expression tardive (mai-juin) des berges exondées, caractérisée par Verbena supina, Laphangium luteoalbum et [[Corrigiola litoralis]].
 
 **Espèces indicatrices** : Verbena supina, Laphangium luteoalbum.
@@ -33,3 +31,6 @@ Hyères (Var), île du Levant, alt. 61 m, 6 mai 2006, rec. H 60 %, 12 taxons. H.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Gnaphalio%20luteoalbi-Verbenetum%20supinae.png)
+
+## Synonymes
+- Verbeno-Gnaphalietum Rivas Goday 1970 (nom. invers.)

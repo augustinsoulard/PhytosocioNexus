@@ -19,3 +19,9 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Hieracium pseudotrichodes Zahn, 1901 (cd_nom 102422)
+- Hieracium pseudotrichodes subsp. cymelloides Zahn, 1923 (cd_nom 136268)
+- Hieracium pseudotrichodes subsp. leucocomum Nägeli & Peter, 1885 (cd_nom 136269)
+- Hieracium pseudotrichodes subsp. pseudotrichodes Zahn, 1901 (cd_nom 162588)

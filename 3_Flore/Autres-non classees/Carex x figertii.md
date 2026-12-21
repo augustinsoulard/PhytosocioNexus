@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Vignea x figertii (Asch. & Graebn.) Soják, 1980 (cd_nom 129415)

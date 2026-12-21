@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Oxytropis halleri var. ochroleuca Costa (cd_nom 149148)
+- Oxytropis nuriae Sennen, 1926 (cd_nom 111993)

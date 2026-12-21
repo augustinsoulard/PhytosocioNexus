@@ -37,3 +37,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Erica carnea subsp. occidentalis (Benth.) Laínz, 1964 (cd_nom 134196)
+- Erica carnea var. occidentalis Benth., 1839 (cd_nom 146461)
+- Erica herbacea subsp. occidentalis (Benth.) M.Laínz, 1968 (cd_nom 134197)
+- Erica hibernica (Hook. & Arn.) Syme, 1866 (cd_nom 96678)
+- Erica mediterranea auct. non L., 1771, sensu H.J.Coste, 1903 (cd_nom 96680)
+- Erica mediterranea auct. non L., 1771, sensu Bonnier & Layens, 1894 (cd_nom 134195)
+- Erica mediterranea var. hibernica Hook. & Arn., 1855 (cd_nom 146462)
+- Erica occidentalis (Benth.) Mateo & Figuerola, 1987 (cd_nom 96686)

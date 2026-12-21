@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Delphidium staphysagria (L.) Raf., 1830 (cd_nom 94564)
+- Delphinium staphisagria L., 1753 (cd_nom 94603)
+- Delphinium staphydium St.-Lag., 1880 (cd_nom 162317)
+- Staphysagria macrosperma Spach, 1838 (cd_nom 1079516)

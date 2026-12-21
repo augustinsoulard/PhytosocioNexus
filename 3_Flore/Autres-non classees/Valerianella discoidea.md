@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Fedia discoidea (L.) Mirb., 1804 (cd_nom 97991)
+- Valeriana locusta var. discoidea L., 1753 (cd_nom 152332)
+- Valerianella coronata subsp. discoidea (L.) Rouy, 1903 (cd_nom 142078)
+- Valerianella coronata var. discoidea (L.) Mutel, 1835 (cd_nom 152344)
+- Valerianella sicula Link, 1834 (cd_nom 128492)

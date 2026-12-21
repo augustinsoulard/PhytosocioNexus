@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bidens artemisiifolia (Jacq.) Kuntze, 1891 non Poepp., 1843 (cd_nom 920091)
+- Bidens artemisiifolia var. artemisiifolia (Jacq.) Kuntze, 1891 (cd_nom 920092)
+- Coreopsis artemisiifolia Jacq., 1793 (cd_nom 920086)
+- Cosmos aurantiacus Klatt, 1889 (cd_nom 632748)

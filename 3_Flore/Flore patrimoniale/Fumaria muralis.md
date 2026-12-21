@@ -35,3 +35,26 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Fumaria affinis Hammar, 1854 (cd_nom 99040)
+- Fumaria bastardii var. major Boreau, 1846 (cd_nom 1026607)
+- Fumaria boraei Jord., 1849 (cd_nom 99055)
+- Fumaria capreolata proles boraei (Jord.) Bonnier (cd_nom 161268)
+- Fumaria capreolata proles muralis (Sond. ex W.D.J.Koch) Bonnier (cd_nom 161267)
+- Fumaria capreolata subsp. boraei (Jord.) Syme, 1863 (cd_nom 134760)
+- Fumaria capreolata subsp. muralis (Sond. ex W.D.J.Koch) Syme, 1863 (cd_nom 134765)
+- Fumaria martinii Clavaud, 1889 (cd_nom 99097)
+- Fumaria muraliformis Clavaud, 1881 (cd_nom 99105)
+- Fumaria muralis proles affinis (Hammar) Rouy & Foucaud, 1893 (cd_nom 153226)
+- Fumaria muralis proles boraei (Jord.) Rouy & Foucaud, 1893 (cd_nom 153227)
+- Fumaria muralis subsp. boraei (Jord.) Pugsley, 1902 (cd_nom 134771)
+- Fumaria muralis subsp. muralis Sond. ex W.D.J.Koch, 1845 (cd_nom 134772)
+- Fumaria muralis var. affinis (Hammar) P.Fourn., 1936 (cd_nom 147201)
+- Fumaria muralis var. boraei (Jord.) P.Fourn., 1936 (cd_nom 147202)
+- Fumaria muralis var. lebelii Rouy & Foucaud, 1893 (cd_nom 147204)
+- Fumaria muralis var. platycarpa Rouy & Foucaud, 1893 (cd_nom 147206)
+- Fumaria officinalis subsp. boraei (Jord.) Berher, 1887 (cd_nom 134773)
+- Fumaria recognita Lacroix, 1859 (cd_nom 99120)
+- Fumaria reuteri subsp. martinii (Clavaud) A.Soler, 1983 (cd_nom 134788)
+- Fumaria serotina Guss., 1844 (cd_nom 99125)

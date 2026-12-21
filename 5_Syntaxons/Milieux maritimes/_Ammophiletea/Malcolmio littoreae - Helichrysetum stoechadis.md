@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Crucianelletum sensu Molin. & Tallon 1965. 
 
 **Description :** Végétation herbacée vivace ouverte, caractérisée par la dominance des chaméphytes, formant une garrigue généralement dominée par [[Helichrysum stoechas]], parfois [[Artemisia campestris subsp. glutinosa]]. 
 
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Camargue.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Malcolmio%20littoreae%20-%20Helichrysetum%20stoechadis.png)
+
+## Synonymes
+- Crucianelletum sensu Molin. & Tallon 1965

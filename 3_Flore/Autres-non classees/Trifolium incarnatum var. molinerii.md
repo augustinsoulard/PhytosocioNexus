@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium alopecuroides Kit., 1864 (cd_nom 127215)
+- Trifolium incarnatum proles molinerii (Balb. ex Hornem.) P.Fourn., 1936 (cd_nom 154151)
+- Trifolium incarnatum subsp. molinerii (Balb. ex Hornem.) Ces., 1844 (cd_nom 141862)
+- Trifolium incarnatum var. albiflorum Cariot & St.-Lag., 1889 (cd_nom 152180)
+- Trifolium molinerii Balb. ex Hornem., 1815 (cd_nom 127393)
+- Trifolium noeanum Rchb. ex W.D.J.Koch, 1839 (cd_nom 127406)
+- Trifolium stellatum subsp. stramineum (C.Presl) Gibelli & Belli, 1889 (cd_nom 141919)
+- Trifolium stramineum C.Presl, 1826 (cd_nom 127493)

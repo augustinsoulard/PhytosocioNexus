@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Lacellia latifoliata Bubani, 1899 (cd_nom 104725)
+- Laserpitium cervaria C.C.Gmel., 1805 (cd_nom 105064)
+- Laserpitium commune Mill., 1768 (cd_nom 105066)
+- Laserpitium crispum Turra, 1780 (cd_nom 105067)
+- Laserpitium gracile Schur, 1853 (cd_nom 105073)
+- Laserpitium latifolium var. microcarpum Burnat, 1906 (cd_nom 148053)
+- Laserpitium libanotis Lam., 1792 (cd_nom 105077)
+- Laserpitium pseudosiler Schur, 1853 (cd_nom 105087)
+- Laserpitium pubescens Lag., 1816 (cd_nom 105088)
+- Laserpitium trilobum Murith (cd_nom 105095)

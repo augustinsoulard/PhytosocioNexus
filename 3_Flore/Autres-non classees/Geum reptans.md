@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Bernullia reptans (L.) Raf., 1840 (cd_nom 85793)
+- Caryophyllata reptans (L.) Lam., 1779 (cd_nom 89276)
+- Parageum reptans (L.) M.Král, 1966 (cd_nom 112393)
+- Sieversia reptans (L.) R.Br., 1824 (cd_nom 123358)

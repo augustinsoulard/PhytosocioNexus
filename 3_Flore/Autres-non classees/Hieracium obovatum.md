@@ -35,3 +35,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium fourcadei de Retz, 1978 (cd_nom 101985)
+- Hieracium vivantii (de Retz) de Retz (cd_nom 719023)

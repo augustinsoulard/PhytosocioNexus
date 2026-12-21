@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Daphne candida Vitman, 1790 (cd_nom 94421)
+- Thymelaea alpina (L.) All., 1785 (cd_nom 126457)
+- Thymelaea candida Scop., 1771 (cd_nom 126462)

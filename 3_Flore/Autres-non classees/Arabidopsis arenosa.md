@@ -36,3 +36,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Arabis arenosa (L.) Scop., 1772 (cd_nom 83282)
+- Cardaminopsis arenosa (L.) Hayek, 1908 (cd_nom 88003)
+- Crucifera arenosa (L.) E.H.L.Krause, 1902 (cd_nom 93325)
+- Erysimum arenosum (L.) Kuntze, 1891 (cd_nom 97169)
+- Sisymbrium arenosum L., 1753 (cd_nom 123802)
+- Thlaspi arenosum (L.) Lapeyr., 1813 (cd_nom 126331)
+- Turritis arenosa (L.) Lapeyr., 1813 (cd_nom 128003)

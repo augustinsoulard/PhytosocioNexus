@@ -35,3 +35,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus hamulosus Lefèvre & P.J.Müll., 1859 (cd_nom 119122)
+- Rubus nitidus auct. non Raf., 1817, sensu H.J.Coste, 1901 (cd_nom 119239)
+- Rubus nitidus subsp. hamulosus (Lefèvre & P.J.Müll.) Boulay, 1900 (cd_nom 140245)
+- Rubus opaciformis (Sudre) Prain, 1913 (cd_nom 119248)
+- Rubus plicatus subsp. divaricatus (P.J.Müll.) Boulay, 1900 (cd_nom 140255)
+- Rubus suberectus subsp. nitidus sensu Corb., 1894 (cd_nom 140290)

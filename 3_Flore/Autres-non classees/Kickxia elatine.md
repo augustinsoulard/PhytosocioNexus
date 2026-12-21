@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Antirrhinum auriculatum Lam., 1779 (cd_nom 83022)
+- Antirrhinum elatine L., 1753 (cd_nom 83035)
+- Cymbalaria elatine (L.) G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 93756)
+- Elatine hastata Moench, 1794 (cd_nom 95857)
+- Elatinoides elatine (L.) Wettst., 1891 (cd_nom 95884)
+- Kickxia elatine subsp. elatine (L.) Dumort., 1827 (cd_nom 136995)
+- Linaria elatine (L.) Mill., 1768 (cd_nom 106168)
+- Linaria reticulata Dulac, 1867 (cd_nom 106214)

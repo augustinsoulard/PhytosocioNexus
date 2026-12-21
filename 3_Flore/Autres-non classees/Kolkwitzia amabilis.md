@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Linnaea amabilis (Graebn.) Christenh., 2013 (cd_nom 945967)

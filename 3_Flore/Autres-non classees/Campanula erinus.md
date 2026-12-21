@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Campanula parviflora St.-Lag., 1889 (cd_nom 87688)
+- Erinia campanulata Noulet, 1837 (cd_nom 96832)
+- Roucela erinus (L.) Dumort., 1822 (cd_nom 118898)
+- Wahlenbergia erinus (L.) Link, 1829 (cd_nom 130063)

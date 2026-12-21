@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 5
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Caulis maritimus (L.) E.H.L.Krause, 1900 (cd_nom 89438)
+- Crambe pontica Steven, 1869 (cd_nom 92783)
+- Crucifera maritima (L.) E.H.L.Krause, 1902 (cd_nom 93382)
+- Crucifera matronalis (L.) E.H.L.Krause, 1902 (cd_nom 93383)

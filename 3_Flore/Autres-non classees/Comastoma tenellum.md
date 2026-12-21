@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Amarella monantha (A.Nelson) Rydb., 1906 (cd_nom 82050)
+- Gentiana borealis Bunge, 1829 (cd_nom 99869)
+- Gentiana glacialis Vill., 1787 (cd_nom 619532)
+- Gentiana koenigii Gunnerus, 1772 (cd_nom 99896)
+- Gentiana monantha A.Nelson, 1904 (cd_nom 99908)
+- Gentiana tenella Rottb., 1770 (cd_nom 99947)
+- Gentiana tetragona Roth, 1788 (cd_nom 99949)
+- Gentianella tenella (Rottb.) Börner, 1912 (cd_nom 99989)
+- Hippion longepedunculatum F.W.Schmidt, 1796 (cd_nom 102814)
+- Hippion nanum F.W.Schmidt, 1796 (cd_nom 102815)
+- Lexipyretum tenellum (Rottb.) Dulac, 1867 (cd_nom 105867)

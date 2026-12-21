@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Bupleurum burserianum Willd. ex Schltdl., 1813 (cd_nom 87032)
+- Bupleurum obtusatum Lapeyr., 1818 (cd_nom 87071)
+- Bupleurum ranunculoides var. lapeyrouseanum Rouy & E.G.Camus, 1901 (cd_nom 144860)
+- Bupleurum ranunculoides var. nanum Rouy & E.G.Camus, 1901 (cd_nom 144861)
+- Bupleurum repens Lapeyr., 1813 (cd_nom 87092)
+- Bupleurum subrubeum Dulac, 1867 (cd_nom 87103)
+- Selinum ranunculoides (L.) E.H.L.Krause, 1904 (cd_nom 122392)
+- Tenoria caricifolia Bubani, 1899 (cd_nom 125879)

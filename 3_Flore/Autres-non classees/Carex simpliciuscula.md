@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Carex bipartita All., 1785 (cd_nom 88386)
+- Carex hybrida Schkuhr, 1806 (cd_nom 88586)
+- Carex mirabilis Host, 1809 (cd_nom 88685)
+- Elyna caricina (Willd.) Mert. & W.D.J.Koch, 1823 (cd_nom 96020)
+- Kobresia bipartita sensu Guin. & R.Vilm., 1978 (cd_nom 104578)
+- Kobresia bipartita Dalla Torre, 1891 (cd_nom 618998)
+- Kobresia caricina Willd., 1805 (cd_nom 104579)
+- Kobresia simpliciuscula (Wahlenb.) Mack., 1923 (cd_nom 104582)
+- Schoenus monoicus Sm., 1805 (cd_nom 121579)

@@ -19,3 +19,8 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Lepidium pubescens Griseb. (cd_nom 105668)
+- Nasturtium bonariense (L.) Kuntze, 1891 (cd_nom 109399)
+- Thlaspi bonariense (L.) Poir., 1806 (cd_nom 126335)

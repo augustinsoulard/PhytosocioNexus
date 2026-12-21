@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Amarenus flavus (C.Presl) C.Presl, 1832 (cd_nom 82055)
+- Chrysaspis dubia (Sibth.) Desv., 1818 (cd_nom 91090)
+- Chrysaspis dubia Greene, 1827 (cd_nom 91091)
+- Trifolium filiforme auct. non L., 1753 (cd_nom 127303)
+- Trifolium filiforme subsp. dubium (Sibth.) Gams, 1923 (cd_nom 141851)
+- Trifolium filiforme subsp. minus (Sm.) Bonnier & Layens, 1894 (cd_nom 141853)
+- Trifolium flavum C.Presl, 1826 (cd_nom 127308)
+- Trifolium luteolum Schur, 1877 (cd_nom 127374)
+- Trifolium minus Sm., 1802 (cd_nom 127391)
+- Trifolium praticola Sennen, 1936 (cd_nom 127440)

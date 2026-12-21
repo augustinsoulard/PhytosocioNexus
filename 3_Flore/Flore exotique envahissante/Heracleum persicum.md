@@ -34,3 +34,6 @@ sources:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Heracleum persicum Desf., 1829 (cd_nom 160258)

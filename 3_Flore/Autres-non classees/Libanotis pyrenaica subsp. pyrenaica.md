@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Libanotis pyrenaica subsp. eulibanotis O.Schwarz, 1949 (cd_nom 137277)
+- Libanotis pyrenaica var. libanotis (L.) Reduron, 2007 (cd_nom 613694)
+- Libanotis pyrenaica var. pyrenaica (L.) O.Schwarz, 1949 (cd_nom 613695)
+- Seseli libanotis subsp. libanotis (L.) W.D.J.Koch, 1824 (cd_nom 141039)

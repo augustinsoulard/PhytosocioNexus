@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Androsace maxima subsp. maxima L., 1753 (cd_nom 131375)
+- Androsace tauscheri Gand., 1876 (cd_nom 82537)
+- Androsace torrepandoi Gand., 1876 (cd_nom 82540)
+- Androsace turczaninovii Freyn, 1890 (cd_nom 82541)
+- Aretia maxima (L.) Bubani, 1897 (cd_nom 83695)
+- Primula maxima (L.) Kuntze, 1891 (cd_nom 115895)

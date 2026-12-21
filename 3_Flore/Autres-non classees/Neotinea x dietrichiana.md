@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Orchis x austriaca A.Kern., 1864 (cd_nom 111034)
+- Orchis x dietrichiana Bogenh., 1850 (cd_nom 111068)

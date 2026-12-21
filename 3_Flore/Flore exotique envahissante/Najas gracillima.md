@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Najas indica var. gracillima A.Braun ex Engelm., 1868 (cd_nom 1050496)

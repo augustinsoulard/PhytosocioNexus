@@ -35,3 +35,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Albersia blitum (L.) Kunth, 1838 (cd_nom 81005)
+- Albersia viridis Friche-Joset & Montandon, 1856 (cd_nom 81010)
+- Amaranthus alius E.H.L. Krause, 1915 (cd_nom 81956)
+- Amaranthus diffusus Dulac, 1867 (cd_nom 81980)
+- Amaranthus minor Gray, 1821 (cd_nom 82003)
+- Amaranthus viridis auct. non L., 1763 (cd_nom 82034)
+- Blitum majus Scop., 1771 (cd_nom 86114)
+- Euxolus blitum (L.) Gren., 1869 (cd_nom 97865)
+- Euxolus viridis auct. non (L.) Moq., 1849 (cd_nom 618728)
+- Glomeraria blitum (L.) Cav., 1803 (cd_nom 884173)

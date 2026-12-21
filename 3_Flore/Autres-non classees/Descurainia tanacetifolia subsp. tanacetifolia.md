@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hugueninia tanacetifolia subsp. tanacetifolia (L.) Rchb., 1832 (cd_nom 136693)

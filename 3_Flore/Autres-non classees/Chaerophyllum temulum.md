@@ -36,3 +36,12 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Bellia temulenta (L.) Bubani, 1899 (cd_nom 85718)
+- Chaerophyllum temulentum L., 1755 (cd_nom 90354)
+- Myrrhis temula (L.) All., 1785 (cd_nom 109166)
+- Myrrhis temulenta Sm. (cd_nom 109167)
+- Polgidon temulum (L.) Raf., 1840 (cd_nom 114489)
+- Scandix nutans Moench, 1794 (cd_nom 121447)
+- Scandix temula (L.) Roth, 1788 (cd_nom 121456)

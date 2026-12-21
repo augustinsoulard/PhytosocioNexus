@@ -36,3 +36,21 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Pinus borealis Salisb., 1796 (cd_nom 113646)
+- Pinus fominii Kondr., 1950 (cd_nom 113662)
+- Pinus hamata (Steven) Sosn., 1925 (cd_nom 113666)
+- Pinus kochiana Klotzsch ex K.Koch, 1849 (cd_nom 113669)
+- Pinus rubra Mill., 1768 (cd_nom 113697)
+- Pinus sylvestris f. fruticosa Borbás, 1874 (cd_nom 149502)
+- Pinus sylvestris subsp. scotica (Beissn.) E.F.Warb., 1952 (cd_nom 138855)
+- Pinus sylvestris var. catalaunica Gaussen (cd_nom 620171)
+- Pinus sylvestris var. fastigiata Carrière, 1856 (cd_nom 149501)
+- Pinus sylvestris var. fruticosa (Borbás) Rouy, 1913 (cd_nom 1047709)
+- Pinus sylvestris var. hamata Steven, 1838 (cd_nom 149503)
+- Pinus sylvestris var. patula Rouy, 1913 (cd_nom 149504)
+- Pinus sylvestris var. rubra (Mill.) Cariot, 1879 (cd_nom 149505)
+- Pinus sylvestris var. rubra (Mill.) Reichard, 1780 (cd_nom 1047707)
+- Pinus sylvestris var. scotica Beissn., 1884 (cd_nom 1047708)
+- Pinus sylvestris var. sylvestris L., 1753 (cd_nom 1047706)

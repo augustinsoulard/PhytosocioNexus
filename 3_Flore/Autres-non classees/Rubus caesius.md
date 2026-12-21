@@ -37,3 +37,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Rubus fruticosus subsp. caesius (L.) Bonnier & Layens, 1894 (cd_nom 140195)
+- Rubus humilis Bubani, 1899 (cd_nom 119140)
+- Rubus ligerinus Genev., 1860 (cd_nom 119190)
+- Rubus mitissimus Genev., 1869 (cd_nom 119218)
+- Rubus rivalis Genev., 1869 (cd_nom 119303)
+- Selnorition caesium (L.) Raf., 1838 (cd_nom 122408)

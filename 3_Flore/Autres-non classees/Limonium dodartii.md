@@ -34,3 +34,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 7
 * **Texture** : 8
 * **Matière organique** : 3
+
+## Synonymes
+- Limonium binervosum sensu Pignatti, 1972 (cd_nom 106048)
+- Limonium binervosum sensu Pignatti & Guin., 1973 (cd_nom 619858)
+- Limonium binervosum subsp. dodartii (Girard) P.Fourn., 1937 (cd_nom 137292)
+- Limonium dodartii subsp. dodartii (Girard) Kuntze, 1891 (cd_nom 137299)
+- Statice dodartii Girard, 1842 (cd_nom 124881)

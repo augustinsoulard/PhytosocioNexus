@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Centaurea rhapontica auct. non L., 1753, sensu Lam., 1779 (cd_nom 89687)
+- Rhaponticum scariosum subsp. lamarckii (Dittrich) Greuter, 2003 (cd_nom 612555)
+- Stemmacantha rhapontica subsp. lamarckii Dittrich, 1990 (cd_nom 141465)

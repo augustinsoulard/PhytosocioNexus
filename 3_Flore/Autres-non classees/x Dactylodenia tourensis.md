@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- x Dactylitella tourensis (Godfery) Janch. ex Borsos & Soó, 1966 (cd_nom 130226)
+- x Nigrorchis tourensis Godfery, 1925 (cd_nom 130348)

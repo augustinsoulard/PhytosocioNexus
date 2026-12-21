@@ -52,3 +52,12 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aethiopis sclarea (L.) Fourr., 1869 (cd_nom 80353)
+- Aethiopis sclarea (L.) Opiz, 1852 (cd_nom 1028310)
+- Salvia altilabrosa Pau, 1918 (cd_nom 120621)
+- Salvia bracteata Sims, 1822 (cd_nom 120630)
+- Salvia lucana Cavara & Grande, 1913 (cd_nom 120666)
+- Salvia pamirica Gand., 1913 (cd_nom 120681)
+- Sclarea vulgaris Mill., 1768 (cd_nom 121821)

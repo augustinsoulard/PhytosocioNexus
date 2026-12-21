@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys elatior Gumpr. ex Paulus, 1996 (cd_nom 110382)
+- Ophrys fuciflora subsp. elatior (Gumpr. ex Paulus) R.Engel & Quentin, 1997 (cd_nom 138282)
+- Ophrys fuciflora subsp. elatior Gumpr., 1980 (cd_nom 138283)
+- Ophrys holosericea subsp. elatior Gumpr., 1983 (cd_nom 138301)

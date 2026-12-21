@@ -37,3 +37,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Ripselaxis herbacea (L.) Raf., 1838 (cd_nom 117831)
+- Salix herbacea var. macrophylla Ser., 1815 (cd_nom 151094)
+- Salix muscoides Gand., 1881 (cd_nom 120132)
+- Salix obovatifolia Gand., 1881 (cd_nom 120144)
+- Salix pumila Salisb., 1796 (cd_nom 120188)
+- Salix pyrenaeicola Gand., 1881 (cd_nom 120190)
+- Salix scrupea Gand., 1881 (cd_nom 120213)
+- Salix subemarginata Gand., 1881 (cd_nom 120233)
+- Salix viticulosa Gand., 1881 (cd_nom 120264)

@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Orobanche mariana A.Pujadas, 2007 (cd_nom 621577)
+- Orobanche mutelii var. stenosiphon Beck (cd_nom 621576)
+- Orobanche rosmarina Beck, 1922 (cd_nom 111654)
+- Phelipanche stenosiphon (Beck) Soják, 1972 (cd_nom 113101)

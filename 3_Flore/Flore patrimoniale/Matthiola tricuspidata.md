@@ -41,3 +41,9 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Cheiranthus tricuspidatus L., 1753 (cd_nom 90635)
+- Cheiranthus villosus Forssk., 1775 (cd_nom 90639)
+- Hesperis tricuspidata (L.) Lam., 1789 (cd_nom 101485)
+- Matthiola tricuspidata var. arcuata Lojac. ex Rouy & Foucaud, 1893 (cd_nom 148519)

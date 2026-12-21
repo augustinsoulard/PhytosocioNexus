@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Amelanchier aunieri Gand., 1875 (cd_nom 82098)
+- Amelanchier canadensis auct. non (L.) Medik., 1793 (cd_nom 618740)
+- Amelanchier grandiflora sensu Franco, 1968 (cd_nom 82100)
+- Amelanchier laevis auct. non Wiegand, 1912 (cd_nom 618741)

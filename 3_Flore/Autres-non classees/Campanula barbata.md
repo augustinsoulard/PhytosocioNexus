@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Campanula barbata var. strictipedunculata E.Thomas (cd_nom 145006)
+- Campanula firmiana Vand., 1771 (cd_nom 87643)
+- Marianthemum barbatum (L.) Schur, 1853 (cd_nom 107365)
+- Medium barbatum (L.) Spach, 1838 (cd_nom 107771)
+- Sikorea barbata (L.) Opiz, 1852 (cd_nom 123363)

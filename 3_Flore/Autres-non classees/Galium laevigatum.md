@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Galium sylvaticum subsp. laevigatum (L.) Arcang., 1882 (cd_nom 134942)

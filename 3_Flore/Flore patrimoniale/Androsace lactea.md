@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Androsace pauciflora Vill., 1787 (cd_nom 82522)
+- Primula lactea (L.) Lam., 1779 (cd_nom 115887)

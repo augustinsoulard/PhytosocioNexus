@@ -37,3 +37,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Carlina acanthifolia var. argentea Cariot & St.-Lag., 1889 (cd_nom 145245)
+- Carlina chandousse Vill., 1779 (cd_nom 89153)
+- Carlina utzka Hacq., 1782 (cd_nom 89179)
+- Chromatolepis magna Dulac, 1867 (cd_nom 91006)

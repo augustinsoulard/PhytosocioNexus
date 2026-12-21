@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Gladiolus boucheanus Schltdl., 1832 (cd_nom 100263)
+- Gladiolus communis subsp. palustris (Gaudin) Bonnier & Layens, 1894 (cd_nom 135084)
+- Gladiolus pratensis A.Dietr., 1833 (cd_nom 100280)
+- Gladiolus triphyllus Bertol., 1833 (cd_nom 100284)

@@ -36,3 +36,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Hordeum glaucum Steud., 1854 (cd_nom 102960)
+- Hordeum leporinum subsp. glaucum (Steud.) T.A.Booth & A.J.Richards, 1976 (cd_nom 136664)
+- Hordeum murinum var. pedicellatum Pau & Font Quer, 1927 (cd_nom 147750)
+- Hordeum stebbinsii Covas, 1949 (cd_nom 102993)

@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Narcissus minor auct. non L., 1762 (cd_nom 109274)
+- Narcissus provincialis Pugsley, 1939 (cd_nom 109296)

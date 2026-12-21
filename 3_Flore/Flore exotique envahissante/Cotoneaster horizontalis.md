@@ -51,3 +51,10 @@ sources:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Cotoneaster ascendens Flinck & B.Hylmö, 1966 (cd_nom 717149)
+- Cotoneaster atropurpureus Flinck & B.Hylmö, 1991 (cd_nom 92640)
+- Cotoneaster hjelmqvistii Flinck & B.Hylmö, 1991 (cd_nom 92662)
+- Cotoneaster horizontalis var. perpusillus C.K.Schneid., 1906 (cd_nom 619166)
+- Cotoneaster perpusillus (C.K.Schneid.) Flinck & B.Hylmö, 1966 (cd_nom 92693)

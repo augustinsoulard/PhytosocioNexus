@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurium perfoliatum (L.) E.H.L. Krause, 1903 (cd_nom 89850)
+- Chironia perfoliata (L.) Salisb., 1796 (cd_nom 90891)
+- Chlora connata Desv. ex Bubani, 1897 (cd_nom 90900)
+- Chlora perfoliata (L.) L., 1767 (cd_nom 90905)
+- Gentiana perfoliata L., 1753 (cd_nom 99921)
+- Seguiera perfoliata (L.) Kuntze, 1891 (cd_nom 122298)

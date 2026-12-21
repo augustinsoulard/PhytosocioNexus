@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Ciliaria aspera (L.) Haw., 1821 (cd_nom 91207)
+- Saxifraga aspera subsp. elongata (Gaudin) P.Fourn., 1936 (cd_nom 140600)
+- Saxifraga aspera var. elongata Gaudin (cd_nom 161309)
+- Saxifraga aspera var. genuina Gren. & Godr. (cd_nom 620600)
+- Saxifraga etrusca Pignatti, 1969 (cd_nom 121046)
+- Saxifraga hugueninii Brügger, 1886 (cd_nom 121081)
+- Saxifraga intermedia Hegetschw., 1822 (cd_nom 121089)

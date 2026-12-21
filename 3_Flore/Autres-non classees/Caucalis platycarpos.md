@@ -36,3 +36,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Caucalis barcinonensis Sennen (cd_nom 89377)
+- Caucalis bischoffii Koso-Pol., 1916 (cd_nom 89379)
+- Caucalis daucoides auct. non L., 1753 (cd_nom 89385)
+- Caucalis daucoides L., 1767 (cd_nom 89387)
+- Caucalis daucoides subsp. echinophora Domin, 1935 (cd_nom 154767)
+- Caucalis daucoides subsp. muricata (Godr.) Čelak., 1875 (cd_nom 154769)
+- Caucalis daucoides var. muricata Godr., 1848 (cd_nom 154315)
+- Caucalis lappula Grande, 1918 (cd_nom 89401)
+- Caucalis longepedunculata Sennen (cd_nom 89405)
+- Caucalis muricata Bisch., 1839 (cd_nom 89409)
+- Caucalis platycarpos var. muricata (Godr.) V.N.Tikhom., 1981 (cd_nom 613481)
+- Caucalis platycarpos var. platycarpos L., 1753 (cd_nom 613482)
+- Caucalis queraltii Sennen, 1916 (cd_nom 89420)
+- Conium royenii L., 1753 (cd_nom 92239)
+- Daucus caucalis E.H.L.Krause, 1904 (cd_nom 94505)
+- Daucus lappula Weber, 1780 (cd_nom 94525)
+- Daucus platycarpos (L.) Scop., 1771 (cd_nom 94543)

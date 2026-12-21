@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Laserpitium cynapiifolium (Viv. ex DC.) Salis, 1833 (cd_nom 105069)
+- Laserpitium panax subsp. cynapiifolium (Viv. ex DC.) Arcang., 1882 (cd_nom 137105)
+- Laserpitium panax var. glabratum Gren. & Godr., 1848 (cd_nom 619812)
+- Ligusticum cynapiifolium Viv. ex DC., 1830 (cd_nom 105925)

@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Olea communis Steud., 1821 (cd_nom 635146)
+- Olea gallica Mill., 1768 (cd_nom 110003)
+- Olea hispanica Mill., 1768 (cd_nom 110004)

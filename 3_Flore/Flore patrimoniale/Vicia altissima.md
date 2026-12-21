@@ -41,3 +41,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Vicia durandii Boiss., 1848 (cd_nom 129162)
+- Vicia polysperma Ten., 1826 (cd_nom 129282)

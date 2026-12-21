@@ -40,3 +40,7 @@ sources:
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 8
+
+## Synonymes
+- Lotus decumbens sensu H.J.Coste, 1901 (cd_nom 106659)
+- Lotus preslii Ten., 1838 (cd_nom 106705)

@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium endressii J.Gay, 1825 (cd_nom 127297)
+- Trifolium montanum proles endressii (J.Gay) Rouy, 1899 (cd_nom 154153)
+- Trifolium montanum var. endressii (J.Gay) P.Fourn., 1936 (cd_nom 152188)
+- Trifolium montanum var. gayanum Godr., 1849 (cd_nom 152190)

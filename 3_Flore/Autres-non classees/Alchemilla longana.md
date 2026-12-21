@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Alchemilla libericola S.E.Fröhner, 1965 p.p. (cd_nom 81118)
+- Alchemilla vulgaris subsp. longana (Buser) O.Bolòs & Vigo, 1974 (cd_nom 131113)

@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Leucosedum hirsutum (All.) Fourr., 1868 (cd_nom 105850)
+- Oreosedum hirsutum (All.) Grulich, 1984 (cd_nom 111244)
+- Rosularia hirsuta (All.) Eggli, 1988 (cd_nom 118878)
+- Sedum globiferum Pourr. ex Bubani, 1899 (cd_nom 122171)
+- Sedum hirsutum var. rubellum Merino, 1913 (cd_nom 151388)

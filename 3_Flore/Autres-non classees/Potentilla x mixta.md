@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Potentilla reptans subsp. mixta (Nolte ex W.D.J.Koch) Nyman, 1878 (cd_nom 139318)
+- Potentilla x gremlii Zimmeter, 1884 (cd_nom 115726)
+- Potentilla x italica Lehm., 1849 (cd_nom 115734)
+- Potentilla x murbeckii Domin, 1935 (cd_nom 115741)

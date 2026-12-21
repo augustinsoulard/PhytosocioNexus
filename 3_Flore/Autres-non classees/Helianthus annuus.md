@@ -36,3 +36,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Helianthus annuus subsp. annuus L., 1753 (cd_nom 135249)
+- Helianthus annuus subsp. jaegeri (Heiser) Heiser, 1955 (cd_nom 773544)
+- Helianthus annuus subsp. lenticularis (Douglas) Cockerell (cd_nom 773545)
+- Helianthus annuus subsp. texanus Heiser, 1954 (cd_nom 773546)
+- Helianthus annuus var. lenticularis (Douglas) Steyerm. (cd_nom 772409)
+- Helianthus aridus Rydb., 1905 (cd_nom 101028)
+- Helianthus cultus Wenzlaff, 1941 (cd_nom 101030)
+- Helianthus erythrocarpus Bartl., 1840 (cd_nom 101034)
+- Helianthus giganteus Lour., 1790 (cd_nom 101036)
+- Helianthus indicus L., 1767 (cd_nom 101038)
+- Helianthus jaegeri Heiser, 1948 (cd_nom 771454)
+- Helianthus lenticularis Douglas, 1829 (cd_nom 633930)
+- Helianthus multiflorus Hook., 1803 (cd_nom 101043)
+- Helianthus platycephalus Cass., 1821 (cd_nom 101048)
+- Helianthus ruderalis Wenzlaff, 1941 (cd_nom 101050)

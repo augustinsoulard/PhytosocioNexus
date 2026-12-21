@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Chrysanthemum perpusillum Loisel., 1809 (cd_nom 91065)
+- Cotula pygmaea Poir., 1811 (cd_nom 92726)

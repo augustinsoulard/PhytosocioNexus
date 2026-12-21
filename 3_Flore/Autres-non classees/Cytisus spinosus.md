@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Calicotome fontanesii Rothm., 1949 (cd_nom 87445)
+- Calicotome spinosa (L.) Link, 1822 (cd_nom 87446)
+- Calicotome spinosa subsp. ligustica Rouy, 1897 (cd_nom 132423)
+- Calicotome spinosa subsp. spinosa (L.) Link, 1822 (cd_nom 612422)
+- Calicotome spinosa var. leptocarpa Pau, 1934 (cd_nom 144984)
+- Calicotome spinosa var. opistholepis Rothm., 1943 (cd_nom 144985)
+- Genista spinosa (L.) Pollini, 1822 (cd_nom 979966)
+- Laburnum spinosum (L.) J.Presl, 1846 (cd_nom 104720)
+- Spartium spinosum L., 1753 (cd_nom 124470)

@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Picridium istriacum Gand., 1883 (cd_nom 113453)
+- Picridium lesbiacum Candargy, 1898 (cd_nom 113454)
+- Picridium mixtum Gand., 1883 (cd_nom 113455)
+- Picridium picroides (L.) H.Karst., 1883 (cd_nom 113456)
+- Picridium rupestre Pomel, 1874 (cd_nom 113457)
+- Picridium sadleri Gand., 1883 (cd_nom 113458)
+- Picridium vulgare Desf., 1799 (cd_nom 113459)
+- Reichardia hypochoeriformis Ginzb. (cd_nom 117424)
+- Reichardia integrifolia Moench, 1794 (cd_nom 117425)
+- Scorzonera picroides L., 1753 (cd_nom 121974)
+- Scorzonera variifolia Salisb., 1796 (cd_nom 121987)
+- Sonchus chondrilloides Sm., 1833 (cd_nom 124237)
+- Sonchus picroides (L.) Lam., 1792 (cd_nom 124267)

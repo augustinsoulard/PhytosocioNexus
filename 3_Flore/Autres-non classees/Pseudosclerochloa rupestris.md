@@ -36,3 +36,18 @@ auteurs:
 * **Salinité** : 3
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Atropis procumbens (Curtis) Thurb., 1880 (cd_nom 85165)
+- Atropis procumbens K.Richt., 1890 (cd_nom 620363)
+- Festuca procumbens (Curtis) Kunth, 1829 (cd_nom 98465)
+- Glyceria procumbens (Curtis) Sm., 1824 (cd_nom 100401)
+- Glyceria procumbens (Curtis) Dumort., 1824 (cd_nom 161899)
+- Glyceria rupestris (With.) E.S.Marshall, 1908 (cd_nom 100405)
+- Panicularia procumbens (Curtis) Kuntze, 1891 (cd_nom 112083)
+- Poa dura Clairv., 1811 (cd_nom 114189)
+- Poa procumbens Curtis, 1798 (cd_nom 114333)
+- Poa rupestris With., 1796 (cd_nom 114368)
+- Puccinellia procumbens (Curtis) Druce, 1926 (cd_nom 116357)
+- Puccinellia rupestris (With.) Fernald & Weath., 1916 (cd_nom 116361)
+- Sclerochloa procumbens (Curtis) P.Beauv., 1812 (cd_nom 121867)

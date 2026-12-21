@@ -15,3 +15,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Protection** : régionale
+
+## Synonymes
+- Zostera marina var. stenophylla Asch. & Graebn., 1897 (cd_nom 621059)

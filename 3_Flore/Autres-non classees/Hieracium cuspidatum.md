@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium insuetum subsp. cuspidatum (Jord. ex Boreau) Zahn, 1923 (cd_nom 135773)
+- Hieracium laevigatum subsp. cuspidatum (Jord. ex Boreau) P.Fourn., 1928 (cd_nom 135834)

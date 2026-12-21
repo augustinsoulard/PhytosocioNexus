@@ -14,3 +14,9 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Eurhynchium circinatum (Brid.) Schimp., 1854 (cd_nom 5927)
+- Scorpidium circinatum (cd_nom 5928)
+- Scorpiurium arcinatum (cd_nom 5929)
+- Thamnium cossyrense var. melitense Bott., 1907 (cd_nom 436172)

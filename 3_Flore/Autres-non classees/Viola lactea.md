@@ -34,3 +34,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Viola biturigiensis Boreau ex Déségl., 1863 (cd_nom 129522)
+- Viola canina subsp. lactea (Sm.) Syme, 1864 (cd_nom 142308)
+- Viola canina subsp. lancifolia (Thore) Wigand, 1859 (cd_nom 142309)
+- Viola canina subsp. lusitanica (Brot.) Rouy & Foucaud, 1896 (cd_nom 142311)
+- Viola canina var. major Rouy & Foucaud, 1896 (cd_nom 152523)
+- Viola canina var. pumiliformis Rouy & Foucaud, 1896 (cd_nom 152525)
+- Viola lancifolia Thore, 1803 (cd_nom 129603)
+- Viola lusitana Brot., 1816 (cd_nom 129612)
+- Viola lusitanica Brot., 1804 (cd_nom 129613)
+- Viola montana var. lactea (Sm.) Ging., 1824 (cd_nom 152545)

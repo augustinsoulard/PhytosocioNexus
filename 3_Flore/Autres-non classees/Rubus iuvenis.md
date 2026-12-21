@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Rubus serpens proles viridis Boulay, 1900 (cd_nom 153915)
+- Rubus viridis Kaltenb., 1845 (cd_nom 119387)

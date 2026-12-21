@@ -19,3 +19,10 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Leucopitys excelsa Nieuwl., 1913 (cd_nom 105845)
+- Pinus chylla Lodd., 1836 (cd_nom 113652)
+- Pinus excelsa Wall. ex D. Don., 1824 (cd_nom 113659)
+- Pinus griffithii McClell., 1849 (cd_nom 113664)
+- Strobus excelsa Nieuwl., 1913 (cd_nom 719164)

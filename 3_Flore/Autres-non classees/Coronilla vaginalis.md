@@ -36,3 +36,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 2
+
+## Synonymes
+- Coronilla vaginalis subsp. hercegovinica Freyn, 1890 (cd_nom 133437)

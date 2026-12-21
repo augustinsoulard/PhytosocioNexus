@@ -40,3 +40,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Centaurea balbisiana Soldano, 1986 (cd_nom 89529)
+- Centaurea balbisiana subsp. balbisiana Soldano, 1986 (cd_nom 132876)
+- Centaurea procumbens Balb., 1809 (cd_nom 89675)
+- Jacea procumbens Holub, 1973 (cd_nom 103975)

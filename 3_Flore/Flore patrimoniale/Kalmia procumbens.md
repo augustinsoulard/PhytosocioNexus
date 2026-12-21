@@ -13,8 +13,6 @@ date_maj: "2026-11-26"
 * **Syntaxon (Baseflor)** : Kalmio procumbentis–Vaccinietea uliginosi subsp. microphylli Eggler 1952 ex Schubert 1960
 * **Écologie (Baseflor)** : landines chionophobes, acidophiles, arctico-alpines, climaciques
 
-Syn : Loiseleuria procumbens
-
 ## Répartition
 
 ![Carte de répartition départementale](https://s09.swdrive.fr/public.php/dav/files/xce75wj8JdKNQHq/Kalmia%20procumbens.png)
@@ -41,3 +39,12 @@ Syn : Loiseleuria procumbens
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Azalea procumbens L., 1753 (cd_nom 85461)
+- Chamaecistus procumbens (L.) Kuntze, 1891 (cd_nom 90408)
+- Chamaecistus serpyllifolius Gray, 1821 (cd_nom 90409)
+- Chamaeledon procumbens (L.) Link, 1821 (cd_nom 90441)
+- Kalmia procumbens (L.) Gift, Kron & P.F. Stevens, 2002 (cd_nom 610668)
+- Loiseleuria procumbens (L.) Desv., 1813 (cd_nom 106457)
+- Loiseleuria procumbens

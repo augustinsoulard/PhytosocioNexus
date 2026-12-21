@@ -43,10 +43,10 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M J J A **S** **O** **N** D
 
-**Impacts écologiques** : **D'après la bibliographie : **La canne à sucre fourragère peut envahir des milieux naturels ou semi-naturels, surtout s'ils ont été perturbés (pâturage intensif, feux, etc.). Elle peut former des stations denses et participer à la réduction locale de la biodiversité en espèces végétales indigènes. Elle limite le recrutement de ces espèces et empêche la succession biologique en milieux forestiers. De plus, elle favorise les incendies et résiste bien à ceux-ci.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **La canne à sucre fourragère peut envahir des cultures vivrières (ananas, blé, canne à sucre, café, caoutchouc, coton, millet, riz, soja, sorgho, thé), fourragères, horticoles ou sylvicoles. C'est un hôte de certains ravageurs ou maladies des cultures. Elle peut également envahir des pâturages (mais reste peu appétente pour le bétail). En Inde, des agriculteurs ont dû abandonner leurs terres envahies pour lesquelles la remise en état n'était pas rentable (trop difficile et chère).
-**Aspects positifs** : **D'après la bibliographie : **La canne à sucre fourragère est utilisée pour l'amélioration des variétés de canne à sucre cultivée. Elle peut également être utilisée comme fourrage (notamment pour la production d'ensilage), pour lutter contre l'érosion des sols, comme matériel de chaume, pour la production de papier, ou comme paillis. Les jeunes pousses sont comestibles et elle est utilisée comme plante médicinale.
+**Impacts écologiques** : **D'après la bibliographie:** La canne à sucre fourragère peut envahir des milieux naturels ou semi-naturels, surtout s'ils ont été perturbés (pâturage intensif, feux, etc.). Elle peut former des stations denses et participer à la réduction locale de la biodiversité en espèces végétales indigènes. Elle limite le recrutement de ces espèces et empêche la succession biologique en milieux forestiers. De plus, elle favorise les incendies et résiste bien à ceux-ci.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** La canne à sucre fourragère peut envahir des cultures vivrières (ananas, blé, canne à sucre, café, caoutchouc, coton, millet, riz, soja, sorgho, thé), fourragères, horticoles ou sylvicoles. C'est un hôte de certains ravageurs ou maladies des cultures. Elle peut également envahir des pâturages (mais reste peu appétente pour le bétail). En Inde, des agriculteurs ont dû abandonner leurs terres envahies pour lesquelles la remise en état n'était pas rentable (trop difficile et chère).
+**Aspects positifs** : **D'après la bibliographie:** La canne à sucre fourragère est utilisée pour l'amélioration des variétés de canne à sucre cultivée. Elle peut également être utilisée comme fourrage (notamment pour la production d'ensilage), pour lutter contre l'érosion des sols, comme matériel de chaume, pour la production de papier, ou comme paillis. Les jeunes pousses sont comestibles et elle est utilisée comme plante médicinale.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** la canne à sucre fourragère en milieux naturels et semi-naturels (ne pas la rejeter dans la nature).
@@ -57,7 +57,7 @@ Le **bâchage** du sol durant 3 à 4 mois après avoir enlevé les parties aéri
 
 Un **arrachage mécanique** peut être réalisé pour éliminer la canne à sucre fourragère pour des petites populations. Il faut enlever l'intégralité des rhizomes et des tiges car ceux-ci peuvent repartir, puis surveiller le site envahi tous les ans et arracher toute nouvelle plantule, jusqu'à épuisement de la banque de graines du sol. L'arrachage ne doit pas être réalisé lorsque les plantes sont en fleurs pour éviter de disperser les graines.
 
-Le** labour profond** peut être utilisé pour éviter le développement de la canne à sucre fourragère dans les cultures. Cependant, il peut parfois avoir l'effet inverse et favoriser sa régénération par les rhizomes ou la banque de graines du sol.
+Le **labour profond** peut être utilisé pour éviter le développement de la canne à sucre fourragère dans les cultures. Cependant, il peut parfois avoir l'effet inverse et favoriser sa régénération par les rhizomes ou la banque de graines du sol.
 
 L'**inondation** des parcelles envahies, quand cela est possible, est une technique permettant de limiter les populations de canne à sucre fourragère dans les cultures.
 - **Méthodes de contrôle ou d’éradication chimiques** : Des herbicides (amitrole, atrazine, bromacil, dalapon, fluazifop-buthyl, glyphosate, haloxyfop-méthyl, oxyfluorfen, paraquat, etc.) ont parfois été utilisés pour lutter contre la canne à sucre fourragère, avec des résultats variables. **Attention! l’utilisation d’herbicides est interdite à moins de 5 m d’un cours d’eau ou d’une zone de captage et inappropriée en sites naturels. Les méthodes de lutte chimique ont des impacts négatifs sur l’environnement et la santé humaine : il est indispensable de privilégier des méthodes alternatives.** De plus, il est nécessaire de se tenir au courant de la législation en vigueur en matière d'utilisation de produits phytosanitaires : http://e-phy.agriculture.gouv.fr/
@@ -82,9 +82,9 @@ Le coût de la gestion de la canne à sucre fourragère dans les plantations syl
 - **Hammond B.W., 1999**. *Saccharum spontaneum* (Gramineae) in Panama: The physiology and ecology of invasion. *Journal of Sustainable Forestry,* 8: 23-38 **Joo Kim T., Montagnini F., Dent D., 2008**. Rehabilitating abandoned pastures in Panama: control of the invasive exotic grass,* Saccharum spontaneum* L., using artificial shade treatments. *Journal of sustainable forestry,* 26: 192-203
 - **USDA. 2016**. Weed risk assessment for *Saccharum spontaneum* L. (*Poaceae*) - Wild sugarcane. United States Department of Agriculture. 27 p.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Saccharum spontaneum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Saccharum spontaneum* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=119774)
 
@@ -105,3 +105,18 @@ Le coût de la gestion de la canne à sucre fourragère dans les plantations syl
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Imperata spontanea (L.) P.Beauv., 1812 (cd_nom 103565)
+- Saccharum arenicola Ohwi, 1947 (cd_nom 119757)
+- Saccharum biflorum Forssk., 1775 (cd_nom 119758)
+- Saccharum caducum Tausch, 1836 (cd_nom 119759)
+- Saccharum canaliculatum Roxb., 1820 (cd_nom 119760)
+- Saccharum insulare Brongn., 1831 (cd_nom 119763)
+- Saccharum palisotii Tausch, 1836 (cd_nom 119766)
+- Saccharum propinquum Steud., 1854 (cd_nom 119767)
+- Saccharum punctatum Schumach., 1827 (cd_nom 119768)
+- Saccharum semidecumbens Roxb., 1820 (cd_nom 119770)
+- Saccharum speciosissimum Tausch, 1836 (cd_nom 119773)
+- Saccharum spontaneum subsp. biflorum (Forssk.) Pilg., 1915 (cd_nom 140408)
+- Saccharum spontaneum subsp. luzonicum Hack., 1889 (cd_nom 140409)

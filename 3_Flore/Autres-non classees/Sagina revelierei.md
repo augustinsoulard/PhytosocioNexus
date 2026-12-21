@@ -37,3 +37,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 9
+
+## Synonymes
+- Alsinella subulata (Sw.) Bubani, 1901 (cd_nom 81815)
+- Phaloe subulata (Sw.) Dumort., 1827 (cd_nom 113049)
+- Sagina alexandrae Iamonico, 2016 (cd_nom 994505)
+- Sagina subulata (Sw.) C. Presl, 1826 (cd_nom 119831)
+- Sagina subulata 'Hortensis' (cd_nom 718855)
+- Sagina subulata subsp. revelierei (Jord. & Fourr.) Rouy & Foucaud, 1896 (cd_nom 140430)
+- Sagina subulata subsp. subulata (Sw.) C.Presl, 1826 (cd_nom 140431)
+- Sagina subulata var. glabrata Gillot (cd_nom 151044)
+- Sagina subulata var. gracilis Foucaud & Simon (cd_nom 151045)
+- Sagina subulata var. pygmaea Samp. (cd_nom 811075)
+- Sagina subulata var. revelierei (Jord. & Fourr.) P.Fourn., 1936 (cd_nom 151046)
+- Sagina subulata var. subulata (Sw.) C.Presl, 1826 (cd_nom 151047)
+- Spergella subulata (Sw.) Rchb., 1832 (cd_nom 124498)
+- Spergula subulata Sw., 1789 (cd_nom 124536)

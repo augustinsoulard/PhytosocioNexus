@@ -32,3 +32,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 9
+
+## Synonymes
+- Dimeria fragrans Raf., 1817 (cd_nom 95006)
+- Hierochloe borealis var. fragrans (Willd.) Nyman, 1865 (cd_nom 147692)
+- Hierochloe fragrans (Willd.) Roem. & Schult., 1817 (cd_nom 102792)
+- Hierochloe odorata subsp. fragrans (Willd.) Nyman, 1882 (cd_nom 136637)
+- Hierochloe odorata subsp. fragrans K.Richt., 1890 (cd_nom 136638)
+- Hierochloe odorata var. diffusa Uechtr. ex Fiek, 1881 (cd_nom 147693)
+- Holcus fragrans Willd., 1806 (cd_nom 102896)
+- Savastana odorata var. fragrans (Willd.) Farw., 1920 (cd_nom 151201)

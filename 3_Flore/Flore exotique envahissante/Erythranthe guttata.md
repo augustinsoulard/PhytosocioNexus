@@ -44,11 +44,11 @@ sources:
 **Phénologie** :
 - **Floraison** : J F M A M **J** **J** **A** **S** O N D
 
-**Impacts écologiques** : **D'après la bibliographie : ***Erythranthe guttata* a un impact négatif sur les habitats et les organismes indigènes où cette plante s'est installée : il modifie la composition du sol, en augmentant les taux de carbone et d'azote. L'espèce peut former des tapis denses, ce qui diminue la richesse spécifique du milieu (par exclusion compétitive).
+**Impacts écologiques** : **D'après la bibliographie:** *Erythranthe guttata* a un impact négatif sur les habitats et les organismes indigènes où cette plante s'est installée : il modifie la composition du sol, en augmentant les taux de carbone et d'azote. L'espèce peut former des tapis denses, ce qui diminue la richesse spécifique du milieu (par exclusion compétitive).
 
 L'espèce est capable de coloniser le bord des routes humides et les zones adjacentes.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : ***Erythranthe guttata* peut envahir les fossés de drainage et son retrait engendre donc des coûts importants.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** *Erythranthe guttata* peut envahir les fossés de drainage et son retrait engendre donc des coûts importants.
 
 **Gestion** :
 - **Prévention** : Ne pas planter cette espèce, surtout en milieux naturels et semi-naturels. Il n'y a actuellement aucun retour d'expériences connu avec des mesures de gestion spécifiques à l'espèce.
@@ -77,9 +77,9 @@ Après avoir entrepris des actions de gestion, la zone doit être surveillée du
 - **Truscott A-M., Palmer S. C. F., Soulsby C., Westaway S., Hulme P. E., 2008.** Consequences of invasion by the alien plant *Mimulus guttatus* on the species composition and soil properties of riparian plant communities in Scotland. Perspectives in Plant Ecology, *Evolution and Systematics,* 10: 231-240.
 - **Val'hor, 2020.** *Mimulus guttatus *[en ligne]. Code de conduite plantes envahissantes. https://www.codeplantesenvahissantes.fr/plantes-concernees/ (page consultée le 28/04/2020)
 
-**Citation recommandée** : **CBNMed, 2021**. Erythranthe guttata [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Erythranthe guttata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MR, PB, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=717180)
 
@@ -102,3 +102,10 @@ Après avoir entrepris des actions de gestion, la zone doit être surveillée du
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Mimulus equinus Greene, 1906 (cd_nom 108578)
+- Mimulus grandiflorus Howell, 1901 (cd_nom 108579)
+- Mimulus guttatus Fisch. ex DC., 1813 (cd_nom 108580)
+- Mimulus langsdorffii Donn ex Greene, 1895 (cd_nom 108581)
+- Mimulus luteus auct. non L., 1763, sensu H.J.Coste, 1904 (cd_nom 108582)

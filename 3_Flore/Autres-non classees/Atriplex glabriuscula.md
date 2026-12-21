@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 7
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Atriplex babingtonii var. prostrata sensu P.Fourn., 1935 (cd_nom 144063)
+- Atriplex patula subsp. glabriuscula (Edmondston) Hall & Clem., 1923 (cd_nom 131952)

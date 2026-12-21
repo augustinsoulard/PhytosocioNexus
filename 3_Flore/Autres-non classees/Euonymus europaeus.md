@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Euonymus angustifolius Clairv., 1811 (cd_nom 97894)
+- Euonymus bulgaricus Velen., 1891 (cd_nom 97895)
+- Euonymus europaeus var. intermedius Gaudin (cd_nom 146605)
+- Euonymus europaeus var. macrophyllus Rchb. (cd_nom 146607)
+- Euonymus floribundus Steven, 1856 (cd_nom 97897)
+- Euonymus multiflorus Opiz ex Bercht., 1838 (cd_nom 97901)
+- Euonymus vulgaris Mill., 1768 (cd_nom 97903)
+- Evonymus europaeus L., 1753 (cd_nom 97896)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Oleo - Lentiscetum provinciale Molin. 1954.
 
 
 **Description :** Végétation arbustive, haute de 0.5-3 m, dense, souvent anémomorphosée en situation littorale, dominée par Pistacia lentiscus ou Myrtus communis où s'enchevêtrent fréquemment des lianes sclérophylles et en particulier Smilax aspera. Le recouvrement est presque total mais la physionomie varie selon les situations topographiques et l'exposition aux embruns.
@@ -24,3 +23,6 @@ Chorologie BdR (13) : Calanques, formations appauvries sur les îles des archipe
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Myrto%20communis-Pistacietum%20lentisci.png)
+
+## Synonymes
+- Oleo - Lentiscetum provinciale Molin. 1954

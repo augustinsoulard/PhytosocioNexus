@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Hecatonia alpestris (L.) Schur, 1866 (cd_nom 100772)
+- Leuconoe alpestris (L.) Fourr., 1868 (cd_nom 105843)
+- Ranunculus alpestris proles traunfellneri sensu Bonnier, 1914 (cd_nom 161212)
+- Ranunculus alpestris proles traunsfellneri sensu Rouy & Foucaud, 1893 (cd_nom 153791)
+- Ranunculus alpestris subsp. alpestris L., 1753 (cd_nom 139614)
+- Ranunculus alpestris subsp. traunfellneri sensu P.Fourn., 1936 (cd_nom 139615)
+- Ranunculus alpestris var. ambiguus Brügger ex Rouy & Foucaud, 1893 (cd_nom 150417)

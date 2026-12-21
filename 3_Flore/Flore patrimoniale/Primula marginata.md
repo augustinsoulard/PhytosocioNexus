@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Auricula crenata Spach, 1838 (cd_nom 85180)
+- Primula crenata Lam., 1792 (cd_nom 115859)
+- Primula microcalyx Lehm., 1817 (cd_nom 115896)

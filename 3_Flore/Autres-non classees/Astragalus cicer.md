@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Astragaloides cicera (L.) Moench, 1794 (cd_nom 84786)
+- Astragalus canescens Kit. ex Jáv., 1926 (cd_nom 84811)
+- Astragalus cicerinus St.-Lag., 1880 (cd_nom 84818)
+- Astragalus mucronatus DC., 1802 (cd_nom 84872)
+- Astragalus pseudocicer Opiz, 1821 (cd_nom 84887)
+- Astragalus vesicarius Lam., 1779 (cd_nom 84921)
+- Cystium cicer (L.) Steven, 1856 (cd_nom 94054)
+- Glaux astragaloides Medik., 1787 (cd_nom 100302)
+- Tragacantha cicer (L.) Kuntze, 1891 (cd_nom 126969)

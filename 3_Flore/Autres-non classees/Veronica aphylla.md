@@ -38,3 +38,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Azurinia aphylla (L.) Fourr., 1869 (cd_nom 85471)
+- Cardia aphylla (L.) Dulac, 1867 (cd_nom 88017)
+- Veronica aphylla var. nudicaulis Rouy, 1909 (cd_nom 152387)
+- Veronica depauperata Waldst. & Kit., 1812 (cd_nom 128849)
+- Veronica grandiflora Bubani, 1897 (cd_nom 128877)
+- Veronica longistyla Ball, 1850 (cd_nom 128909)
+- Veronica nudicaulis Lam., 1779 (cd_nom 128931)
+- Veronica subacaulis Lam., 1791 (cd_nom 129012)

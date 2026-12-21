@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Arabis dauriensis Amo, 1873 (cd_nom 83318)
+- Arabis verna var. dasycarpa Godr. ex Rouy & Foucaud, 1893 (cd_nom 143746)
+- Arabis violacea Moench, 1794 (cd_nom 83424)
+- Hesperis verna L., 1753 (cd_nom 101488)
+- Turrita vernalis Bubani, 1901 (cd_nom 128000)
+- Turritis purpurea Lam., 1779 (cd_nom 128027)

@@ -29,3 +29,6 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Elymus repens subsp. repens (L.) Gould, 1947 (cd_nom 159500)

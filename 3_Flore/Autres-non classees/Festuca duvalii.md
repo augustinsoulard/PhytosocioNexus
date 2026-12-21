@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Festuca duvalii (St.-Yves) Stohr, 1955 (cd_nom 98206)
+- Festuca ovina var. duvalii St.-Yves, 1924 (cd_nom 146876)
+- Festuca sulcata var. duvalii (St.-Yves) P.Fourn., 1928 (cd_nom 147035)

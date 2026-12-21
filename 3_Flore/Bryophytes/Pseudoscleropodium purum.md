@@ -15,3 +15,7 @@ date_maj: "2026-11-26"
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Hypnum purum L. ex Hedw., 1801 (cd_nom 5923)
+- Scleropodium purum (Hedw.) Limpr., 1896 (cd_nom 5921)

@@ -18,3 +18,8 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Dianthus fallens Timb.-Lagr. (cd_nom 159461)
+- Dianthus tener subsp. fallens (Timb.-Lagr.) Nyman, 1878 (cd_nom 155091)
+- Dianthus x requienoides H.Lév., 1915 (cd_nom 94882)

@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Carduus acanthifolius Lam., 1785 (cd_nom 88055)
+- Carduus dissectus Vill., 1788 (cd_nom 88110)
+- Carduus glomeratus Lam., 1779 (cd_nom 88123)
+- Carduus oleraceus (L.) Vill., 1788 (cd_nom 88169)
+- Cirsium amplum Gand., 1875 (cd_nom 91283)
+- Cirsium frayi Gand., 1875 (cd_nom 91334)
+- Cirsium subalatum Gaudin, 1829 (cd_nom 91414)
+- Cirsium variabile Moench, 1794 (cd_nom 91426)
+- Cnicus oleraceus L., 1753 (cd_nom 91980)
+- Cnicus pratensis Lam., 1779 (cd_nom 91985)
+- Cynara colorata Stokes, 1812 (cd_nom 93784)
+- Onotrophe oleracea (L.) Cass., 1825 (cd_nom 110301)
+- Serratula oleracea (L.) Neck., 1805 (cd_nom 122964)

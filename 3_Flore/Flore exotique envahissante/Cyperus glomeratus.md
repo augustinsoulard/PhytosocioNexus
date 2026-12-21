@@ -52,3 +52,8 @@ sources:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Chlorocyperus glomeratus (L.) Palla, 1901 (cd_nom 90933)
+- Cyperus cinnamoneus Retz., 1786 (cd_nom 93908)
+- Pycreus glomeratus (L.) Hayek, 1932 (cd_nom 116481)

@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 2
+
+## Synonymes
+- Helxine soleirolii Req., 1825 (cd_nom 101232)
+- Parietaria soleirolii (Req.) Spreng., 1827 (cd_nom 112416)
+- Soleirolia corsica Gaudich., 1830 (cd_nom 124145)
+- Soleirolia repens Kuntze, 1891 (cd_nom 124146)

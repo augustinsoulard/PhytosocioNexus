@@ -22,3 +22,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : I
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Calystegia pulchra Brummitt & Heywood, 1960 (cd_nom 87558)
+- Calystegia sepium subsp. pulchra (Brummitt & Heywood) Tutin (cd_nom 132455)
+- Calystegia silvatica subsp. pulchra (Brummitt & Heywood) Rothm., 1963 (cd_nom 132459)
+- Convolvulus dahuricus auct. non Herb., 1826, sensu P.Fourn., 1937 (cd_nom 92314)

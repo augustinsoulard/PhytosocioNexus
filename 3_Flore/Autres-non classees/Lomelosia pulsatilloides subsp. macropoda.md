@@ -18,3 +18,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Scabiosa macropoda Willk. & Costa, 1859 (cd_nom 121368)
+- Scabiosa pulsatilloides subsp. macropoda (Willk. & Costa) Nyman, 1879 (cd_nom 140738)

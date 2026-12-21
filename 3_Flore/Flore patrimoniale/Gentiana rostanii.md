@@ -39,3 +39,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Calathiana rostanii (Reut. ex Verl.) Holub, 1973 (cd_nom 87377)
+- Gentiana bavarica subsp. rostanii (Reut. ex Verl.) P. Fourn., 1938 (cd_nom 135012)
+- Gentiana bavarica subsp. rostanii (Reut. ex Verl.) Rouy, 1908 (cd_nom 135013)

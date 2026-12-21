@@ -36,3 +36,15 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Anemanthus nemorosus (L.) Fourr., 1868 (cd_nom 82586)
+- Anemonanthea nemorosa (L.) Gray, 1822 (cd_nom 82589)
+- Anemone alba Gilib., 1782 (cd_nom 1079967)
+- Anemone francoana Merino, 1905 (cd_nom 82615)
+- Anemone nemorosa [rang non précisé] purpurea DC., 1817 (cd_nom 161060)
+- Anemone nemorosa var. bastardii Rouy & Foucaud, 1893 (cd_nom 143545)
+- Anemone nemorosa var. grandiflora Rouy & Foucaud, 1893 (cd_nom 143546)
+- Anemone nemorosa var. tenuifolia Rouy & Foucaud, 1893 (cd_nom 143548)
+- Anemonoides nemorosa (L.) Holub, 1973 (cd_nom 82686)
+- Pulsatilla nemorosa (L.) Schrank, 1789 (cd_nom 116452)

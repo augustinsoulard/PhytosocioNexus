@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Chondrosea aretioides (Lapeyr.) Haw., 1821 (cd_nom 90972)
+- Saxifraga burseriana Lapeyr., 1813 (cd_nom 120990)
+- Saxifraga denticulata Dulac, 1867 (cd_nom 121037)
+- Saxifraga vandellii Lapeyr., 1813 (cd_nom 121207)

@@ -38,3 +38,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Epilobium gredillae Sennen & Elías, 1928 (cd_nom 96177)
+- Epilobium tournefortii Michalet, 1855 (cd_nom 96273)

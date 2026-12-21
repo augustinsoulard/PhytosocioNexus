@@ -37,3 +37,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 6
+
+## Synonymes
+- Juniperus communis subsp. alpina Čelak., 1867 (cd_nom 136968)
+- Juniperus communis subsp. nana Syme, 1868 (cd_nom 136974)
+- Juniperus communis subsp. sibirica (Burgsd.) Syme, 1868 (cd_nom 136976)
+- Juniperus communis var. alpina Neilr., 1859 (cd_nom 1039587)
+- Juniperus communis var. alpina Suter, 1802 (cd_nom 1039596)
+- Juniperus communis var. montana Aiton, 1789 (cd_nom 147938)
+- Juniperus communis var. nana Hook., 1830 (cd_nom 147939)
+- Juniperus communis var. nana Baumg., 1816 (cd_nom 1039513)
+- Juniperus nana Willd., 1796 (cd_nom 104407)
+- Juniperus nana Hill, 1756 (cd_nom 162362)
+- Juniperus sibirica Burgsd., 1787 (cd_nom 104414)

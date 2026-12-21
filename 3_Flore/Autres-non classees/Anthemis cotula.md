@@ -38,3 +38,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Anthemis antiochia Eig, 1938 (cd_nom 82815)
+- Anthemis cotula-foetida Crantz, 1766 (cd_nom 82834)
+- Anthemis cotula subsp. psorosperma (Ten.) Arcang., 1882 (cd_nom 131427)
+- Anthemis foetida Lam., 1779 (cd_nom 82843)
+- Anthemis psorosperma Ten., 1832 (cd_nom 82872)
+- Chamaemelum cotula (L.) All., 1785 (cd_nom 90457)
+- Chamaemelum foetidum Haller ex Baumg., 1816 (cd_nom 90460)
+- Maruta cotula (L.) Dumort., 1827 (cd_nom 107420)
+- Maruta foetida Gray, 1821 (cd_nom 107421)
+- Maruta vulgaris Bluff & Fingerh., 1836 (cd_nom 107425)
+- Matricaria cotula (L.) Baill., 1882 (cd_nom 107444)

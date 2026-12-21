@@ -51,3 +51,14 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Atriplex bengalensis Lam., 1783 (cd_nom 85048)
+- Atriplex heterantha Wight, 1852 (cd_nom 85072)
+- Atriplex hortensis proles microtheca (Bonnier & Layens) Rouy, 1910 (cd_nom 152801)
+- Atriplex hortensis subsp. microtheca Bonnier & Layens, 1894 (cd_nom 131946)
+- Atriplex hortensis var. atrosanguinea hort. (cd_nom 144064)
+- Atriplex hortensis var. microtheca (Bonnier & Layens) P.Fourn., 1935 (cd_nom 144065)
+- Atriplex hortensis var. rubra Moq., 1849 (cd_nom 144066)
+- Atriplex microtheca Moq., 1849 (cd_nom 85091)
+- Atriplex ucenica Arv.-Touv., 1872 (cd_nom 85136)

@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Aquilegia magnolii Loret, 1886 (cd_nom 951930)
+- Aquilegia viscosa subsp. viscosa Gouan, 1764 (cd_nom 131518)
+- Aquilegia vulgaris [rang non précisé] viscosa (Gouan) Gren., 1847 (cd_nom 1055439)
+- Aquilegia vulgaris proles viscosa (Gouan) Rouy & Foucaud, 1893 (cd_nom 152758)
+- Aquilegia vulgaris subsp. viscosa (Gouan) Hook.f. & Thomson, 1872 (cd_nom 131525)
+- Aquilegia vulgaris var. viscosa (Gouan) Gaut., 1898 (cd_nom 143702)

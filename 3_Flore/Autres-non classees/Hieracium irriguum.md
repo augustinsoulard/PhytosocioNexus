@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium ellipticum Jord., 1848 (cd_nom 101928)
+- Hieracium irriguum Fr. (cd_nom 619650)
+- Hieracium vulgatum subsp. irriguum (Fr.) Zahn, 1921 (cd_nom 136534)
+- Hieracium vulgatum subsp. lepiduloides Zahn, 1914 (cd_nom 136539)

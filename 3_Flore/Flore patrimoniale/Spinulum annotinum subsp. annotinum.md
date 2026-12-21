@@ -32,3 +32,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 6
+
+## Synonymes
+- Lycopodium annotinum subsp. annotinum L., 1753 (cd_nom 137531)
+- Lycopodium annotinum var. acrifolium Fernald, 1915 (cd_nom 772807)
+- Lycopodium annotinum var. annotinum L., 1753 (cd_nom 772809)

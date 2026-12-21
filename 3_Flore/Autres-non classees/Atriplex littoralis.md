@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 8
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Atriplex hastata subsp. littoralis (L.) E.Pons, 1902 (cd_nom 154722)
+- Atriplex marina L., 1771 (cd_nom 85086)
+- Atriplex patula subsp. littoralis (L.) Bonnier & Layens, 1894 (cd_nom 131953)
+- Atriplex salicina Pall., 1771 (cd_nom 85120)
+- Atriplex serrata Huds., 1762 (cd_nom 85123)
+- Atriplex sulcata Kit., 1864 (cd_nom 85130)
+- Chenopodium littorale (L.) Thunb., 1817 (cd_nom 90757)
+- Schizotheca littoralis (L.) Fourr., 1869 (cd_nom 121520)

@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Trifolium stellatum subsp. incarnatum (L.) Gibelli & Belli, 1889 (cd_nom 141916)

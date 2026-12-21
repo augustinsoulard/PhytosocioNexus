@@ -36,3 +36,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Lemna cordata Sessé & Moc., 1890 (cd_nom 105425)
+- Lenticula gibba (L.) Moench, 1794 (cd_nom 105461)
+- Lenticula gibbosa P.Renault, 1804 (cd_nom 105462)
+- Lenticula vulgaris var. gibba (L.) Lam., 1779 (cd_nom 1048299)
+- Telmatophace gibba (L.) Schleid., 1839 (cd_nom 125865)
+- Telmatophace gibbosa (P.Renault) Friche-Joset & Montandon, 1856 (cd_nom 125866)

@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Carduus tenuiflorus subsp. pycnocephalus (L.) Bonnier & Layens, 1894 (cd_nom 132621)
+- Carduus tenuiflorus var. pycnocephalus (L.) DC., 1838 (cd_nom 145113)
+- Onopyxus pycnocephalus (L.) Bubani, 1899 (cd_nom 110288)

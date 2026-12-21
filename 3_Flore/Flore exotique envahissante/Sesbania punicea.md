@@ -50,3 +50,9 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Daubentonia punicea (Cav.) DC., 1825 (cd_nom 94491)
+- Daubentonia tripetii Poit., 1840 (cd_nom 620679)
+- Piscidia punicea Cav., 1797 (cd_nom 113739)
+- Sesbania tripetii (Poit.) hort. ex F.T.Hubb., 1917 (cd_nom 122994)

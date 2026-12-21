@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ferula candelabrum Heldr. & Sart., 1859 (cd_nom 98018)
+- Ferula chiliantha Rech.f., 1936 (cd_nom 98019)
+- Ferula communis subsp. glauca (L.) Rouy & E.G.Camus, 1901 (cd_nom 134478)
+- Ferula glauca DC. (cd_nom 162445)
+- Ferula neapolitana Ten., 1829 (cd_nom 98027)
+- Ferula nodiflora subsp. glauca (L.) Bonnier & Layens, 1894 (cd_nom 134479)
+- Peucedanum glaucum (L.) Link, 1821 (cd_nom 112854)

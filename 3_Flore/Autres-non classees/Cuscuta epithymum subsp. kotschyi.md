@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cuscuta alba auct. non C.Presl, 1822, sensu H.J.Coste, 1903 (cd_nom 93600)
+- Cuscuta epithymum var. rubella (Engelm.) Rouy, 1908 (cd_nom 145804)
+- Cuscuta godronii Des Moul., 1853 (cd_nom 93626)
+- Cuscuta kotschyi Des Moul., 1853 (cd_nom 93633)
+- Cuscuta planiflora subsp. godronii (Des Moul.) Kerguélen, 1987 (cd_nom 133575)
+- Cuscuta planiflora var. godronii (Des Moul.) Rouy, 1908 (cd_nom 145803)

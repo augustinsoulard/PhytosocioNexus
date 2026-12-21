@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 7
+
+## Synonymes
+- Artemisia alpicola Rouy (cd_nom 811244)
+- Artemisia campestris var. alpina DC., 1805 (cd_nom 143851)
+- Artemisia nana var. parviflora Gaudin, 1829 (cd_nom 143895)
+- Artemisia nana var. sabauda Rouy, 1903 (cd_nom 143896)
+- Artemisia x volfii Petitm., 1904 (cd_nom 84082)
+- Draconia campestris subsp. alpina (DC.) Soják, 1983 (cd_nom 133959)

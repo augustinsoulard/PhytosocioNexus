@@ -39,3 +39,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Melilotus leiospermus Pomel, 1874 (cd_nom 107922)
+- Melilotus segetalis subsp. segetalis Ser., 1825 (cd_nom 137736)
+- Melilotus sulcatus proles leiospermus (Pomel) Rouy, 1899 (cd_nom 153493)
+- Melilotus sulcatus subsp. segetalis (Ser.) P.Fourn., 1936 (cd_nom 137739)
+- Melilotus sulcatus var. segetalis (Ser.) Rouy, 1899 (cd_nom 148683)
+- Trifolium melilotus-segetalis Brot., 1804 (cd_nom 127383)
+- Trigonella segetalis (Brot.) Coulot & Rabaute, 2013 (cd_nom 788833)

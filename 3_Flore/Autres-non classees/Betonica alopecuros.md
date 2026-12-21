@@ -36,3 +36,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Betonica lutea Lam., 1779 (cd_nom 85847)
+- Stachys alopecuros (L.) Benth., 1834 (cd_nom 124739)

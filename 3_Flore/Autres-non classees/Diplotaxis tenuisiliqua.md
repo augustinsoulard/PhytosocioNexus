@@ -20,3 +20,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Diplotaxis auriculata Durieu, 1850 (cd_nom 968086)

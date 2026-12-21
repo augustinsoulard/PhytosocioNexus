@@ -36,3 +36,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Dianthus caesius Sm., 1792 (cd_nom 94708)
+- Dianthus caesius proles pulchellus (Pers.) Rouy & Foucaud, 1896 (cd_nom 153068)
+- Dianthus caesius var. flaccidus (Fieber) Rouy & Foucaud, 1896 (cd_nom 146119)
+- Dianthus caespitosus Poir., 1798 (cd_nom 94709)
+- Dianthus flaccidus Fieber, 1834 (cd_nom 94739)
+- Dianthus furcatus proles pedemontanus Rouy & Foucaud, 1896 (cd_nom 153072)
+- Dianthus furcatus var. pedemontanus (Rouy & Foucaud) P.Fourn., 1936 (cd_nom 146138)
+- Dianthus glaucus auct. non L., 1753 (cd_nom 94752)
+- Dianthus gratianopolitanus var. montanus (Gaudin) P.Fourn., 1936 (cd_nom 146141)
+- Dianthus pulchellus Pers., 1805 (cd_nom 94801)
+- Silene caesia (Sm.) E.H.L.Krause, 1901 (cd_nom 123423)

@@ -36,3 +36,16 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Agathyrsus macrophyllus (Willd.) L.C.Beck, 1833 (cd_nom 80381)
+- Cicerbita acuminata (Conrath & Freyn ex Freyn) Grossh., 1936 (cd_nom 91143)
+- Cicerbita conrathiana Beauverd, 1910 (cd_nom 91145)
+- Cicerbita grandis (K.Koch) Chrshan., 1947 (cd_nom 91146)
+- Cicerbita macrophylla (Willd.) Wallr., 1822 (cd_nom 91147)
+- Galathenium macrophyllum (Willd.) Nutt., 1841 (cd_nom 99248)
+- Mulgedium acuminatum Conrath & Freyn ex Freyn, 1895 (cd_nom 108851)
+- Mulgedium glabrum K.Koch, 1850 (cd_nom 108853)
+- Mulgedium grande K.Koch, 1844 (cd_nom 108854)
+- Mulgedium macrophyllum (Willd.) DC., 1838 (cd_nom 108855)
+- Sonchus macrophyllus Willd., 1803 (cd_nom 124255)

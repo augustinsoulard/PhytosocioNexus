@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Centaurea uniflora L., 1767 (cd_nom 161870)
+- Centaurea uniflora subsp. uniflora Turra, 1765 (cd_nom 133024)
+- Centaurea uniflora var. tineana Gremli ex Briq., 1902 (cd_nom 145367)
+- Jacea uniflora (Turra) Soják, 1972 (cd_nom 103981)

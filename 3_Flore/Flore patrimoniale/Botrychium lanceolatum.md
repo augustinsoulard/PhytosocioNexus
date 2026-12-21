@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Botrychium lanceolatum subsp. lanceolatum (S.G.Gmel.) Ångstr., 1854 (cd_nom 959877)
+- Botrychium lunaria var. lanceolatum (S.G.Gmel.) Rupr., 1845 (cd_nom 1046194)
+- Botrychium palmatum C.Presl, 1845 (cd_nom 86191)
+- Osmunda lanceolata S.G.Gmel., 1768 (cd_nom 111808)

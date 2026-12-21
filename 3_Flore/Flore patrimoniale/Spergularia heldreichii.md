@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 5
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Spergula heldreichii (Foucaud) G.López, 2010 (cd_nom 717559)
+- Spergularia heldreichii Foucaud ex E.Simon & P.Monnier, 1958 (cd_nom 620848)
+- Spergularia insularis Foucaud, 1897 (cd_nom 161205)
+- Spergularia rubra subsp. heldreichii (Foucaud) O.Bolòs & Vigo, 1974 (cd_nom 141378)

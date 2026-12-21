@@ -38,3 +38,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 5
+
+## Synonymes
+- Hypericum quadrangulum auct. non L., 1753 (cd_nom 103322)
+- Hypericum quadrangulum subsp. maculatum (Crantz) Rivas Goday & Borja, 1961 (cd_nom 136767)
+- Hypericum quadrangulum var. maculatum (Crantz) Choisy, 1824 (cd_nom 1014125)
+- Hypericum tetragonum Fr., 1818 (cd_nom 159984)

@@ -37,3 +37,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 9
+
+## Synonymes
+- Chaetospora nigricans (L.) Kunth, 1837 (cd_nom 90393)
+- Cyperus niger Salisb., 1796 (cd_nom 93982)
+- Cyperus nigricans (L.) With., 1796 (cd_nom 93983)
+- Schoenus attenuatus Gand., 1876 (cd_nom 121564)
+- Schoenus longus Gand., 1876 (cd_nom 121574)
+- Schoenus megalocephalus Gand., 1876 (cd_nom 121577)
+- Schoenus reflexus Gand., 1880 (cd_nom 121583)
+- Schoenus subcontortus Gand., 1876 (cd_nom 121585)
+- Schoenus vendeanus Gand., 1876 (cd_nom 121586)

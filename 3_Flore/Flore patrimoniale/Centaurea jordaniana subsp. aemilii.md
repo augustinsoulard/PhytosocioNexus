@@ -39,3 +39,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Centaurea aemilii Briq., 1902 (cd_nom 89510)
+- Centaurea balbisiana subsp. aemilii (Briq.) Kerguélen, 1993 (cd_nom 132875)
+- Centaurea procumbens proles aemilii (Briq.) Rouy, 1905 (cd_nom 152958)
+- Centaurea procumbens subsp. aemilii (Briq.) Dostál, 1976 (cd_nom 132994)
+- Centaurea procumbens var. aemilii (Briq.) Briq. & Cavill., 1931 (cd_nom 145338)
+- Centaurea procumbens var. aemilii P.Fourn., 1940 (cd_nom 145339)

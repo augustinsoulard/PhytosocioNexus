@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 3
+
+## Synonymes
+- Secale dalmaticum Vis., 1842 (cd_nom 122087)
+- Secale montanum Guss., 1827 (cd_nom 122088)
+- Secale montanum subsp. dalmaticum (Vis.) Cif. & Giacom., 1950 (cd_nom 140841)
+- Triticum strictum C.Presl, 1820 (cd_nom 929782)

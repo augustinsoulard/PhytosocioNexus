@@ -35,3 +35,16 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 7
+
+## Synonymes
+- Astragalus sericeus auct. non Lam., 1779, sensu P.Fourn., 1936 (cd_nom 84898)
+- Astragalus variabilis Rouy, 1899 (cd_nom 84918)
+- Astragalus velutinus Sieber (cd_nom 84919)
+- Oxytropis halleri subsp. appresso-sericea (Shuttlew.) Bech. (cd_nom 620080)
+- Oxytropis halleri subsp. halleri Bunge ex W.D.J.Koch, 1844 (cd_nom 138513)
+- Oxytropis halleri subsp. sericea (DC.) O.Schwarz, 1949 (cd_nom 138514)
+- Oxytropis intermedia Brügger (cd_nom 111983)
+- Oxytropis intricans Dulac, 1867 (cd_nom 111984)
+- Oxytropis intricata E.Thomas (cd_nom 111985)
+- Oxytropis sericea (DC.) Simonk., 1887 (cd_nom 111999)
+- Oxytropis uralensis DC., 1802 (cd_nom 620079)

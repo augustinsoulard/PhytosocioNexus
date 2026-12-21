@@ -42,3 +42,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 9
 * **Matière organique** : 1
+
+## Synonymes
+- Pycnodoria cretica (L.) Small, 1932 (cd_nom 1046410)

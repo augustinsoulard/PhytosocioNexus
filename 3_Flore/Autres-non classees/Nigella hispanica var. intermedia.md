@@ -34,3 +34,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Nigella hispanica auct. non L., 1753, sensu P.Fourn., 1936 (cd_nom 109632)
+- Nigella hispanica subsp. atlantica Murb., 1897 (cd_nom 968572)
+- Nigella papillosa subsp. atlantica (Murb.) Amich ex G.López, 1985 (cd_nom 968565)

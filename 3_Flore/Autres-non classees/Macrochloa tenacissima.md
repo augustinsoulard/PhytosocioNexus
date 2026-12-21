@@ -12,8 +12,6 @@ date_maj: "2026-11-26"
 * **Syntaxon (Baseflor)** : Lygeo sparti–Macrochloetea tenacissimae Rivas–Martínez 1978
 * **Écologie (Baseflor)** : pelouses basophiles subdésertiques, xérophiles
 
-Syn : Stipa tenacissima
-
 ## Répartition
 
 ![Carte de répartition départementale](https://s09.swdrive.fr/public.php/dav/files/xce75wj8JdKNQHq/Macrochloa%20tenacissima.png)
@@ -36,3 +34,9 @@ Syn : Stipa tenacissima
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Lasiagrostis tenacissima (L.) Trin. & Rupr., 1842 (cd_nom 105105)
+- Stipa tenacissima L., 1755 (cd_nom 125187)
+- Stipa tenacissima sensu Desf., 1798 (cd_nom 161286)
+- Stipa tenacissima

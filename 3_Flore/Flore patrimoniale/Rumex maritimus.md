@@ -39,3 +39,19 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Lapathum aureum Gray, 1821 (cd_nom 104946)
+- Lapathum maritimum (L.) Moench, 1794 (cd_nom 104956)
+- Lapathum minus Lam., 1779 (cd_nom 104958)
+- Rumex acutus auct. non L., 1753, sensu Pollich, 1776 (cd_nom 119427)
+- Rumex anthoxanthum Moench, 1777 (cd_nom 119442)
+- Rumex anthoxanthum Murray, 1770 (cd_nom 119443)
+- Rumex aureus Mill., 1768 (cd_nom 119454)
+- Rumex chinensis Campd., 1819 (cd_nom 119468)
+- Rumex crispatus Pers., 1805 (cd_nom 119472)
+- Rumex denticulatus Campd., 1819 (cd_nom 119477)
+- Rumex dubius Gunnerus, 1772 (cd_nom 119486)
+- Rumex ochotkius Rech.f., 1949 (cd_nom 119552)
+- Rumex palustris subsp. maritimus (L.) Bonnier & Layens, 1894 (cd_nom 140375)
+- Rumex persicarioides L., 1753 (cd_nom 119559)

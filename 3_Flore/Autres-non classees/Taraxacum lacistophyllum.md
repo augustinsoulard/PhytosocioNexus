@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 1
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Taraxacum erythrospermum subsp. lacistophyllum Dahlst., 1905 (cd_nom 141516)

@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Dianthus speciosus (Rchb.) Rchb., 1844 (cd_nom 94827)
+- Dianthus superbus subsp. alpestris (Uechtr.) Čelak., 1875 (cd_nom 133883)
+- Dianthus superbus subsp. speciosus (Rchb.) Hayek, 1908 (cd_nom 133885)
+- Dianthus superbus var. alpestris Uechtr., 1857 (cd_nom 146151)

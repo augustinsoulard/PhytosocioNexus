@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Ranunculus auricomus subsp. nicklesii Engel, 1968 (cd_nom 139663)

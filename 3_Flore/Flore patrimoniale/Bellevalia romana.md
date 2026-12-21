@@ -42,3 +42,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 8
+
+## Synonymes
+- Bellevalia appendiculata Lapeyr., 1813 (cd_nom 85707)
+- Bellevalia operculata Lapeyr., 1808 (cd_nom 85711)
+- Bellevalia romana (L.) Rchb., 1832 (cd_nom 85714)
+- Hyacinthus romanus L., 1771 (cd_nom 103090)
+- Rytidolobus appendiculatus (Lapeyr.) Dulac, 1867 (cd_nom 119730)
+- Scilla romana (L.) Ker Gawl., 1806 (cd_nom 121650)

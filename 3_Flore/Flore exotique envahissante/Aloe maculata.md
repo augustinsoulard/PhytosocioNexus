@@ -43,13 +43,13 @@ sources:
 **Phénologie** :
 - **Floraison** : J F **M** **A** **M** J J A S O N D
 
-**Impacts écologiques** : **Local : **En région PACA : aucun impact sur la flore indigène n'est constaté à ce jour en France méditerranéenne continentale.
+**Impacts écologiques** : **Local:** En région PACA : aucun impact sur la flore indigène n'est constaté à ce jour en France méditerranéenne continentale.
 
-**D'après la bibliographie : **L'espèce se naturalise facilement sur une partie du littoral australien (État du Victoria principalement) : *Aloe maculata* y colonise les milieux secs et rocheux sur la côte, les fruticées, pelouses, jusqu'aux lagunes et dunes littorales. Elle est considérée dans certains pays comme "peste environnementale" d'après la bibliographie (GCW, 2021).
-**Impacts sanitaires** : **D'après la bibliographie : **Pas d'impacts sanitaires connus actuellement.
-**Impacts sur les activités humaines** : **Local : **En région PACA : aucun impact sur les activités humaines n'est mentionné à ce jour.
+**D'après la bibliographie:** L'espèce se naturalise facilement sur une partie du littoral australien (État du Victoria principalement) : *Aloe maculata* y colonise les milieux secs et rocheux sur la côte, les fruticées, pelouses, jusqu'aux lagunes et dunes littorales. Elle est considérée dans certains pays comme "peste environnementale" d'après la bibliographie (GCW, 2021).
+**Impacts sanitaires** : **D'après la bibliographie:** Pas d'impacts sanitaires connus actuellement.
+**Impacts sur les activités humaines** : **Local:** En région PACA : aucun impact sur les activités humaines n'est mentionné à ce jour.
 
-**D'après la bibliographie : **D'après la bibliographie, l'espèce serait considérée comme "mauvaise herbe agricole" (GCW, 2021).
+**D'après la bibliographie:** D'après la bibliographie, l'espèce serait considérée comme "mauvaise herbe agricole" (GCW, 2021).
 
 **Gestion** :
 - **Prévention** : Éviter sa plantation en milieux naturels et semi-naturels.
@@ -70,9 +70,9 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 - **New Zealand Plant Conservation Network, 2010.** *Aloe maculata* [en ligne]. Disponible sur : http://www.nzpcn.org.nz/flora_details.aspx?ID=2470 (page consultée le 12/03/2018)
 - **Tison J., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen de Porquerolles, Naturalia publications (ed.), Turriers, 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Aloe maculata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Aloe maculata* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : PB, AC, KD, MH, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=81595)
 
@@ -94,3 +94,6 @@ Pour les populations de petites et moyennes tailles, c'est à ce jour la seule g
 * **Salinité** : 1
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Aloe saponaria auct. non (Aiton) Haw., 1804 (cd_nom 1054792)

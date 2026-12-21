@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Luteola glauca (L.) Webb, 1839 (cd_nom 106809)
+- Tereianthes glauca (L.) Raf., 1837 (cd_nom 125909)

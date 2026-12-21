@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Androsaemum officinale All., 1785 (cd_nom 82554)
+- Androsaemum vulgare Gaertn., 1788 (cd_nom 82556)
+- Hypericum bacciferum Lam., 1779 (cd_nom 103247)
+- Hypericum bacciforme Bubani, 1901 (cd_nom 103248)
+- Hypericum floridum Salisb., 1796 (cd_nom 103279)

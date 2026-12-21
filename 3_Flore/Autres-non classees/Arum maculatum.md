@@ -36,3 +36,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Arisarum maculatum (L.) Raf., 1837 (cd_nom 83751)
+- Arum alpinum subsp. pyrenaeum (Dufour ex Lapeyr.) Nyman, 1882 (cd_nom 131743)
+- Arum idaeum Coustur. & Gand., 1917 (cd_nom 84106)
+- Arum immaculatum Schott, 1860 (cd_nom 84107)
+- Arum immaculatum Rchb., 1844 (cd_nom 162307)
+- Arum italicum var. amoenum Engl., 1920 (cd_nom 618821)
+- Arum maculatum var. pyrenaeum (Dufour ex Lapeyr.) P.Fourn., 1935 (cd_nom 143905)
+- Arum maculatum var. tetrellii Corb., 1898 (cd_nom 143906)
+- Arum malyi Schott, 1860 (cd_nom 84114)
+- Arum orientale subsp. amoenum (Engl.) R.R.Mill, 1983 (cd_nom 154713)
+- Arum pyrenaeum Dufour ex Lapeyr., 1818 (cd_nom 84123)
+- Arum trapezuntinum Schott ex Engl., 1879 (cd_nom 84126)
+- Arum vernale Salisb., 1796 (cd_nom 84127)
+- Arum vulgare Lam., 1779 (cd_nom 84128)
+- Arum zelebori Schott, 1860 (cd_nom 84132)

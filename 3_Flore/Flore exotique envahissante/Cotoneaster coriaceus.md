@@ -32,21 +32,21 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest : Alerte ; Pyrénées : Prévention ; Méd. Occ. : Alerte ; Méd. PACA : Alerte ; Massif Central : Prévention ; Alpine : Absente
 
 **Description** :
-- ** Port** : arbrisseau dressé.
+- **Port** : arbrisseau dressé.
 
 **Milieux** : **Côtes rocheuses et falaises ; Dunes côtières et plages de sable ; Forêts et maquis ; Milieux anthropiques ; Prairies, pelouses sèches et garrigues**
 
 **Type de reproduction / propagation** : Le cotonéaster laiteux est apomictique, il peut produire des graines sans fécondation. Il est pollinisé par les insectes et ses graines sont dispersées principalement par les oiseaux, mais aussi par d'autres animaux et par l'eau. Un individu peut produire des milliers de graines chaque année. Le cotonéaster laiteux rejette de souche lorsqu'on le coupe.
 **Type(s) biologique** : Nanophanérophyte
 
-**Impacts écologiques** : **D'après la bibliographie : **Le cotonéaster laiteux peut envahir les milieux naturels et entrer en compétition avec les espèces indigènes grâce à sa croissance rapide, son important système racinaire et son adaptabilité à de nombreux milieux.
+**Impacts écologiques** : **D'après la bibliographie:** Le cotonéaster laiteux peut envahir les milieux naturels et entrer en compétition avec les espèces indigènes grâce à sa croissance rapide, son important système racinaire et son adaptabilité à de nombreux milieux.
 
 En Californie, le cotonéaster laiteux envahit les prairies, impacte les herbacées indigènes par compétition (exclusion compétitive) pour la lumière, et créent des zones plus humides et plus riches en matière organique qui favorisent les espèces végétales exotiques envahissantes. De plus, la colonisation des milieux par cette espèce réduit les habitats particuliers disponibles pour la faune.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire connu actuellement.
-**Impacts sur les activités humaines** : **D'après la bibliographie : **Aucun impact socio-économique connu actuellement.
-**Aspects positifs** : **Local : **En région PACA : le cotonéaster laiteux est une espèce couramment utilisée en horticulture.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire connu actuellement.
+**Impacts sur les activités humaines** : **D'après la bibliographie:** Aucun impact socio-économique connu actuellement.
+**Aspects positifs** : **Local:** En région PACA : le cotonéaster laiteux est une espèce couramment utilisée en horticulture.
 
-**D'après la bibliographie : **Les oiseaux et d'autres animaux consomment les fruits du cotonéaster laiteux.
+**D'après la bibliographie:** Les oiseaux et d'autres animaux consomment les fruits du cotonéaster laiteux.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter** le cotonéaster laiteux. Une technique préventive consiste en la **coupe systématique des inflorescences** juste après la floraison pour empêcher la formation des graines et donc sa progression.
@@ -65,9 +65,9 @@ Cette méthode permet de contrôler partiellement la présence de l’espèce. L
 - **DiTomaso J.M., Kyser G.B., Oneto S.R., Wilson R.G., Orloff S.B., Anderson L.W., Wright S.D., Roncoroni J.A., Miller T.L., Prather T.S., Ransom C., Beck K.G., Duncan C., Wilson K.A., Mann J.J., 2013.** Weed control in natural areas in the Western United States. Weed Research and Information Center, University of California, 544 p.
 - **Tison J., Jauzein P., Michaud H., 2014.** Flore de la France méditerranéenne continentale. Conservatoire Botanique National Méditerranéen. Naturalia publications (ed.). 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. Cotoneaster coriaceus [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Cotoneaster coriaceus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : MLB, KD, CC, CS
-**Révision** : 2021*
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=717150)
 
@@ -89,3 +89,8 @@ Cette méthode permet de contrôler partiellement la présence de l’espèce. L
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cotoneaster lacteus W.W.Sm., 1917 (cd_nom 92670)
+- Cotoneaster oligocarpus C.K.Schneid., 1917 (cd_nom 993861)
+- Cotoneaster smithii G.Klotz, 1996 (cd_nom 718945)

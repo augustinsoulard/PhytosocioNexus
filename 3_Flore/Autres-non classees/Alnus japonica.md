@@ -19,3 +19,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Alnus maritima var. japonica (Thunb.) Regel, 1865 (cd_nom 162507)
+- Betula japonica Thunb., 1799 (cd_nom 162508)

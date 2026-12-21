@@ -36,3 +36,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Coilantha burseri (Lapeyr.) Bercht. & J.Presl, 1823 (cd_nom 92102)
+- Gentiana biloba Bubani, 1897 (cd_nom 99867)
+- Gentiana punctata subsp. burseri (Lapeyr.) Bonnier & Layens, 1894 (cd_nom 135041)

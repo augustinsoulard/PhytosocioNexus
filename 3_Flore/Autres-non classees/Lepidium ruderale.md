@@ -36,3 +36,24 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Crucifera ruderalis (L.) E.H.L.Krause, 1902 (cd_nom 93409)
+- Iberis ruderalis (L.) Crantz, 1762 (cd_nom 103488)
+- Lepidium ambiguum Lange, 1865 (cd_nom 105597)
+- Lepidium angulosum d'Urv., 1822 (cd_nom 105600)
+- Lepidium cardamines subsp. ambiguum (Lange) Nyman, 1878 (cd_nom 154847)
+- Lepidium crispum Desv., 1815 (cd_nom 105610)
+- Lepidium glaucescens Dumort., 1827 (cd_nom 105627)
+- Lepidium ibericum Schrad. ex Fisch. & C.A.Mey., 1837 (cd_nom 105634)
+- Lepidium pinnatifidum Ledeb., 1841 (cd_nom 105660)
+- Lepidium puberulum Bunge, 1844 (cd_nom 105667)
+- Lepidium ruderale var. microcarpum Rouy & Foucaud, 1895 (cd_nom 148149)
+- Lepidium subulatum Lapeyr., 1818 (cd_nom 105682)
+- Nasturtiastrum ruderale (L.) Gillet & Magne, 1863 (cd_nom 109385)
+- Nasturtioides inconspicuum Medik., 1792 (cd_nom 109387)
+- Nasturtioides ruderale (L.) Walther, 1802 (cd_nom 109388)
+- Nasturtium ruderale (L.) Scop., 1772 (cd_nom 109432)
+- Senckenbergia ruderalis (L.) G.Gaertn., B.Mey. & Scherb., 1800 (cd_nom 122528)
+- Thlaspi ruderale (L.) All., 1785 (cd_nom 126392)
+- Thlaspi tenuifolium Lam., 1779 (cd_nom 126403)

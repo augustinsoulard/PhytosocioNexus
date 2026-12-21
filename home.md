@@ -8,9 +8,9 @@ sources:
 ---
 # **Bienvenue sur PhytosocioNexus**
 
-Ce site est un dépôt communautaire centralisant les ressources, outils et sites web liés à la phytosociologie, avec un focus particulier sur la France. Via cet interface web ou via l'outil Obsidian PhytosocioNexus permet une **visualisation interactive par liens et nœuds** des relations entre syntaxons, espèces associées et données phytosociologiques.
+Ce site est un dépôt communautaire centralisant les ressources, outils et sites web liés à la phytosociologie, avec un focus particulier sur la France. Via cet interface web ou via l'outil Obsidian PhytosocioNexus permet une **visualisation interactive** des relations entre syntaxons, espèces associées et données phytosociologiques.
 
-Vous pouvez consulter ce site web ou télécharger cet outil sur [github](https://github.com/augustinsoulard/PhytosocioNexus) et l'ouvrir via [Obsidian](https://obsidian.md/).  L'ouverture via Obsidian permet de débloquer certaines fonctionnalités.
+Vous pouvez consulter ce site web ou télécharger cet outil sur [github](https://github.com/augustinsoulard/PhytosocioNexus) et l'ouvrir via [Obsidian](https://obsidian.md/)
 
 > [!todo] Participer
 > Si vous souhaitez participez à ce projet, rendez-vous sur la [[Prendre part à PhytosocioNexus|page dédiée]] ou [contactez moi](https://www.synetea.fr/contact/) :)
@@ -27,7 +27,7 @@ Vous pouvez consulter ce site web ou télécharger cet outil sur [github](https:
 - [[Juncetea bufonii]]
 - [[Lemnetea minoris]]
 - [[Littorelletea uniflorae]]
-- [[Montio fontanae-cardaminetea amarae]]
+- [[Montio fontanae-Cardaminetea amarae]]
 - [[Phragmito australis-Magnocaricetea elatae]]
 - [[Potametea]]
 - [[Utricularietea intermedio-minoris]]
@@ -96,7 +96,7 @@ Vous pouvez consulter ce site web ou télécharger cet outil sur [github](https:
 ### Végétations herbacées anthropiques
 - [[Agrostietea stoloniferae]]
 - [[Arrhenatheretea elatioris]]
-- [[Artemesietea vulgaris]]
+- [[Artemisietea vulgaris]]
 - [[Cardaminetea hirsutae]]
 - [[Galio aparines-Urticetea dioicae]]
 - [[Oryzetea sativae]]
@@ -143,7 +143,7 @@ Vous pouvez consulter ce site web ou télécharger cet outil sur [github](https:
 ### 🛠️ Outils de saisie et d'analyses
 
 *  **[QBiome](https://ageona-cartographie.fr/qbiome-telechargement/)** : Outil de saisie de données et de relevés phytosociologiques.
-* **[PhytoCohortis]([https://ageona-cartographie.fr/qbiome-telechargement/](https://synetea.shinyapps.io/PhytoCohortis/)**) : Outils d'analyse de relevés phytosociologiques via un R shiny
+* **[PhytoCohortis]([https://ageona-cartographie.fr/qbiome-telechargement/](https://synetea.shinyapps.io/PhytoCohortis/))**: Outils d'analyse de relevés phytosociologiques via un R shiny
 * **[JUICE.NET](https://www.sci.muni.cz/botany/juice/NET/index.htm)** : Successeur direct du programme JUICE, offrant des outils pour l'analyse des données de végétation.
 
 # **A propos**

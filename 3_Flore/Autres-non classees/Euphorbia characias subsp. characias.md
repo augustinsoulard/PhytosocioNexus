@@ -31,3 +31,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Euphorbia characias [rang non précisé] eriocarpa (Bertol.) P.Fourn., 1936 (cd_nom 146566)
+- Euphorbia characias proles eriocarpa (Bertol.) Rouy, 1910 (cd_nom 153145)
+- Euphorbia characias subsp. veneta (Willd.) Litard., 1936 (cd_nom 1009312)
+- Euphorbia characias var. eriocarpa (Bertol.) Nyman, 1881 (cd_nom 146565)
+- Euphorbia cretica Mill., 1768 (cd_nom 97483)
+- Euphorbia cuatrecasasii Pau, 1929 (cd_nom 97485)
+- Euphorbia eriocarpa Bertol., 1837 (cd_nom 97507)
+- Euphorbia veneta Willd., 1809 (cd_nom 1009309)

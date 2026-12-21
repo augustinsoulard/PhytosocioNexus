@@ -38,3 +38,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium balbisianum Ser., 1825 (cd_nom 127238)
+- Trifolium montanum subsp. rupestre (Ten.) Nyman, 1878 (cd_nom 141877)
+- Trifolium montanum var. flaviflorum Rouy, 1899 (cd_nom 152189)
+- Trifolium montanum var. rubriflorum St.-Lag., 1889 (cd_nom 152191)
+- Trifolium odoratum Schrank, 1789 (cd_nom 127413)
+- Trifolium rupestre Ten., 1815 (cd_nom 127465)

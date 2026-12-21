@@ -35,3 +35,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Coronilla serradella E.H.L. Krause, 1901 (cd_nom 92539)

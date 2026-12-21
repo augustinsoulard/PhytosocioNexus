@@ -35,3 +35,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cirsium legrandii Sennen, 1903 (cd_nom 91360)
+- Cirsium turbinatum Gillot, 1880 (cd_nom 91423)
+- Cirsium x grandiflorum var. legrandii (Sennen) Rouy, 1904 (cd_nom 145590)

@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium amplexicaule proles pseudocerinthe (Gaudin) Rouy, 1905 (cd_nom 153292)
+- Hieracium amplexicaule subsp. pseudocerinthe (Gaudin) Bonnier, 1924 (cd_nom 135382)
+- Hieracium amplexicaule var. pseudocerinthe Gaudin, 1829 (cd_nom 147675)
+- Hieracium arvasicum Arv.-Touv., 1897 (cd_nom 101652)
+- Hieracium ucenicum subsp. arvasicum (Arv.-Touv.) Zahn, 1921 (cd_nom 136448)

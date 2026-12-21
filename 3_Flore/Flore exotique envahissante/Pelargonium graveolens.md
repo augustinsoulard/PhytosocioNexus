@@ -27,3 +27,6 @@ sources:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : M
+
+## Synonymes
+- Geranium terebinthinaceum Cav., 1787 (cd_nom 1013323)

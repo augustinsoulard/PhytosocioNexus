@@ -38,3 +38,19 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Agathophytum bonus-henricus (L.) Moq., 1834 (cd_nom 80376)
+- Anserina bonus-henricus (L.) Dumort., 1827 (cd_nom 82786)
+- Atriplex bonus-henricus (L.) Crantz, 1766 (cd_nom 85050)
+- Blitum bonus-henricus (L.) C.A. Mey., 1829 (cd_nom 86107)
+- Blitum perenne Bubani, 1897 (cd_nom 86116)
+- Chenopodium bonus-henricus L., 1753 (cd_nom 90697)
+- Chenopodium esculentum Salisb., 1796 (cd_nom 90723)
+- Chenopodium hastatum St.-Lag., 1889 (cd_nom 90737)
+- Chenopodium ruderale St.-Lag., 1880 (cd_nom 90802)
+- Chenopodium sagittatum Lam., 1779 (cd_nom 90803)
+- Chenopodium spinaciifolium Stokes, 1812 (cd_nom 90813)
+- Chenopodium triangulare Dulac, 1867 (cd_nom 90825)
+- Orthosporum bonus-henricus (L.) T.Nees, 1835 (cd_nom 111782)
+- Orthosporum unctuosum Friche-Joset & Montandon, 1856 (cd_nom 111784)

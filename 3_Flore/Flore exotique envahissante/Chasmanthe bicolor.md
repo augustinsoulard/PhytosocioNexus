@@ -50,3 +50,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Antholyza bicolor Gasp. ex Vis., 1842 (cd_nom 621523)

@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Scirpetum lacustris W. Koch 1926 ; Schoenoplectetum lacustris Eggler 1933 ; Scirpetum lacustris Schmale 1939
 
 **Description :** Végétation herbacée vivace, haute (1-2 m), dominée par des hélophytes et en particulier par [[Schoenoplectus lacustris]]. Elle constitue souvent la ceinture la plus externe de la roselière.
 
@@ -24,3 +23,8 @@ Chorologie BdR (13) : Plutôt rare : Crau humide, Durance et potentiellement pon
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Scirpetum%20lacustris.png)
+
+## Synonymes
+- Scirpetum lacustris W. Koch 1926
+- Schoenoplectetum lacustris Eggler 1933
+- Scirpetum lacustris Schmale 1939

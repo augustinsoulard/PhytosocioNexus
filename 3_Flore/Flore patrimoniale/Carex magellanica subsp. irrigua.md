@@ -38,3 +38,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 9
+
+## Synonymes
+- Carex irrigua (Wahlenb.) Sm. ex Hoppe, 1826 (cd_nom 88599)
+- Carex limosa var. irrigua Wahlenb., 1803 (cd_nom 145200)
+- Carex magellanica auct. non Lam., 1792 (cd_nom 88654)
+- Carex magellanica subsp. planitiei (Asch. & Graebn.) J.Schultze-Motel (cd_nom 154763)
+- Carex magellanica var. irrigua (Wahlenb.) Britton, Sterns & Poggenb., 1888 (cd_nom 773202)
+- Carex paupercula Michx., 1803 (cd_nom 88763)
+- Carex paupercula subsp. irrigua (Wahlenb.) Á.Löve & D.Löve, 1961 (cd_nom 132788)
+- Carex paupercula var. irrigua (Wahlenb.) Fernald, 1906 (cd_nom 773203)
+- Carex paupercula var. paupercula Michx., 1803 (cd_nom 773204)

@@ -35,3 +35,22 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 2
+
+## Synonymes
+- Cylichnanthus fimbriatus Dulac, 1867 (cd_nom 93745)
+- Dianthus acuminatus Tausch, 1828 (cd_nom 94688)
+- Dianthus ambiguus Salisb., 1796 (cd_nom 94691)
+- Dianthus arenarius Thore, 1803 (cd_nom 94692)
+- Dianthus armeria subsp. camboi (Sennen & Gonzalo) Malag. (cd_nom 133811)
+- Dianthus eynensis Sennen, 1927 (cd_nom 94733)
+- Dianthus flaviobrigensis Pau (cd_nom 94740)
+- Dianthus hyssopifolius subsp. gallicus (Pers.) Laínz & Muñoz Garm., 1987 (cd_nom 133849)
+- Dianthus monspessulanus subsp. correvonii Sennen (cd_nom 133852)
+- Dianthus monspessulanus subsp. eynensis (Sennen) Malag. (cd_nom 133853)
+- Dianthus monspessulanus var. albidus Timb.-Lagr., 1871 (cd_nom 146142)
+- Dianthus monspessulanus var. barbatus Cariot & St.-Lag., 1889 (cd_nom 146143)
+- Dianthus monspessulanus var. latifolius Rouy & Foucaud, 1896 (cd_nom 146144)
+- Dianthus monspessulanus var. plumosus W.D.J.Koch, 1844 (cd_nom 146145)
+- Diosanthos gallicum (Pers.) Bubani, 1901 (cd_nom 95038)
+- Diosanthos variabile Bubani, 1901 (cd_nom 95044)
+- Tunica arenaria Scop., 1771 (cd_nom 127973)

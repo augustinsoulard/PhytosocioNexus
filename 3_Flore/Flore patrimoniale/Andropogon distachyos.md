@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 1
+
+## Synonymes
+- Apluda distachyos (L.) P.Beauv., 1812 (cd_nom 83230)
+- Cymbachne distachya (L.) Vierh., 1919 (cd_nom 93754)
+- Diectomis distachya (L.) P.Beauv., 1812 (cd_nom 94932)
+- Pollinia distachya (L.) Spreng., 1815 (cd_nom 114498)
+- Sorghum distachyos (L.) Kuntze, 1891 (cd_nom 124393)

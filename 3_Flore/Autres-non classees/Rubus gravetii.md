@@ -34,3 +34,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Rubus insericatus subsp. gravetii N.Boulay ex Sudre, 1911 (cd_nom 1039086)

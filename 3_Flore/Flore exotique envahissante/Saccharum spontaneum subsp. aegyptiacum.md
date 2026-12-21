@@ -44,3 +44,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Saccharum aegyptiacum Willd., 1809 (cd_nom 719141)

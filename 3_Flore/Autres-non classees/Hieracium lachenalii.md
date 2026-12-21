@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 4
+
+## Synonymes
+- Hieracium lachenalii C.C.Gmel., 1808 (cd_nom 619719)
+- Hieracium vulgatum auct. non Fr., 1819 (cd_nom 719024)
+- Hieracium vulgatum subsp. lachenalii (C.C.Gmel.) Zahn, 1906 (cd_nom 136538)

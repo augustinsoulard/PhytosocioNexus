@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 2
+
+## Synonymes
+- Taraxacum hoedicense Soest, 1965 (cd_nom 125631)
+- Taraxacum sarniense A.J.Richards, 1984 (cd_nom 125745)

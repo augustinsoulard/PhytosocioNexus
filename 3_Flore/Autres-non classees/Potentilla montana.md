@@ -34,3 +34,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 4
+
+## Synonymes
+- Dynamidium montanum Timb.-Lagr., 1870 (cd_nom 95647)
+- Fraga vaillantii Lapeyr., 1813 (cd_nom 98795)
+- Fragaria vaillantii Noulet, 1837 (cd_nom 98863)
+- Potentilla alba var. splendens (Ramond ex DC.) Ser., 1825 (cd_nom 150061)
+- Potentilla montana var. filipendula Chabert, 1871 (cd_nom 150139)
+- Potentilla splendens Ramond ex DC., 1805 (cd_nom 115654)
+- Potentilla splendens var. montana (Brot.) Nyman, 1878 (cd_nom 150169)
+- Potentilla vaillantii Nestl., 1816 (cd_nom 161114)

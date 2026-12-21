@@ -38,3 +38,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 5
+
+## Synonymes
+- Pterotropis virens (Jord.) Fourr., 1868 (cd_nom 116322)
+- Thlaspi alpestre subsp. virens (Jord.) Hook.f., 1870 (cd_nom 141656)
+- Thlaspi arvernense Jord. ex Boreau, 1857 (cd_nom 126333)
+- Thlaspi caerulescens subsp. virens (Jord.) Laínz, 1979 (cd_nom 141664)
+- Thlaspi montanum proles virens (Jord.) Bonnier (cd_nom 161556)
+- Thlaspi muretii Gremli, 1872 (cd_nom 126368)
+- Thlaspi sylvestre proles arvernense (Jord. ex Boreau) Rouy & Foucaud, 1895 (cd_nom 154131)
+- Thlaspi sylvestre subsp. virens (Jord.) Rouy & Foucaud, 1895 (cd_nom 141679)
+- Thlaspi sylvestre subsp. virens (Jord.) H.J.Coste, 1906 (cd_nom 141680)
+- Thlaspi virens Jord., 1846 (cd_nom 126407)

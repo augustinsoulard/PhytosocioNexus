@@ -36,3 +36,13 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Cistus cordifolius Mill., 1768 (cd_nom 91643)
+- Cistus cordifolius Moench, 1794 (cd_nom 91644)
+- Cistus narbonensis Rouy & Foucaud, 1895 (cd_nom 161204)
+- Cistus petiolaris Martrin-Donos, 1855 (cd_nom 91702)
+- Cistus populifolius proles narbonensis Rouy & Foucaud, 1895 (cd_nom 152991)
+- Cistus populifolius var. minor Dunal, 1824 (cd_nom 145602)
+- Ledonia populifolia (L.) Spach, 1836 (cd_nom 105396)
+- Libanotis populifolius (L.) Raf., 1838 (cd_nom 105892)

@@ -36,3 +36,13 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Dethawia tenuifolia (Ramond ex DC.) Endl., 1839 (cd_nom 94654)
+- Dethawia tenuifolia (Ramond ex DC.) Godr., 1849 (cd_nom 94655)
+- Ligusticum splendens Lapeyr., 1813 (cd_nom 105953)
+- Ligusticum tenuifolium Ramond ex DC., 1805 (cd_nom 105954)
+- Meum tenuifolium (Ramond ex DC.) Duby, 1828 (cd_nom 108471)
+- Telelophus tenuifolius (Ramond ex DC.) Dulac, 1867 (cd_nom 125839)
+- Wallrothia splendens (Lapeyr.) Spreng., 1820 (cd_nom 130070)
+- Wallrothia tenuifolia (Ramond ex DC.) DC., 1830 (cd_nom 130071)

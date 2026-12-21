@@ -18,3 +18,9 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : Q
+
+## Synonymes
+- Artemisia herba-alba Clairv., 1811 (cd_nom 83979)
+- Artemisia maritima subsp. vallesiaca (All.) Gams, 1928 (cd_nom 131732)
+- Artemisia vallesiana Lam., 1783 (cd_nom 84055)
+- Seriphidium vallesianum (Lam.) Soják, 1983 (cd_nom 122904)

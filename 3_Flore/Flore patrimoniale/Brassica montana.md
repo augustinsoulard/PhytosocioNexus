@@ -40,3 +40,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Brassica balearica Loisel., 1828 (cd_nom 971288)
+- Brassica oleracea subsp. pourretii Rouy & Foucaud, 1895 (cd_nom 132212)
+- Brassica oleracea subsp. robertiana (J.Gay) Rouy & Foucaud, 1895 (cd_nom 132213)
+- Brassica oleracea subvar. ligustica Burnat, 1892 (cd_nom 618897)
+- Brassica oleracea var. leronensis (Burnat) Rouy & Foucaud, 1895 (cd_nom 144387)
+- Brassica oleracea var. ligustica (Burnat) Rouy & Foucaud, 1895 (cd_nom 144388)
+- Brassica pourretii Rouy & Foucaud ex Lév., 1910 (cd_nom 161273)
+- Brassica robertiana J.Gay, 1826 (cd_nom 86432)
+- Brassica robertiana var. leronensis Burnat, 1892 (cd_nom 144398)

@@ -35,3 +35,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium axaticum Arv.-Touv. & Gaut., 1898 (cd_nom 101682)
+- Hieracium cerinthoides subsp. gymnocerinthe (Arv.-Touv. & Gaut.) Zahn, 1921 (cd_nom 135515)
+- Hieracium gymnocerinthe Arv.-Touv. & Gaut., 1897 (cd_nom 102037)
+- Hieracium tephrocerinthe subsp. purpurascens (Scheele ex Willk.) Zahn, 1921 (cd_nom 136428)

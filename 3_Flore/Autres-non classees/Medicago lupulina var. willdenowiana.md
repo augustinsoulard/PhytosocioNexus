@@ -20,3 +20,7 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : P
+
+## Synonymes
+- Medicago lupulina subsp. willdenowiana (W.D.J.Koch) Soják, 1963 (cd_nom 137641)
+- Medicula lupulina subsp. willdenowiana (W.D.J.Koch) Holub, 1983 (cd_nom 137690)

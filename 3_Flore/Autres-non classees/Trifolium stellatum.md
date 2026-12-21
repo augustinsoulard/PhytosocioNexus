@@ -38,3 +38,12 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium stellatum subsp. adpressum (Turrill) Ponert, 1973 (cd_nom 141915)
+- Trifolium stellatum subsp. longiflorum (Griseb.) Ponert, 1973 (cd_nom 141917)
+- Trifolium stellatum subsp. stellatum L., 1753 (cd_nom 141918)
+- Trifolium stellatum var. adpressum Turrill, 1924 (cd_nom 620957)
+- Trifolium stellatum var. longiflorum Griseb., 1843 (cd_nom 152237)
+- Trifolium stellatum var. stellatum L., 1753 (cd_nom 152238)
+- Trifolium xanthinum Freyn, 1880 (cd_nom 127532)

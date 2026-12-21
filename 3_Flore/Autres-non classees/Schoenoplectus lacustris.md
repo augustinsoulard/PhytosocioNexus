@@ -37,3 +37,20 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Cyperus lacustris (L.) Missbach & E.H.L. Krause, 1900 (cd_nom 93960)
+- Eleogiton duvalii Fourr., 1869 (cd_nom 95945)
+- Eleogiton lacustris (L.) Fourr., 1869 (cd_nom 95949)
+- Scirpus custoris Hegetschw., 1839 (cd_nom 121706)
+- Scirpus kalmusii Asch., Abrom. & Graebn., 1898 (cd_nom 620634)
+- Scirpus lacustris L., 1753 (cd_nom 121735)
+- Scirpus lacustris f. foliosus Des Moul., 1858 (cd_nom 620633)
+- Scirpus lacustris subsp. flevensis D.Bakker, 1954 (cd_nom 140767)
+- Scirpus lacustris subsp. lacustris L., 1753 (cd_nom 159501)
+- Scirpus lacustris subvar. fluitans Coss. & Germ. (cd_nom 620636)
+- Scirpus lacustris var. fluitans (Coss. & Germ.) Rouy, 1912 (cd_nom 151303)
+- Scirpus lacustris var. foliosus (Des Moul.) Rouy, 1912 (cd_nom 151304)
+- Scirpus lacustris var. kalmusii (Asch. & Graebn.) P.Fourn. (cd_nom 620635)
+- Scirpus macrophyllus Schult., 1827 (cd_nom 121742)
+- Scirpus rothii Meinsh. (cd_nom 121782)

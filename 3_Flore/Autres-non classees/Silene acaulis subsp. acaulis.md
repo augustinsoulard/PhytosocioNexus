@@ -38,3 +38,20 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Cucubalus muscosus Lam., 1779 (cd_nom 93510)
+- Silene acaulis proles elongata Bonnier (cd_nom 161653)
+- Silene acaulis subsp. arctica Á.Löve & D.Löve, 1965 (cd_nom 141109)
+- Silene acaulis subsp. cenisia Vierh., 1901 (cd_nom 141111)
+- Silene acaulis subsp. cenisia Killias, 1888 (cd_nom 141112)
+- Silene acaulis subsp. longiscapa Vierh., 1901 (cd_nom 141115)
+- Silene acaulis subsp. pannonica Vierh., 1901 (cd_nom 141117)
+- Silene acaulis var. elongata Graebn., 1913 (cd_nom 151766)
+- Silene acaulis var. elongata (Bellardi) DC., 1805 (cd_nom 151767)
+- Silene alpina Gray, 1821 (cd_nom 123381)
+- Silene caespitosa Salisb., 1796 (cd_nom 123424)
+- Silene elongata Bellardi, 1788 (cd_nom 123477)
+- Silene norvegica Pers., 1805 (cd_nom 123566)
+- Silene pannonica (Vierh.) Dalla Torre & Sarnth., 1909 (cd_nom 123578)
+- Xamilenis uniflora Raf., 1840 (cd_nom 130475)

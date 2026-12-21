@@ -21,3 +21,7 @@ auteurs:
 * **Liste rouge nationale** : DD
 * **Enjeu RESEDA Flore 2021 (CBN)** : DD
 * **Intérêt patrimonial PACA** : DD
+
+## Synonymes
+- Hieracium doronicifolium [rang non précisé] seneppense Arv.-Touv., 1881 (cd_nom 997514)
+- Hieracium epimedium subsp. seneppense (Arv.-Touv.) Zahn, 1921 (cd_nom 135653)

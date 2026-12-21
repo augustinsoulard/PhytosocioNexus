@@ -37,3 +37,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 4
+
+## Synonymes
+- Laserpitium hirsutum Lam., 1779 (cd_nom 105075)
+- Laserpitium hirsutum var. glabratum Mutel (cd_nom 148050)
+- Laserpitium hispidum M.Bieb., 1808 (cd_nom 619811)
+- Laserpitium panax Gouan, 1773 (cd_nom 105082)

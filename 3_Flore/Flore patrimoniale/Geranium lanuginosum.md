@@ -38,3 +38,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Geranium bohemicum subsp. depraehensum E.G.Almq., 1916 (cd_nom 135054)
+- Geranium bohemicum subsp. lanuginosum (Lam.) Bonnier, 1912 (cd_nom 135055)
+- Geranium bohemicum subsp. lanuginosum (Lam.) O. Bolòs & Vigo, 1974 (cd_nom 161875)
+- Geranium depraehensum (E.G.Almq.) Lindm., 1926 (cd_nom 100050)
+- Geranium perreymondii Shuttlew. & É.Huet, 1880 (cd_nom 980089)

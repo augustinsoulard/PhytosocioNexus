@@ -20,3 +20,7 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Aucuba japonica Thunb., 1784 (cd_nom 85175)
+- Eubasis dichotoma Salisb., 1796 (cd_nom 97396)

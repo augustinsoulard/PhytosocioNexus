@@ -51,3 +51,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ambrosia maritima auct. non L., 1753 (cd_nom 82087)

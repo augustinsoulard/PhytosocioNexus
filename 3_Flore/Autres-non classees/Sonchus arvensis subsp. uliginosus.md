@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Sonchus uliginosus M.Bieb., 1808 (cd_nom 124280)

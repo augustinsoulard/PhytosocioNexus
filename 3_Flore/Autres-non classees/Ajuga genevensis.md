@@ -36,3 +36,23 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ajuga alpina L., 1767 (cd_nom 80974)
+- Ajuga cryptostylon Lagr.-Foss., 1847 (cd_nom 80979)
+- Ajuga foliosa Tratt., 1811 (cd_nom 80996)
+- Ajuga genevensis var. alpina (L.) Nyman, 1881 (cd_nom 1031877)
+- Ajuga genevensis var. cryptostylon (Lagr.-Foss.) Nyman, 1881 (cd_nom 1031878)
+- Ajuga genevensis var. longistyla Matthieu ex Cariot, 1879 (cd_nom 143142)
+- Ajuga interrupta Dulac, 1867 (cd_nom 80982)
+- Ajuga latifolia Host, 1831 (cd_nom 80999)
+- Ajuga rugosa Host, 1831 (cd_nom 80991)
+- Ajuga vulgaris subsp. alpina (L.) Rouy, 1909 (cd_nom 131039)
+- Ajuga vulgaris subsp. foliosa (Tratt.) Rouy, 1909 (cd_nom 131042)
+- Ajuga vulgaris subsp. genevensis (L.) Rouy, 1909 (cd_nom 131043)
+- Bugula alpina (L.) All., 1785 (cd_nom 86908)
+- Bugula alpina (L.) Delarbre, 1800 (cd_nom 86909)
+- Bugula alpina (L.) Gray, 1822 (cd_nom 86910)
+- Bugula genevensis (L.) Crantz, 1766 (cd_nom 86913)
+- Bugula pyramidalis Lam., 1779 (cd_nom 86916)
+- Teucrium genevense (L.) Crantz, 1769 (cd_nom 125996)

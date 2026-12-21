@@ -36,3 +36,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Bunias perennis (L.) Shuttlew. (cd_nom 86977)
+- Cakile perennis (L.) L'Hér. ex DC., 1805 (cd_nom 87199)
+- Crucifera rapistra E.H.L.Krause, 1902 (cd_nom 93402)
+- Myagrum biarticulatum Crantz, 1762 (cd_nom 108929)
+- Myagrum bienne Chaix, 1785 (cd_nom 108930)
+- Myagrum perenne L., 1753 (cd_nom 108947)
+- Rapistrum costatum Schur (cd_nom 117372)
+- Rapistrum diffusum Crantz, 1769 (cd_nom 117373)
+- Rapistrum erucago Landoz, 1863 (cd_nom 117374)

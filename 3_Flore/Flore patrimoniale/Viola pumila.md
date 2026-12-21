@@ -41,3 +41,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Viola canina subsp. pratensis (Mert. & W.D.J.Koch) Wigand, 1859 (cd_nom 142313)
+- Viola canina subsp. pumila (Chaix) Rouy & Foucaud, 1896 (cd_nom 142315)
+- Viola persicifolia subsp. pumila (Chaix) Schmalh., 1895 (cd_nom 142369)
+- Viola pratensis Mert. & W.D.J.Koch, 1821 (cd_nom 129649)
+- Viola vicina Martrin-Donos, 1864 (cd_nom 129735)

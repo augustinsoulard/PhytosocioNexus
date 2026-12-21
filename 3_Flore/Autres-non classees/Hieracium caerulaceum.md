@@ -37,3 +37,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 6
+
+## Synonymes
+- Hieracium caeruleum Arv.-Touv., 1883 (cd_nom 101752)
+- Hieracium viride subsp. caerulaceum Arv.-Touv. ex Zahn, 1921 (cd_nom 136504)

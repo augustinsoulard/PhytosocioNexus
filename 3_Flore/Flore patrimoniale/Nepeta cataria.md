@@ -38,3 +38,17 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Cataria tomentosa Gilib. ex Bubani, 1897 (cd_nom 89349)
+- Cataria tomentosa Gilib., 1782 (cd_nom 1031724)
+- Cataria vulgaris Gaterau, 1789 (cd_nom 89351)
+- Cataria vulgaris Moench, 1794 (cd_nom 1031723)
+- Glechoma cataria (L.) Kuntze, 1891 (cd_nom 100308)
+- Nepeta cataria var. citriodora Dumoulin ex Lej., 1825 (cd_nom 1031726)
+- Nepeta citriodora (Dumoulin ex Lej.) Dumort., 1827 (cd_nom 1031725)
+- Nepeta laurentii Sennen, 1934 (cd_nom 109529)
+- Nepeta macrura Ledeb. ex Spreng., 1825 (cd_nom 109530)
+- Nepeta minor Mill., 1768 (cd_nom 109531)
+- Nepeta mollis Salisb., 1796 (cd_nom 109532)
+- Nepeta vulgaris Lam., 1779 (cd_nom 109541)

@@ -36,3 +36,10 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 4
+
+## Synonymes
+- Lupinaster alpinus (L.) J.Presl, 1831 (cd_nom 106762)
+- Trifolium alpinum subvar. stenophyllum Gibelli & Belli (cd_nom 620952)
+- Trifolium alpinum var. alpinum L., 1753 (cd_nom 152157)
+- Trifolium alpinum var. nanum Rouy, 1899 (cd_nom 152158)
+- Trifolium alpinum var. stenophyllum (Gibelli & Belli) Rouy, 1899 (cd_nom 152159)

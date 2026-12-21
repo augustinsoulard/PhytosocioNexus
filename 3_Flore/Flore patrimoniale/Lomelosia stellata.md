@@ -41,3 +41,15 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Asterocephalus monspeliensis (Jacq.) Zumagl., 1849 (cd_nom 84756)
+- Asterocephalus stellatus (L.) Rchb., 1831 (cd_nom 84761)
+- Scabiosa collina Salisb., 1796 (cd_nom 121333)
+- Scabiosa monspeliensis Jacq., 1782 (cd_nom 121374)
+- Scabiosa stellaris Salisb., 1796 (cd_nom 121403)
+- Scabiosa stellata L., 1753 (cd_nom 121404)
+- Scabiosa stellata subsp. monspeliensis (Jacq.) Rouy, 1903 (cd_nom 140741)
+- Succisa stellata (L.) Moench, 1794 (cd_nom 125302)
+- Trochocephalus monspeliensis (Jacq.) Á.Löve & D.Löve, 1974 (cd_nom 127868)
+- Trochocephalus stellatus (L.) Á.Löve & D.Löve, 1974 (cd_nom 127869)

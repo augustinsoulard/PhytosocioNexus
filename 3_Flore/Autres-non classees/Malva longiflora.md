@@ -20,3 +20,8 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Althaea hirsuta subsp. longiflora (Boiss. & Reut.) Thell., 1912 (cd_nom 131260)
+- Althaea longiflora Boiss. & Reut., 1842 (cd_nom 81848)
+- Malva longiflora (Boiss. & Reut.) B. Bock, 2012 (cd_nom 717303)

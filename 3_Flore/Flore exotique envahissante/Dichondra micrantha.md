@@ -51,3 +51,6 @@ sources:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 3
+
+## Synonymes
+- Dichondra repens auct. non J.R.Forst. & G.Forst., 1975 (cd_nom 94920)

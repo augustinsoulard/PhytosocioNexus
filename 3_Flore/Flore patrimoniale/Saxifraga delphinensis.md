@@ -39,3 +39,7 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Saxifraga exarata subsp. delphinensis (Ravaud) Kerguélen, 1993 (cd_nom 140623)
+- Saxifraga varians var. delphinensis (Ravaud) Rouy & E.G.Camus, 1901 (cd_nom 151260)

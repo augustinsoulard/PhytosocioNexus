@@ -33,3 +33,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Pastinaca divaricata Desf., 1815 (cd_nom 112540)
+- Pastinaca parvifolia Kralik ex Nyman, 1879 (cd_nom 1002774)
+- Pastinaca sativa subsp. divaricata (Desf.) Rouy & E.G.Camus, 1901 (cd_nom 138620)

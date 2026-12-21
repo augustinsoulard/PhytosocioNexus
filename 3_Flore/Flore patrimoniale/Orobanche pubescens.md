@@ -39,3 +39,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Orobanche arachnoidea F.W.Schultz, 1847 (cd_nom 111460)
+- Orobanche arcuata F.W.Schultz, 1843 (cd_nom 111461)
+- Orobanche thapsoides Lojac., 1883 (cd_nom 111688)
+- Orobanche versicolor F.W.Schultz, 1843 (cd_nom 111705)
+- Orobanche vitalbae Bertol., 1846 (cd_nom 111707)

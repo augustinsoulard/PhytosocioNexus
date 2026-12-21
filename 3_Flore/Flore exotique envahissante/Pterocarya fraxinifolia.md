@@ -49,3 +49,11 @@ sources:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 3
+
+## Synonymes
+- Juglans fraxinifolia Lam., 1798 (cd_nom 104073)
+- Juglans pterocarpa Michx., 1803 (cd_nom 104075)
+- Pterocarya caucasica C.A. Mey., 1831 (cd_nom 116288)
+- Pterocarya pterocarpa (Michx.) Kunth ex Iljinsk., 1953 (cd_nom 116290)
+- Pterocarya pterocarpa (Michx.) Delchev., 1881 (cd_nom 1014251)
+- Pterocarya pterocarpa (Michx.) Kunth, 1824 (cd_nom 1014253)

@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 2
 * **Matière organique** : 2
+
+## Synonymes
+- Sonchus borderei Gand., 1875 (cd_nom 124234)
+- Sonchus oleraceus subsp. asper (L.) Ehrh., 1780 (cd_nom 141310)
+- Sonchus oleraceus var. asper L., 1753 (cd_nom 151929)

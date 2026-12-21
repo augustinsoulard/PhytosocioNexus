@@ -39,3 +39,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Ophrys sphegodes subsp. provincialis H.Baumann & Künkele, 1986 (cd_nom 138343)

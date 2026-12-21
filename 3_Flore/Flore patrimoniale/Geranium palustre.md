@@ -38,3 +38,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Geranium duplicatum Kit., 1864 (cd_nom 100057)

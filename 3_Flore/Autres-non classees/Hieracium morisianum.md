@@ -37,3 +37,21 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 7
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium davidianum Arv.-Touv. ex Wilczek, 1902 (cd_nom 101890)
+- Hieracium dentatum subsp. subsinuatum Nägeli & Peter (cd_nom 135623)
+- Hieracium morisianum subsp. faucillense Nägeli & Peter, 1886 (cd_nom 135932)
+- Hieracium morisianum subsp. favrei Nägeli & Peter, 1886 (cd_nom 135933)
+- Hieracium morisianum subsp. morisianum Zahn, 1906 (cd_nom 162565)
+- Hieracium morisianum subsp. villosiceps Nägeli & Peter, 1886 (cd_nom 135934)
+- Hieracium morisianum subsp. villosifolium Nägeli & Peter, 1886 (cd_nom 135935)
+- Hieracium pilosum subsp. villosiceps Nägeli & Peter, 1886 (cd_nom 136166)
+- Hieracium porrectum subsp. subelongatum (Arv.-Touv.) Zahn, 1921 (cd_nom 136177)
+- Hieracium subelongatum Nägeli & Peter, 1886 (cd_nom 102588)
+- Hieracium valdepilosum subsp. willdenowianum Zahn, 1921 (cd_nom 136481)
+- Hieracium vesulanum Arv.-Touv., 1902 (cd_nom 1018510)
+- Hieracium villosiceps Nägeli & Peter, 1886 (cd_nom 102699)
+- Hieracium villosum subsp. villosiceps (Nägeli & Peter) Bonnier, 1924 (cd_nom 136501)
+- Hieracium villosum var. morisianum (Zahn) P.Fourn., 1940 (cd_nom 147690)
+- Hieracium willdenowianum (Zahn) P.D.Sell & C.West, 1976 (cd_nom 102723)

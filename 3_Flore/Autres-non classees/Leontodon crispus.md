@@ -36,3 +36,17 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Apargia aspera Waldst. & Kit., 1805 (cd_nom 83105)
+- Apargia crispa (Vill.) Willd., 1803 (cd_nom 83110)
+- Apargia salina (Pollich) G.Gaertn., B.Mey. & Scherb., 1801 (cd_nom 83124)
+- Apargia saxatilis Ten., 1819 (cd_nom 966190)
+- Asterothrix crispa (Vill.) Fourr., 1869 (cd_nom 84781)
+- Leontodon asper (Waldst. & Kit.) Poir. (cd_nom 105478)
+- Leontodon asper subsp. biscutellifolius (DC.) Nyman, 1879 (cd_nom 137175)
+- Leontodon biscutellifolius DC., 1838 (cd_nom 105482)
+- Leontodon crispus subsp. asper (Waldst. & Kit.) Rohlena, 1913 (cd_nom 137179)
+- Leontodon crispus subsp. crispus Vill., 1779 (cd_nom 137180)
+- Leontodon crispus subsp. saxatilis (Ten.) Nyman, 1879 (cd_nom 137181)
+- Leontodon salinus Pollich (cd_nom 619829)

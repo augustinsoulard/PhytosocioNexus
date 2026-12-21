@@ -36,3 +36,9 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Lathyrus broteroi Mariz, 1889 (cd_nom 105172)
+- Lathyrus quadrimarginatus Chaub., 1838 (cd_nom 105255)
+- Lathyrus quadrimarginatus subsp. tetrapterus (Pomel) Maire, 1931 (cd_nom 137148)
+- Lathyrus tetrapterus Pomel, 1874 (cd_nom 105269)

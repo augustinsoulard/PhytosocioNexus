@@ -10,7 +10,6 @@ auteurs:
 sources:
   - "[[Noble et Baret - 2019 - Catalogue des végétations du département des Bouches-du-Rhône]]"
 ---
-Syn. : Typhetum angustifoliae Soó 1927 ; Typho angustifoliae-Phragmitetum australis (Tüxen & Preising 1942) Rivas Mart. et al. 1991
 
 **Description :** Végétation herbacée vivace haute (1.5-2 m) et dense, assez diversifiée, dominée par [[Typha angustifolia]].
 
@@ -24,3 +23,7 @@ Chorologie BdR (13) : Vallée du Rhône au sens large.
 ## Répartition potentielle
 
 ![Carte de répartition potentielle](https://s09.swdrive.fr/public.php/dav/files/Jd28BpaAMJ9e36q/Typhetum%20angustifoliae.png)
+
+## Synonymes
+- Typhetum angustifoliae Soó 1927
+- Typho angustifoliae-Phragmitetum australis (Tüxen & Preising 1942) Rivas Mart. et al. 1991

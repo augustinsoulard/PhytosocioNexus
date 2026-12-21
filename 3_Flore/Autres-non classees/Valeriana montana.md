@@ -35,3 +35,11 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 2
+
+## Synonymes
+- Valeriana montana f. montana L., 1753 (cd_nom 142059)
+- Valeriana montana subsp. ambigua Arcang., 1882 (cd_nom 142056)
+- Valeriana montana subsp. cuspidata Arcang., 1882 (cd_nom 142057)
+- Valeriana montana subsp. hirsuticaulis E.Walther, 1949 (cd_nom 142058)
+- Valeriana montana var. ternata Mutel, 1835 (cd_nom 152337)
+- Valeriana scrophulariifolia Pourr., 1788 (cd_nom 128437)

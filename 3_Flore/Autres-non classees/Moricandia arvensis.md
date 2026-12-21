@@ -37,3 +37,14 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 1
+
+## Synonymes
+- Brassica arvensis L., 1767 (cd_nom 86339)
+- Brassica moricandia Boiss., 1840 (cd_nom 86395)
+- Brassica purpurea Mill., 1768 (cd_nom 86420)
+- Diplotaxis brassiciformis W.D.J.Koch (cd_nom 95104)
+- Diplotaxis brassicoides Hook.f. & Thomson, 1861 (cd_nom 95106)
+- Eruca arvensis (L.) Noulet, 1837 (cd_nom 97012)
+- Erucastrum decandollei K.F.Schimp. & Spenn., 1829 (cd_nom 97061)
+- Hesperis arvensis (L.) Cav., 1802 (cd_nom 101439)
+- Turritis arvensis (L.) W.T.Aiton, 1812 (cd_nom 128004)

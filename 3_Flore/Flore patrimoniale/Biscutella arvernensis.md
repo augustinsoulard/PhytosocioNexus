@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 6
 * **Matière organique** : 1
+
+## Synonymes
+- Biscutella arvernensis var. scabrida Rouy & Foucaud, 1895 (cd_nom 144297)
+- Biscutella laevigata subsp. arvernensis (Jord.) Rouy & Foucaud, 1895 (cd_nom 132145)
+- Biscutella laevigata var. montana Lecoq & Lamotte, 1847 (cd_nom 162071)

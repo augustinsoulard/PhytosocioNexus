@@ -36,3 +36,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 1
 * **Matière organique** : 8
+
+## Synonymes
+- Serratula carniolica (Scop.) Poir., 1805 (cd_nom 122941)

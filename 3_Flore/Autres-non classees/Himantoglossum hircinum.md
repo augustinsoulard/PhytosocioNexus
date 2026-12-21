@@ -36,3 +36,18 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aceras hircinum (L.) Lindl., 1835 (cd_nom 79820)
+- Aceras hircinum var. platyglossum E.Gallé, 1900 (cd_nom 154231)
+- Aceras hircinum var. thuringiacum M.Schulze, 1889 (cd_nom 619602)
+- Himantoglossum hircinum subsp. hircinum (L.) Spreng., 1826 (cd_nom 136640)
+- Himantoglossum hircinum var. hircinum (L.) Spreng., 1826 (cd_nom 619601)
+- Himantoglossum hircinum var. obtusum De Langhe, 1973 (cd_nom 619604)
+- Himantoglossum hircinum var. platyglossum (Gallé) M.Schulze, 1907 (cd_nom 619603)
+- Loroglossum hircinum (L.) Rich., 1817 (cd_nom 106623)
+- Loroglossum hircinum var. platyglossum (Gallé) Rouy, 1912 (cd_nom 148412)
+- Loroglossum hircinum var. thuringiacum (M. Schulze) Rouy, 1912 (cd_nom 148413)
+- Loroglossum hircinum var. thuringiacum (M.Schulze) E.G.Camus, 1908 (cd_nom 1054381)
+- Orchis hircina (L.) Crantz, 1769 (cd_nom 110879)
+- Satyrium hircinum L., 1753 (cd_nom 120941)

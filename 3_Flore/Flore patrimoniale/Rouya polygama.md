@@ -39,3 +39,9 @@ auteurs:
 * **Salinité** : 4
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Daucus alatus Poir., 1789 (cd_nom 94495)
+- Laserpitium carota Boiss., 1844 (cd_nom 105063)
+- Laserpitium polygamum Lam., 1792 (cd_nom 105085)
+- Thapsia polygama Desf., 1798 (cd_nom 126247)

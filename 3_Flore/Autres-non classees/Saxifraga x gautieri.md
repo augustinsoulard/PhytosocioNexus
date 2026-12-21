@@ -18,3 +18,6 @@ auteurs:
 ## Statuts
 
 * **Indigénat (TAXREF v18)** : D
+
+## Synonymes
+- Saxifraga x yvesii Neyraut & Verg. ex Luizet, 1913 (cd_nom 121298)

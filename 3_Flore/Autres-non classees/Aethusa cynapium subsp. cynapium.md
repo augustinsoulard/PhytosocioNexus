@@ -37,3 +37,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Aethusa cynapium f. agrestis (Wallr.) Schube, 1903 (cd_nom 613836)
+- Aethusa cynapium f. agrestis (Wallr.) Thell., 1926 (cd_nom 621534)
+- Aethusa cynapium f. cynapium L., 1753 (cd_nom 613835)
+- Aethusa cynapium subsp. agrestis (Wallr.) Dostál, 1949 (cd_nom 130871)
+- Aethusa cynapium subsp. segetalis (Boenn.) Schübl. & G.Martens, 1834 (cd_nom 130875)
+- Aethusa cynapium var. agrestis Wallr., 1822 (cd_nom 142656)
+- Aethusa cynapium var. campestris Godr., 1843 (cd_nom 621533)
+- Aethusa cynapium var. macrocarpa Gaudin, 1836 (cd_nom 621532)
+- Aethusa cynapium var. segetalis (Boenn.) Rchb., 1832 (cd_nom 142660)
+- Aethusa segetalis Boenn., 1824 (cd_nom 80365)

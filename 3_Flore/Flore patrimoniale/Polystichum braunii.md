@@ -37,3 +37,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 5
+
+## Synonymes
+- Aspidium aculeatum subsp. braunii (Spenn.) Arcang., 1882 (cd_nom 131795)
+- Aspidium braunii Spenn., 1825 (cd_nom 84395)
+- Dryopteris braunii (Spenn.) Underw., 1896 (cd_nom 95556)
+- Polystichum braunii subsp. purshii (Fernald) Calder & Roy L.Taylor, 1965 (cd_nom 773585)
+- Polystichum braunii var. purshii Fernald, 1928 (cd_nom 772676)

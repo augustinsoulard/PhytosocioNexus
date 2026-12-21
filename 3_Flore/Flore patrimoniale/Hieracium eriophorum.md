@@ -35,3 +35,8 @@ date_maj: "2026-11-26"
 * **Salinité** : 1
 * **Texture** : 4
 * **Matière organique** : 1
+
+## Synonymes
+- Hieracium prostratum DC., 1815 (cd_nom 102396)
+- Hieracium umbellatum proles eriophorum (St.-Amans) Rouy, 1905 (cd_nom 153336)
+- Hieracium umbellatum subsp. eriophorum (St.-Amans) Bonnier, 1924 (cd_nom 136454)

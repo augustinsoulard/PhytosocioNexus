@@ -21,3 +21,7 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : P
 * **Intérêt patrimonial PACA** : TRES FAIBLE
+
+## Synonymes
+- Ranunculus grenierianus Jord., 1854 (cd_nom 117054)
+- Ranunculus villarsii subsp. grenierianus (Jord.) Nyman, 1878 (cd_nom 139831)

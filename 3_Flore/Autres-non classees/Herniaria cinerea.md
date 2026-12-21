@@ -36,3 +36,14 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 5
 * **Matière organique** : 1
+
+## Synonymes
+- Herniaria annua Lag., 1816 (cd_nom 101395)
+- Herniaria cinerea subsp. cinerea DC., 1815 (cd_nom 135313)
+- Herniaria diandra Bunge, 1847 (cd_nom 101408)
+- Herniaria flavescens Lowe, 1838 (cd_nom 101409)
+- Herniaria hirsuta subsp. cinerea (DC.) Cout., 1913 (cd_nom 135317)
+- Herniaria hirsuta subsp. cinerea (DC.) Arcang., 1882 (cd_nom 135318)
+- Herniaria hirsuta var. cinerea (DC.) Loret & Barrandon, 1876 (cd_nom 147657)
+- Herniaria virescens Salzm. ex DC., 1828 (cd_nom 101427)
+- Herniaria vulgaris subsp. cinerea (DC.) Bonnier & Layens, 1894 (cd_nom 135325)

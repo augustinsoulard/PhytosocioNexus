@@ -37,3 +37,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 2
 * **Matière organique** : 8
+
+## Synonymes
+- Festuca arundinacea subsp. atlantigena sensu Markgr.-Dann., 1980 (cd_nom 134485)
+- Festuca arundinacea subsp. corsica (Hack.) Kerguélen, 1976 (cd_nom 134488)
+- Festuca arundinacea var. cirtensis (St.-Yves) P.Fourn., 1934 (cd_nom 146638)
+- Festuca arundinacea var. corsica (Hack.) Kerguélen, 1994 (cd_nom 146658)
+- Festuca elatior subvar. corsica Hack., 1882 (cd_nom 153177)
+- Festuca fenas subsp. corsica (Hack.) K.Richt., 1890 (cd_nom 134522)

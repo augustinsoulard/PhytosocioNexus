@@ -35,3 +35,9 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca duriuscula var. glauca Gren., 1869 (cd_nom 146710)
+- Festuca glauca var. curva Tinant, 1836 (cd_nom 146793)
+- Festuca glauca var. longifolia Tinant, 1836 (cd_nom 146798)
+- Festuca longifolia subsp. pseudocostei Auquier & Kerguélen, 1978 (cd_nom 134552)

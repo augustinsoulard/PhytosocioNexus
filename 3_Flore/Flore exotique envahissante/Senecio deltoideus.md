@@ -32,7 +32,7 @@ sources:
 **Zones biogéographiques continentales** : Sud-Ouest :  ; Pyrénées :  ; Méd. Occ. :  ; Méd. PACA : Emergente ; Massif Central :  ; Alpine : Absente
 
 **Description** :
-- ** Port** : lianescent et grêle.
+- **Port** : lianescent et grêle.
 - **Taille** : 1 à 2 m.
 
 **Milieux** : **Côtes rocheuses et falaises ; Forêts et maquis ; Milieux anthropiques**
@@ -43,12 +43,12 @@ sources:
 **Phénologie** :
 - **Floraison** : **J** **F** **M** A M J J A S O N **D**
 
-**Impacts écologiques** : **D'après la bibliographie : ***Senecio deltoideus* a un caractère envahissant sur les côtes et les terrains ouverts, où il menace plusieurs espèces végétales indigènes rares. Cette espèce est capable d’étouffer la végétation en place, faisant disparaître des groupements d’espèces dans les zones envahies.
-**Impacts sanitaires** : **D'après la bibliographie : **Aucun impact sanitaire n'est recensé actuellement.
-**Impacts sur les activités humaines** : **Local : **En région PACA : les *Senecio* spp. sont en général connus pour être toxiques pour le bétail (et les humains) même si aucun incident n'a été observé en région.
+**Impacts écologiques** : **D'après la bibliographie:** *Senecio deltoideus* a un caractère envahissant sur les côtes et les terrains ouverts, où il menace plusieurs espèces végétales indigènes rares. Cette espèce est capable d’étouffer la végétation en place, faisant disparaître des groupements d’espèces dans les zones envahies.
+**Impacts sanitaires** : **D'après la bibliographie:** Aucun impact sanitaire n'est recensé actuellement.
+**Impacts sur les activités humaines** : **Local:** En région PACA : les *Senecio* spp. sont en général connus pour être toxiques pour le bétail (et les humains) même si aucun incident n'a été observé en région.
 
-**D'après la bibliographie : **Aucun impact socio-économique n'est recensé actuellement.
-**Aspects positifs** : **D'après la bibliographie : **L'espèce est commercialisée et utilisée à but ornemental.
+**D'après la bibliographie:** Aucun impact socio-économique n'est recensé actuellement.
+**Aspects positifs** : **D'après la bibliographie:** L'espèce est commercialisée et utilisée à but ornemental.
 
 **Gestion** :
 - **Prévention** : **Éviter de planter **cette espèce en milieux naturels et semi-naturels. De plus, il est recommandé d'éviter de débroussailler en bordure des peuplements car cette espèce est favorisée par la lumière.
@@ -64,9 +64,9 @@ sources:
 - **GT IBMA, 2016**. *Senecio deltoideus *[en ligne]. Base d’information sur les invasions biologiques en milieux aquatiques. Groupe de travail national Invasions biologiques en milieux aquatiques. UICN France et Onema. Disponible sur : http://especes-exotiques-envahissantes.fr/espece/senecio-deltoideus/ (page consultée le 11/05/2021).
 - **Tison J., Jauzein P. & Michaud H., 2014**. Flore de la France méditerranéenne continentale. Conservatoire botanique national méditerranéen. *Naturalia publications* (ed.), 2078 p.
 
-**Citation recommandée** : **CBNMed, 2021**. ***Senecio deltoideus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
+**Citation recommandée** : **CBNMed, 2021**. *Senecio deltoideus* [en ligne]. INVMED-Flore, plateforme sur les invasions biologiques végétales. Conservatoire botanique national méditerranéen et Conservatoire botanique national de Corse. Disponible sur : http://www.invmed.fr
 **Auteurs CBNMed** : PR, KD, MH, CC, CS
-**Révision** : 2021 *
+**Révision** : 2021
 
 [Fiche INVMED](https://invmed.fr/src/listes/evee-fiche.php?cd_ref=122586)
 

@@ -21,3 +21,6 @@ auteurs:
 
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
+
+## Synonymes
+- Lotus subbiflorus subsp. castellanus (Boiss. & Reut.) P.W.Ball, 1968 (cd_nom 137466)

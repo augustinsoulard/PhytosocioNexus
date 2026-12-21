@@ -36,3 +36,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Festuca pumila subsp. sardoa (Hack.) Litard., 1945 (cd_nom 134605)
+- Festuca pumila var. sardoa (Hack.) Fiori, 1896 (cd_nom 146949)
+- Festuca varia subsp. sardoa Hack., 1884 (cd_nom 134651)

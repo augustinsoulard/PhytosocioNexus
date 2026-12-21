@@ -40,3 +40,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Banalia humilis sensu Bubani, 1899 (cd_nom 85523)
+- Hedysarum confertum auct. non Desf., 1799, sensu MCL, 1989 (cd_nom 100832)
+- Hedysarum humile auct. non Loefl., 1758 (cd_nom 100841)

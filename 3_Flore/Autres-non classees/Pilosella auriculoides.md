@@ -36,3 +36,15 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hieracium auriculoides Láng, 1824 (cd_nom 101676)
+- Hieracium auriculoides subsp. duriacense (Zahn) Zahn (cd_nom 619609)
+- Hieracium auriculoides subsp. turrilacense Zahn (cd_nom 135415)
+- Hieracium calodon (Tausch) Nägeli & Peter, 1885 (cd_nom 101763)
+- Hieracium calodon Tausch, 1828 (cd_nom 619627)
+- Hieracium calodon Tausch ex Peter, 1884 (cd_nom 719000)
+- Hieracium calodon subsp. phaleron Nägeli & Peter (cd_nom 619626)
+- Hieracium duriacense Zahn, 1906 (cd_nom 619610)
+- Hieracium sarmentosum Froel., 1838 (cd_nom 102494)
+- Pilosella calodon (Tausch ex Peter) Soják, 1971 (cd_nom 113514)

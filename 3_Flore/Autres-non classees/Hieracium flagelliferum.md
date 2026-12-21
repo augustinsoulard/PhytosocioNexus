@@ -37,3 +37,8 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 4
 * **Matière organique** : 5
+
+## Synonymes
+- Hieracium deltophyllum Arv.-Touv., 1888 (cd_nom 101895)
+- Hieracium flagelliferum subsp. deltophyllum (Arv.-Touv.) Zahn, 1906 (cd_nom 135666)
+- Hieracium rigidum subsp. deltophyllum (Arv.-Touv.) Sudre, 1902 (cd_nom 136328)

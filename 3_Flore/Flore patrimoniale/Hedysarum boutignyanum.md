@@ -38,3 +38,10 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Hedysarum hedysaroides subsp. boutignyanum (A.Camus) Jauzein, 2010 (cd_nom 612593)
+- Hedysarum hedysaroides var. pseudophaca (Rudio & Beauverd) Guin., 1938 (cd_nom 147546)
+- Hedysarum obscurum subsp. boutignyanum (A.Camus) P.Fourn., 1937 (cd_nom 135161)
+- Hedysarum obscurum var. boutignyanum A.Camus, 1927 (cd_nom 147547)
+- Hedysarum obscurum var. pseudophaca Beauverd & Rudio, 1928 (cd_nom 147548)

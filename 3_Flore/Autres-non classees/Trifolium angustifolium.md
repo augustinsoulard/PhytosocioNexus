@@ -36,3 +36,7 @@ date_maj: "2026-11-26"
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Trifolium angustifolium subsp. angustifolium L., 1753 (cd_nom 141832)
+- Triphylloides angustifolia (L.) Moench, 1794 (cd_nom 127607)

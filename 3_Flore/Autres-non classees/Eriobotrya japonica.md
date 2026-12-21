@@ -20,3 +20,9 @@ auteurs:
 * **Indigénat (TAXREF v18)** : M
 * **Liste rouge nationale** : NA
 * **Intérêt patrimonial PACA** : NUL
+
+## Synonymes
+- Crataegus bibas Lour., 1790 (cd_nom 92829)
+- Mespilus japonica Thunb., 1784 (cd_nom 108423)
+- Photinia japonica (Thunb.) Asch. & Schweinf., 1887 (cd_nom 113258)
+- Photinia japonica (Thunb.) Benth. & Hook.f. ex Asch. & Schweinf., 1887 (cd_nom 710137)

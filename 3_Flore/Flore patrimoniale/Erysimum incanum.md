@@ -37,3 +37,6 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 3
 * **Matière organique** : 2
+
+## Synonymes
+- Erysimum kunzeanum Boiss. & Reut., 1854 (cd_nom 1002428)

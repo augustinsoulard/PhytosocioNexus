@@ -32,3 +32,11 @@ auteurs:
 * **Salinité** : 0
 * **Texture** : 8
 * **Matière organique** : 1
+
+## Synonymes
+- Primula alpina auct. non Salisb., 1796, sensu Loisel., 1828 (cd_nom 115834)
+- Primula hirsuta auct. non All., 1774, sensu Vill., 1787 (cd_nom 115876)
+- Primula latifolia var. gaudinii Rouy, 1908 (cd_nom 150233)
+- Primula latifolia var. latifolia Lapeyr., 1813 (cd_nom 150234)
+- Primula latifolia var. villarsii Rouy, 1908 (cd_nom 150235)
+- Primula viscosa All., 1785 (cd_nom 115922)
