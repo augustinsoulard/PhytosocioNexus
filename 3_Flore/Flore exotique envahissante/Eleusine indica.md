@@ -1,7 +1,8 @@
 ---
 tags:
+  - espece
 cd_nomv18: 95965
-date_maj: "2026-11-24"
+date_maj: "2026-11-26"
 auteurs:
   - Augustin Soulard
 sources:

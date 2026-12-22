@@ -1,12 +1,14 @@
 ---
 tags:
   - eee_occitanie
+  - espece
 cd_nomv18: 128956
 date_maj: "2026-11-24"
 auteurs:
   - Augustin Soulard
 sources:
   - invmed.fr
+  - "[[Braun-Blanquet - 1952 - Les groupements végétaux de la France méditerranéenne]]"
 ---
 
 ## Description
